@@ -138,6 +138,7 @@ Functions for timetable ranges, events, synchronization, and retiming.
 - [extractevents](8_timetables_events/extractevents.md) - Extract an event table from rows of a timetable.
 - [isregular](8_timetables_events/isregular.md) - Determine if timetable row times are regularly spaced.
 - [issortedrows](8_timetables_events/issortedrows.md) - Determine if timetable rows are sorted.
+- [labels](8_timetables_events/labels.md) - Timetable row subscript by row time values.
 - [lag](8_timetables_events/lag.md) - Shift timetable data by rows.
 - [overlapsrange](8_timetables_events/overlapsrange.md) - Determine if timetable row times overlap a time range.
 - [retime](8_timetables_events/retime.md) - Adjust timetable data to new row times.

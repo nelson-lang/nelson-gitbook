@@ -12,24 +12,24 @@ Distances deux a deux entre observations.
 
 == Argument d'entrée
 
-/ X: matrice numerique reelle. Les lignes sont les observations et les colonnes sont les variables.
-/ distance: nom de distance : euclidean, squaredeuclidean, sqeuclidean, cityblock, chebychev, cosine, correlation, hamming, jaccard, minkowski, seuclidean, mahalanobis ou spearman.
-/ distanceParameter: scalaire positif pour minkowski, vecteur d'echelle pour seuclidean, ou matrice de covariance pour mahalanobis.
+/ X: matrice numérique réelle. Les lignes sont les observations et les colonnes sont les variables.
+/ distance: nom de distance : euclidean, squaredeuclidean, sqeuclidean, cityblock, chebychev, cosine, corrélation, hamming, jaccard, minkowski, seuclidean, mahalanobis ou spearman.
+/ distanceParameter: scalaire positif pour minkowski, vecteur d'échelle pour seuclidean, ou matrice de covariance pour mahalanobis.
 
 == Argument de sortie
 
-/ D: vecteur ligne contenant les distances sous forme condensee.
+/ D: vecteur ligne contenant les distances sous forme condensée.
 
 == Description
 
 #strong[pdist]; calcule les distances entre paires de lignes de #strong[X];.
 
- L'ordre de sortie est compatible avec #strong[squareform]; : les paires sont stockees sous la forme (2,1), (3,1), (3,2), puis ainsi de suite.
+ L'ordre de sortie est compatible avec #strong[squareform]; : les paires sont stockées sous la forme (2,1), (3,1), (3,2), puis ainsi de suite.
 
 
 == Exemple
 
-Calculer des distances et les developper en matrice symetrique.
+Calculer des distances et les développer en matrice symétrique.
 
 ``````matlab
 X = [0 0; 1 0; 0 2];

@@ -14,31 +14,31 @@
       <keyword name="nflow_tutorial_dashboard" link="3_nflow_tutorial_dashboard.html" description="Tutorial 3 of 3: add interactive dashboard controls and run in real time."/>
       <keyword name="nflow" link="nflow.html" description="Launch the nflow editor, optionally on a model file."/>
       <keyword name="nflow_dashboard" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks."/>
-      <keyword name="block:dashboardScope" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardDisplay" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardEdit" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardGauge" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardHalfGauge" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardKnob" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardLamp" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardLinearGauge" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardMultiStateImage" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardPushButton" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardQuarterGauge" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardRadioButton" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardRockerSwitch" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardRotarySwitch" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardSlider" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardSliderSwitch" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardToggleSwitch" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardCallbackButton" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardCheckBox" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
-      <keyword name="block:dashboardComboBox" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:DashboardScope" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:DashboardDisplay" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:Edit" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:Gauge" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:HalfGauge" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:Knob" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:Lamp" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:LinearGauge" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:MultiStateImage" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:PushButton" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:QuarterGauge" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:RadioButton" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:RockerSwitch" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:RotarySwitch" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:Slider" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:SliderSwitch" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:ToggleSwitch" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:CallbackButton" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:CheckBox" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
+      <keyword name="block:ComboBox" link="nflow_dashboard.html" description="Monitor and adjust NFlow simulations with interactive Dashboard blocks." alias="true"/>
       <keyword name="nflow_multirate" link="nflow_multirate.html" description="Running blocks at different sample rates (multi-rate)."/>
       <keyword name="nflow_solvers" link="nflow_solvers.html" description="Choosing how a diagram is integrated (solver selection)."/>
       <keyword name="nflow_wire_editing" link="nflow_wire_editing.html" description="Wire routing and editing in the nflow editor."/>
       <keyword name="nflow_workspace" link="nflow_workspace.html" description="Using the nflow editor workspace."/>
-      <keyword name="open_system" link="open_system.html" description="Open the nflow editor on a model, a model file, or an SSP archive."/>
+      <keyword name="open_system" link="open_system.html" description="Open the nflow editor on a model, a model file, or a file that an importer converts to a model."/>
     </section>
   </toc>
 </help_summary>

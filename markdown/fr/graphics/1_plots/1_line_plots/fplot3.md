@@ -1,6 +1,6 @@
 # fplot3
 
-Tracer une courbe parametrique 3-D depuis des handles de fonctions.
+Tracer une courbe paramétrique 3-D depuis des handles de fonctions.
 
 ## 📝 Syntaxe
 
@@ -12,19 +12,19 @@ Tracer une courbe parametrique 3-D depuis des handles de fonctions.
 
 ## 📥 Argument d'entrée
 
-- xfun, yfun, zfun - Handles de fonctions evalues sur l'intervalle du parametre.
-- tinterval - Vecteur fini croissant a deux elements. La valeur par defaut est [-5 5].
-- LineSpec - Specification de style de ligne, marqueur et couleur.
-- Paires nom-valeur - Proprietes de ligne et de parameterizedfunctionline, dont MeshDensity.
+- xfun, yfun, zfun - Handles de fonctions évalués sur l'intervalle du paramètre.
+- tinterval - Vecteur fini croissant a deux éléments. La valeur par défaut est [-5 5].
+- LineSpec - Spécification de style de ligne, marqueur et couleur.
+- Paires nom-valeur - Propriétés de ligne et de parameterizedfunctionline, dont MeshDensity.
 
 ## 📤 Argument de sortie
 
-- h - Objet graphique de ligne de fonction parametrique.
+- h - Objet graphique de ligne de fonction paramétrique.
 
 ## 📄 Description
 
 
-<b>fplot3</b> echantillonne trois handles de fonctions sur un intervalle de parametre et affiche la courbe 3-D obtenue.
+<b>fplot3</b> échantillonne trois handles de fonctions sur un intervalle de paramètre et affiche la courbe 3-D obtenue.
 
 ## 💡 Exemples
 

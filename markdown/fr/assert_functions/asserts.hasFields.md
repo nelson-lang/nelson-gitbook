@@ -1,6 +1,6 @@
 # asserts.hasFields
 
-Verifie qu'une structure possede tous les champs attendus.
+Vérifie qu'une structure possède tous les champs attendus.
 
 ## 📝 Syntaxe
 
@@ -10,19 +10,19 @@ Verifie qu'une structure possede tous les champs attendus.
 ## 📥 Argument d'entrée
 
 - s - Valeur structure.
-- expectedFields - Liste de noms de champs sous forme de vecteur de caracteres, scalaire string, tableau de strings ou cellule de vecteurs de caracteres.
+- expectedFields - Liste de noms de champs sous forme de vecteur de caractères, scalaire string, tableau de strings ou cellule de vecteurs de caractères.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsque chaque champ attendu existe dans s. 
+L'assertion réussit lorsque chaque champ attendu existe dans s. 
 
-Les champs supplementaires dans s sont autorises.
+Les champs supplémentaires dans s sont autorisés.
 
 ## 💡 Exemples
 

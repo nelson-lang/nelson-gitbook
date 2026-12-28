@@ -2,7 +2,7 @@
 
 = vectorize <string:vectorize>
 
-Insere des operateurs element par element dans une expression texte.
+Insère des opérateurs élément par élément dans une expression texte.
 
 == Syntaxe
 
@@ -14,11 +14,11 @@ Insere des operateurs element par element dans une expression texte.
 
 == Argument de sortie
 
-/ s: Expression vectorisee sous forme de texte.
+/ s: Expression vectorisée sous forme de texte.
 
 == Description
 
-#strong[vectorize]; prefixe les operateurs puissance, multiplication et division par des points lorsque necessaire.
+#strong[vectorize]; préfixe les opérateurs puissance, multiplication et division par des points lorsque nécessaire.
 
 
 == Exemple

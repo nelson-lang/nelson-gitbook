@@ -1,6 +1,6 @@
 # shading
 
-Definit le mode d'ombrage des surfaces et patchs.
+Définit le mode d'ombrage des surfaces et patchs.
 
 ## 📝 Syntaxe
 

@@ -1,6 +1,6 @@
 # msgbox
 
-Cree une boite de dialogue de message.
+Crée une boîte de dialogue de message.
 
 ## 📝 Syntaxe
 
@@ -25,7 +25,7 @@ msgbox creates a message dialog and returns a graphics figure handle. The handle
 
 ## 💡 Exemples
 
-Creer une boite de message.
+Créer une boîte de message.
 
 ```matlab
 h = msgbox({'Operation', 'completed'}, 'Status', 'help', 'non-modal');
@@ -47,7 +47,7 @@ close(h)
 
 | Version | 📄 Description     |
 | ------- | --------------- |
-| 2.0.0   | version aide API dialogue mise a jour. |
+| 2.0.0   | version aide API dialogue mise à jour. |
 
 <!--
 ## 👤 Auteur

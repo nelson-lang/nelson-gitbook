@@ -2,7 +2,7 @@
 
 = isNull <dynamic_link:isNull>
 
-Determiner si un pointeur de bibliotheque est nul.
+Déterminer si un pointeur de bibliothèque est nul.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Determiner si un pointeur de bibliotheque est nul.
 
 == Argument d'entrée
 
-/ ptr: handle libpointer ou objet qui implemente le test de pointeur nul.
+/ ptr: handle libpointer ou objet qui implémente le test de pointeur nul.
 
 == Argument de sortie
 
@@ -18,9 +18,9 @@ Determiner si un pointeur de bibliotheque est nul.
 
 == Description
 
-isNull renvoie une valeur logique indiquant si un objet pointeur de lien dynamique represente une adresse nulle.
+isNull renvoie une valeur logique indiquant si un objet pointeur de lien dynamique représente une adresse nulle.
 
- La fonction est destinee aux objets pointeurs renvoyes par le module dynamic link.
+ La fonction est destinée aux objets pointeurs renvoyés par le module dynamic link.
 
 
 == Fonction(s) utilisée(s)
@@ -29,7 +29,7 @@ libpointer
 
 == Exemple
 
-Creer un pointeur nul et le tester.
+Créer un pointeur nul et le tester.
 
 ``````matlab
 p = libpointer();

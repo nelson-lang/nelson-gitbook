@@ -97,6 +97,7 @@
     - #nlink(<elementary_functions:7_indexing_dimensions.ind2sub>)[ind2sub]
     - #nlink(<elementary_functions:7_indexing_dimensions.ipermute>)[ipermute]
     - #nlink(<elementary_functions:7_indexing_dimensions.isapprox>)[isapprox]
+    - #nlink(<elementary_functions:7_indexing_dimensions.isapproxnorm>)[isapproxnorm]
     - #nlink(<elementary_functions:7_indexing_dimensions.iscolumn>)[iscolumn]
     - #nlink(<elementary_functions:7_indexing_dimensions.isdiag>)[isdiag]
     - #nlink(<elementary_functions:7_indexing_dimensions.isequal>)[isequal]

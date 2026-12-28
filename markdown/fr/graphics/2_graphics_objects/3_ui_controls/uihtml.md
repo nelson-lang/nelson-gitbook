@@ -1,6 +1,6 @@
 # uihtml
 
-Cree un composant HTML.
+Crée un composant HTML.
 
 ## 📝 Syntaxe
 
@@ -20,29 +20,29 @@ Cree un composant HTML.
 ## 📄 Description
 
 
-<b>h = uihtml()</b> cree un composant qui affiche une page HTML dans une figure et echange des donnees avec elle. 
+<b>h = uihtml()</b> crée un composant qui affiche une page HTML dans une figure et échange des données avec elle. 
 
-<b>uihtml necessite le bureau WebView.</b> Ailleurs, il leve <b>Nelson:uihtml:webviewDesktopRequired</b>, car aucune page ne peut y etre affichee. Demarrez le bureau WebView pour l'utiliser. 
+<b>uihtml fonctionne dans les bureaux WebView et WebAssembly.</b> Les autres modes lèvent l'erreur <b>Nelson:uihtml:webviewDesktopRequired</b>. En WebAssembly, fournissez le code HTML directement dans <b>HTMLSource</b>. Le bureau WebView accepte aussi les fichiers HTML. 
 
-<b>HTMLSource</b> accepte deux formes : du balisage HTML, ou le nom d'un fichier HTML (relatif ou absolu). La valeur est conservee telle quelle. Une URL n'est pas acceptee. 
+<b>HTMLSource</b> accepte deux formes : du balisage HTML, ou le nom d'un fichier HTML (relatif ou absolu). La valeur est conservée telle quelle. Une URL n'est pas acceptée. 
 
-La page doit definir une fonction globale <b>setup</b> prenant un argument. Elle s'execute une fois le contenu charge, puis a chaque fois que <b>HTMLSource</b> prend une valeur differente. Reaffecter la meme valeur ne change rien. 
+La page doit définir une fonction globale <b>setup</b> prenant un argument. Elle s'exécute une fois le contenu chargé, puis à chaque fois que <b>HTMLSource</b> prend une valeur différente. Réaffecter la même valeur ne change rien. 
 
-L'objet passe a <b>setup</b> porte la propriete <b>Data</b>, les methodes <b>addEventListener</b> et <b>removeEventListener</b>, et la methode <b>sendEventToNelson(nom, donnees)</b>. Les pages ecrites pour d'autres environnements nomment cette derniere methode autrement et doivent etre modifiees. 
+L'objet passé à <b>setup</b> porte la propriété <b>Data</b>, les méthodes <b>addEventListener</b> et <b>removeEventListener</b>, et la méthode <b>sendEventToNelson(nom, données)</b>. Les pages écrites pour d'autres environnements nomment cette dernière méthode autrement et doivent être modifiées. 
 
-La notification est asymetrique. Ecrire <b>Data</b> depuis Nelson leve l'evenement <b>DataChanged</b> dans la page et n'execute <b>pas</b> <b>DataChangedFcn</b>. L'ecrire depuis la page execute <b>DataChangedFcn</b>, dont l'evenement porte <b>Data</b> et <b>PreviousData</b>, et n'est pas renvoyee vers la page. Ecrire une valeur egale a la valeur courante ne notifie personne. 
+La notification est asymétrique. Écrire <b>Data</b> depuis Nelson lève l'événement <b>DataChanged</b> dans la page et n'exécute <b>pas</b> <b>DataChangedFcn</b>. L'écrire depuis la page exécute <b>DataChangedFcn</b>, dont l'événement porte <b>Data</b> et <b>PreviousData</b>, et n'est pas renvoyée vers la page. Écrire une valeur égale à la valeur courante ne notifie personne. 
 
-<b>Data</b> transite en JSON dans les deux sens : une valeur revient donc telle que <b>jsonencode</b> puis <b>jsondecode</b> la laissent. Les entiers reviennent en double, les vecteurs ligne reviennent en colonne, <b>datetime</b> et <b>categorical</b> reviennent en texte, et les valeurs complexes ne peuvent pas etre transmises. 
+<b>Data</b> transite en JSON dans les deux sens : une valeur revient donc telle que <b>jsonencode</b> puis <b>jsondecode</b> la laissent. Les entiers reviennent en double, les vecteurs ligne reviennent en colonne, <b>datetime</b> et <b>categorical</b> reviennent en texte, et les valeurs complexes ne peuvent pas être transmises. 
 
-<b>sendEventToHTMLSource</b> envoie un evenement nomme a la page, que celle-ci recoit via <b>addEventListener</b>. Un evenement de la page parvient a Nelson via <b>HTMLEventReceivedFcn</b>, dont l'evenement porte <b>HTMLEventName</b> et <b>HTMLEventData</b>. Les evenements de la page sont delivres dans l'ordre ou elle les a envoyes. 
+<b>sendEventToHTMLSource</b> envoie un événement nommé à la page, que celle-ci reçoit via <b>addEventListener</b>. Un événement de la page parvient à Nelson via <b>HTMLEventReceivedFcn</b>, dont l'événement porte <b>HTMLEventName</b> et <b>HTMLEventData</b>. Les événements de la page sont délivrés dans l'ordre où elle les a envoyés. 
 
-La page conserve son etat lorsqu'elle est masquee, lorsque son onglet n'est pas selectionne, et lors d'un changement de parent au sein du bureau. Deplacer une figure entre sa propre fenetre et le bureau docke n'en fait pas partie : la page change de document, elle est reconstruite et <b>setup</b> s'execute a nouveau. 
+La page conserve son état lorsqu'elle est masquée, lorsque son onglet n'est pas sélectionné, et lors d'un changement de parent au sein du bureau. Déplacer une figure entre sa propre fenêtre et le bureau ancré n'en fait pas partie : la page change de document, elle est reconstruite et <b>setup</b> s'exécute à nouveau. 
 
-Ecrivez une page capable de se reconstruire. <b>Data</b> conserve sa valeur au travers d'une telle reconstruction : lisez-la dans <b>setup</b> et affichez a partir d'elle, plutot que d'attendre <b>DataChanged</b>, une notification qu'une page neuve a deja manquee. Une page qui n'affiche que sur <b>DataChanged</b> revient vide, et rejouer la poignee de main ne la sauve pas : ecrire la valeur deja publiee ne notifie personne.
+Écrivez une page capable de se reconstruire. <b>Data</b> conserve sa valeur au travers d'une telle reconstruction : lisez-la dans <b>setup</b> et affichez à partir d'elle, plutôt que d'attendre <b>DataChanged</b>, une notification qu'une page neuve a déjà manquée. Une page qui n'affiche que sur <b>DataChanged</b> revient vide, et rejouer la poignée de main ne la sauve pas : écrire la valeur déjà publiée ne notifie personne.
 
 ## 💡 Exemple
 
-une page qui lit Data et repond par un evenement
+une page qui lit Data et répond par un événement
 
 ```matlab
 

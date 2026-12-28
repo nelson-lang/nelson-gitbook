@@ -1,14 +1,14 @@
-# demux
+# Demux
 
 
 <p align="center">
-<img src="demux.svg" width="192"/>
+<img src="Demux.svg" width="192"/>
 </p>
 Routes one input to multiple output ports.
 
 ## 📝 Syntax
 
-- Block type: demux
+- Block type: Demux
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Routes one input to multiple output ports.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Utility blocks | 
-| Type | <code>demux</code> | 
+| Type | <code>Demux</code> | 
 | Label | Demux | 
 
   
@@ -59,7 +59,7 @@ Virtual routing block that splits a single input into multiple output ports. The
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>outputs</code> | 2 | 
+| <code>Outputs</code> | 2 | 
 
  
 
@@ -67,13 +67,13 @@ Virtual routing block that splits a single input into multiple output ports. The
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>outputs</code> 
+- <code>Outputs</code> 
 
 <b>Block Characteristics</b> 
 
 | Field | Value |
 | --- | --- |
-| Block type | demux | 
+| Block type | Demux | 
 | Family | Utility blocks | 
 | Rendered size | 8 x 40 | 
 | Phases | OUTPUT | 
@@ -108,7 +108,7 @@ Runtime: family registry, UI path, or codegen path; no dedicated native runtime 
 
 ## 🔗 See also
 
-[mux](../../nflow_blocks/utility/mux.md), [subsystem](../../nflow_blocks/utility/subsystem.md).
+[Mux](../../nflow_blocks/utility/Mux.md), [SubSystem](../../nflow_blocks/utility/SubSystem.md).
 
 ## 🕔 History
 

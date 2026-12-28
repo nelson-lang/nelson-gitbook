@@ -1,6 +1,6 @@
 # expcdf
 
-Fonction de repartition exponentielle
+Fonction de répartition exponentielle
 
 ## 📝 Syntaxe
 
@@ -10,17 +10,17 @@ Fonction de repartition exponentielle
 
 ## 📥 Argument d'entrée
 
-- x - tableau numerique reel.
-- mu - moyenne positive, 1 par defaut.
+- x - tableau numérique réel.
+- mu - moyenne positive, 1 par défaut.
 
 ## 📤 Argument de sortie
 
-- p - probabilites cumulees ou de queue superieure.
+- p - probabilités cumulées ou de queue supérieure.
 
 ## 📄 Description
 
 
-<b>expcdf</b> calcule par defaut les probabilites de queue inferieure exponentielle et les probabilites de queue superieure avec <b>'upper'</b>.
+<b>expcdf</b> calculé par défaut les probabilités de queue inférieure exponentielle et les probabilités de queue supérieure avec <b>'upper'</b>.
 
 ## 💡 Exemple
 

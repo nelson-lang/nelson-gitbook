@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">datetick</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Etiquettes de graduation au format date.</div></div>
+<div class="section syntax-section"><div class="subtitle">Étiquettes de graduation au format date.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -41,11 +41,11 @@ datetick(ax, ...)
 </tr>
 <tr>
 <td class="param-name">tickaxis</td>
-<td>Axe a etiqueter : 'x' (defaut), 'y' ou 'z'.</td>
+<td>Axe a étiqueter : 'x' (défaut), 'y' ou 'z'.</td>
 </tr>
 <tr>
 <td class="param-name">dateFormat</td>
-<td>Format de date, donne sous la forme d'une chaine de format <b>datestr</b> (par exemple 'yyyy') ou d'un numero de format.</td>
+<td>Format de date, donne sous la forme d'une chaîne de format <b>datestr</b> (par exemple 'yyyy') ou d'un numéro de format.</td>
 </tr>
 <tr>
 <td class="param-name">'keeplimits'</td>
@@ -57,7 +57,7 @@ datetick(ax, ...)
 </tr>
 <tr>
 <td class="param-name">ax</td>
-<td>Axes cibles. Par defaut, les axes courants.</td>
+<td>Axes cibles. Par défaut, les axes courants.</td>
 </tr>
 </table>
 </div>
@@ -65,15 +65,15 @@ datetick(ax, ...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>datetick</b> etiquette les graduations d'un axe avec des dates, en traitant les valeurs des graduations comme des numeros de date serie (voir <b>datenum</b>).</p>
-    <p>Si aucun format n'est donne, un format est choisi selon l'etendue couverte par les graduations. Utilisez <b>keepticks</b> pour conserver les positions des graduations et <b>keeplimits</b> pour conserver les limites.</p>
+    <p><b>datetick</b> étiquette les graduations d'un axe avec des dates, en traitant les valeurs des graduations comme des numéros de date série (voir <b>datenum</b>).</p>
+    <p>Si aucun format n'est donné, un format est choisi selon l'étendue couverte par les graduations. Utilisez <b>keepticks</b> pour conserver les positions des graduations et <b>keeplimits</b> pour conserver les limites.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Etiqueter l'axe des x avec des annees.</div>
+<div class="example-title">Étiqueter l'axe des x avec des années.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">t = datenum(2000, 1, 1):365:datenum(2010, 1, 1);
 plot(t, rand(1, numel(t)));

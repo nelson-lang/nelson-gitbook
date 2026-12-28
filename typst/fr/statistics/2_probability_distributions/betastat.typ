@@ -10,8 +10,8 @@ Moyenne et variance beta
 
 == Argument d'entrée
 
-/ a: scalaire positif ou tableau : premier parametre de forme.
-/ b: scalaire positif ou tableau : second parametre de forme.
+/ a: scalaire positif ou tableau : premier paramètre de forme.
+/ b: scalaire positif ou tableau : second paramètre de forme.
 
 == Argument de sortie
 

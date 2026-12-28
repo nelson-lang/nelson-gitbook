@@ -1,5 +1,5 @@
 - [linear_algebra](README.md)
-  - Systemes lineaires
+  - Systèmes linéaires
     - [cumtrapz](1_linear_systems/cumtrapz.md)
     - [curl](1_linear_systems/curl.md)
     - [del2](1_linear_systems/del2.md)
@@ -9,6 +9,8 @@
     - [inv](1_linear_systems/inv.md)
     - [kron](1_linear_systems/kron.md)
     - [linsolve](1_linear_systems/linsolve.md)
+    - [lscov](1_linear_systems/lscov.md)
+    - [lsqminnorm](1_linear_systems/lsqminnorm.md)
     - [null](1_linear_systems/null.md)
     - [orth](1_linear_systems/orth.md)
     - [rank](1_linear_systems/rank.md)
@@ -18,16 +20,23 @@
     - [trace](1_linear_systems/trace.md)
     - [trapz](1_linear_systems/trapz.md)
     - [vecnorm](1_linear_systems/vecnorm.md)
-  - Decompositions
+  - Décompositions
     - [chol](2_decompositions/chol.md)
+    - [decomposition](2_decompositions/decomposition.md)
     - [hess](2_decompositions/hess.md)
     - [lu](2_decompositions/lu.md)
     - [planerot](2_decompositions/planerot.md)
     - [qr](2_decompositions/qr.md)
-  - Valeurs propres et valeurs singulieres
+  - Valeurs propres et valeurs singulières
     - [balance](3_eigen_singular_values/balance.md)
+    - [cdf2rdf](3_eigen_singular_values/cdf2rdf.md)
     - [eig](3_eigen_singular_values/eig.md)
     - [eigs](3_eigen_singular_values/eigs.md)
+    - [gsvd](3_eigen_singular_values/gsvd.md)
+    - [ordeig](3_eigen_singular_values/ordeig.md)
+    - [ordqz](3_eigen_singular_values/ordqz.md)
+    - [ordschur](3_eigen_singular_values/ordschur.md)
+    - [qz](3_eigen_singular_values/qz.md)
     - [rsf2csf](3_eigen_singular_values/rsf2csf.md)
     - [schur](3_eigen_singular_values/schur.md)
     - [svd](3_eigen_singular_values/svd.md)
@@ -37,11 +46,16 @@
     - [logm](4_matrix_functions/logm.md)
     - [pagectranspose](4_matrix_functions/pagectranspose.md)
     - [pageinv](4_matrix_functions/pageinv.md)
+    - [pagelsqminnorm](4_matrix_functions/pagelsqminnorm.md)
+    - [pagemldivide](4_matrix_functions/pagemldivide.md)
+    - [pagemrdivide](4_matrix_functions/pagemrdivide.md)
     - [pagemtimes](4_matrix_functions/pagemtimes.md)
     - [pagenorm](4_matrix_functions/pagenorm.md)
+    - [pagepinv](4_matrix_functions/pagepinv.md)
+    - [pagesvd](4_matrix_functions/pagesvd.md)
     - [pagetranspose](4_matrix_functions/pagetranspose.md)
     - [sqrtm](4_matrix_functions/sqrtm.md)
-  - Proprietes matricielles
+  - Propriétés matricielles
     - [bandwidth](5_matrix_properties/bandwidth.md)
     - [cond](5_matrix_properties/cond.md)
     - [condeig](5_matrix_properties/condeig.md)
@@ -50,7 +64,7 @@
     - [ishermitian](5_matrix_properties/ishermitian.md)
     - [issymmetric](5_matrix_properties/issymmetric.md)
     - [rcond](5_matrix_properties/rcond.md)
-  - Solveurs iteratifs
+  - Solveurs itératifs
     - [bicg](6_iterative_solvers/bicg.md)
     - [bicgstab](6_iterative_solvers/bicgstab.md)
     - [cgs](6_iterative_solvers/cgs.md)
@@ -60,6 +74,7 @@
     - [minres](6_iterative_solvers/minres.md)
     - [pcg](6_iterative_solvers/pcg.md)
     - [qmr](6_iterative_solvers/qmr.md)
-  - Preconditionneurs
+    - [tfqmr](6_iterative_solvers/tfqmr.md)
+  - Préconditionneurs
     - [ichol](7_preconditioners/ichol.md)
     - [ilu](7_preconditioners/ilu.md)

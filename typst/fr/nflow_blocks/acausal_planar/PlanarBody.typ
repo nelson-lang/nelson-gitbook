@@ -5,7 +5,7 @@
 
 #block-icon(image("PlanarBody.svg"))
 
-Corps rigide : masse m, inertie centrale I ; six etats (xc, yc, phi, vx, vy, w). Les reperes nommes sont des decalages fixes au corps par rapport au centre de masse.
+Corps rigide : masse m, inertie centrale I ; six états (xc, yc, phi, vx, vy, w). Les reperes nommés sont des décalages fixes au corps par rapport au centre de masse.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Corps rigide : masse m, inertie centrale I ; six etats (xc, yc, phi, vx, vy, w).
 
 == Argument d'entrée
 
-/ broches physiques: 1 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 1 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Corps rigide : masse m, inertie centrale I ; six etats (xc, yc, phi, vx, vy, w).
 
 == Description
 
-Composant acausal (Planaire (acausal)). Corps rigide : masse m, inertie centrale I ; six etats (xc, yc, phi, vx, vy, w). Les reperes nommes sont des decalages fixes au corps par rapport au centre de masse.
+Composant acausal (Planaire (acausal)). Corps rigide : masse m, inertie centrale I ; six états (xc, yc, phi, vx, vy, w). Les reperes nommés sont des décalages fixes au corps par rapport au centre de masse.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Planaire (acausal)], 
+  [Bibliothèque], [Planaire (acausal)], 
   [Type], [#raw("PlanarBody");], 
-  [Libelle], [PlanarBody], 
-  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de reference #raw("dae"); (algebro-differentiel) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [PlanarBody], 
+  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de référence #raw("dae"); (algébro-différentiel) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

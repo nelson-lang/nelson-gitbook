@@ -26,13 +26,24 @@ If #strong[X]; is a vector of length #strong[n];, result of #strong[diff(X)]; is
 
  If #strong[X]; is a matrix, result of #strong[diff(X)]; is a matrix of column differences along the first non-singleton dimension.
 
+ #strong[diff(X, n)]; applies #strong[diff]; #strong[n]; times along that dimension. When #strong[n]; is not lower than its length, the result is empty along it (other dimensions are kept). #strong[diff(X, n, dim)]; works along #strong[dim];, which can be after the last dimension of #strong[X]; (its length is then 1).
 
-== Example
+ For a datetime array, #strong[diff]; returns the elapsed time between consecutive elements as a duration array (a daylight saving time change is taken into account). For a duration array, the result keeps the display format of #strong[X];.
+
+
+== Examples
 
 ``````matlab
 h = .01; x = 0:h:pi;
 X = sin(x.^2);
 R = diff(X)
+``````
+
+Elapsed time between datetime values.
+
+``````matlab
+t = datetime(2024, 10, 27, 0, 30, 0, 'TimeZone', 'Europe/Paris') + hours([0 1 2 4]);
+d = diff(t)
 ``````
 
 
@@ -46,6 +57,7 @@ R = diff(X)
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [datetime and duration inputs; an order not lower than the length gives an empty result along the dimension; any dimension after the last one.],
 )
 
 // Author: Allan CORNET

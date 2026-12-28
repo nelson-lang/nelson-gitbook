@@ -10,6 +10,7 @@
   - #nlink(<hdf5:h5writeatt>)[h5writeatt]
   - #nlink(<hdf5:isnh5file>)[isnh5file]
   - #nlink(<hdf5:loadnh5>)[loadnh5]
+  - #nlink(<hdf5:nh5file>)[nh5file]
   - #nlink(<hdf5:savenh5>)[savenh5]
   - #nlink(<hdf5:whonh5>)[whonh5]
   - #nlink(<hdf5:whosnh5>)[whosnh5]

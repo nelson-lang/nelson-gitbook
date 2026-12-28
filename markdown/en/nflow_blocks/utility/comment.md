@@ -42,8 +42,8 @@ This block declares no output ports.
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>commentText</code> |  | 
-| <code>showBorder</code> | true | 
+| <code>CommentText</code> |  | 
+| <code>ShowBorder</code> | true | 
 
  
 
@@ -51,8 +51,8 @@ This block declares no output ports.
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>commentText</code> 
-- <code>showBorder</code> 
+- <code>CommentText</code> 
+- <code>ShowBorder</code> 
 
 <b>Block Characteristics</b> 
 
@@ -87,7 +87,7 @@ Runtime: family registry, UI path, or codegen path; no dedicated native runtime 
 
 ## 🔗 See also
 
-[subsystem](../../nflow_blocks/utility/subsystem.md).
+[SubSystem](../../nflow_blocks/utility/SubSystem.md).
 
 ## 🕔 History
 

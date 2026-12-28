@@ -29,7 +29,9 @@ By default, a line ends with a line feed, a carriage return or a carriage return
 
 With <b>EmptyLineRule</b> set to 'skip', empty lines are removed. With 'error', an error is raised on the first empty line, giving its row. In both cases, the empty text after a final line terminator is ignored. 
 
-A UTF-8 byte order mark at the beginning of the file is not returned.
+A UTF-8 byte order mark at the beginning of the file is not returned. 
+
+Names and values of the options are case-insensitive and may be shortened when the prefix is unique.
 
 ## 💡 Example
 
@@ -46,7 +48,7 @@ S = readlines(filename, 'WhitespaceRule', 'trim')
 
 ## 🔗 See also
 
-[fileread](../stream_manager/fileread.md), [fgetl](../stream_manager/fgetl.md), [filewrite](../stream_manager/filewrite.md).
+[fileread](../stream_manager/fileread.md), [fgetl](../stream_manager/fgetl.md), [filewrite](../stream_manager/filewrite.md), [writelines](../stream_manager/writelines.md).
 
 ## 🕔 History
 

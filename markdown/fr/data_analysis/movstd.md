@@ -1,6 +1,6 @@
 # movstd
 
-Ecart type mobile.
+Écart type mobile.
 
 ## 📝 Syntaxe
 
@@ -24,7 +24,7 @@ Ecart type mobile.
 ## 📄 Description
 
 
-<b>movstd</b> calcule les ecarts types sur une fenetre mobile centree.
+<b>movstd</b> calcule les écarts types sur une fenêtre mobile centrée.
 
 ## 💡 Exemples
 

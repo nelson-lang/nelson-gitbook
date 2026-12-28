@@ -1,6 +1,6 @@
 # nyquist
 
-Diagramme de Nyquist de la rÃ©ponse en frÃ©quence.
+Diagramme de Nyquist de la réponse en fréquence.
 
 ## 📝 Syntaxe
 
@@ -11,25 +11,25 @@ Diagramme de Nyquist de la rÃ©ponse en frÃ©quence.
 
 ## 📥 Argument d'entrée
 
-- sys - SystÃ¨me dynamique
-- w - FrÃ©quences : vecteur ou {wmin,wmax}
+- sys - Système dynamique
+- w - Fréquences : vecteur ou {wmin,wmax}
 
 ## 📤 Argument de sortie
 
-- re - Partie rÃ©elle de la rÃ©ponse du systÃ¨me
-- im - Partie imaginaire de la rÃ©ponse du systÃ¨me
-- wout - FrÃ©quences
+- re - Partie réelle de la réponse du système
+- im - Partie imaginaire de la réponse du système
+- wout - Fréquences
 
 ## 📄 Description
 
 
-La fonction Nyquist,<b>nyquist(sys)</b>, gÃ©nÃ¨re une reprÃ©sentation graphique connue sous le nom de tracÃ© de Nyquist, illustrant la rÃ©ponse en frÃ©quence d'un modÃ¨le de systÃ¨me dynamique reprÃ©sentÃ© par sys. 
+La fonction Nyquist,<b>nyquist(sys)</b>, génère une représentation graphique connue sous le nom de tracé de Nyquist, illustrant la réponse en fréquence d'un modèle de système dynamique représenté par sys. 
 
-Ce tracÃ© affiche les composantes rÃ©elle et imaginaire de la rÃ©ponse du systÃ¨me selon la frÃ©quence. 
+Ce tracé affiche les composantes réelle et imaginaire de la réponse du système selon la fréquence. 
 
-Le contour de nyquist couvre les frÃ©quences positives et nÃ©gatives. 
+Le contour de nyquist couvre les fréquences positives et négatives. 
 
-Le tracÃ© inclut Ã©galement des flÃ¨ches indiquant le sens d'augmentation de la frÃ©quence pour chaque branche.
+Le tracé inclut également des flèches indiquant le sens d'augmentation de la fréquence pour chaque branche.
 
 ## 💡 Exemples
 

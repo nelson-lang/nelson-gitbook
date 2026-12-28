@@ -9,13 +9,13 @@ Tutoriel : un runtime minimal partage sous Linux.
 ## 📄 Description
 
 
-Executer ces blocs dans l'ordre sous Linux avec le module optionnel compiler installe. Le .install contient uniquement le runtime commun, pas les applications. Ce parcours utilise une configuration privee et une destination temporaire accessible en ecriture ; aucun privilege administrateur ni changement global de PATH n'est necessaire. 
+Exécuter ces blocs dans l'ordre sous Linux avec le module optionnel compiler installé. Le .install contient uniquement le runtime commun, pas les applications. Ce parcours utilise une configuration privée et une destination temporaire accessible en écriture ; aucun privilege administrateur ni changement global de PATH n'est nécessaire. 
 
-Les deux executables trouvent le runtime installe grace a l'enregistrement de l'empreinte de leur interpreteur. L'exemple retire ensuite ce runtime avec son desinstalleur independant, en conservant les executables des applications. Les verrous, un recu de fin et les eventuelles donnees utilisateur restent dans la destination. 
+Les deux exécutables trouvent le runtime installe grâce à l'enregistrement de l'empreinte de leur interpréteur. L'exemple retire ensuite ce runtime avec son desinstalleur independant, en conservant les exécutables des applications. Les verrous, un reçu de fin et les éventuelles données utilisateur restent dans la destination. 
 
-Apres interruption, relancer la meme commande d'installation avec la meme destination et la meme configuration XDG. Ne pas supprimer .nelson-runtime/update.json pour contourner la reprise. Voir compiler.runtime.customInstaller pour les limites de verification et les fichiers temporaires conserves. 
+Après interruption, relancer la même commande d'installation avec la même destination et la même configuration XDG. Ne pas supprimer .nelson-runtime/update.json pour contourner la reprise. Voir compiler.runtime.customInstaller pour les limites de vérification et les fichiers temporaires conservés. 
 
-Apres une desinstallation interrompue, relancer .nelson-runtime/uninstall. Son journal distinct remove.json permet les reprises successives. Un recu complete indique que la suppression est terminee ; le desinstalleur se supprime apres enregistrement de cet etat. Ne pas modifier ni supprimer le journal. Un nouvel installateur peut reutiliser le dossier uniquement s'il ne contient aucun fichier utilisateur conserve ni residu inconnu.
+Après une desinstallation interrompue, relancer .nelson-runtime/uninstall. Son journal distinct remove.json permet les reprises successives. Un reçu complète indique que la suppression est terminée ; le desinstalleur se supprime après enregistrement de cet état. Ne pas modifier ni supprimer le journal. Un nouvel installateur peut réutiliser le dossier uniquement s'il ne contient aucun fichier utilisateur conserve ni résidu inconnu.
 
 ## 💡 Exemples
 
@@ -32,7 +32,7 @@ filewrite(entryB, 'function shared_two(); disp(sin(0)); disp(''SHARED_TWO_OK'');
 first = compiler.build.standaloneApplication(entryA, 'OutputDir', fullfile(work, 'one'));
 second = compiler.build.standaloneApplication(entryB, 'OutputDir', fullfile(work, 'two'));
 ```
-2. Creer le runtime partage et conserver les applications
+2. Créer le runtime partage et conserver les applications
 
 ```matlab
 compiler.runtime.customInstaller('SharedRuntime', [first, second], ...
@@ -46,7 +46,7 @@ copyfile(second.Files{1}, applications);
 applicationA = fullfile(applications, 'shared_one');
 applicationB = fullfile(applications, 'shared_two');
 ```
-3. Installer, rechercher, executer et desinstaller
+3. Installer, rechercher, exécuter et désinstaller
 
 ```matlab
 target = fullfile(work, 'runtime');

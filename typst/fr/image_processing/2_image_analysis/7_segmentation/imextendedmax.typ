@@ -2,7 +2,7 @@
 
 = imextendedmax <image_processing:2_image_analysis.7_segmentation.imextendedmax>
 
-Trouve les maxima etendus dans une image 2-D.
+Trouve les maxima étendus dans une image 2-D.
 
 == Syntaxe
 
@@ -11,13 +11,13 @@ Trouve les maxima etendus dans une image 2-D.
 
 == Argument d'entrée
 
-/ I: Image 2-D reelle finie.
-/ h: Hauteur finie non negative pour la transformation h-maxima.
-/ conn: Connectivite, soit 4, 8, ou une matrice 3-by-3 equivalente.
+/ I: Image 2-D réelle finie.
+/ h: Hauteur finie non négative pour la transformation h-maxima.
+/ conn: Connectivité, soit 4, 8, ou une matrice 3-by-3 équivalente.
 
 == Argument de sortie
 
-/ BW: Masque logique des maxima regionaux apres suppression h-maxima.
+/ BW: Masque logique des maxima regionaux après suppression h-maxima.
 
 == Description
 
@@ -26,7 +26,7 @@ imextendedmax applique imhmax puis trouve les maxima regionaux. Cette fonction a
 
 == Exemple
 
-Trouver les maxima etendus
+Trouver les maxima étendus
 
 ``````matlab
 I=[1 1 1 1 1;1 5 1 4 1;1 1 1 1 1];

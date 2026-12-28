@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">addcats</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Ajouter des categories a un tableau categoriel.</div></div>
+<div class="section syntax-section"><div class="subtitle">Ajouter des catégories a un tableau catégoriel.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -38,15 +38,15 @@ B = addcats(A, names, 'After', anchor)
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>Tableau categoriel d'entree.</td>
+<td>Tableau catégoriel d'entrée.</td>
 </tr>
 <tr>
 <td class="param-name">names</td>
-<td>Nom ou liste de noms de categories a ajouter. Les noms deja presents sont ignores.</td>
+<td>Nom ou liste de noms de catégories à ajouter. Les noms déjà présents sont ignorés.</td>
 </tr>
 <tr>
 <td class="param-name">anchor</td>
-<td>Categorie existante utilisee comme point d'insertion avec <b>Before</b> ou <b>After</b>.</td>
+<td>Catégorie existante utilisée comme point d'insertion avec <b>Before</b> ou <b>After</b>.</td>
 </tr>
 </table>
 </div>
@@ -60,7 +60,7 @@ B = addcats(A, names, 'After', anchor)
 </tr>
 <tr>
 <td class="param-name">B</td>
-<td>Tableau categoriel avec les memes valeurs que <b>A</b> et une liste de categories mise a jour.</td>
+<td>Tableau catégoriel avec les mêmes valeurs que <b>A</b> et une liste de catégories mise à jour.</td>
 </tr>
 </table>
 </div>
@@ -68,22 +68,22 @@ B = addcats(A, names, 'After', anchor)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>addcats</b> ajoute des categories sans modifier les elements stockes.</p>
-    <p>Pour un tableau categoriel ordinal, la position doit etre precisee car l'ordre des categories definit les comparaisons.</p>
+    <p><b>addcats</b> ajoute des catégories sans modifier les éléments stockés.</p>
+    <p>Pour un tableau catégoriel ordinal, la position doit être précisée car l'ordre des catégories définit les comparaisons.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Ajouter une categorie a la fin.</div>
+<div class="example-title">Ajouter une catégorie à la fin.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = categorical({'red','blue'}); B = addcats(A, 'green'); categories(B)</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Inserer une categorie avant une categorie existante.</div>
+<div class="example-title">Insérer une catégorie avant une catégorie existante.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = categorical({'low','high'}, {'low','high'}, 'Ordinal', true); B = addcats(A, 'mid', 'Before', 'high'); categories(B)</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>

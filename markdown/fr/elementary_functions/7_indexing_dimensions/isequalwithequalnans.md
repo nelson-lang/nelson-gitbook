@@ -1,6 +1,6 @@
 # isequalwithequalnans
 
-Compare des tableaux en considerant les valeurs NaN comme egales.
+Compare des tableaux en considérant les valeurs NaN comme égales.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Compare des tableaux en considerant les valeurs NaN comme egales.
 
 ## 📥 Argument d'entrée
 
-- A - Tableau d'entree.
+- A - Tableau d'entrée.
 
 ## 📤 Argument de sortie
 
@@ -18,7 +18,7 @@ Compare des tableaux en considerant les valeurs NaN comme egales.
 ## 📄 Description
 
 
-<b>isequalwithequalnans</b> est equivalent a <b>isequaln</b>.
+<b>isequalwithequalnans</b> est équivalent à <b>isequaln</b>.
 
 ## 💡 Exemple
 

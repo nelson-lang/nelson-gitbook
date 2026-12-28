@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">isosurface</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Extraire une isosurface depuis des donnees volumiques.</div></div>
+<div class="section syntax-section"><div class="subtitle">Extraire une isosurface depuis des données volumiques.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -45,19 +45,19 @@ s = isosurface(..., 'verbose')
 </tr>
 <tr>
 <td class="param-name">X, Y, Z</td>
-<td>Vecteurs de grille ou tableaux 3-D de meme taille que V.</td>
+<td>Vecteurs de grille ou tableaux 3-D de même taille que V.</td>
 </tr>
 <tr>
 <td class="param-name">V</td>
-<td>Donnees volumiques 3-D numeriques reelles.</td>
+<td>Données volumiques 3-D numériques réelles.</td>
 </tr>
 <tr>
 <td class="param-name">isovalue</td>
-<td>Niveau scalaire utilise pour extraire la surface. Si la valeur est omise, Nelson choisit un niveau depuis les valeurs finies.</td>
+<td>Niveau scalaire utilisé pour extraire la surface. Si la valeur est omise, Nelson choisit un niveau depuis les valeurs finies.</td>
 </tr>
 <tr>
 <td class="param-name">colors</td>
-<td>Donnees de couleur 3-D numeriques reelles de meme taille que V.</td>
+<td>Données de couleur 3-D numériques réelles de même taille que V.</td>
 </tr>
 </table>
 </div>
@@ -71,11 +71,11 @@ s = isosurface(..., 'verbose')
 </tr>
 <tr>
 <td class="param-name">s</td>
-<td>Structure avec les champs faces et vertices, et facevertexcdata lorsque des donnees de couleur sont fournies.</td>
+<td>Structure avec les champs faces et vertices, et facevertexcdata lorsque des données de couleur sont fournies.</td>
 </tr>
 <tr>
 <td class="param-name">faces, vertices, colors</td>
-<td>Connectivite triangulaire, coordonnees des sommets et valeurs de couleur interpolees.</td>
+<td>Connectivité triangulaire, coordonnées des sommets et valeurs de couleur interpolées.</td>
 </tr>
 </table>
 </div>
@@ -83,15 +83,15 @@ s = isosurface(..., 'verbose')
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>isosurface</b> extrait une surface triangulaire ou les donnees volumiques atteignent une valeur scalaire demandee. Sans argument de sortie, la surface est affichee comme un objet patch dans les axes courants.</p>
-    <p>L'option <b>'noshare'</b> ignore la reduction des sommets partages. L'option <b>'verbose'</b> est acceptee pour compatibilite.</p>
+    <p><b>isosurface</b> extrait une surface triangulaire ou les données volumiques atteignent une valeur scalaire demandée. Sans argument de sortie, la surface est affichée comme un objet patch dans les axes courants.</p>
+    <p>L'option <b>'noshare'</b> ignore la réduction des sommets partagés. L'option <b>'verbose'</b> est acceptée pour compatibilité.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Afficher une isosurface depuis des donnees volumiques.</div>
+<div class="example-title">Afficher une isosurface depuis des données volumiques.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">[x, y, z] = meshgrid(-2:0.25:2, -2:0.25:2, -2:0.25:2);
 v = x.^2 + y.^2 + z.^2;

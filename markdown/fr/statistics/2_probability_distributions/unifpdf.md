@@ -1,6 +1,6 @@
 # unifpdf
 
-Densite de probabilite uniforme continue
+Densité de probabilité uniforme continue
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Densite de probabilite uniforme continue
 
 ## 📥 Argument d'entrée
 
-- x - tableau numerique reel.
-- a - borne inferieure, 0 par defaut.
-- b - borne superieure, 1 par defaut.
+- x - tableau numérique réel.
+- a - borne inférieure, 0 par défaut.
+- b - borne supérieure, 1 par défaut.
 
 ## 📤 Argument de sortie
 
-- y - valeurs de densite de probabilite.
+- y - valeurs de densité de probabilité.
 
 ## 📄 Description
 
 
-<b>unifpdf</b> calcule les valeurs de densite de la distribution uniforme continue.
+<b>unifpdf</b> calcule les valeurs de densité de la distribution uniforme continue.
 
 ## 💡 Exemple
 

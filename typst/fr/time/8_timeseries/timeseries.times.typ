@@ -2,7 +2,7 @@
 
 = timeseries.times <time:8_timeseries.timeseries.times>
 
-Multiplication element par element des donnees timeseries.
+Multiplication élément par élément des données timeseries.
 
 == Syntaxe
 
@@ -16,11 +16,11 @@ Multiplication element par element des donnees timeseries.
 
 == Argument de sortie
 
-/ tsOut: Objet timeseries resultant.
+/ tsOut: Objet timeseries résultant.
 
 == Description
 
-#strong[times]; Multiplie les valeurs de donnees element par element et preserve l'axe temporel d'une entree timeseries.
+#strong[times]; Multiplie les valeurs de données élément par élément et préserve l'axe temporel d'une entrée timeseries.
 
 
 == Exemple

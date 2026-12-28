@@ -1,51 +1,51 @@
 #import "../nelson_help.typ": *
 
-= signalConversion <nflow_blocks:utility.signalConversion>
+= SignalConversion <nflow_blocks:utility.SignalConversion>
 
 
-#block-icon(image("signalConversion.svg"))
+#block-icon(image("SignalConversion.svg"))
 
-Passe-plat qui recopie son entree vers sa sortie inchangee (point de conversion).
+Passe-plat qui recopie son entrée vers sa sortie inchangée (point de conversion).
 
 == Syntaxe
 
-- #raw("Type de bloc : signalConversion");
+- #raw("Type de bloc : SignalConversion");
 
 == Argument d'entrée
 
-/ ports d entree: 1 port(s) d entree declare(s).
+/ ports d'entrée: 1 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ ports de sortie: 1 port(s) de sortie declare(s).
+/ ports de sortie: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Passe-plat qui recopie son entree vers sa sortie inchangee (point de conversion).
+Passe-plat qui recopie son entrée vers sa sortie inchangée (point de conversion).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Utilitaires], 
-  [Type], [#raw("signalConversion");], 
-  [Libelle], [Signal Conversion], 
+  [Bibliothèque], [Utilitaires], 
+  [Type], [#raw("SignalConversion");], 
+  [Libellé], [Signal Conversion], 
 )
   #strong[Description];
 
- Un passe-plat qui recopie son entree vers sa sortie sans la modifier. Il marque un point de conversion de signal explicite dans un diagramme (frontiere de copie contigue \/ specification de signal) ; la valeur est identique, c'est donc une identite element par element. Scalaire ou vecteur.
+ Un passe-plat qui recopie son entrée vers sa sortie sans la modifier. Il marque un point de conversion de signal explicite dans un diagramme (frontière de copie contigue \/ spécification de signal) ; la valeur est identique, c'est donc une identité élément par élément. Scalaire ou vecteur.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [gauche], [x\=0, y\=25], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [gauche], [x\=0, y\=25], 
 )
  #strong[Sortie(s)];
 
@@ -53,42 +53,42 @@ Passe-plat qui recopie son entree vers sa sortie inchangee (point de conversion)
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [droite], [x\=90, y\=25], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [droite], [x\=90, y\=25], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
+  table.header([Paramètre], [Valeur par défaut], ),
   [#emph[aucun];], [], 
 )
- #strong[Caracteristiques du bloc];
+ #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [signalConversion], 
+  [Type de bloc], [SignalConversion], 
   [Famille], [Utilitaires], 
   [Taille rendue], [90 x 50], 
   [Phases], [ALGEBRAIC], 
-  [Etat interne ou historique], [non], 
-  [Type de donnees du signal], [valeurs numeriques double], 
+  [État interne ou historique], [non], 
+  [Type de données du signal], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- ALGEBRAIC : out \= in, element par element. #strong[Equation ou regle];
+- ALGEBRAIC : out \= in, élément par élément. #strong[Équation ou règle];
 
- #latex("y = u"); #strong[Capacites etendues];
+ #latex("y = u"); #strong[Capacités étendues];
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -96,15 +96,15 @@ Passe-plat qui recopie son entree vers sa sortie inchangee (point de conversion)
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/signalConversion.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/SignalConversion.cpp", title: "Runtime")
 
 
 == Exemple
 
-L'entree 5 passe inchangee a 5.
+L'entrée 5 passe inchangée a 5.
 
 ``````matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',5)), struct('id','s','type','signalConversion','inputs',1,'outputs',1,'params',struct()), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',5)), struct('id','s','type','SignalConversion','inputs',1,'outputs',1,'params',struct()), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','s','fromIndex',0,'toIndex',0), struct('from','s','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -113,7 +113,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == Voir aussi
 
-#nlink(<nflow_blocks:utility.convert>)[convert];, #nlink(<nflow_blocks:utility.reshape>)[reshape];.
+#nlink(<nflow_blocks:utility.DataTypeConversion>)[DataTypeConversion];, #nlink(<nflow_blocks:utility.Reshape>)[Reshape];.
 
 == Historique
 

@@ -1,6 +1,6 @@
 # geolike
 
-Oppose de la log-vraisemblance geometrique
+Oppose de la log-vraisemblance géométrique
 
 ## 📝 Syntaxe
 
@@ -9,8 +9,8 @@ Oppose de la log-vraisemblance geometrique
 
 ## 📥 Argument d'entrée
 
-- p - scalaire dans l'intervalle [0, 1] : probabilite de succes.
-- x - tableau reel non vide d'entiers finis positifs ou nuls : nombres d'echecs avant succes.
+- p - scalaire dans l'intervalle [0, 1] : probabilité de succès.
+- x - tableau réel non vide d'entiers finis positifs ou nuls : nombres d'échecs avant succès.
 
 ## 📤 Argument de sortie
 
@@ -20,7 +20,7 @@ Oppose de la log-vraisemblance geometrique
 ## 📄 Description
 
 
-<b>geolike</b> retourne l'oppose de la log-vraisemblance pour des donnees de loi geometrique et l'estimation de variance asymptotique.
+<b>geolike</b> retourne l'oppose de la log-vraisemblance pour des données de loi géométrique et l'estimation de variance asymptotique.
 
 ## 💡 Exemple
 

@@ -4,68 +4,68 @@
     <module>assert_functions</module>
     <section name="Fonctions d'assertion">
       <chapter_description>
-    <p>Le module assert_functions fournit des assertions pour les tests unitaires, les contrats d'execution et les diagnostics.</p>
-    <p>Toutes les assertions partagent le meme contrat : sans sortie elles levent une erreur en cas d'echec ; avec sorties elles retournent <b>[res, msg]</b>.</p>
-    <p>L'API canonique utilise des noms d'assertion qualifies, par exemple <b>asserts.isequal</b>, <b>asserts.warning</b> et <b>asserts.satisfies</b>.</p>
+    <p>Le module assert_functions fournit des assertions pour les tests unitaires, les contrats d'exécution et les diagnostics.</p>
+    <p>Toutes les assertions partagent le même contrat : sans sortie elles levent une erreur en cas d'échec ; avec sorties elles retournent <b>[res, msg]</b>.</p>
+    <p>L'API canonique utilise des noms d'assertion qualifiés, par exemple <b>asserts.isequal</b>, <b>asserts.warning</b> et <b>asserts.satisfies</b>.</p>
   </chapter_description>
-      <keyword name="assert" link="assert.html" description="Verifie qu'une condition est vraie."/>
+      <keyword name="assert" link="assert.html" description="Vérifie qu'une condition est vraie."/>
       <keyword name="assert_checkerror" link="assert_checkerror.html" description="Nom historique de asserts.checkerror."/>
       <keyword name="assert_isapprox" link="assert_isapprox.html" description="Nom historique de asserts.isapprox."/>
       <keyword name="assert_isequal" link="assert_isequal.html" description="Nom historique de asserts.isequal."/>
       <keyword name="assert_isfalse" link="assert_isfalse.html" description="Nom historique de asserts.isfalse."/>
       <keyword name="assert_istrue" link="assert_istrue.html" description="Nom historique de asserts.istrue."/>
-      <keyword name="asserts.allfalse" link="asserts.allfalse.html" description="Verifie que chaque entree logique vaut false."/>
-      <keyword name="asserts.alltrue" link="asserts.alltrue.html" description="Verifie que chaque entree logique vaut true."/>
-      <keyword name="asserts.checkerror" link="asserts.checkerror.html" description="Verifie qu'une commande leve une erreur attendue."/>
-      <keyword name="asserts.class" link="asserts.class.html" description="Verifie qu'une valeur a la classe attendue."/>
-      <keyword name="asserts.columnVector" link="asserts.columnVector.html" description="Verifie qu'une valeur est un vecteur colonne."/>
-      <keyword name="asserts.columns" link="asserts.columns.html" description="Verifie le nombre de colonnes."/>
-      <keyword name="asserts.contains" link="asserts.contains.html" description="Verifie qu'un texte contient un motif."/>
-      <keyword name="asserts.containsAll" link="asserts.containsAll.html" description="Verifie qu'un texte contient tous les motifs attendus."/>
-      <keyword name="asserts.containsAny" link="asserts.containsAny.html" description="Verifie qu'un texte contient au moins un motif attendu."/>
-      <keyword name="asserts.diff" link="asserts.diff.html" description="Retourne les diagnostics d'egalite sans lever d'erreur."/>
-      <keyword name="asserts.empty" link="asserts.empty.html" description="Verifie qu'une valeur est vide."/>
-      <keyword name="asserts.endsWith" link="asserts.endsWith.html" description="Verifie qu'un texte se termine par un suffixe."/>
-      <keyword name="asserts.fail" link="asserts.fail.html" description="Force un echec d'assertion."/>
-      <keyword name="asserts.fields" link="asserts.fields.html" description="Verifie l'ensemble exact des champs d'une structure."/>
-      <keyword name="asserts.finite" link="asserts.finite.html" description="Verifie que chaque entree numerique est finie."/>
-      <keyword name="asserts.greaterOrEqual" link="asserts.greaterOrEqual.html" description="Verifie que chaque valeur est superieure ou egale a une limite."/>
-      <keyword name="asserts.greaterThan" link="asserts.greaterThan.html" description="Verifie que chaque valeur est strictement superieure a une limite."/>
-      <keyword name="asserts.hasField" link="asserts.hasField.html" description="Verifie qu'une structure possede un champ."/>
-      <keyword name="asserts.hasFields" link="asserts.hasFields.html" description="Verifie qu'une structure possede tous les champs attendus."/>
-      <keyword name="asserts.inRange" link="asserts.inRange.html" description="Verifie que chaque valeur est dans un intervalle inclusif."/>
-      <keyword name="asserts.isapprox" link="asserts.isapprox.html" description="Verifie que les valeurs numeriques calculee et attendue sont approximativement egales."/>
-      <keyword name="asserts.isequal" link="asserts.isequal.html" description="Verifie que les valeurs calculee et attendue sont egales."/>
-      <keyword name="asserts.isfalse" link="asserts.isfalse.html" description="Verifie qu'une condition logique est fausse."/>
-      <keyword name="asserts.istrue" link="asserts.istrue.html" description="Verifie qu'une condition logique est vraie."/>
-      <keyword name="asserts.length" link="asserts.length.html" description="Verifie la longueur d'une valeur."/>
-      <keyword name="asserts.lessOrEqual" link="asserts.lessOrEqual.html" description="Verifie que chaque valeur est inferieure ou egale a une limite."/>
-      <keyword name="asserts.lessThan" link="asserts.lessThan.html" description="Verifie que chaque valeur est strictement inferieure a une limite."/>
-      <keyword name="asserts.match" link="asserts.match.html" description="Verifie qu'un texte correspond a une expression reguliere."/>
-      <keyword name="asserts.matchesAll" link="asserts.matchesAll.html" description="Verifie qu'un texte correspond a toutes les expressions regulieres."/>
-      <keyword name="asserts.matchesAny" link="asserts.matchesAny.html" description="Verifie qu'un texte correspond a au moins une expression reguliere."/>
-      <keyword name="asserts.matrix" link="asserts.matrix.html" description="Verifie qu'une valeur est bidimensionnelle."/>
-      <keyword name="asserts.ndims" link="asserts.ndims.html" description="Verifie le nombre de dimensions."/>
-      <keyword name="asserts.noError" link="asserts.noError.html" description="Verifie qu'une commande se termine sans erreur."/>
-      <keyword name="asserts.nonNan" link="asserts.nonNan.html" description="Verifie qu'aucune entree numerique ne vaut NaN."/>
-      <keyword name="asserts.notApprox" link="asserts.notApprox.html" description="Verifie que deux valeurs numeriques ne sont pas approximativement egales."/>
-      <keyword name="asserts.notEqual" link="asserts.notEqual.html" description="Verifie que deux valeurs ne sont pas egales."/>
-      <keyword name="asserts.notempty" link="asserts.notempty.html" description="Verifie qu'une valeur n'est pas vide."/>
-      <keyword name="asserts.numel" link="asserts.numel.html" description="Verifie le nombre d'elements d'une valeur."/>
-      <keyword name="asserts.real" link="asserts.real.html" description="Verifie qu'une valeur est reelle."/>
-      <keyword name="asserts.rowVector" link="asserts.rowVector.html" description="Verifie qu'une valeur est un vecteur ligne."/>
-      <keyword name="asserts.rows" link="asserts.rows.html" description="Verifie le nombre de lignes."/>
-      <keyword name="asserts.sameSize" link="asserts.sameSize.html" description="Verifie que deux valeurs ont la meme taille."/>
-      <keyword name="asserts.satisfies" link="asserts.satisfies.html" description="Verifie une valeur avec un predicat personnalise."/>
-      <keyword name="asserts.scalar" link="asserts.scalar.html" description="Verifie qu'une valeur est scalaire."/>
-      <keyword name="asserts.size" link="asserts.size.html" description="Verifie qu'une valeur a les dimensions attendues."/>
-      <keyword name="asserts.squareMatrix" link="asserts.squareMatrix.html" description="Verifie qu'une valeur est une matrice carree."/>
-      <keyword name="asserts.startsWith" link="asserts.startsWith.html" description="Verifie qu'un texte commence par un prefixe."/>
-      <keyword name="asserts.throws" link="asserts.throws.html" description="Verifie qu'une commande genere une erreur contenant le texte attendu."/>
-      <keyword name="asserts.type" link="asserts.type.html" description="Verifie qu'une valeur a l'une des classes attendues."/>
-      <keyword name="asserts.vector" link="asserts.vector.html" description="Verifie qu'une valeur est un vecteur."/>
-      <keyword name="asserts.warning" link="asserts.warning.html" description="Verifie qu'une commande emet l'avertissement attendu."/>
-      <keyword name="asserts.warningFree" link="asserts.warningFree.html" description="Verifie qu'une commande se termine sans avertissement."/>
+      <keyword name="asserts.allfalse" link="asserts.allfalse.html" description="Vérifie que chaque entrée logique vaut false."/>
+      <keyword name="asserts.alltrue" link="asserts.alltrue.html" description="Vérifie que chaque entrée logique vaut true."/>
+      <keyword name="asserts.checkerror" link="asserts.checkerror.html" description="Vérifie qu'une commande lève une erreur attendue."/>
+      <keyword name="asserts.class" link="asserts.class.html" description="Vérifie qu'une valeur a la classe attendue."/>
+      <keyword name="asserts.columnVector" link="asserts.columnVector.html" description="Vérifie qu'une valeur est un vecteur colonne."/>
+      <keyword name="asserts.columns" link="asserts.columns.html" description="Vérifie le nombre de colonnes."/>
+      <keyword name="asserts.contains" link="asserts.contains.html" description="Vérifie qu'un texte contient un motif."/>
+      <keyword name="asserts.containsAll" link="asserts.containsAll.html" description="Vérifie qu'un texte contient tous les motifs attendus."/>
+      <keyword name="asserts.containsAny" link="asserts.containsAny.html" description="Vérifie qu'un texte contient au moins un motif attendu."/>
+      <keyword name="asserts.diff" link="asserts.diff.html" description="Retourne les diagnostics d'égalité sans lever d'erreur."/>
+      <keyword name="asserts.empty" link="asserts.empty.html" description="Vérifie qu'une valeur est vide."/>
+      <keyword name="asserts.endsWith" link="asserts.endsWith.html" description="Vérifie qu'un texte se termine par un suffixe."/>
+      <keyword name="asserts.fail" link="asserts.fail.html" description="Force un échec d'assertion."/>
+      <keyword name="asserts.fields" link="asserts.fields.html" description="Vérifie l'ensemble exact des champs d'une structure."/>
+      <keyword name="asserts.finite" link="asserts.finite.html" description="Vérifie que chaque entrée numérique est finie."/>
+      <keyword name="asserts.greaterOrEqual" link="asserts.greaterOrEqual.html" description="Vérifie que chaque valeur est supérieure ou égale à une limite."/>
+      <keyword name="asserts.greaterThan" link="asserts.greaterThan.html" description="Vérifie que chaque valeur est strictement supérieure à une limite."/>
+      <keyword name="asserts.hasField" link="asserts.hasField.html" description="Vérifie qu'une structure possède un champ."/>
+      <keyword name="asserts.hasFields" link="asserts.hasFields.html" description="Vérifie qu'une structure possède tous les champs attendus."/>
+      <keyword name="asserts.inRange" link="asserts.inRange.html" description="Vérifie que chaque valeur est dans un intervalle inclusif."/>
+      <keyword name="asserts.isapprox" link="asserts.isapprox.html" description="Vérifie que les valeurs numériques calculée et attendue sont approximativement égales."/>
+      <keyword name="asserts.isequal" link="asserts.isequal.html" description="Vérifie que les valeurs calculée et attendue sont égales."/>
+      <keyword name="asserts.isfalse" link="asserts.isfalse.html" description="Vérifie qu'une condition logique est fausse."/>
+      <keyword name="asserts.istrue" link="asserts.istrue.html" description="Vérifie qu'une condition logique est vraie."/>
+      <keyword name="asserts.length" link="asserts.length.html" description="Vérifie la longueur d'une valeur."/>
+      <keyword name="asserts.lessOrEqual" link="asserts.lessOrEqual.html" description="Vérifie que chaque valeur est inférieure ou égale à une limite."/>
+      <keyword name="asserts.lessThan" link="asserts.lessThan.html" description="Vérifie que chaque valeur est strictement inférieure à une limite."/>
+      <keyword name="asserts.match" link="asserts.match.html" description="Vérifie qu'un texte correspond à une expression régulière."/>
+      <keyword name="asserts.matchesAll" link="asserts.matchesAll.html" description="Vérifie qu'un texte correspond à toutes les expressions régulières."/>
+      <keyword name="asserts.matchesAny" link="asserts.matchesAny.html" description="Vérifie qu'un texte correspond à au moins une expression régulière."/>
+      <keyword name="asserts.matrix" link="asserts.matrix.html" description="Vérifie qu'une valeur est bidimensionnelle."/>
+      <keyword name="asserts.ndims" link="asserts.ndims.html" description="Vérifie le nombre de dimensions."/>
+      <keyword name="asserts.noError" link="asserts.noError.html" description="Vérifie qu'une commande se termine sans erreur."/>
+      <keyword name="asserts.nonNan" link="asserts.nonNan.html" description="Vérifie qu'aucune entrée numérique ne vaut NaN."/>
+      <keyword name="asserts.notApprox" link="asserts.notApprox.html" description="Vérifie que deux valeurs numériques ne sont pas approximativement égales."/>
+      <keyword name="asserts.notEqual" link="asserts.notEqual.html" description="Vérifie que deux valeurs ne sont pas égales."/>
+      <keyword name="asserts.notempty" link="asserts.notempty.html" description="Vérifie qu'une valeur n'est pas vide."/>
+      <keyword name="asserts.numel" link="asserts.numel.html" description="Vérifie le nombre d'éléments d'une valeur."/>
+      <keyword name="asserts.real" link="asserts.real.html" description="Vérifie qu'une valeur est réelle."/>
+      <keyword name="asserts.rowVector" link="asserts.rowVector.html" description="Vérifie qu'une valeur est un vecteur ligne."/>
+      <keyword name="asserts.rows" link="asserts.rows.html" description="Vérifie le nombre de lignes."/>
+      <keyword name="asserts.sameSize" link="asserts.sameSize.html" description="Vérifie que deux valeurs ont la même taille."/>
+      <keyword name="asserts.satisfies" link="asserts.satisfies.html" description="Vérifie une valeur avec un prédicat personnalisé."/>
+      <keyword name="asserts.scalar" link="asserts.scalar.html" description="Vérifie qu'une valeur est scalaire."/>
+      <keyword name="asserts.size" link="asserts.size.html" description="Vérifie qu'une valeur a les dimensions attendues."/>
+      <keyword name="asserts.squareMatrix" link="asserts.squareMatrix.html" description="Vérifie qu'une valeur est une matrice carrée."/>
+      <keyword name="asserts.startsWith" link="asserts.startsWith.html" description="Vérifie qu'un texte commence par un préfixe."/>
+      <keyword name="asserts.throws" link="asserts.throws.html" description="Vérifie qu'une commande génère une erreur contenant le texte attendu."/>
+      <keyword name="asserts.type" link="asserts.type.html" description="Vérifie qu'une valeur a l'une des classes attendues."/>
+      <keyword name="asserts.vector" link="asserts.vector.html" description="Vérifie qu'une valeur est un vecteur."/>
+      <keyword name="asserts.warning" link="asserts.warning.html" description="Vérifie qu'une commande émet l'avertissement attendu."/>
+      <keyword name="asserts.warningFree" link="asserts.warningFree.html" description="Vérifie qu'une commande se termine sans avertissement."/>
     </section>
   </toc>
 </help_summary>

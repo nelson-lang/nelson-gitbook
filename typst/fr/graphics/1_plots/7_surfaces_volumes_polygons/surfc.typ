@@ -13,7 +13,7 @@ Afficher une surface avec des contours en dessous.
 
 == Description
 
-#strong[surfc]; affiche une surface et des lignes de contour projetees a la base de la surface.
+#strong[surfc]; affiche une surface et des lignes de contour projetées a la base de la surface.
 
 
 == Exemple

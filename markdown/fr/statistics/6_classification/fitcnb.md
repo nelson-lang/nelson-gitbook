@@ -12,9 +12,9 @@ Ajuste un classifieur naive Bayes.
 ## 📄 Description
 
 
-<b>fitcnb</b> cree un objet <b>ClassificationNaiveBayes</b> a partir des predicteurs numeriques <b>X</b> et des etiquettes de classe <b>Y</b>. 
+<b>fitcnb</b> crée un objet <b>ClassificationNaiveBayes</b> à partir des prédicteurs numériques <b>X</b> et des étiquettes de classe <b>Y</b>. 
 
-L'implementation courante ajuste des distributions normales pour les predicteurs. Les arguments nom-valeur incluent <b>ClassNames</b>, <b>Prior</b>, <b>DistributionNames</b> et <b>Weights</b>. La prediction retourne des scores de classe posterieurs.
+L'implémentation courante ajuste des distributions normales pour les prédicteurs. Les arguments nom-valeur incluent <b>ClassNames</b>, <b>Prior</b>, <b>DistributionNames</b> et <b>Weights</b>. La prédiction retourne des scores de classe posterieurs.
 
 ## 💡 Exemple
 

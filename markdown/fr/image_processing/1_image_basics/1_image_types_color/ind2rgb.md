@@ -1,6 +1,6 @@
 # ind2rgb
 
-Convertit une image indexee en RGB avec une palette.
+Convertit une image indexée en RGB avec une palette.
 
 ## 📝 Syntaxe
 
@@ -8,21 +8,21 @@ Convertit une image indexee en RGB avec une palette.
 
 ## 📥 Argument d'entrée
 
-- X - Image indexee. Les tableaux entiers et logiques utilisent des indices en base zero ; les tableaux double et single utilisent des indices en base un.
+- X - Image indexée. Les tableaux entiers et logiques utilisent des indices en base zéro ; les tableaux double et single utilisent des indices en base un.
 - map - Colormap avec au moins trois colonnes.
 
 ## 📤 Argument de sortie
 
-- RGB - Image RGB double construite avec les trois premieres colonnes de map.
+- RGB - Image RGB double construite avec les trois premières colonnes de map.
 
 ## 📄 Description
 
 
-Convertit une image indexee en RGB avec les trois premieres colonnes d'une palette. Les images indexees entieres et logiques utilisent des indices en base zero. Les images indexees double et single utilisent des indices en base un. Les indices entiers hors de la palette sont bornes a la ligne valide la plus proche. Les images indexees vides renvoient un tableau RGB vide.
+Convertit une image indexée en RGB avec les trois premières colonnes d'une palette. Les images indexées entières et logiques utilisent des indices en base zéro. Les images indexées double et single utilisent des indices en base un. Les indices entiers hors de la palette sont bornes a la ligne valide la plus proche. Les images indexées vides renvoient un tableau RGB vide.
 
 ## 💡 Exemples
 
-Convertir une image indexee en RGB
+Convertir une image indexée en RGB
 
 ```matlab
 X=repmat(uint8(0:63),64,1);

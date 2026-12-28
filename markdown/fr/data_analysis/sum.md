@@ -30,7 +30,9 @@ Somme des éléments d'un tableau.
 
 <b>R = sum(M, d)</b> somme selon la dimension d. <b>R = sum(M, 'all')</b> somme tous les éléments de M et renvoie un scalaire. 
 
-Les arguments texte optionnels contrôlent le type de sortie (<b>'default'</b>, <b>'double'</b> ou <b>'native'</b>) et le traitement des NaN (<b>'includenan'</b> ou <b>'omitnan'</b>).
+Les arguments texte optionnels contrôlent le type de sortie (<b>'default'</b>, <b>'double'</b> ou <b>'native'</b>) et le traitement des NaN (<b>'includenan'</b> ou <b>'omitnan'</b>). 
+
+Avec <b>'native'</b>, les entiers sont additionnés dans leur propre classe, dans l'ordre des indices, et chaque somme partielle est saturée à l'intervalle de cette classe : <b>sum(int8([100 100 -10]), 'native')</b> renvoie 117.
 
 ## 💡 Exemples
 

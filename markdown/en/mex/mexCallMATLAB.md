@@ -24,7 +24,9 @@ Call a NELSON function
 
 <b>mexCallMATLAB</b> calls an NELSON function. 
 
-If name detects an error, NELSON will terminate MEX and returns control to NELSON.
+By default, an error in the called function stops the MEX function and returns control to Nelson. 
+
+After <b>mexSetTrapFlag(1)</b>, mexCallMATLAB returns a nonzero value instead. This setting lasts until the end of the MEX function call.
 
 ## 💡 Example
 

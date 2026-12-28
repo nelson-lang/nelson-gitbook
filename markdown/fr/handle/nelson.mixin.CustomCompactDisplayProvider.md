@@ -8,13 +8,13 @@ Fournir un affichage compact d'un objet dans les conteneurs.
 
 ## 📥 Argument d'entrée
 
-- obj - objet d'une classe derivee de nelson.mixin.CustomCompactDisplayProvider.
-- config - configuration d'affichage utilisee pour la sortie compacte.
+- obj - objet d'une classe dérivée de nelson.mixin.CustomCompactDisplayProvider.
+- config - configuration d'affichage utilisée pour la sortie compacte.
 - width - largeur maximale d'affichage.
 
 ## 📤 Argument de sortie
 
-- rep - representation d'affichage compact.
+- rep - représentation d'affichage compact.
 
 ## 📄 Description
 

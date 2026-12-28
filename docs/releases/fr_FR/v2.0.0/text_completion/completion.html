@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">completion</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Calcule les candidats de completion de texte.</div></div>
+<div class="section syntax-section"><div class="subtitle">Calcule les candidats de complétion de texte.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -36,7 +36,7 @@
 </tr>
 <tr>
 <td class="param-name">line</td>
-<td>une chaine : prefixe de ligne de commande a completer.</td>
+<td>une chaîne : préfixe de ligne de commande à compléter.</td>
 </tr>
 </table>
 </div>
@@ -50,7 +50,7 @@
 </tr>
 <tr>
 <td class="param-name">r</td>
-<td>une structure avec le prefixe de completion et les listes de candidats.</td>
+<td>une structure avec le préfixe de complétion et les listes de candidats.</td>
 </tr>
 </table>
 </div>
@@ -59,16 +59,16 @@
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>completion</b> expose le moteur utilise par la console, le terminal graphique et l'editeur de texte.</p>
-    <p>La structure retournee contient <b>prefix</b>, <b>showpopup</b>, <b>files</b>, <b>builtin</b>, <b>macros</b>, <b>variables</b>, <b>fields</b>, <b>properties</b> et <b>methods</b>.</p>
-    <p>Les objets et noms de classes classdef sont completes a partir de leurs proprietes et methodes publiques, y compris les constantes de classe et methodes statiques.</p>
+      <b>completion</b> expose le moteur utilisé par la console, le terminal graphique et l'éditeur de texte.</p>
+    <p>La structure retournée contient <b>prefix</b>, <b>showpopup</b>, <b>files</b>, <b>builtin</b>, <b>macros</b>, <b>variables</b>, <b>fields</b>, <b>properties</b> et <b>methods</b>.</p>
+    <p>Les objets et noms de classes classdef sont complètes à partir de leurs propriétés et méthodes publiques, y compris les constantes de classe et méthodes statiques.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Completer un objet classdef.</div>
+<div class="example-title">Compléter un objet classdef.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">clear classes
 d = [tempdir(), 'nelson_help_completion_classdef_fr/'];
@@ -99,7 +99,7 @@ classCompletion = completion('NelsonHelpCompletionPointFr.')</code></pre>
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>moteur de completion expose pour les tests et scripts</td>
+<td>moteur de complétion exposé pour les tests et scripts</td>
 </tr>
 </table>
 </div>

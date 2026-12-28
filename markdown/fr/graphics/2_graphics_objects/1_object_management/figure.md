@@ -31,7 +31,7 @@ Un clic sur une figure la définit automatiquement comme figure courante.
 
  
 
-Voir [proprietes de figure](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.figure.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de figure](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.figure.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemple
 
@@ -63,7 +63,7 @@ figure('Name', 'Hello')
 | 1.8.0   | Ajout de la propriété Resize. |
 | 1.13.0   | Ajout de la propriété DevicePixelRatio. |
 | 1.14.0   | Ajout de la propriété WindowState. |
-| --   | Mise a jour de la documentation des proprietes de figure. |
+| --   | Mise à jour de la documentation des propriétés de figure. |
 
 <!--
 ## 👤 Auteur

@@ -45,8 +45,8 @@ Outil de gestion de dépôt Git pour Nelson
 / ce: a cell: list of tags or branchs.
 / st: a structure: contains log information.
 / current\_branch: a string: name of current branch.
-/ version: a string: version de libgit2 utilisee par repo.
-/ capabilities: a structure: fonctionnalites libgit2 disponibles dans cette construction de Nelson.
+/ version: a string: version de libgit2 utilisée par repo.
+/ capabilities: a structure: fonctionnalités libgit2 disponibles dans cette construction de Nelson.
 
 == Description
 
@@ -54,13 +54,13 @@ Outil de gestion de dépôt Git pour Nelson
 
  checkout command will be forced and remove untracked filed.
 
- git HTTPS protocol works on all platforms. git SSH depend du build libgit2 utilise par Nelson.
+ git HTTPS protocol works on all platforms. git SSH dépend du build libgit2 utilisé par Nelson.
 
- Utilisez repo('capabilities') pour verifier si HTTPS et SSH sont disponibles dans la construction libgit2 courante.
+ Utilisez repo('capabilities') pour vérifier si HTTPS et SSH sont disponibles dans la construction libgit2 courante.
 
- Quand SSH n'est pas disponible, clone et fetch echouent immediatement avec un message clair pour les URLs SSH.
+ Quand SSH n'est pas disponible, clone et fetch échouent immédiatement avec un message clair pour les URLs SSH.
 
- Les identifiants SSH peuvent utiliser un agent avec 'UseAgent', true, ou des fichiers de cle avec 'PrivateKey', 'PublicKey' et 'Passphrase'.
+ Les identifiants SSH peuvent utiliser un agent avec 'UseAgent', true, ou des fichiers de clé avec 'PrivateKey', 'PublicKey' et 'Passphrase'.
 
  repo('export', ...) clone and remove .git directory.
 

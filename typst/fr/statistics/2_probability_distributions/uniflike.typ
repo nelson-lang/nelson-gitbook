@@ -11,10 +11,10 @@ Oppose de la log-vraisemblance uniforme continue
 
 == Argument d'entrée
 
-/ params: vecteur a deux elements contenant les bornes inferieure et superieure.
-/ x: tableau reel non vide : donnees echantillon.
-/ censoring: tableau contenant les valeurs 0 ou 1. La valeur par defaut est un tableau de zeros.
-/ freq: tableau fini positif ou nul de frequences d'observation. La valeur par defaut est un tableau de uns.
+/ params: vecteur à deux éléments contenant les bornes inférieure et supérieure.
+/ x: tableau réel non vide : données échantillon.
+/ censoring: tableau contenant les valeurs 0 ou 1. La valeur par défaut est un tableau de zéros.
+/ freq: tableau fini positif ou nul de fréquences d'observation. La valeur par défaut est un tableau de uns.
 
 == Argument de sortie
 
@@ -23,7 +23,7 @@ Oppose de la log-vraisemblance uniforme continue
 
 == Description
 
-#strong[uniflike]; retourne l'oppose de la log-vraisemblance pour des donnees de loi uniforme continue.
+#strong[uniflike]; retourne l'oppose de la log-vraisemblance pour des données de loi uniforme continue.
 
 
 == Exemple

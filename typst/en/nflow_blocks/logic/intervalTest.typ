@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= intervalTest <nflow_blocks:logic.intervalTest>
+= IntervalTest <nflow_blocks:logic.IntervalTest>
 
 
-#block-icon(image("intervalTest.svg"))
+#block-icon(image("IntervalTest.svg"))
 
 Outputs 1 when the input lies within \[LowerLimit, UpperLimit\], else 0.
 
 == Syntax
 
-- #raw("Block type: intervalTest");
+- #raw("Block type: IntervalTest");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Outputs 1 when the input lies within \[LowerLimit, UpperLimit\], else 0.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Logic \/ Bit Operations], 
-  [Type], [#raw("intervalTest");], 
+  [Type], [#raw("IntervalTest");], 
   [Label], [Interval Test], 
 )
   #strong[Description];
@@ -76,7 +76,7 @@ Outputs 1 when the input lies within \[LowerLimit, UpperLimit\], else 0.
 
 #table(
   columns: 2,
-  [Block type], [intervalTest], 
+  [Block type], [IntervalTest], 
   [Family], [Logic \/ Bit Operations], 
   [Rendered size], [100 x 80], 
   [Phases], [ALGEBRAIC], 
@@ -101,7 +101,7 @@ Outputs 1 when the input lies within \[LowerLimit, UpperLimit\], else 0.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/logic/intervalTest.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/logic/IntervalTest.cpp", title: "Runtime")
 
 
 == Example
@@ -109,7 +109,7 @@ Outputs 1 when the input lies within \[LowerLimit, UpperLimit\], else 0.
 Test a constant against \[0, 1\] and display the result.
 
 ``````matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',0.5)), struct('id','it','type','intervalTest','inputs',1,'outputs',1,'params',struct('LowerLimit',0,'UpperLimit',1)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',0.5)), struct('id','it','type','IntervalTest','inputs',1,'outputs',1,'params',struct('LowerLimit',0,'UpperLimit',1)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','it','fromIndex',0,'toIndex',0), struct('from','it','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -118,7 +118,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == See also
 
-#nlink(<nflow_blocks:logic.intervalTestDynamic>)[intervalTestDynamic];, #nlink(<nflow_blocks:logic.compareToConstant>)[compareToConstant];.
+#nlink(<nflow_blocks:logic.IntervalTestDynamic>)[IntervalTestDynamic];, #nlink(<nflow_blocks:logic.CompareToConstant>)[CompareToConstant];.
 
 == History
 

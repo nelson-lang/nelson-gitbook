@@ -38,11 +38,11 @@ B = sortrows(A, col)
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>tableau dont les lignes sont triees.</td>
+<td>tableau dont les lignes sont triées.</td>
 </tr>
 <tr>
 <td class="param-name">col</td>
-<td>indice de colonne ou vecteur d'indices de colonnes. Un indice negatif demande l'ordre decroissant pour cette cle.</td>
+<td>indice de colonne ou vecteur d'indices de colonnes. Un indice négatif demande l'ordre décroissant pour cette clé.</td>
 </tr>
 </table>
 </div>
@@ -56,7 +56,7 @@ B = sortrows(A, col)
 </tr>
 <tr>
 <td class="param-name">B</td>
-<td>tableau dont les lignes sont triees selon les cles selectionnees.</td>
+<td>tableau dont les lignes sont triées selon les clés sélectionnées.</td>
 </tr>
 <tr>
 <td class="param-name">index</td>
@@ -69,15 +69,15 @@ B = sortrows(A, col)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>Les lignes dont les clés sélectionnées sont égales conservent leur ordre initial, y compris pour les clés textuelles en cellule triées par ordre décroissant.</p>
-    <p>sortrows trie les lignes d'un tableau en utilisant une ou plusieurs colonnes comme cles.</p>
-    <p>Les indices de colonnes negatifs demandent un ordre decroissant pour la cle correspondante.</p>
+    <p>sortrows trie les lignes d'un tableau en utilisant une ou plusieurs colonnes comme clés.</p>
+    <p>Les indices de colonnes négatifs demandent un ordre décroissant pour la clé correspondante.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Trier les lignes par la premiere colonne croissante et la deuxieme colonne decroissante.</div>
+<div class="example-title">Trier les lignes par la première colonne croissante et la deuxième colonne décroissante.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = [2 3; 1 4; 2 1];
 [B, index] = sortrows(A, [1 -2])</code></pre>

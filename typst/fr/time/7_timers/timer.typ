@@ -2,7 +2,7 @@
 
 = timer <time:7_timers.timer>
 
-Creer un objet timer qui execute des commandes apres un delai ou a intervalles repetes.
+Créer un objet timer qui exécute des commandes après un délai ou a intervalles répétés.
 
 == Syntaxe
 
@@ -11,8 +11,8 @@ Creer un objet timer qui execute des commandes apres un delai ou a intervalles r
 
 == Argument d'entrée
 
-/ PropertyName: Nom de propriete de timer.
-/ PropertyValue: Valeur affectee a la propriete de timer.
+/ PropertyName: Nom de propriété de timer.
+/ PropertyValue: Valeur affectée à la propriété de timer.
 
 == Argument de sortie
 
@@ -20,34 +20,34 @@ Creer un objet timer qui execute des commandes apres un delai ou a intervalles r
 
 == Description
 
-#strong[timer]; cree un objet timer. Un objet timer peut executer un callback une seule fois, apres un delai, a une date future, ou de maniere repetee jusqu'a atteindre le nombre de taches demande ou jusqu'a son arret.
+#strong[timer]; crée un objet timer. Un objet timer peut exécuter un callback une seule fois, après un délai, a une date future, ou de manière répétée jusqu'a atteindre le nombre de tâches demande ou jusqu'a son arrêt.
 
- Le callback a executer est stocke dans la propriete #strong[TimerFcn];. Le callback peut etre un handle de fonction, un tableau de cellules dont le premier element est un handle de fonction, un vecteur de caracteres ou une chaine scalaire. Les callbacks par handle de fonction recoivent l'objet timer et une structure d'evenement.
+ Le callback à exécuter est stocké dans la propriété #strong[TimerFcn];. Le callback peut être un handle de fonction, un tableau de cellules dont le premier élément est un handle de fonction, un vecteur de caractères ou une chaîne scalaire. Les callbacks par handle de fonction reçoivent l'objet timer et une structure d'événement.
 
- Les objets timer restent enregistres apres la sortie de portee de la variable qui les contenait. Utilisez #strong[delete]; lorsqu'un timer n'est plus necessaire.
+ Les objets timer restent enregistrés après la sortie de portée de la variable qui les contenait. Utilisez #strong[delete]; lorsqu'un timer n'est plus nécessaire.
 
- Les proprietes importantes d'un timer sont listees ci-dessous.
+ Les propriétés importantes d'un timer sont listées ci-dessous.
 
  
 
 #table(
   columns: 2,
-  [Propriete], [Description], 
-  [BusyMode], [Action utilisee lorsque les callbacks d'un timer a cadence fixe ne peuvent pas s'executer immediatement : #strong[drop];, #strong[queue]; ou #strong[error];.], 
+  [Propriété], [Description], 
+  [BusyMode], [Action utilisée lorsque les callbacks d'un timer a cadence fixe ne peuvent pas s'exécuter immédiatement : #strong[drop];, #strong[queue]; ou #strong[error];.], 
   [ExecutionMode], [Mode de planification : #strong[singleShot];, #strong[fixedRate];, #strong[fixedDelay]; ou #strong[fixedSpacing];.], 
-  [Period], [Temps en secondes entre deux executions repetees du timer.], 
-  [StartDelay], [Delai en secondes avant la premiere execution du timer.], 
-  [TasksToExecute], [Nombre de fois ou #strong[TimerFcn]; doit etre execute. La valeur par defaut est #strong[Inf];.], 
-  [TasksExecuted], [Compteur en lecture seule des executions de callback terminees.], 
+  [Period], [Temps en secondes entre deux exécutions répétées du timer.], 
+  [StartDelay], [Délai en secondes avant la première exécution du timer.], 
+  [TasksToExecute], [Nombre de fois ou #strong[TimerFcn]; doit être exécuté. La valeur par défaut est #strong[Inf];.], 
+  [TasksExecuted], [Compteur en lecture seule des exécutions de callback terminées.], 
   [Running], [Valeur en lecture seule, #strong[on]; lorsque le timer est actif et #strong[off]; sinon.], 
-  [ObjectVisibility], [Visibilite utilisee par #strong[timerfind];. Les timers caches sont quand meme retournes par #strong[timerfindall];.], 
+  [ObjectVisibility], [Visibilité utilisée par #strong[timerfind];. Les timers caches sont quand même retournés par #strong[timerfindall];.], 
 )
- Utilisez #strong[start]; pour demarrer un timer immediatement, #strong[startat]; pour le demarrer a une date et une heure donnees, #strong[stop]; pour l'arreter, #strong[wait]; pour bloquer jusqu'a son arret et #strong[delete]; pour le supprimer lorsqu'il n'est plus necessaire.
+ Utilisez #strong[start]; pour démarrer un timer immédiatement, #strong[startat]; pour le démarrer a une date et une heure données, #strong[stop]; pour l'arrêter, #strong[wait]; pour bloquer jusqu'a son arrêt et #strong[delete]; pour le supprimer lorsqu'il n'est plus nécessaire.
 
 
 == Exemples
 
-Creer un timer a execution unique apres un court delai.
+Créer un timer a exécution unique après un court délai.
 
 ``````matlab
 t = timer('StartDelay', 0.1, ...
@@ -57,7 +57,7 @@ wait(t);
 delete(t);
 ``````
 
-Creer un timer qui s'execute trois fois et affiche le compteur d'execution.
+Créer un timer qui s'exécute trois fois et affiche le compteur d'exécution.
 
 ``````matlab
 t = timer('ExecutionMode', 'fixedSpacing', ...

@@ -1,6 +1,6 @@
 # boxchart
 
-Afficher une boite a moustaches pour donnees numeriques groupees.
+Afficher une boîte a moustaches pour données numériques groupées.
 
 ## 📝 Syntaxe
 
@@ -16,15 +16,15 @@ Afficher une boite a moustaches pour donnees numeriques groupees.
 ## 📄 Description
 
 
-<b>boxchart</b> affiche des boites pour des donnees numeriques. La valeur retournee est un ou plusieurs objets graphiques dont <b>Type</b> vaut <b>boxchart</b>. 
+<b>boxchart</b> affiche des boîtes pour des données numériques. La valeur retournée est un ou plusieurs objets graphiques dont <b>Type</b> vaut <b>boxchart</b>. 
 
-Le graphe calcule les quartiles, la mediane, les moustaches, les caps, les valeurs aberrantes et les notches optionnelles pour chaque groupe numerique. Les valeurs NaN sont ignorees pendant le calcul des statistiques. 
+Le graphe calcule les quartiles, la médiane, les moustaches, les caps, les valeurs aberrantes et les notches optionnelles pour chaque groupe numérique. Les valeurs NaN sont ignorées pendant le calcul des statistiques. 
 
-Voir [proprietes de boxchart](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.boxchart.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de boxchart](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.boxchart.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemples
 
-Boite simple.
+Boîte simple.
 
 ```matlab
 f = figure();
@@ -32,7 +32,7 @@ boxchart([1 2 3 4 12], 'BoxFaceColor', [0.2 0.5 0.8]);
 
 ```
 <img src="boxchart_1.svg" align="middle"/>
-Boite groupee.
+Boîte groupée.
 
 ```matlab
 f = figure();
@@ -53,7 +53,7 @@ boxchart(x, y, 'GroupByColor', c);
 
 ```
 <img src="boxchart_3.svg" align="middle"/>
-Boites pour les colonnes d'une matrice.
+Boîtes pour les colonnes d'une matrice.
 
 ```matlab
 f = figure();
@@ -76,7 +76,7 @@ ylabel('Value');
 
 ```
 <img src="boxchart_5.svg" align="middle"/>
-Marqueur de valeur aberrante et charnieres de boite.
+Marqueur de valeur aberrante et charnieres de boîte.
 
 ```matlab
 f = figure();

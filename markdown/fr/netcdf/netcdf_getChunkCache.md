@@ -1,6 +1,6 @@
 # netcdf.getChunkCache
 
-Retourne les reglages par defaut du cache de blocs netCDF.
+Retourne les réglages par défaut du cache de blocs netCDF.
 
 ## 📝 Syntaxe
 
@@ -8,7 +8,7 @@ Retourne les reglages par defaut du cache de blocs netCDF.
 
 ## 📥 Argument d'entrée
 
-- none - Cette fonction ne requiert aucun argument d'entree.
+- none - Cette fonction ne requiert aucun argument d'entrée.
 
 ## 📤 Argument de sortie
 
@@ -19,9 +19,9 @@ Retourne les reglages par defaut du cache de blocs netCDF.
 ## 📄 Description
 
 
-netcdf.getChunkCache expose une operation bas niveau de la bibliotheque netCDF. 
+netcdf.getChunkCache expose une opération bas niveau de la bibliothèque netCDF. 
 
-Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 ## 💡 Exemple
 

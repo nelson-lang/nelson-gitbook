@@ -48,7 +48,7 @@ Les modes d'affichage acceptés sont <b>off</b>, <b>none</b>, <b>final</b>, <b>f
 
 Les options par défaut dépendent de l'algorithme : <b>interior-point</b> utilise <b>MaxIterations</b> 1000, <b>MaxFunctionEvaluations</b> 3000, <b>StepTolerance</b> 1e-10 et <b>SubproblemAlgorithm</b> 'factorization' ; les autres algorithmes utilisent <b>MaxIterations</b> 400, <b>MaxFunctionEvaluations</b> '100\*numberOfVariables' et <b>StepTolerance</b> 1e-6. 
 
-La sortie <b>exitflag</b> vaut 1 (optimalité du premier ordre atteinte), 2 (pas inférieur à StepTolerance), 3 (variation de l'objectif inférieure à FunctionTolerance, trust-region-reflective), 0 (limite d'itérations ou d'évaluations), -1 (arrêt par la fonction de sortie), -2 (aucun point faisable trouvé) ou -3 (objectif sous ObjectiveLimit).
+La sortie <b>exitflag</b> vaut 1 (optimalité du premier ordre atteinte), 2 (pas inférieur à StepTolerance), 3 (variation de l'objectif inférieure à FunctionTolerance, trust-région-reflective), 0 (limite d'itérations ou d'évaluations), -1 (arrêt par la fonction de sortie), -2 (aucun point faisable trouvé) ou -3 (objectif sous ObjectiveLimit).
 
 ## Fonction(s) utilisée(s)
 
@@ -86,7 +86,7 @@ b = 1;
 [x, fval, exitflag] = fmincon(fun, [-1; 2], A, b)
 
 ```
-Utiliser une matrice de hessien avec trust-region-reflective.
+Utiliser une matrice de hessien avec trust-région-reflective.
 
 ```matlab
 function [f, g] = quadobj(x)
@@ -98,7 +98,7 @@ opts = optimoptions('fmincon', 'Display', 'off', 'Algorithm', 'trust-region-refl
 [x, fval] = fmincon(@quadobj, [0; 0], [], [], [], [], [0; 0], [3; 3], [], opts)
 
 ```
-Utiliser une fonction de multiplication par le hessien avec trust-region-reflective.
+Utiliser une fonction de multiplication par le hessien avec trust-région-reflective.
 
 ```matlab
 function [f, g] = quadobj(x)

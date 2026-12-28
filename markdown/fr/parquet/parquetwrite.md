@@ -1,6 +1,6 @@
 # parquetwrite
 
-Ecrire une table dans un fichier Parquet.
+Écrire une table dans un fichier Parquet.
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Ecrire une table dans un fichier Parquet.
 
 ## 📥 Argument d'entrée
 
-- filename - une chaine : fichier Parquet de destination.
+- filename - une chaîne : fichier Parquet de destination.
 - T - une table ou une timetable.
-- Name, Value - arguments optionnels specifies sous forme de paires nom-valeur.
+- Name, Value - arguments optionnels spécifiés sous forme de paires nom-valeur.
 
 ## 📄 Description
 
 
-<b>parquetwrite(filename, T)</b> ecrit la table ou timetable <b>T</b> dans un fichier Parquet local. 
+<b>parquetwrite(filename, T)</b> écrit la table ou timetable <b>T</b> dans un fichier Parquet local. 
 
-Les types de variables pris en charge incluent les valeurs logiques, les types entiers, les nombres flottants simple et double precision, le texte, les valeurs datetime, les durees, les tables imbriquees et les colonnes de cellules homogenes de vecteurs primitifs. 
+Les types de variables pris en charge incluent les valeurs logiques, les types entiers, les nombres flottants simple et double précision, le texte, les valeurs datetime, les durées, les tables imbriquées et les colonnes de cellules homogènes de vecteurs primitifs. 
 
-Les variables non prises en charge, comme les tableaux complexes, les tableaux sparse, les objets de classe non pris en charge et certaines formes imbriquees de cellules, generent une erreur. 
+Les variables non prises en charge, comme les tableaux complexes, les tableaux sparse, les objets de classe non pris en charge et certaines formes imbriquées de cellules, génèrent une erreur. 
 
 Les paires nom-valeur prises en charge sont <b>VariableCompression</b>, <b>VariableEncoding</b>, <b>VariableNames</b>, <b>RowGroupHeights</b> et <b>Version</b>. 
 

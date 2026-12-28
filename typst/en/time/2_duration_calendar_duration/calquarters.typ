@@ -7,6 +7,7 @@ Create calendar durations containing calendar quarters.
 == Syntax
 
 - #raw("c = calquarters(x)");
+- #raw("c = calquarters(x, 'ArithmeticMethod', method)");
 
 == Input argument
 
@@ -23,6 +24,8 @@ Create calendar durations containing calendar quarters.
  Use calquarters for month-based calendar shifts. This differs from days or duration arithmetic because month lengths vary.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
+
+ #strong[ArithmeticMethod]; may be 'default' or 'endofquarter' (see #strong[calendarDuration];): with 'endofquarter', a quarter end stays a quarter end when the calendar duration is added to a datetime.
 
 
 == Example

@@ -40,7 +40,7 @@ Réglez <b>Temps d'arrêt (s)</b> sur environ 5 dans l'onglet Modèle et appuyez
 
 <b>Choisir un solveur</b> 
 
-Ouvrez l'onglet Modèle et réglez le <b>Solveur</b>. La valeur par défaut (discrete) conserve le moteur à pas fixe. Choisissez <b>ode4</b> pour une intégration Runge-Kutta d'ordre quatre à pas fixe, plus précise qu'Euler au même pas. Choisissez <b>ode45</b> pour un pas adaptatif piloté par les tolérances. Quand un solveur adaptatif est sélectionné, réglez <b>Tolérance relative</b> et <b>Tolérance absolue</b>, ainsi qu'un plafond optionnel <b>Pas maximal (0 = auto)</b>. Des tolérances plus serrées donnent une trajectoire plus précise au prix de plus de sous-pas. Voir <b>nflow\_solvers</b> pour la liste complète et la correspondance de chaque solveur avec le code C et Rust généré. 
+Ouvrez l'onglet Modèle et réglez le <b>Solveur</b>. La valeur par défaut (discrète) conserve le moteur à pas fixe. Choisissez <b>ode4</b> pour une intégration Runge-Kutta d'ordre quatre à pas fixe, plus précise qu'Euler au même pas. Choisissez <b>ode45</b> pour un pas adaptatif piloté par les tolérances. Quand un solveur adaptatif est sélectionné, réglez <b>Tolérance relative</b> et <b>Tolérance absolue</b>, ainsi qu'un plafond optionnel <b>Pas maximal (0 = auto)</b>. Des tolérances plus serrées donnent une trajectoire plus précise au prix de plus de sous-pas. Voir <b>nflow\_solvers</b> pour la liste complète et la correspondance de chaque solveur avec le code C et Rust généré. 
 
 
 <img src="nflow_tutorial_continuous_solver.png" width="260"/>

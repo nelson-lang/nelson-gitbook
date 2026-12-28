@@ -29,7 +29,7 @@ Crée une ligne primitive.
 
  #strong[line(x, y, z)]; crée une ligne en coordonnées tridimensionnelles.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.line.properties>)[proprietes de line]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.line.properties>)[proprietes de line]; pour la liste complète des propriétés.
 
  #strong[BeingDeleted]; Indicateur signalant que l'objet est en cours de suppression.
 
@@ -82,7 +82,7 @@ view(3)
   [1.0.0], [version initiale],
   [1.7.0], [Ajout des callbacks CreateFcn, DeleteFcn.],
   [--], [Ajout de la propriété BeingDeleted.],
-  [--], [Ajout des proprietes polaires de ligne.],
+  [--], [Ajout des propriétés polaires de ligne.],
 )
 
 // Auteur: Allan CORNET

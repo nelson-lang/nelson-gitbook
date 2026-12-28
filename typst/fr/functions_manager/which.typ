@@ -8,6 +8,7 @@ Localise les fonctions et intégrées.
 
 - #raw("which(function_name)");
 - #raw("p = which(function_name)");
+- #raw("p = which('file>local_function')");
 - #raw("c = which(function_name, '-all')");
 - #raw("m = which(function_name, '-module')");
 
@@ -24,6 +25,8 @@ Localise les fonctions et intégrées.
 == Description
 
 #strong[which]; retourne le chemin d'une fonction ou d'une intégrée.
+
+ #strong[which('file\>local\_function')]; retourne le chemin du fichier qui définit cette fonction locale, ou une chaîne vide si le fichier n'a pas de fonction locale de ce nom. C'est la forme utilisée par #strong[dbstop];, #strong[dbstatus]; et l'affichage de la pile d'appels.
 
 
 == Exemple
@@ -47,6 +50,7 @@ m = which('cos', '-module')
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
+  [2.0.0], [forme file\>local\_function.],
 )
 
 // Auteur: Allan CORNET

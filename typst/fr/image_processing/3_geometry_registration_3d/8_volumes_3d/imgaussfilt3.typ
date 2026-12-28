@@ -14,19 +14,19 @@ Filtre un volume 3-D avec un noyau gaussien.
 
 == Argument d'entrée
 
-/ A: Volume 3-D numerique ou logique. Les volumes numeriques complexes sont filtres en appliquant le meme noyau separable aux parties reelle et imaginaire.
-/ sigma: Ecart-type du noyau gaussien. Il peut etre un scalaire positif ou un vecteur a trois elements. La valeur par defaut est 0.5.
-/ 'FilterSize': Scalaire impair positif ou vecteur a trois elements qui definit la taille du noyau. Par defaut, la taille est deduite de sigma.
+/ A: Volume 3-D numérique ou logique. Les volumes numériques complexes sont filtrés en appliquant le même noyau separable aux parties réelle et imaginaire.
+/ sigma: Écart-type du noyau gaussien. Il peut être un scalaire positif ou un vecteur à trois éléments. La valeur par défaut est 0.5.
+/ 'FilterSize': Scalaire impair positif ou vecteur à trois éléments qui définit la taille du noyau. Par défaut, la taille est déduite de sigma.
 / 'Padding': Mode de gestion des bords : 'replicate', 'symmetric', 'circular', ou une valeur scalaire finie de remplissage.
-/ 'FilterDomain': Accepte pour compatibilite. L'implementation courante utilise une convolution separable spatiale.
+/ 'FilterDomain': Accepte pour compatibilité. L'implémentation courante utilise une convolution separable spatiale.
 
 == Argument de sortie
 
-/ B: Volume 3-D filtre, de meme taille que A.
+/ B: Volume 3-D filtre, de même taille que A.
 
 == Description
 
-Filtre un volume 3-D numerique ou logique avec un noyau gaussien separable. Les volumes numeriques complexes sont pris en charge en filtrant de facon coherente les parties reelle et imaginaire. Sigma peut etre scalaire ou un vecteur a trois elements. Padding peut valoir replicate, symmetric, circular, ou une valeur scalaire finie.
+Filtre un volume 3-D numérique ou logique avec un noyau gaussien separable. Les volumes numériques complexes sont pris en charge en filtrant de façon cohérente les parties réelle et imaginaire. Sigma peut être scalaire ou un vecteur à trois éléments. Padding peut valoir replicate, symmetric, circular, ou une valeur scalaire finie.
 
 
 == Exemple

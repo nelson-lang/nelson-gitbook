@@ -1,6 +1,6 @@
 # isbetween
 
-Determine les elements compris entre des bornes inferieure et superieure.
+Détermine les éléments compris entre des bornes inférieure et supérieure.
 
 ## 📝 Syntaxe
 
@@ -11,7 +11,7 @@ Determine les elements compris entre des bornes inferieure et superieure.
 ## 📥 Argument d'entrée
 
 - A - tableau ou table.
-- lower, upper - bornes inferieure et superieure.
+- lower, upper - bornes inférieure et supérieure.
 - intervalType - 'closed', 'open', 'openleft', 'openright', 'closedleft' ou 'closedright'.
 - name, value - Pour les tables, prend en charge 'DataVariables' et 'OutputFormat'.
 
@@ -22,7 +22,7 @@ Determine les elements compris entre des bornes inferieure et superieure.
 ## 📄 Description
 
 
-<b>isbetween</b> renvoie true lorsque <b>A</b> est dans l'intervalle defini par <b>lower</b> et <b>upper</b>. L'intervalle par defaut est ferme.
+<b>isbetween</b> renvoie true lorsque <b>A</b> est dans l'intervalle défini par <b>lower</b> et <b>upper</b>. L'intervalle par défaut est fermé.
 
 ## 💡 Exemples
 

@@ -1,6 +1,6 @@
 # dummyvar
 
-Cree des variables indicatrices depuis des variables de groupe.
+Crée des variables indicatrices depuis des variables de groupe.
 
 ## 📝 Syntaxe
 
@@ -9,9 +9,9 @@ Cree des variables indicatrices depuis des variables de groupe.
 ## 📄 Description
 
 
-<b>dummyvar</b> cree une matrice numerique de colonnes indicatrices pour les variables de groupe dans <b>group</b>. 
+<b>dummyvar</b> crée une matrice numérique de colonnes indicatrices pour les variables de groupe dans <b>group</b>. 
 
-Chaque colonne de matrice numerique, vecteur categoriel, vecteur texte ou element de cellule dans <b>group</b> contribue un bloc de variables indicatrices. Les valeurs de groupe manquantes produisent des lignes <b>NaN</b> dans leur bloc.
+Chaque colonne de matrice numérique, vecteur catégoriel, vecteur texte ou élément de cellule dans <b>group</b> contribue un bloc de variables indicatrices. Les valeurs de groupe manquantes produisent des lignes <b>NaN</b> dans leur bloc.
 
 ## 💡 Exemple
 

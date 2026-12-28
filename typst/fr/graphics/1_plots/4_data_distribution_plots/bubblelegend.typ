@@ -2,7 +2,7 @@
 
 = bubblelegend <graphics:1_plots.4_data_distribution_plots.bubblelegend>
 
-Ajoute une legende de taille de bulles.
+Ajoute une légende de taille de bulles.
 
 == Syntaxe
 
@@ -13,23 +13,23 @@ Ajoute une legende de taille de bulles.
 
 == Argument d'entrée
 
-/ title: Texte du titre de la legende.
+/ title: Texte du titre de la légende.
 / propertyName, propertyValue: Paires nom-valeur pour l'objet bubblelegend.
 
 == Argument de sortie
 
-/ bl: Objet graphique de legende de bulles.
+/ bl: Objet graphique de légende de bulles.
 
 == Description
 
-#strong[bubblelegend]; cree un objet graphique #strong[bubblelegend];.
+#strong[bubblelegend]; crée un objet graphique #strong[bubblelegend];.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.bubblelegend.properties>)[proprietes de bubblelegend]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.bubblelegend.properties>)[proprietes de bubblelegend]; pour la liste complète des propriétés.
 
 
 == Exemple
 
-Ajouter une legende pour les tailles de bulles.
+Ajouter une légende pour les tailles de bulles.
 
 ``````matlab
 figure();

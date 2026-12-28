@@ -2,7 +2,7 @@
 
 = rowfilter <parquet:rowfilter>
 
-Creer une expression de filtre de lignes.
+Créer une expression de filtre de lignes.
 
 == Syntaxe
 
@@ -12,9 +12,9 @@ Creer une expression de filtre de lignes.
 
 == Argument d'entrée
 
-/ names: noms de variables specifies comme tableau de chaines ou cellule de vecteurs de caracteres.
-/ T: une table ou timetable dont les noms de variables sont utilises par le filtre.
-/ info: un objet #strong[nelson.io.parquet.ParquetInfo]; dont les noms de variables sont utilises par le filtre.
+/ names: noms de variables spécifiés comme tableau de chaînes ou cellule de vecteurs de caractères.
+/ T: une table ou timetable dont les noms de variables sont utilisés par le filtre.
+/ info: un objet #strong[nelson.io.parquet.ParquetInfo]; dont les noms de variables sont utilisés par le filtre.
 
 == Argument de sortie
 
@@ -22,11 +22,11 @@ Creer une expression de filtre de lignes.
 
 == Description
 
-#strong[rowfilter]; cree un objet filtre qui expose les noms de variables avec la notation par point.
+#strong[rowfilter]; crée un objet filtre qui expose les noms de variables avec la notation par point.
 
- Utilisez les operateurs relationnels #strong[\>];, #strong[\>\=];, #strong[\<];, #strong[\<\=];, #strong[\=\=]; et #strong[\~\=]; pour creer des comparaisons. Utilisez les operateurs logiques #strong[&];, #strong[|]; et #strong[\~]; pour combiner les expressions.
+ Utilisez les opérateurs relationnels #strong[\>];, #strong[\>\=];, #strong[\<];, #strong[\<\=];, #strong[\=\=]; et #strong[\~\=]; pour créer des comparaisons. Utilisez les opérateurs logiques #strong[&];, #strong[|]; et #strong[\~]; pour combiner les expressions.
 
- L'objet obtenu peut etre passe a #strong[parquetread]; ou #strong[parquetDatastore]; avec la paire nom-valeur #strong[RowFilter];. Il peut aussi etre applique directement a une table avec #strong[rf.apply(T)];.
+ L'objet obtenu peut être passé à #strong[parquetread]; ou #strong[parquetDatastore]; avec la paire nom-valeur #strong[RowFilter];. Il peut aussi être appliqué directement a une table avec #strong[rf.apply(T)];.
 
 
 == Exemples

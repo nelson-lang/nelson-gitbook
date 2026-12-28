@@ -14,6 +14,8 @@ switch statement.
 
  #strong[otherwise]; clause is optional.
 
+ A case matches text when both are text with the same characters, and a one-element value when both are equal, compared exactly whatever their classes: #strong[int8(3)]; does not match #strong[3.4];, #strong['a']; matches #strong[97];, NaN matches nothing. A cell case matches when one of its elements matches. Comparing a string with a value that is not text is an error.
+
 
 == Examples
 
@@ -51,6 +53,7 @@ demo_switch('?')
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [Exact comparison across classes; a string compared with a value that is not text is an error.],
 )
 
 // Author: Allan CORNET

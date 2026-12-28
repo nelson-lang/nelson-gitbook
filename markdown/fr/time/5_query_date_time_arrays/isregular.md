@@ -1,6 +1,6 @@
 # isregular
 
-Teste si des valeurs datetime sont regulierement espacees.
+Teste si des valeurs datetime sont régulièrement espacées.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Teste si des valeurs datetime sont regulierement espacees.
 
 ## 📥 Argument d'entrée
 
-- inputs - Un tableau datetime et un selecteur optionnel comme years, quarters, months, weeks ou days.
+- inputs - Un tableau datetime et un sélecteur optionnel comme years, quarters, months, weeks ou days.
 
 ## 📤 Argument de sortie
 
@@ -18,11 +18,13 @@ Teste si des valeurs datetime sont regulierement espacees.
 ## 📄 Description
 
 
-Teste si des valeurs datetime sont regulierement espacees. 
+Teste si des valeurs datetime sont régulièrement espacées. 
 
-Sans unite, la regularite est testee sur les differences de dates serie. Avec une unite calendaire, la fonction compare les indices d unite. 
+Sans unité, la régularité est testée sur les différences de dates série. Avec une unité calendaire, la fonction compare les indices d unité. 
 
-Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
+Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion. 
+
+L'unité peut aussi être 'endofmonth' (chaque date en fin de mois, à un nombre constant de mois d'écart) ou 'endofquarter' (chaque date en fin de trimestre, à un nombre constant de trimestres d'écart).
 
 ## 💡 Exemple
 

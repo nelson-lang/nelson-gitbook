@@ -1,69 +1,69 @@
 # stem properties
 
-Proprietes de l'objet graphique stem.
+Propriétés de l'objet graphique stem.
 
 ## 📄 Description
 
 
-Cette page documente les proprietes visibles retournees par properties pour un objet graphique stem. 
+Cette page documente les propriétés visibles retournées par properties pour un objet graphique stem. 
 
 | Propriete | Action | Type et valeurs prises en charge | 
 | --- | --- | --- | 
-| **Annotation** | met a jour les metadonnees d'annotation utilisees par l'inspection d'objet. | Type: objet d'annotation graphique ou handle vide. Valeurs prises en charge: objet annotation associe a l'element graphique, ou handle graphique vide. | 
-| **BaseLine** | stocke l'objet graphique de ligne de base lorsqu'il est associe au trace stem. | Type: handle d'objet graphique. Valeurs prises en charge: vecteur vide ou handle de ligne de base. | 
-| **BaseValue** | definit la valeur z de depart des tiges. | Type: scalaire numerique. Valeurs prises en charge: scalaire fini. | 
-| **BeingDeleted** | Nelson calcule cette valeur; les operations graphiques la mettent a jour. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: 'off' ou 'on'. | 
-| **BusyAction** | controle si un callback interruptif est place en file ou annule. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: 'queue' ou 'cancel'. | 
-| **ButtonDownFcn** | s'execute lorsque l'objet recoit un evenement de bouton souris. | Type: valeur de callback. Valeurs prises en charge: [], handle de fonction, vecteur de caracteres, chaine scalaire ou tableau de cellules de callback. | 
-| **Children** | les operations de parentage mettent a jour le vecteur. | Type: vecteur de handles d'objets graphiques. Valeurs prises en charge: vecteur vide ou handles enfants. | 
-| **Clipping** | controle le decoupage aux limites des axes. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: 'on' ou 'off'. | 
-| **Color** | definit la couleur des lignes de tige et la couleur de marqueur par defaut. | Type: valeur de couleur. Valeurs prises en charge: nom court de couleur, triplet RGB avec valeurs dans [0,1], ou couleur hexadecimale. | 
-| **ColorMode** | 'auto' laisse Nelson choisir la couleur depuis l'ordre de couleurs des axes; 'manual' conserve la valeur affectee. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: 'auto' ou 'manual'. | 
-| **ContextMenu** | attache le menu utilise par les actions de clic contextuel. | Type: handle scalaire d'objet graphique. Valeurs prises en charge: [] ou handle uicontextmenu. | 
-| **CreateFcn** | s'execute lorsque l'objet est cree. | Type: valeur de callback. Valeurs prises en charge: [], handle de fonction, vecteur de caracteres, chaine scalaire ou tableau de cellules de callback. | 
-| **DataTipTemplate** | met a jour le contenu utilise pour les infobulles de donnees interactives. | Type: objet de modele d'infobulle ou handle vide. Valeurs prises en charge: modele d'infobulle detenu par l'element graphique, ou handle graphique vide. | 
-| **DeleteFcn** | s'execute lorsque l'objet est supprime. | Type: valeur de callback. Valeurs prises en charge: [], handle de fonction, vecteur de caracteres, chaine scalaire ou tableau de cellules de callback. | 
-| **DisplayName** | definit le libelle utilise par les legendes et inspecteurs d'objet. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: toute valeur texte. | 
-| **HandleVisibility** | controle si le handle est retourne par les fonctions de recherche de handles. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: 'on' ou 'off'. | 
-| **HitTest** | controle si l'objet peut recevoir les evenements souris. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: 'on' ou 'off'. | 
-| **Interruptible** | controle si les callbacks peuvent etre interrompus. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: 'on' ou 'off'. | 
-| **LineStyle** | definit le style des lignes de tige. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: '-', '--', ':', '-.' ou 'none'. | 
-| **LineStyleMode** | 'auto' laisse Nelson choisir le style de ligne; 'manual' conserve la valeur affectee. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: 'auto' ou 'manual'. | 
-| **LineWidth** | definit l'epaisseur des lignes de tige. | Type: scalaire numerique. Valeurs prises en charge: scalaire fini non negatif en points. | 
-| **Marker** | definit le marqueur affiche pour chaque point. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: symboles de marqueur tels que 'o', '+', '\*', '.', 'x', 's', 'd', '^', 'v', '>', '<', 'p', 'h' ou 'none'. | 
-| **MarkerEdgeColor** | definit la couleur du bord des marqueurs. | Type: valeur de couleur ou texte de mode. Valeurs prises en charge: 'auto', 'none', nom court de couleur, triplet RGB avec valeurs dans [0,1], ou couleur hexadecimale. | 
-| **MarkerFaceColor** | definit la couleur de remplissage des marqueurs. | Type: valeur de couleur ou texte de mode. Valeurs prises en charge: 'auto', 'none', nom court de couleur, triplet RGB avec valeurs dans [0,1], ou couleur hexadecimale. | 
-| **MarkerMode** | 'auto' laisse Nelson choisir le marqueur; 'manual' conserve la valeur affectee. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: 'auto' ou 'manual'. | 
-| **MarkerSize** | definit la taille des marqueurs. | Type: scalaire numerique. Valeurs prises en charge: scalaire fini non negatif en points. | 
-| **Parent** | definit le parent graphique. | Type: handle scalaire d'objet graphique. Valeurs prises en charge: handle axes ou hggroup. | 
-| **PickableParts** | controle quelles parties visibles peuvent recevoir les evenements souris. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: 'visible', 'all' ou 'none'. | 
-| **Selected** | marque l'objet comme selectionne. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: 'on' ou 'off'. | 
-| **SelectionHighlight** | controle la surbrillance de selection. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: 'on' ou 'off'. | 
-| **SeriesIndex** | stocke l'indice de serie utilise avec l'ordre de style des axes. | Type: scalaire numerique. Valeurs prises en charge: scalaire fini positif. | 
-| **ShowBaseLine** | controle si une ligne de base est affichee lorsque le rendu la prend en charge. | Type: valeur on/off. Valeurs prises en charge: 'on', 'off', true ou false. | 
-| **SourceTable** | stocke la table source pour les entrees basees sur table. | Type: valeur de donnees de type table ou valeur vide. Valeurs prises en charge: [] ou conteneur de donnees source. | 
-| **Tag** | stocke un identifiant texte defini par l'utilisateur. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: toute valeur texte. | 
+| **Annotation** | met à jour les métadonnées d'annotation utilisées par l'inspection d'objet. | Type: objet d'annotation graphique ou handle vide. Valeurs prises en charge: objet annotation associée à l'élément graphique, ou handle graphique vide. | 
+| **BaseLine** | stocke l'objet graphique de ligne de base lorsqu'il est associé au trace stem. | Type: handle d'objet graphique. Valeurs prises en charge: vecteur vide ou handle de ligne de base. | 
+| **BaseValue** | définit la valeur z de départ des tiges. | Type: scalaire numérique. Valeurs prises en charge: scalaire fini. | 
+| **BeingDeleted** | Nelson calcule cette valeur; les opérations graphiques la mettent à jour. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: 'off' ou 'on'. | 
+| **BusyAction** | contrôle si un callback interruptif est placé en file ou annule. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: 'queue' ou 'cancel'. | 
+| **ButtonDownFcn** | s'exécute lorsque l'objet reçoit un événement de bouton souris. | Type: valeur de callback. Valeurs prises en charge: [], handle de fonction, vecteur de caractères, chaîne scalaire ou tableau de cellules de callback. | 
+| **Children** | les opérations de parentage mettent à jour le vecteur. | Type: vecteur de handles d'objets graphiques. Valeurs prises en charge: vecteur vide ou handles enfants. | 
+| **Clipping** | contrôle le decoupage aux limites des axes. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: 'on' ou 'off'. | 
+| **Color** | définit la couleur des lignes de tige et la couleur de marqueur par défaut. | Type: valeur de couleur. Valeurs prises en charge: nom court de couleur, triplet RGB avec valeurs dans [0,1], ou couleur hexadécimale. | 
+| **ColorMode** | 'auto' laisse Nelson choisir la couleur depuis l'ordre de couleurs des axes; 'manual' conserve la valeur affectée. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: 'auto' ou 'manual'. | 
+| **ContextMenu** | attache le menu utilisé par les actions de clic contextuel. | Type: handle scalaire d'objet graphique. Valeurs prises en charge: [] ou handle uicontextmenu. | 
+| **CreateFcn** | s'exécute lorsque l'objet est créé. | Type: valeur de callback. Valeurs prises en charge: [], handle de fonction, vecteur de caractères, chaîne scalaire ou tableau de cellules de callback. | 
+| **DataTipTemplate** | met à jour le contenu utilisé pour les infobulles de données interactives. | Type: objet de modèle d'infobulle ou handle vide. Valeurs prises en charge: modèle d'infobulle détenu par l'élément graphique, ou handle graphique vide. | 
+| **DeleteFcn** | s'exécute lorsque l'objet est supprimé. | Type: valeur de callback. Valeurs prises en charge: [], handle de fonction, vecteur de caractères, chaîne scalaire ou tableau de cellules de callback. | 
+| **DisplayName** | définit le libellé utilisé par les légendes et inspecteurs d'objet. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: toute valeur texte. | 
+| **HandleVisibility** | contrôle si le handle est retourné par les fonctions de recherche de handles. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: 'on' ou 'off'. | 
+| **HitTest** | contrôle si l'objet peut recevoir les événements souris. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: 'on' ou 'off'. | 
+| **Interruptible** | contrôle si les callbacks peuvent être interrompus. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: 'on' ou 'off'. | 
+| **LineStyle** | définit le style des lignes de tige. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: '-', '--', ':', '-.' ou 'none'. | 
+| **LineStyleMode** | 'auto' laisse Nelson choisir le style de ligne; 'manual' conserve la valeur affectée. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: 'auto' ou 'manual'. | 
+| **LineWidth** | définit l'épaisseur des lignes de tige. | Type: scalaire numérique. Valeurs prises en charge: scalaire fini non négatif en points. | 
+| **Marker** | définit le marqueur affiché pour chaque point. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: symboles de marqueur tels que 'o', '+', '\*', '.', 'x', 's', 'd', '^', 'v', '>', '<', 'p', 'h' ou 'none'. | 
+| **MarkerEdgeColor** | définit la couleur du bord des marqueurs. | Type: valeur de couleur ou texte de mode. Valeurs prises en charge: 'auto', 'none', nom court de couleur, triplet RGB avec valeurs dans [0,1], ou couleur hexadécimale. | 
+| **MarkerFaceColor** | définit la couleur de remplissage des marqueurs. | Type: valeur de couleur ou texte de mode. Valeurs prises en charge: 'auto', 'none', nom court de couleur, triplet RGB avec valeurs dans [0,1], ou couleur hexadécimale. | 
+| **MarkerMode** | 'auto' laisse Nelson choisir le marqueur; 'manual' conserve la valeur affectée. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: 'auto' ou 'manual'. | 
+| **MarkerSize** | définit la taille des marqueurs. | Type: scalaire numérique. Valeurs prises en charge: scalaire fini non négatif en points. | 
+| **Parent** | définit le parent graphique. | Type: handle scalaire d'objet graphique. Valeurs prises en charge: handle axes ou hggroup. | 
+| **PickableParts** | contrôle quelles parties visibles peuvent recevoir les événements souris. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: 'visible', 'all' ou 'none'. | 
+| **Selected** | marque l'objet comme sélectionne. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: 'on' ou 'off'. | 
+| **SelectionHighlight** | contrôle la surbrillance de sélection. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: 'on' ou 'off'. | 
+| **SeriesIndex** | stocke l'indice de série utilisé avec l'ordre de style des axes. | Type: scalaire numérique. Valeurs prises en charge: scalaire fini positif. | 
+| **ShowBaseLine** | contrôle si une ligne de base est affichée lorsque le rendu la prend en charge. | Type: valeur on/off. Valeurs prises en charge: 'on', 'off', true ou false. | 
+| **SourceTable** | stocke la table source pour les entrées basées sur table. | Type: valeur de données de type table ou valeur vide. Valeurs prises en charge: [] ou conteneur de données source. | 
+| **Tag** | stocke un identifiant texte défini par l'utilisateur. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: toute valeur texte. | 
 | **Type** | identifie le type de l'objet graphique. | Type: texte scalaire en lecture seule. Valeurs prises en charge: 'stem'. | 
-| **UserData** | stocke des donnees definies par l'utilisateur et associees a l'objet. | Type: toute valeur Nelson. Valeurs prises en charge: toute valeur. | 
-| **Visible** | controle la visibilite de l'objet. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: 'on' ou 'off'. | 
-| **XData** | definit les coordonnees x des points stem. | Type: vecteur numerique. Valeurs prises en charge: valeurs numeriques finies ou non finies. | 
-| **XDataMode** | 'auto' laisse Nelson generer les donnees x; 'manual' conserve les donnees affectees. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: 'auto' ou 'manual'. | 
-| **XDataSource** | stocke l'expression d'espace de travail utilisee comme source de donnees x. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: toute valeur texte ou ''. | 
-| **XVariable** | stocke la variable source utilisee pour les donnees x. | Type: texte, numerique ou valeur vide. Valeurs prises en charge: nom de variable, indice ou valeur vide. | 
-| **YData** | definit les coordonnees y des points stem. | Type: vecteur numerique. Valeurs prises en charge: valeurs numeriques finies ou non finies. | 
-| **YDataMode** | 'auto' laisse Nelson generer les donnees y; 'manual' conserve les donnees affectees. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: 'auto' ou 'manual'. | 
-| **YDataSource** | stocke l'expression d'espace de travail utilisee comme source de donnees y. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: toute valeur texte ou ''. | 
-| **YVariable** | stocke la variable source utilisee pour les donnees y. | Type: texte, numerique ou valeur vide. Valeurs prises en charge: nom de variable, indice ou valeur vide. | 
-| **ZData** | definit les coordonnees z des points stem. | Type: vecteur numerique. Valeurs prises en charge: valeurs numeriques finies ou non finies. | 
-| **ZDataMode** | 'auto' laisse Nelson generer les donnees z; 'manual' conserve les donnees affectees. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: 'auto' ou 'manual'. | 
-| **ZDataSource** | stocke l'expression d'espace de travail utilisee comme source de donnees z. | Type: texte scalaire ou vecteur ligne de caracteres. Valeurs prises en charge: toute valeur texte ou ''. | 
-| **ZVariable** | stocke la variable source utilisee pour les donnees z. | Type: texte, numerique ou valeur vide. Valeurs prises en charge: nom de variable, indice ou valeur vide. | 
+| **UserData** | stocke des données définies par l'utilisateur et associées à l'objet. | Type: toute valeur Nelson. Valeurs prises en charge: toute valeur. | 
+| **Visible** | contrôle la visibilité de l'objet. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: 'on' ou 'off'. | 
+| **XData** | définit les coordonnées x des points stem. | Type: vecteur numérique. Valeurs prises en charge: valeurs numériques finies ou non finies. | 
+| **XDataMode** | 'auto' laisse Nelson générer les données x; 'manual' conserve les données affectées. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: 'auto' ou 'manual'. | 
+| **XDataSource** | stocke l'expression d'espace de travail utilisée comme source de données x. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: toute valeur texte ou ''. | 
+| **XVariable** | stocke la variable source utilisée pour les données x. | Type: texte, numérique ou valeur vide. Valeurs prises en charge: nom de variable, indice ou valeur vide. | 
+| **YData** | définit les coordonnées y des points stem. | Type: vecteur numérique. Valeurs prises en charge: valeurs numériques finies ou non finies. | 
+| **YDataMode** | 'auto' laisse Nelson générer les données y; 'manual' conserve les données affectées. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: 'auto' ou 'manual'. | 
+| **YDataSource** | stocke l'expression d'espace de travail utilisée comme source de données y. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: toute valeur texte ou ''. | 
+| **YVariable** | stocke la variable source utilisée pour les données y. | Type: texte, numérique ou valeur vide. Valeurs prises en charge: nom de variable, indice ou valeur vide. | 
+| **ZData** | définit les coordonnées z des points stem. | Type: vecteur numérique. Valeurs prises en charge: valeurs numériques finies ou non finies. | 
+| **ZDataMode** | 'auto' laisse Nelson générer les données z; 'manual' conserve les données affectées. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: 'auto' ou 'manual'. | 
+| **ZDataSource** | stocke l'expression d'espace de travail utilisée comme source de données z. | Type: texte scalaire ou vecteur ligne de caractères. Valeurs prises en charge: toute valeur texte ou ''. | 
+| **ZVariable** | stocke la variable source utilisée pour les données z. | Type: texte, numérique ou valeur vide. Valeurs prises en charge: nom de variable, indice ou valeur vide. | 
 
 
 
 ## 💡 Exemple
 
-Inspecter les proprietes stem.
+Inspecter les propriétés stem.
 
 ```matlab
 h = stem(1:3);

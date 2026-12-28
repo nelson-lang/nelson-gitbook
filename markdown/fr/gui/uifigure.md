@@ -1,6 +1,6 @@
 # uifigure
 
-Cree une figure pour des interfaces utilisateur.
+Crée une figure pour des interfaces utilisateur.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Cree une figure pour des interfaces utilisateur.
 
 ## 📥 Argument d'entrée
 
-- Name, Value - Paires nom-valeur de proprietes de figure. uifigure applique MenuBar = 'none', ToolBar = 'none', NumberTitle = 'off', Resize = 'on', WindowStyle = 'normal' et une taille par defaut de 560 par 420 pixels avant les proprietes fournies.
+- Name, Value - Paires nom-valeur de propriétés de figure. uifigure applique MenuBar = 'none', ToolBar = 'none', NumberTitle = 'off', Resize = 'on', WindowStyle = 'normal' et une taille par défaut de 560 par 420 pixels avant les propriétés fournies.
 
 ## 📤 Argument de sortie
 
@@ -18,9 +18,9 @@ Cree une figure pour des interfaces utilisateur.
 ## 📄 Description
 
 
-uifigure cree une figure graphique configuree pour les boites de dialogue et controles d'interface. Le handle retourne peut etre utilise avec get, set, close, delete et comme parent des fonctions de dialogue UI. 
+uifigure crée une figure graphique configurée pour les boîtes de dialogue et contrôles d'interface. Le handle retourne peut être utilisé avec get, set, close, delete et comme parent des fonctions de dialogue UI. 
 
-Les proprietes prises en charge sont les proprietes de figure disponibles dans Nelson, dont 'Name', 'Position', 'Visible', 'WindowStyle', 'Resize', 'Color', 'Tag' et les proprietes de callback.
+Les propriétés prises en charge sont les propriétés de figure disponibles dans Nelson, dont 'Name', 'Position', 'Visible', 'WindowStyle', 'Resize', 'Color', 'Tag' et les propriétés de callback.
 
 ## 💡 Exemples
 
@@ -34,7 +34,7 @@ uislider(f, 'Position', [210 110 150 3], 'Value', 55);
 drawnow();
 ```
 <img src="uifigure_example.svg" align="middle"/>
-Creer une figure UI modale nommee.
+Créer une figure UI modale nommée.
 
 ```matlab
 f = uifigure('Name', 'Results', 'WindowStyle', 'modal');

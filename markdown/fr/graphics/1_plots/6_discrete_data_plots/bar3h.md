@@ -16,9 +16,9 @@ Afficher un diagramme en barres horizontales 3-D.
 
 ## 📥 Argument d'entrée
 
-- Y - Vecteur ou matrice numerique des longueurs de barres.
+- Y - Vecteur ou matrice numérique des longueurs de barres.
 - Z - positions des lignes de barres.
-- width - Largeur relative des barres. La valeur par defaut est 0.8.
+- width - Largeur relative des barres. La valeur par défaut est 0.8.
 - color - nom de couleur ou nom court de couleur pour les faces.
 
 ## 📤 Argument de sortie
@@ -30,11 +30,13 @@ Afficher un diagramme en barres horizontales 3-D.
 
 <b>bar3h</b> affiche des barres 3-D horizontales qui partent de x = 0. 
 
-Utiliser <b>'grouped'</b> pour grouper les colonnes de matrice a chaque position de ligne et <b>'stacked'</b> pour les empiler.
+Utiliser <b>'grouped'</b> pour grouper les colonnes de matrice à chaque position de ligne et <b>'stacked'</b> pour les empiler. 
+
+Les limites et graduations x suivent les colonnes et les graduations z les lignes ; les limites y et z et les graduations y restent automatiques et suivent donc les données et la taille des axes.
 
 ## 💡 Exemples
 
-Barres horizontales 3-D detachees depuis une matrice.
+Barres horizontales 3-D détachées depuis une matrice.
 
 ```matlab
 f = figure();
@@ -91,7 +93,7 @@ bar3h(z, y, 1, "r");
 
 ```
 <img src="bar3h_6.svg" align="middle"/>
-Barres horizontales 3-D groupees.
+Barres horizontales 3-D groupées.
 
 ```matlab
 f = figure();
@@ -100,7 +102,7 @@ bar3h(y, 'grouped');
 
 ```
 <img src="bar3h_7.svg" align="middle"/>
-Barres horizontales 3-D empilees avec valeurs positives et negatives.
+Barres horizontales 3-D empilées avec valeurs positives et négatives.
 
 ```matlab
 f = figure();

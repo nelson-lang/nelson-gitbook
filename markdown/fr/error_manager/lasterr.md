@@ -1,6 +1,6 @@
 # lasterr
 
-Retourne ou definit le dernier message d'erreur.
+Retourne ou définit le dernier message d'erreur.
 
 ## 📝 Syntaxe
 
@@ -11,22 +11,22 @@ Retourne ou definit le dernier message d'erreur.
 
 ## 📥 Argument d'entrée
 
-- msg - message d'erreur : chaine de caracteres.
-- id - identifiant d'erreur : chaine de caracteres.
+- msg - message d'erreur : chaîne de caractères.
+- id - identifiant d'erreur : chaîne de caractères.
 
 ## 📤 Argument de sortie
 
-- msg - dernier message d'erreur : chaine de caracteres.
-- id - dernier identifiant d'erreur : chaine de caracteres.
+- msg - dernier message d'erreur : chaîne de caractères.
+- id - dernier identifiant d'erreur : chaîne de caractères.
 
 ## 📄 Description
 
 
-<b>msg = lasterr()</b> retourne le message de la derniere erreur enregistree. 
+<b>msg = lasterr()</b> retourne le message de la dernière erreur enregistrée. 
 
 <b>[msg, id] = lasterr()</b> retourne aussi l'identifiant de l'erreur. 
 
-<b>lasterr(msg)</b> et <b>lasterr(msg, id)</b> definissent le dernier message d'erreur (et l'identifiant), et retournent le message precedent.
+<b>lasterr(msg)</b> et <b>lasterr(msg, id)</b> définissent le dernier message d'erreur (et l'identifiant), et retournent le message précédent.
 
 ## 💡 Exemple
 

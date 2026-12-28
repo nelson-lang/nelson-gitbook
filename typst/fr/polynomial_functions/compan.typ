@@ -10,19 +10,19 @@ Matrice compagnon.
 
 == Argument d'entrée
 
-/ c: un vecteur de coefficients polynomiaux, en puissances decroissantes.
+/ c: un vecteur de coefficients polynomiaux, en puissances décroissantes.
 
 == Argument de sortie
 
-/ A: la matrice compagnon dont la premiere ligne est #strong[-c(2:end) \/ c(1)]; et dont la premiere sous-diagonale vaut un.
+/ A: la matrice compagnon dont la première ligne est #strong[-c(2:end) \/ c(1)]; et dont la première sous-diagonale vaut un.
 
 == Description
 
-#strong[compan]; retourne la matrice compagnon du polynome dont les coefficients sont #strong[c];.
+#strong[compan]; retourne la matrice compagnon du polynôme dont les coefficients sont #strong[c];.
 
- Les valeurs propres de la matrice compagnon sont les racines du polynome, donc #strong[eig(compan(c))]; et #strong[roots(c)]; donnent les memes valeurs.
+ Les valeurs propres de la matrice compagnon sont les racines du polynôme, donc #strong[eig(compan(c))]; et #strong[roots(c)]; donnent les mêmes valeurs.
 
- Pour un vecteur de longueur n, le resultat est une matrice (n-1) par (n-1). Un coefficient unique retourne une matrice vide.
+ Pour un vecteur de longueur n, le résultat est une matrice (n-1) par (n-1). Un coefficient unique retourne une matrice vide.
 
 
 == Exemple

@@ -1,6 +1,6 @@
 # gmdistribution
 
-Distribution de melange gaussien.
+Distribution de mélange gaussien.
 
 ## 📝 Syntaxe
 
@@ -14,13 +14,13 @@ Distribution de melange gaussien.
 ## 📄 Description
 
 
-<b>gmdistribution</b> cree un objet de modele de melange gaussien a partir des moyennes, matrices de covariance et proportions optionnelles des composantes. 
+<b>gmdistribution</b> crée un objet de modèle de mélange gaussien à partir des moyennes, matrices de covariance et proportions optionnelles des composantes. 
 
-L'objet prend en charge l'evaluation de densite avec <b>pdf</b>, les probabilites posterieures avec <b>posterior</b>, l'affectation par posteriori maximal avec <b>cluster</b> et l'echantillonnage aleatoire avec <b>random</b>.
+L'objet prend en charge l'évaluation de densité avec <b>pdf</b>, les probabilités posterieures avec <b>posterior</b>, l'affectation par posteriori maximal avec <b>cluster</b> et l'échantillonnage aléatoire avec <b>random</b>.
 
 ## 💡 Exemple
 
-Creer et evaluer un melange a deux composantes.
+Créer et évaluer un mélange a deux composantes.
 
 ```matlab
 gm = gmdistribution([0; 10], cat(3, 1, 4), [0.25 0.75]);

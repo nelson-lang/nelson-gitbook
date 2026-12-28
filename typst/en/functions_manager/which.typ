@@ -8,6 +8,7 @@ Locates functions and built-in.
 
 - #raw("which(function_name)");
 - #raw("p = which(function_name)");
+- #raw("p = which('file>local_function')");
 - #raw("c = which(function_name, '-all')");
 - #raw("m = which(function_name, '-module')");
 
@@ -24,6 +25,8 @@ Locates functions and built-in.
 == Description
 
 #strong[which]; returns the path of a function or a built-in.
+
+ #strong[which('file\>local\_function')]; returns the path of the file that defines this local function, or an empty string when the file has no local function of that name. It is the form used by #strong[dbstop];, #strong[dbstatus]; and the call stack displays.
 
 
 == Example
@@ -47,6 +50,7 @@ m = which('cos', '-module')
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [file\>local\_function form.],
 )
 
 // Author: Allan CORNET

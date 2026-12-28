@@ -2,7 +2,7 @@
 
 = quadgk <special_functions:quadgk>
 
-Evalue numeriquement une integrale par quadrature Gauss-Kronrod.
+Évalue numériquement une intégrale par quadrature Gauss-Kronrod.
 
 == Syntaxe
 
@@ -13,19 +13,19 @@ Evalue numeriquement une integrale par quadrature Gauss-Kronrod.
 == Argument d'entrée
 
 / fun: Integrande : handle de fonction.
-/ a, b: Bornes d'integration. Les bornes complexes finies sont integrees sur des segments droits.
+/ a, b: Bornes d'intégration. Les bornes complexes finies sont intégrées sur des segments droits.
 / name, value: Options : 'RelTol', 'AbsTol', 'Waypoints' et 'MaxIntervalCount'.
 
 == Argument de sortie
 
-/ q: Integrale calculee.
+/ q: Intégrale calculée.
 / errbnd: Borne approximative de l'erreur absolue.
 
 == Description
 
-#strong[quadgk]; integre une integrande scalaire vectorisee avec une quadrature Gauss-Kronrod adaptive.
+#strong[quadgk]; intègre une integrande scalaire vectorisée avec une quadrature Gauss-Kronrod adaptive.
 
- #strong[Waypoints]; decoupe l'integrale en sous-intervalles. Des points complexes definissent un contour polygonal.
+ #strong[Waypoints]; découpe l'intégrale en sous-intervalles. Des points complexes définissent un contour polygonal.
 
 
 == Exemple

@@ -40,7 +40,11 @@ Remove variable from workspace.
 
 <b>clear</b> can also delete handle object if a function handle\_TYPE\_clear is defined. 
 
-<b>clear classes</b> removes live classdef variables and reloads classdef definitions from disk on the next use.
+<b>clear classes</b> removes live classdef variables and reloads classdef definitions from disk on the next use. 
+
+<b>clear</b> with a name containing <b>\*</b> or <b>?</b> removes all the matching variables. A name that matches nothing is ignored. 
+
+<b>clear +pkg/name</b> reloads the package function pkg.name from disk on the next call.
 
 ## 💡 Examples
 

@@ -2,7 +2,7 @@
 
 = split <string:6_join_split_extract.split>
 
-Decoupe le texte aux delimiteurs.
+Découpe le texte aux délimiteurs.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Decoupe le texte aux delimiteurs.
 
 == Description
 
-#strong[split]; Decoupe le texte aux delimiteurs.
+#strong[split]; Découpe le texte aux délimiteurs.
 
 
 == Exemple

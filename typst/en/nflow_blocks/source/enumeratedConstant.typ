@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= enumeratedConstant <nflow_blocks:source.enumeratedConstant>
+= EnumeratedConstant <nflow_blocks:source.EnumeratedConstant>
 
 
-#block-icon(image("enumeratedConstant.svg"))
+#block-icon(image("EnumeratedConstant.svg"))
 
 Outputs a fixed enumeration value (EnumClass documents it, Value is the number).
 
 == Syntax
 
-- #raw("Block type: enumeratedConstant");
+- #raw("Block type: EnumeratedConstant");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Outputs a fixed enumeration value (EnumClass documents it, Value is the number).
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Source], 
-  [Type], [#raw("enumeratedConstant");], 
+  [Type], [#raw("EnumeratedConstant");], 
   [Label], [Enumerated Constant], 
 )
   #strong[Description];
@@ -65,7 +65,7 @@ Outputs a fixed enumeration value (EnumClass documents it, Value is the number).
 
 #table(
   columns: 2,
-  [Block type], [enumeratedConstant], 
+  [Block type], [EnumeratedConstant], 
   [Family], [Source], 
   [Rendered size], [90 x 50], 
   [Phases], [OUTPUT], 
@@ -88,7 +88,7 @@ Outputs a fixed enumeration value (EnumClass documents it, Value is the number).
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/source/enumeratedConstant.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/source/EnumeratedConstant.cpp", title: "Runtime")
 
 
 == Example
@@ -96,7 +96,7 @@ Outputs a fixed enumeration value (EnumClass documents it, Value is the number).
 EnumClass 'Color', Value 7 outputs 7 at every step.
 
 ``````matlab
-d.blocks={ struct('id','e','type','enumeratedConstant','inputs',0,'outputs',1,'params',struct('EnumClass','Color','Value',7)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','e','type','EnumeratedConstant','inputs',0,'outputs',1,'params',struct('EnumClass','Color','Value',7)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','e','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -105,7 +105,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == See also
 
-#nlink(<nflow_blocks:source.constant>)[constant];.
+#nlink(<nflow_blocks:source.Constant>)[Constant];.
 
 == History
 

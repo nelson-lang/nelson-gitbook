@@ -11,16 +11,16 @@ Ou exclusif ensembliste de deux tableaux.
 
 == Argument d'entrée
 
-/ A, B: Tableaux d'entree.
+/ A, B: Tableaux d'entrée.
 
 == Argument de sortie
 
-/ C: Valeurs triees presentes dans un seul des deux tableaux.
+/ C: Valeurs triées présentes dans un seul des deux tableaux.
 / ia, ib: Indices dans #strong[A]; et #strong[B];.
 
 == Description
 
-#strong[setxor(A, B)]; retourne les valeurs presentes dans #strong[A]; ou #strong[B];, mais pas dans les deux.
+#strong[setxor(A, B)]; retourne les valeurs présentes dans #strong[A]; ou #strong[B];, mais pas dans les deux.
 
 
 == Exemple

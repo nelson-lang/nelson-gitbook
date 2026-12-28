@@ -1,6 +1,6 @@
 # netcdf.defVlen
 
-Definit un type tableau de longueur variable netCDF.
+Définit un type tableau de longueur variable netCDF.
 
 ## 📝 Syntaxe
 
@@ -8,21 +8,21 @@ Definit un type tableau de longueur variable netCDF.
 
 ## 📥 Argument d'entrée
 
-- ncid - Identifiant numerique d'un fichier ou groupe netCDF ouvert.
-- xtype - Constante numerique de type netCDF.
+- ncid - Identifiant numérique d'un fichier ou groupe netCDF ouvert.
+- xtype - Constante numérique de type netCDF.
 - typeName - Nom du type utilisateur netCDF.
 - baseType - Type de base d'un type utilisateur netCDF.
 
 ## 📤 Argument de sortie
 
-- xtype - Valeur retournee par la syntaxe indiquee ci-dessus.
+- xtype - Valeur retournée par la syntaxe indiquée ci-dessus.
 
 ## 📄 Description
 
 
-netcdf.defVlen expose une operation bas niveau de la bibliotheque netCDF. 
+netcdf.defVlen expose une opération bas niveau de la bibliothèque netCDF. 
 
-Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 ## 💡 Exemple
 

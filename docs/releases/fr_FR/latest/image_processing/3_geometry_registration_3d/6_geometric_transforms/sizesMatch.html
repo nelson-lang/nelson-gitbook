@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">sizesMatch</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Determine si une reference spatiale correspond a une taille d'image.</div></div>
+<div class="section syntax-section"><div class="subtitle">Détermine si une référence spatiale correspond à une taille d'image.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -36,11 +36,11 @@
 </tr>
 <tr>
 <td class="param-name">R</td>
-<td>Structure de reference spatiale 2-D ou 3-D creee par imref2d ou imref3d.</td>
+<td>Structure de référence spatiale 2-D ou 3-D créée par imref2d ou imref3d.</td>
 </tr>
 <tr>
 <td class="param-name">image</td>
-<td>Image ou volume a comparer avec la taille stockee dans la reference spatiale.</td>
+<td>Image ou volume à comparer avec la taille stockée dans la référence spatiale.</td>
 </tr>
 </table>
 </div>
@@ -54,7 +54,7 @@
 </tr>
 <tr>
 <td class="param-name">tf</td>
-<td>Scalaire logique vrai si la taille du tableau correspond aux dimensions de la reference spatiale.</td>
+<td>Scalaire logique vrai si la taille du tableau correspond aux dimensions de la référence spatiale.</td>
 </tr>
 </table>
 </div>
@@ -62,14 +62,14 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Compare les dimensions principales de l'image avec le champ ImageSize d'une reference spatiale 2-D ou 3-D.</p>
+    <p>Compare les dimensions principales de l'image avec le champ ImageSize d'une référence spatiale 2-D ou 3-D.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Verifier une image RGB avec une reference 2-D</div>
+<div class="example-title">Vérifier une image RGB avec une référence 2-D</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">R = imref2d([2 3], 2, 3);
 tf = sizesMatch(R, zeros(2, 3, 3))</code></pre>

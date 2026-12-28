@@ -41,23 +41,23 @@ t = terminal('StartupCommand', 'git status')
 </tr>
 <tr>
 <td class="param-name">Name</td>
-<td>une chaine : titre du terminal. Le titre par defaut est Terminal.</td>
+<td>une chaîne : titre du terminal. Le titre par défaut est Terminal.</td>
 </tr>
 <tr>
 <td class="param-name">WindowStyle</td>
-<td>une chaine : docked cree un terminal ancre dans la fenetre principale Nelson, et normal cree une fenetre de terminal flottante. La valeur par defaut est docked.</td>
+<td>une chaîne : docked crée un terminal ancre dans la fenêtre principale Nelson, et normal crée une fenêtre de terminal flottante. La valeur par défaut est docked.</td>
 </tr>
 <tr>
 <td class="param-name">Shell</td>
-<td>une chaine : executable shell a demarrer. Si la valeur est vide, Nelson utilise le shell par defaut de la plateforme : %COMSPEC% avec cmd.exe en secours sur Windows, et $SHELL avec /bin/sh en secours sur Linux et macOS.</td>
+<td>une chaîne : exécutable shell a démarrer. Si la valeur est vide, Nelson utilise le shell par défaut de la plateforme : %COMSPEC% avec cmd.exe en secours sur Windows, et $SHELL avec /bin/sh en secours sur Linux et macOS.</td>
 </tr>
 <tr>
 <td class="param-name">Theme</td>
-<td>une chaine : theme de couleurs du terminal. Les valeurs prises en charge sont auto, light et dark. La valeur par defaut est auto.</td>
+<td>une chaîne : thème de couleurs du terminal. Les valeurs prises en charge sont auto, light et dark. La valeur par défaut est auto.</td>
 </tr>
 <tr>
 <td class="param-name">StartupCommand</td>
-<td>une chaine : commande envoyee au shell apres son demarrage. La valeur par defaut est une chaine vide.</td>
+<td>une chaîne : commande envoyée au shell après son démarrage. La valeur par défaut est une chaîne vide.</td>
 </tr>
 </table>
 </div>
@@ -80,48 +80,48 @@ t = terminal('StartupCommand', 'git status')
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">terminal</code> ouvre un processus shell dans la GUI Nelson et retourne un objet handle.</p>
-    <p>L'objet terminal prend en charge les proprietes <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Name</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Shell</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Place</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">WindowStyle</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Running</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ExitCode</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ProcessId</code> et <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Theme</code>.</p>
+    <p>L'objet terminal prend en charge les propriétés <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Name</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Shell</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Place</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">WindowStyle</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Running</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ExitCode</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ProcessId</code> et <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Theme</code>.</p>
     <p>Options du constructeur :</p>
     <table>
       <tr>
         <th>Option</th>
         <th>Valeurs</th>
-        <th>Defaut</th>
+        <th>Défaut</th>
         <th>Description</th>
       </tr>
       <tr>
         <td>Name</td>
-        <td>scalaire string ou vecteur de caracteres</td>
+        <td>scalaire string ou vecteur de caractères</td>
         <td>Terminal</td>
-        <td>Titre du terminal. Cette propriete peut etre modifiee apres la creation.</td>
+        <td>Titre du terminal. Cette propriété peut être modifiée après la création.</td>
       </tr>
       <tr>
         <td>WindowStyle</td>
         <td>docked, normal</td>
         <td>docked</td>
-        <td>docked cree un terminal ancre dans la fenetre principale Nelson. normal cree une fenetre de terminal flottante.</td>
+        <td>docked crée un terminal ancre dans la fenêtre principale Nelson. normal crée une fenêtre de terminal flottante.</td>
       </tr>
       <tr>
         <td>Shell</td>
-        <td>executable shell</td>
-        <td>defaut de la plateforme</td>
+        <td>exécutable shell</td>
+        <td>défaut de la plateforme</td>
         <td>Si la valeur est vide, Nelson utilise %COMSPEC% avec cmd.exe en secours sur Windows, et $SHELL avec /bin/sh en secours sur Linux et macOS.</td>
       </tr>
       <tr>
-        <td>Theme</td>
+        <td>Thème</td>
         <td>auto, light, dark</td>
         <td>auto</td>
-        <td>Theme de couleurs du terminal. Cette propriete peut etre modifiee apres la creation.</td>
+        <td>Thème de couleurs du terminal. Cette propriété peut être modifiée après la création.</td>
       </tr>
       <tr>
         <td>StartupCommand</td>
-        <td>scalaire string ou vecteur de caracteres</td>
-        <td>chaine vide</td>
-        <td>Commande envoyee au shell apres son demarrage.</td>
+        <td>scalaire string ou vecteur de caractères</td>
+        <td>chaîne vide</td>
+        <td>Commande envoyée au shell après son démarrage.</td>
       </tr>
     </table>
-    <p>Les proprietes <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Name</code> et <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Theme</code> peuvent etre modifiees apres la creation. Les autres proprietes d'etat du terminal sont en lecture seule.</p>
-    <p>La propriete <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Place</code> retourne <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nelson</code> dans cette version.</p>
+    <p>Les propriétés <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Name</code> et <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Theme</code> peuvent être modifiées après la création. Les autres propriétés d'état du terminal sont en lecture seule.</p>
+    <p>La propriété <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Place</code> retourne <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nelson</code> dans cette version.</p>
   </div>
 </div>
 <div class="section">

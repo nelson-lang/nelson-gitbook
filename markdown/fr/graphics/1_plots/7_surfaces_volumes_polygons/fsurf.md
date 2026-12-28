@@ -1,6 +1,6 @@
 # fsurf
 
-Trace une surface definie par une fonction.
+Trace une surface définie par une fonction.
 
 ## 📝 Syntaxe
 
@@ -12,11 +12,11 @@ Trace une surface definie par une fonction.
 
 ## 📥 Argument d'entrée
 
-- fun - fonction evaluee sous la forme fun(X, Y).
-- range - intervalle a deux elements pour les deux axes ou [xmin xmax ymin ymax].
-- MeshDensity - nombre de points d'echantillonnage dans chaque direction.
-- XRange, YRange - intervalles d'echantillonnage. Modifier une plage apres la creation reevalue la surface.
-- XRangeMode, YRangeMode - <b>auto</b> pour la plage par defaut, <b>manual</b> apres une affectation explicite.
+- fun - fonction évaluée sous la forme fun(X, Y).
+- range - intervalle a deux éléments pour les deux axes ou [xmin xmax ymin ymax].
+- MeshDensity - nombre de points d'échantillonnage dans chaque direction.
+- XRange, YRange - intervalles d'échantillonnage. Modifier une plage après la création réévalue la surface.
+- XRangeMode, YRangeMode - <b>auto</b> pour la plage par défaut, <b>manual</b> après une affectation explicite.
 - ShowContours - mettre a <b>on</b> pour ajouter des lignes de contour sous la surface.
 
 ## 📤 Argument de sortie
@@ -26,9 +26,9 @@ Trace une surface definie par une fonction.
 ## 📄 Description
 
 
-<b>fsurf</b> echantillonne une fonction sur une grille rectangulaire et affiche une surface de type functionsurface. La grille est reevaluee quand <b>Function</b>, <b>XRange</b>, <b>YRange</b> ou <b>MeshDensity</b> change. 
+<b>fsurf</b> échantillonne une fonction sur une grille rectangulaire et affiche une surface de type functionsurface. La grille est réévaluée quand <b>Function</b>, <b>XRange</b>, <b>YRange</b> ou <b>MeshDensity</b> change. 
 
-Voir [proprietes de functionsurface](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.functionsurface.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de functionsurface](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.functionsurface.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemple
 

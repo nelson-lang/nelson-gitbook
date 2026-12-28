@@ -25,7 +25,7 @@ Créer un objet groupe.
 
 L'objet <b>hggroup</b> est utilisé pour regrouper des objets graphiques, tels que des lignes, des patches et du texte, afin qu'ils puissent être manipulés ensemble. 
 
-Voir [proprietes de hggroup](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.hggroup.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de hggroup](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.hggroup.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemple
 

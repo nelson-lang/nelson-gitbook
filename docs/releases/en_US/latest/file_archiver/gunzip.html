@@ -1,0 +1,128 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
+<head>
+<meta charset="UTF-8">
+<title>gunzip</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">gunzip</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Decompress gzip files.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntax</div>
+<pre class="syntax-block"><code class="language-matlab">filenames = gunzip(files)
+filenames = gunzip(files, outputfolder)
+filenames = gunzip(files, outputfolder, 'MaxExtractedSize', maxextractedsize)
+filenames = gunzip(files, outputfolder, 'MaxCompressionRatio', maxratio)
+filenames = gunzip(files, Name, Value)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Input Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">files</td>
+<td>a character vector, a cell array of character vectors, or a string array: names of .gz files or folders, with wildcards '*' and '?' allowed; or one http/https URL.</td>
+</tr>
+<tr>
+<td class="param-name">outputfolder</td>
+<td>a character vector or string scalar: folder of the decompressed files, created if needed.</td>
+</tr>
+<tr>
+<td class="param-name">maxextractedsize</td>
+<td>a nonnegative integer: largest size in bytes of each decompressed file (default: Inf, no limit).</td>
+</tr>
+<tr>
+<td class="param-name">maxratio</td>
+<td>a positive number: a file whose decompressed size is more than maxratio times the size of its .gz file is refused (default: Inf, no limit).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Output Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">filenames</td>
+<td>a cell array of character vectors: names of the written files.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p><b>gunzip</b> decompresses each .gz file. The output name is the name of the .gz file without its '.gz' extension.</p>
+    <p>Without output folder, each file is written next to its .gz file. A folder gives all the .gz files it contains; other files are ignored.</p>
+    <p>A URL is downloaded to a temporary file first. Without output folder, the result is written in the current folder.</p>
+    <p>Protection against decompression bombs: <b>MaxExtractedSize</b> limits the size of each decompressed file (error <b>Nelson:io:gzip:tooLarge</b>), and <b>MaxCompressionRatio</b> is checked while decompressing. Writing stops with an error when the free disk space of the destination is not enough.</p>
+    <p>Several gzip members put one after the other are decompressed as one file. A damaged file raises an error.</p>
+    <p>Ctrl+C stops the decompression and removes the file being written.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Examples</div>
+<div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">folder = tempname();
+mkdir(folder);
+source = fullfile(folder, 'notes.txt');
+filewrite(source, repmat(sprintf('line\n'), 1, 100));
+packed = gzip(source)
+filenames = gunzip(packed, fullfile(folder, 'out'))
+isequal(fileread(filenames{1}), fileread(source))
+rmdir(folder, 's');</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div></div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>See Also</div>
+<div>
+<a class="see-also-link" href="../file_archiver/gzip.html">gzip</a><a class="see-also-link" href="../file_archiver/nelson_io_gzip.html">nelson.io.gzip</a><a class="see-also-link" href="../file_archiver/untar.html">untar</a><a class="see-also-link" href="../file_archiver/unzip.html">unzip</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Version History</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>initial version, with MaxExtractedSize and MaxCompressionRatio options</td>
+</tr>
+</table>
+</div>
+<!--Author: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Edit this page on GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

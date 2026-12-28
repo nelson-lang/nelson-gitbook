@@ -21,7 +21,9 @@ Bitwise complement.
 
 <b>r = bitcmp(A)</b> returns the bitwise complement of <b>A</b>, where the width is given by the integer class of <b>A</b>. 
 
-When <b>A</b> is a double, pass <b>assumedtype</b> (for example <b>'uint8'</b>) to set the bit width; the result stays double.
+When <b>A</b> is a double, its values are read as <b>uint64</b> unless <b>assumedtype</b> (for example <b>'uint8'</b>) sets another integer class; the result stays double. 
+
+Single and logical inputs are not supported.
 
 ## 💡 Example
 

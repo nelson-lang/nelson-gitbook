@@ -1,6 +1,6 @@
 # gamcdf
 
-Fonction de repartition gamma
+Fonction de répartition gamma
 
 ## 📝 Syntaxe
 
@@ -10,18 +10,18 @@ Fonction de repartition gamma
 
 ## 📥 Argument d'entrée
 
-- x - tableau numerique reel.
-- a - parametre de forme positif.
-- b - parametre d'echelle positif, 1 par defaut.
+- x - tableau numérique réel.
+- a - paramètre de forme positif.
+- b - paramètre d'échelle positif, 1 par défaut.
 
 ## 📤 Argument de sortie
 
-- p - probabilites cumulees ou de queue superieure.
+- p - probabilités cumulées ou de queue supérieure.
 
 ## 📄 Description
 
 
-<b>gamcdf</b> calcule par defaut les probabilites de queue inferieure gamma et les probabilites de queue superieure avec <b>'upper'</b>.
+<b>gamcdf</b> calculé par défaut les probabilités de queue inférieure gamma et les probabilités de queue supérieure avec <b>'upper'</b>.
 
 ## 💡 Exemple
 

@@ -1,14 +1,14 @@
-# intervalTestDynamic
+# IntervalTestDynamic
 
 
 <p align="center">
-<img src="intervalTestDynamic.svg" width="72"/>
+<img src="IntervalTestDynamic.svg" width="72"/>
 </p>
-Like intervalTest but the bounds come from input ports (lo, u, up).
+Like IntervalTest but the bounds come from input ports (lo, u, up).
 
 ## 📝 Syntax
 
-- Block type: intervalTestDynamic
+- Block type: IntervalTestDynamic
 
 ## 📥 Input argument
 
@@ -21,20 +21,20 @@ Like intervalTest but the bounds come from input ports (lo, u, up).
 ## 📄 Description
 
 
-Like intervalTest but the bounds come from input ports (lo, u, up). 
+Like IntervalTest but the bounds come from input ports (lo, u, up). 
 
 | Field | Value |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Logic / Bit Operations | 
-| Type | <code>intervalTestDynamic</code> | 
+| Type | <code>IntervalTestDynamic</code> | 
 | Label | Interval Test Dynamic | 
 
   
 
 <b>Description</b> 
 
-Signal-driven variant of <code>intervalTest</code>: instead of parameters, the lower bound, the value and the upper bound are read from input ports 1, 2 and 3 respectively, so the acceptance window can move at run time. Output is 1 when <code>lo <= u <= up</code>. <code>IntervalClosedLeft</code>/<code>IntervalClosedRight</code> control end inclusivity. Element-wise over the value width; scalar bounds broadcast. 
+Signal-driven variant of <code>IntervalTest</code>: instead of parameters, the lower bound, the value and the upper bound are read from input ports 1, 2 and 3 respectively, so the acceptance window can move at run time. Output is 1 when <code>lo <= u <= up</code>. <code>IntervalClosedLeft</code>/<code>IntervalClosedRight</code> control end inclusivity. Element-wise over the value width; scalar bounds broadcast. 
 
 <b>Ports</b> 
 
@@ -69,7 +69,7 @@ Signal-driven variant of <code>intervalTest</code>: instead of parameters, the l
 
 | Field | Value |
 | --- | --- |
-| Block type | intervalTestDynamic | 
+| Block type | IntervalTestDynamic | 
 | Family | Logic / Bit Operations | 
 | Rendered size | 100 x 80 | 
 | Phases | ALGEBRAIC | 
@@ -95,7 +95,7 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/logic/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/logic/intervalTestDynamic.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/logic/IntervalTestDynamic.cpp`
 
 
 ## 💡 Example
@@ -103,7 +103,7 @@ Code generation: supported for C and Rust.
 Feed lo=1, u=ramp, up=3 and record when the ramp enters the window.
 
 ```matlab
-d.blocks={ struct('id','lo','type','constant','inputs',0,'outputs',1,'params',struct('Value',1)), struct('id','u','type','ramp','inputs',0,'outputs',1,'params',struct('slope',1)), struct('id','up','type','constant','inputs',0,'outputs',1,'params',struct('Value',3)), struct('id','it','type','intervalTestDynamic','inputs',3,'outputs',1,'params',struct()), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','lo','type','Constant','inputs',0,'outputs',1,'params',struct('Value',1)), struct('id','u','type','Ramp','inputs',0,'outputs',1,'params',struct('slope',1)), struct('id','up','type','Constant','inputs',0,'outputs',1,'params',struct('Value',3)), struct('id','it','type','IntervalTestDynamic','inputs',3,'outputs',1,'params',struct()), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','lo','to','it','fromIndex',0,'toIndex',0), struct('from','u','to','it','fromIndex',0,'toIndex',1), struct('from','up','to','it','fromIndex',0,'toIndex',2), struct('from','it','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=1.0; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -112,7 +112,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 See also
 
-[intervalTest](../../nflow_blocks/logic/intervalTest.md).
+[IntervalTest](../../nflow_blocks/logic/IntervalTest.md).
 
 ## 🕔 History
 

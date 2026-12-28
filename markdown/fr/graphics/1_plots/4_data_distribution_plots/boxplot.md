@@ -1,6 +1,6 @@
 # boxplot
 
-Afficher des boites a moustaches pour des donnees numeriques.
+Afficher des boîtes a moustaches pour des données numériques.
 
 ## 📝 Syntaxe
 
@@ -12,31 +12,31 @@ Afficher des boites a moustaches pour des donnees numeriques.
 
 ## 📥 Argument d'entrée
 
-- X - Vecteur ou matrice numerique. Les colonnes d'une matrice sont affichees comme boites separees.
-- group - Valeurs de regroupement pour les donnees vectorielles.
+- X - Vecteur ou matrice numérique. Les colonnes d'une matrice sont affichées comme boîtes séparées.
+- group - Valeurs de regroupement pour les données vectorielles.
 - parent - Axes ou hggroup parent.
 
 ## 📤 Argument de sortie
 
-- h - Groupe graphique contenant les patches et lignes des boites, moustaches, medianes et valeurs aberrantes.
+- h - Groupe graphique contenant les patches et lignes des boîtes, moustaches, médianes et valeurs aberrantes.
 
 ## 📄 Description
 
 
-<b>boxplot</b> affiche les quartiles, la mediane, les moustaches et les valeurs aberrantes de donnees numeriques. Les valeurs NaN sont ignorees. 
+<b>boxplot</b> affiche les quartiles, la médiane, les moustaches et les valeurs aberrantes de données numériques. Les valeurs NaN sont ignorées. 
 
-Les proprietes prises en charge sont <b>Labels</b>, <b>Orientation</b>, <b>Widths</b>, <b>Whisker</b>, <b>Symbol</b>, <b>Colors</b>, <b>LineWidth</b>, <b>ShowOutliers</b>, <b>Notch</b>, <b>Positions</b> et <b>BoxStyle</b>.
+Les propriétés prises en charge sont <b>Labels</b>, <b>Orientation</b>, <b>Widths</b>, <b>Whisker</b>, <b>Symbol</b>, <b>Colors</b>, <b>LineWidth</b>, <b>ShowOutliers</b>, <b>Notch</b>, <b>Positions</b> et <b>BoxStyle</b>.
 
 ## 💡 Exemples
 
-Boites pour les colonnes d'une matrice.
+Boîtes pour les colonnes d'une matrice.
 
 ```matlab
 X = [2 2 3; 3 4 6; 4 6 9; 5 7 12; 6 5 8; 20 6 10];
 boxplot(X, 'Labels', {'A', 'B', 'C'});
 ```
 <img src="boxplot_1.svg" align="middle"/>
-Tailles groupees avec etiquettes.
+Tailles groupées avec étiquettes.
 
 ```matlab
 girls = randn(10, 1) * 5 + 140;
@@ -59,14 +59,14 @@ boxplot(data, groups, 'Notch', 'on', 'Labels', labels, 'Positions', pos, ...
   'BoxStyle', 'filled', 'Widths', 0.45);
 title('Group splitting with paired vectors');
 ```
-Couleurs specifiees avec caracteres.
+Couleurs spécifiées avec caractères.
 
 ```matlab
 boxplot(randn(100, 9), 'Notch', 'on', 'BoxStyle', 'filled', ...
   'Colors', 'ygcwkmb', 'Whisker', 1.2);
 title('Different colors specified with characters');
 ```
-Couleurs specifiees en RGB.
+Couleurs spécifiées en RGB.
 
 ```matlab
 colors = [0.7 0.7 0.7; 0.0 0.4 0.9; 0.7 0.4 0.3; ...
@@ -75,7 +75,7 @@ boxplot(randn(100, 13), 'Notch', 'on', 'BoxStyle', 'filled', ...
   'Colors', colors, 'Whisker', 1.3, 'Widths', 0.45);
 title('Different colors specified as RGB values');
 ```
-Boites groupees horizontales.
+Boîtes groupées horizontales.
 
 ```matlab
 y = [1 2 3 4 10 11 12 25];

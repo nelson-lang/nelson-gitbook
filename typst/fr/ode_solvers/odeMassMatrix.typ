@@ -18,15 +18,15 @@ Description de matrice de masse pour solveurs EDO.
 
 #table(
   columns: 3,
-  [Objet], [Role], [Utilise par], 
-  [#strong[odeMassMatrix];], [Stocke une definition reutilisable pour le workflow objet #strong[ode];.], [La propriete correspondante de #strong[ode]; et #strong[solve];.], 
-  [Validation], [Verifie les noms et formes supportes au moment de la construction.], [Les tests et erreurs restent explicites avant integration.], 
+  [Objet], [Rôle], [Utilisé par], 
+  [#strong[odeMassMatrix];], [Stocke une définition reutilisable pour le workflow objet #strong[ode];.], [La propriété correspondante de #strong[ode]; et #strong[solve];.], 
+  [Validation], [Vérifie les noms et formes supportés au moment de la construction.], [Les tests et erreurs restent explicites avant intégration.], 
 )
- Les proprietes publiques sont #strong[MassMatrix];, #strong[Singular];, #strong[StateDependence]; et #strong[SparsityPattern];. Les alias compatibles #strong[MassSingular];, #strong[MStateDependence]; et #strong[MvPattern]; sont aussi acceptes par le constructeur.
+ Les propriétés publiques sont #strong[MassMatrix];, #strong[Singular];, #strong[StateDependence]; et #strong[SparsityPattern];. Les alias compatibles #strong[MassSingular];, #strong[MStateDependence]; et #strong[MvPattern]; sont aussi acceptés par le constructeur.
 
- #strong[Singular]; accepte #strong[yes];, #strong[no]; ou #strong[maybe];. #strong[StateDependence]; accepte #strong[none];, #strong[weak]; ou #strong[strong];. #strong[SparsityPattern]; accepte une matrice carree numerique ou logique et est transmis aux options du solveur.
+ #strong[Singular]; accepte #strong[yes];, #strong[no]; ou #strong[maybe];. #strong[StateDependence]; accepte #strong[none];, #strong[weak]; ou #strong[strong];. #strong[SparsityPattern]; accepte une matrice carrée numérique ou logique et est transmis aux options du solveur.
 
- Sans matrice de masse, les valeurs par defaut sont #strong[Singular\='maybe']; et #strong[StateDependence\='weak'];. Pour une matrice de masse numerique, Nelson deduit #strong[Singular]; et utilise #strong[StateDependence\='none']; sauf si des valeurs sont fournies explicitement.
+ Sans matrice de masse, les valeurs par défaut sont #strong[Singular\='maybe']; et #strong[StateDependence\='weak'];. Pour une matrice de masse numérique, Nelson déduit #strong[Singular]; et utilise #strong[StateDependence\='none']; sauf si des valeurs sont fournies explicitement.
 
 
 == Exemples

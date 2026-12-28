@@ -25,6 +25,8 @@
 <span class="syntax-icon">📝</span>Syntaxe</div>
 <pre class="syntax-block"><code class="language-matlab">mustBeNonZero(var)
 mustBeNonZero(var, argPosition)
+mustBeNonzero(var)
+mustBeNonzero(var, argPosition)
 C++: void mustBeNonZero(const ArrayOfVector&amp; args, int argPosition)
 </code></pre>
 </div>
@@ -42,7 +44,7 @@ C++: void mustBeNonZero(const ArrayOfVector&amp; args, int argPosition)
 </tr>
 <tr>
 <td class="param-name">argPosition</td>
-<td>a positive integer value: Position of input argument.</td>
+<td>un entier positif : position de l'argument d'entrée.</td>
 </tr>
 </table>
 </div>
@@ -52,6 +54,9 @@ C++: void mustBeNonZero(const ArrayOfVector&amp; args, int argPosition)
 <div>
     <p>
       <b>mustBeNonZero</b> vérifie que la valeur n'est pas zéro ou renvoie une erreur.</p>
+    <p>
+      <b>mustBeNonzero</b> est une autre écriture de <b>mustBeNonZero</b> : les deux noms appellent la même fonction et provoquent la même erreur.</p>
+    <p>La valeur est comparée à 0 par <b>==</b> : tout type qui l'implémente est accepté (char, duration, ...).</p>
   </div>
 </div>
 <div class="section">
@@ -83,6 +88,14 @@ mustBeNonZero(0)</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>ajout de l'écriture mustBeNonzero en minuscules</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>tout type qui implémente == est accepté.</td>
 </tr>
 </table>
 </div>

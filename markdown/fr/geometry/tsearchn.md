@@ -10,13 +10,13 @@ Localisation de point dans une triangulation
 ## 📄 Description
 
 
-<b>tsearchn</b> trouve le simplexe contenant chaque point de requete. 
+<b>tsearchn</b> trouve le simplexe contenant chaque point de requête. 
 
 Les points hors triangulation retournent <b>NaN</b>.
 
 ## 💡 Exemple
 
-Trouver le triangle contenant un point et ses coordonnees barycentriques.
+Trouver le triangle contenant un point et ses coordonnées barycentriques.
 
 ```matlab
 P = [0 0; 1 0; 1 1; 0 1];

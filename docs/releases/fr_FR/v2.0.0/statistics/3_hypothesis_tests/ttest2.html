@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">ttest2</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Test t a deux echantillons</div></div>
+<div class="section syntax-section"><div class="subtitle">Test t a deux échantillons</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -41,15 +41,15 @@ h = ttest2(x, y, 'Dim', dim)
 </tr>
 <tr>
 <td class="param-name">x</td>
-<td>tableau numerique reel : premier echantillon.</td>
+<td>tableau numérique réel : premier échantillon.</td>
 </tr>
 <tr>
 <td class="param-name">y</td>
-<td>tableau numerique reel : second echantillon.</td>
+<td>tableau numérique réel : second échantillon.</td>
 </tr>
 <tr>
 <td class="param-name">alpha</td>
-<td>scalaire dans (0,1), 0.05 par defaut : niveau de signification.</td>
+<td>scalaire dans (0,1), 0.05 par défaut : niveau de signification.</td>
 </tr>
 <tr>
 <td class="param-name">tail</td>
@@ -57,7 +57,7 @@ h = ttest2(x, y, 'Dim', dim)
 </tr>
 <tr>
 <td class="param-name">vartype</td>
-<td>'equal' par defaut ou 'unequal' pour le test de Welch.</td>
+<td>'equal' par défaut ou 'unequal' pour le test de Welch.</td>
 </tr>
 <tr>
 <td class="param-name">dim</td>
@@ -75,7 +75,7 @@ h = ttest2(x, y, 'Dim', dim)
 </tr>
 <tr>
 <td class="param-name">h</td>
-<td>tableau logique : decision du test.</td>
+<td>tableau logique : décision du test.</td>
 </tr>
 <tr>
 <td class="param-name">p</td>
@@ -83,7 +83,7 @@ h = ttest2(x, y, 'Dim', dim)
 </tr>
 <tr>
 <td class="param-name">ci</td>
-<td>tableau a 2 lignes : intervalles de confiance de la difference moyenne.</td>
+<td>tableau a 2 lignes : intervalles de confiance de la différence moyenne.</td>
 </tr>
 <tr>
 <td class="param-name">stats</td>
@@ -95,8 +95,8 @@ h = ttest2(x, y, 'Dim', dim)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>ttest2</b> effectue un test t a deux echantillons le long de la premiere dimension non singleton sauf si <b>Dim</b> est specifie.</p>
-    <p>Les valeurs NaN sont ignorees independamment dans chaque echantillon teste.</p>
+    <p><b>ttest2</b> effectue un test t a deux échantillons le long de la première dimension non singleton sauf si <b>Dim</b> est spécifié.</p>
+    <p>Les valeurs NaN sont ignorées indépendamment dans chaque échantillon testé.</p>
   </div>
 </div>
 <div class="section">

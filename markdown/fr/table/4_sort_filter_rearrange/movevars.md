@@ -1,6 +1,6 @@
 # movevars
 
-Deplace des variables dans une table.
+Déplace des variables dans une table.
 
 ## 📝 Syntaxe
 
@@ -11,28 +11,28 @@ Deplace des variables dans une table.
 
 ## 📥 Argument d'entrée
 
-- TA - Table d'entree.
-- vars - Variables a deplacer, specifiees par noms, indices ou selecteurs logiques.
-- ref - Variable de reference utilisee avec <b>Before</b> ou <b>After</b>.
+- TA - Table d'entrée.
+- vars - Variables a déplacer, spécifiées par noms, indices ou sélecteurs logiques.
+- ref - Variable de référence utilisée avec <b>Before</b> ou <b>After</b>.
 
 ## 📤 Argument de sortie
 
-- TB - Table avec variables reordonnees.
+- TB - Table avec variables réordonnées.
 
 ## 📄 Description
 
 
-<b>movevars</b> reordonne les variables d'une table sans changer leurs donnees. L'emplacement peut etre un nom de variable ou un indice de variable.
+<b>movevars</b> réordonne les variables d'une table sans changer leurs données. L'emplacement peut être un nom de variable ou un indice de variable.
 
 ## 💡 Exemples
 
-Deplacer une variable en premiere position
+Déplacer une variable en première position
 
 ```matlab
 T = table([1; 2], [3; 4], 'VariableNames', {'A', 'B'});
 T = movevars(T, 'B', 'Before', 1)
 ```
-Deplacer une variable apres une autre variable
+Déplacer une variable après une autre variable
 
 ```matlab
 T = table([1; 2], [3; 4], [5; 6], 'VariableNames', {'A', 'B', 'C'});

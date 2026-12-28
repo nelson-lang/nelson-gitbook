@@ -21,7 +21,7 @@ Somme mobile.
 
 == Description
 
-#strong[movsum]; calcule les sommes sur une fenetre mobile centree.
+#strong[movsum]; calcule les sommes sur une fenêtre mobile centrée.
 
 
 == Exemple

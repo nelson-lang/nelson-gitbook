@@ -39,7 +39,7 @@ minus([1, 2], 1)
 ones(0, 0) - 1
 ``````
 
-Soustraire des valeurs numeriques a des codes caractere.
+Soustraire des valeurs numériques a des codes caractère.
 
 ``````matlab
 char(65) - 1

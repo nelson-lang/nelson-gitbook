@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">bicgstab</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Methode des gradients biconjugues stabilises.</div></div>
+<div class="section syntax-section"><div class="subtitle">Méthode des gradients biconjugués stabilises.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -39,23 +39,23 @@ x = bicgstab(A, b, tol, maxit, M1, M2, x0)
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>une matrice carree sparse flottante reelle ou complexe.</td>
+<td>une matrice carrée réelle ou complexe single ou double, creuse ou pleine, ou un pointeur de fonction renvoyant <b>A*x</b>.</td>
 </tr>
 <tr>
 <td class="param-name">b</td>
-<td>un vecteur second membre flottant reel ou complexe.</td>
+<td>un vecteur second membre flottant réel ou complexe.</td>
 </tr>
 <tr>
 <td class="param-name">tol</td>
-<td>tolerance de convergence scalaire reelle finie. La valeur par defaut est 1e-6.</td>
+<td>tolérance de convergence scalaire réelle finie. La valeur par défaut est 1e-6.</td>
 </tr>
 <tr>
 <td class="param-name">maxit</td>
-<td>nombre maximal d'iterations, entier positif ou nul.</td>
+<td>nombre maximal d'itérations, entier positif ou nul.</td>
 </tr>
 <tr>
 <td class="param-name">M1, M2</td>
-<td>preconditionneurs optionnels : matrices carrees sparse ou pleines, vecteurs diagonaux ou handles de fonction appliquant le preconditionneur a un vecteur.</td>
+<td>préconditionneurs optionnels : matrices carrées sparse ou pleines, vecteurs diagonaux ou handles de fonction appliquant le préconditionneur a un vecteur.</td>
 </tr>
 <tr>
 <td class="param-name">x0</td>
@@ -73,23 +73,23 @@ x = bicgstab(A, b, tol, maxit, M1, M2, x0)
 </tr>
 <tr>
 <td class="param-name">x</td>
-<td>vecteur solution calcule.</td>
+<td>vecteur solution calculé.</td>
 </tr>
 <tr>
 <td class="param-name">flag</td>
-<td>0 si la convergence est atteinte, 1 si maxit est atteint, 4 en cas de rupture numerique.</td>
+<td>0 si la convergence est atteinte, 1 si maxit est atteint, 4 en cas de rupture numérique.</td>
 </tr>
 <tr>
 <td class="param-name">relres</td>
-<td>norme relative du residu.</td>
+<td>norme relative du résidu.</td>
 </tr>
 <tr>
 <td class="param-name">iter</td>
-<td>nombre d'iterations. Les valeurs en demi-iteration indiquent une convergence apres la premiere etape d'une iteration.</td>
+<td>nombre d'itérations. Les valeurs en demi-itération indiquent une convergence après la première étape d'une itération.</td>
 </tr>
 <tr>
 <td class="param-name">resvec</td>
-<td>historique des normes de residu, incluant les demi-iterations.</td>
+<td>historique des normes de résidu, incluant les demi-itérations.</td>
 </tr>
 </table>
 </div>
@@ -97,10 +97,10 @@ x = bicgstab(A, b, tol, maxit, M1, M2, x0)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>bicgstab</b> resout <b>A * x = b</b> avec la methode des gradients biconjugues stabilises.</p>
-    <p>La methode prend en charge les matrices sparse double, single, double complexes et single complexes.</p>
-    <p>Lorsque <b>M1</b> ou <b>M2</b> est une matrice, le solveur l'applique par resolution lineaire interne. Un preconditionneur vectoriel est interprete comme la diagonale d'un preconditionneur carre. Un handle de fonction doit accepter un vecteur en entree et retourner un vecteur de meme longueur.</p>
-    <p>Si <b>M1</b>, <b>M2</b> ou <b>x0</b> est complexe, le calcul utilise le chemin complexe adapte.</p>
+    <p><b>bicgstab</b> résout <b>A * x = b</b> avec la méthode des gradients biconjugués stabilises.</p>
+    <p>La méthode prend en charge les matrices sparse double, single, double complexes et single complexes.</p>
+    <p>Lorsque <b>M1</b> ou <b>M2</b> est une matrice, le solveur l'appliqué par résolution linéaire interne. Un préconditionneur vectoriel est interprété comme la diagonale d'un préconditionneur carré. Un handle de fonction doit accepter un vecteur en entrée et retourner un vecteur de même longueur.</p>
+    <p>Si <b>M1</b>, <b>M2</b> ou <b>x0</b> est complexe, le calcul utilise le chemin complexe adapté.</p>
   </div>
 </div>
 <div class="section">
@@ -119,7 +119,7 @@ x = bicgstab(A, b, 1e-12, 20)</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
 <div class="example">
-<div class="example-title">Resolution avec preconditionneur matriciel.</div>
+<div class="example-title">Résolution avec préconditionneur matriciel.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = sparse([4 1 0; 2 3 1; 0 1 2]);
 b = [1; 2; 3];
@@ -129,7 +129,7 @@ M = diag(diag(full(A)));
 </div>
 </div>
 <div class="example">
-<div class="example-title">Resolution avec preconditionneurs matriciels separes.</div>
+<div class="example-title">Résolution avec préconditionneurs matriciels séparés.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = sparse([4 1; 2 3]);
 b = [5; 5];
@@ -140,7 +140,7 @@ M2 = [2 0.5; 2 3];
 </div>
 </div>
 <div class="example">
-<div class="example-title">Resolution sparse single complexe avec preconditionneur ILU.</div>
+<div class="example-title">Résolution sparse single complexe avec préconditionneur ILU.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = sparse(single([4 1i; 2 3]));
 b = single([1; 2]);
@@ -171,7 +171,11 @@ b = single([1; 2]);
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>prise en charge des donnees sparse single, sparse single complexes, des preconditionneurs matriciels et des handles de fonction.</td>
+<td>prise en charge des données sparse single, sparse single complexes, des préconditionneurs matriciels et des handles de fonction.</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>A peut être une matrice pleine ou un pointeur de fonction</td>
 </tr>
 </table>
 </div>

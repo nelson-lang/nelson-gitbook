@@ -1,6 +1,6 @@
 # checkcode
 
-Analyse les fichiers source Nelson et signale les problemes de code.
+Analyse les fichiers source Nelson et signale les problèmes de code.
 
 ## 📝 Syntaxe
 
@@ -9,26 +9,26 @@ Analyse les fichiers source Nelson et signale les problemes de code.
 
 ## 📥 Argument d'entrée
 
-- filename - une chaine : fichier source Nelson a analyser.
-- names - une chaine, un tableau de chaines ou un tableau de cellules de chaines : fichiers a analyser.
+- filename - une chaîne : fichier source Nelson à analyser.
+- names - une chaîne, un tableau de chaînes ou un tableau de cellules de chaînes : fichiers à analyser.
 - option - une option parmi '-id', '-fullpath', '-notok', '-cyc', '-modcyc', '-config=file', '-struct' et '-string'.
 
 ## 📤 Argument de sortie
 
-- issues - un tableau de structures avec les champs id, message, fix, line et column, ou une chaine formatee lorsque '-string' est utilise.
+- issues - un tableau de structures avec les champs id, message, fix, line et column, ou une chaîne formatée lorsque '-string' est utilisé.
 
 ## 📄 Description
 
 
-<b>checkcode</b> analyse les fichiers source Nelson et signale les problemes de syntaxe, de style, de flux de donnees, de nommage et de complexite. 
+<b>checkcode</b> analyse les fichiers source Nelson et signale les problèmes de syntaxe, de style, de flux de données, de nommage et de complexité. 
 
-L'option '-notok' inclut les diagnostics supprimes par les commentaires <b>%#ok</b> ou <b>%#ok<NLS0001></b>. 
+L'option '-notok' inclut les diagnostics supprimés par les commentaires <b>%#ok</b> ou <b>%#ok<NLS0001></b>. 
 
-L'option '-config=file' charge un fichier de configuration JSON. Le nom par defaut utilise par les workflows en ligne de commande est <b>nelson-lint.json</b>. 
+L'option '-config=file' charge un fichier de configuration JSON. Le nom par défaut utilisé par les workflows en ligne de commande est <b>nelson-lint.json</b>. 
 
-La configuration JSON doit declarer <b>version</b> egale a 2. Elle peut contenir <b>extends</b>, <b>files.include</b>, <b>files.exclude</b>, <b>rules</b> et <b>ci.failOn</b>. 
+La configuration JSON doit déclarer <b>version</b> égale à 2. Elle peut contenir <b>extends</b>, <b>files.include</b>, <b>files.exclude</b>, <b>rules</b> et <b>ci.failOn</b>. 
 
-<b>rules</b> associe des identifiants de regle comme <b>NLS0001</b> a un objet contenant <b>level</b> (<b>allow</b>, <b>info</b>, <b>warning</b> ou <b>error</b>) et des <b>options</b> propres a la regle.
+<b>rules</b> associe des identifiants de règle comme <b>NLS0001</b> a un objet contenant <b>level</b> (<b>allow</b>, <b>info</b>, <b>warning</b> ou <b>error</b>) et des <b>options</b> propres a la règle.
 
 ## Fonction(s) utilisée(s)
 

@@ -2,6 +2,8 @@
 
 - Type sparse
   - #nlink(<sparse:IJV>)[IJV]
+  - #nlink(<sparse:colperm>)[colperm]
+  - #nlink(<sparse:dmperm>)[dmperm]
   - #nlink(<sparse:full>)[full]
   - #nlink(<sparse:nnz>)[nnz]
   - #nlink(<sparse:nonzeros>)[nonzeros]
@@ -16,5 +18,6 @@
   - #nlink(<sparse:spones>)[spones]
   - #nlink(<sparse:sprand>)[sprand]
   - #nlink(<sparse:sprandn>)[sprandn]
+  - #nlink(<sparse:sprandsym>)[sprandsym]
   - #nlink(<sparse:sprank>)[sprank]
   - #nlink(<sparse:symrcm>)[symrcm]

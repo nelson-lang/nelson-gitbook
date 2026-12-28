@@ -11,16 +11,16 @@ Fusionne des variables de table.
 
 == Argument d'entrée
 
-/ T: Table d'entree.
+/ T: Table d'entrée.
 / vars: Variables a fusionner.
 
 == Argument de sortie
 
-/ T2: Table avec variables fusionnees.
+/ T2: Table avec variables fusionnées.
 
 == Description
 
-#strong[mergevars]; combine plusieurs variables selectionnees en une seule variable de table.
+#strong[mergevars]; combine plusieurs variables sélectionnées en une seule variable de table.
 
 
 == Exemple

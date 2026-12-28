@@ -10,17 +10,17 @@ Convertit des dates en nombres calendaires yyyymmdd.
 
 == Argument d'entrée
 
-/ inputs: Valeurs datetime, numeros de date serie ou entrees compatibles date.
+/ inputs: Valeurs datetime, numéros de date série ou entrées compatibles date.
 
 == Argument de sortie
 
-/ output: Un tableau double ou chaque date vaut annee\*10000 + mois\*100 + jour.
+/ output: Un tableau double ou chaque date vaut année\*10000 + mois\*100 + jour.
 
 == Description
 
 Convertit des dates en nombres calendaires yyyymmdd.
 
- yyyymmdd est utile pour des cles de date compactes et triables lorsque l heure n est pas necessaire.
+ yyyymmdd est utile pour des clés de date compactés et triables lorsque l heure n est pas nécessaire.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

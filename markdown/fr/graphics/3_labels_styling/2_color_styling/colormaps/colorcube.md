@@ -1,6 +1,6 @@
 # colorcube
 
-Tableau de colormap RGB en cube ameliore.
+Tableau de colormap RGB en cube améliore.
 
 ## 📝 Syntaxe
 
@@ -9,11 +9,11 @@ Tableau de colormap RGB en cube ameliore.
 
 ## 📥 Argument d'entrée
 
-- m - une valeur entiere scalaire : Nombre de couleurs (256 par defaut).
+- m - une valeur entière scalaire : Nombre de couleurs (256 par défaut).
 
 ## 📤 Argument de sortie
 
-- c - Tableau de colormap RGB en cube ameliore.
+- c - Tableau de colormap RGB en cube améliore.
 
 ## 📄 Description
 

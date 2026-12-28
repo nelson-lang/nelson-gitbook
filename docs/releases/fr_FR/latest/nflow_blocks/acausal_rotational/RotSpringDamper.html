@@ -20,7 +20,7 @@
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">RotSpringDamper</span></div></div>
 <div class="section" style="text-align:center;"><img src="./RotSpringDamper.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
-<div class="section syntax-section"><div class="subtitle">Ressort et amortisseur en rotation en parallele : tau = c (phi_a - phi_b) + d (w_a - w_b).</div></div>
+<div class="section syntax-section"><div class="subtitle">Ressort et amortisseur en rotation en parallèle : tau = c (phi_a - phi_b) + d (w_a - w_b).</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -37,7 +37,7 @@
 </tr>
 <tr>
 <td class="param-name">broches physiques</td>
-<td>2 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.</td>
+<td>2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.</td>
 </tr>
 </table>
 </div>
@@ -59,7 +59,7 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Composant acausal (Rotation (acausal)). Ressort et amortisseur en rotation en parallele : tau = c (phi_a - phi_b) + d (w_a - w_b).</p>
+    <p>Composant acausal (Rotation (acausal)). Ressort et amortisseur en rotation en parallèle : tau = c (phi_a - phi_b) + d (w_a - w_b).</p>
     <table border="1">
       
         <tr>
@@ -67,7 +67,7 @@
 <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nflow_blocks</code></td>
 </tr>
         <tr>
-<td>Bibliotheque</td>
+<td>Bibliothèque</td>
 <td>Rotation (acausal)</td>
 </tr>
         <tr>
@@ -75,22 +75,22 @@
 <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">RotSpringDamper</code></td>
 </tr>
         <tr>
-<td>Libelle</td>
+<td>Libellé</td>
 <td>RotSpringDamper</td>
 </tr>
         <tr>
 <td>Solveur</td>
-<td>Abaisse vers <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">mechanicalTranslationalIsland</code>. Solveur de reference <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dae</code> (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode1</code>/<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode4</code>/<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dae</code>).</td>
+<td>Abaisse vers <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">mechanicalTranslationalIsland</code>. Solveur de référence <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dae</code> (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode1</code>/<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode4</code>/<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dae</code>).</td>
 </tr>
       
     </table>
     
-    <p><b>Sources d implementation</b></p>
+    <p><b>Sources d implémentation</b></p>
     <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/acausal_rotational/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
   "id": "builtin.acausal_rotational",
   "title": "Rotational (acausal)",
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "tool": "Nelson nflow"
@@ -135,6 +135,11 @@
       "defaultParams": {
         "k": 1
       },
+      "paramSpecs": {
+        "k": {
+          "kind": "expression"
+        }
+      },
       "icon": "EMF.svg",
       "render": {
         "type": "image",
@@ -164,6 +169,17 @@
         "J": 1,
         "phi0": 0,
         "w0": 0
+      },
+      "paramSpecs": {
+        "J": {
+          "kind": "expression"
+        },
+        "phi0": {
+          "kind": "expression"
+        },
+        "w0": {
+          "kind": "expression"
+        }
       },
       "icon": "Inertia.svg",
       "render": {
@@ -200,6 +216,11 @@
       "defaultParams": {
         "c": 1
       },
+      "paramSpecs": {
+        "c": {
+          "kind": "expression"
+        }
+      },
       "icon": "RotSpring.svg",
       "render": {
         "type": "image",
@@ -234,6 +255,11 @@
       "outputs": [],
       "defaultParams": {
         "d": 1
+      },
+      "paramSpecs": {
+        "d": {
+          "kind": "expression"
+        }
       },
       "icon": "RotDamper.svg",
       "render": {
@@ -271,6 +297,14 @@
         "c": 1,
         "b": 0
       },
+      "paramSpecs": {
+        "c": {
+          "kind": "expression"
+        },
+        "b": {
+          "kind": "expression"
+        }
+      },
       "icon": "ElastoBacklash.svg",
       "render": {
         "type": "image",
@@ -307,6 +341,14 @@
         "c": 1,
         "d": 1
       },
+      "paramSpecs": {
+        "c": {
+          "kind": "expression"
+        },
+        "d": {
+          "kind": "expression"
+        }
+      },
       "icon": "RotSpringDamper.svg",
       "render": {
         "type": "image",
@@ -342,6 +384,11 @@
       "defaultParams": {
         "w_eps": 0.001
       },
+      "paramSpecs": {
+        "w_eps": {
+          "kind": "expression"
+        }
+      },
       "icon": "RotBrake.svg",
       "render": {
         "type": "image",
@@ -371,6 +418,14 @@
         "tau_c": 1,
         "w_eps": 0.001
       },
+      "paramSpecs": {
+        "tau_c": {
+          "kind": "expression"
+        },
+        "w_eps": {
+          "kind": "expression"
+        }
+      },
       "icon": "BearingFriction.svg",
       "render": {
         "type": "image",
@@ -399,6 +454,11 @@
       "defaultParams": {
         "d": 1
       },
+      "paramSpecs": {
+        "d": {
+          "kind": "expression"
+        }
+      },
       "icon": "LinearSpeedDependentTorque.svg",
       "render": {
         "type": "image",
@@ -426,6 +486,11 @@
       "outputs": [],
       "defaultParams": {
         "d": 1
+      },
+      "paramSpecs": {
+        "d": {
+          "kind": "expression"
+        }
       },
       "icon": "QuadraticSpeedDependentTorque.svg",
       "render": {
@@ -463,6 +528,14 @@
         "d": 100,
         "w_eps": 0.001
       },
+      "paramSpecs": {
+        "d": {
+          "kind": "expression"
+        },
+        "w_eps": {
+          "kind": "expression"
+        }
+      },
       "icon": "Freewheel.svg",
       "render": {
         "type": "image",
@@ -499,6 +572,14 @@
         "tau_max": 1,
         "w_eps": 0.001
       },
+      "paramSpecs": {
+        "tau_max": {
+          "kind": "expression"
+        },
+        "w_eps": {
+          "kind": "expression"
+        }
+      },
       "icon": "Clutch.svg",
       "render": {
         "type": "image",
@@ -526,6 +607,11 @@
       "outputs": [],
       "defaultParams": {
         "phi0": 0
+      },
+      "paramSpecs": {
+        "phi0": {
+          "kind": "expression"
+        }
       },
       "icon": "RotFixed.svg",
       "render": {
@@ -562,6 +648,11 @@
       "defaultParams": {
         "ratio": 1
       },
+      "paramSpecs": {
+        "ratio": {
+          "kind": "expression"
+        }
+      },
       "icon": "IdealGear.svg",
       "render": {
         "type": "image",
@@ -595,6 +686,7 @@
       ],
       "outputs": [],
       "defaultParams": {},
+      "paramSpecs": {},
       "icon": "Torque.svg",
       "render": {
         "type": "image",
@@ -635,6 +727,7 @@
       ],
       "outputs": [],
       "defaultParams": {},
+      "paramSpecs": {},
       "icon": "Torque2.svg",
       "render": {
         "type": "image",
@@ -662,6 +755,11 @@
       "outputs": [],
       "defaultParams": {
         "tau": 0
+      },
+      "paramSpecs": {
+        "tau": {
+          "kind": "expression"
+        }
       },
       "icon": "ConstantTorque.svg",
       "render": {
@@ -693,6 +791,17 @@
         "Frequency": 1,
         "Phase": 0
       },
+      "paramSpecs": {
+        "Amplitude": {
+          "kind": "expression"
+        },
+        "Frequency": {
+          "kind": "expression"
+        },
+        "Phase": {
+          "kind": "expression"
+        }
+      },
       "icon": "SineTorque.svg",
       "render": {
         "type": "image",
@@ -721,6 +830,14 @@
       "defaultParams": {
         "Slope": 1,
         "StartTime": 0
+      },
+      "paramSpecs": {
+        "Slope": {
+          "kind": "expression"
+        },
+        "StartTime": {
+          "kind": "expression"
+        }
       },
       "icon": "RampTorque.svg",
       "render": {
@@ -753,6 +870,20 @@
         "Damping": 0.5,
         "Phase": 0
       },
+      "paramSpecs": {
+        "Amplitude": {
+          "kind": "expression"
+        },
+        "Frequency": {
+          "kind": "expression"
+        },
+        "Damping": {
+          "kind": "expression"
+        },
+        "Phase": {
+          "kind": "expression"
+        }
+      },
       "icon": "ExpSineTorque.svg",
       "render": {
         "type": "image",
@@ -784,6 +915,23 @@
         "Width": 0.3,
         "Falling": 0.2,
         "Period": 1
+      },
+      "paramSpecs": {
+        "Amplitude": {
+          "kind": "expression"
+        },
+        "Rising": {
+          "kind": "expression"
+        },
+        "Width": {
+          "kind": "expression"
+        },
+        "Falling": {
+          "kind": "expression"
+        },
+        "Period": {
+          "kind": "expression"
+        }
       },
       "icon": "TrapezoidTorque.svg",
       "render": {
@@ -821,6 +969,14 @@
         "phi0": 0,
         "w0": 0
       },
+      "paramSpecs": {
+        "phi0": {
+          "kind": "expression"
+        },
+        "w0": {
+          "kind": "expression"
+        }
+      },
       "icon": "RotAccelerate.svg",
       "render": {
         "type": "image",
@@ -856,6 +1012,11 @@
       "defaultParams": {
         "phi0": 0
       },
+      "paramSpecs": {
+        "phi0": {
+          "kind": "expression"
+        }
+      },
       "icon": "RotSpeed.svg",
       "render": {
         "type": "image",
@@ -884,6 +1045,14 @@
       "defaultParams": {
         "w": 1,
         "phi0": 0
+      },
+      "paramSpecs": {
+        "w": {
+          "kind": "expression"
+        },
+        "phi0": {
+          "kind": "expression"
+        }
       },
       "icon": "ConstantRotSpeed.svg",
       "render": {
@@ -918,6 +1087,7 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "icon": "AngleSensor.svg",
       "render": {
         "type": "image",
@@ -951,6 +1121,7 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "icon": "RotSpeedSensor.svg",
       "render": {
         "type": "image",
@@ -991,6 +1162,7 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "icon": "RelAngleSensor.svg",
       "render": {
         "type": "image",
@@ -1031,6 +1203,7 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "icon": "RelRotSpeedSensor.svg",
       "render": {
         "type": "image",

@@ -2,7 +2,7 @@
 
 = partialcorri <statistics:5_regression.partialcorri>
 
-Coefficients de correlation partielle ajustes sur des variables internes.
+Coefficients de corrélation partielle ajustés sur des variables internes.
 
 == Syntaxe
 
@@ -15,7 +15,7 @@ Coefficients de correlation partielle ajustes sur des variables internes.
 
 #strong[partialcorri]; calcule les correlations partielles entre chaque colonne de #strong[Y]; et chaque colonne de #strong[X];, en ajustant sur les autres colonnes de #strong[X];.
 
- Quand #strong[Z]; est fourni, #strong[X]; et #strong[Y]; sont aussi controles par #strong[Z];. Les options prises en charge sont #strong[Type];, #strong[Rows]; et #strong[Tail];.
+ Quand #strong[Z]; est fourni, #strong[X]; et #strong[Y]; sont aussi contrôles par #strong[Z];. Les options prises en charge sont #strong[Type];, #strong[Rows]; et #strong[Tail];.
 
 
 == Exemple

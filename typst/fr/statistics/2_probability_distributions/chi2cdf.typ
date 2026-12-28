@@ -2,7 +2,7 @@
 
 = chi2cdf <statistics:2_probability_distributions.chi2cdf>
 
-Fonction de repartition chi-square
+Fonction de répartition chi-square
 
 == Syntaxe
 
@@ -11,16 +11,16 @@ Fonction de repartition chi-square
 
 == Argument d'entrée
 
-/ x: tableau numerique reel : valeurs ou la distribution est evaluee.
-/ v: tableau numerique reel positif ou scalaire : degres de liberte.
+/ x: tableau numérique réel : valeurs ou la distribution est évaluée.
+/ v: tableau numérique réel positif ou scalaire : degrés de liberté.
 
 == Argument de sortie
 
-/ p: probabilites cumulees ou probabilites de queue superieure.
+/ p: probabilités cumulées ou probabilités de queue supérieure.
 
 == Description
 
-#strong[chi2cdf]; calcule les probabilites chi-square de queue inferieure par defaut et de queue superieure avec #strong['upper'];.
+#strong[chi2cdf]; calcule les probabilités chi-square de queue inférieure par défaut et de queue supérieure avec #strong['upper'];.
 
 
 == Exemple

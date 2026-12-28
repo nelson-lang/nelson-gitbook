@@ -18,7 +18,9 @@ Strings comparison.
 ## 📄 Description
 
 
-<b>strcmp</b> compares two strings.
+<b>strcmp</b> compares two strings. 
+
+Two character arrays are equal when they have the same size and the same characters, empty arrays included: <b>strcmp('', char(zeros(1, 0)))</b> is false. A string or a cell element is compared by its text alone.
 
 ## 💡 Example
 
@@ -47,6 +49,7 @@ strcmp(C, 'C')
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | Character arrays compared with their size, every character included. |
 
 <!--
 ## 👤 Author

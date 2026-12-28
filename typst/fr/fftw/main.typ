@@ -4,7 +4,7 @@
 
 Le module FFTW fournit des outils pour calculer les transformées de Fourier rapides dans Nelson.
 
- Il prend en charge les transformées unidimensionnelles, bidimensionnelles et multidimensionnelles, ainsi que les transformées inverses et les manipulations dans le domaine fréquentiel.
+ Il prend en charge les transformées unidimensionnelles, bidimensionnelles et multidimensionnelles, ainsi que les transformées inversés et les manipulations dans le domaine fréquentiel.
 
  Le module permet une analyse spectrale et un traitement du signal efficaces, en s'appuyant sur des algorithmes haute performance pour les données réelles et complexes.
 
@@ -18,7 +18,7 @@ Le module FFTW fournit des outils pour calculer les transformées de Fourier rap
 - #nlink(<fftw:fftshift>)[fftshift]: Décaler la composante fréquence nulle au centre du spectre.
 - #nlink(<fftw:fftw>)[fftw]: fonction pour déterminer l'algorithme FFT.
 - #nlink(<fftw:ifft>)[ifft]: Transformée de Fourier inverse rapide.
-- #nlink(<fftw:ifft2>)[ifft2]: Transformee de Fourier inverse rapide 2-D.
+- #nlink(<fftw:ifft2>)[ifft2]: Transformée de Fourier inverse rapide 2-D.
 - #nlink(<fftw:ifftn>)[ifftn]: Transformée de Fourier inverse multidimensionnelle.
 - #nlink(<fftw:ifftshift>)[ifftshift]: inverse de fftshift
 

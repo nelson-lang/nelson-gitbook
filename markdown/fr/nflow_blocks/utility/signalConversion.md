@@ -1,106 +1,106 @@
-# signalConversion
+# SignalConversion
 
 
 <p align="center">
-<img src="signalConversion.svg" width="72"/>
+<img src="SignalConversion.svg" width="72"/>
 </p>
-Passe-plat qui recopie son entree vers sa sortie inchangee (point de conversion).
+Passe-plat qui recopie son entrée vers sa sortie inchangée (point de conversion).
 
 ## 📝 Syntaxe
 
-- Type de bloc : signalConversion
+- Type de bloc : SignalConversion
 
 ## 📥 Argument d'entrée
 
-- ports d entree - 1 port(s) d entree declare(s).
+- ports d'entrée - 1 port(s) d entrée déclare(s).
 
 ## 📤 Argument de sortie
 
-- ports de sortie - 1 port(s) de sortie declare(s).
+- ports de sortie - 1 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
 
-Passe-plat qui recopie son entree vers sa sortie inchangee (point de conversion). 
+Passe-plat qui recopie son entrée vers sa sortie inchangée (point de conversion). 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Utilitaires | 
-| Type | <code>signalConversion</code> | 
-| Libelle | Signal Conversion | 
+| Bibliothèque | Utilitaires | 
+| Type | <code>SignalConversion</code> | 
+| Libellé | Signal Conversion | 
 
   
 
 <b>Description</b> 
 
-Un passe-plat qui recopie son entree vers sa sortie sans la modifier. Il marque un point de conversion de signal explicite dans un diagramme (frontiere de copie contigue / specification de signal) ; la valeur est identique, c'est donc une identite element par element. Scalaire ou vecteur. 
+Un passe-plat qui recopie son entrée vers sa sortie sans la modifier. Il marque un point de conversion de signal explicite dans un diagramme (frontière de copie contigue / spécification de signal) ; la valeur est identique, c'est donc une identité élément par élément. Scalaire ou vecteur. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique lu par le bloc. | gauche | x=0, y=25 | 
+| Port\_1 | Signal numérique lu par le bloc. | gauche | x=0, y=25 | 
 
  
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | droite | x=90, y=25 | 
+| Port\_1 | Signal numérique produit par le bloc. | droite | x=90, y=25 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
 | *aucun* |  | 
 
  
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | signalConversion | 
+| Type de bloc | SignalConversion | 
 | Famille | Utilitaires | 
 | Taille rendue | 90 x 50 | 
 | Phases | ALGEBRAIC | 
-| Etat interne ou historique | non | 
-| Type de donnees du signal | valeurs numeriques double | 
+| État interne ou historique | non | 
+| Type de données du signal | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- ALGEBRAIC : out = in, element par element. 
+- ALGEBRAIC : out = in, élément par élément. 
 
-<b>Equation ou regle</b> 
+<b>Équation ou règle</b> 
 $$y = u$$
  
 
-<b>Capacites etendues</b> 
+<b>Capacités étendues</b> 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/routing/signalConversion.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/routing/SignalConversion.cpp`
 
 
 ## 💡 Exemple
 
-L'entree 5 passe inchangee a 5.
+L'entrée 5 passe inchangée a 5.
 
 ```matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',5)), struct('id','s','type','signalConversion','inputs',1,'outputs',1,'params',struct()), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',5)), struct('id','s','type','SignalConversion','inputs',1,'outputs',1,'params',struct()), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','s','fromIndex',0,'toIndex',0), struct('from','s','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -109,7 +109,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 Voir aussi
 
-[convert](../../nflow_blocks/utility/convert.md), [reshape](../../nflow_blocks/utility/reshape.md).
+[DataTypeConversion](../../nflow_blocks/utility/DataTypeConversion.md), [Reshape](../../nflow_blocks/utility/Reshape.md).
 
 ## 🕔 Historique
 

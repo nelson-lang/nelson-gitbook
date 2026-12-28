@@ -2,7 +2,7 @@
 
 = splitvars <table:4_sort_filter_rearrange.splitvars>
 
-Separe des variables multicolonnes.
+Sépare des variables multicolonnes.
 
 == Syntaxe
 
@@ -11,12 +11,12 @@ Separe des variables multicolonnes.
 
 == Argument d'entrée
 
-/ T: Table d'entree.
-/ vars: Variables a separer.
+/ T: Table d'entrée.
+/ vars: Variables à séparer.
 
 == Argument de sortie
 
-/ T2: Table avec variables separees.
+/ T2: Table avec variables séparées.
 
 == Description
 

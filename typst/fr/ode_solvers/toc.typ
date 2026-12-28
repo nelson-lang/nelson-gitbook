@@ -1,6 +1,6 @@
 #import "nelson_help.typ": *
 
-- Resolution d'EDO
+- Résolution d'EDO
   - #nlink(<ode_solvers:1_ode_workflows>)[workflows EDO]
   - #nlink(<ode_solvers:2_ode_solver_selection>)[choix solveur EDO]
   - #nlink(<ode_solvers:3_ode_events_tutorial>)[tutoriel evenements edo]

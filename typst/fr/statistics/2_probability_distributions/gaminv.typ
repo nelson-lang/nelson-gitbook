@@ -2,7 +2,7 @@
 
 = gaminv <statistics:2_probability_distributions.gaminv>
 
-Fonction de repartition inverse gamma
+Fonction de répartition inverse gamma
 
 == Syntaxe
 
@@ -11,17 +11,17 @@ Fonction de repartition inverse gamma
 
 == Argument d'entrée
 
-/ p: tableau numerique reel de probabilites.
-/ a: parametre de forme positif.
-/ b: parametre d'echelle positif, 1 par defaut.
+/ p: tableau numérique réel de probabilités.
+/ a: paramètre de forme positif.
+/ b: paramètre d'échelle positif, 1 par défaut.
 
 == Argument de sortie
 
-/ x: valeurs inverses de queue inferieure gamma.
+/ x: valeurs inversés de queue inférieure gamma.
 
 == Description
 
-#strong[gaminv]; calcule les probabilites inverses de queue inferieure gamma.
+#strong[gaminv]; calcule les probabilités inversés de queue inférieure gamma.
 
 
 == Exemple

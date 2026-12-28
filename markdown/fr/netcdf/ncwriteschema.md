@@ -1,6 +1,6 @@
 # ncwriteschema
 
-Ajoute des definitions de schema dans un fichier netCDF.
+Ajoute des définitions de schéma dans un fichier netCDF.
 
 ## 📝 Syntaxe
 
@@ -8,8 +8,8 @@ Ajoute des definitions de schema dans un fichier netCDF.
 
 ## 📥 Argument d'entrée
 
-- filename - Chemin du fichier netCDF a creer, ouvrir ou modifier.
-- schema - Structure decrivant dimensions, variables, groupes et attributs. Elle peut suivre la forme retournee par ncinfo lorsque c'est applicable.
+- filename - Chemin du fichier netCDF à créer, ouvrir ou modifier.
+- schema - Structure décrivant dimensions, variables, groupes et attributs. Elle peut suivre la forme retournée par ncinfo lorsque c'est applicable.
 
 ## 📤 Argument de sortie
 
@@ -18,9 +18,9 @@ Ajoute des definitions de schema dans un fichier netCDF.
 ## 📄 Description
 
 
-ncwriteschema cree les definitions de schema decrites par une structure Nelson. 
+ncwriteschema crée les définitions de schéma décrites par une structure Nelson. 
 
-Elle sert a reproduire une organisation de metadonnees avant d'ecrire les donnees des variables.
+Elle sert à reproduire une organisation de métadonnées avant d'écrire les données des variables.
 
 ## 💡 Exemple
 

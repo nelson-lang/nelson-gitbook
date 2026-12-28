@@ -85,12 +85,13 @@ Filter design, analysis, conversion, and implementation functions.
 - #nlink(<signal_processing:4_digital_filters.filtord>)[filtord]: Digital filter order.
 - #nlink(<signal_processing:4_digital_filters.fir1>)[fir1]: Window-based FIR filter design.
 - #nlink(<signal_processing:4_digital_filters.fir2>)[fir2]: Frequency sampling FIR filter design.
+- #nlink(<signal_processing:4_digital_filters.freqspace>)[freqspace]: Frequency spacing for frequency responses.
 - #nlink(<signal_processing:4_digital_filters.freqz>)[freqz]: Frequency response of a digital filter.
 - #nlink(<signal_processing:4_digital_filters.grpdelay>)[grpdelay]: Group delay of a digital filter.
 - #nlink(<signal_processing:4_digital_filters.impz>)[impz]: Impulse response of a digital filter.
 - #nlink(<signal_processing:4_digital_filters.impzlength>)[impzlength]: Length estimate for an impulse response.
 - #nlink(<signal_processing:4_digital_filters.isfir>)[isfir]: Determine whether a digital filter is FIR.
-- #nlink(<signal_processing:4_digital_filters.isstable>)[isstable]: Determine whether a digital filter is stable.
+- #nlink(<signal_processing:4_digital_filters.isstable>)[isstable]: Determine whether a digital filter or a model is stable.
 - #nlink(<signal_processing:4_digital_filters.phasez>)[phasez]: Phase response of a digital filter.
 - #nlink(<signal_processing:4_digital_filters.sos2tf>)[sos2tf]: Convert second-order sections to transfer function coefficients.
 - #nlink(<signal_processing:4_digital_filters.sos2zp>)[sos2zp]: Convert second-order sections to zero-pole-gain form.
@@ -239,6 +240,8 @@ Short-time and time-frequency representation functions.
 #include "4_digital_filters/fir1.typ"
 #pagebreak(weak: true)
 #include "4_digital_filters/fir2.typ"
+#pagebreak(weak: true)
+#include "4_digital_filters/freqspace.typ"
 #pagebreak(weak: true)
 #include "4_digital_filters/freqz.typ"
 #pagebreak(weak: true)

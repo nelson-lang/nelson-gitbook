@@ -2,7 +2,7 @@
 
 = netcdf.setDefaultFormat <netcdf:netcdf_setDefaultFormat>
 
-Change le format netCDF par defaut.
+Change le format netCDF par défaut.
 
 == Syntaxe
 
@@ -14,13 +14,13 @@ Change le format netCDF par defaut.
 
 == Argument de sortie
 
-/ oldFormat: Valeur retournee par la syntaxe indiquee ci-dessus.
+/ oldFormat: Valeur retournée par la syntaxe indiquée ci-dessus.
 
 == Description
 
-netcdf.setDefaultFormat expose une operation bas niveau de la bibliotheque netCDF.
+netcdf.setDefaultFormat expose une opération bas niveau de la bibliothèque netCDF.
 
- Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+ Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 
 == Exemple

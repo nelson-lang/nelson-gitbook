@@ -1,14 +1,14 @@
-# sum
+# Sum
 
 
 <p align="center">
-<img src="sum.svg" width="192"/>
+<img src="Sum.svg" width="192"/>
 </p>
 Adds connected inputs with configurable signs.
 
 ## 📝 Syntax
 
-- Block type: sum
+- Block type: Sum
 
 ## 📥 Input argument
 
@@ -27,14 +27,16 @@ Adds connected inputs with configurable signs.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Math blocks | 
-| Type | <code>sum</code> | 
+| Type | <code>Sum</code> | 
 | Label | Sum | 
 
   
 
 <b>Description</b> 
 
-Adds up several inputs with optional signs per input. 
+Adds up several inputs with optional signs per input. The spacer <code>|</code> only places the ports on the icon: <code>"|+-"</code> is the same as <code>"+-"</code>. 
+
+With one input (<code>Inputs</code> <code>"+"</code> or 1), the block adds the elements of that input: the output is a scalar. 
 
 <b>Ports</b> 
 
@@ -60,7 +62,7 @@ Adds up several inputs with optional signs per input.
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>signs</code> | [1, 1, 1] | 
+| <code>Inputs</code> | +++ | 
 
  
 
@@ -68,13 +70,13 @@ Adds up several inputs with optional signs per input.
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>signs</code> 
+- <code>Inputs</code> 
 
 <b>Block Characteristics</b> 
 
 | Field | Value |
 | --- | --- |
-| Block type | sum | 
+| Block type | Sum | 
 | Family | Math blocks | 
 | Rendered size | 20 x 20 | 
 | Phases | ALGEBRAIC | 
@@ -87,7 +89,7 @@ These serialized keys are exposed by the block inspector.
 <b>Algorithms</b> 
 
 - Algebraic block. 
-- signs provides one sign per input; missing signs default to +1, and unconnected ports are skipped. 
+- Inputs provides one sign per input; missing signs default to +1, and unconnected ports are skipped. 
 
 <b>Equation or Rule</b> 
 $$y = \sum_i sign_i\,u_i$$
@@ -104,19 +106,20 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/math/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/math/sum.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/math/Sum.cpp`
 
 
 
 ## 🔗 See also
 
-[gain](../../nflow_blocks/math/gain.md), [bias](../../nflow_blocks/math/bias.md), [negate](../../nflow_blocks/math/negate.md).
+[Gain](../../nflow_blocks/math/Gain.md), [Bias](../../nflow_blocks/math/Bias.md), [UnaryMinus](../../nflow_blocks/math/UnaryMinus.md).
 
 ## 🕔 History
 
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | replaces the former sum of elements block (see block_names): one input with Inputs "+" |
 
 <!--
 ## 👤 Author

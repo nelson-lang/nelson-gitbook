@@ -16,9 +16,9 @@ Afficher un maillage avec des contours en dessous.
 
 == Description
 
-#strong[meshc]; affiche un maillage et des lignes de contour projetees a la base du maillage.
+#strong[meshc]; affiche un maillage et des lignes de contour projetées a la base du maillage.
 
- La valeur retournee est un vecteur graphique a deux elements contenant l'objet surface puis l'objet contour.
+ La valeur retournée est un vecteur graphique a deux éléments contenant l'objet surface puis l'objet contour.
 
 
 == Exemples
@@ -31,7 +31,7 @@ meshc(peaks(30));
 
 
 #align(center)[#image("meshc_1.svg")]
-Utiliser des donnees de couleur separees et des axes parents.
+Utiliser des données de couleur séparées et des axes parents.
 
 ``````matlab
 f = figure();

@@ -25,6 +25,7 @@
 <span class="syntax-icon">📝</span>Syntaxe</div>
 <pre class="syntax-block"><code class="language-matlab">imax = intmax()
 imax = intmax(classname)
+imax = intmax('like', p)
 </code></pre>
 </div>
 <div class="section">
@@ -38,6 +39,10 @@ imax = intmax(classname)
 <tr>
 <td class="param-name">classname</td>
 <td>une chaîne : par défaut : int32</td>
+</tr>
+<tr>
+<td class="param-name">p</td>
+<td>un tableau d'entiers dont la classe est reprise par le résultat.</td>
 </tr>
 </table>
 </div>
@@ -86,6 +91,7 @@ imax = intmax(classname)
     <p>
       'uint64'
     </p>
+    <p><b>intmax('like', p)</b> renvoie la valeur pour la classe entière de <b>p</b>.</p>
   </div>
 </div>
 <div class="section">
@@ -120,6 +126,10 @@ res = class(C)</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>forme 'like' ajoutée.</td>
 </tr>
 </table>
 </div>

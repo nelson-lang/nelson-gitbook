@@ -9,7 +9,7 @@ Tableau de colormap base sur l'ordre des couleurs de lignes.
 
 ## 📥 Argument d'entrée
 
-- m - une valeur entiere scalaire : Nombre de couleurs (256 par defaut).
+- m - une valeur entière scalaire : Nombre de couleurs (256 par défaut).
 
 ## 📤 Argument de sortie
 
@@ -18,7 +18,7 @@ Tableau de colormap base sur l'ordre des couleurs de lignes.
 ## 📄 Description
 
 
-<b>lines</b> retourne une colormap basee sur l'ordre de couleurs par defaut des axes.
+<b>lines</b> retourne une colormap basée sur l'ordre de couleurs par défaut des axes.
 
 ## 💡 Exemple
 

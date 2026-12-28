@@ -1,6 +1,6 @@
 # corr
 
-Correlation lineaire ou de rang.
+Corrélation linéaire ou de rang.
 
 ## 📝 Syntaxe
 

@@ -2,7 +2,7 @@
 
 = asserts.sameSize <assert_functions:asserts.sameSize>
 
-Verifie que deux valeurs ont la meme taille.
+Vérifie que deux valeurs ont la même taille.
 
 == Syntaxe
 
@@ -11,13 +11,13 @@ Verifie que deux valeurs ont la meme taille.
 
 == Argument d'entrée
 
-/ left: premiere valeur.
+/ left: première valeur.
 / right: seconde valeur.
 
 == Argument de sortie
 
-/ res: true si les deux valeurs ont la meme taille.
-/ msg: message d'echec de l'assertion.
+/ res: true si les deux valeurs ont la même taille.
+/ msg: message d'échec de l'assertion.
 
 == Description
 
@@ -30,7 +30,7 @@ size
 
 == Exemple
 
-Verifier des tailles identiques :
+Vérifier des tailles identiques :
 
 ``````matlab
 asserts.sameSize(ones(2, 3), zeros(2, 3));

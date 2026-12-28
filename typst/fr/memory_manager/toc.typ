@@ -1,6 +1,6 @@
 #import "nelson_help.typ": *
 
-- Fonctions du gestionnaire de memoire
+- Fonctions du gestionnaire de mémoire
   - #nlink(<memory_manager:acquirevar>)[acquirevar]
   - #nlink(<memory_manager:assignin>)[assignin]
   - #nlink(<memory_manager:clear>)[clear]

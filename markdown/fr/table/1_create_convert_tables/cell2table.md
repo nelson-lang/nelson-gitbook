@@ -10,7 +10,7 @@ Convertir un tableau de cellules en table.
 ## 📥 Argument d'entrée
 
 - C - Tableau de cellules 2-D.
-- Name, Value - Arguments nom-valeur, dans un ordre quelconque : 'VariableNames' (tableau de chaines ou tableau de cellules de vecteurs de caracteres, un nom par colonne de C), 'RowNames' (tableau de chaines ou tableau de cellules de noms non vides, un nom par ligne de C), 'DimensionNames' (deux noms). Les noms sont insensibles a la casse.
+- Name, Value - Arguments nom-valeur, dans un ordre quelconque : 'VariableNames' (tableau de chaînes ou tableau de cellules de vecteurs de caractères, un nom par colonne de C), 'RowNames' (tableau de chaînes ou tableau de cellules de noms non vides, un nom par ligne de C), 'DimensionNames' (deux noms). Les noms sont insensibles à la casse.
 
 ## 📤 Argument de sortie
 
@@ -29,7 +29,7 @@ Si le tableau d'entrée n'a pas de nom,<b>cell2table</b> attribue des noms de va
         "Var1", "Var2", ... , "VarN"
       </b>, où<b>N</b> est le nombre de colonnes dans le tableau de cellules. 
 
-<b>T = cell2table(C, Name, Value)</b> cree la table avec les arguments nom-valeur <b>VariableNames</b>, <b>RowNames</b> et <b>DimensionNames</b>. Ces valeurs sont validees comme celles passees a <b>table</b> ; tout autre nom provoque une erreur.
+<b>T = cell2table(C, Name, Value)</b> crée la table avec les arguments nom-valeur <b>VariableNames</b>, <b>RowNames</b> et <b>DimensionNames</b>. Ces valeurs sont validées comme celles passées à <b>table</b> ; tout autre nom provoque une erreur.
 
 ## 💡 Exemples
 

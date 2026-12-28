@@ -13,10 +13,10 @@ Ajouter un titre commun a une disposition graphique.
 
 == Argument d'entrée
 
-/ text: Texte a afficher.
+/ text: Texte à afficher.
 / target: Objet graphique tiled layout ou axes.
-/ propertyName: Nom de propriete de l'objet texte.
-/ propertyValue: Valeur de propriete de l'objet texte.
+/ propertyName: Nom de propriété de l'objet texte.
+/ propertyValue: Valeur de propriété de l'objet texte.
 
 == Argument de sortie
 
@@ -25,6 +25,8 @@ Ajouter un titre commun a une disposition graphique.
 == Description
 
 #strong[sgtitle]; ajoute un titre commun au tiled layout courant s'il existe. Sinon, il ajoute un titre commun au-dessus des axes subplot de la figure courante.
+
+ Sa #strong[FontSize]; automatique augmente par demi-points de 11 à 15 avec la taille de la figure. La grille des subplots se resserre vers le bas de la figure jusqu'à ce que les titres et étiquettes de graduation de sa rangée du haut tiennent sous le titre commun.
 
 
 == Exemples
@@ -46,7 +48,7 @@ sgtitle('Titre de la grille')
 
 
 #align(center)[#image("sgtitle_1.svg")]
-Definir les proprietes du titre commun.
+Définir les propriétés du titre commun.
 
 ``````matlab
 f = figure();

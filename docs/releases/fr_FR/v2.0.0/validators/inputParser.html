@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">inputParser</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Analyse et verifie les entrees de fonction.</div></div>
+<div class="section syntax-section"><div class="subtitle">Analyse et vérifie les entrées de fonction.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -45,19 +45,19 @@ parse(p, varargin{:})
 </tr>
 <tr>
 <td class="param-name">name</td>
-<td>identifiant valide utilise comme nom de champ dans les resultats de l'analyseur.</td>
+<td>identifiant valide utilisé comme nom de champ dans les résultats de l'analyseur.</td>
 </tr>
 <tr>
 <td class="param-name">defaultValue</td>
-<td>valeur utilisee lorsqu'une entree optionnelle ou un parametre est absent.</td>
+<td>valeur utilisée lorsqu'une entrée optionnelle ou un paramètre est absent.</td>
 </tr>
 <tr>
 <td class="param-name">validator</td>
-<td>fonction appelee avec la valeur candidate. Elle peut renvoyer un scalaire logique ou emettre une erreur.</td>
+<td>fonction appelée avec la valeur candidate. Elle peut renvoyer un scalaire logique ou émettre une erreur.</td>
 </tr>
 <tr>
 <td class="param-name">varargin</td>
-<td>entrees a analyser. Les entrees positionnelles sont associees d'abord, puis les entrees nom-valeur.</td>
+<td>entrées à analyser. Les entrées positionnelles sont associées d'abord, puis les entrées nom-valeur.</td>
 </tr>
 </table>
 </div>
@@ -71,7 +71,7 @@ parse(p, varargin{:})
 </tr>
 <tr>
 <td class="param-name">p</td>
-<td>objet handle qui stocke le schema d'entrees et le resultat de l'analyse.</td>
+<td>objet handle qui stocke le schéma d'entrées et le résultat de l'analyse.</td>
 </tr>
 </table>
 </div>
@@ -79,29 +79,29 @@ parse(p, varargin{:})
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>inputParser</b> definit des entrees requises, optionnelles et nom-valeur, puis stocke les valeurs analysees dans <b>Results</b>.</p>
-    <p>Le schema est defini avec <b>addRequired</b>, <b>addOptional</b>, <b>addParameter</b> et <b>addParamValue</b>. <b>addParamValue</b> est accepte comme alias de compatibilite pour <b>addParameter</b>.</p>
-    <p>Le schema peut etre construit dans n'importe quel ordre, mais <b>parse</b> consomme d'abord les entrees positionnelles requises, ensuite les entrees positionnelles optionnelles, puis les entrees nom-valeur.</p>
-    <p>Une entree requise doit etre presente. Une entree optionnelle est consommee lorsque la prochaine valeur positionnelle satisfait son validateur et n'est pas reconnue comme nom de parametre. Les parametres sont fournis sous forme de paires nom-valeur.</p>
-    <p>Si un parametre nom-valeur est fourni plusieurs fois, la derniere valeur fournie est conservee dans <b>Results</b>.</p>
-    <p>Les proprietes modifiables sont :</p>
-    <p><b>FunctionName</b> : texte ajoute au debut des messages d'erreur de l'analyseur.</p>
-    <p><b>CaseSensitive</b> : si cette propriete vaut false, les noms de parametres sont compares sans tenir compte de la casse. La valeur par defaut est false.</p>
-    <p><b>KeepUnmatched</b> : si cette propriete vaut true, les paires nom-valeur non reconnues sont stockees dans <b>Unmatched</b>. La valeur par defaut est false.</p>
-    <p><b>PartialMatching</b> : si cette propriete vaut true, un prefixe unique de nom de parametre est accepte. La valeur par defaut est true.</p>
-    <p><b>StructExpand</b> : si cette propriete vaut true et que <b>parse</b> recoit une seule structure scalaire, les champs de la structure sont traites comme des paires nom-valeur. La valeur par defaut est true.</p>
-    <p>Les proprietes en lecture seule sont :</p>
-    <p><b>Parameters</b> : noms ajoutes a l'analyseur dans l'ordre de declaration.</p>
-    <p><b>Results</b> : structure scalaire contenant les valeurs analysees et les valeurs par defaut.</p>
+    <p><b>inputParser</b> définit des entrées requises, optionnelles et nom-valeur, puis stocke les valeurs analysées dans <b>Results</b>.</p>
+    <p>Le schéma est défini avec <b>addRequired</b>, <b>addOptional</b>, <b>addParameter</b> et <b>addParamValue</b>. <b>addParamValue</b> est accepté comme alias de compatibilité pour <b>addParameter</b>.</p>
+    <p>Le schéma peut être construit dans n'importe quel ordre, mais <b>parse</b> consomme d'abord les entrées positionnelles requises, ensuite les entrées positionnelles optionnelles, puis les entrées nom-valeur.</p>
+    <p>Une entrée requise doit être présenté. Une entrée optionnelle est consommée lorsque la prochaine valeur positionnelle satisfait son validateur et n'est pas reconnue comme nom de paramètre. Les paramètres sont fournis sous forme de paires nom-valeur.</p>
+    <p>Si un paramètre nom-valeur est fourni plusieurs fois, la dernière valeur fournie est conservée dans <b>Results</b>.</p>
+    <p>Les propriétés modifiables sont :</p>
+    <p><b>FunctionName</b> : texte ajoute au début des messages d'erreur de l'analyseur.</p>
+    <p><b>CaseSensitive</b> : si cette propriété vaut false, les noms de paramètres sont comparés sans tenir compte de la casse. La valeur par défaut est false.</p>
+    <p><b>KeepUnmatched</b> : si cette propriété vaut true, les paires nom-valeur non reconnues sont stockées dans <b>Unmatched</b>. La valeur par défaut est false.</p>
+    <p><b>PartialMatching</b> : si cette propriété vaut true, un préfixe unique de nom de paramètre est accepté. La valeur par défaut est true.</p>
+    <p><b>StructExpand</b> : si cette propriété vaut true et que <b>parse</b> reçoit une seule structure scalaire, les champs de la structure sont traités comme des paires nom-valeur. La valeur par défaut est true.</p>
+    <p>Les propriétés en lecture seule sont :</p>
+    <p><b>Parameters</b> : noms ajoutés à l'analyseur dans l'ordre de déclaration.</p>
+    <p><b>Results</b> : structure scalaire contenant les valeurs analysées et les valeurs par défaut.</p>
     <p><b>Unmatched</b> : structure scalaire contenant les paires nom-valeur non reconnues lorsque <b>KeepUnmatched</b> vaut true.</p>
-    <p><b>UsingDefaults</b> : cellule de noms d'entrees optionnelles et de parametres pour lesquels la valeur par defaut a ete utilisee.</p>
+    <p><b>UsingDefaults</b> : cellule de noms d'entrées optionnelles et de paramètres pour lesquels la valeur par défaut a été utilisée.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Entree requise et parametre nom-valeur.</div>
+<div class="example-title">Entrée requise et paramètre nom-valeur.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">p = inputParser();
 addRequired(p, 'width', @(x) isnumeric(x) &amp;&amp; isscalar(x));
@@ -112,7 +112,7 @@ p.Results</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Entree optionnelle, valeurs par defaut et derniere valeur nom-valeur prioritaire.</div>
+<div class="example-title">Entrée optionnelle, valeurs par défaut et dernière valeur nom-valeur prioritaire.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">p = inputParser();
 addRequired(p, 'name', @(x) ischar(x) || isstring(x));
@@ -125,7 +125,7 @@ p.UsingDefaults</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Expansion de structure avec champs non reconnus conserves.</div>
+<div class="example-title">Expansion de structure avec champs non reconnus conservés.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">p = inputParser();
 p.KeepUnmatched = true;

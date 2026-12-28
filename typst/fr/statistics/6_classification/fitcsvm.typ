@@ -13,9 +13,9 @@ Ajuste un classifieur binaire par machine a vecteurs de support.
 
 == Description
 
-#strong[fitcsvm]; cree un objet #strong[ClassificationSVM]; a partir de predicteurs numeriques #strong[X]; et d'etiquettes a deux classes #strong[Y];.
+#strong[fitcsvm]; crée un objet #strong[ClassificationSVM]; à partir de prédicteurs numériques #strong[X]; et d'étiquettes a deux classes #strong[Y];.
 
- Les arguments nom-valeur incluent #strong[ClassNames];, #strong[KernelFunction];, #strong[KernelScale];, #strong[PolynomialOrder];, #strong[BoxConstraint];, #strong[Cost];, #strong[Standardize];, #strong[IterationLimit];, #strong[Tolerance]; et #strong[PredictorNames];. Les noyaux pris en charge sont #strong[linear];, #strong[gaussian];, #strong[rbf]; et #strong[polynomial];.
+ Les arguments nom-valeur incluent #strong[ClassNames];, #strong[KernelFunction];, #strong[KernelScale];, #strong[PolynomialOrder];, #strong[BoxConstraint];, #strong[Cost];, #strong[Standardize];, #strong[IterationLimit];, #strong[Tolérance]; et #strong[PredictorNames];. Les noyaux pris en charge sont #strong[linear];, #strong[gaussian];, #strong[rbf]; et #strong[polynomial];.
 
 
 == Exemple

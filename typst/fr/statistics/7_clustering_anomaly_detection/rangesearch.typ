@@ -2,7 +2,7 @@
 
 = rangesearch <statistics:7_clustering_anomaly_detection.rangesearch>
 
-Trouver tous les voisins dans une distance donnee.
+Trouver tous les voisins dans une distance donnée.
 
 == Syntaxe
 
@@ -12,7 +12,7 @@ Trouver tous les voisins dans une distance donnee.
 
 == Description
 
-#strong[rangesearch]; trouve toutes les lignes de #strong[X]; dont la distance a chaque ligne de requete de #strong[Y]; n'est pas superieure a #strong[r];.
+#strong[rangesearch]; trouve toutes les lignes de #strong[X]; dont la distance à chaque ligne de requête de #strong[Y]; n'est pas supérieure à #strong[r];.
 
  La recherche est exhaustive et native. Les sorties sont des tableaux de cellules colonnes. Les options prises en charge incluent Distance, NSMethod, SortIndices, P, Scale, Cov, BucketSize et CacheSize.
 

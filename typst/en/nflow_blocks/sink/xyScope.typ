@@ -55,13 +55,13 @@ Stores paired X\/Y samples for display.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("xMin");], [], 
-  [#raw("xMax");], [], 
-  [#raw("yMin");], [], 
-  [#raw("yMax");], [], 
+  [#raw("XMin");], [], 
+  [#raw("XMax");], [], 
+  [#raw("YMin");], [], 
+  [#raw("YMax");], [], 
   [#raw("width");], [220], 
   [#raw("height");], [160], 
-  [#raw("showTickLabels");], [false], 
+  [#raw("ShowTickLabels");], [false], 
 )
  #strong[Inspector Keys];
 
@@ -69,13 +69,13 @@ Stores paired X\/Y samples for display.
 
  
 
-- #raw("xMin");
-- #raw("xMax");
-- #raw("yMin");
-- #raw("yMax");
+- #raw("XMin");
+- #raw("XMax");
+- #raw("YMin");
+- #raw("YMax");
 - #raw("width");
 - #raw("height");
-- #raw("showTickLabels"); #strong[Block Characteristics];
+- #raw("ShowTickLabels"); #strong[Block Characteristics];
 
  
 
@@ -114,7 +114,7 @@ Stores paired X\/Y samples for display.
 
 == See also
 
-#nlink(<nflow_blocks:sink.scope>)[scope];, #nlink(<nflow_blocks:sink.xyzScope>)[xyzScope];.
+#nlink(<nflow_blocks:sink.Scope>)[Scope];, #nlink(<nflow_blocks:sink.xyzScope>)[xyzScope];.
 
 == History
 

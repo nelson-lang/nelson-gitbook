@@ -1,6 +1,6 @@
 # cummin
 
-Minimum cumulatif des elements d'un tableau.
+Minimum cumulatif des éléments d'un tableau.
 
 ## 📝 Syntaxe
 

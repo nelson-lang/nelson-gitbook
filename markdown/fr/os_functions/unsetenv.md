@@ -8,7 +8,7 @@ Supprime une variable d'environnement.
 
 ## 📥 Argument d'entrée
 
-- env\_name - chaine scalaire ou vecteur de caracteres : nom de la variable d'environnement.
+- env\_name - chaîne scalaire ou vecteur de caractères : nom de la variable d'environnement.
 
 ## 📄 Description
 

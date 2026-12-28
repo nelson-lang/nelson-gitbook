@@ -19,6 +19,8 @@ Vérifie que la valeur est entière ou renvoie une erreur.
 
 #strong[mustBeInteger]; vérifie que la valeur est entière ou renvoie une erreur.
 
+ Le contrôle utilisé #strong[isfinite];, #strong[floor]; et #strong[\=\=]; : tout type qui les implémente est accepté (char, duration, ...), sans restriction numérique, logique ou réelle. Les valeurs vides sont acceptées.
+
 
 == Exemple
 
@@ -38,6 +40,7 @@ mustBeInteger(Inf)
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
+  [2.0.0], [tout type qui implémente isfinite, floor et \=\= est accepté.],
 )
 
 // Auteur: Allan CORNET

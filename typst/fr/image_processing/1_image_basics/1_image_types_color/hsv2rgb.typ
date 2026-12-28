@@ -16,12 +16,12 @@ Convertit des valeurs couleur HSV en valeurs RGB.
 
 == Argument de sortie
 
-/ RGB: Image RGB. La sortie est single uniquement lorsque l'image d'entree est single ; sinon elle est double.
-/ rgbmap: Colormap RGB avec le meme nombre de lignes que hsvmap.
+/ RGB: Image RGB. La sortie est single uniquement lorsque l'image d'entrée est single ; sinon elle est double.
+/ rgbmap: Colormap RGB avec le même nombre de lignes que hsvmap.
 
 == Description
 
-Convertit des valeurs couleur HSV en valeurs RGB. Les entrees HSV doivent etre des tableaux reels double, single ou logical. Les canaux saturation et valeur sont convertis sans clipping. Les images HSV vides conservent leur taille.
+Convertit des valeurs couleur HSV en valeurs RGB. Les entrées HSV doivent être des tableaux réels double, single ou logical. Les canaux saturation et valeur sont convertis sans clipping. Les images HSV vides conservent leur taille.
 
  Les colormaps HSV non vides a trois colonnes et avec des valeurs dans \[0, 1\] sont converties ligne par ligne.
 

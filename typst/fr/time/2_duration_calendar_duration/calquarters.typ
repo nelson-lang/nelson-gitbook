@@ -2,15 +2,16 @@
 
 = calquarters <time:2_duration_calendar_duration.calquarters>
 
-Cree des durees calendaires contenant des trimestres calendaires.
+Crée des durées calendaires contenant des trimestres calendaires.
 
 == Syntaxe
 
 - #raw("c = calquarters(x)");
+- #raw("c = calquarters(x, 'ArithmeticMethod', method)");
 
 == Argument d'entrée
 
-/ inputs: Nombres numeriques de trimestres.
+/ inputs: Nombres numériques de trimestres.
 
 == Argument de sortie
 
@@ -18,11 +19,13 @@ Cree des durees calendaires contenant des trimestres calendaires.
 
 == Description
 
-Cree des durees calendaires contenant des trimestres calendaires.
+Crée des durées calendaires contenant des trimestres calendaires.
 
- Utilisez calquarters pour les decalages calendaires bases sur les mois. Cela differe de days ou duration car la longueur des mois varie.
+ Utilisez calquarters pour les décalages calendaires bases sur les mois. Cela diffère de days ou duration car la longueur des mois varie.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
+
+ #strong[ArithmeticMethod]; peut valoir 'default' ou 'endofquarter' (voir #strong[calendarDuration];) : avec 'endofquarter', une fin de trimestre reste une fin de trimestre quand la durée calendaire est ajoutée à un datetime.
 
 
 == Exemple

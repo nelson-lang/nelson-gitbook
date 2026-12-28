@@ -9,6 +9,8 @@
     <p>This module enables memory-efficient handling of large datasets and optimized numerical operations on sparse structures.</p>
   </chapter_description>
       <keyword name="IJV" link="IJV.html" description="Returns I,J,V triplets from a sparse matrix."/>
+      <keyword name="colperm" link="colperm.html" description="Column permutation sorted by nonzero count."/>
+      <keyword name="dmperm" link="dmperm.html" description="Dulmage-Mendelsohn decomposition."/>
       <keyword name="full" link="full.html" description="Sparse to full matrix conversion."/>
       <keyword name="nnz" link="nnz.html" description="Return the number of nonzero elements."/>
       <keyword name="nonzeros" link="nonzeros.html" description="Nonzero matrix elements."/>
@@ -23,6 +25,7 @@
       <keyword name="spones" link="spones.html" description="Replaces non zero sparse matrix elements with ones."/>
       <keyword name="sprand" link="sprand.html" description="Sparse uniformly distributed random matrix."/>
       <keyword name="sprandn" link="sprandn.html" description="Sparse normally distributed random matrix."/>
+      <keyword name="sprandsym" link="sprandsym.html" description="Random sparse symmetric matrix."/>
       <keyword name="sprank" link="sprank.html" description="Structural rank of a matrix."/>
       <keyword name="symrcm" link="symrcm.html" description="Reverse Cuthill-McKee permutation."/>
     </section>

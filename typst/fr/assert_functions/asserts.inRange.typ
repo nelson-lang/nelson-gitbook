@@ -2,7 +2,7 @@
 
 = asserts.inRange <assert_functions:asserts.inRange>
 
-Verifie que chaque valeur est dans un intervalle inclusif.
+Vérifie que chaque valeur est dans un intervalle inclusif.
 
 == Syntaxe
 
@@ -11,20 +11,20 @@ Verifie que chaque valeur est dans un intervalle inclusif.
 
 == Argument d'entrée
 
-/ value: Scalaire ou tableau reel numerique ou logique.
-/ minValue: Borne inferieure inclusive. L'expansion scalaire est supportee.
-/ maxValue: Borne superieure inclusive. L'expansion scalaire est supportee.
+/ value: Scalaire ou tableau réel numérique ou logique.
+/ minValue: Borne inférieure inclusive. L'expansion scalaire est supportée.
+/ maxValue: Borne supérieure inclusive. L'expansion scalaire est supportée.
 
 == Argument de sortie
 
-/ res: true si l'assertion reussit, false sinon.
-/ msg: message d'echec de l'assertion, vide en cas de succes.
+/ res: true si l'assertion réussit, false sinon.
+/ msg: message d'échec de l'assertion, vide en cas de succès.
 
 == Description
 
-L'assertion reussit lorsque minValue \<\= value \<\= maxValue pour chaque element compare.
+L'assertion réussit lorsque minValue \<\= value \<\= maxValue pour chaque élément comparé.
 
- Les bornes peuvent etre scalaires ou des tableaux de dimensions compatibles avec value.
+ Les bornes peuvent être scalaires ou des tableaux de dimensions compatibles avec value.
 
 
 == Exemples

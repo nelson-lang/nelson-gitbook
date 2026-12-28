@@ -2,7 +2,7 @@
 
 = median <statistics:1_descriptive_statistics_visualization.median>
 
-Valeur mediane des elements d'un tableau.
+Valeur médiane des éléments d'un tableau.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Valeur mediane des elements d'un tableau.
 
 == Description
 
-#strong[median]; renvoie la valeur centrale des donnees triees selon la dimension choisie.
+#strong[median]; renvoie la valeur centrale des données triées selon la dimension choisie.
 
 
 == Exemple

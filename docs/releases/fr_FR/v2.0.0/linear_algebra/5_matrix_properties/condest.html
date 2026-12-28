@@ -38,11 +38,11 @@ c = condest(A, t)
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>une matrice numerique carree.</td>
+<td>une matrice numérique carrée.</td>
 </tr>
 <tr>
 <td class="param-name">t</td>
-<td>nombre entier positif de vecteurs de test. La valeur par defaut est min(size(A, 1), 2).</td>
+<td>nombre entier positif de vecteurs de test. La valeur par défaut est min(size(A, 1), 2).</td>
 </tr>
 </table>
 </div>
@@ -56,11 +56,11 @@ c = condest(A, t)
 </tr>
 <tr>
 <td class="param-name">c</td>
-<td>borne inferieure estimee du nombre de condition en norme 1.</td>
+<td>borne inférieure estimée du nombre de condition en norme 1.</td>
 </tr>
 <tr>
 <td class="param-name">v</td>
-<td>vecteur noyau approche associe a l'estimation.</td>
+<td>vecteur noyau approche associé à l'estimation.</td>
 </tr>
 </table>
 </div>
@@ -69,11 +69,11 @@ c = condest(A, t)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p><b>condest</b> estime <b>norm(A, 1) * norm(inv(A), 1)</b> sans former explicitement <b>inv(A)</b>.</p>
-    <p>L'implementation utilise des resolutions repetees avec <b>A</b> et <b>A'</b>, ce qui convient aux matrices sparse.</p>
+    <p>L'implémentation utilise des resolutions répétées avec <b>A</b> et <b>A'</b>, ce qui convient aux matrices sparse.</p>
     <p>
       Les matrices sparse double, sparse single, sparse double complexes et sparse single
-      complexes sont prises en charge. Les entrees zero stockees dans une matrice sparse ne
-      contribuent pas au test de singularite structurelle.</p>
+      complexes sont prises en charge. Les entrées zéro stockées dans une matrice sparse ne
+      contribuent pas au test de singularité structurelle.</p>
   </div>
 </div>
 <div class="section">

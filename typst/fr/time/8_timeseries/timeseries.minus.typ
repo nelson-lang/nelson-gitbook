@@ -2,7 +2,7 @@
 
 = timeseries.minus <time:8_timeseries.timeseries.minus>
 
-Soustrait des donnees timeseries.
+Soustrait des données timeseries.
 
 == Syntaxe
 
@@ -16,11 +16,11 @@ Soustrait des donnees timeseries.
 
 == Argument de sortie
 
-/ tsOut: Objet timeseries resultant.
+/ tsOut: Objet timeseries résultant.
 
 == Description
 
-#strong[minus]; Soustrait les valeurs de donnees et preserve l'axe temporel d'une entree timeseries.
+#strong[minus]; Soustrait les valeurs de données et préserve l'axe temporel d'une entrée timeseries.
 
 
 == Exemple

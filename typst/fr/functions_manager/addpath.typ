@@ -34,6 +34,8 @@ Ajouter des répertoires au chemin de recherche des fonctions.
 
  Les chemins inexistants ne seront pas ajoutés et un avertissement sera émis.
 
+ Les répertoires gardent l'ordre dans lequel ils sont donnés. Un répertoire déjà présent dans le chemin de recherche est déplacé au début, ou à la fin avec #strong[-end];.
+
  Les observateurs de fichiers sont désactivés pour les modules internes.
 
 
@@ -50,7 +52,7 @@ path
 
 == Voir aussi
 
-#nlink(<functions_manager:path>)[path];, #nlink(<functions_manager:rmpath>)[rmpath];, #nlink(<functions_manager:restoredefaultpath>)[restoredefaultpath];.
+#nlink(<functions_manager:path>)[path];, #nlink(<functions_manager:rmpath>)[rmpath];, #nlink(<functions_manager:restoredefaultpath>)[restoredefaultpath];, #nlink(<functions_manager:savepath>)[savepath];.
 
 == Historique
 

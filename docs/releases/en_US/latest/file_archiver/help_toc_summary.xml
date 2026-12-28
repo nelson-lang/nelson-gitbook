@@ -5,8 +5,22 @@
     <section name="File archiver functions">
       <chapter_description>
     <p>The File Archiver module provides tools for compressing and decompressing files in Nelson.</p>
-    <p>It supports creation of zip archives and extraction of files from zip archives, enabling efficient file storage, sharing, and management.</p>
+    <p>It creates and extracts zip archives and tar archives (plain or compressed with gzip, zstd, xz, bzip2, lz4 or lzma).</p>
+    <p>nelson.io.archive reads and extracts archives of many other formats, such as 7z, rar, iso9660, cpio, ar, cab, lha and xar.</p>
+    <p>It also compresses and decompresses gzip and Zstandard streams, in memory or between files.</p>
+    <p>File identifiers give access to compressed data with the usual file functions (fread, fprintf, fseek, ...).</p>
   </chapter_description>
+      <keyword name="nelson.io.TarArchive" link="class_TarArchive.html" description="Open tar archive returned by nelson.io.tar.open."/>
+      <keyword name="nelson.io.ZipArchive" link="class_ZipArchive.html" description="Open ZIP archive returned by nelson.io.zip.open."/>
+      <keyword name="gunzip" link="gunzip.html" description="Decompress gzip files."/>
+      <keyword name="gzip" link="gzip.html" description="Compress files into gzip files."/>
+      <keyword name="nelson.io.archive" link="nelson_io_archive.html" description="Read and extract archives of many formats (7z, zip, tar, rar, iso, ...)."/>
+      <keyword name="nelson.io.gzip" link="nelson_io_gzip.html" description="Compress and decompress gzip data and .gz files."/>
+      <keyword name="nelson.io.tar" link="nelson_io_tar.html" description="Read and write tar entries without extracting files."/>
+      <keyword name="nelson.io.zip" link="nelson_io_zip.html" description="Read and write ZIP entries without extracting files."/>
+      <keyword name="nelson.io.zstd" link="nelson_io_zstd.html" description="Compress and decompress Zstandard data and .zst files."/>
+      <keyword name="tar" link="tar.html" description="Compress files into tar file."/>
+      <keyword name="untar" link="untar.html" description="Extract contents of tar file."/>
       <keyword name="unzip" link="unzip.html" description="Decompress zip file."/>
       <keyword name="zip" link="zip.html" description="Compress files into zip file."/>
     </section>

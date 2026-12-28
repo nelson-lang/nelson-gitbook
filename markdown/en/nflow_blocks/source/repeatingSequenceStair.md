@@ -1,14 +1,14 @@
-# repeatingSequenceStair
+# RepeatingSequenceStair
 
 
 <p align="center">
-<img src="repeatingSequenceStair.svg" width="72"/>
+<img src="RepeatingSequenceStair.svg" width="72"/>
 </p>
 Periodic staircase: one OutValues entry per sample, repeating.
 
 ## 📝 Syntax
 
-- Block type: repeatingSequenceStair
+- Block type: RepeatingSequenceStair
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Periodic staircase: one OutValues entry per sample, repeating.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Source | 
-| Type | <code>repeatingSequenceStair</code> | 
+| Type | <code>RepeatingSequenceStair</code> | 
 | Label | Repeating Sequence Stair | 
 
   
@@ -60,7 +60,7 @@ This block has no input ports.
 
 | Field | Value |
 | --- | --- |
-| Block type | repeatingSequenceStair | 
+| Block type | RepeatingSequenceStair | 
 | Family | Source | 
 | Rendered size | 80 x 80 | 
 | Phases | INIT, OUTPUT, UPDATE | 
@@ -86,7 +86,7 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/source/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/source/repeatingSequenceStair.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/source/RepeatingSequenceStair.cpp`
 
 
 ## 💡 Example
@@ -94,7 +94,7 @@ Code generation: supported for C and Rust.
 Repeat the sequence 10, 20, 30.
 
 ```matlab
-d.blocks={ struct('id','r','type','repeatingSequenceStair','inputs',0,'outputs',1,'params',struct('OutValues',[10 20 30])), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','r','type','RepeatingSequenceStair','inputs',0,'outputs',1,'params',struct('OutValues',[10 20 30])), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','r','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=1.0; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -103,7 +103,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 See also
 
-[repeatingSequenceInterpolated](../../nflow_blocks/source/repeatingSequenceInterpolated.md), [counterLimited](../../nflow_blocks/source/counterLimited.md).
+[RepeatingSequenceInterpolated](../../nflow_blocks/source/RepeatingSequenceInterpolated.md), [CounterLimited](../../nflow_blocks/source/CounterLimited.md).
 
 ## 🕔 History
 

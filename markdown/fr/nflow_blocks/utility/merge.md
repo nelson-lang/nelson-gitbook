@@ -1,10 +1,10 @@
-# merge
+# Merge
 
 Recombine les sorties de sous-systèmes conditionnels mutuellement exclusifs.
 
 ## 📝 Syntaxe
 
-- Type de bloc : merge
+- Type de bloc : Merge
 
 ## 📥 Argument d'entrée
 
@@ -33,20 +33,20 @@ Les entrées sont pilotées directement par des sous-systèmes conditionnels, do
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | merge | 
+| Type de bloc | Merge | 
 | Famille | Blocs utilitaires | 
 | Phases | INIT, ALGEBRAIC | 
 
  
 
-<b>Capacites etendues</b> 
+<b>Capacités étendues</b> 
 
-Generation de code : prise en charge pour C et Rust.
+Génération de code : prise en charge pour C et Rust.
 
 
 ## 🔗 Voir aussi
 
-[if](../../nflow_blocks/logic/if.md), [switchCase](../../nflow_blocks/logic/switchCase.md).
+[If](../../nflow_blocks/logic/If.md), [SwitchCase](../../nflow_blocks/logic/SwitchCase.md).
 
 ## 🕔 Historique
 

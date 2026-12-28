@@ -27,6 +27,7 @@
 sysd = c2d(sysc, Ts)
 sysd = c2d(sysc, Ts, method)
 sysd = c2d(sysc, Ts, 'prewarp', w0)
+sysd = c2d(sysc, Ts, opts)
 </code></pre>
 </div>
 <div class="section">
@@ -55,12 +56,16 @@ sysd = c2d(sysc, Ts, 'prewarp', w0)
 </tr>
 <tr>
 <td class="param-name">method</td>
-<td>Discretization method: 'zoh', 'tustin', 'prewarp'
+<td>Discretization method: 'zoh', 'foh', 'impulse', 'tustin', 'prewarp', 'matched', 'least-squares'
       </td>
 </tr>
 <tr>
 <td class="param-name">w0</td>
 <td>prewarp frequency.</td>
+</tr>
+<tr>
+<td class="param-name">opts</td>
+<td>options created by c2dOptions.</td>
 </tr>
 </table>
 </div>
@@ -92,6 +97,8 @@ sysd = c2d(sysc, Ts, 'prewarp', w0)
 <div>
     <p>The function <b>sysd = c2d(sysc, Ts)</b> discretizes the continuous-time dynamic system model <b>sysc</b> using a zero-order hold on the inputs with a sample time of <b>Ts</b>.</p>
     <p>For instance, you can use <b>sysd = c2d(sysc, Ts, method)</b> to explicitly specify the discretization method.</p>
+    <p><b>'zoh'</b> assumes that the inputs are constant between two samples, and <b>'foh'</b> that they are linear. <b>'impulse'</b> keeps the impulse response at the sample times. <b>'matched'</b> maps the poles and zeros of a model with one input and one output.</p>
+    <p><b>'least-squares'</b> finds a stable model with a close frequency response. Use <b>c2dOptions</b> for the other settings.</p>
   </div>
 </div>
 <div class="section">
@@ -112,7 +119,7 @@ sysd = c2d(sys, Ts, 'zoh')</code></pre>
 <div class="section-title">
 <span class="syntax-icon">🔗</span>See Also</div>
 <div>
-<a class="see-also-link" href="../../control_system/2_model_conversion_interconnection/d2c.html">d2c</a><a class="see-also-link" href="../../control_system/1_dynamic_system_models/ss.html">ss</a>
+<a class="see-also-link" href="../../control_system/2_model_conversion_interconnection/c2dOptions.html">c2dOptions</a><a class="see-also-link" href="../../control_system/2_model_conversion_interconnection/d2c.html">d2c</a><a class="see-also-link" href="../../control_system/1_dynamic_system_models/ss.html">ss</a>
 </div>
 </div>
 <div class="section">

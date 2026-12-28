@@ -1,6 +1,6 @@
 # lettersPattern
 
-Motif pour les caracteres alphabetiques.
+Motif pour les caractères alphabétiques.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Motif pour les caracteres alphabetiques.
 ## 📄 Description
 
 
-<b>lettersPattern</b> Motif pour les caracteres alphabetiques.
+<b>lettersPattern</b> Motif pour les caractères alphabétiques.
 
 ## 💡 Exemple
 

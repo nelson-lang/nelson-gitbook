@@ -1,6 +1,7 @@
 - [constructors_functions](README.md)
   - [Inf](Inf.md)
   - [NaN](NaN.md)
+  - [createArray](createArray.md)
   - [diag](diag.md)
   - [eps](eps.md)
   - [eye](eye.md)

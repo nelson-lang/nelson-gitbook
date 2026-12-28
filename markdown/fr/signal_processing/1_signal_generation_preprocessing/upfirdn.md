@@ -1,6 +1,6 @@
 # upfirdn
 
-Surechantillonne, filtre en FIR, puis sous-echantillonne.
+Surechantillonne, filtre en FIR, puis sous-échantillonne.
 
 ## 📝 Syntaxe
 
@@ -10,20 +10,20 @@ Surechantillonne, filtre en FIR, puis sous-echantillonne.
 
 ## 📥 Argument d'entrée
 
-- X - signal d'entree non vide et non sparse.
+- X - signal d'entrée non vide et non sparse.
 - H - coefficients FIR non vides et non sparse. Une matrice applique une colonne de filtre par colonne de signal.
-- P - facteur de surechantillonnage.
-- Q - facteur de sous-echantillonnage.
-- dim - dimension a traiter.
+- P - facteur de suréchantillonnage.
+- Q - facteur de sous-échantillonnage.
+- dim - dimension à traiter.
 
 ## 📤 Argument de sortie
 
-- Y - sortie filtree multirate.
+- Y - sortie filtrée multirate.
 
 ## 📄 Description
 
 
-<b>upfirdn</b> fournit l'operation multirate de base utilisee par les fonctions de reechantillonnage.
+<b>upfirdn</b> fournit l'opération multirate de base utilisée par les fonctions de rééchantillonnage.
 
 Lorsque <b>H</b> est une matrice, chaque colonne de <b>H</b> filtre la colonne de signal correspondante.
 

@@ -21,7 +21,7 @@
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title">
 <span class="keyword-title">startat</span>, <span class="keyword-alias">timer.startat</span>
 </div></div>
-<div class="section syntax-section"><div class="subtitle">Demarrer un timer a une date et une heure specifiees.</div></div>
+<div class="section syntax-section"><div class="subtitle">Démarrer un timer a une date et une heure spécifiées.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -44,11 +44,11 @@ startat(t, year, month, day, hour, minute, second)
 </tr>
 <tr>
 <td class="param-name">firingTime</td>
-<td>Heure de demarrage sous forme de numero de date serie, vecteur de date, valeur datetime, vecteur de caracteres ou chaine scalaire.</td>
+<td>Heure de démarrage sous forme de numéro de date série, vecteur de date, valeur datetime, vecteur de caractères ou chaîne scalaire.</td>
 </tr>
 <tr>
 <td class="param-name">year, month, day, hour, minute, second</td>
-<td>Composants de date et d'heure. Les entrees hour, minute et second sont optionnelles.</td>
+<td>Composants de date et d'heure. Les entrées hour, minute et second sont optionnelles.</td>
 </tr>
 </table>
 </div>
@@ -56,15 +56,15 @@ startat(t, year, month, day, hour, minute, second)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>startat</b> demarre le timer a une date et une heure futures. L'heure de demarrage doit etre dans le futur et a au plus 25 jours de l'heure courante.</p>
-    <p>Pour un tableau de timers, l'heure de demarrage peut etre scalaire ou contenir une heure de demarrage pour chaque timer du tableau.</p>
+    <p><b>startat</b> démarre le timer a une date et une heure futures. L'heure de démarrage doit être dans le futur et a au plus 25 jours de l'heure courante.</p>
+    <p>Pour un tableau de timers, l'heure de démarrage peut être scalaire ou contenir une heure de démarrage pour chaque timer du tableau.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Demarrer un timer environ deux secondes apres l'instant courant.</div>
+<div class="example-title">Démarrer un timer environ deux secondes après l'instant courant.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">t = timer('TimerFcn', @(src, event) disp('future timer fired'));
 startat(t, now() + 2 / 86400);

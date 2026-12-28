@@ -2,7 +2,7 @@
 
 = unifit <statistics:2_probability_distributions.unifit>
 
-Estimations des parametres uniformes continus
+Estimations des paramètres uniformes continus
 
 == Syntaxe
 
@@ -12,21 +12,21 @@ Estimations des parametres uniformes continus
 
 == Argument d'entrée
 
-/ x: vecteur ou matrice reel : donnees echantillon.
-/ alpha: scalaire dans \[0, 1\] : niveau de signification. La valeur par defaut est 0.05.
+/ x: vecteur ou matrice réel : données échantillon.
+/ alpha: scalaire dans \[0, 1\] : niveau de signification. La valeur par défaut est 0.05.
 
 == Argument de sortie
 
-/ aHat: vecteur ligne : estimations des bornes inferieures.
-/ bHat: vecteur ligne : estimations des bornes superieures.
-/ aCI: tableau 2 par n : intervalles de confiance pour les bornes inferieures.
-/ bCI: tableau 2 par n : intervalles de confiance pour les bornes superieures.
+/ aHat: vecteur ligne : estimations des bornes inférieures.
+/ bHat: vecteur ligne : estimations des bornes supérieures.
+/ aCI: tableau 2 par n : intervalles de confiance pour les bornes inférieures.
+/ bCI: tableau 2 par n : intervalles de confiance pour les bornes supérieures.
 
 == Description
 
-#strong[unifit]; renvoie les estimations du maximum de vraisemblance pour les parametres de bornes uniformes continues.
+#strong[unifit]; renvoie les estimations du maximum de vraisemblance pour les paramètres de bornes uniformes continues.
 
- Les vecteurs sont traites comme un seul echantillon. Les matrices sont traitees colonne par colonne.
+ Les vecteurs sont traités comme un seul échantillon. Les matrices sont traitées colonne par colonne.
 
 
 == Exemple

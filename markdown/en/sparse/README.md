@@ -15,6 +15,8 @@ This module enables memory-efficient handling of large datasets and optimized nu
 ## Functions
 
 - [IJV](IJV.md) - Returns I,J,V triplets from a sparse matrix.
+- [colperm](colperm.md) - Column permutation sorted by nonzero count.
+- [dmperm](dmperm.md) - Dulmage-Mendelsohn decomposition.
 - [full](full.md) - Sparse to full matrix conversion.
 - [nnz](nnz.md) - Return the number of nonzero elements.
 - [nonzeros](nonzeros.md) - Nonzero matrix elements.
@@ -29,6 +31,7 @@ This module enables memory-efficient handling of large datasets and optimized nu
 - [spones](spones.md) - Replaces non zero sparse matrix elements with ones.
 - [sprand](sprand.md) - Sparse uniformly distributed random matrix.
 - [sprandn](sprandn.md) - Sparse normally distributed random matrix.
+- [sprandsym](sprandsym.md) - Random sparse symmetric matrix.
 - [sprank](sprank.md) - Structural rank of a matrix.
 - [symrcm](symrcm.md) - Reverse Cuthill-McKee permutation.
 

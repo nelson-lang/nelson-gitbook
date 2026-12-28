@@ -1,6 +1,6 @@
 # rlim
 
-Definit ou retourne les limites radiales des axes polaires.
+Définit ou retourne les limites radiales des axes polaires.
 
 ## 📝 Syntaxe
 
@@ -13,27 +13,27 @@ Definit ou retourne les limites radiales des axes polaires.
 
 ## 📥 Argument d'entrée
 
-- [rmin, rmax] - Vecteur a deux elements. La seconde valeur doit etre superieure a la premiere.
-- 'auto' - Active la selection automatique des limites radiales a partir des donnees tracees.
+- [rmin, rmax] - Vecteur à deux éléments. La seconde valeur doit être supérieure à la première.
+- 'auto' - Active la sélection automatique des limites radiales à partir des données tracées.
 - 'manual' - Conserve les limites radiales courantes jusqu'a modification explicite.
 - 'mode' - Retourne le mode courant des limites radiales.
 - ax - Axes polaire cible.
 
 ## 📤 Argument de sortie
 
-- lims - Vecteur a deux elements : [rmin, rmax].
+- lims - Vecteur à deux éléments : [rmin, rmax].
 - m - 'auto' ou 'manual'.
 
 ## 📄 Description
 
 
-<b>rlim</b> retourne ou definit les limites radiales de l'axes polaire courant. 
+<b>rlim</b> retourne ou définit les limites radiales de l'axes polaire courant. 
 
-La definition de limites numeriques passe le mode radial a <b>manual</b>. Le mode <b>auto</b> recalcule les limites lors du rafraichissement de l'axes polaire.
+La définition de limites numériques passe le mode radial a <b>manual</b>. Le mode <b>auto</b> recalcule les limites lors du rafraîchissement de l'axes polaire.
 
 ## 💡 Exemple
 
-Definir les limites radiales.
+Définir les limites radiales.
 
 ```matlab
 

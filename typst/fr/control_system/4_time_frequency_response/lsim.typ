@@ -2,7 +2,7 @@
 
 = lsim <control_system:4_time_frequency_response.lsim>
 
-Trace la rÃ©ponse temporelle simulÃ©e d'un systÃ¨me dynamique Ã  des entrÃ©es arbitraires.
+Trace la réponse temporelle simulée d'un système dynamique à des entrées arbitraires.
 
 == Syntaxe
 
@@ -12,32 +12,32 @@ Trace la rÃ©ponse temporelle simulÃ©e d'un systÃ¨me dynamique Ã  des ent
 
 == Argument d'entrée
 
-/ sys: un modÃ¨le lti.
-/ u: Signal d'entrÃ©e : matrice ou vecteur.
-/ t: Ã‰chantillons temporels : vecteur.
-/ x0: Valeurs d'Ã©tat initiales : vecteur.
+/ sys: un modèle lti.
+/ u: Signal d'entrée : matrice ou vecteur.
+/ t: Échantillons temporels : vecteur.
+/ x0: Valeurs d'état initiales : vecteur.
 
 == Argument de sortie
 
-/ y: DonnÃ©es de rÃ©ponse simulÃ©es : matrice ou vecteur.
+/ y: Données de réponse simulées : matrice ou vecteur.
 / tOut: Vecteur temporel : vecteur.
-/ x: Trajectoires d'Ã©tat : matrice ou vecteur.
+/ x: Trajectoires d'état : matrice ou vecteur.
 
 == Description
 
-La fonction #strong[lsim(sys, u, t)]; gÃ©nÃ¨re un tracÃ© illustrant la rÃ©ponse temporelle simulÃ©e du modÃ¨le de systÃ¨me dynamique #strong[sys]; Ã  l'historique d'entrÃ©e (#strong[t];, #strong[u];).
+La fonction #strong[lsim(sys, u, t)]; génère un tracé illustrant la réponse temporelle simulée du modèle de système dynamique #strong[sys]; à l'historique d'entrée (#strong[t];, #strong[u];).
 
- Les Ã©chantillons temporels pour la simulation sont spÃ©cifiÃ©s par le vecteur #strong[t];.
+ Les échantillons temporels pour la simulation sont spécifiés par le vecteur #strong[t];.
 
- Dans le cas des systÃ¨mes Ã  entrÃ©e unique, le signal d'entrÃ©e #strong[u]; est un vecteur de la mÃªme longueur que #strong[t];.
+ Dans le cas des systèmes à entrée unique, le signal d'entrée #strong[u]; est un vecteur de la même longueur que #strong[t];.
 
- Pour les systÃ¨mes Ã  entrÃ©es multiples, #strong[u]; est un tableau avec des lignes correspondant aux Ã©chantillons temporels (length(t)) et des colonnes correspondant aux entrÃ©es de #strong[sys];.
+ Pour les systèmes à entrées multiples, #strong[u]; est un tableau avec des lignes correspondant aux échantillons temporels (length(t)) et des colonnes correspondant aux entrées de #strong[sys];.
 
- Une utilisation supplÃ©mentaire de la fonction est dÃ©montrÃ©e par l'exemple #strong[lsim(sys, u, t, x0)];, oÃ¹ un vecteur #strong[x0]; est fourni pour spÃ©cifier les valeurs d'Ã©tat initiales.
+ Une utilisation supplémentaire de la fonction est démontrée par l'exemple #strong[lsim(sys, u, t, x0)];, où un vecteur #strong[x0]; est fourni pour spécifier les valeurs d'état initiales.
 
- Cela est particuliÃ¨rement pertinent lorsque #strong[sys]; est un modÃ¨le d'Ã©tat-espace.
+ Cela est particulièrement pertinent lorsque #strong[sys]; est un modèle d'état-espace.
 
- La fonction simule la rÃ©ponse temporelle du systÃ¨me dynamique pour un signal d'entrÃ©e arbitraire et trace les sorties correspondantes.
+ La fonction simule la réponse temporelle du système dynamique pour un signal d'entrée arbitraire et trace les sorties correspondantes.
 
 
 == Exemples

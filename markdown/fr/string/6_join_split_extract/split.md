@@ -1,6 +1,6 @@
 # split
 
-Decoupe le texte aux delimiteurs.
+Découpe le texte aux délimiteurs.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Decoupe le texte aux delimiteurs.
 ## 📄 Description
 
 
-<b>split</b> Decoupe le texte aux delimiteurs.
+<b>split</b> Découpe le texte aux délimiteurs.
 
 ## 💡 Exemple
 

@@ -62,7 +62,7 @@ outputs the current iteration index inside a For\/While iterator subsystem
 
 == See also
 
-#nlink(<nflow_blocks:utility.iteratorCondition>)[iteratorCondition];, #nlink(<nflow_blocks:utility.subsystem>)[subsystem];.
+#nlink(<nflow_blocks:utility.iteratorCondition>)[iteratorCondition];, #nlink(<nflow_blocks:utility.SubSystem>)[SubSystem];.
 
 == History
 

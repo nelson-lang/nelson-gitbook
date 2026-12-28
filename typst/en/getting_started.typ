@@ -15,10 +15,9 @@ This guide takes you from installation to your first script. Every example can b
 
 Pick the method that matches your system:
 
-- #strong[Windows];: download the installer from the #link("https://github.com/nelson-lang/nelson/releases")[releases page];, or run #raw("winget install NelsonNumericalSoftware.Nelson");. Chocolatey and Scoop packages are also available.
+- #strong[Windows];: download the installer from the #link("https://github.com/nelson-lang/nelson/releases")[releases page];, or run #raw("winget install NelsonNumericalSoftware.Nelson");.
 - #strong[Linux];: install from the #link("https://snapcraft.io/nelson")[Snap Store]; or from #link("https://flathub.org/apps/io.github.nelson_lang.Nelson")[Flathub];.
 - #strong[Docker];: #raw("docker pull nelsonsoftware/nelson");.
-- #strong[Browser, no installation];: #link("https://www.npmjs.com/package/nelson-cloud")[Nelson Cloud]; runs Nelson in a web page.
 
 Building from source is described in the #raw("BUILDING.md"); file of the repository.
 
@@ -426,21 +425,16 @@ nmm('help')
 == 11. Quick reference
 
 
-#table(
-  columns: 2,
-  table.header([Task], [Commands]),
-  [Help], [#raw("help f");, #raw("doc f");, #raw("which f");],
-  [Workspace], [#raw("who");, #raw("whos");, #raw("clear");, #raw("clc");],
-  [Arrays], [#raw("[ ]");, #raw(":");, #raw("linspace");, #raw("zeros");, #raw("ones");, #raw("eye");, #raw("rand");, #raw("size");, #raw("numel");],
-  [Linear algebra], [#raw("A \\ b");, #raw("inv");, #raw("det");, #raw("eig");, #raw("rank");],
-  [Statistics], [#raw("sum");, #raw("mean");, #raw("max");, #raw("min");, #raw("sort");],
-  [Text], [#raw("\"...\"");, #raw("'...'");, #raw("split");, #raw("num2str");, #raw("sprintf");, #raw("fprintf");],
-  [Plots], [#raw("plot");, #raw("figure");, #raw("hold on");, #raw("subplot");, #raw("xlabel");, #raw("legend");, #raw("saveas");],
-  [Files], [#raw("save");, #raw("load");, #raw("readtable");, #raw("writetable");, #raw("diary");],
-  [Run code], [#raw("run");, #raw("edit");, #raw("nelson -f");, #raw("nelson -e");],
-  [Modules], [#raw("nmm('install', ...)");, #raw("nmm('list')");],
-)
-
+- #strong[Help];: #raw("help f");, #raw("doc f");, #raw("which f");
+- #strong[Workspace];: #raw("who");, #raw("whos");, #raw("clear");, #raw("clc");
+- #strong[Arrays];: #raw("[ ]");, #raw(":");, #raw("linspace");, #raw("zeros");, #raw("ones");, #raw("eye");, #raw("rand");, #raw("size");, #raw("numel");
+- #strong[Linear algebra];: #raw("A \\ b");, #raw("inv");, #raw("det");, #raw("eig");, #raw("rank");
+- #strong[Statistics];: #raw("sum");, #raw("mean");, #raw("max");, #raw("min");, #raw("sort");
+- #strong[Text];: #raw("\"...\"");, #raw("'...'");, #raw("split");, #raw("num2str");, #raw("sprintf");, #raw("fprintf");
+- #strong[Plots];: #raw("plot");, #raw("figure");, #raw("hold on");, #raw("subplot");, #raw("xlabel");, #raw("legend");, #raw("saveas");
+- #strong[Files];: #raw("save");, #raw("load");, #raw("readtable");, #raw("writetable");, #raw("diary");
+- #strong[Run code];: #raw("run");, #raw("edit");, #raw("nelson -f");, #raw("nelson -e");
+- #strong[Modules];: #raw("nmm('install', ...)");, #raw("nmm('list')");
 
 == Next steps
 

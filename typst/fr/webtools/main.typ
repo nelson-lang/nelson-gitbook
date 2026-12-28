@@ -9,6 +9,7 @@ Le module WebTools fournit des fonctions pour interagir avec des ressources web,
 - #nlink(<webtools:checkupdate>)[checkupdate]: Vérifier la mise à jour de l'application Nelson
 - #nlink(<webtools:repo>)[repo]: Outil de gestion de dépôt Git pour Nelson
 - #nlink(<webtools:urlencode>)[urlencode]: Remplacer les caractères spéciaux dans les URLs par des séquences d'échappement.
+- #nlink(<webtools:webREST>)[webREST]: Requête HTTP de bas niveau utilisée par webread, webwrite et websave.
 - #nlink(<webtools:weboptions>)[weboptions]: Spécifier les paramètres pour les services web RESTful
 - #nlink(<webtools:webread>)[webread]: Lire des données depuis un service web RESTful vers une variable Nelson
 - #nlink(<webtools:websave>)[websave]: Enregistrer les données d'un service web RESTful dans un fichier
@@ -22,6 +23,8 @@ Le module WebTools fournit des fonctions pour interagir avec des ressources web,
 #include "repo.typ"
 #pagebreak(weak: true)
 #include "urlencode.typ"
+#pagebreak(weak: true)
+#include "webREST.typ"
 #pagebreak(weak: true)
 #include "weboptions.typ"
 #pagebreak(weak: true)

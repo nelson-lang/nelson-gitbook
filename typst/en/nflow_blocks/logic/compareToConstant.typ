@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= compareToConstant <nflow_blocks:logic.compareToConstant>
+= CompareToConstant <nflow_blocks:logic.CompareToConstant>
 
 
-#block-icon(image("compareToConstant.svg"))
+#block-icon(image("CompareToConstant.svg"))
 
-Compares one input to a constant threshold.
+Compares one input to a constant.
 
 == Syntax
 
-- #raw("Block type: compareToConstant");
+- #raw("Block type: CompareToConstant");
 
 == Input argument
 
@@ -21,7 +21,7 @@ Compares one input to a constant threshold.
 
 == Description
 
-Compares one input to a constant threshold.
+Compares one input to a constant.
 
  
 
@@ -29,12 +29,12 @@ Compares one input to a constant threshold.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Logic blocks], 
-  [Type], [#raw("compareToConstant");], 
+  [Type], [#raw("CompareToConstant");], 
   [Label], [Compare Const], 
 )
   #strong[Description];
 
- Compares the input signal with a configured constant threshold and outputs 1 when the comparison is true, otherwise 0.
+ Compares the input signal with the constant #raw("const"); and outputs 1 when #raw("u relop const"); is true, otherwise 0.
 
  #strong[Ports];
 
@@ -63,8 +63,8 @@ Compares one input to a constant threshold.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("operator");], [ge], 
-  [#raw("threshold");], [0], 
+  [#raw("relop");], [\>\=], 
+  [#raw("const");], [0], 
 )
  #strong[Inspector Keys];
 
@@ -72,14 +72,14 @@ Compares one input to a constant threshold.
 
  
 
-- #raw("operator");
-- #raw("threshold"); #strong[Block Characteristics];
+- #raw("relop");
+- #raw("const"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [compareToConstant], 
+  [Block type], [CompareToConstant], 
   [Family], [Logic blocks], 
   [Rendered size], [100 x 80], 
   [Phases], [ALGEBRAIC], 
@@ -92,10 +92,11 @@ Compares one input to a constant threshold.
  
 
 - Algebraic block. Requires the first input port.
-- Supported operators are ge, gt, and ne; unknown values fall back to ge.
-- threshold is resolved numerically. #strong[Equation or Rule];
+- #raw("relop"); is one of #raw("==");, #raw("~=");, #raw("<");, #raw("<=");, #raw(">="); and #raw(">");; #raw("~="); is the inequality.
+- Any other value is refused before a simulation, before a code generation and by NFlow.validate, with an error that names the expected value (see block\_names).
+- #raw("const"); is resolved numerically. #strong[Equation or Rule];
 
- #latex("y = \\operatorname{compare}(u,\\,threshold,\\,operator)"); #strong[Extended Capabilities];
+ #latex("y = \\begin{cases} 1, & u \\;\\mathrm{relop}\\; \\mathrm{const} \\\\ 0, & \\mathrm{otherwise} \\end{cases} \\qquad \\mathrm{relop} \\in \\{=\\!=,\\; \\neq,\\; <,\\; \\le,\\; \\ge,\\; >\\}"); #strong[Extended Capabilities];
 
  This page describes the native runtime behavior observed in the module C++ sources. Declared phases indicate when the simulation engine calls the block.
 
@@ -109,12 +110,12 @@ Compares one input to a constant threshold.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/logic/compareToConstant.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/logic/CompareToConstant.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:logic.compareToZero>)[compareToZero];, #nlink(<nflow_blocks:logic.relationalOperator>)[relationalOperator];.
+#nlink(<nflow_blocks:logic.CompareToZero>)[CompareToZero];, #nlink(<nflow_blocks:logic.RelationalOperator>)[RelationalOperator];.
 
 == History
 
@@ -122,6 +123,7 @@ Compares one input to a constant threshold.
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [parameter values of the de facto standard: \=\=, \~\=, \<, \<\=, \>\=, \>],
 )
 
 // Author: Allan CORNET

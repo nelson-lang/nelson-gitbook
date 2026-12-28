@@ -1,6 +1,6 @@
 # wrapTo360
 
-Ramene un angle en degres dans [0, 360].
+Ramène un angle en degrés dans [0, 360].
 
 ## 📝 Syntaxe
 
@@ -8,16 +8,16 @@ Ramene un angle en degres dans [0, 360].
 
 ## 📥 Argument d'entrée
 
-- alpha - angle en degres : scalaire, vecteur ou matrice.
+- alpha - angle en degrés : scalaire, vecteur ou matrice.
 
 ## 📤 Argument de sortie
 
-- beta - angle ramene en degres, dans [0, 360].
+- beta - angle ramène en degrés, dans [0, 360].
 
 ## 📄 Description
 
 
-<b>wrapTo360(alpha)</b> ramene les angles en degres dans l'intervalle <b>[0, 360]</b>. Les multiples positifs de 360 donnent 360, et zero donne 0.
+<b>wrapTo360(alpha)</b> ramène les angles en degrés dans l'intervalle <b>[0, 360]</b>. Les multiples positifs de 360 donnent 360, et zéro donne 0.
 
 ## 💡 Exemple
 

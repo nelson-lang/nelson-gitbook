@@ -1,6 +1,6 @@
 # timeseries
 
-Cree des donnees de serie temporelle.
+Crée des données de série temporelle.
 
 ## 📝 Syntaxe
 
@@ -11,9 +11,9 @@ Cree des donnees de serie temporelle.
 
 ## 📥 Argument d'entrée
 
-- data - Donnees echantillonnees.
-- time - Temps numeriques, duration, datetime ou textes de date.
-- quality - Valeurs de qualite optionnelles.
+- data - Données échantillonnées.
+- time - Temps numériques, duration, datetime ou textes de date.
+- quality - Valeurs de qualité optionnelles.
 
 ## 📤 Argument de sortie
 
@@ -22,9 +22,9 @@ Cree des donnees de serie temporelle.
 ## 📄 Description
 
 
-<b>timeseries</b> stocke des donnees echantillonnees, des temps, des valeurs de qualite optionnelles, des metadonnees et des evenements. 
+<b>timeseries</b> stocke des données échantillonnées, des temps, des valeurs de qualité optionnelles, des métadonnées et des événements. 
 
-Les methodes couvrent selection, evenements, interpolation, synchronisation, statistiques, arithmetique, trace graphique et conversion vers timetable.
+Les méthodes couvrent sélection, événements, interpolation, synchronisation, statistiques, arithmétique, trace graphique et conversion vers timetable.
 
 ## 💡 Exemple
 

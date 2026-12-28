@@ -12,9 +12,9 @@ Ajuste un classifieur multiclasses par codes correcteurs d'erreurs.
 ## 📄 Description
 
 
-<b>fitcecoc</b> cree un objet <b>ClassificationECOC</b> a partir de predicteurs numeriques <b>X</b> et d'etiquettes de classes <b>Y</b>. 
+<b>fitcecoc</b> crée un objet <b>ClassificationECOC</b> à partir de prédicteurs numériques <b>X</b> et d'étiquettes de classes <b>Y</b>. 
 
-Le classifieur actuel utilise des apprenants binaires <b>fitcsvm</b> un-contre-un. Les arguments nom-valeur incluent <b>ClassNames</b>, <b>KernelFunction</b>, <b>KernelScale</b>, <b>PolynomialOrder</b>, <b>BoxConstraint</b>, <b>Standardize</b>, <b>IterationLimit</b> et <b>Tolerance</b>.
+Le classifieur actuel utilise des apprenants binaires <b>fitcsvm</b> un-contre-un. Les arguments nom-valeur incluent <b>ClassNames</b>, <b>KernelFunction</b>, <b>KernelScale</b>, <b>PolynomialOrder</b>, <b>BoxConstraint</b>, <b>Standardize</b>, <b>IterationLimit</b> et <b>Tolérance</b>.
 
 ## 💡 Exemple
 

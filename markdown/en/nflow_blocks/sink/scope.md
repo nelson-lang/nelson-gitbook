@@ -1,14 +1,14 @@
-# scope
+# Scope
 
 
 <p align="center">
-<img src="scope.svg" width="72"/>
+<img src="Scope.svg" width="72"/>
 </p>
 Stores time-series samples for display.
 
 ## 📝 Syntax
 
-- Block type: scope
+- Block type: Scope
 
 ## 📥 Input argument
 
@@ -23,7 +23,7 @@ Stores time-series samples for display.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Sink blocks | 
-| Type | <code>scope</code> | 
+| Type | <code>Scope</code> | 
 | Label | Scope | 
 
   
@@ -52,13 +52,13 @@ This block declares no output ports.
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>tMin</code> |  | 
-| <code>tMax</code> |  | 
-| <code>yMin</code> |  | 
-| <code>yMax</code> |  | 
+| <code>TMin</code> |  | 
+| <code>TMax</code> |  | 
+| <code>YMin</code> |  | 
+| <code>YMax</code> |  | 
 | <code>width</code> | 220 | 
 | <code>height</code> | 160 | 
-| <code>showTickLabels</code> | false | 
+| <code>ShowTickLabels</code> | false | 
 
  
 
@@ -66,19 +66,19 @@ This block declares no output ports.
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>tMin</code> 
-- <code>tMax</code> 
-- <code>yMin</code> 
-- <code>yMax</code> 
+- <code>TMin</code> 
+- <code>TMax</code> 
+- <code>YMin</code> 
+- <code>YMax</code> 
 - <code>width</code> 
 - <code>height</code> 
-- <code>showTickLabels</code> 
+- <code>ShowTickLabels</code> 
 
 <b>Block Characteristics</b> 
 
 | Field | Value |
 | --- | --- |
-| Block type | scope | 
+| Block type | Scope | 
 | Family | Sink blocks | 
 | Rendered size | 220 x 160 | 
 | Phases | INIT, AFTER\_STEP | 
@@ -105,13 +105,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/sink/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/sink/scope.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/sink/Scope.cpp`
 
 
 
 ## 🔗 See also
 
-[xyScope](../../nflow_blocks/sink/xyScope.md), [xyzScope](../../nflow_blocks/sink/xyzScope.md), [display](../../nflow_blocks/sink/display.md), [fileSink](../../nflow_blocks/sink/fileSink.md).
+[xyScope](../../nflow_blocks/sink/xyScope.md), [xyzScope](../../nflow_blocks/sink/xyzScope.md), [Display](../../nflow_blocks/sink/Display.md), [ToFile](../../nflow_blocks/sink/ToFile.md).
 
 ## 🕔 History
 

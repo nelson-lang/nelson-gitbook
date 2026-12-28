@@ -10,18 +10,18 @@ Applique un filtrage median 2D.
 
 ## 📥 Argument d'entrée
 
-- A - Image 2-D numerique ou logique.
-- [m n] - Scalaire entier positif ou taille de voisinage a deux elements. La valeur par defaut est [3 3].
-- padopt - Option de padding : zeros, indexed, symmetric ou replicate.
+- A - Image 2-D numérique ou logique.
+- [m n] - Scalaire entier positif ou taille de voisinage a deux éléments. La valeur par défaut est [3 3].
+- padopt - Option de padding : zéros, indexed, symmetric ou replicate.
 
 ## 📤 Argument de sortie
 
-- B - Image filtree par mediane, avec preservation de la classe d'entree.
+- B - Image filtrée par médiane, avec preservation de la classe d'entrée.
 
 ## 📄 Description
 
 
-Applique un filtrage median 2D. Le padding par defaut utilise des zeros. Les options de padding incluent zeros, indexed, symmetric et replicate. Les options textuelles sont insensibles a la casse.
+Applique un filtrage median 2D. Le padding par défaut utilise des zéros. Les options de padding incluent zéros, indexed, symmetric et replicate. Les options textuelles sont insensibles à la casse.
 
 ## 💡 Exemple
 

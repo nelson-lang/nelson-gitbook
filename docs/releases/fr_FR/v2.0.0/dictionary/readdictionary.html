@@ -62,32 +62,32 @@ d = readdictionary(filename, Name, Value)
     <p>
       <b>d = readdictionary(filename)</b> lit un objet JSON depuis <b>filename</b> et retourne un dictionnaire.</p>
     <p>
-      Les noms des membres de l'objet JSON deviennent des cles string du dictionnaire. Les valeurs sont converties en valeurs Nelson. Les tableaux JSON sont decodes comme cellules colonnes. Si les valeurs JSON ont des types differents ou des tailles non scalaires, le type des valeurs du dictionnaire est <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">cell</code>.</p>
+      Les noms des membres de l'objet JSON deviennent des clés string du dictionnaire. Les valeurs sont converties en valeurs Nelson. Les tableaux JSON sont décodés comme cellules colonnes. Si les valeurs JSON ont des types différents ou des tailles non scalaires, le type des valeurs du dictionnaire est <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">cell</code>.</p>
     <p>
-      <b>d = readdictionary(filename, Name, Value)</b> personnalise la lecture. Les options supportees sont :</p>
+      <b>d = readdictionary(filename, Name, Value)</b> personnalise la lecture. Les options supportées sont :</p>
     <ul>
       <li>
-        <b>FileType :</b> type de fichier. Les valeurs supportees sont <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'auto'</code> et <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'json'</code>. Seuls les fichiers dictionnaire JSON sont actuellement supportes.</li>
+        <b>FileType :</b> type de fichier. Les valeurs supportées sont <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'auto'</code> et <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'json'</code>. Seuls les fichiers dictionnaire JSON sont actuellement supportés.</li>
       <li>
-        <b>ValueType :</b> type cible utilise pour convertir les valeurs decodees.</li>
+        <b>ValueType :</b> type cible utilisé pour convertir les valeurs décodées.</li>
       <li>
-        <b>AllowTrailingCommas :</b> scalaire logique. Si vrai, les virgules finales dans les objets JSON sont acceptees. La valeur par defaut est <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">true</code>.</li>
+        <b>AllowTrailingCommas :</b> scalaire logique. Si vrai, les virgules finales dans les objets JSON sont acceptées. La valeur par défaut est <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">true</code>.</li>
       <li>
-        <b>AllowComments :</b> scalaire logique. Si vrai, les commentaires de style JavaScript sont ignores avant l'analyse. La valeur par defaut est <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">true</code>.</li>
+        <b>AllowComments :</b> scalaire logique. Si vrai, les commentaires de style JavaScript sont ignorés avant l'analyse. La valeur par défaut est <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">true</code>.</li>
       <li>
-        <b>AllowInfAndNaN :</b> scalaire logique. Si vrai, les jetons <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">NaN</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Infinity</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Inf</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">-Infinity</code> et <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">-Inf</code> sont acceptes. La valeur par defaut est <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">true</code>.</li>
+        <b>AllowInfAndNaN :</b> scalaire logique. Si vrai, les jetons <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">NaN</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Infinity</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Inf</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">-Infinity</code> et <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">-Inf</code> sont acceptés. La valeur par défaut est <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">true</code>.</li>
       <li>
-        <b>DateLocale :</b> accepte pour compatibilite.</li>
+        <b>DateLocale :</b> accepte pour compatibilité.</li>
     </ul>
     <p>
-      <b>DictionaryNodeName</b> et <b>DictionarySelector</b> sont acceptes comme noms d'option, mais ils ne sont pas supportes pour les fichiers dictionnaire JSON.</p>
+      <b>DictionaryNodeName</b> et <b>DictionarySelector</b> sont acceptés comme noms d'option, mais ils ne sont pas supportés pour les fichiers dictionnaire JSON.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Lecture d'un dictionnaire ecrit en JSON.</div>
+<div class="example-title">Lecture d'un dictionnaire écrit en JSON.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">filename = [tempdir(), 'products.json'];
 d = dictionary(["apple", "banana"], [1.2, 2.3]);

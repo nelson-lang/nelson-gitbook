@@ -32,6 +32,10 @@ Nombre aléatoire normalement distribué.
 
  La graine (seed) peut être modifiée en utilisant #strong[rng];.
 
+ randn('state', k) et randn('seed', k) sont acceptés pour les anciens codes. Chaque option choisit un générateur différent, avec sa propre suite de nombres. s \= randn('state') renvoie l'état de ce générateur sans le choisir et randn('state', s) le restaure. L'option 'seed' fonctionne de la même manière.
+
+ Dès que l'une de ces syntaxes, ou celle de rand, est utilisée, rand et randn ont des états séparés : régler ou utiliser l'une ne change pas l'autre. s \= rng et rng(s) sauvegardent et restaurent les deux états. rng('default') ou rng(seed, generator) revient au générateur commun à rand, randn et randi et rng(seed) échoue jusque-là. Utilisez rng dans un nouveau code.
+
 
 == Exemples
 

@@ -7,6 +7,7 @@
   - [bitget](bitget.md)
   - [bitor](bitor.md)
   - [bitset](bitset.md)
+  - [bitshift](bitshift.md)
   - [bitxor](bitxor.md)
   - [cat](cat.md)
   - [colon](colon.md)

@@ -1,6 +1,6 @@
 # geocdf
 
-Fonction de repartition geometrique
+Fonction de répartition géométrique
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Fonction de repartition geometrique
 
 ## 📥 Argument d'entrée
 
-- x - scalaire reel ou tableau : nombre d'echecs avant le premier succes.
-- p - scalaire ou tableau dans l'intervalle [0, 1] : probabilite de succes.
-- 'upper' - option pour retourner la probabilite de queue superieure.
+- x - scalaire réel ou tableau : nombre d'échecs avant le premier succès.
+- p - scalaire ou tableau dans l'intervalle [0, 1] : probabilité de succès.
+- 'upper' - option pour retourner la probabilité de queue supérieure.
 
 ## 📤 Argument de sortie
 
-- y - tableau : valeurs de probabilite.
+- y - tableau : valeurs de probabilité.
 
 ## 📄 Description
 
 
-<b>geocdf</b> evalue les probabilites cumulees geometriques element par element.
+<b>geocdf</b> évalue les probabilités cumulées géométriques élément par élément.
 
 ## 💡 Exemple
 

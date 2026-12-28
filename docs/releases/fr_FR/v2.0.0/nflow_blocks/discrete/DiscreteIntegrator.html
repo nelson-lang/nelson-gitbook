@@ -1,0 +1,1818 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>DiscreteIntegrator</title>
+<link rel="stylesheet" href="../highlight.css">
+<link rel="stylesheet" href="../nelson_common.css">
+<script src="../nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">DiscreteIntegrator</span></div></div>
+<div class="section" style="text-align:center;"><img src="./DiscreteIntegrator.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<div class="section syntax-section"><div class="subtitle">Intègre ou accumule un signal en temps discret.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">Type de bloc: DiscreteIntegrator
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">u</td>
+<td>Signal numérique u (scalaire ou vecteur).</td>
+</tr>
+<tr>
+<td class="param-name">reset</td>
+<td>Ligne de réinitialisation externe, lorsque ExternalReset ne vaut pas none.</td>
+</tr>
+<tr>
+<td class="param-name">x0</td>
+<td>Condition initiale, lorsque InitialConditionSource vaut external.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">y</td>
+<td>Signal numérique y.</td>
+</tr>
+<tr>
+<td class="param-name">sat</td>
+<td>Port de saturation, lorsque ShowSaturationPort est activé : 1 à la limite haute, -1 à la limite basse, 0 sinon.</td>
+</tr>
+<tr>
+<td class="param-name">state</td>
+<td>Port d’état, lorsque ShowStatePort est activé : l’état avant une réinitialisation.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>Intègre ou accumule un signal en temps discret.</p>
+    <table border="1">
+      
+        <tr>
+          <td>Module</td>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nflow_blocks</code>
+          </td>
+        </tr>
+        <tr>
+          <td>Bibliothèque</td>
+          <td>Blocs discrets</td>
+        </tr>
+        <tr>
+          <td>Type</td>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">DiscreteIntegrator</code>
+          </td>
+        </tr>
+        <tr>
+          <td>Libellé</td>
+          <td>Discrete-Time Integrator</td>
+        </tr>
+      
+    </table>
+    
+    <p>
+      <b>Description</b>
+    </p>
+    <p>Le bloc intègre (méthodes Integration, pas T = SampleTime) ou accumule (méthodes Accumulation, pas 1) son entrée, multipliée par gainval, à chaque instant d’échantillonnage. Entre deux échantillons, les sorties sont maintenues.</p>
+    <p>Les ports d’entrée suivent l’ordre u, reset, x0 et les ports de sortie y, sat, state ; seuls les ports demandés par les paramètres sont affichés.</p>
+    <p>Une méthode Forward Euler sans réinitialisation ni condition initiale externe répond depuis son état et rompt une boucle algébrique ; les autres configurations lisent leurs entrées courantes.</p>
+    <p>
+      <b>Paramètres</b>
+    </p>
+    <table border="1">
+      
+        <tr>
+          <th>Paramètre</th>
+          <th>Valeur par défaut</th>
+          <th>Description</th>
+        </tr>
+      
+      
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">IntegratorMethod</code>
+          </td>
+          <td>Integration: Forward Euler</td>
+          <td>Integration: ou Accumulation: suivi de Forward Euler, Backward Euler ou Trapezoidal.</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">gainval</code>
+          </td>
+          <td>1</td>
+          <td>Gain K appliqué à l’entrée.</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">InitialCondition</code>
+          </td>
+          <td>0</td>
+          <td>État initial : un scalaire, ou une valeur par élément.</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">InitialConditionSource</code>
+          </td>
+          <td>internal</td>
+          <td>internal : InitialCondition ; external : l’entrée x0, lue au premier échantillon et à chaque réinitialisation.</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ExternalReset</code>
+          </td>
+          <td>none</td>
+          <td>none, rising, falling, either (fronts de la ligne reset), level (tant qu’elle est non nulle, sortie maintenue à la condition initiale) ou sampled level (tant qu’elle est non nulle, l’état repart de la condition initiale).</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">LimitOutput</code>
+          </td>
+          <td>off</td>
+          <td>on : limite la sortie et l’état à [LowerSaturationLimit, UpperSaturationLimit].</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">UpperSaturationLimit</code>
+          </td>
+          <td>inf</td>
+          <td>Limite haute.</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">LowerSaturationLimit</code>
+          </td>
+          <td>-inf</td>
+          <td>Limite basse (pas au-dessus de la limite haute).</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ShowSaturationPort</code>
+          </td>
+          <td>off</td>
+          <td>on : ajoute la sortie sat.</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ShowStatePort</code>
+          </td>
+          <td>off</td>
+          <td>on : ajoute la sortie state.</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">SampleTime</code>
+          </td>
+          <td>1</td>
+          <td>Période d’échantillonnage en secondes ; -1 et 0 prennent le pas de base ; inf seulement avec une méthode Accumulation.</td>
+        </tr>
+      
+    </table>
+    <p>
+      <b>Algorithmes</b>
+    </p>
+    <ul>
+      <li>Avec h = K*T (Integration) ou h = K (Accumulation) : Forward Euler y(n) = x(n), x(n+1) = x(n) + h*u(n) ; Backward Euler y(n) = x(n) + h*u(n), x(n+1) = y(n) ; Trapezoidal y(n) = x(n) + h/2*u(n), x(n+1) = y(n) + h/2*u(n).</li>
+      <li>Une réinitialisation remplace x(n) par la condition initiale avant le calcul de la sortie.</li>
+      <li>Une méthode, un mode de réinitialisation ou une valeur booléenne inconnus, une limite basse au-dessus de la limite haute, ou un InitialCondition dont la longueur n’est ni 1 ni la largeur du signal sont des erreurs.</li>
+    </ul>
+    <p>
+      <b>Équation ou règle</b>
+    </p>
+    <span class="math display">$$x(n+1) = x(n) + K\,T\,u(n), \quad y(n) = x(n) \quad \text{(Forward Euler)}$$</span>
+    <p>
+      <b>Capacités étendues</b>
+    </p>
+    <p>Génération de code : prise en charge pour C et Rust.</p>
+    <p>
+      <b>Sources de l’implémentation</b>
+    </p>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/discrete/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
+  "id": "builtin.discrete",
+  "title": "Discrete",
+  "version": "1.0.0",
+  "format": "nflow-3",
+  "metadata": {
+    "author": "Allan CORNET",
+    "created": "2026-03-21",
+    "tool": "Nelson nflow"
+  },
+  "comment": "Blocks for discrete-time systems",
+  "license": "LGPL-3.0",
+  "builtin": true,
+  "blocks": [
+    {
+      "type": "ZeroOrderHold",
+      "label": "ZOH",
+      "icon": "ZeroOrderHold.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "SampleTime": 0.1
+      },
+      "paramSpecs": {
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "ZeroOrderHold.svg"
+      }
+    },
+    {
+      "type": "foh",
+      "label": "FOH",
+      "icon": "foh.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "SampleTime": 0.1
+      },
+      "paramSpecs": {
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "foh.svg"
+      }
+    },
+    {
+      "type": "DiscreteTransferFcn",
+      "icon": "DiscreteTransferFcn.svg",
+      "label": "Discrete TF",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Numerator": [
+          1
+        ],
+        "Denominator": [
+          1,
+          -0.5
+        ],
+        "SampleTime": 0.1
+      },
+      "paramSpecs": {
+        "Numerator": {
+          "kind": "expression"
+        },
+        "Denominator": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "DiscreteTransferFcn.svg"
+      }
+    },
+    {
+      "type": "Delay",
+      "icon": "Delay.svg",
+      "label": "Discrete Delay",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "DelayLength": 1,
+        "DelayLengthSource": "Dialog",
+        "DelayLengthUpperLimit": 100,
+        "InitialCondition": 0,
+        "InitialConditionSource": "Dialog",
+        "ExternalReset": "None",
+        "ShowEnablePort": false,
+        "SampleTime": 0.1
+      },
+      "paramSpecs": {
+        "DelayLength": {
+          "kind": "expression"
+        },
+        "DelayLengthSource": {
+          "kind": "enum",
+          "values": [
+            "Dialog",
+            "Input port"
+          ]
+        },
+        "DelayLengthUpperLimit": {
+          "kind": "expression"
+        },
+        "InitialCondition": {
+          "kind": "expression"
+        },
+        "InitialConditionSource": {
+          "kind": "enum",
+          "values": [
+            "Dialog",
+            "Input port"
+          ]
+        },
+        "ExternalReset": {
+          "kind": "enum",
+          "values": [
+            "None",
+            "Rising",
+            "Falling",
+            "Either",
+            "Level",
+            "Level hold"
+          ]
+        },
+        "ShowEnablePort": {
+          "kind": "boolean"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "Delay.svg"
+      }
+    },
+    {
+      "type": "TappedDelayLine",
+      "label": "Tapped Delay",
+      "icon": "TappedDelayLine.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "NumDelays": 4,
+        "vinit": 0,
+        "DelayOrder": "Oldest",
+        "includeCurrent": false,
+        "samptime": -1
+      },
+      "paramSpecs": {
+        "NumDelays": {
+          "kind": "expression"
+        },
+        "vinit": {
+          "kind": "expression"
+        },
+        "DelayOrder": {
+          "kind": "enum",
+          "values": [
+            "Oldest",
+            "Newest"
+          ]
+        },
+        "includeCurrent": {
+          "kind": "boolean"
+        },
+        "samptime": {
+          "kind": "expression"
+        }
+      }
+    },
+    {
+      "type": "DiscreteStateSpace",
+      "icon": "DiscreteStateSpace.svg",
+      "label": "Discrete State-Space",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 0,
+        "SampleTime": 0.1
+      },
+      "paramSpecs": {
+        "A": {
+          "kind": "expression"
+        },
+        "B": {
+          "kind": "expression"
+        },
+        "C": {
+          "kind": "expression"
+        },
+        "D": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "DiscreteStateSpace.svg"
+      }
+    },
+    {
+      "type": "UnitDelay",
+      "label": "Unit Delay",
+      "icon": "UnitDelay.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/UnitDelay.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "RateTransition",
+      "label": "Rate Transition",
+      "icon": "RateTransition.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "OutPortSampleTime": -1,
+        "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "OutPortSampleTime": {
+          "kind": "expression"
+        },
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/RateTransition.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Difference",
+      "label": "Difference",
+      "icon": "Difference.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "ICPrevInput": 0
+      },
+      "paramSpecs": {
+        "ICPrevInput": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Difference.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DetectChange",
+      "label": "Detect Change",
+      "icon": "DetectChange.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DetectChange.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DetectIncrease",
+      "label": "Detect Increase",
+      "icon": "DetectIncrease.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DetectIncrease.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DetectDecrease",
+      "label": "Detect Decrease",
+      "icon": "DetectDecrease.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DetectDecrease.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DetectRisePositive",
+      "label": "Rising Edge",
+      "icon": "DetectRisePositive.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      }
+    },
+    {
+      "type": "DetectFallNegative",
+      "label": "Falling Edge",
+      "icon": "DetectFallNegative.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      }
+    },
+    {
+      "type": "Memory",
+      "label": "Memory",
+      "icon": "Memory.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialCondition": 0,
+        "InheritSampleTime": false
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        },
+        "InheritSampleTime": {
+          "kind": "boolean"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Memory.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DiscreteIntegrator",
+      "label": "Discrete-Time Integrator",
+      "icon": "DiscreteIntegrator.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "IntegratorMethod": "Integration: Forward Euler",
+        "gainval": 1,
+        "InitialCondition": 0,
+        "InitialConditionSource": "internal",
+        "ExternalReset": "none",
+        "LimitOutput": false,
+        "UpperSaturationLimit": "inf",
+        "LowerSaturationLimit": "-inf",
+        "ShowSaturationPort": false,
+        "ShowStatePort": false,
+        "SampleTime": 1
+      },
+      "paramSpecs": {
+        "IntegratorMethod": {
+          "kind": "enum",
+          "values": [
+            "Integration: Forward Euler",
+            "Integration: Backward Euler",
+            "Integration: Trapezoidal",
+            "Accumulation: Forward Euler",
+            "Accumulation: Backward Euler",
+            "Accumulation: Trapezoidal"
+          ]
+        },
+        "gainval": {
+          "kind": "expression"
+        },
+        "InitialCondition": {
+          "kind": "expression"
+        },
+        "InitialConditionSource": {
+          "kind": "enum",
+          "values": [
+            "internal",
+            "external"
+          ]
+        },
+        "ExternalReset": {
+          "kind": "enum",
+          "values": [
+            "none",
+            "rising",
+            "falling",
+            "either",
+            "level",
+            "sampled level"
+          ]
+        },
+        "LimitOutput": {
+          "kind": "boolean"
+        },
+        "UpperSaturationLimit": {
+          "kind": "expression"
+        },
+        "LowerSaturationLimit": {
+          "kind": "expression"
+        },
+        "ShowSaturationPort": {
+          "kind": "boolean"
+        },
+        "ShowStatePort": {
+          "kind": "boolean"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DiscreteIntegrator.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DiscreteDerivative",
+      "label": "Discrete Derivative",
+      "icon": "DiscreteDerivative.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "gainval": 1,
+        "ICPrevScaledInput": 0,
+        "SampleTime": -1
+      },
+      "paramSpecs": {
+        "gainval": {
+          "kind": "expression"
+        },
+        "ICPrevScaledInput": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DiscreteDerivative.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DiscreteFilter",
+      "label": "Discrete Filter",
+      "icon": "DiscreteFilter.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Numerator": [
+          1
+        ],
+        "Denominator": [
+          1,
+          0.5
+        ],
+        "InitialStates": 0,
+        "SampleTime": -1
+      },
+      "paramSpecs": {
+        "Numerator": {
+          "kind": "expression"
+        },
+        "Denominator": {
+          "kind": "expression"
+        },
+        "InitialStates": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DiscreteFilter.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DiscreteFir",
+      "label": "Discrete FIR Filter",
+      "icon": "DiscreteFir.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Coefficients": [
+          0.5,
+          0.5
+        ],
+        "InitialStates": 0,
+        "SampleTime": -1
+      },
+      "paramSpecs": {
+        "Coefficients": {
+          "kind": "expression"
+        },
+        "InitialStates": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DiscreteFir.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DiscreteZeroPole",
+      "label": "Discrete Zero-Pole",
+      "icon": "DiscreteZeroPole.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Zeros": [
+          1
+        ],
+        "Poles": [
+          0,
+          0.5
+        ],
+        "Gain": 1,
+        "SampleTime": -1
+      },
+      "paramSpecs": {
+        "Zeros": {
+          "kind": "expression"
+        },
+        "Poles": {
+          "kind": "expression"
+        },
+        "Gain": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DiscreteZeroPole.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    }
+  ]
+}
+</code></pre></details>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/discrete/DiscreteIntegrator.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+// Copyright (c) 2026-present Allan CORNET (Nelson)
+//=============================================================================
+// This file is part of Nelson.
+//=============================================================================
+// LICENCE_BLOCK_BEGIN
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// LICENCE_BLOCK_END
+//=============================================================================
+// DiscreteIntegrator: discrete-time integration or accumulation of a signal,
+// self-clocked on its SampleTime (default 1; -1 and 0 take the base step).
+//
+// With K = gainval, T = the sample period (Integration methods) or 1
+// (Accumulation methods), x the state, u the input, at each sample hit n:
+//   Forward Euler:  y(n) = x(n)               x(n+1) = x(n) + K*T*u(n)
+//   Backward Euler: y(n) = x(n) + K*T*u(n)    x(n+1) = y(n)
+//   Trapezoidal:    y(n) = x(n) + K*T/2*u(n)  x(n+1) = y(n) + K*T/2*u(n)
+// x(0) = InitialCondition, or the x0 input at the first hit when
+// InitialConditionSource is 'external'. Between hits the outputs are held.
+//
+// LimitOutput 'on' clamps y and the next state to [Lower, Upper]
+// (anti-windup); the saturation port gives 1 at the upper limit, -1 at the
+// lower limit, 0 otherwise. The state port gives x(n), before a reset.
+//
+// ExternalReset sets the state to the initial condition at a hit:
+//   rising / falling / either: on an edge of the reset line (EdgeDetect.hpp);
+//   sampled level: while the line is nonzero, the output following the method;
+//   level: while the line is nonzero, the output held at the initial condition.
+//
+// Ports: u, [reset], [x0] in; y, [saturation], [state] out.
+//=============================================================================
+#include "SimEngineTypes.hpp"
+#include "BlockRegistry.hpp"
+#include "FieldNames.hpp"
+#include "NFlowBlockDescriptor.hpp"
+#include "discrete_blocks.hpp"
+#include &lt;algorithm&gt;
+#include &lt;cmath&gt;
+#include &lt;limits&gt;
+#include &lt;string&gt;
+#include &lt;vector&gt;
+//=============================================================================
+namespace {
+//=============================================================================
+using Nelson::NFlow::ResetKind;
+//=============================================================================
+enum class Method
+{
+    ForwardEuler,
+    BackwardEuler,
+    Trapezoidal
+};
+//=============================================================================
+struct DtiConfig
+{
+    Method method = Method::ForwardEuler;
+    bool accumulation = false;
+    double gain = 1.0;
+    double period = 1.0; // sample period
+    double kt = 1.0; // K*T (T = 1 for the accumulation methods)
+    double kt2 = 0.5; // K*T/2
+    bool externalIC = false;
+    ResetKind reset = ResetKind::None;
+    bool holdLevel = false; // 'level': the output is held at the initial condition
+    bool limit = false;
+    double upper = std::numeric_limits&lt;double&gt;::infinity();
+    double lower = -std::numeric_limits&lt;double&gt;::infinity();
+    int resetPort = -1;
+    int icPort = -1;
+    int satPort = -1;
+    int statePort = -1;
+    int inputs = 1;
+    int outputs = 1;
+};
+//=============================================================================
+// Reads and checks the parameters; `error` names the first invalid one.
+DtiConfig
+readConfig(const nflow::BlockDescriptor&amp; bd, double dt, std::string&amp; error)
+{
+    using namespace Nelson::NFlow;
+    DtiConfig c;
+    const std::string method = choiceParam(bd, "IntegratorMethod", "Integration: Forward Euler",
+        { "Integration: Forward Euler", "Integration: Backward Euler", "Integration: Trapezoidal",
+            "Accumulation: Forward Euler", "Accumulation: Backward Euler",
+            "Accumulation: Trapezoidal" },
+        error);
+    c.accumulation = method.rfind("Accumulation", 0) == 0;
+    if (method.find("Backward Euler") != std::string::npos) {
+        c.method = Method::BackwardEuler;
+    } else if (method.find("Trapezoidal") != std::string::npos) {
+        c.method = Method::Trapezoidal;
+    }
+    c.gain = bd.paramDouble("gainval", 1.0);
+    const double ts = bd.paramDouble(nflow::kTs, 1.0);
+    c.period = ts &gt; 0.0 ? ts : dt;
+    if (!c.accumulation &amp;&amp; std::isinf(c.period) &amp;&amp; error.empty()) {
+        error = "an infinite SampleTime has no integration step; use an Accumulation method";
+    }
+    const double t = c.accumulation ? 1.0 : c.period;
+    c.kt = c.gain * t;
+    c.kt2 = c.kt * 0.5;
+    c.externalIC
+        = choiceParam(bd, "InitialConditionSource", "internal", { "internal", "external" }, error)
+        == "external";
+    const std::string reset = choiceParam(bd, "ExternalReset", "none",
+        { "none", "rising", "falling", "either", "level", "sampled level" }, error);
+    if (reset == "rising") {
+        c.reset = ResetKind::Rising;
+    } else if (reset == "falling") {
+        c.reset = ResetKind::Falling;
+    } else if (reset == "either") {
+        c.reset = ResetKind::Either;
+    } else if (reset == "level" || reset == "sampled level") {
+        c.reset = ResetKind::NonZero;
+        c.holdLevel = (reset == "level");
+    }
+    c.limit = checkboxParam(bd, "LimitOutput", false, error);
+    if (c.limit) {
+        c.upper = bd.paramDouble(nflow::kMax, std::numeric_limits&lt;double&gt;::infinity());
+        c.lower = bd.paramDouble(nflow::kMin, -std::numeric_limits&lt;double&gt;::infinity());
+        if (c.lower &gt; c.upper &amp;&amp; error.empty()) {
+            error = "LowerSaturationLimit is above UpperSaturationLimit";
+        }
+    }
+    const bool showSat = checkboxParam(bd, "ShowSaturationPort", false, error);
+    const bool showState = checkboxParam(bd, "ShowStatePort", false, error);
+    int in = 1;
+    if (c.reset != ResetKind::None) {
+        c.resetPort = in++;
+    }
+    if (c.externalIC) {
+        c.icPort = in++;
+    }
+    int out = 1;
+    if (showSat) {
+        c.satPort = out++;
+    }
+    if (showState) {
+        c.statePort = out++;
+    }
+    c.inputs = in;
+    c.outputs = out;
+    return c;
+}
+//=============================================================================
+// The outputs of one element at a hit, and the state that follows.
+struct DtiStep
+{
+    double state = 0.0; // state port: x(n) before a reset
+    double y = 0.0;
+    double sat = 0.0;
+    double next = 0.0;
+    bool fire = false;
+};
+//=============================================================================
+DtiStep
+evaluate(const DtiConfig&amp; c, double x, double u, double ic, bool fire)
+{
+    DtiStep s;
+    s.state = x;
+    s.fire = fire;
+    if (fire) {
+        x = ic;
+    }
+    if (fire &amp;&amp; c.holdLevel) {
+        s.y = x;
+    } else if (c.method == Method::BackwardEuler) {
+        s.y = x + c.kt * u;
+    } else if (c.method == Method::Trapezoidal) {
+        s.y = x + c.kt2 * u;
+    } else {
+        s.y = x;
+    }
+    if (c.limit) {
+        if (s.y &gt;= c.upper) {
+            s.y = c.upper;
+            s.sat = 1.0;
+        } else if (s.y &lt;= c.lower) {
+            s.y = c.lower;
+            s.sat = -1.0;
+        }
+    }
+    if (fire &amp;&amp; c.holdLevel) {
+        s.next = x;
+    } else if (c.method == Method::BackwardEuler) {
+        s.next = s.y;
+    } else if (c.method == Method::Trapezoidal) {
+        s.next = s.y + c.kt2 * u;
+    } else {
+        s.next = x + c.kt * u;
+    }
+    if (c.limit) {
+        s.next = std::min(c.upper, std::max(c.lower, s.next));
+    }
+    return s;
+}
+//=============================================================================
+// Per-element memory of the block (BlockState fields):
+//   vec      state x
+//   vec2     held y          xHist   held saturation    yHist   held state port
+//   tfNum    reset edge latch (EdgeDetect.hpp)          tfDen   previous reset value
+//   resetPrimed  a hit has run; mode  the external initial condition is loaded
+std::vector&lt;double&gt;
+internalIC(const nflow::BlockDescriptor&amp; bd, int w, std::string&amp; error)
+{
+    std::vector&lt;double&gt; list = bd.paramList(nflow::kInitial);
+    if (list.empty()) {
+        list.push_back(bd.paramDouble(nflow::kInitial, 0.0));
+    }
+    if (list.size() != 1 &amp;&amp; (int)list.size() != w) {
+        error = "InitialCondition has " + std::to_string(list.size())
+            + " values; expected 1 or the signal width " + std::to_string(w);
+        return std::vector&lt;double&gt;(w, 0.0);
+    }
+    std::vector&lt;double&gt; out(w);
+    for (int i = 0; i &lt; w; ++i) {
+        out[i] = list.size() == 1 ? list[0] : list[i];
+    }
+    return out;
+}
+//=============================================================================
+DtiStep
+evaluateElement(Nelson::NFlow::SimCtx&amp; ctx, const Nelson::NFlow::Block&amp; b, const DtiConfig&amp; c,
+    const std::vector&lt;double&gt;&amp; ic, int i)
+{
+    using namespace Nelson::NFlow;
+    auto&amp; st = getState(ctx, b.nid);
+    const double u = sigAt(getInputSig(ctx, b.nid, 0), i);
+    const double x0 = c.icPort &gt;= 0 ? sigAt(getInputSig(ctx, b.nid, c.icPort), i) : 0.0;
+    const double init = c.externalIC ? x0 : (i &lt; (int)ic.size() ? ic[i] : 0.0);
+    double x = (i &lt; (int)st.vec.size()) ? st.vec[i] : 0.0;
+    if (c.externalIC &amp;&amp; st.mode == 0) {
+        x = x0;
+    }
+    bool fire = false;
+    if (c.resetPort &gt;= 0) {
+        const double r = sigAt(getInputSig(ctx, b.nid, c.resetPort), i);
+        const double latch = (i &lt; (int)st.tfNum.size()) ? st.tfNum[i] : 0.0;
+        const double previous = (i &lt; (int)st.tfDen.size()) ? st.tfDen[i] : 0.0;
+        fire = resetFires(c.reset, st.resetPrimed, latch, previous, r);
+    }
+    return evaluate(c, x, u, init, fire);
+}
+//=============================================================================
+void
+writeOutputs(Nelson::NFlow::SimCtx&amp; ctx, const Nelson::NFlow::Block&amp; b, const DtiConfig&amp; c,
+    const std::vector&lt;double&gt;&amp; ic, int w)
+{
+    using namespace Nelson::NFlow;
+    auto&amp; st = getState(ctx, b.nid);
+    const bool hit = (ctx.t + 1e-6 &gt;= st.dNextTime);
+    double* y = outputSlice(ctx, b.nid, 0);
+    double* sat = c.satPort &gt;= 0 ? outputSlice(ctx, b.nid, c.satPort) : nullptr;
+    double* xs = c.statePort &gt;= 0 ? outputSlice(ctx, b.nid, c.statePort) : nullptr;
+    for (int i = 0; i &lt; w; ++i) {
+        DtiStep s;
+        if (hit) {
+            s = evaluateElement(ctx, b, c, ic, i);
+        } else {
+            s.y = (i &lt; (int)st.vec2.size()) ? st.vec2[i] : 0.0;
+            s.sat = (i &lt; (int)st.xHist.size()) ? st.xHist[i] : 0.0;
+            s.state = (i &lt; (int)st.yHist.size()) ? st.yHist[i] : 0.0;
+        }
+        y[i] = s.y;
+        if (sat) {
+            sat[i] = s.sat;
+        }
+        if (xs) {
+            xs[i] = s.state;
+        }
+    }
+}
+//=============================================================================
+} // namespace
+//=============================================================================
+bool
+Nelson::NFlow::handleDiscreteIntegrator(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+{
+    auto&amp; st = getState(ctx, b.nid);
+    const int w = std::max(1, outputWidth(ctx, b.nid, 0));
+    nflow::BlockDescriptor bd(b, ctx.variables);
+    std::string error;
+    const DtiConfig c = readConfig(bd, ctx.dt, error);
+    const std::vector&lt;double&gt; ic = internalIC(bd, w, error);
+    if (phase == Phase::INIT) {
+        if (error.empty() &amp;&amp; (b.inputs &lt; c.inputs || b.outputs &lt; c.outputs)) {
+            error = "the parameters ask for " + std::to_string(c.inputs) + " input(s) and "
+                + std::to_string(c.outputs) + " output(s); the block has "
+                + std::to_string(b.inputs) + " and " + std::to_string(b.outputs);
+        }
+        if (!error.empty()) {
+            failBlock(ctx, b, "invalid_parameter", error);
+            return false;
+        }
+        st.vec = c.externalIC ? std::vector&lt;double&gt;(w, 0.0) : ic;
+        st.vec2.assign(w, 0.0);
+        st.xHist.assign(w, 0.0);
+        st.yHist.assign(w, 0.0);
+        st.tfNum.assign(w, 0.0);
+        st.tfDen.assign(w, 0.0);
+        st.resetPrimed = false;
+        st.mode = 0;
+        st.dTs = c.period;
+        st.dNextTime = ctx.tStart;
+        return false;
+    }
+    if (!error.empty()) {
+        return false;
+    }
+    if (phase == Phase::OUTPUT || phase == Phase::ALGEBRAIC) {
+        writeOutputs(ctx, b, c, ic, w);
+        return false;
+    }
+    if (phase == Phase::UPDATE) {
+        if (ctx.t + 1e-6 &lt; st.dNextTime) {
+            return false;
+        }
+        std::vector&lt;DtiStep&gt; steps(w);
+        for (int i = 0; i &lt; w; ++i) {
+            steps[i] = evaluateElement(ctx, b, c, ic, i);
+        }
+        for (int i = 0; i &lt; w; ++i) {
+            st.vec[i] = steps[i].next;
+            st.vec2[i] = steps[i].y;
+            st.xHist[i] = steps[i].sat;
+            st.yHist[i] = steps[i].state;
+            if (c.resetPort &gt;= 0) {
+                const double r = sigAt(getInputSig(ctx, b.nid, c.resetPort), i);
+                st.tfNum[i] = edgeZeroSideLatch(st.tfNum[i], r, st.resetPrimed);
+                st.tfDen[i] = r;
+            }
+        }
+        st.resetPrimed = true;
+        st.mode = 1;
+        st.dNextTime = ctx.t + c.period;
+        return false;
+    }
+    return false;
+}
+//=============================================================================
+namespace {
+//=============================================================================
+std::string
+clampText(const DtiConfig&amp; c, const std::string&amp; v, const std::string&amp; upper,
+    const std::string&amp; lower, bool rust)
+{
+    std::string e = v;
+    if (std::isfinite(c.lower)) {
+        e = rust ? "(if " + v + " &lt;= " + lower + " { " + lower + " } else { " + e + " })"
+                 : "(" + v + " &lt;= " + lower + " ? " + lower + " : " + e + ")";
+    }
+    if (std::isfinite(c.upper)) {
+        e = rust ? "(if " + v + " &gt;= " + upper + " { " + upper + " } else { " + e + " })"
+                 : "(" + v + " &gt;= " + upper + " ? " + upper + " : " + e + ")";
+    }
+    return e;
+}
+//=============================================================================
+Nelson::NFlow::BlockCodegenTemplate
+dtiTemplate(bool rust)
+{
+    using namespace Nelson::NFlow;
+    BlockCodegenTemplate t;
+    const std::string s = rust ? "s." : "s-&gt;";
+    t.emitState = [](const BlockCodegenStateArgs&amp; a) {
+        nflow::BlockDescriptor bd(*a.block, *a.variables);
+        std::string error;
+        const DtiConfig c = readConfig(bd, a.dt, error);
+        a.addState(
+            "dti_x_" + a.id, a.fmt(c.externalIC ? 0.0 : bd.paramDouble(nflow::kInitial, 0.0)), "");
+        a.addState("dti_next_" + a.id, a.fmt(0.0), "");
+        a.addState("dti_y_" + a.id, a.fmt(0.0), "");
+        a.addState("dti_sat_" + a.id, a.fmt(0.0), "");
+        a.addState("dti_st_" + a.id, a.fmt(0.0), "");
+        if (c.externalIC) {
+            a.addState("dti_init_" + a.id, a.fmt(0.0), "");
+        }
+        if (c.reset != ResetKind::None) {
+            resetCodegenStates(a, "dti");
+        }
+    };
+    // The output read from the state, for a block that breaks a loop (forward
+    // Euler, no reset, internal initial condition: see
+    // discreteIntegratorHasFeedthrough).
+    t.emitOutput = [s, rust](const BlockCodegenArgs&amp; a) {
+        nflow::BlockDescriptor bd(*a.block, *a.variables);
+        std::string error;
+        const DtiConfig c = readConfig(bd, a.dt, error);
+        const std::string x = s + "dti_x_" + a.id;
+        const std::string atHit
+            = c.limit ? clampText(c, x, a.fmt(c.upper), a.fmt(c.lower), rust) : x;
+        const std::string hit = "t + 1e-6 &gt;= " + s + "dti_next_" + a.id;
+        a.line("out_" + a.id + " = "
+            + (rust ? "if " + hit + " { " + atHit + " } else { " + s + "dti_y_" + a.id + " }"
+                    : "(" + hit + ") ? " + atHit + " : " + s + "dti_y_" + a.id)
+            + ";");
+    };
+    t.emitStep = [s, rust](const BlockCodegenArgs&amp; a) {
+        nflow::BlockDescriptor bd(*a.block, *a.variables);
+        std::string error;
+        const DtiConfig c = readConfig(bd, a.dt, error);
+        if (!error.empty()) {
+            codegenError(a, rust, error);
+            return;
+        }
+        const std::string id = a.id;
+        auto let = [rust](const std::string&amp; name, bool mut) {
+            return rust ? std::string("let ") + (mut ? "mut " : "") + name + ": f64 = "
+                        : std::string(mut ? "double " : "const double ") + name + " = ";
+        };
+        const bool hasReset = c.reset != ResetKind::None;
+        a.line("{");
+        a.line(rust ? "if t + 1e-6 &gt;= " + s + "dti_next_" + id + " {"
+                    : "if (t + 1e-6 &gt;= " + s + "dti_next_" + id + ") {");
+        a.line(let("nf_x", c.externalIC || hasReset) + s + "dti_x_" + id + ";");
+        if (c.externalIC) {
+            a.line(rust
+                    ? "if " + s + "dti_init_" + id + " == 0.0 { nf_x = " + a.in[c.icPort] + "; }"
+                    : "if (" + s + "dti_init_" + id + " == 0.0) { nf_x = " + a.in[c.icPort]
+                        + "; }");
+        }
+        a.line(let("nf_st", false) + "nf_x;");
+        a.line(let("nf_u", false) + a.in[0] + ";");
+        const std::string ic
+            = c.externalIC ? a.in[c.icPort] : a.fmt(bd.paramDouble(nflow::kInitial, 0.0));
+        if (hasReset) {
+            resetCodegenDecide(a, rust, c.reset, "dti", a.in[c.resetPort]);
+            a.line(
+                rust ? "if nf_fire { nf_x = " + ic + "; }" : "if (nf_fire) { nf_x = " + ic + "; }");
+        }
+        std::string y = "nf_x";
+        if (c.method == Method::BackwardEuler) {
+            y = "nf_x + " + a.fmt(c.kt) + " * nf_u";
+        } else if (c.method == Method::Trapezoidal) {
+            y = "nf_x + " + a.fmt(c.kt2) + " * nf_u";
+        }
+        const bool hold = hasReset &amp;&amp; c.holdLevel;
+        if (hold) {
+            y = rust ? "if nf_fire { nf_x } else { " + y + " }" : "nf_fire ? nf_x : (" + y + ")";
+        }
+        a.line(let("nf_y", c.limit) + y + ";");
+        a.line(let("nf_sat", c.limit) + a.fmt(0.0) + ";");
+        if (c.limit) {
+            std::string branch;
+            if (std::isfinite(c.upper)) {
+                const std::string up = a.fmt(c.upper);
+                branch = rust ? "if nf_y &gt;= " + up + " { nf_y = " + up + "; nf_sat = 1.0; }"
+                              : "if (nf_y &gt;= " + up + ") { nf_y = " + up + "; nf_sat = 1.0; }";
+            }
+            if (std::isfinite(c.lower)) {
+                const std::string lo = a.fmt(c.lower);
+                const std::string low = rust
+                    ? "if nf_y &lt;= " + lo + " { nf_y = " + lo + "; nf_sat = -1.0; }"
+                    : "if (nf_y &lt;= " + lo + ") { nf_y = " + lo + "; nf_sat = -1.0; }";
+                branch = branch.empty() ? low : branch + " else " + low;
+            }
+            if (!branch.empty()) {
+                a.line(branch);
+            }
+        }
+        std::string next = "nf_x + " + a.fmt(c.kt) + " * nf_u";
+        if (c.method == Method::BackwardEuler) {
+            next = "nf_y";
+        } else if (c.method == Method::Trapezoidal) {
+            next = "nf_y + " + a.fmt(c.kt2) + " * nf_u";
+        }
+        if (hold) {
+            next = rust ? "if nf_fire { nf_x } else { " + next + " }"
+                        : "nf_fire ? nf_x : (" + next + ")";
+        }
+        if (c.limit) {
+            next = clampText(c, "(" + next + ")", a.fmt(c.upper), a.fmt(c.lower), rust);
+        }
+        a.line(s + "dti_x_" + id + " = " + next + ";");
+        a.line(s + "dti_y_" + id + " = nf_y;");
+        a.line(s + "dti_sat_" + id + " = nf_sat;");
+        a.line(s + "dti_st_" + id + " = nf_st;");
+        if (hasReset) {
+            resetCodegenCommit(a, rust, c.reset, "dti");
+        }
+        if (c.externalIC) {
+            a.line(s + "dti_init_" + id + " = 1.0;");
+        }
+        a.line(s + "dti_next_" + id + " = t + " + clockPeriodLiteral(c.period, a.fmt, rust) + ";");
+        a.line("}");
+        a.line("}");
+        a.line("out_" + id + " = " + s + "dti_y_" + id + ";");
+        if (c.satPort &gt;= 0) {
+            a.line(
+                "out_" + id + "_p" + std::to_string(c.satPort) + " = " + s + "dti_sat_" + id + ";");
+        }
+        if (c.statePort &gt;= 0) {
+            a.line("out_" + id + "_p" + std::to_string(c.statePort) + " = " + s + "dti_st_" + id
+                + ";");
+        }
+    };
+    return t;
+}
+//=============================================================================
+} // namespace
+//=============================================================================
+Nelson::NFlow::BlockCodegenTemplate
+Nelson::NFlow::getCodeGenCDiscreteIntegrator()
+{
+    return dtiTemplate(false);
+}
+//=============================================================================
+Nelson::NFlow::BlockCodegenTemplate
+Nelson::NFlow::getCodeGenRustDiscreteIntegrator()
+{
+    return dtiTemplate(true);
+}
+//=============================================================================
+</code></pre></details>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../../nflow_blocks/continuous/Integrator.html">Integrator</a><a class="see-also-link" href="../../nflow_blocks/discrete/UnitDelay.html">UnitDelay</a><a class="see-also-link" href="../../nflow_blocks/discrete/DiscreteTransferFcn.html">DiscreteTransferFcn</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>version initiale</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

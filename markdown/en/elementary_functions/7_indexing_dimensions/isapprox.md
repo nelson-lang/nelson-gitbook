@@ -1,72 +1,84 @@
 # isapprox
 
-Return true if arguments are approximately equal, within the precision.
+Determine approximate equality, element by element.
 
 ## 📝 Syntax
 
-- res = isapprox(x1, x2)
-- res = isapprox(x1, x2, precision)
+- TF = isapprox(A, B)
+- TF = isapprox(A, B, tol)
+- TF = isapprox(A, B, 'AbsoluteTolerance', absTol)
+- TF = isapprox(A, B, 'RelativeTolerance', relTol)
+- TF = isapprox(A, B, 'AbsoluteTolerance', absTol, 'RelativeTolerance', relTol)
 
 ## 📥 Input argument
 
-- x1 - a matrix, a sparse matrix of doubles, or a multidimensional matrix.
-- x2 - a matrix, a sparse matrix of doubles, or a multidimensional matrix.
-- precision - a double value: 0. by default
+- A, B - numeric arrays (double, single, integer, real or complex, full or sparse) with compatible sizes.
+- tol - tolerance level: 'verytight' (default), 'tight', 'loose' or 'veryloose'.
+- absTol - absolute tolerance: nonnegative finite real double or single scalar or array.
+- relTol - relative tolerance: nonnegative finite real double or single scalar or array, smaller than 1.
 
 ## 📤 Output argument
 
-- res - a logical value
+- TF - logical array: true where the elements of A and B are approximately equal.
 
 ## 📄 Description
 
 
-For matrices, the comparison is done using the Hilbert-Schmidt norm (aka Frobenius norm L2 norm). 
+<b>TF = isapprox(A, B)</b> compares A and B element by element and returns a logical array with the size given by implicit expansion of A and B. 
 
-<b>isapprox</b> manages complex numbers. In this case, the real parts of the input arguments are compared. If this fails, it returns false. If this succeeds, the imaginary parts are compared. 
+Two finite values a and b are approximately equal when abs(a - b) <= max(absTol, relTol \* max(abs(a), abs(b))). For complex values, abs is the modulus. 
 
-To compare values, NaN, Inf, -Inf and remaining values, are separated. As it is impossible to compare NaN values between them, we compare the indices where NaN value occurs. For infinity values, we also compare the indices where Inf values occurs.
+NaN is never approximately equal to anything. Inf and -Inf are only equal to themselves. A complex value with an infinite part must be exactly equal. 
+
+A tolerance level sets both tolerances to the same value. When A or B is single, the single precision values are used, otherwise the double precision values: 
+
+- 'verytight': 1e-15 (double), 5e-7 (single). 
+- 'tight': 1e-12 (double), 1e-6 (single). 
+- 'loose': 1e-8 (double), 1e-4 (single). 
+- 'veryloose': 1e-3 (double), 1e-2 (single). 
+
+When tolerances are given by name, a tolerance that is not given is 0. A tolerance level cannot be combined with named tolerances. Names and levels are case insensitive and can be shortened. 
+
+Tolerance arrays expand like A and B. The result is sparse only when A and B are both sparse. 
+
+Values are compared in double precision. int64 and uint64 values larger than flintmax in magnitude raise an error. 
+
+To check that two whole arrays are approximately equal, use all(isapprox(A, B), 'all'), or isapproxnorm for a comparison based on a norm.
 
 ## 💡 Examples
 
-
+Element-wise comparison
 
 ```matlab
-A = pi
-B = single(pi)
-res = isapprox(A, B)
+TF = isapprox([1 2 NaN Inf], [1 2 + 1e-16 NaN Inf])
+TF = isapprox(1, [1 2; 1 1 + 1e-9])
 ```
-
+Tolerance levels
 
 ```matlab
-A = pi
-B = single(pi)
-res = isapprox(A, B, 1e-4)
+isapprox(pi, pi + 1e-10)
+isapprox(pi, pi + 1e-10, 'loose')
+isapprox(pi, single(pi))
 ```
-
-
-```matlab
-A = [pi NaN]
-res = isapprox(A, A)
-```
-
+Named tolerances
 
 ```matlab
-A = [pi NaN]
-B = [pi + 2*eps, NaN]
-res = isapprox(A, B)
-res = isapprox(A, B, eps)
+isapprox(1, 1.5, 'AbsoluteTolerance', 0.6)
+isapprox(100, 101, 'RelativeTolerance', 0.02)
+all(isapprox(magic(3), magic(3) + 1e-6, 'AbsoluteTolerance', 1e-5), 'all')
 ```
 
 
 ## 🔗 See also
 
-[isequaln](../../elementary_functions/7_indexing_dimensions/isequaln.md), [isequal](../../elementary_functions/7_indexing_dimensions/isequal.md).
+[isequaln](../../elementary_functions/7_indexing_dimensions/isequaln.md), [isequal](../../elementary_functions/7_indexing_dimensions/isequal.md), [isapproxnorm](../../elementary_functions/7_indexing_dimensions/isapproxnorm.md), [assert_isapprox](../../assert_functions/assert_isapprox.md).
 
 ## 🕔 History
 
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | element-wise result with implicit expansion, tolerance levels, AbsoluteTolerance and RelativeTolerance; the numeric precision argument is removed. |
 
 <!--
 ## 👤 Author

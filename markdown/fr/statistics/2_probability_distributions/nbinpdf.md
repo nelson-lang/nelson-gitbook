@@ -1,6 +1,6 @@
 # nbinpdf
 
-Probabilites binomiales negatives
+Probabilités binomiales négatives
 
 ## 📝 Syntaxe
 
@@ -8,18 +8,18 @@ Probabilites binomiales negatives
 
 ## 📥 Argument d'entrée
 
-- x - tableau numerique reel : nombre d'echecs.
-- r - scalaire positif ou tableau : nombre de succes.
-- p - scalaire ou tableau dans l'intervalle [0, 1] : probabilite de succes.
+- x - tableau numérique réel : nombre d'échecs.
+- r - scalaire positif ou tableau : nombre de succès.
+- p - scalaire ou tableau dans l'intervalle [0, 1] : probabilité de succès.
 
 ## 📤 Argument de sortie
 
-- y - probabilites.
+- y - probabilités.
 
 ## 📄 Description
 
 
-<b>nbinpdf</b> calcule les probabilites de la loi binomiale negative.
+<b>nbinpdf</b> calcule les probabilités de la loi binomiale négative.
 
 ## 💡 Exemple
 

@@ -2,7 +2,7 @@
 
 = skewness <statistics:1_descriptive_statistics_visualization.skewness>
 
-Asymetrie d'un jeu de donnees.
+Asymétrie d'un jeu de données.
 
 == Syntaxe
 
@@ -14,9 +14,9 @@ Asymetrie d'un jeu de donnees.
 
 == Description
 
-#strong[skewness]; calcule l'asymetrie d'echantillon de donnees numeriques. Les valeurs #strong[NaN]; sont omises.
+#strong[skewness]; calcule l'asymétrie d'échantillon de données numériques. Les valeurs #strong[NaN]; sont omises.
 
- #strong[flag]; vaut 1 par defaut. Mettre #strong[flag]; a 0 applique la correction de biais.
+ #strong[flag]; vaut 1 par défaut. Mettre #strong[flag]; a 0 applique la correction de biais.
 
 
 == Exemple

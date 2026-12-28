@@ -2,7 +2,7 @@
 
 = fill3 <graphics:1_plots.7_surfaces_volumes_polygons.fill3>
 
-Creer des patchs 3-D remplis.
+Créer des patchs 3-D remplis.
 
 == Syntaxe
 
@@ -14,10 +14,10 @@ Creer des patchs 3-D remplis.
 
 == Argument d'entrée
 
-/ X: Coordonnees x : vecteur ou matrice.
-/ Y: Coordonnees y : vecteur ou matrice.
-/ Z: Coordonnees z : vecteur ou matrice.
-/ C: Donnees de couleur ou specification de couleur.
+/ X: Coordonnées x : vecteur ou matrice.
+/ Y: Coordonnées y : vecteur ou matrice.
+/ Z: Coordonnées z : vecteur ou matrice.
+/ C: Données de couleur ou spécification de couleur.
 
 == Argument de sortie
 
@@ -25,7 +25,7 @@ Creer des patchs 3-D remplis.
 
 == Description
 
-#strong[fill3]; cree des polygones remplis en coordonnees 3-D. Chaque groupe d'entrees cree un ou plusieurs objets patch et accepte les proprietes nom-valeur de patch.
+#strong[fill3]; crée des polygones remplis en coordonnées 3-D. Chaque groupe d'entrées crée un ou plusieurs objets patch et accepte les propriétés nom-valeur de patch.
 
 
 == Exemple

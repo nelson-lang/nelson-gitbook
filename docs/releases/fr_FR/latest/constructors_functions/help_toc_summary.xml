@@ -10,11 +10,12 @@
   </chapter_description>
       <keyword name="Inf" link="Inf.html" description="Infini"/>
       <keyword name="NaN" link="NaN.html" description="Crée un Not-a-Number"/>
+      <keyword name="createArray" link="createArray.html" description="Crée un tableau rempli d'une valeur."/>
       <keyword name="diag" link="diag.html" description="Obtenir les éléments diagonaux d'une matrice ou créer une matrice diagonale."/>
       <keyword name="eps" link="eps.html" description="Crée un epsilon (précision machine)"/>
       <keyword name="eye" link="eye.html" description="Crée une matrice identité."/>
       <keyword name="i" link="i.html" description="Nombre imaginaire pur."/>
-      <keyword name="j" link="j.html" description="Unite imaginaire."/>
+      <keyword name="j" link="j.html" description="Unité imaginaire."/>
       <keyword name="ones" link="ones.html" description="Crée une matrice composée de uns."/>
       <keyword name="pi" link="pi.html" description="Rapport de la circonférence d'un cercle à son diamètre."/>
       <keyword name="zeros" link="zeros.html" description="Crée une matrice composée de zéros."/>

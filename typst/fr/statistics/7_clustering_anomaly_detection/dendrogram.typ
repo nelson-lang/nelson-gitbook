@@ -2,7 +2,7 @@
 
 = dendrogram <statistics:7_clustering_anomaly_detection.dendrogram>
 
-Trace d'un dendrogramme pour un arbre de classification hierarchique.
+Trace d'un dendrogramme pour un arbre de classification hiérarchique.
 
 == Syntaxe
 
@@ -14,7 +14,7 @@ Trace d'un dendrogramme pour un arbre de classification hierarchique.
 
 == Description
 
-#strong[dendrogram]; trace un arbre de classification hierarchique binaire retourne par #strong[linkage];.
+#strong[dendrogram]; trace un arbre de classification hiérarchique binaire retourné par #strong[linkage];.
 
  La fonction prend en charge les options nom-valeur Reorder, CheckCrossing, ClusterIndices, ColorThreshold, ShowCut, ShowMarkers, Orientation, Labels et Parent.
 

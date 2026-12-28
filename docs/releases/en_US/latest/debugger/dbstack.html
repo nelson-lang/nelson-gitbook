@@ -25,6 +25,8 @@
 <span class="syntax-icon">📝</span>Syntax</div>
 <pre class="syntax-block"><code class="language-matlab">dbstack
 st = dbstack()
+dbstack(omit)
+[st, I] = dbstack(omit)
 dbstack('-completenames')
 st = dbstack('-completenames')
 dbstack('-completenames', omit)
@@ -41,7 +43,7 @@ st = dbstack('-completenames', omit)
 </tr>
 <tr>
 <td class="param-name">omit</td>
-<td>an integer value: Number of frames to omit (must be positive).</td>
+<td>an integer value: number of innermost frames left out (0 by default).</td>
 </tr>
 </table>
 </div>
@@ -57,6 +59,10 @@ st = dbstack('-completenames', omit)
 <td class="param-name">st</td>
 <td>a struct</td>
 </tr>
+<tr>
+<td class="param-name">I</td>
+<td>an integer: index in st of the frame of the current workspace (1 unless dbup moved it).</td>
+</tr>
 </table>
 </div>
 <div class="section">
@@ -67,6 +73,8 @@ st = dbstack('-completenames', omit)
       <b>dbstack</b> displays the file names and line numbers of the function calls.</p>
     <p>
       <b>dbstack('-completenames')</b> displays the full file names.</p>
+    <p>A local function is displayed as <b>file&gt;local_function</b>, the form <b>dbstop</b> and <b>which</b> take; the <b>name</b> field of the output holds the function name alone.</p>
+    <p>The frame of the current workspace is marked with <b>&gt;</b>. Built-in functions have no frame.</p>
   </div>
 </div>
 <div class="section">
@@ -98,6 +106,10 @@ end</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>Local functions displayed as file&gt;local_function, one line per call: In name (line n); omit counts the frames shown; current frame marked; output I.</td>
 </tr>
 </table>
 </div>

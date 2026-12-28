@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">ncread</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Lit les donnees d'une variable netCDF.</div></div>
+<div class="section syntax-section"><div class="subtitle">Lit les données d'une variable netCDF.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -38,7 +38,7 @@ data = ncread(filename, varname, start, count, stride)
 </tr>
 <tr>
 <td class="param-name">filename</td>
-<td>Chemin du fichier netCDF a creer, ouvrir ou modifier.</td>
+<td>Chemin du fichier netCDF à créer, ouvrir ou modifier.</td>
 </tr>
 <tr>
 <td class="param-name">varname</td>
@@ -46,15 +46,15 @@ data = ncread(filename, varname, start, count, stride)
 </tr>
 <tr>
 <td class="param-name">start</td>
-<td>Position de depart. Les fonctions haut niveau utilisent une indexation Nelson a base un; les fonctions bas niveau suivent les conventions netCDF.</td>
+<td>Position de départ. Les fonctions haut niveau utilisent une indexation Nelson a base un; les fonctions bas niveau suivent les conventions netCDF.</td>
 </tr>
 <tr>
 <td class="param-name">count</td>
-<td>Nombre d'elements a lire ou a ecrire dans chaque dimension.</td>
+<td>Nombre d'éléments à lire ou à écrire dans chaque dimension.</td>
 </tr>
 <tr>
 <td class="param-name">stride</td>
-<td>Pas de lecture ou d'ecriture dans chaque dimension.</td>
+<td>Pas de lecture ou d'écriture dans chaque dimension.</td>
 </tr>
 </table>
 </div>
@@ -68,7 +68,7 @@ data = ncread(filename, varname, start, count, stride)
 </tr>
 <tr>
 <td class="param-name">data</td>
-<td>Donnees lues depuis la variable ou l'attribut netCDF.</td>
+<td>Données lues depuis la variable ou l'attribut netCDF.</td>
 </tr>
 </table>
 </div>
@@ -76,8 +76,8 @@ data = ncread(filename, varname, start, count, stride)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>ncread lit les donnees d'une variable depuis une source netCDF.</p>
-    <p>Les arguments optionnels start, count et stride permettent de lire un sous-ensemble des donnees.</p>
+    <p>ncread lit les données d'une variable depuis une source netCDF.</p>
+    <p>Les arguments optionnels start, count et stride permettent de lire un sous-ensemble des données.</p>
   </div>
 </div>
 <div class="section">

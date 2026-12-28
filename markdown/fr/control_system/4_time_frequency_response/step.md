@@ -1,6 +1,6 @@
 # step
 
-RÃ©ponse indicielle d'un systÃ¨me dynamique.
+Réponse indicielle d'un système dynamique.
 
 ## 📝 Syntaxe
 
@@ -11,21 +11,21 @@ RÃ©ponse indicielle d'un systÃ¨me dynamique.
 
 ## 📥 Argument d'entrée
 
-- sys - un modÃ¨le lti.
+- sys - un modèle lti.
 - t - Vecteur temps.
-- tFinal - Temps final pour la rÃ©ponse indicielle : scalaire.
-- [t0, tFinal] - Plage de temps pour la rÃ©ponse indicielle : vecteur Ã  deux Ã©lÃ©ments.
+- tFinal - Temps final pour la réponse indicielle : scalaire.
+- [t0, tFinal] - Plage de temps pour la réponse indicielle : vecteur à deux éléments.
 
 ## 📤 Argument de sortie
 
-- y - DonnÃ©es de rÃ©ponse simulÃ©es : matrice ou vecteur.
+- y - Données de réponse simulées : matrice ou vecteur.
 - t - Vecteur temps : vecteur.
-- x - Trajectoires d'Ã©tat : matrice ou vecteur.
+- x - Trajectoires d'état : matrice ou vecteur.
 
 ## 📄 Description
 
 
-La fonction calcule et trace la rÃ©ponse indicielle du systÃ¨me dynamique pour les conditions et l'intervalle de temps fournis.
+La fonction calcule et trace la réponse indicielle du système dynamique pour les conditions et l'intervalle de temps fournis.
 
 ## 💡 Exemple
 

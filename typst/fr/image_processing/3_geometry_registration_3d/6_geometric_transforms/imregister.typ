@@ -12,23 +12,23 @@ Recale une image mobile sur une image fixe.
 == Argument d'entrée
 
 / moving: Image mobile en niveaux de gris ou RGB.
-/ fixed: Image fixe en niveaux de gris ou RGB, de meme taille que moving.
-/ transformType: Type de transformation transmis a imregtform.
+/ fixed: Image fixe en niveaux de gris ou RGB, de même taille que moving.
+/ transformType: Type de transformation transmis à imregtform.
 / optimizer: Structure d'optimiseur.
-/ metric: Structure de metrique ou nom de metrique.
+/ metric: Structure de métrique ou nom de métrique.
 
 == Argument de sortie
 
-/ registered: Image mobile recalee, echantillonnee sur la grille de l'image fixe.
+/ registered: Image mobile recalée, échantillonnée sur la grille de l'image fixe.
 
 == Description
 
-imregister estime une transformation 2-D avec imregtform et reechantillonne l'image mobile sur la grille de l'image fixe avec imwarp. Les methodes d'interpolation prises en charge sont nearest, linear, bilinear et cubic.
+imregister estime une transformation 2-D avec imregtform et rééchantillonne l'image mobile sur la grille de l'image fixe avec imwarp. Les méthodes d'interpolation prises en charge sont nearest, linear, bilinear et cubic.
 
 
 == Exemple
 
-Recaler une image translatee
+Recaler une image translatée
 
 ``````matlab
 I=zeros(64,64); I(24:40,22:38)=1;

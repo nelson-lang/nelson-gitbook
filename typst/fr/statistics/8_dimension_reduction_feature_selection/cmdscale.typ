@@ -12,11 +12,11 @@ Positionnement multidimensionnel classique.
 
 == Description
 
-#strong[cmdscale]; calcule une configuration de positionnement multidimensionnel classique a partir d'une matrice de distances, de dissimilarites ou de similarites.
+#strong[cmdscale]; calcule une configuration de positionnement multidimensionnel classique à partir d'une matrice de distances, de dissimilarités ou de similarités.
 
- D peut etre une matrice carree ou un vecteur de distances accepte par squareform. Si p est precise, seules les coordonnees associees aux valeurs propres positives parmi les p premieres dimensions sont retournees.
+ D peut être une matrice carrée ou un vecteur de distances accepté par squareform. Si p est précisé, seules les coordonnées associées aux valeurs propres positives parmi les p premières dimensions sont retournées.
 
- Le vecteur e contient les valeurs propres ordonnees de la matrice de produits internes centree. Lorsque p est precise, e contient au plus p valeurs.
+ Le vecteur e contient les valeurs propres ordonnées de la matrice de produits internes centrée. Lorsque p est précisé, e contient au plus p valeurs.
 
 
 == Exemple

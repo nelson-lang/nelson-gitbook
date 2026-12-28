@@ -26,7 +26,7 @@ Crée un composant étiquette (label).
 
  #strong[lbl \= uilabel(parent)]; crée l'étiquette dans le conteneur parent spécifié.
 
- #strong[lbl \= uilabel(..., propertyName, propertyValue)]; spécifie les propriétés par paires nom-valeur : #strong[Text];, #strong[Interpreter];, #strong[HorizontalAlignment];, #strong[VerticalAlignment];, #strong[WordWrap];, #strong[FontName];, #strong[FontSize];, #strong[FontWeight];, #strong[FontAngle];, #strong[FontColor];, #strong[BackgroundColor];, #strong[Enable];, #strong[Visible];, #strong[Tooltip];, #strong[Position];, ...
+ #strong[lbl \= uilabel(..., propertyName, propertyValue)]; spécifie les propriétés par paires nom-valeur : #strong[Text];, #strong[Interpréter];, #strong[HorizontalAlignment];, #strong[VerticalAlignment];, #strong[WordWrap];, #strong[FontName];, #strong[FontSize];, #strong[FontWeight];, #strong[FontAngle];, #strong[FontColor];, #strong[BackgroundColor];, #strong[Enable];, #strong[Visible];, #strong[Tooltip];, #strong[Position];, ...
 
 
 == Exemples

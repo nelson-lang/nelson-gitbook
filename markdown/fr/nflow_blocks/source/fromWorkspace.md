@@ -1,14 +1,14 @@
-# fromWorkspace
+# FromWorkspace
 
 
 <p align="center">
-<img src="fromWorkspace.svg" width="192"/>
+<img src="FromWorkspace.svg" width="192"/>
 </p>
 Lit un signal depuis une variable du workspace Nelson.
 
 ## 📝 Syntaxe
 
-- Type de bloc : fromWorkspace
+- Type de bloc : FromWorkspace
 
 ## 📤 Argument de sortie
 
@@ -43,7 +43,7 @@ La génération de code fige les échantillons dans des tables constantes avec l
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | fromWorkspace | 
+| Type de bloc | FromWorkspace | 
 | Famille | Blocs sources | 
 | Phases | INIT, OUTPUT | 
 | Type de signal | double, scalaire ou vecteur | 
@@ -51,12 +51,12 @@ La génération de code fige les échantillons dans des tables constantes avec l
 
  
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
 **Manifeste:** `modules/nflow_blocks/libraries/source/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/source/fromWorkspace.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/source/FromWorkspace.cpp`
 
 
 ## 💡 Exemple
@@ -70,7 +70,7 @@ run([modulepath('nflow_blocks'), '/examples/workspace/From_Workspace_Demo.m']);
 
 ## 🔗 Voir aussi
 
-[toWorkspace](../../nflow_blocks/sink/toWorkspace.md), [fileSource](../../nflow_blocks/source/fileSource.md).
+[ToWorkspace](../../nflow_blocks/sink/ToWorkspace.md), [FromFile](../../nflow_blocks/source/FromFile.md).
 
 ## 🕔 Historique
 

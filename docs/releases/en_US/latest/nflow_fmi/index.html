@@ -31,59 +31,68 @@
       <tr>
         <td>Model description</td>
         <td>
-          <b>fmiInfo</b>
+          <b>NFlow.fmi.info</b>
 </td>
       </tr>
       <tr>
         <td>Co-Simulation</td>
         <td>
-          <b>fmiCoSimulate</b>
+          <b>NFlow.fmi.coSimulate</b>
 </td>
       </tr>
       <tr>
         <td>Model Exchange</td>
         <td>
-          <b>fmiModelExchange</b>
+          <b>NFlow.fmi.modelExchange</b>
 </td>
       </tr>
       <tr>
         <td>Modelica bridge</td>
         <td>
-          <b>modelicaInfo</b>, <b>modelicaConfigure</b>, <b>modelicaToFmu</b>
+          <b>NFlow.modelica.info</b>, <b>NFlow.modelica.configure</b>, <b>NFlow.modelica.toFmu</b>
 </td>
       </tr>
       <tr>
         <td>FMU import assistant</td>
         <td>
-          <b>fmuToBlock</b>
+          <b>NFlow.fmi.toBlock</b>
+</td>
+      </tr>
+      <tr>
+        <td>Building from sources</td>
+        <td>
+          <b>NFlow.fmi.build</b>
 </td>
       </tr>
     </table>
-    <p>The <b>FMU import assistant</b> (<b>fmuToBlock</b>) turns any FMU into a native-looking nflow block -- input and output ports from the model description, parameters, and the FMU icon -- ready to drop into a library. It pairs with the Modelica bridge: <b>modelicaToFmu</b> produces an FMU, <b>fmuToBlock</b> wraps it as a block.</p>
-    <p>The <b>Modelica bridge</b> lets an nflow model include a <b>modelica</b> block that references a Modelica model. At simulation time the model is compiled to an FMU with a user-installed <b>OpenModelica</b> and imported through the FMI path above, so physical (acausal) Modelica models simulate alongside ordinary blocks. <b>modelicaInfo</b> and <b>modelicaConfigure</b> report and select the OpenModelica used; <b>modelicaToFmu</b> performs the compilation. Worked examples (RC, RLC, mass-spring-damper) ship in the module <b>examples/modelica</b> directory.</p>
-    <p><b>Prerequisite:</b> the Modelica bridge is the only part of this module that needs an external tool. OpenModelica is <b>not bundled</b> with Nelson; install it yourself (from the OpenModelica project), and make sure the install is complete enough to export FMUs -- it must provide the FMI export runtime under <b>share/omc/runtime/c/fmi</b>, which a minimal install may omit. nflow auto-detects OpenModelica from, in order, a path set with <b>modelicaConfigure</b>, the <b>NELSON_OPENMODELICA_HOME</b> and <b>OPENMODELICAHOME</b> environment variables, the standard install directories, then <b>PATH</b>. Run <b>modelicaInfo</b> to check whether a usable OpenModelica is found. The rest of the module (FMU import, Co-Simulation, Model Exchange) needs no external tool.</p>
+    <p>The <b>FMU import assistant</b> (<b>NFlow.fmi.toBlock</b>) turns any FMU into a native-looking nflow block -- input and output ports from the model description, parameters, and the FMU icon -- ready to drop into a library. It pairs with the Modelica bridge: <b>NFlow.modelica.toFmu</b> produces an FMU, <b>NFlow.fmi.toBlock</b> wraps it as a block.</p>
+    <p>The <b>Modelica bridge</b> lets an nflow model include a <b>modelica</b> block that references a Modelica model. At simulation time the model is compiled to an FMU with a user-installed <b>OpenModelica</b> and imported through the FMI path above, so physical (acausal) Modelica models simulate alongside ordinary blocks. <b>NFlow.modelica.info</b> and <b>NFlow.modelica.configure</b> report and select the OpenModelica used; <b>NFlow.modelica.toFmu</b> performs the compilation. Worked examples (RC, RLC, mass-spring-damper) ship in the module <b>examples/modelica</b> directory.</p>
+    <p><b>Prerequisite:</b> the Modelica bridge is the only part of this module that needs an external tool. OpenModelica is <b>not bundled</b> with Nelson; install it yourself (from the OpenModelica project), and make sure the install is complete enough to export FMUs -- it must provide the FMI export runtime under <b>share/omc/runtime/c/fmi</b>, which a minimal install may omit. nflow auto-detects OpenModelica from, in order, a path set with <b>NFlow.modelica.configure</b>, the <b>NELSON_OPENMODELICA_HOME</b> and <b>OPENMODELICAHOME</b> environment variables, the standard install directories, then <b>PATH</b>. Run <b>NFlow.modelica.info</b> to check whether a usable OpenModelica is found. The rest of the module (FMU import, Co-Simulation, Model Exchange) needs no external tool.</p>
   </div>
 <ul class="toc-list">
 <li class="toc-entry">
-<a class="toc-link" href="fmiCoSimulate.html" target="contentFrame">fmiCoSimulate</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Run a fixed-step Co-Simulation of an FMI 2.0 or 3.0 FMU.</div>
+<a class="toc-link" href="NFlow.fmi.build.html" target="contentFrame">NFlow.fmi.build</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Compile the C sources of an FMU for this platform.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="fmiInfo.html" target="contentFrame">fmiInfo</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Read the model description of an FMI 2.0 or 3.0 FMU.</div>
+<a class="toc-link" href="NFlow.fmi.coSimulate.html" target="contentFrame">NFlow.fmi.coSimulate</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Run a fixed-step Co-Simulation of an FMI 2.0 or 3.0 FMU.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="fmiModelExchange.html" target="contentFrame">fmiModelExchange</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Import and integrate an FMI 2.0 or 3.0 Model Exchange FMU.</div>
+<a class="toc-link" href="NFlow.fmi.info.html" target="contentFrame">NFlow.fmi.info</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Read the model description of an FMI 2.0 or 3.0 FMU.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="fmuToBlock.html" target="contentFrame">fmuToBlock</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Turn an FMU into a native nflow block manifest.</div>
+<a class="toc-link" href="NFlow.fmi.modelExchange.html" target="contentFrame">NFlow.fmi.modelExchange</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Import and integrate an FMI 2.0 or 3.0 Model Exchange FMU.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="modelicaConfigure.html" target="contentFrame">modelicaConfigure</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Set or query the OpenModelica used by the nflow Modelica bridge.</div>
+<a class="toc-link" href="NFlow.fmi.toBlock.html" target="contentFrame">NFlow.fmi.toBlock</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Turn an FMU into a native nflow block manifest.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="modelicaInfo.html" target="contentFrame">modelicaInfo</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Report the OpenModelica used by the nflow Modelica bridge.</div>
+<a class="toc-link" href="NFlow.modelica.configure.html" target="contentFrame">NFlow.modelica.configure</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Set or query the OpenModelica used by the nflow Modelica bridge.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="modelicaToFmu.html" target="contentFrame">modelicaToFmu</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Compile a Modelica model to an FMU with OpenModelica.</div>
+<a class="toc-link" href="NFlow.modelica.info.html" target="contentFrame">NFlow.modelica.info</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Report the OpenModelica used by the nflow Modelica bridge.</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.modelica.toFmu.html" target="contentFrame">NFlow.modelica.toFmu</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Compile a Modelica model to an FMU with OpenModelica.</div>
 </li>
 </ul>
 </div>

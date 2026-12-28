@@ -179,12 +179,19 @@
           <keyword name="cla" link="2_graphics_objects/1_object_management/cla.html" description="Clear axes."/>
           <keyword name="clf" link="2_graphics_objects/1_object_management/clf.html" description="Clear figure."/>
           <keyword name="close" link="2_graphics_objects/1_object_management/close.html" description="Close one or more figures"/>
+          <keyword name="copyobj" link="2_graphics_objects/1_object_management/copyobj.html" description="Copy graphics objects and their children."/>
           <keyword name="figure" link="2_graphics_objects/1_object_management/figure.html" description="Creates an figure window."/>
           <keyword name="findall" link="2_graphics_objects/1_object_management/findall.html" description="Find graphics objects, including hidden handles."/>
+          <keyword name="findfigs" link="2_graphics_objects/1_object_management/findfigs.html" description="Find visible figures placed off screen."/>
           <keyword name="findobj" link="2_graphics_objects/1_object_management/findobj.html" description="Find graphics objects with specific properties."/>
           <keyword name="gca" link="2_graphics_objects/1_object_management/gca.html" description="get current axes graphics object."/>
+          <keyword name="gcbf" link="2_graphics_objects/1_object_management/gcbf.html" description="Figure that contains the object whose callback is running."/>
+          <keyword name="gcbo" link="2_graphics_objects/1_object_management/gcbo.html" description="Graphics object whose callback is running."/>
           <keyword name="gcf" link="2_graphics_objects/1_object_management/gcf.html" description="get current figure graphics object."/>
+          <keyword name="gco" link="2_graphics_objects/1_object_management/gco.html" description="Current object of the current figure."/>
           <keyword name="getappdata" link="2_graphics_objects/1_object_management/getappdata.html" description="Retrieve application-defined data from an object."/>
+          <keyword name="getpixelposition" link="2_graphics_objects/1_object_management/getpixelposition.html" description="Position of a graphics object in pixels."/>
+          <keyword name="gobjects" link="2_graphics_objects/1_object_management/gobjects.html" description="Create an array of graphics placeholders."/>
           <keyword name="groot" link="2_graphics_objects/1_object_management/groot.html" description="graphic root object."/>
           <keyword name="hggroup" link="2_graphics_objects/1_object_management/hggroup.html" description="Create group object."/>
           <keyword name="hgtransform" link="2_graphics_objects/1_object_management/hgtransform.html" description="Create transform object."/>
@@ -197,9 +204,11 @@
           <keyword name="ishold" link="2_graphics_objects/1_object_management/ishold.html" description="Get current hold state."/>
           <keyword name="makehgtform" link="2_graphics_objects/1_object_management/makehgtform.html" description="Create a 4-by-4 transform matrix."/>
           <keyword name="newplot" link="2_graphics_objects/1_object_management/newplot.html" description="Prepare to produce a new plot."/>
+          <keyword name="rendererinfo" link="2_graphics_objects/1_object_management/rendererinfo.html" description="Graphics renderer information."/>
           <keyword name="rmappdata" link="2_graphics_objects/1_object_management/rmappdata.html" description="Remove application-defined data from an object."/>
           <keyword name="rotate" link="2_graphics_objects/1_object_management/rotate.html" description="Rotate graphics objects about an axis."/>
           <keyword name="setappdata" link="2_graphics_objects/1_object_management/setappdata.html" description="Store application-defined data on an object."/>
+          <keyword name="setpixelposition" link="2_graphics_objects/1_object_management/setpixelposition.html" description="Set the position of a graphics object in pixels."/>
           <keyword name="shg" link="2_graphics_objects/1_object_management/shg.html" description="Show the current graph window."/>
         </section>
         <section name="Layout Objects">
@@ -216,6 +225,11 @@
           <chapter_description>
     <p>Functions for user interface controls, menus, and context menus.</p>
   </chapter_description>
+          <keyword name="addStyle" link="2_graphics_objects/3_ui_controls/addStyle.html" description="Apply a style to cells, rows or columns of a table."/>
+          <keyword name="collapse" link="2_graphics_objects/3_ui_controls/collapse.html" description="Collapse the nodes of a tree."/>
+          <keyword name="expand" link="2_graphics_objects/3_ui_controls/expand.html" description="Expand the nodes of a tree."/>
+          <keyword name="removeStyle" link="2_graphics_objects/3_ui_controls/removeStyle.html" description="Remove styles from a table."/>
+          <keyword name="sendEventToHTMLSource" link="2_graphics_objects/3_ui_controls/sendEventToHTMLSource.html" description="Send an event to the page of an HTML UI component."/>
           <keyword name="uiaxes" link="2_graphics_objects/3_ui_controls/uiaxes.html" description="Create axes for App Designer style apps."/>
           <keyword name="uibutton" link="2_graphics_objects/3_ui_controls/uibutton.html" description="Create push button or state button component."/>
           <keyword name="uibuttongroup" link="2_graphics_objects/3_ui_controls/uibuttongroup.html" description="Create button group container."/>
@@ -237,6 +251,7 @@
           <keyword name="uiradiobutton" link="2_graphics_objects/3_ui_controls/uiradiobutton.html" description="Create radio button in a button group."/>
           <keyword name="uislider" link="2_graphics_objects/3_ui_controls/uislider.html" description="Create slider or range slider component."/>
           <keyword name="uispinner" link="2_graphics_objects/3_ui_controls/uispinner.html" description="Create spinner component."/>
+          <keyword name="uistyle" link="2_graphics_objects/3_ui_controls/uistyle.html" description="Create a style for the cells of a table."/>
           <keyword name="uiswitch" link="2_graphics_objects/3_ui_controls/uiswitch.html" description="Create switch component (slider, rocker, toggle)."/>
           <keyword name="uitab" link="2_graphics_objects/3_ui_controls/uitab.html" description="Create tab container."/>
           <keyword name="uitabgroup" link="2_graphics_objects/3_ui_controls/uitabgroup.html" description="Create tab group container."/>

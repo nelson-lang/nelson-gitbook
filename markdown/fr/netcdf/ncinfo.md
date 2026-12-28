@@ -1,6 +1,6 @@
 # ncinfo
 
-Retourne les informations d'une source de donnees netCDF.
+Retourne les informations d'une source de données netCDF.
 
 ## 📝 Syntaxe
 
@@ -17,7 +17,7 @@ Retourne les informations d'une source de donnees netCDF.
 ## 📄 Description
 
 
-ncinfo retourne une structure Nelson decrivant une source netCDF. 
+ncinfo retourne une structure Nelson décrivant une source netCDF. 
 
 La structure contient les groupes, dimensions, variables, attributs et options de stockage disponibles.
 

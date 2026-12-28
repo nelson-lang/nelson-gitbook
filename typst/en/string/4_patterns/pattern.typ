@@ -12,6 +12,8 @@ Text pattern object.
 
 #strong[pattern]; Text pattern object.
 
+ Patterns can be stored in an array: #strong[p(i)]; reads elements, #strong[p(i) \= value]; replaces them with a pattern or with text, and #strong[p(i) \= \[\]]; removes them.
+
 
 == Example
 

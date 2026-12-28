@@ -1,6 +1,6 @@
 # combinations
 
-Generer toutes les combinaisons de valeurs.
+Générer toutes les combinaisons de valeurs.
 
 ## 📝 Syntaxe
 
@@ -8,22 +8,22 @@ Generer toutes les combinaisons de valeurs.
 
 ## 📥 Argument d'entrée
 
-- A1, A2, ... - Tableaux d'entree. Chaque entree est convertie en colonne avant la creation des combinaisons.
+- A1, A2, ... - Tableaux d'entrée. Chaque entrée est convertie en colonne avant la création des combinaisons.
 
 ## 📤 Argument de sortie
 
-- T - Table contenant une ligne pour chaque combinaison des elements d'entree.
+- T - Table contenant une ligne pour chaque combinaison des éléments d'entrée.
 
 ## 📄 Description
 
 
-<b>combinations</b> construit une table contenant le produit cartesien des tableaux fournis. 
+<b>combinations</b> construit une table contenant le produit cartésien des tableaux fournis. 
 
-Quand une variable d'entree a un nom, ce nom est reutilise comme nom de variable de table.
+Quand une variable d'entrée a un nom, ce nom est réutilisé comme nom de variable de table.
 
 ## 💡 Exemple
 
-Combiner deux tableaux categoriels.
+Combiner deux tableaux catégoriels.
 
 ```matlab
 A = categorical({'small','large'}); B = categorical({'red','blue'}); T = combinations(A, B)

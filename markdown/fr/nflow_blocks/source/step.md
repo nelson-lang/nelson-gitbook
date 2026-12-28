@@ -1,112 +1,83 @@
-# step
+# Step
 
 
 <p align="center">
-<img src="step.svg" width="192"/>
+<img src="Step.svg" width="192"/>
 </p>
-Genere un echelon unitaire a stepTime.
+Passe d’une valeur initiale à une valeur finale à un instant donné.
 
 ## 📝 Syntaxe
 
-- Block type: step
+- Type de bloc: Step
 
 ## 📤 Argument de sortie
 
-- output ports - 1 port(s) de sortie declare(s).
+- y - Before pour t < Time, After pour t >= Time.
 
 ## 📄 Description
 
 
-Genere un echelon unitaire a stepTime. 
+Passe d’une valeur initiale à une valeur finale à un instant donné. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs sources | 
-| Type | <code>step</code> | 
-| Libelle | Step | 
+| Bibliothèque | Blocs sources | 
+| Type | <code>Step</code> | 
+| Libellé | Step | 
 
   
 
 <b>Description</b> 
 
-Genere un echelon unitaire a stepTime. 
+Le bloc produit Before jusqu’à l’instant de l’échelon Time, puis After. Avec les valeurs par défaut (Time 0, Before 0, After 1), c’est l’échelon unité. 
 
-<b>Ports</b> 
+SampleTime 0 (ou -1) donne une sortie continue qui bascule exactement à Time : les solveurs à pas variable s’arrêtent sur cet instant. Un SampleTime positif donne une sortie échantillonnée : la valeur change au premier instant d’échantillonnage égal ou postérieur à Time et elle est maintenue entre deux échantillons. SampleTime inf donne une sortie constante, la valeur à l’instant de départ. 
 
-<b>Entree(s)</b> 
+<b>Paramètres</b> 
 
-Ce bloc ne declare aucune entree. 
-
-<b>Sortie(s)</b> 
-
-| Port | Role | Cote | Position | 
-| --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | right | x=80, y=40 | 
-
- 
-
-<b>Parametres</b> 
-
-| Parametre | Valeur par defaut | 
-| --- | --- | 
-| <code>stepTime</code> | 0 | 
-
- 
-
-<b>Cles de l inspecteur</b> 
-
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
-
-- <code>stepTime</code> 
-
-<b>Caracteristiques du bloc</b> 
-
-| Champ | Valeur |
-| --- | --- |
-| Type de bloc | step | 
-| Famille | Blocs sources | 
-| Taille graphique | 80 x 80 | 
-| Phases | OUTPUT | 
-| Traversee directe | voir Algorithmes | 
-| Etat ou historique interne | non observe dans le code documente | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Paramètre | Valeur par défaut | Description | 
+| --- | --- | --- | 
+| <code>Time</code> | 0 | Instant de l’échelon, en secondes. | 
+| <code>Before</code> | 0 | Valeur initiale : la sortie pour t < Time. | 
+| <code>After</code> | 1 | Valeur finale : la sortie pour t >= Time. | 
+| <code>SampleTime</code> | 0 | 0 ou -1 : sortie continue ; positif : sortie échantillonnée ; inf : sortie constante. | 
 
  
 
 <b>Algorithmes</b> 
 
-- Bloc OUTPUT sans entree. 
-- Produit 0 avant stepTime et 1 a partir de stepTime. 
+- OUTPUT écrit Before ou After ; ZERO\_CROSSING signale l’instant de bascule aux solveurs à pas variable. 
+- Avec un SampleTime Ts positif, le dernier instant d’échantillonnage vaut t0 + floor((t - t0)/Ts)\*Ts (t0 l’instant de départ) et la sortie vaut After dès que cet instant a atteint Time. 
+- Time, Before et After sont réglables depuis un tableau de bord dans le code généré. 
 
-<b>Equation ou regle</b> 
-$$y = \begin{cases} 1, & t \ge stepTime \\ 0, & t < stepTime \end{cases}$$
+<b>Équation ou règle</b> 
+$$y(t) = \begin{cases} Before, & t < Time \\ After, & t \ge Time \end{cases}$$
  
 
-<b>Capacites et limites</b> 
+<b>Capacités étendues</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+Génération de code : prise en charge pour C et Rust. 
 
-Generation de code : prise en charge pour C et Rust. 
-
-<b>Sources d implementation</b> 
+<b>Sources de l’implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/source/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/source/step.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/source/Step.cpp`
 
 
 
 ## 🔗 Voir aussi
 
-[ramp](../../nflow_blocks/source/ramp.md), [impulse](../../nflow_blocks/source/impulse.md), [constant](../../nflow_blocks/source/constant.md).
+[Ramp](../../nflow_blocks/source/Ramp.md), [impulse](../../nflow_blocks/source/impulse.md), [Constant](../../nflow_blocks/source/Constant.md).
 
 ## 🕔 Historique
 
 | Version | 📄 Description     |
 | ------- | --------------- |
-| 1.0.0   | initial version |
+| 1.0.0   | version initiale |
+| 2.0.0   | paramètres Before, After et SampleTime |
 
 <!--
 ## 👤 Auteur

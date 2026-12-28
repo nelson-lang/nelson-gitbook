@@ -13,7 +13,7 @@ Convert model from discrete to continuous time.
 == Input argument
 
 / sysd: Discrete-time dynamic system: LTI model.
-/ method: Discretization method: 'zoh', 'tustin', 'prewarp'
+/ method: Discretization method: 'zoh', 'foh', 'tustin', 'prewarp', 'matched'
 / w0: prewarp frequency.
 
 == Output argument
@@ -25,6 +25,8 @@ Convert model from discrete to continuous time.
 The function #strong[sysc \= d2c(sysd)]; transforms a discrete-time dynamic system model #strong[sysd]; into a continuous-time model, employing zero-order hold on the inputs.
 
  For instance, you can use #strong[sysc \= d2c(sysd, method)]; to explicitly define the conversion method.
+
+ #strong['matched']; needs a model with one input and one output.
 
 
 == Example

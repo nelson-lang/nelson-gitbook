@@ -2,7 +2,7 @@
 
 = crossProduct <nflow_blocks:math.crossProduct>
 
-Produit vectoriel de deux vecteurs a 3 elements.
+Produit vectoriel de deux vecteurs a 3 éléments.
 
 == Syntaxe
 
@@ -18,7 +18,7 @@ Produit vectoriel de deux vecteurs a 3 elements.
 
 == Description
 
-Produit vectoriel de deux vecteurs a 3 elements.
+Produit vectoriel de deux vecteurs a 3 éléments.
 
  
 
@@ -31,13 +31,13 @@ Produit vectoriel de deux vecteurs a 3 elements.
 )
  #strong[Description];
 
- Calcule le produit vectoriel a x b de deux vecteurs d entree a 3 elements et produit le vecteur resultat a 3 elements.
+ Calcule le produit vectoriel a x b de deux vecteurs d entrée a 3 éléments et produit le vecteur résultat a 3 éléments.
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -50,7 +50,7 @@ Produit vectoriel de deux vecteurs a 3 elements.
 
 == Voir aussi
 
-#nlink(<nflow_blocks:math.sum>)[sum];.
+#nlink(<nflow_blocks:math.Sum>)[Sum];.
 
 == Historique
 

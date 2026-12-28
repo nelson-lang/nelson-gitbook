@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">uiprogressdlg</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Cree une boite de progression UI.</div></div>
+<div class="section syntax-section"><div class="subtitle">Crée une boîte de progression UI.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -37,11 +37,11 @@ d = uiprogressdlg(parent, Name, Value)
 </tr>
 <tr>
 <td class="param-name">parent</td>
-<td>Handle de figure UI parent, generalement cree avec uifigure.</td>
+<td>Handle de figure UI parent, généralement crée avec uifigure.</td>
 </tr>
 <tr>
 <td class="param-name">Name, Value</td>
-<td>Paires optionnelles. 'Title' definit le titre, 'Message' definit le texte, 'Value' definit la progression de 0 a 1 et 'Indeterminate' cree une progression indeterminee si la valeur vaut true.</td>
+<td>Paires optionnelles. 'Title' définit le titre, 'Message' définit le texte, 'Value' définit la progression de 0 a 1 et 'Indeterminate' crée une progression indéterminée si la valeur vaut true.</td>
 </tr>
 </table>
 </div>
@@ -55,7 +55,7 @@ d = uiprogressdlg(parent, Name, Value)
 </tr>
 <tr>
 <td class="param-name">d</td>
-<td>Handle de la boite de dialogue.</td>
+<td>Handle de la boîte de dialogue.</td>
 </tr>
 </table>
 </div>
@@ -63,15 +63,15 @@ d = uiprogressdlg(parent, Name, Value)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>uiprogressdlg affiche la progression d'une operation.</p>
-    <p>Dans un bureau web, la boite de dialogue est non bloquante. Utilisez les proprietes windowTitle, labelText, value, minimum, maximum et visible du handle pour la mettre a jour ou la masquer.</p>
+    <p>uiprogressdlg affiche la progression d'une opération.</p>
+    <p>Dans un bureau web, la boîte de dialogue est non bloquante. Utilisez les propriétés windowTitle, labelText, value, minimum, maximum et visible du handle pour la mettre à jour ou la masquer.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Apercu rendu pour l'image d'aide.</div>
+<div class="example-title">Aperçu rendu pour l'image d'aide.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure('Name', 'Progress preview', 'Position', [100 100 420 260], 'Color', [1 1 1]);
 axis([0 1 0 1]); axis off; hold on;
@@ -89,7 +89,7 @@ drawnow();</code></pre>
 <img src="./uiprogressdlg_example.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Afficher une progression indeterminee.</div>
+<div class="example-title">Afficher une progression indéterminée.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = uifigure('Visible', 'off', 'Name', 'Import');
 d = uiprogressdlg(f, 'Title', 'Import', 'Message', 'Reading data', 'Indeterminate', true);
@@ -98,7 +98,7 @@ close(f)</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Creer, mettre a jour et supprimer une boite de dialogue de progression.</div>
+<div class="example-title">Créer, mettre à jour et supprimer une boîte de dialogue de progression.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = uifigure('Visible', 'off', 'Name', 'Import');
 d = uiprogressdlg(f, 'Title', 'Import', 'Message', 'Reading data', 'Value', 0.25);
@@ -127,7 +127,7 @@ close(f)</code></pre>
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>version aide API dialogue mise a jour.</td>
+<td>version aide API dialogue mise à jour.</td>
 </tr>
 </table>
 </div>

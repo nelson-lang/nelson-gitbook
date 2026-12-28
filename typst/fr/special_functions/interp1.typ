@@ -2,7 +2,7 @@
 
 = interp1 <special_functions:interp1>
 
-Interpolation de donnees 1-D
+Interpolation de données 1-D
 
 == Syntaxe
 
@@ -16,20 +16,20 @@ Interpolation de donnees 1-D
 
 == Argument d'entrée
 
-/ x: Points d'echantillonnage : vecteur.
-/ v: Valeurs d'echantillonnage : vecteur, matrice ou tableau.
-/ xq: Points de requete : scalaire, vecteur, matrice ou tableau.
-/ method: Methode : 'linear', 'nearest', 'next', 'previous', 'pchip', 'cubic', 'makima' ou 'spline'.
+/ x: Points d'échantillonnage : vecteur.
+/ v: Valeurs d'échantillonnage : vecteur, matrice ou tableau.
+/ xq: Points de requête : scalaire, vecteur, matrice ou tableau.
+/ method: Méthode : 'linear', 'nearest', 'next', 'previous', 'pchip', 'cubic', 'makima' ou 'spline'.
 / extrapolation: 'extrap' ou valeur scalaire.
 
 == Argument de sortie
 
-/ vq: Valeurs interpolees.
+/ vq: Valeurs interpolées.
 / pp: Structure polynomiale par morceaux.
 
 == Description
 
-#strong[interp1]; retourne les valeurs interpolees d'une fonction 1-D. La methode par defaut est 'linear'.
+#strong[interp1]; retourne les valeurs interpolées d'une fonction 1-D. La méthode par défaut est 'linear'.
 
  #strong[pp \= interp1(x, v, method, 'pp')]; retourne une structure polynomiale par morceaux evaluable avec #strong[ppval];.
 

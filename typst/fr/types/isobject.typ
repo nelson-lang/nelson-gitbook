@@ -20,7 +20,7 @@ Renvoie true si une variable est un objet.
 
 #strong[isobject]; renvoie un logique 1 si #strong[var]; est un objet Nelson, et 0 sinon.
 
- Les objets valeur classdef et les objets handle classdef sont indiques comme objets.
+ Les objets valeur classdef et les objets handle classdef sont indiqués comme objets.
 
 
 == Exemple

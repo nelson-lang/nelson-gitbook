@@ -17,16 +17,16 @@ Afficher un nuage de points regroupe par bins.
 
 #strong[binscatter]; compte les points dans des bins bidimensionnels et affiche les comptes avec un objet graphique natif binscatter.
 
- #strong[Values];, #strong[XBinEdges]; et #strong[YBinEdges]; sont des proprietes calculees en lecture seule.
+ #strong[Values];, #strong[XBinEdges]; et #strong[YBinEdges]; sont des propriétés calculées en lecture seule.
 
- Lorsque les axes sont zoomes, le chart recalcule des bins plus petits afin que la region visible conserve approximativement la densite de bins demandee.
+ Lorsque les axes sont zoomes, le chart recalcule des bins plus petits afin que la région visible conserve approximativement la densité de bins demandée.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.binscatter.properties>)[proprietes de binscatter]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.binscatter.properties>)[proprietes de binscatter]; pour la liste complète des propriétés.
 
 
 == Exemples
 
-Afficher une densite de points par bins.
+Afficher une densité de points par bins.
 
 ``````matlab
 rng(0);
@@ -38,7 +38,7 @@ h.FaceAlpha = 0.9;
 
 
 #align(center)[#image("binscatter_1.svg")]
-Inspecter les valeurs et les bords de bins calcules.
+Inspecter les valeurs et les bords de bins calculés.
 
 ``````matlab
 x = [0.1 0.2 0.8 1.2 1.8 1.9];

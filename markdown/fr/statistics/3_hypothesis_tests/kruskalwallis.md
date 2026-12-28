@@ -12,7 +12,7 @@ Analyse de variance de Kruskal-Wallis par rangs.
 ## 📄 Description
 
 
-<b>kruskalwallis</b> effectue une analyse de variance non parametrique a un facteur par rangs. Lorsque <b>X</b> est une matrice et que <b>group</b> est vide, les colonnes sont traitees comme des groupes. Lorsque <b>X</b> est un vecteur, <b>group</b> fournit une etiquette de groupe par observation. 
+<b>kruskalwallis</b> effectue une analyse de variance non paramétrique a un facteur par rangs. Lorsque <b>X</b> est une matrice et que <b>group</b> est vide, les colonnes sont traitées comme des groupes. Lorsque <b>X</b> est un vecteur, <b>group</b> fournit une étiquette de groupe par observation. 
 
 <b>displayopt</b> peut valoir <b>'on'</b> ou <b>'off'</b>. Les observations <b>NaN</b> sont omises.
 

@@ -35,7 +35,7 @@ Executables to start Nelson software.
 / --mat, -m filename1 \[filename2 ...\]: loads one or more valid existing .nh5 or .mat files.
 / --no-startup: disables the main Nelson startup script.
 / --no-user-modules: disables loading user modules.
-/ --no-user-startup: disables the user startup script.
+/ --no-user-startup: disables the user startup script and the search path saved by #strong[savepath];.
 / --minimize: minimizes the main window. GUI mode only.
 / --no-ipc: disables interprocess features.
 / --without-file-watcher: disables file watcher features for this session.

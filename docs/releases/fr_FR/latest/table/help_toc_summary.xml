@@ -4,73 +4,73 @@
     <module>table</module>
     <section name="Tables">
       <chapter_description>
-    <p>Le module Tables fournit des outils pour creer, acceder et manipuler des donnees tabulaires dans Nelson.</p>
-    <p>Les tables sont des structures de type tableau avec des variables nommees (colonnes), chacune pouvant contenir differents types de donnees.</p>
-    <p>Les metadonnees de table sont disponibles avec T.Properties, et des fonctions permettent d'ajouter, de deplacer, de renommer, de supprimer et de resumer les variables.</p>
-    <p>Les timetables stockent des variables tabulaires avec des temps de lignes et fournissent le tri temporel, le retiming, la synchronisation et les requetes de plage.</p>
+    <p>Le module Tables fournit des outils pour créer, accéder et manipuler des données tabulaires dans Nelson.</p>
+    <p>Les tables sont des structures de type tableau avec des variables nommées (colonnes), chacune pouvant contenir différents types de données.</p>
+    <p>Les métadonnées de table sont disponibles avec T.Properties, et des fonctions permettent d'ajouter, de déplacer, de renommer, de supprimer et de resumer les variables.</p>
+    <p>Les timetables stockent des variables tabulaires avec des temps de lignes et fournissent le tri temporel, le retiming, la synchronisation et les requêtes de plage.</p>
   </chapter_description>
-      <section name="Creation et conversion de tableaux">
+      <section name="Création et conversion de tableaux">
         <chapter_description>
-    <p>Fonctions pour creer des tables et timetables et convertir entre donnees tabulaires et autres formes.</p>
+    <p>Fonctions pour créer des tables et timetables et convertir entre données tabulaires et autres formes.</p>
   </chapter_description>
         <keyword name="array2table" link="1_create_convert_tables/array2table.html" description="Convertir un tableau homogène en table."/>
-        <keyword name="array2timetable" link="1_create_convert_tables/array2timetable.html" description="Convertir un tableau homogene en timetable."/>
+        <keyword name="array2timetable" link="1_create_convert_tables/array2timetable.html" description="Convertir un tableau homogène en timetable."/>
         <keyword name="cell2table" link="1_create_convert_tables/cell2table.html" description="Convertir un tableau de cellules en table."/>
         <keyword name="convertvars" link="1_create_convert_tables/convertvars.html" description="Convertit des variables de table."/>
         <keyword name="struct2table" link="1_create_convert_tables/struct2table.html" description="Convertir un tableau de structures en format tabulaire."/>
-        <keyword name="table" link="1_create_convert_tables/table.html" description="Un tableau de type table avec variables nommees, capable de contenir differents types de donnees"/>
+        <keyword name="table" link="1_create_convert_tables/table.html" description="Un tableau de type table avec variables nommées, capable de contenir différents types de données"/>
         <keyword name="table2array" link="1_create_convert_tables/table2array.html" description="Convertir une table en tableau homogène."/>
         <keyword name="table2cell" link="1_create_convert_tables/table2cell.html" description="Convertir une table en tableau de cellules"/>
         <keyword name="table2struct" link="1_create_convert_tables/table2struct.html" description="Convertir une table en tableau de structures"/>
         <keyword name="table2timetable" link="1_create_convert_tables/table2timetable.html" description="Convertir une table en timetable."/>
-        <keyword name="timeseries2timetable" link="1_create_convert_tables/timeseries2timetable.html" description="Convertir des donnees de serie temporelle en timetable."/>
-        <keyword name="timetable" link="1_create_convert_tables/timetable.html" description="Creer une timetable a partir de variables et de temps de lignes."/>
+        <keyword name="timeseries2timetable" link="1_create_convert_tables/timeseries2timetable.html" description="Convertir des données de série temporelle en timetable."/>
+        <keyword name="timetable" link="1_create_convert_tables/timetable.html" description="Créer une timetable à partir de variables et de temps de lignes."/>
         <keyword name="timetable2table" link="1_create_convert_tables/timetable2table.html" description="Convertir une timetable en table."/>
-        <keyword name="vartype" link="1_create_convert_tables/vartype.html" description="Selectionne des variables de table par type."/>
+        <keyword name="vartype" link="1_create_convert_tables/vartype.html" description="Sélectionne des variables de table par type."/>
       </section>
-      <section name="Lecture et ecriture de tableaux">
+      <section name="Lecture et écriture de tableaux">
         <chapter_description>
-    <p>Pages pour lire et ecrire des donnees de table.</p>
+    <p>Pages pour lire et écrire des données de table.</p>
   </chapter_description>
         <keyword name="Lecture/Écriture de tables vers des fichiers" link="2_read_write_tables/3_read_write_table.html" description=""/>
       </section>
-      <section name="Informations de synthese">
+      <section name="Informations de synthèse">
         <chapter_description>
-    <p>Fonctions pour taille de table, controles de type et apercus rapides.</p>
+    <p>Fonctions pour taille de table, contrôles de type et aperçus rapides.</p>
   </chapter_description>
         <keyword name="head" link="3_summary_information/head.html" description="Obtenir les premières lignes d'une table ou d'un tableau."/>
         <keyword name="height" link="3_summary_information/height.html" description="Nombre de lignes d'une table"/>
         <keyword name="istable" link="3_summary_information/istable.html" description="Déterminer si l'entrée est une table."/>
-        <keyword name="istabular" link="3_summary_information/istabular.html" description="Determiner si l'entree est un objet tabulaire."/>
-        <keyword name="istimetable" link="3_summary_information/istimetable.html" description="Determiner si l'entree est une timetable."/>
+        <keyword name="istabular" link="3_summary_information/istabular.html" description="Déterminer si l'entrée est un objet tabulaire."/>
+        <keyword name="istimetable" link="3_summary_information/istimetable.html" description="Déterminer si l'entrée est une timetable."/>
         <keyword name="tail" link="3_summary_information/tail.html" description="Obtenir les dernières lignes d'une table ou d'un tableau."/>
         <keyword name="width" link="3_summary_information/width.html" description="Nombre de variables d'une table"/>
       </section>
       <section name="Tri, filtrage et reorganisation">
         <chapter_description>
-    <p>Fonctions et rubriques pour acceder, trier, reorganiser et personnaliser le contenu de tables.</p>
+    <p>Fonctions et rubriques pour accéder, trier, réorganiser et personnaliser le contenu de tables.</p>
   </chapter_description>
-        <keyword name="AccÃ¨s et manipulation des tables dans Nelson" link="4_sort_filter_rearrange/1_accessing_manipulating_table.html" description=""/>
-        <keyword name="addprop" link="4_sort_filter_rearrange/addprop.html" description="Ajoute une propriete personnalisee a une table."/>
+        <keyword name="Accès et manipulation des tables dans Nelson" link="4_sort_filter_rearrange/1_accessing_manipulating_table.html" description=""/>
+        <keyword name="addprop" link="4_sort_filter_rearrange/addprop.html" description="Ajoute une propriété personnalisée a une table."/>
         <keyword name="addvars" link="4_sort_filter_rearrange/addvars.html" description="Ajoute des variables a une table ou a une timetable."/>
         <keyword name="mergevars" link="4_sort_filter_rearrange/mergevars.html" description="Fusionne des variables de table."/>
-        <keyword name="movevars" link="4_sort_filter_rearrange/movevars.html" description="Deplace des variables dans une table."/>
+        <keyword name="movevars" link="4_sort_filter_rearrange/movevars.html" description="Déplace des variables dans une table."/>
         <keyword name="removevars" link="4_sort_filter_rearrange/removevars.html" description="Supprimer des variables d'une table."/>
         <keyword name="renamevars" link="4_sort_filter_rearrange/renamevars.html" description="Renommer les variables dans une table."/>
-        <keyword name="rmprop" link="4_sort_filter_rearrange/rmprop.html" description="Supprime une propriete personnalisee d'une table."/>
+        <keyword name="rmprop" link="4_sort_filter_rearrange/rmprop.html" description="Supprime une propriété personnalisée d'une table."/>
         <keyword name="rows2vars" link="4_sort_filter_rearrange/rows2vars.html" description="Reoriente les lignes en variables."/>
         <keyword name="sortrows" link="4_sort_filter_rearrange/sortrows.html" description="Trier les lignes d'une table ou d'une timetable."/>
-        <keyword name="splitvars" link="4_sort_filter_rearrange/splitvars.html" description="Separe des variables multicolonnes."/>
+        <keyword name="splitvars" link="4_sort_filter_rearrange/splitvars.html" description="Sépare des variables multicolonnes."/>
         <keyword name="stack" link="4_sort_filter_rearrange/stack.html" description="Empile des variables de table en lignes."/>
-        <keyword name="topkrows" link="4_sort_filter_rearrange/topkrows.html" description="Renvoyer les premieres lignes d'une table ou timetable."/>
-        <keyword name="unstack" link="4_sort_filter_rearrange/unstack.html" description="Deplie des lignes en variables de table."/>
+        <keyword name="topkrows" link="4_sort_filter_rearrange/topkrows.html" description="Renvoyer les premières lignes d'une table ou timetable."/>
+        <keyword name="unstack" link="4_sort_filter_rearrange/unstack.html" description="Déplie des lignes en variables de table."/>
       </section>
-      <section name="Jointures et operations ensemblistes">
+      <section name="Jointures et opérations ensemblistes">
         <chapter_description>
-    <p>Fonctions pour combiner des tables avec des jointures et operations associees.</p>
+    <p>Fonctions pour combiner des tables avec des jointures et opérations associées.</p>
   </chapter_description>
         <keyword name="innerjoin" link="5_join_set_operations/innerjoin.html" description="Jointure interne de deux tables."/>
-        <keyword name="join" link="5_join_set_operations/join.html" description="Joint des tables par variables cles."/>
+        <keyword name="join" link="5_join_set_operations/join.html" description="Joint des tables par variables clés."/>
         <keyword name="outerjoin" link="5_join_set_operations/outerjoin.html" description="Jointure externe de deux tables."/>
       </section>
       <section name="Application de fonctions au contenu des tables">
@@ -81,23 +81,24 @@
         <keyword name="rowfun" link="7_apply_functions/rowfun.html" description="Applique une fonction aux lignes d'une table."/>
         <keyword name="varfun" link="7_apply_functions/varfun.html" description="Applique une fonction aux variables d'une table."/>
       </section>
-      <section name="Timetables et evenements">
+      <section name="Timetables et événements">
         <chapter_description>
-    <p>Fonctions pour intervalles de timetable, evenements, synchronisation et retiming.</p>
+    <p>Fonctions pour intervalles de timetable, événements, synchronisation et retiming.</p>
   </chapter_description>
-        <keyword name="containsrange" link="8_timetables_events/containsrange.html" description="Determiner si les temps de lignes contiennent une plage."/>
-        <keyword name="eventtable" link="8_timetables_events/eventtable.html" description="Creer une table d'evenements pour un timetable."/>
-        <keyword name="extractevents" link="8_timetables_events/extractevents.html" description="Extraire une table d'evenements de lignes d'une timetable."/>
-        <keyword name="isregular" link="8_timetables_events/isregular.html" description="Determiner si les temps de lignes sont regulierement espaces."/>
-        <keyword name="issortedrows" link="8_timetables_events/issortedrows.html" description="Determiner si les lignes d'une timetable sont triees."/>
-        <keyword name="lag" link="8_timetables_events/lag.html" description="Decaler les donnees d'une timetable par lignes."/>
-        <keyword name="overlapsrange" link="8_timetables_events/overlapsrange.html" description="Determiner si les temps de lignes chevauchent une plage."/>
-        <keyword name="retime" link="8_timetables_events/retime.html" description="Ajuster les donnees d'une timetable a de nouveaux temps de lignes."/>
-        <keyword name="syncevents" link="8_timetables_events/syncevents.html" description="Ajouter et synchroniser les variables de la table d'evenements attachee a une timetable."/>
+        <keyword name="containsrange" link="8_timetables_events/containsrange.html" description="Déterminer si les temps de lignes contiennent une plage."/>
+        <keyword name="eventtable" link="8_timetables_events/eventtable.html" description="Créer une table d'événements pour un timetable."/>
+        <keyword name="extractevents" link="8_timetables_events/extractevents.html" description="Extraire une table d'événements de lignes d'une timetable."/>
+        <keyword name="isregular" link="8_timetables_events/isregular.html" description="Déterminer si les temps de lignes sont régulièrement espaces."/>
+        <keyword name="issortedrows" link="8_timetables_events/issortedrows.html" description="Déterminer si les lignes d'une timetable sont triées."/>
+        <keyword name="labels" link="8_timetables_events/labels.html" description="Indice de ligne de timetable par valeurs de temps de ligne."/>
+        <keyword name="lag" link="8_timetables_events/lag.html" description="Décaler les données d'une timetable par lignes."/>
+        <keyword name="overlapsrange" link="8_timetables_events/overlapsrange.html" description="Déterminer si les temps de lignes chevauchent une plage."/>
+        <keyword name="retime" link="8_timetables_events/retime.html" description="Ajuster les données d'une timetable a de nouveaux temps de lignes."/>
+        <keyword name="syncevents" link="8_timetables_events/syncevents.html" description="Ajouter et synchroniser les variables de la table d'événements attachée à une timetable."/>
         <keyword name="synchronize" link="8_timetables_events/synchronize.html" description="Synchroniser des timetables sur des temps communs."/>
         <keyword name="timerange" link="8_timetables_events/timerange.html" description="Intervalle temporel pour indexer les lignes d'un timetable."/>
         <keyword name="withinrange" link="8_timetables_events/withinrange.html" description="Trouver les lignes d'une timetable dans une plage de temps."/>
-        <keyword name="withtol" link="8_timetables_events/withtol.html" description="Tolerance temporelle pour l'indexation des lignes d'une timetable."/>
+        <keyword name="withtol" link="8_timetables_events/withtol.html" description="Tolérance temporelle pour l'indexation des lignes d'une timetable."/>
       </section>
     </section>
   </toc>

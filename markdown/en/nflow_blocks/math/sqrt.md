@@ -1,10 +1,10 @@
-# sqrt
+# Sqrt
 
 Square-root family of the input.
 
 ## 📝 Syntax
 
-- Block type: sqrt
+- Block type: Sqrt
 
 ## 📥 Input argument
 
@@ -23,7 +23,7 @@ Square-root family of the input.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Math blocks | 
-| Type | <code>sqrt</code> | 
+| Type | <code>Sqrt</code> | 
 | Label | Sqrt | 
 
  
@@ -49,13 +49,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/math/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/math/sqrt.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/math/Sqrt.cpp`
 
 
 
 ## 🔗 See also
 
-[abs](../../nflow_blocks/math/abs.md), [sign](../../nflow_blocks/math/sign.md).
+[Abs](../../nflow_blocks/math/Abs.md), [Signum](../../nflow_blocks/math/Signum.md).
 
 ## 🕔 History
 

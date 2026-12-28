@@ -1,6 +1,6 @@
 # gevrnd
 
-Nombres aleatoires de loi extreme generalisee
+Nombres aléatoires de loi extrême généralisée
 
 ## 📝 Syntaxe
 
@@ -10,18 +10,18 @@ Nombres aleatoires de loi extreme generalisee
 
 ## 📥 Argument d'entrée
 
-- k - tableau reel : parametre de forme.
-- sigma - tableau reel positif : parametre d'echelle.
-- mu - tableau reel : parametre de position.
+- k - tableau réel : paramètre de forme.
+- sigma - tableau réel positif : paramètre d'échelle.
+- mu - tableau réel : paramètre de position.
 
 ## 📤 Argument de sortie
 
-- r - tableau : valeurs aleatoires.
+- r - tableau : valeurs aléatoires.
 
 ## 📄 Description
 
 
-<b>gevrnd</b> genere des valeurs aleatoires de loi extreme generalisee.
+<b>gevrnd</b> génère des valeurs aléatoires de loi extrême généralisée.
 
 ## 💡 Exemple
 

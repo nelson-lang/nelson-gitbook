@@ -1,6 +1,6 @@
 # alphanumericsPattern
 
-Motif pour les caracteres alphanumeriques.
+Motif pour les caractères alphanumériques.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Motif pour les caracteres alphanumeriques.
 ## 📄 Description
 
 
-<b>alphanumericsPattern</b> Motif pour les caracteres alphanumeriques.
+<b>alphanumericsPattern</b> Motif pour les caractères alphanumériques.
 
 ## 💡 Exemple
 

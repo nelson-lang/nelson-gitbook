@@ -36,6 +36,10 @@ Tracé de contours 3D d'une matrice
 
  Pour spécifier les coordonnées x et y pour les valeurs de Z, utilisez #strong[contour3(X,Y,Z)];.
 
+ Les axes gardent des limites ajustées aux données : #strong[XLimitMethod];, #strong[YLimitMethod]; et #strong[ZLimitMethod]; valent #strong[tight];, et les limites couvrent la grille des données, pas seulement les lignes tracées.
+
+ Avec #strong[ShowText]; à #strong['on'];, les étiquettes prennent leur place sur les lignes vues de dessus et flottent à la hauteur de leur niveau : une vue change l'endroit où elles apparaissent, pas leur nombre.
+
 
 == Exemple
 

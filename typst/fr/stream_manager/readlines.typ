@@ -14,7 +14,7 @@ Lire les lignes d'un fichier texte en tableau de chaînes.
 / filename: un vecteur de caractères ou une chaîne scalaire : nom du fichier texte à lire.
 / LineEnding: un vecteur de caractères, un tableau de chaînes ou une cellule de vecteurs de caractères : terminaisons de ligne. Par défaut : {'\\n', '\\r', '\\r\\n'}. Les séquences d'échappement \\n, \\r, \\t, \\b, \\f, \\v et \\\\ sont interprétées.
 / Whitespace: un vecteur de caractères ou une chaîne scalaire : caractères considérés comme des espaces. Par défaut : ' \\b\\t'.
-/ WhitespaceRule: 'preserve' (par défaut), 'trim', 'trimleading' ou 'trimtrailing' : suppression des espaces en début et\/ou en fin de chaque ligne.
+/ WhitespaceRule: 'préserve' (par défaut), 'trim', 'trimleading' ou 'trimtrailing' : suppression des espaces en début et\/ou en fin de chaque ligne.
 / EmptyLineRule: 'read' (par défaut), 'skip' ou 'error' : traitement des lignes vides. Une ligne qui ne contient que des espaces est vide.
 / Encoding: un vecteur de caractères ou une chaîne scalaire : '' (par défaut, l'encodage est détecté), 'system', 'UTF-8', 'ISO-8859-1', 'windows-1251', 'windows-1252', ...
 
@@ -32,6 +32,8 @@ Lire les lignes d'un fichier texte en tableau de chaînes.
 
  Une marque d'ordre des octets UTF-8 en début de fichier n'est pas renvoyée.
 
+ Les noms et les valeurs des options ne tiennent pas compte de la casse et peuvent être abrégés si le préfixe est unique.
+
 
 == Exemple
 
@@ -48,7 +50,7 @@ S = readlines(filename, 'WhitespaceRule', 'trim')
 
 == Voir aussi
 
-#nlink(<stream_manager:fileread>)[fileread];, #nlink(<stream_manager:fgetl>)[fgetl];, #nlink(<stream_manager:filewrite>)[filewrite];.
+#nlink(<stream_manager:fileread>)[fileread];, #nlink(<stream_manager:fgetl>)[fgetl];, #nlink(<stream_manager:filewrite>)[filewrite];, #nlink(<stream_manager:writelines>)[writelines];.
 
 == Historique
 

@@ -18,22 +18,22 @@
 <img src="banner_nelson_small.png" alt="Nelson banner" style="display:block;margin:16px auto;max-width:50%;height:auto;" onerror="this.style.display='none';"><a href="../summary.html" style="position:fixed;top:18px;right:18px;z-index:1000;text-decoration:none;"><button style="background:#1976d2;color:#fff;border:none;padding:8px 14px;font-size:1.3em;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,0.07);cursor:pointer;transition:background 0.2s;display:flex;align-items:center;justify-content:center;width:44px;height:44px;"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="section">
 <div class="section-title">Traitement du signal</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Le module Traitement du signal fournit des outils pour analyser, filtrer, transformer et reechantillonner des signaux echantillonnes dans Nelson.</p>
-    <p>Il inclut des fonctions de fenetrage, de conception de filtres FIR et IIR, de filtrage numerique, de conversions poles-zeros et sections du second ordre, de correlation croisee, et de conversions entre representations en magnitude, puissance et decibels.</p>
-    <p>Le module prend egalement en charge le traitement multirate, l'estimation spectrale, l'analyse temps-frequence, la generation de formes d'onde et les mesures courantes de signal.</p>
+    <p>Le module Traitement du signal fournit des outils pour analyser, filtrer, transformer et rééchantillonner des signaux echantillonnes dans Nelson.</p>
+    <p>Il inclut des fonctions de fenêtrage, de conception de filtres FIR et IIR, de filtrage numérique, de conversions pôles-zéros et sections du second ordre, de corrélation croisée, et de conversions entre représentations en magnitude, puissance et décibels.</p>
+    <p>Le module prend également en charge le traitement multirate, l'estimation spectrale, l'analyse temps-fréquence, la génération de formes d'onde et les mesures courantes de signal.</p>
   </div>
 <div style="margin-left:18px;">
 <div class="section">
-<div class="section-title">Generation et pretraitement des signaux</div>
+<div class="section-title">Génération et prétraitement des signaux</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Fonctions pour creer, reechantillonner, lisser, filtrer et preparer des signaux.</p>
+    <p>Fonctions pour créer, rééchantillonner, lisser, filtrer et préparer des signaux.</p>
   </div>
 <ul class="toc-list">
 <li class="toc-entry">
-<a class="toc-link" href="1_signal_generation_preprocessing/chirp.html" target="contentFrame">chirp</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Signal cosinus a frequence balayee.</div>
+<a class="toc-link" href="1_signal_generation_preprocessing/chirp.html" target="contentFrame">chirp</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Signal cosinus a fréquence balayée.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="1_signal_generation_preprocessing/decimate.html" target="contentFrame">decimate</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Filtre passe-bas puis sous-echantillonne un vecteur.</div>
+<a class="toc-link" href="1_signal_generation_preprocessing/decimate.html" target="contentFrame">decimate</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Filtre passe-bas puis sous-échantillonne un vecteur.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="1_signal_generation_preprocessing/downsample.html" target="contentFrame">downsample</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Sous-échantillonner un signal par un facteur entier.</div>
@@ -54,7 +54,7 @@
 <a class="toc-link" href="1_signal_generation_preprocessing/rectpuls.html" target="contentFrame">rectpuls</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Impulsion rectangulaire échantillonnée.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="1_signal_generation_preprocessing/resample.html" target="contentFrame">resample</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Change la frequence d'echantillonnage par un facteur rationnel.</div>
+<a class="toc-link" href="1_signal_generation_preprocessing/resample.html" target="contentFrame">resample</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Change la fréquence d'échantillonnage par un facteur rationnel.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="1_signal_generation_preprocessing/sawtooth.html" target="contentFrame">sawtooth</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Signal dent de scie ou triangulaire.</div>
@@ -75,7 +75,7 @@
 <a class="toc-link" href="1_signal_generation_preprocessing/tripuls.html" target="contentFrame">tripuls</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Impulsion triangulaire échantillonnée.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="1_signal_generation_preprocessing/upfirdn.html" target="contentFrame">upfirdn</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Surechantillonne, filtre en FIR, puis sous-echantillonne.</div>
+<a class="toc-link" href="1_signal_generation_preprocessing/upfirdn.html" target="contentFrame">upfirdn</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Surechantillonne, filtre en FIR, puis sous-échantillonne.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="1_signal_generation_preprocessing/upsample.html" target="contentFrame">upsample</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Suréchantillonne une séquence par un facteur entier.</div>
@@ -83,25 +83,25 @@
 </ul>
 </div>
 <div class="section">
-<div class="section-title">Mesures et extraction de caracteristiques</div>
+<div class="section-title">Mesures et extraction de caractéristiques</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Mesures, caracteristiques et metriques de qualite des signaux.</p>
+    <p>Mesures, caractéristiques et métriques de qualité des signaux.</p>
   </div>
 <ul class="toc-list">
 <li class="toc-entry">
-<a class="toc-link" href="2_measurements_feature_extraction/bandpower.html" target="contentFrame">bandpower</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Estime la puissance d'un signal dans une bande de frequences.</div>
+<a class="toc-link" href="2_measurements_feature_extraction/bandpower.html" target="contentFrame">bandpower</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Estime la puissance d'un signal dans une bande de fréquences.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="2_measurements_feature_extraction/findpeaks.html" target="contentFrame">findpeaks</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">localiser les maxima locaux (pics) dans un signal 1-D.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="2_measurements_feature_extraction/meanfreq.html" target="contentFrame">meanfreq</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Frequence moyenne du spectre d'un signal.</div>
+<a class="toc-link" href="2_measurements_feature_extraction/meanfreq.html" target="contentFrame">meanfreq</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Fréquence moyenne du spectre d'un signal.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="2_measurements_feature_extraction/medfreq.html" target="contentFrame">medfreq</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Frequence mediane du spectre d'un signal.</div>
+<a class="toc-link" href="2_measurements_feature_extraction/medfreq.html" target="contentFrame">medfreq</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Fréquence médiane du spectre d'un signal.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="2_measurements_feature_extraction/peak2peak.html" target="contentFrame">peak2peak</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Ecart entre maximum et minimum.</div>
+<a class="toc-link" href="2_measurements_feature_extraction/peak2peak.html" target="contentFrame">peak2peak</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Écart entre maximum et minimum.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="2_measurements_feature_extraction/rms.html" target="contentFrame">rms</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Valeur quadratique moyenne.</div>
@@ -115,31 +115,31 @@
 </ul>
 </div>
 <div class="section">
-<div class="section-title">Transformees, correlation et modelisation</div>
+<div class="section-title">Transformées, corrélation et modélisation</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Transformees, estimations de correlation, coherence et estimations de fonctions de transfert.</p>
+    <p>Transformées, estimations de corrélation, cohérence et estimations de fonctions de transfert.</p>
   </div>
 <ul class="toc-list">
 <li class="toc-entry">
 <a class="toc-link" href="3_transforms_correlation_modeling/cconv.html" target="contentFrame">cconv</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convolution circulaire.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_transforms_correlation_modeling/cpsd.html" target="contentFrame">cpsd</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Estimation de densite spectrale croisee.</div>
+<a class="toc-link" href="3_transforms_correlation_modeling/cpsd.html" target="contentFrame">cpsd</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Estimation de densité spectrale croisée.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_transforms_correlation_modeling/dct.html" target="contentFrame">dct</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Transformation en cosinus discrete.</div>
+<a class="toc-link" href="3_transforms_correlation_modeling/dct.html" target="contentFrame">dct</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Transformation en cosinus discrète.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="3_transforms_correlation_modeling/hilbert.html" target="contentFrame">hilbert</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Signal analytique par transformation de Hilbert.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_transforms_correlation_modeling/idct.html" target="contentFrame">idct</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Transformation en cosinus discrete inverse.</div>
+<a class="toc-link" href="3_transforms_correlation_modeling/idct.html" target="contentFrame">idct</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Transformation en cosinus discrète inverse.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_transforms_correlation_modeling/mscohere.html" target="contentFrame">mscohere</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Estimation de coherence quadratique.</div>
+<a class="toc-link" href="3_transforms_correlation_modeling/mscohere.html" target="contentFrame">mscohere</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Estimation de cohérence quadratique.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_transforms_correlation_modeling/tfe.html" target="contentFrame">tfe</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Wrapper de compatibilite pour estimation de fonction de transfert.</div>
+<a class="toc-link" href="3_transforms_correlation_modeling/tfe.html" target="contentFrame">tfe</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Wrapper de compatibilité pour estimation de fonction de transfert.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="3_transforms_correlation_modeling/tfestimate.html" target="contentFrame">tfestimate</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Estimation de fonction de transfert.</div>
@@ -148,7 +148,7 @@
 <a class="toc-link" href="3_transforms_correlation_modeling/xcorr.html" target="contentFrame">xcorr</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Corrélation croisée de signaux discrets.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_transforms_correlation_modeling/xcorr2.html" target="contentFrame">xcorr2</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">CorrÃƒÂ©lation croisÃƒÂ©e 2-D.</div>
+<a class="toc-link" href="3_transforms_correlation_modeling/xcorr2.html" target="contentFrame">xcorr2</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Corrélation croisée 2-D.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="3_transforms_correlation_modeling/xcov.html" target="contentFrame">xcov</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Covariance croisée de signaux discrets.</div>
@@ -156,9 +156,9 @@
 </ul>
 </div>
 <div class="section">
-<div class="section-title">Filtres numeriques</div>
+<div class="section-title">Filtres numériques</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Fonctions de conception, analyse, conversion et implementation de filtres.</p>
+    <p>Fonctions de conception, analyse, conversion et implémentation de filtres.</p>
   </div>
 <ul class="toc-list">
 <li class="toc-entry">
@@ -174,13 +174,13 @@
 <a class="toc-link" href="4_digital_filters/cheb2ord.html" target="contentFrame">cheb2ord</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Ordre minimal pour un filtre Chebyshev type II.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="4_digital_filters/cheby1.html" target="contentFrame">cheby1</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Conception de filtre numerique Chebyshev type I.</div>
+<a class="toc-link" href="4_digital_filters/cheby1.html" target="contentFrame">cheby1</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Conception de filtre numérique Chebyshev type I.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="4_digital_filters/cheby2.html" target="contentFrame">cheby2</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Conception de filtre numerique Chebyshev type II.</div>
+<a class="toc-link" href="4_digital_filters/cheby2.html" target="contentFrame">cheby2</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Conception de filtre numérique Chebyshev type II.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="4_digital_filters/ellip.html" target="contentFrame">ellip</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Conception de filtre numerique elliptique.</div>
+<a class="toc-link" href="4_digital_filters/ellip.html" target="contentFrame">ellip</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Conception de filtre numérique elliptique.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="4_digital_filters/ellipord.html" target="contentFrame">ellipord</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Ordre minimal pour un filtre elliptique.</div>
@@ -189,10 +189,10 @@
 <a class="toc-link" href="4_digital_filters/fftfilt.html" target="contentFrame">fftfilt</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Filtrage FIR auxiliaire.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="4_digital_filters/filtfilt.html" target="contentFrame">filtfilt</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Filtrage numÃ©rique aller-retour.</div>
+<a class="toc-link" href="4_digital_filters/filtfilt.html" target="contentFrame">filtfilt</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Filtrage numérique aller-retour.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="4_digital_filters/filtic.html" target="contentFrame">filtic</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Conditions initiales pour filtrage numÃ©rique.</div>
+<a class="toc-link" href="4_digital_filters/filtic.html" target="contentFrame">filtic</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Conditions initiales pour filtrage numérique.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="4_digital_filters/filtord.html" target="contentFrame">filtord</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Ordre d'un filtre numérique.</div>
@@ -201,28 +201,31 @@
 <a class="toc-link" href="4_digital_filters/fir1.html" target="contentFrame">fir1</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Conception de filtre FIR par fenêtrage.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="4_digital_filters/fir2.html" target="contentFrame">fir2</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Conception de filtre FIR par echantillonnage frequentiel.</div>
+<a class="toc-link" href="4_digital_filters/fir2.html" target="contentFrame">fir2</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Conception de filtre FIR par échantillonnage fréquentiel.</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="4_digital_filters/freqspace.html" target="contentFrame">freqspace</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Espacement fréquentiel pour les réponses en fréquence.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="4_digital_filters/freqz.html" target="contentFrame">freqz</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Réponse fréquentielle d'un filtre numérique.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="4_digital_filters/grpdelay.html" target="contentFrame">grpdelay</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Retard de groupe d'un filtre numerique.</div>
+<a class="toc-link" href="4_digital_filters/grpdelay.html" target="contentFrame">grpdelay</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Retard de groupe d'un filtre numérique.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="4_digital_filters/impz.html" target="contentFrame">impz</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Réponse impulsionnelle d'un filtre numérique.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="4_digital_filters/impzlength.html" target="contentFrame">impzlength</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Longueur estimee d'une reponse impulsionnelle.</div>
+<a class="toc-link" href="4_digital_filters/impzlength.html" target="contentFrame">impzlength</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Longueur estimée d'une réponse impulsionnelle.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="4_digital_filters/isfir.html" target="contentFrame">isfir</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Détermine si un filtre numérique est FIR.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="4_digital_filters/isstable.html" target="contentFrame">isstable</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Détermine si un filtre numérique est stable.</div>
+<a class="toc-link" href="4_digital_filters/isstable.html" target="contentFrame">isstable</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Détermine si un filtre numérique ou un modèle est stable.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="4_digital_filters/phasez.html" target="contentFrame">phasez</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Reponse en phase d'un filtre numerique.</div>
+<a class="toc-link" href="4_digital_filters/phasez.html" target="contentFrame">phasez</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Réponse en phase d'un filtre numérique.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="4_digital_filters/sos2tf.html" target="contentFrame">sos2tf</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit des sections du second ordre en coefficients de fonction de transfert.</div>
@@ -231,7 +234,7 @@
 <a class="toc-link" href="4_digital_filters/sos2zp.html" target="contentFrame">sos2zp</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit des sections du second ordre en zéros-pôles-gain.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="4_digital_filters/sosfilt.html" target="contentFrame">sosfilt</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Filtre des donnees avec des sections du second ordre.</div>
+<a class="toc-link" href="4_digital_filters/sosfilt.html" target="contentFrame">sosfilt</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Filtre des données avec des sections du second ordre.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="4_digital_filters/stepz.html" target="contentFrame">stepz</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Réponse indicielle d'un filtre numérique.</div>
@@ -253,7 +256,7 @@
 <div class="section">
 <div class="section-title">Analyse spectrale</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Fonctions de spectre de puissance, fenetres et conversions d echelle.</p>
+    <p>Fonctions de spectre de puissance, fenêtres et conversions d échelle.</p>
   </div>
 <ul class="toc-list">
 <li class="toc-entry">
@@ -284,25 +287,25 @@
 <a class="toc-link" href="5_spectral_analysis/hann.html" target="contentFrame">hann</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Fenêtre de Hann.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="5_spectral_analysis/hanning.html" target="contentFrame">hanning</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Fonction de compatibilite pour la fenetre de Hann.</div>
+<a class="toc-link" href="5_spectral_analysis/hanning.html" target="contentFrame">hanning</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Fonction de compatibilité pour la fenêtre de Hann.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="5_spectral_analysis/kaiser.html" target="contentFrame">kaiser</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Fenêtre de Kaiser.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="5_spectral_analysis/kaiserord.html" target="contentFrame">kaiserord</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Parametres de conception FIR par fenetre de Kaiser.</div>
+<a class="toc-link" href="5_spectral_analysis/kaiserord.html" target="contentFrame">kaiserord</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Paramètres de conception FIR par fenêtre de Kaiser.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="5_spectral_analysis/mag2db.html" target="contentFrame">mag2db</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit une magnitude en décibels (dB).</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="5_spectral_analysis/periodogram.html" target="contentFrame">periodogram</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Estimation de densite spectrale de puissance par periodogramme.</div>
+<a class="toc-link" href="5_spectral_analysis/periodogram.html" target="contentFrame">periodogram</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Estimation de densité spectrale de puissance par périodogramme.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="5_spectral_analysis/pow2db.html" target="contentFrame">pow2db</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit une puissance en décibels.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="5_spectral_analysis/pwelch.html" target="contentFrame">pwelch</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Estimation spectrale par la methode de Welch.</div>
+<a class="toc-link" href="5_spectral_analysis/pwelch.html" target="contentFrame">pwelch</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Estimation spectrale par la méthode de Welch.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="5_spectral_analysis/rectwin.html" target="contentFrame">rectwin</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Fenêtre rectangulaire.</div>
@@ -316,19 +319,19 @@
 </ul>
 </div>
 <div class="section">
-<div class="section-title">Analyse temps-frequence</div>
+<div class="section-title">Analyse temps-fréquence</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Fonctions de representation temps-frequence et temps court.</p>
+    <p>Fonctions de représentation temps-fréquence et temps court.</p>
   </div>
 <ul class="toc-list">
 <li class="toc-entry">
-<a class="toc-link" href="6_time_frequency_analysis/istft.html" target="contentFrame">istft</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Transformee de Fourier court terme inverse.</div>
+<a class="toc-link" href="6_time_frequency_analysis/istft.html" target="contentFrame">istft</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Transformée de Fourier court terme inverse.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="6_time_frequency_analysis/spectrogram.html" target="contentFrame">spectrogram</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Spectrogramme par transformees de Fourier locales.</div>
+<a class="toc-link" href="6_time_frequency_analysis/spectrogram.html" target="contentFrame">spectrogram</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Spectrogramme par transformées de Fourier locales.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="6_time_frequency_analysis/stft.html" target="contentFrame">stft</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Transformee de Fourier court terme.</div>
+<a class="toc-link" href="6_time_frequency_analysis/stft.html" target="contentFrame">stft</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Transformée de Fourier court terme.</div>
 </li>
 </ul>
 </div>

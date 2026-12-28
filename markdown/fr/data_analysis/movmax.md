@@ -20,7 +20,7 @@ Maximum mobile.
 ## 📄 Description
 
 
-<b>movmax</b> calcule les valeurs maximales sur une fenetre mobile centree.
+<b>movmax</b> calcule les valeurs maximales sur une fenêtre mobile centrée.
 
 ## 💡 Exemple
 

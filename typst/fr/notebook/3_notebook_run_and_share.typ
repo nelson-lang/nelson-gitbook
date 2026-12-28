@@ -14,7 +14,7 @@ Un document Notebook est plus qu'une vue d'éditeur. Le même fichier s'exécute
 
  #strong[Exécuter sans l'éditeur];
 
- #strong[notebook(filename)]; exécute un document sans l'ouvrir : il lit le code de chaque cellule de code, dans l'ordre, et l'évalue dans l'espace de travail de base, exactement comme le ferait l'éditeur. #strong[run(filename)]; sur un fichier #strong[.nlx]; fait de même. C'est ainsi qu'un document s'exécute depuis nelson-cli ou dans un traitement par lots, là où aucun éditeur n'est disponible. Les blocs de texte, les titres, les équations et les contrôles sont ignorés ; seules les cellules de code s'exécutent.
+ #strong[notebook(filename)]; exécute un document sans l'ouvrir : il lit le code de chaque cellule de code, dans l'ordre, et l'évalue dans l'espace de travail de base, exactement comme le ferait l'éditeur. #strong[run(filename)]; sur un fichier #strong[.nlx]; fait de même. C'est ainsi qu'un document s'exécute depuis nelson-cli ou dans un traitement par lots, là où aucun éditeur n'est disponible. Chaque contrôle affecte d'abord sa variable avec sa valeur enregistrée, sauf un sélecteur de variable, appliqué juste avant la cellule de code suivante ; les blocs de texte, les titres et les équations sont ignorés.
 
  #strong[Le conteneur .nlx];
 
@@ -27,6 +27,8 @@ Un document Notebook est plus qu'une vue d'éditeur. Le même fichier s'exécute
  #strong[Export et import];
 
  Depuis le menu #strong[Exporter];, un document est écrit en #strong[HTML];, #strong[Markdown];, #strong[Word (.docx)]; ou en notebook #strong[Jupyter (.ipynb)];, et #strong[Enregistrer comme script]; écrit la forme texte #strong[.m];. #strong[Ouvrir]; relit un document #strong[.nlx];, un script #strong[.m]; ordinaire ou un notebook #strong[.ipynb]; dans l'éditeur.
+
+ Les exports ont le même aspect que l'éditeur : chaque contrôle garde son libellé, sa variable et sa valeur courante (position du curseur, case cochée, choix sélectionné, pastille de couleur), les équations sont mises en forme, et le texte enrichi, les tableaux et les listes de cases à cocher sont conservés. #strong[PDF \/ Imprimer]; ouvre la boîte d'impression, où #strong[Enregistrer au format PDF]; écrit le fichier. Quand #strong[Masquer le code]; est actif, les exports HTML, PDF, Markdown et Word ne montrent que les résultats, ce qui donne un rapport. Les fichiers portent le nom du document, les erreurs sont exportées avec les résultats, et un notebook Jupyter écrit par Nelson se rouvre avec ses contrôles.
 
  #strong[Vérifier qu'un document s'exécute de bout en bout];
 

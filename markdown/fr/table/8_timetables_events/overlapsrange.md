@@ -1,6 +1,6 @@
 # overlapsrange
 
-Determiner si les temps de lignes chevauchent une plage.
+Déterminer si les temps de lignes chevauchent une plage.
 
 ## 📝 Syntaxe
 
@@ -8,18 +8,18 @@ Determiner si les temps de lignes chevauchent une plage.
 
 ## 📥 Argument d'entrée
 
-- TT - Timetable d'entree.
-- timeSpec - Specification de plage de temps.
+- TT - Timetable d'entrée.
+- timeSpec - Spécification de plage de temps.
 
 ## 📤 Argument de sortie
 
 - tf - Scalaire logique.
-- tfRow - Selecteur logique de lignes.
+- tfRow - Sélecteur logique de lignes.
 
 ## 📄 Description
 
 
-<b>overlapsrange</b> teste si les temps de lignes chevauchent la plage de temps specifiee.
+<b>overlapsrange</b> teste si les temps de lignes chevauchent la plage de temps spécifiée.
 
 ## 💡 Exemple
 

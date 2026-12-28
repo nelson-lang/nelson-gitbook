@@ -19,12 +19,15 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">isapprox</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Renvoie vrai si les arguments sont approximativement égaux, dans la précision donnée.</div></div>
+<div class="section syntax-section"><div class="subtitle">Détermine l'égalité approchée, élément par élément.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
-<pre class="syntax-block"><code class="language-matlab">res = isapprox(x1, x2)
-res = isapprox(x1, x2, precision)
+<pre class="syntax-block"><code class="language-matlab">TF = isapprox(A, B)
+TF = isapprox(A, B, tol)
+TF = isapprox(A, B, 'AbsoluteTolerance', absTol)
+TF = isapprox(A, B, 'RelativeTolerance', relTol)
+TF = isapprox(A, B, 'AbsoluteTolerance', absTol, 'RelativeTolerance', relTol)
 </code></pre>
 </div>
 <div class="section">
@@ -36,16 +39,20 @@ res = isapprox(x1, x2, precision)
 <th>Description</th>
 </tr>
 <tr>
-<td class="param-name">x1</td>
-<td>a matrix, a sparse matrix of doubles, or a multidimensional matrix.</td>
+<td class="param-name">A, B</td>
+<td>tableaux numériques (double, single, entiers, réels ou complexes, pleins ou creux) de tailles compatibles.</td>
 </tr>
 <tr>
-<td class="param-name">x2</td>
-<td>a matrix, a sparse matrix of doubles, or a multidimensional matrix.</td>
+<td class="param-name">tol</td>
+<td>niveau de tolérance : 'verytight' (par défaut), 'tight', 'loose' ou 'veryloose'.</td>
 </tr>
 <tr>
-<td class="param-name">precision</td>
-<td>une valeur double : 0 par défaut</td>
+<td class="param-name">absTol</td>
+<td>tolérance absolue : scalaire ou tableau réel fini positif ou nul, de type double ou single.</td>
+</tr>
+<tr>
+<td class="param-name">relTol</td>
+<td>tolérance relative : scalaire ou tableau réel fini positif ou nul, de type double ou single, inférieur à 1.</td>
 </tr>
 </table>
 </div>
@@ -58,8 +65,8 @@ res = isapprox(x1, x2, precision)
 <th>Description</th>
 </tr>
 <tr>
-<td class="param-name">res</td>
-<td>une valeur booléenne</td>
+<td class="param-name">TF</td>
+<td>tableau logique : vrai là où les éléments de A et B sont approximativement égaux.</td>
 </tr>
 </table>
 </div>
@@ -67,45 +74,57 @@ res = isapprox(x1, x2, precision)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Pour les matrices, la comparaison est effectuée en utilisant la norme de Hilbert-Schmidt (aussi appelée norme de Frobenius L2).</p>
-    <p>
-      <b>isapprox</b> gère les nombres complexes. Dans ce cas, les parties réelles des arguments d'entrée sont comparées. Si cela échoue, la fonction renvoie false. Si cela réussit, les parties imaginaires sont comparées.</p>
-    <p>Pour comparer les valeurs, NaN, Inf, -Inf et les autres valeurs sont traités séparément. Comme il est impossible de comparer des NaN entre eux, on compare les indices où NaN apparaît. Pour les valeurs infinies, on compare également les indices où Inf apparaît.</p>
+    <p><b>TF = isapprox(A, B)</b> compare À et B élément par élément et retourne un tableau logique dont la taille est donnée par l'expansion implicite de A et B.</p>
+    <p>Deux valeurs finies a et b sont approximativement égales si abs(a - b) &lt;= max(absTol, relTol * max(abs(a), abs(b))). Pour des valeurs complexes, abs est le module.</p>
+    <p>NaN n'est jamais approximativement égal à quoi que ce soit. Inf et -Inf ne sont égaux qu'à eux-mêmes. Une valeur complexe avec une partie infinie doit être exactement égale.</p>
+    <p>Un niveau de tolérance donne la même valeur aux deux tolérances. Si A ou B est single, les valeurs simple précision sont utilisées, sinon les valeurs double précision :</p>
+    <ul>
+      <li>'verytight' : 1e-15 (double), 5e-7 (single).</li>
+      <li>'tight' : 1e-12 (double), 1e-6 (single).</li>
+      <li>'loose' : 1e-8 (double), 1e-4 (single).</li>
+      <li>'veryloose' : 1e-3 (double), 1e-2 (single).</li>
+    </ul>
+    <p>Quand les tolérances sont données par nom, une tolérance non donnée vaut 0. Un niveau de tolérance ne peut pas être combiné avec des tolérances nommées. Les noms et niveaux ne tiennent pas compte de la casse et peuvent être abrégés.</p>
+    <p>Les tableaux de tolérances s'étendent comme A et B. Le résultat est creux seulement si A et B sont tous deux creux.</p>
+    <p>Les valeurs sont comparées en double précision. Des valeurs int64 et uint64 plus grandes que flintmax en valeur absolue provoquent une erreur.</p>
+    <p>Pour vérifier que deux tableaux entiers sont approximativement égaux, utilisez all(isapprox(A, B), 'all'), ou isapproxnorm pour une comparaison fondée sur une norme.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
-<div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
-<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = pi
-B = single(pi)
-res = isapprox(A, B)</code></pre>
+<div class="example">
+<div class="example-title">Comparaison élément par élément</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">TF = isapprox([1 2 NaN Inf], [1 2 + 1e-16 NaN Inf])
+TF = isapprox(1, [1 2; 1 1 + 1e-9])</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
-</div></div>
-<div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
-<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = pi
-B = single(pi)
-res = isapprox(A, B, 1e-4)</code></pre>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Niveaux de tolérance</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">isapprox(pi, pi + 1e-10)
+isapprox(pi, pi + 1e-10, 'loose')
+isapprox(pi, single(pi))</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
-</div></div>
-<div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
-<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = [pi NaN]
-res = isapprox(A, A)</code></pre>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Tolérances nommées</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">isapprox(1, 1.5, 'AbsoluteTolerance', 0.6)
+isapprox(100, 101, 'RelativeTolerance', 0.02)
+all(isapprox(magic(3), magic(3) + 1e-6, 'AbsoluteTolerance', 1e-5), 'all')</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
-</div></div>
-<div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
-<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = [pi NaN]
-B = [pi + 2*eps, NaN]
-res = isapprox(A, B)
-res = isapprox(A, B, eps)</code></pre>
-<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
-</div></div>
+</div>
+</div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">🔗</span>Voir aussi</div>
 <div>
-<a class="see-also-link" href="../../elementary_functions/7_indexing_dimensions/isequaln.html">isequaln</a><a class="see-also-link" href="../../elementary_functions/7_indexing_dimensions/isequal.html">isequal</a>
+<a class="see-also-link" href="../../elementary_functions/7_indexing_dimensions/isequaln.html">isequaln</a><a class="see-also-link" href="../../elementary_functions/7_indexing_dimensions/isequal.html">isequal</a><a class="see-also-link" href="../../elementary_functions/7_indexing_dimensions/isapproxnorm.html">isapproxnorm</a><a class="see-also-link" href="../../assert_functions/assert_isapprox.html">assert_isapprox</a>
 </div>
 </div>
 <div class="section">
@@ -119,6 +138,10 @@ res = isapprox(A, B, eps)</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>résultat élément par élément avec expansion implicite, niveaux de tolérance, AbsoluteTolerance et RelativeTolerance ; l'argument numérique de précision est supprimé.</td>
 </tr>
 </table>
 </div>

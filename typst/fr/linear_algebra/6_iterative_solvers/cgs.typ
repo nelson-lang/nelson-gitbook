@@ -2,7 +2,7 @@
 
 = cgs <linear_algebra:6_iterative_solvers.cgs>
 
-Methode du gradient conjugue carre pour systemes lineaires sparse.
+Méthode du gradient conjugue carré pour systèmes linéaires sparse.
 
 == Syntaxe
 
@@ -13,30 +13,30 @@ Methode du gradient conjugue carre pour systemes lineaires sparse.
 
 == Argument d'entrée
 
-/ A: matrice sparse carree des coefficients.
+/ A: une matrice carrée réelle ou complexe single ou double, creuse ou pleine, ou un pointeur de fonction renvoyant #strong[A\*x];.
 / b: vecteur second membre.
-/ tol: tolerance relative sur le residu. La valeur par defaut est 1e-6.
-/ maxit: nombre maximal d'iterations.
-/ M1, M2: preconditionneurs optionnels : matrices carrees sparse ou pleines, vecteurs diagonaux ou handles de fonction appliquant le preconditionneur a un vecteur.
+/ tol: tolérance relative sur le résidu. La valeur par défaut est 1e-6.
+/ maxit: nombre maximal d'itérations.
+/ M1, M2: préconditionneurs optionnels : matrices carrées sparse ou pleines, vecteurs diagonaux ou handles de fonction appliquant le préconditionneur a un vecteur.
 / x0: estimation initiale.
 
 == Argument de sortie
 
-/ x: solution calculee.
-/ flag: 0 si la convergence est atteinte, 1 si maxit est atteint, 4 en cas de rupture numerique.
-/ relres: norme relative du residu.
-/ iter: nombre d'iterations effectuees.
-/ resvec: historique des normes de residu.
+/ x: solution calculée.
+/ flag: 0 si la convergence est atteinte, 1 si maxit est atteint, 4 en cas de rupture numérique.
+/ relres: norme relative du résidu.
+/ iter: nombre d'itérations effectuées.
+/ resvec: historique des normes de résidu.
 
 == Description
 
-#strong[cgs]; resout #strong[A\*x \= b]; avec la methode du gradient conjugue carre.
+#strong[cgs]; résout #strong[A\*x \= b]; avec la méthode du gradient conjugue carré.
 
- La methode vise les systemes sparse non symetriques. Elle supporte les preconditionneurs matriciels sparse ou pleins, les preconditionneurs diagonaux vectoriels et les handles de fonction.
+ La méthode vise les systèmes sparse non symétriques. Elle supporte les préconditionneurs matriciels sparse ou pleins, les préconditionneurs diagonaux vectoriels et les handles de fonction.
 
- Lorsque #strong[M1]; ou #strong[M2]; est une matrice, le solveur l'applique par resolution lineaire interne. Un preconditionneur vectoriel est interprete comme la diagonale d'un preconditionneur carre. Un handle de fonction doit accepter un vecteur en entree et retourner un vecteur de meme longueur.
+ Lorsque #strong[M1]; ou #strong[M2]; est une matrice, le solveur l'appliqué par résolution linéaire interne. Un préconditionneur vectoriel est interprété comme la diagonale d'un préconditionneur carré. Un handle de fonction doit accepter un vecteur en entrée et retourner un vecteur de même longueur.
 
- Les matrices sparse single et sparse single complexes sont prises en charge. Si #strong[M1];, #strong[M2]; ou #strong[x0]; est complexe, le calcul utilise le chemin complexe adapte.
+ Les matrices sparse single et sparse single complexes sont prises en charge. Si #strong[M1];, #strong[M2]; ou #strong[x0]; est complexe, le calcul utilise le chemin complexe adapté.
 
 
 == Exemples
@@ -48,7 +48,7 @@ b = [1; 2; 3];
 
 ``````
 
-Resolution avec preconditionneur matriciel.
+Résolution avec préconditionneur matriciel.
 
 ``````matlab
 A = sparse([4 1 0; 2 3 1; 0 1 2]);
@@ -57,7 +57,7 @@ M = diag(diag(full(A)));
 [x, flag] = cgs(A, b, 1e-12, 20, M)
 ``````
 
-Resolution avec preconditionneurs matriciels separes.
+Résolution avec préconditionneurs matriciels séparés.
 
 ``````matlab
 A = sparse([4 1; 2 3]);
@@ -67,7 +67,7 @@ M2 = [2 0.5; 2 3];
 [x, flag, relres, iter] = cgs(A, b, 1e-12, 10, M1, M2)
 ``````
 
-Resolution sparse single complexe.
+Résolution sparse single complexe.
 
 ``````matlab
 A = sparse(single([4 1i; 2 3]));
@@ -86,7 +86,8 @@ b = single([1; 2]);
   columns: 2,
   table.header([Version], [Description]),
   [2.0.0], [version initiale],
-  [2.0.0], [prise en charge des donnees sparse single, sparse single complexes, des preconditionneurs matriciels et des handles de fonction.],
+  [2.0.0], [prise en charge des données sparse single, sparse single complexes, des préconditionneurs matriciels et des handles de fonction.],
+  [2.0.0], [A peut être une matrice pleine ou un pointeur de fonction],
 )
 
 // Auteur: Allan CORNET

@@ -44,6 +44,7 @@ The Handle module provides tools for creating and manipulating handle objects in
 - #nlink(<handle:properties>)[properties]: Returns public property names for an object or class.
 - #nlink(<handle:remove>)[remove]: Remove entries from an object.
 - #nlink(<handle:set>)[set]: Set a property value of an handle object.
+- #nlink(<handle:setProperties>)[setProperties]: Set property values from constructor arguments.
 - #nlink(<handle:superclasses>)[superclasses]: Names of the superclasses of a class.
 
 
@@ -112,6 +113,8 @@ The Handle module provides tools for creating and manipulating handle objects in
 #include "remove.typ"
 #pagebreak(weak: true)
 #include "set.typ"
+#pagebreak(weak: true)
+#include "setProperties.typ"
 #pagebreak(weak: true)
 #include "superclasses.typ"
 ]

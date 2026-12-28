@@ -1,5 +1,5 @@
 - [time](README.md)
-  - Creation de tableaux de date et heure
+  - Création de tableaux de date et heure
     - [NaT](1_create_date_time_arrays/NaT.md)
     - [calendar](1_create_date_time_arrays/calendar.md)
     - [clock](1_create_date_time_arrays/clock.md)
@@ -13,7 +13,7 @@
     - [now](1_create_date_time_arrays/now.md)
     - [nweekdate](1_create_date_time_arrays/nweekdate.md)
     - [today](1_create_date_time_arrays/today.md)
-  - Durees et durees calendaires
+  - Durées et durées calendaires
     - [caldays](2_duration_calendar_duration/caldays.md)
     - [calendarDuration](2_duration_calendar_duration/calendarDuration.md)
     - [calmonths](2_duration_calendar_duration/calmonths.md)
@@ -49,7 +49,7 @@
     - [etime](4_date_arithmetic_ranges/etime.md)
     - [isbetween](4_date_arithmetic_ranges/isbetween.md)
     - [months](4_date_arithmetic_ranges/months.md)
-  - Requetes sur les tableaux de date et heure
+  - Requêtes sur les tableaux de date et heure
     - [iscalendarduration](5_query_date_time_arrays/iscalendarduration.md)
     - [isdatetime](5_query_date_time_arrays/isdatetime.md)
     - [isdst](5_query_date_time_arrays/isdst.md)
@@ -60,9 +60,13 @@
     - [isweekend](5_query_date_time_arrays/isweekend.md)
     - [leapseconds](5_query_date_time_arrays/leapseconds.md)
     - [leapyear](5_query_date_time_arrays/leapyear.md)
+    - [timezonedst](5_query_date_time_arrays/timezonedst.md)
+    - [timezonename](5_query_date_time_arrays/timezonename.md)
+    - [timezoneoffset](5_query_date_time_arrays/timezoneoffset.md)
     - [timezones](5_query_date_time_arrays/timezones.md)
+    - [timezoneslist](5_query_date_time_arrays/timezoneslist.md)
     - [tzoffset](5_query_date_time_arrays/tzoffset.md)
-  - Texte et systemes de temps externes
+  - Texte et systèmes de temps externes
     - [convertTo](6_text_and_external_time_systems/convertTo.md)
     - [datestr](6_text_and_external_time_systems/datestr.md)
     - [exceltime](6_text_and_external_time_systems/exceltime.md)
@@ -104,7 +108,7 @@
     - [toc](7_timers/toc.md)
     - [wait](7_timers/wait.md)
     - [timer.wait](7_timers/wait.md)
-  - Series temporelles
+  - Séries temporelles
     - [timeseries.addevent](8_timeseries/timeseries.addevent.md)
     - [timeseries.addsample](8_timeseries/timeseries.addsample.md)
     - [timeseries.append](8_timeseries/timeseries.append.md)

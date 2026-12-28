@@ -16,10 +16,13 @@ This module supports processing, summarization, and exploration of datasets for 
 
 - [accumarray](accumarray.md) - Construct array by accumulation.
 - [allbetween](allbetween.md) - Determine whether all array elements are between lower and upper bounds.
+- [allunique](allunique.md) - Check whether all values are distinct.
 - [anymissing](anymissing.md) - Check whether an array contains missing values.
+- [anynan](anynan.md) - Check whether an array contains NaN values.
 - [bounds](bounds.md) - Smallest and largest array elements.
 - [conv](conv.md) - Convolution and polynomial multiplication.
 - [conv2](conv2.md) - 2-D convolution.
+- [convn](convn.md) - N-D convolution.
 - [cummax](cummax.md) - Cumulative maximum of array elements.
 - [cummin](cummin.md) - Cumulative minimum of array elements.
 - [cumprod](cumprod.md) - Cumulative product of array elements.
@@ -37,6 +40,7 @@ This module supports processing, summarization, and exploration of datasets for 
 - [ismembertol](ismembertol.md) - Members of a set within a tolerance.
 - [ismissing](ismissing.md) - Check for missing values.
 - [issorted](issorted.md) - Determine if array is sorted.
+- [isuniform](isuniform.md) - Check whether a vector is evenly spaced.
 - [max](max.md) - Maximum elements of an array.
 - [min](min.md) - Minimum elements of an array.
 - [movmad](movmad.md) - Moving median absolute deviation.
@@ -49,6 +53,8 @@ This module supports processing, summarization, and exploration of datasets for 
 - [movsum](movsum.md) - Moving sum.
 - [movvar](movvar.md) - Moving variance.
 - [normalize](normalize.md) - Normalize data.
+- [numunique](numunique.md) - Number of distinct values.
+- [paddata](paddata.md) - Pad data to a given length.
 - [prod](prod.md) - Product of array elements.
 - [rescale](rescale.md) - Scale array elements to a fixed interval.
 - [rmmissing](rmmissing.md) - Remove missing data.
@@ -61,6 +67,7 @@ This module supports processing, summarization, and exploration of datasets for 
 - [subspace](subspace.md) - Measure of distance (angle) between two subspaces spanned by columns of matrices.
 - [sum](sum.md) - Sum of array elements.
 - [summary](summary.md) - Summarize table variables or categorical values.
+- [trimdata](trimdata.md) - Trim data to a given length.
 - [union](union.md) - Set union of two arrays.
 - [unique](unique.md) - Unique values.
 - [uniquetol](uniquetol.md) - Unique values within a tolerance.

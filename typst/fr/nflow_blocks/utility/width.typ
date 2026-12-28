@@ -1,51 +1,51 @@
 #import "../nelson_help.typ": *
 
-= width <nflow_blocks:utility.width>
+= Width <nflow_blocks:utility.Width>
 
 
-#block-icon(image("width.svg"))
+#block-icon(image("Width.svg"))
 
-Sort le nombre d elements (largeur) de son signal d entree, sous forme scalaire.
+Sort le nombre d éléments (largeur) de son signal d entrée, sous forme scalaire.
 
 == Syntaxe
 
-- #raw("Type de bloc : width");
+- #raw("Type de bloc : Width");
 
 == Argument d'entrée
 
-/ ports d entree: 1 port(s) d entree declare(s).
+/ ports d'entrée: 1 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ ports de sortie: 1 port(s) de sortie declare(s).
+/ ports de sortie: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Sort le nombre d elements (largeur) de son signal d entree, sous forme scalaire.
+Sort le nombre d éléments (largeur) de son signal d entrée, sous forme scalaire.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Utilitaires], 
-  [Type], [#raw("width");], 
-  [Libelle], [Width], 
+  [Bibliothèque], [Utilitaires], 
+  [Type], [#raw("Width");], 
+  [Libellé], [Width], 
 )
   #strong[Description];
 
- Sort le nombre d'elements du signal d'entree sous forme de constante scalaire (Width). Aide a la modelisation \/ introspection, p. ex. piloter un gain ou une borne de boucle par la largeur d'un bus ou d'un vecteur. La sortie est toujours scalaire quelle que soit la largeur d'entree. Interpreteur seul : le generateur de code aplatit les signaux vectoriels en fils scalaires avant l'emission par bloc, donc un modele contenant un bloc width est signale comme non generable.
+ Sort le nombre d'éléments du signal d'entrée sous forme de constante scalaire (Width). Aide a la modélisation \/ introspection, p. ex. piloter un gain ou une borne de boucle par la largeur d'un bus ou d'un vecteur. La sortie est toujours scalaire quelle que soit la largeur d'entrée. Interpréteur seul : le générateur de code aplatit les signaux vectoriels en fils scalaires avant l'émission par bloc, donc un modèle contenant un bloc width est signalé comme non générable.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [gauche], [x\=0, y\=25], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [gauche], [x\=0, y\=25], 
 )
  #strong[Sortie(s)];
 
@@ -53,42 +53,42 @@ Sort le nombre d elements (largeur) de son signal d entree, sous forme scalaire.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [droite], [x\=80, y\=25], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [droite], [x\=80, y\=25], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
+  table.header([Paramètre], [Valeur par défaut], ),
   [#emph[aucun];], [], 
 )
- #strong[Caracteristiques du bloc];
+ #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [width], 
+  [Type de bloc], [Width], 
   [Famille], [Utilitaires], 
   [Taille rendue], [80 x 50], 
   [Phases], [ALGEBRAIC], 
-  [Etat interne ou historique], [non], 
-  [Type de donnees du signal], [valeurs numeriques double], 
+  [État interne ou historique], [non], 
+  [Type de données du signal], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- ALGEBRAIC : out \= nombre d'elements du signal d'entree (scalaire). #strong[Capacites etendues];
+- ALGEBRAIC : out \= nombre d'éléments du signal d'entrée (scalaire). #strong[Capacités étendues];
 
- Execution native seulement (ce bloc n'est pas genere en code).
+ Exécution native seulement (ce bloc n'est pas généré en code).
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -96,7 +96,7 @@ Sort le nombre d elements (largeur) de son signal d entree, sous forme scalaire.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/width.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/Width.cpp", title: "Runtime")
 
 
 == Exemple
@@ -104,7 +104,7 @@ Sort le nombre d elements (largeur) de son signal d entree, sous forme scalaire.
 Une constante \[10 20 30\] (largeur 3) vers un bloc width sort 3.
 
 ``````matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',[10 20 30])), struct('id','wd','type','width','inputs',1,'outputs',1,'params',struct()), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',[10 20 30])), struct('id','wd','type','Width','inputs',1,'outputs',1,'params',struct()), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','wd','fromIndex',0,'toIndex',0), struct('from','wd','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -113,7 +113,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == Voir aussi
 
-#nlink(<nflow_blocks:utility.mux>)[mux];, #nlink(<nflow_blocks:utility.demux>)[demux];.
+#nlink(<nflow_blocks:utility.Mux>)[Mux];, #nlink(<nflow_blocks:utility.Demux>)[Demux];.
 
 == Historique
 

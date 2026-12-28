@@ -2,7 +2,7 @@
 
 = bwtraceboundary <image_processing:2_image_analysis.5_regions_boundaries.bwtraceboundary>
 
-Trace les pixels de frontiere d un objet binaire.
+Trace les pixels de frontière d un objet binaire.
 
 == Syntaxe
 
@@ -12,24 +12,24 @@ Trace les pixels de frontiere d un objet binaire.
 
 == Argument d'entrée
 
-/ BW: Image binaire d'entree. Les valeurs non nulles sont traitees comme true.
-/ p: Point de depart de frontiere \[row column\].
-/ fstep: Premiere direction de recherche.
-/ conn: Connectivite, 4 ou 8.
-/ m: Nombre maximal de points de frontiere a renvoyer.
+/ BW: Image binaire d'entrée. Les valeurs non nulles sont traitées comme true.
+/ p: Point de départ de frontière \[row column\].
+/ fstep: Première direction de recherche.
+/ conn: Connectivité, 4 ou 8.
+/ m: Nombre maximal de points de frontière à renvoyer.
 
 == Argument de sortie
 
-/ B: Coordonnees de frontiere sous forme de matrice N-by-2 \[row column\].
+/ B: Coordonnées de frontière sous forme de matrice N-by-2 \[row column\].
 
 == Description
 
-Trace les pixels de frontiere de l objet binaire qui contient le point de depart p \= \[ligne colonne\]. Les connectivites prises en charge sont 4 et 8. La premiere direction de recherche peut etre N, NE, E, SE, S, SW, W ou NW en connectivite 8, et N, E, S ou W en connectivite 4.
+Trace les pixels de frontière de l objet binaire qui contient le point de départ p \= \[ligne colonne\]. Les connectivités prises en charge sont 4 et 8. La première direction de recherche peut être N, NE, E, SE, S, SW, W ou NW en connectivité 8, et N, E, S ou W en connectivité 4.
 
 
 == Exemple
 
-Tracer la frontiere d un carre
+Tracer la frontière d un carré
 
 ``````matlab
 BW=false(64,64); BW(16:48,16:48)=true;

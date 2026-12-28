@@ -16,21 +16,21 @@ Tracer une courbe de fonction implicite.
 ## 📄 Description
 
 
-<b>fimplicit</b> echantillonne <b>fun(x,y)</b> et trace le contour de niveau zero comme objet graphique <b>implicitfunctionline</b>. 
+<b>fimplicit</b> échantillonne <b>fun(x,y)</b> et trace le contour de niveau zéro comme objet graphique <b>implicitfunctionline</b>. 
 
-Quand un tableau de cellules de fonctions est fourni, un objet <b>implicitfunctionline</b> est cree pour chaque fonction et le tableau de handles retourne est un vecteur colonne. 
+Quand un tableau de cellules de fonctions est fourni, un objet <b>implicitfunctionline</b> est créé pour chaque fonction et le tableau de handles retourne est un vecteur colonne. 
 
-Voir [proprietes de implicitfunctionline](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.implicitfunctionline.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de implicitfunctionline](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.implicitfunctionline.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemples
 
-Tracer un cercle unite.
+Tracer un cercle unité.
 
 ```matlab
 fimplicit(@(x, y) x.^2 + y.^2 - 1, [-2 2 -2 2]);
 ```
 <img src="fimplicit_1.svg" align="middle"/>
-Utiliser un style de ligne et des proprietes de ligne.
+Utiliser un style de ligne et des propriétés de ligne.
 
 ```matlab
 h = fimplicit(@(x, y) x.^2 + y.^2 - 1, [-2 2], '--r', 'LineWidth', 2);

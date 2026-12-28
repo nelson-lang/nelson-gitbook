@@ -2,7 +2,7 @@
 
 = metaclass <handle:metaclass>
 
-Renvoie les metadonnees classdef.
+Renvoie les métadonnées classdef.
 
 == Syntaxe
 
@@ -13,29 +13,29 @@ Renvoie les metadonnees classdef.
 == Argument d'entrée
 
 / obj: un objet classdef ou handle
-/ className: un nom de classe sous forme de chaine, y compris les noms qualifies par paquet
+/ className: un nom de classe sous forme de chaîne, y compris les noms qualifiés par paquet
 
 == Argument de sortie
 
-/ m: une structure de metadonnees
+/ m: une structure de métadonnées
 
 == Description
 
-#strong[metaclass]; renvoie les metadonnees d'une classe classdef.
+#strong[metaclass]; renvoie les métadonnées d'une classe classdef.
 
- #strong[?ClassName]; est accepte comme raccourci compatible pour #strong[metaclass('ClassName')];, y compris avec les noms de classes qualifies par paquet.
+ #strong[?ClassName]; est accepté comme raccourci compatible pour #strong[metaclass('ClassName')];, y compris avec les noms de classes qualifiés par paquet.
 
- La structure retournee contient #strong[Name];, #strong[SuperclassList];, #strong[PropertyList];, #strong[MethodList];, #strong[EventList]; et #strong[EnumerationMemberList];. #strong[EventList]; contient les evenements publics; #strong[EventDetails]; contient tous les evenements declares.
+ La structure retournée contient #strong[Name];, #strong[SuperclassList];, #strong[PropertyList];, #strong[MethodList];, #strong[EventList]; et #strong[EnumerationMemberList];. #strong[EventList]; contient les événements publics; #strong[EventDetails]; contient tous les événements déclarés.
 
  #strong[ClassDetails]; indique les attributs bruts de la classe et des indicateurs derives comme #strong[Abstract];, #strong[Sealed]; et #strong[Handle];.
 
- Pour les classes classdef, #strong[PropertyDetails];, #strong[MethodDetails];, #strong[EventDetails]; et #strong[EnumerationDetails]; exposent des structures de metadonnees Nelson pour les attributs courants: acces, methodes statiques, cachees ou scellees, proprietes constantes, dependantes et observables. Les structures de detail contiennent aussi un tableau de cellules #strong[Attributes]; avec les attributs de bloc bruts.
+ Pour les classes classdef, #strong[PropertyDetails];, #strong[MethodDetails];, #strong[EventDetails]; et #strong[EnumerationDetails]; exposent des structures de métadonnées Nelson pour les attributs courants: accès, méthodes statiques, cachées ou scellées, propriétés constantes, dépendantes et observables. Les structures de détail contiennent aussi un tableau de cellules #strong[Attributes]; avec les attributs de bloc bruts.
 
  Les champs de #strong[ClassDetails]; sont #strong[Name];, #strong[Attributes];, #strong[Abstract];, #strong[Sealed];, #strong[Handle];, #strong[Hidden];, #strong[ConstructOnLoad]; et #strong[InferiorClasses];. #strong[InferiorClasses]; conserve l'expression d'attribut de classe sous forme de texte.
 
- Les champs de #strong[PropertyDetails]; sont #strong[Name];, #strong[DefiningClass];, #strong[DefaultValueExpression];, #strong[Access];, #strong[GetAccess];, #strong[SetAccess];, #strong[GetMethod];, #strong[SetMethod];, #strong[Constant];, #strong[Dependent];, #strong[Abstract];, #strong[Hidden];, #strong[GetObservable];, #strong[SetObservable];, #strong[AbortSet];, #strong[Transient];, #strong[NonCopyable];, #strong[Dynamic];, #strong[ValidationExpression]; et #strong[Attributes];.
+ Les champs de #strong[PropertyDetails]; sont #strong[Name];, #strong[DefiningClass];, #strong[DefaultValueExpression];, #strong[Access];, #strong[GetAccess];, #strong[SetAccess];, #strong[GetMethod];, #strong[SetMethod];, #strong[Constant];, #strong[Dépendent];, #strong[Abstract];, #strong[Hidden];, #strong[GetObservable];, #strong[SetObservable];, #strong[AbortSet];, #strong[Transient];, #strong[NonCopyable];, #strong[Dynamic];, #strong[ValidationExpression]; et #strong[Attributes];.
 
- Lorsque #strong[metaclass]; est appele avec un objet scalaire qui possede des proprietes dynamiques, #strong[PropertyList]; et #strong[PropertyDetails]; incluent ces proprietes d'instance avec #strong[Dynamic]; defini a true.
+ Lorsque #strong[metaclass]; est appelé avec un objet scalaire qui possède des propriétés dynamiques, #strong[PropertyList]; et #strong[PropertyDetails]; incluent ces propriétés d'instance avec #strong[Dynamic]; défini a true.
 
  Les champs de #strong[MethodDetails]; sont #strong[Name];, #strong[DefiningClass];, #strong[Access];, #strong[Static];, #strong[Hidden];, #strong[Sealed];, #strong[Abstract]; et #strong[Attributes];.
 
@@ -44,7 +44,7 @@ Renvoie les metadonnees classdef.
 
 == Exemple
 
-Lire les metadonnees classdef.
+Lire les métadonnées classdef.
 
 ``````matlab
 d = [tempdir(), 'nelson_help_metaclass/'];
@@ -70,7 +70,7 @@ m.MethodDetails(find(strcmp({m.MethodDetails.Name}, 'origin'))).Attributes
 #table(
   columns: 2,
   table.header([Version], [Description]),
-  [2.0.0], [support des metadonnees classdef ajoute],
+  [2.0.0], [support des métadonnées classdef ajouté],
 )
 
 // Auteur: Allan CORNET

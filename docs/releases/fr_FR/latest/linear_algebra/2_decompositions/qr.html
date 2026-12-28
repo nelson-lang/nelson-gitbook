@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>une matrice pleine ou sparse single ou double, reelle ou complexe.</td>
+<td>une matrice pleine ou sparse single ou double, réelle ou complexe.</td>
 </tr>
 <tr>
 <td class="param-name">S</td>
@@ -51,7 +51,7 @@
 </tr>
 <tr>
 <td class="param-name">B</td>
-<td>une matrice second membre de meme classe numerique que S.</td>
+<td>une matrice second membre de même classe numérique que S.</td>
 </tr>
 <tr>
 <td class="param-name">outputForm</td>
@@ -73,7 +73,7 @@
 </tr>
 <tr>
 <td class="param-name">R</td>
-<td>facteur triangulaire superieur.</td>
+<td>facteur triangulaire supérieur.</td>
 </tr>
 <tr>
 <td class="param-name">P</td>
@@ -81,7 +81,7 @@
 </tr>
 <tr>
 <td class="param-name">C</td>
-<td>facteur egal a Q' * B pour les formes moindres carres sparse.</td>
+<td>facteur égal à Q' * B pour les formes moindres carrés sparse.</td>
 </tr>
 </table>
 </div>
@@ -89,9 +89,9 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>qr</b> calcule une factorisation QR. Pour les matrices pleines, <b>A = Q * R</b>. Avec trois sorties, une permutation de colonnes est retournee et <b>A * P = Q * R</b>, ou <b>A(:, P) = Q * R</b> lorsque <b>outputForm</b> vaut <b>'vector'</b>.</p>
-    <p>L'option <b>'econ'</b> retourne des facteurs de taille economique pour les matrices hautes. L'option historique <b>0</b> est equivalente a une sortie economique avec vecteurs de permutation.</p>
-    <p>Pour une matrice sparse <b>S</b> et un second membre <b>B</b>, <b>qr(S, B)</b> retourne <b>C = Q' * B</b> et <b>R</b> pour les resolutions aux moindres carres.</p>
+    <p><b>qr</b> calcule une factorisation QR. Pour les matrices pleines, <b>A = Q * R</b>. Avec trois sorties, une permutation de colonnes est retournée et <b>A * P = Q * R</b>, ou <b>A(:, P) = Q * R</b> lorsque <b>outputForm</b> vaut <b>'vector'</b>.</p>
+    <p>L'option <b>'econ'</b> retourne des facteurs de taille économique pour les matrices hautes. L'option historique <b>0</b> est équivalente à une sortie économique avec vecteurs de permutation.</p>
+    <p>Pour une matrice sparse <b>S</b> et un second membre <b>B</b>, <b>qr(S, B)</b> retourne <b>C = Q' * B</b> et <b>R</b> pour les resolutions aux moindres carrés.</p>
   </div>
 </div>
 <div class="section">
@@ -104,7 +104,7 @@ norm(A - Q * R)</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
 <div class="example">
-<div class="example-title">Factorisation QR economique.</div>
+<div class="example-title">Factorisation QR économique.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = rand(10, 3);
 [Q, R, p] = qr(A, 'econ', 'vector');

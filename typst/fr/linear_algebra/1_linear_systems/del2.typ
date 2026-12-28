@@ -12,21 +12,21 @@ Laplacien discret.
 
 == Argument d'entrée
 
-/ U: Tableau d'entree : vecteur, matrice ou tableau multidimensionnel.
-/ h: Espacement scalaire uniforme entre les points dans chaque direction, 1 (par defaut).
+/ U: Tableau d'entrée : vecteur, matrice ou tableau multidimensionnel.
+/ h: Espacement scalaire uniforme entre les points dans chaque direction, 1 (par défaut).
 / hx, hy: Espacement scalaire entre les points, hx le long des colonnes (direction x) et hy le long des lignes (direction y).
 
 == Argument de sortie
 
-/ L: Laplacien discret, tableau de meme taille et de meme classe que U.
+/ L: Laplacien discret, tableau de même taille et de même classe que U.
 
 == Description
 
-#strong[del2(U)]; retourne une approximation discrete du Laplacien de U divisee par 2\*ndims(U).
+#strong[del2(U)]; retourne une approximation discrète du Laplacien de U divisée par 2\*ndims(U).
 
- Pour un element interieur d'une matrice, la valeur est la moyenne de ses quatre voisins moins l'element lui-meme : L(i,j) \= (U(i-1,j) + U(i+1,j) + U(i,j-1) + U(i,j+1))\/4 - U(i,j).
+ Pour un élément intérieur d'une matrice, la valeur est la moyenne de ses quatre voisins moins l'élément lui-même : L(i,j) \= (U(i-1,j) + U(i+1,j) + U(i,j-1) + U(i,j+1))\/4 - U(i,j).
 
- Sur les bords, une extrapolation par difference seconde est utilisee afin que L ait la meme taille que U.
+ Sur les bords, une extrapolation par différence seconde est utilisée afin que L ait la même taille que U.
 
  #strong[del2(U, h)]; utilise l'espacement uniforme h dans chaque direction, et #strong[del2(U, hx, hy)]; utilise l'espacement hx le long des colonnes et hy le long des lignes.
 

@@ -1,6 +1,6 @@
 # spconvert
 
-Convertit des donnees indexees en matrice sparse.
+Convertit des données indexées en matrice sparse.
 
 ## 📝 Syntaxe
 
@@ -17,7 +17,7 @@ Convertit des donnees indexees en matrice sparse.
 ## 📄 Description
 
 
-<b>spconvert</b> construit une matrice sparse a partir de lignes <b>[i j v]</b>. Avec quatre colonnes, les lignes sont interpretees comme <b>[i j real imag]</b>.
+<b>spconvert</b> construit une matrice sparse à partir de lignes <b>[i j v]</b>. Avec quatre colonnes, les lignes sont interprétées comme <b>[i j real imag]</b>.
 
 ## 💡 Exemple
 

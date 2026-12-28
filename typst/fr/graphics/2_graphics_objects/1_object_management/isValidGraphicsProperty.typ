@@ -2,7 +2,7 @@
 
 = isValidGraphicsProperty <graphics:2_graphics_objects.1_object_management.isValidGraphicsProperty>
 
-Vérifie si le nom de propriété est valide.
+Vérifie si le nom de propriété est validé.
 
 == Syntaxe
 

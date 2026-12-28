@@ -1,6 +1,6 @@
 # ode
 
-Interface objet pour problemes EDO.
+Interface objet pour problèmes EDO.
 
 ## 📝 Syntaxe
 
@@ -12,25 +12,25 @@ Interface objet pour problemes EDO.
 ## 📄 Description
 
 
-<b>ode</b> stocke un probleme differentiel et les reglages utilises par <b>solve</b> et <b>solutionFcn</b>. 
+<b>ode</b> stocke un problème différentiel et les réglages utilisés par <b>solve</b> et <b>solutionFcn</b>. 
 
-| Appel | Role | 
+| Appel | Rôle | 
 | --- | --- | 
-| **solve(problem, tfinal)** | Integre de **InitialTime** a **tfinal**. | 
-| **solve(problem, t0, tfinal)** | Integre depuis **t0**; ce temps de depart remplace **InitialTime** pour cet appel. | 
-| **solutionFcn(problem, tfinal)** | Retourne une fonction d'interpolation et l'objet resultat correspondant. | 
+| **solve(problem, tfinal)** | Intègre de **InitialTime** a **tfinal**. | 
+| **solve(problem, t0, tfinal)** | Intègre depuis **t0**; ce temps de départ remplacé **InitialTime** pour cet appel. | 
+| **solutionFcn(problem, tfinal)** | Retourne une fonction d'interpolation et l'objet résultat correspondant. | 
 
  
 
-Principales proprietes de l'objet: 
+Principales propriétés de l'objet: 
 
-| Propriete | Valeurs acceptees | Effet | 
+| Propriété | Valeurs acceptées | Effet | 
 | --- | --- | --- | 
-| **EquationType** | **'standard'**, **'fullyimplicit'** | **'standard'** utilise **ODEFcn(t,y)**. **'fullyimplicit'** utilise des residus **ODEFcn(t,y,yp)**. | 
-| **Solver** | **'auto'**, **'autoswitch'**, **'nonstiff'**, **'stiff'**, noms de solveurs | Selectionne la methode d'integration. **'auto'** choisit selon le type de probleme. **'autoswitch'** peut redemarrer avec une methode raide quand une raideur est detectee. | 
-| **SolverOptions** | Objet d'options correspondant au solveur | Stocke les tolerances, la fonction de sortie, les bornes de pas et les reglages propres au solveur. | 
-| **Parameters** | Vecteur numerique ou tableau de cellules | Passe apres les arguments standards aux callbacks d'equation, d'evenement, de sortie et de reponse d'evenement. Un tableau de cellules est developpe en un argument par cellule. | 
-| **SeparateComplexParts** | **'off'**, **'on'** | Avec **'on'**, les etats complexes sont integres via parties reelles et imaginaires separees, tandis que les resultats retournent a la forme complexe d'origine. | 
+| **EquationType** | **'standard'**, **'fullyimplicit'** | **'standard'** utilise **ODEFcn(t,y)**. **'fullyimplicit'** utilise des résidus **ODEFcn(t,y,yp)**. | 
+| **Solver** | **'auto'**, **'autoswitch'**, **'nonstiff'**, **'stiff'**, noms de solveurs | Sélectionne la méthode d'intégration. **'auto'** choisit selon le type de problème. **'autoswitch'** peut redémarrer avec une méthode raide quand une raideur est détectée. | 
+| **SolverOptions** | Objet d'options correspondant au solveur | Stocke les tolérances, la fonction de sortie, les bornes de pas et les réglages propres au solveur. | 
+| **Parameters** | Vecteur numérique ou tableau de cellules | Passe après les arguments standards aux callbacks d'équation, d'événement, de sortie et de réponse d'événement. Un tableau de cellules est developpe en un argument par cellule. | 
+| **SeparateComplexParts** | **'off'**, **'on'** | Avec **'on'**, les états complexes sont intégrés via parties réelles et imaginaires séparées, tandis que les résultats retournent a la forme complexe d'origine. | 
 
  
 
@@ -38,10 +38,10 @@ Familles de solveurs:
 
 | Famille | Valeurs de solveur | Notes | 
 | --- | --- | --- | 
-| Non raide | **'ode23'**, **'ode45'**, **'ode78'**, **'ode89'**, **'ode113'** | Pour les problemes explicites lisses. | 
+| Non raide | **'ode23'**, **'ode45'**, **'ode78'**, **'ode89'**, **'ode113'** | Pour les problèmes explicites lisses. | 
 | Raide ou matrice de masse | **'ode15s'**, **'ode23s'**, **'ode23t'**, **'ode23tb'** | Pour les modes rapides amortis, les matrices de masse ou les jacobiens utiles. | 
 | Totalement implicite | **'ode15i'**, **'idas'** | **'idas'** est disponible seulement quand Nelson est construit avec le backend optionnel SUNDIALS. | 
-| Backend optionnel | **'cvodesnonstiff'**, **'cvodesstiff'**, **'idas'** | **NELSON\_SUNDIALS\_RUNTIME** peut valoir **OFF** pour forcer le fallback interne ou **ON** pour autoriser le backend quand il est compile. | 
+| Backend optionnel | **'cvodesnonstiff'**, **'cvodesstiff'**, **'idas'** | **NELSON\_SUNDIALS\_RUNTIME** peut valoir **OFF** pour forcer le fallback interne ou **ON** pour autoriser le backend quand il est compilé. | 
 
 
 
@@ -60,7 +60,7 @@ problem = ode('ODEFcn', @(t,y) -y, 'InitialValue', 1);
 f = solutionFcn(problem, 1);
 yhalf = f(0.5)
 ```
-Resoudre un probleme residuel totalement implicite.
+Résoudre un problème résiduel totalement implicite.
 
 ```matlab
 problem = ode('EquationType', 'fullyimplicit', ...
@@ -69,7 +69,7 @@ problem = ode('EquationType', 'fullyimplicit', ...
   'InitialSlope', -1);
 result = solve(problem, 1)
 ```
-Passer des parametres supplementaires a une fonction de probleme.
+Passer des paramètres supplémentaires a une fonction de problème.
 
 ```matlab
 problem = ode('ODEFcn', @(t,y,a) a .* y, ...
@@ -77,7 +77,7 @@ problem = ode('ODEFcn', @(t,y,a) a .* y, ...
   'Parameters', 2);
 result = solve(problem, 0, 1)
 ```
-Resoudre un probleme en separant les parties complexes en interne.
+Résoudre un problème en separant les parties complexes en interne.
 
 ```matlab
 problem = ode('ODEFcn', @(t,y) y .* t + 2 * 1i, ...

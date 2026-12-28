@@ -45,7 +45,9 @@ identifier includes one or more component fields and a mnemonic field (example: 
 
 <b>getReport</b> returns a formatted exception report. 
 
-<b>MException.last</b> returns the last uncaught exception recorded by the evaluator. <b>MException.last('reset')</b> clears it.
+<b>MException.last</b> returns the last uncaught exception recorded by the evaluator. <b>MException.last('reset')</b> clears it. 
+
+MException objects can be stored in an array: <b>ME(i) = value</b> replaces elements with an MException object, and <b>ME(i) = []</b> removes them.
 
 ## 💡 Examples
 

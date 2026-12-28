@@ -1,6 +1,6 @@
 # RegressionEnsemble
 
-Modele d'ensemble pour la regression.
+Modèle d'ensemble pour la régression.
 
 ## 📝 Syntaxe
 
@@ -9,21 +9,21 @@ Modele d'ensemble pour la regression.
 
 ## 📥 Argument d'entrée
 
-- X - matrice numerique : les lignes sont les observations et les colonnes sont les predicteurs.
-- y - vecteur numerique : reponses, une valeur pour chaque ligne de X.
-- Name, Value - arguments nom-valeur optionnels acceptes par la fonction d'ajustement correspondante.
+- X - matrice numérique : les lignes sont les observations et les colonnes sont les prédicteurs.
+- y - vecteur numérique : réponses, une valeur pour chaque ligne de X.
+- Name, Value - arguments nom-valeur optionnels acceptés par la fonction d'ajustement correspondante.
 
 ## 📤 Argument de sortie
 
-- mdl - objet modele de regression renvoye par la fonction d'ajustement.
-- yfit - reponses predites pour de nouvelles observations.
+- mdl - objet modèle de régression renvoyé par la fonction d'ajustement.
+- yfit - réponses prédites pour de nouvelles observations.
 
 ## 📄 Description
 
 
-RegressionEnsemble stocke un modele de regression qui combine plusieurs apprenants faibles. 
+RegressionEnsemble stocke un modèle de régression qui combine plusieurs apprenants faibles. 
 
-Creez cet objet avec fitrensemble. Utilisez predict pour agreger les reponses des apprenants sur de nouvelles observations.
+Créez cet objet avec fitrensemble. Utilisez predict pour agreger les réponses des apprenants sur de nouvelles observations.
 
 ## Fonction(s) utilisée(s)
 
@@ -34,7 +34,7 @@ Creez cet objet avec fitrensemble. Utilisez predict pour agreger les reponses de
 
 ## 💡 Exemple
 
-Entrainer un ensemble de regression et predire deux reponses.
+Entraîner un ensemble de régression et prédire deux réponses.
 
 ```matlab
 X = [1 1; 2 1; 3 2; 4 3; 5 3; 6 4];

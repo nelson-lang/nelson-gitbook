@@ -16,13 +16,13 @@ Afficher des lignes de contour sur des coupes de volume.
 ## 📄 Description
 
 
-<b>contourslice</b> calcule des lignes de contour sur les coupes demandees et retourne un vecteur colonne d'objets patch. 
+<b>contourslice</b> calcule des lignes de contour sur les coupes demandées et retourne un vecteur colonne d'objets patch. 
 
-L'entree <b>levels</b> peut etre un nombre scalaire de niveaux de contour ou un vecteur de valeurs de contour. Une valeur de coupe egale a <b>NaN</b> selectionne toutes les coupes dans cette direction. 
+L'entrée <b>levels</b> peut être un nombre scalaire de niveaux de contour ou un vecteur de valeurs de contour. Une valeur de coupe égale à <b>NaN</b> sélectionne toutes les coupes dans cette direction. 
 
-Lorsque <b>XI</b>, <b>YI</b> et <b>ZI</b> sont des matrices, les contours sont traces sur la surface definie par ces matrices. 
+Lorsque <b>XI</b>, <b>YI</b> et <b>ZI</b> sont des matrices, les contours sont tracés sur la surface définie par ces matrices. 
 
-L'entree optionnelle <b>method</b> peut valoir <b>'nearest'</b>, <b>'linear'</b> ou <b>'cubic'</b>. La methode par defaut pour les coupes alignees sur les axes est <b>'nearest'</b>; la methode par defaut pour les coupes de surface est <b>'linear'</b>.
+L'entrée optionnelle <b>method</b> peut valoir <b>'nearest'</b>, <b>'linear'</b> ou <b>'cubic'</b>. La méthode par défaut pour les coupes alignées sur les axes est <b>'nearest'</b>; la méthode par défaut pour les coupes de surface est <b>'linear'</b>.
 
 ## 💡 Exemples
 
@@ -39,7 +39,7 @@ view(3);
 grid on;
 ```
 <img src="contourslice_1.svg" align="middle"/>
-Specifier les niveaux de contour et ajouter une barre de couleurs.
+Spécifier les niveaux de contour et ajouter une barre de couleurs.
 
 ```matlab
 [X, Y, Z] = meshgrid(-2:.2:2);

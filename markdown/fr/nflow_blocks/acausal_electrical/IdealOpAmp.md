@@ -4,7 +4,7 @@
 <p align="center">
 <img src="IdealOpAmp.svg" width="192"/>
 </p>
-Amplificateur operationnel ideal (nullor) : court-circuit virtuel e\_+ = e\_-, courant de sortie libre.
+Amplificateur operationnel idéal (nullor) : court-circuit virtuel e\_+ = e\_-, courant de sortie libre.
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Amplificateur operationnel ideal (nullor) : court-circuit virtuel e\_+ = e\_-, c
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 3 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+- broches physiques - 3 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ Amplificateur operationnel ideal (nullor) : court-circuit virtuel e\_+ = e\_-, c
 ## 📄 Description
 
 
-Composant acausal (Electrique (acausal)). Amplificateur operationnel ideal (nullor) : court-circuit virtuel e\_+ = e\_-, courant de sortie libre. 
+Composant acausal (Électrique (acausal)). Amplificateur operationnel idéal (nullor) : court-circuit virtuel e\_+ = e\_-, courant de sortie libre. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Electrique (acausal) | 
+| Bibliothèque | Électrique (acausal) | 
 | Type | <code>IdealOpAmp</code> | 
-| Libelle | IdealOpAmp | 
-| Solveur | Abaisse vers <code>physicalIsland</code>. Solveur de reference <code>dae</code> (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | IdealOpAmp | 
+| Solveur | Abaisse vers <code>physicalIsland</code>. Solveur de référence <code>dae</code> (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_electrical/library.json`
  

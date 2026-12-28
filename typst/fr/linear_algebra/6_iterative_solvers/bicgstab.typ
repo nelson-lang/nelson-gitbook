@@ -2,7 +2,7 @@
 
 = bicgstab <linear_algebra:6_iterative_solvers.bicgstab>
 
-Methode des gradients biconjugues stabilises.
+Méthode des gradients biconjugués stabilises.
 
 == Syntaxe
 
@@ -13,30 +13,30 @@ Methode des gradients biconjugues stabilises.
 
 == Argument d'entrée
 
-/ A: une matrice carree sparse flottante reelle ou complexe.
-/ b: un vecteur second membre flottant reel ou complexe.
-/ tol: tolerance de convergence scalaire reelle finie. La valeur par defaut est 1e-6.
-/ maxit: nombre maximal d'iterations, entier positif ou nul.
-/ M1, M2: preconditionneurs optionnels : matrices carrees sparse ou pleines, vecteurs diagonaux ou handles de fonction appliquant le preconditionneur a un vecteur.
+/ A: une matrice carrée réelle ou complexe single ou double, creuse ou pleine, ou un pointeur de fonction renvoyant #strong[A\*x];.
+/ b: un vecteur second membre flottant réel ou complexe.
+/ tol: tolérance de convergence scalaire réelle finie. La valeur par défaut est 1e-6.
+/ maxit: nombre maximal d'itérations, entier positif ou nul.
+/ M1, M2: préconditionneurs optionnels : matrices carrées sparse ou pleines, vecteurs diagonaux ou handles de fonction appliquant le préconditionneur a un vecteur.
 / x0: vecteur initial optionnel.
 
 == Argument de sortie
 
-/ x: vecteur solution calcule.
-/ flag: 0 si la convergence est atteinte, 1 si maxit est atteint, 4 en cas de rupture numerique.
-/ relres: norme relative du residu.
-/ iter: nombre d'iterations. Les valeurs en demi-iteration indiquent une convergence apres la premiere etape d'une iteration.
-/ resvec: historique des normes de residu, incluant les demi-iterations.
+/ x: vecteur solution calculé.
+/ flag: 0 si la convergence est atteinte, 1 si maxit est atteint, 4 en cas de rupture numérique.
+/ relres: norme relative du résidu.
+/ iter: nombre d'itérations. Les valeurs en demi-itération indiquent une convergence après la première étape d'une itération.
+/ resvec: historique des normes de résidu, incluant les demi-itérations.
 
 == Description
 
-#strong[bicgstab]; resout #strong[A \* x \= b]; avec la methode des gradients biconjugues stabilises.
+#strong[bicgstab]; résout #strong[A \* x \= b]; avec la méthode des gradients biconjugués stabilises.
 
- La methode prend en charge les matrices sparse double, single, double complexes et single complexes.
+ La méthode prend en charge les matrices sparse double, single, double complexes et single complexes.
 
- Lorsque #strong[M1]; ou #strong[M2]; est une matrice, le solveur l'applique par resolution lineaire interne. Un preconditionneur vectoriel est interprete comme la diagonale d'un preconditionneur carre. Un handle de fonction doit accepter un vecteur en entree et retourner un vecteur de meme longueur.
+ Lorsque #strong[M1]; ou #strong[M2]; est une matrice, le solveur l'appliqué par résolution linéaire interne. Un préconditionneur vectoriel est interprété comme la diagonale d'un préconditionneur carré. Un handle de fonction doit accepter un vecteur en entrée et retourner un vecteur de même longueur.
 
- Si #strong[M1];, #strong[M2]; ou #strong[x0]; est complexe, le calcul utilise le chemin complexe adapte.
+ Si #strong[M1];, #strong[M2]; ou #strong[x0]; est complexe, le calcul utilise le chemin complexe adapté.
 
 
 == Exemples
@@ -55,7 +55,7 @@ x = bicgstab(A, b, 1e-12, 20)
 
 ``````
 
-Resolution avec preconditionneur matriciel.
+Résolution avec préconditionneur matriciel.
 
 ``````matlab
 A = sparse([4 1 0; 2 3 1; 0 1 2]);
@@ -64,7 +64,7 @@ M = diag(diag(full(A)));
 [x, flag] = bicgstab(A, b, 1e-12, 20, M)
 ``````
 
-Resolution avec preconditionneurs matriciels separes.
+Résolution avec préconditionneurs matriciels séparés.
 
 ``````matlab
 A = sparse([4 1; 2 3]);
@@ -74,7 +74,7 @@ M2 = [2 0.5; 2 3];
 [x, flag, relres, iter] = bicgstab(A, b, 1e-12, 10, M1, M2)
 ``````
 
-Resolution sparse single complexe avec preconditionneur ILU.
+Résolution sparse single complexe avec préconditionneur ILU.
 
 ``````matlab
 A = sparse(single([4 1i; 2 3]));
@@ -94,7 +94,8 @@ b = single([1; 2]);
   columns: 2,
   table.header([Version], [Description]),
   [2.0.0], [version initiale],
-  [2.0.0], [prise en charge des donnees sparse single, sparse single complexes, des preconditionneurs matriciels et des handles de fonction.],
+  [2.0.0], [prise en charge des données sparse single, sparse single complexes, des préconditionneurs matriciels et des handles de fonction.],
+  [2.0.0], [A peut être une matrice pleine ou un pointeur de fonction],
 )
 
 // Auteur: Allan CORNET

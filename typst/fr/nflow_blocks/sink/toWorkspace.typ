@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= toWorkspace <nflow_blocks:sink.toWorkspace>
+= ToWorkspace <nflow_blocks:sink.ToWorkspace>
 
 
-#block-icon(image("toWorkspace.svg"))
+#block-icon(image("ToWorkspace.svg"))
 
 Écrit le signal d'entrée dans une variable du workspace Nelson.
 
 == Syntaxe
 
-- #raw("Type de bloc : toWorkspace");
+- #raw("Type de bloc : ToWorkspace");
 
 == Argument d'entrée
 
@@ -25,7 +25,9 @@ Accumule son signal d'entrée aux pas majeurs de la simulation et, à l'arrêt d
 
 - #raw("Structure With Time"); : champs #raw("time");, #raw("signals.values"); (NxW), #raw("signals.dimensions");, #raw("signals.label");, #raw("blockName"); ;
 - #raw("Structure"); : idem avec un champ #raw("time"); vide ;
-- #raw("Array"); : matrice NxW des échantillons (le temps est celui de la grille de simulation). Dans le code généré, le bloc est neutre (l'écriture workspace n'y a pas de sens).
+- #raw("Array"); : matrice NxW des échantillons (le temps est celui de la grille de simulation). Un signal complexe donne une matrice complexe, un signal int64 \/ uint64 une matrice entière exacte et un signal chaîne un tableau de chaînes NxW.
+
+ Dans le code généré, le bloc est neutre (l'écriture workspace n'y a pas de sens).
 
  #strong[Paramètres];
 
@@ -46,13 +48,13 @@ Accumule son signal d'entrée aux pas majeurs de la simulation et, à l'arrêt d
 
 #table(
   columns: 2,
-  [Type de bloc], [toWorkspace], 
+  [Type de bloc], [ToWorkspace], 
   [Famille], [Blocs sorties], 
   [Phases], [INIT, AFTER\_STEP], 
   [Type de signal], [tous (enregistré en double)], 
   [Génération de code], [neutre (no-op)], 
 )
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -60,12 +62,12 @@ Accumule son signal d'entrée aux pas majeurs de la simulation et, à l'arrêt d
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/sink/toWorkspace.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/sink/ToWorkspace.cpp", title: "Runtime")
 
 
 == Exemple
 
-Ouvrir la démo To Workspace (journalise une sinusoïde dans 'simout')
+Ouvrir la démo To Workspace (journalisé une sinusoïde dans 'simout')
 
 ``````matlab
 open_system([modulepath('nflow_blocks'), '/examples/workspace/To_Workspace_Demo.nflow']);
@@ -74,7 +76,7 @@ open_system([modulepath('nflow_blocks'), '/examples/workspace/To_Workspace_Demo.
 
 == Voir aussi
 
-#nlink(<nflow_blocks:source.fromWorkspace>)[fromWorkspace];, #nlink(<nflow_blocks:sink.scope>)[scope];.
+#nlink(<nflow_blocks:source.FromWorkspace>)[FromWorkspace];, #nlink(<nflow_blocks:sink.Scope>)[Scope];.
 
 == Historique
 

@@ -45,7 +45,9 @@ If a key is repeated, only the last key-value pair for that key is kept.
 
 Removing an Entry from a Dictionary: 
 
-<b>d(keys) = []</b>: This command removes the entry associated with the specified key from the dictionary. 
+<b>d(keys) = []</b>: This command removes the entry associated with the specified key from the dictionary. Only <b>[]</b> written in the command removes an entry: assigning a variable that holds an empty array raises an error. 
+
+A character vector is one value when the values are strings, durations, or datetimes. For the other types, it is a list of characters: <b>d(key) = ''</b> raises an error, and <b>d(key) = 'a'</b> stores the code of the character in a numeric dictionary. 
 
  
 

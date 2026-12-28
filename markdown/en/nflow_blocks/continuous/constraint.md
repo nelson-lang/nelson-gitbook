@@ -94,7 +94,7 @@ $$0 = g(z, x),\qquad y = z$$
 
 ## 🔗 See also
 
-[integrator](../../nflow_blocks/continuous/integrator.md), [stateSpace](../../nflow_blocks/continuous/stateSpace.md).
+[Integrator](../../nflow_blocks/continuous/Integrator.md), [StateSpace](../../nflow_blocks/continuous/StateSpace.md).
 
 ## 🕔 History
 

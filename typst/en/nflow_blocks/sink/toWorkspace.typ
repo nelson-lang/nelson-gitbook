@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= toWorkspace <nflow_blocks:sink.toWorkspace>
+= ToWorkspace <nflow_blocks:sink.ToWorkspace>
 
 
-#block-icon(image("toWorkspace.svg"))
+#block-icon(image("ToWorkspace.svg"))
 
 Writes the input signal to a Nelson workspace variable.
 
 == Syntax
 
-- #raw("Block type: toWorkspace");
+- #raw("Block type: ToWorkspace");
 
 == Input argument
 
@@ -25,7 +25,9 @@ Accumulates its input signal at major simulation steps and, when the simulation 
 
 - #raw("Structure With Time");: fields #raw("time");, #raw("signals.values"); (NxW), #raw("signals.dimensions");, #raw("signals.label");, #raw("blockName");;
 - #raw("Structure");: same with an empty #raw("time");;
-- #raw("Array");: NxW matrix of samples (use the simulation time grid for timing). In generated code the block is a no-op (workspace logging has no meaning there).
+- #raw("Array");: NxW matrix of samples (use the simulation time grid for timing). A complex signal gives a complex matrix, an int64 \/ uint64 signal an exact integer matrix, and a string signal an NxW string array.
+
+ In generated code the block is a no-op (workspace logging has no meaning there).
 
  #strong[Parameters];
 
@@ -46,7 +48,7 @@ Accumulates its input signal at major simulation steps and, when the simulation 
 
 #table(
   columns: 2,
-  [Block type], [toWorkspace], 
+  [Block type], [ToWorkspace], 
   [Family], [Sink blocks], 
   [Phases], [INIT, AFTER\_STEP], 
   [Signal data type], [any (recorded as double)], 
@@ -60,7 +62,7 @@ Accumulates its input signal at major simulation steps and, when the simulation 
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/sink/toWorkspace.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/sink/ToWorkspace.cpp", title: "Runtime")
 
 
 == Example
@@ -74,7 +76,7 @@ open_system([modulepath('nflow_blocks'), '/examples/workspace/To_Workspace_Demo.
 
 == See also
 
-#nlink(<nflow_blocks:source.fromWorkspace>)[fromWorkspace];, #nlink(<nflow_blocks:sink.scope>)[scope];.
+#nlink(<nflow_blocks:source.FromWorkspace>)[FromWorkspace];, #nlink(<nflow_blocks:sink.Scope>)[Scope];.
 
 == History
 

@@ -18,7 +18,7 @@ Recalcule le tracé des fils d'un (sous-)système nflow.
 
 == Description
 
-#strong[nflow\_reroute]; calcule un nouveau tracé pour chaque connexion d'un (sous-)système et l'enregistre sur la connexion sous forme de liste de points de passage. Les tracés sont orthogonaux et contournent les blocs, du port de sortie au port d'entrée.
+#strong[nflow\_reroute]; calcule un nouveau tracé pour chaque connexion d'un (sous-)système et l'enregistre sur la connexion sous forme de #strong[points];, les paires #strong[\[x, y\]]; du format de fichier (voir #strong[nflow\_model\_format];). Les tracés sont orthogonaux et contournent les blocs, du port de sortie au port d'entrée.
 
  Les blocs ne bougent pas : appelez d'abord #strong[nflow\_layout]; pour les disposer, puis #strong[nflow\_reroute]; pour tracer les fils selon les nouvelles positions. La position des ports est estimée à partir du nombre de ports déclaré par chaque type de bloc.
 
@@ -33,16 +33,15 @@ Disposer un modèle, tracer ses fils et lire le tracé enregistré.
 
 ``````matlab
 new_system('demo');
-add_block('nflow/source/sine', 'demo/S');
-add_block('nflow/math/gain', 'demo/G', 'Gain', 2);
+add_block('nflow/source/Sin', 'demo/S');
+add_block('nflow/math/Gain', 'demo/G', 'Gain', 2);
 add_line('demo', 'S/1', 'G/1');
 nflow_layout('demo');
 nflow_reroute('demo');
 f = [tempname(), '.nflow'];
 save_system('demo', f);
 m = jsondecode(fileread(f));
-w = m.connections(1).waypoints;
-[[w.x]', [w.y]']
+w = m.connections(1).points
 bdclose('demo');
 rmfile(f);
 ``````

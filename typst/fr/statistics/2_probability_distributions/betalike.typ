@@ -11,8 +11,8 @@ Oppose de la log-vraisemblance beta
 
 == Argument d'entrée
 
-/ params: vecteur reel positif a deux elements : parametres de forme de la loi beta.
-/ x: tableau reel non vide de valeurs finies dans l'intervalle ouvert (0, 1) : donnees observees.
+/ params: vecteur réel positif a deux éléments : paramètres de forme de la loi beta.
+/ x: tableau réel non vide de valeurs finies dans l'intervalle ouvert (0, 1) : données observées.
 
 == Argument de sortie
 
@@ -21,7 +21,7 @@ Oppose de la log-vraisemblance beta
 
 == Description
 
-#strong[betalike]; retourne l'oppose de la log-vraisemblance pour des donnees de loi beta et l'estimation de covariance asymptotique.
+#strong[betalike]; retourne l'oppose de la log-vraisemblance pour des données de loi beta et l'estimation de covariance asymptotique.
 
 
 == Exemple

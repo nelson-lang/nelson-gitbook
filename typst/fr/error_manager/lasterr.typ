@@ -2,7 +2,7 @@
 
 = lasterr <error_manager:lasterr>
 
-Retourne ou definit le dernier message d'erreur.
+Retourne ou définit le dernier message d'erreur.
 
 == Syntaxe
 
@@ -13,21 +13,21 @@ Retourne ou definit le dernier message d'erreur.
 
 == Argument d'entrée
 
-/ msg: message d'erreur : chaine de caracteres.
-/ id: identifiant d'erreur : chaine de caracteres.
+/ msg: message d'erreur : chaîne de caractères.
+/ id: identifiant d'erreur : chaîne de caractères.
 
 == Argument de sortie
 
-/ msg: dernier message d'erreur : chaine de caracteres.
-/ id: dernier identifiant d'erreur : chaine de caracteres.
+/ msg: dernier message d'erreur : chaîne de caractères.
+/ id: dernier identifiant d'erreur : chaîne de caractères.
 
 == Description
 
-#strong[msg \= lasterr()]; retourne le message de la derniere erreur enregistree.
+#strong[msg \= lasterr()]; retourne le message de la dernière erreur enregistrée.
 
  #strong[\[msg, id\] \= lasterr()]; retourne aussi l'identifiant de l'erreur.
 
- #strong[lasterr(msg)]; et #strong[lasterr(msg, id)]; definissent le dernier message d'erreur (et l'identifiant), et retournent le message precedent.
+ #strong[lasterr(msg)]; et #strong[lasterr(msg, id)]; définissent le dernier message d'erreur (et l'identifiant), et retournent le message précédent.
 
 
 == Exemple

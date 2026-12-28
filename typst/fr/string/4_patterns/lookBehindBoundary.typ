@@ -2,7 +2,7 @@
 
 = lookBehindBoundary <string:4_patterns.lookBehindBoundary>
 
-Limite apres un motif.
+Limite après un motif.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Limite apres un motif.
 
 == Description
 
-#strong[lookBehindBoundary]; Limite apres un motif.
+#strong[lookBehindBoundary]; Limite après un motif.
 
 
 == Exemple

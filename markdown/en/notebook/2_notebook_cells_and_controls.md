@@ -37,12 +37,12 @@ A control is bound to a workspace variable. When you move or change the control,
 - <b>Number field</b> - a single number typed or stepped. 
 - <b>Drop-down</b> - one value chosen from a list. 
 - <b>Check box</b> and <b>state button</b> - a logical on or off. 
-- <b>Text field</b> - a short text or number. 
+- <b>Text field</b> - a short text, always assigned as a string. 
 - <b>Color picker</b> - a colour, as an RGB triplet. 
 - <b>Date picker</b> - a date, as text. 
 - <b>File browser</b> - a file path. 
-- <b>Variable selector</b> - an existing workspace variable, passed on under a new name. 
-- <b>Button</b> - runs the cells on demand, without binding a variable. 
+- <b>Variable selector</b> - an existing workspace variable, passed on under a new name. It is applied just before the next code cell, so it can pick a variable created by a cell above it. 
+- <b>Button</b> - runs the cells on demand, without binding a variable: the whole document or only its section. 
 
 For example, a slider labelled <b>Frequency</b> bound to the variable <code>frequency</code> sets that variable each time you move it, and a cell that plots <code>sin(frequency * x)</code> redraws at once. 
 

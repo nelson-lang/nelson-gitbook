@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= scope <nflow_blocks:sink.scope>
+= Scope <nflow_blocks:sink.Scope>
 
 
-#block-icon(image("scope.svg"))
+#block-icon(image("Scope.svg"))
 
 Stores time-series samples for display.
 
 == Syntax
 
-- #raw("Block type: scope");
+- #raw("Block type: Scope");
 
 == Input argument
 
@@ -25,7 +25,7 @@ Stores time-series samples for display.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Sink blocks], 
-  [Type], [#raw("scope");], 
+  [Type], [#raw("Scope");], 
   [Label], [Scope], 
 )
   #strong[Description];
@@ -56,13 +56,13 @@ Stores time-series samples for display.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("tMin");], [], 
-  [#raw("tMax");], [], 
-  [#raw("yMin");], [], 
-  [#raw("yMax");], [], 
+  [#raw("TMin");], [], 
+  [#raw("TMax");], [], 
+  [#raw("YMin");], [], 
+  [#raw("YMax");], [], 
   [#raw("width");], [220], 
   [#raw("height");], [160], 
-  [#raw("showTickLabels");], [false], 
+  [#raw("ShowTickLabels");], [false], 
 )
  #strong[Inspector Keys];
 
@@ -70,19 +70,19 @@ Stores time-series samples for display.
 
  
 
-- #raw("tMin");
-- #raw("tMax");
-- #raw("yMin");
-- #raw("yMax");
+- #raw("TMin");
+- #raw("TMax");
+- #raw("YMin");
+- #raw("YMax");
 - #raw("width");
 - #raw("height");
-- #raw("showTickLabels"); #strong[Block Characteristics];
+- #raw("ShowTickLabels"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [scope], 
+  [Block type], [Scope], 
   [Family], [Sink blocks], 
   [Rendered size], [220 x 160], 
   [Phases], [INIT, AFTER\_STEP], 
@@ -110,12 +110,12 @@ Stores time-series samples for display.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/sink/scope.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/sink/Scope.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:sink.xyScope>)[xyScope];, #nlink(<nflow_blocks:sink.xyzScope>)[xyzScope];, #nlink(<nflow_blocks:sink.display>)[display];, #nlink(<nflow_blocks:sink.fileSink>)[fileSink];.
+#nlink(<nflow_blocks:sink.xyScope>)[xyScope];, #nlink(<nflow_blocks:sink.xyzScope>)[xyzScope];, #nlink(<nflow_blocks:sink.Display>)[Display];, #nlink(<nflow_blocks:sink.ToFile>)[ToFile];.
 
 == History
 

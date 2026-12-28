@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= switchCase <nflow_blocks:logic.switchCase>
+= SwitchCase <nflow_blocks:logic.SwitchCase>
 
 Routes an integer control to one of several action outputs.
 
 == Syntax
 
-- #raw("Block type: switchCase");
+- #raw("Block type: SwitchCase");
 
 == Input argument
 
@@ -38,7 +38,7 @@ Routes an integer control to one of several action outputs.
 
 #table(
   columns: 2,
-  [Block type], [switchCase], 
+  [Block type], [SwitchCase], 
   [Family], [Logic blocks], 
   [Phases], [ALGEBRAIC], 
 )
@@ -49,7 +49,7 @@ Routes an integer control to one of several action outputs.
 
 == See also
 
-#nlink(<nflow_blocks:logic.if>)[if];, #nlink(<nflow_blocks:utility.merge>)[merge];.
+#nlink(<nflow_blocks:logic.If>)[If];, #nlink(<nflow_blocks:utility.Merge>)[Merge];.
 
 == History
 

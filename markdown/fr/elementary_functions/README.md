@@ -1,22 +1,22 @@
-# Fonctions elementaires
+# Fonctions élémentaires
 
 
     
-Le module Fonctions elementaires fournit les operations mathematiques de base et les manipulations de matrices dans Nelson.
+Le module Fonctions élémentaires fournit les opérations mathématiques de base et les manipulations de matrices dans Nelson.
 
     
-Il inclut les calculs numeriques, les operations sur tableaux et matrices, la gestion des nombres complexes, l'arrondi et la mise a l'echelle, ainsi que les fonctions qui interrogent les proprietes des tableaux et matrices.
+Il inclut les calculs numériques, les opérations sur tableaux et matrices, la gestion des nombres complexes, l'arrondi et la mise à l'échelle, ainsi que les fonctions qui interrogent les propriétés des tableaux et matrices.
 
     
-Le module construit aussi des matrices speciales, des grilles et des sequences pour les algorithmes mathematiques et l'analyse numerique.
+Le module construit aussi des matrices spéciales, des grilles et des séquences pour les algorithmes mathématiques et l'analyse numérique.
 
   
 
-## Creation et forme des tableaux
+## Création et forme des tableaux
 
 
     
-Fonctions pour creer, remodeler et organiser des tableaux.
+Fonctions pour créer, remodeler et organiser des tableaux.
 
   
 
@@ -28,16 +28,16 @@ Fonctions pour creer, remodeler et organiser des tableaux.
 - [logspace](1_array_creation_shape/logspace.md) - constructeur de vecteur à espacement logarithmique.
 - [meshgrid](1_array_creation_shape/meshgrid.md) - grille rectangulaire cartésienne en 2-D ou 3-D.
 - [ndgrid](1_array_creation_shape/ndgrid.md) - Grille rectangulaire dans un espace à N dimensions
-- [repelem](1_array_creation_shape/repelem.md) - Repete les elements d'un tableau.
+- [repelem](1_array_creation_shape/repelem.md) - Répète les éléments d'un tableau.
 - [repmat](1_array_creation_shape/repmat.md) - Répliquer et paver un tableau.
 - [reshape](1_array_creation_shape/reshape.md) - Redimensionne un vecteur ou une matrice en une matrice de taille différente.
 - [squeeze](1_array_creation_shape/squeeze.md) - Supprimer les dimensions de longueur 1.
 
-## Mathematiques elementaires
+## Mathématiques élémentaires
 
 
     
-Fonctions numeriques elementaires, normes, arrondis, puissances, racines, logarithmes et restes.
+Fonctions numériques élémentaires, normes, arrondis, puissances, racines, logarithmes et restes.
 
   
 
@@ -53,7 +53,7 @@ Fonctions numeriques elementaires, normes, arrondis, puissances, racines, logari
 - [fix](2_elementary_math/fix.md) - Arrondir vers zéro
 - [floor](2_elementary_math/floor.md) - Arrondir vers le bas
 - [hypot](2_elementary_math/hypot.md) - Racine carrée de la somme des carrés
-- [idivide](2_elementary_math/idivide.md) - Division entiere avec option d'arrondi.
+- [idivide](2_elementary_math/idivide.md) - Division entière avec option d'arrondi.
 - [log](2_elementary_math/log.md) - Logarithme naturel.
 - [log10](2_elementary_math/log10.md) - Logarithme décimal (base 10).
 - [log1p](2_elementary_math/log1p.md) - log(1 + x) avec précision pour de petites valeurs de x.
@@ -80,7 +80,7 @@ Fonctions numeriques elementaires, normes, arrondis, puissances, racines, logari
 
 
     
-Fonctions pour valeurs complexes et variantes reelles de fonctions elementaires.
+Fonctions pour valeurs complexes et variantes réelles de fonctions élémentaires.
 
   
 
@@ -91,16 +91,16 @@ Fonctions pour valeurs complexes et variantes reelles de fonctions elementaires.
 - [conj](3_complex_numbers/conj.md) - Conjugué complexe
 - [imag](3_complex_numbers/imag.md) - Partie imaginaire d'un nombre complexe.
 - [real](3_complex_numbers/real.md) - Partie réelle d'un nombre complexe.
-- [reallog](3_complex_numbers/reallog.md) - Logarithme naturel avec resultat reel uniquement.
-- [realpow](3_complex_numbers/realpow.md) - Puissance element par element avec resultat reel.
-- [realsqrt](3_complex_numbers/realsqrt.md) - Racine carree avec resultat reel uniquement.
+- [reallog](3_complex_numbers/reallog.md) - Logarithme naturel avec résultat réel uniquement.
+- [realpow](3_complex_numbers/realpow.md) - Puissance élément par élément avec résultat réel.
+- [realsqrt](3_complex_numbers/realsqrt.md) - Racine carrée avec résultat réel uniquement.
 - [unwrap](3_complex_numbers/unwrap.md) - Corrige les angles de phase pour supprimer les sauts.
 
 ## Conversions de base
 
 
     
-Fonctions pour conversion de base numerique, conversion de type et ordre des octets.
+Fonctions pour conversion de base numérique, conversion de type et ordre des octets.
 
   
 
@@ -120,11 +120,11 @@ Fonctions pour conversion de base numerique, conversion de type et ordre des oct
 - [swapbytes](5_base_conversions/swapbytes.md) - Inverse l'ordre des octets.
 - [typecast](5_base_conversions/typecast.md) - Convertit le type sans modifier les données sous-jacentes.
 
-## Generation de matrices
+## Génération de matrices
 
 
     
-Fonctions pour generer des matrices speciales.
+Fonctions pour générer des matrices spéciales.
 
   
 
@@ -147,7 +147,7 @@ Fonctions pour generer des matrices speciales.
 
 
     
-Fonctions pour indexation, dimensions, controles de forme, reorganisation et predicats structurels.
+Fonctions pour indexation, dimensions, contrôles de forme, reorganisation et prédicats structurels.
 
   
 
@@ -156,7 +156,7 @@ Fonctions pour indexation, dimensions, controles de forme, reorganisation et pre
 - [allfinite](7_indexing_dimensions/allfinite.md) - Vérifie si tous les éléments du tableau sont finis.
 - [circshift](7_indexing_dimensions/circshift.md) - Rotation circulaire
 - [filter](7_indexing_dimensions/filter.md) - Filtre numérique 1-D
-- [find](7_indexing_dimensions/find.md) - Trouver les elements non nuls
+- [find](7_indexing_dimensions/find.md) - Trouver les éléments non nuls
 - [flip](7_indexing_dimensions/flip.md) - Inverser l'ordre des éléments
 - [flipdim](7_indexing_dimensions/flipdim.md) - Inverser un tableau selon une dimension spécifiée
 - [fliplr](7_indexing_dimensions/fliplr.md) - Inverser l'ordre des éléments de gauche à droite
@@ -166,13 +166,14 @@ Fonctions pour indexation, dimensions, controles de forme, reorganisation et pre
 - [histcounts2](7_indexing_dimensions/histcounts2.md) - Comptage par classes d'histogramme bivarie.
 - [ind2sub](7_indexing_dimensions/ind2sub.md) - Convertir un indice linéaire en indices de sous-script
 - [ipermute](7_indexing_dimensions/ipermute.md) - Inverse de permute
-- [isapprox](7_indexing_dimensions/isapprox.md) - Renvoie vrai si les arguments sont approximativement égaux, dans la précision donnée.
+- [isapprox](7_indexing_dimensions/isapprox.md) - Détermine l'égalité approchée, élément par élément.
+- [isapproxnorm](7_indexing_dimensions/isapproxnorm.md) - Détermine l'égalité approchée de tableaux entiers avec une norme.
 - [iscolumn](7_indexing_dimensions/iscolumn.md) - Déterminer si l'entrée est un vecteur colonne.
 - [isdiag](7_indexing_dimensions/isdiag.md) - Vérifie si une matrice est diagonale.
 - [isequal](7_indexing_dimensions/isequal.md) - Renvoie true si tous les arguments x1, x2, ... , xn sont égaux (mêmes dimensions, mêmes valeurs).
 - [isequaln](7_indexing_dimensions/isequaln.md) - Renvoie true si tous les arguments x1, x2, ... , xn sont égaux (mêmes dimensions, mêmes valeurs ou NaN).
 - [isequalto](7_indexing_dimensions/isequalto.md) - Renvoie true si tous les arguments x1, x2, ... , xn sont égaux (même type, mêmes dimensions, mêmes valeurs ou NaN).
-- [isequalwithequalnans](7_indexing_dimensions/isequalwithequalnans.md) - Compare des tableaux en considerant les valeurs NaN comme egales.
+- [isequalwithequalnans](7_indexing_dimensions/isequalwithequalnans.md) - Compare des tableaux en considérant les valeurs NaN comme égales.
 - [isfinite](7_indexing_dimensions/isfinite.md) - Recherche les éléments finis.
 - [isinf](7_indexing_dimensions/isinf.md) - Recherche les éléments infinis.
 - [ismatrix](7_indexing_dimensions/ismatrix.md) - détermine si l'entrée est une matrice ou non
@@ -180,7 +181,7 @@ Fonctions pour indexation, dimensions, controles de forme, reorganisation et pre
 - [isrow](7_indexing_dimensions/isrow.md) - Déterminer si l'entrée est un vecteur ligne.
 - [isscalar](7_indexing_dimensions/isscalar.md) - Tester si l'entrée est un scalaire
 - [issortedrows](7_indexing_dimensions/issortedrows.md) - Détermine si les lignes d'une matrice sont triées.
-- [istril](7_indexing_dimensions/istril.md) - Tester si une matrice est triangulaire infÃ©rieure
+- [istril](7_indexing_dimensions/istril.md) - Tester si une matrice est triangulaire inférieure
 - [istriu](7_indexing_dimensions/istriu.md) - Vérifie si une matrice est triangulaire supérieure.
 - [isvector](7_indexing_dimensions/isvector.md) - Vérifie si l'entrée est un vecteur.
 - [length](7_indexing_dimensions/length.md) - Longueur d'un objet.

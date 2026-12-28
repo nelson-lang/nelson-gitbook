@@ -1,6 +1,6 @@
 # probplot
 
-Trace de probabilite.
+Trace de probabilité.
 
 ## 📝 Syntaxe
 
@@ -14,9 +14,9 @@ Trace de probabilite.
 ## 📄 Description
 
 
-<b>probplot</b> cree un trace de probabilite pour des donnees d'echantillon. 
+<b>probplot</b> crée un trace de probabilité pour des données d'échantillon. 
 
-La distribution par defaut est normale. Les noms de distribution pris en charge incluent normal, exponential, extreme value, half normal, lognormal, logistic, loglogistic, rayleigh et weibull. La valeur retournee contient les handles des lignes des points et, sauf avec noref, les lignes de reference.
+La distribution par défaut est normale. Les noms de distribution pris en charge incluent normal, exponential, extrême value, half normal, lognormal, logistic, loglogistic, rayleigh et weibull. La valeur retournée contient les handles des lignes des points et, sauf avec noref, les lignes de référence.
 
 ## 💡 Exemple
 

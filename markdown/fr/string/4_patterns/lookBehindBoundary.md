@@ -1,6 +1,6 @@
 # lookBehindBoundary
 
-Limite apres un motif.
+Limite après un motif.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Limite apres un motif.
 ## 📄 Description
 
 
-<b>lookBehindBoundary</b> Limite apres un motif.
+<b>lookBehindBoundary</b> Limite après un motif.
 
 ## 💡 Exemple
 

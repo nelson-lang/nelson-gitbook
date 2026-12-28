@@ -11,7 +11,7 @@ Augmenter un plan D-optimal.
 
 == Description
 
-#strong[daugment]; augmente un plan existant en selectionnant des lignes supplementaires depuis les candidats generes.
+#strong[daugment]; augmente un plan existant en sélectionnant des lignes supplémentaires depuis les candidats générés.
 
 
 == Fonction(s) utilisée(s)

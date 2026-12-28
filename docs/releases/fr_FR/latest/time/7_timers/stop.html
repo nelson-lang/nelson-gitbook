@@ -21,7 +21,7 @@
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title">
 <span class="keyword-title">stop</span>, <span class="keyword-alias">timer.stop</span>
 </div></div>
-<div class="section syntax-section"><div class="subtitle">Arreter un objet timer en cours d'execution.</div></div>
+<div class="section syntax-section"><div class="subtitle">Arrêter un objet timer en cours d'exécution.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -46,15 +46,15 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>stop</b> arrete les timers en cours d'execution. Si un timer a une propriete <b>StopFcn</b>, Nelson l'execute lorsque le timer passe de l'etat en cours a l'etat arrete.</p>
-    <p>L'appel de <b>stop</b> sur un timer deja arrete laisse le timer arrete.</p>
+    <p><b>stop</b> arrête les timers en cours d'exécution. Si un timer a une propriété <b>StopFcn</b>, Nelson l'exécute lorsque le timer passe de l'état en cours a l'état arrête.</p>
+    <p>L'appel de <b>stop</b> sur un timer déjà arrête laisse le timer arrête.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Arreter un timer repete avant qu'il atteigne sa limite de taches.</div>
+<div class="example-title">Arrêter un timer répète avant qu'il atteigne sa limite de tâches.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">t = timer('ExecutionMode', 'fixedSpacing', ...
   'Period', 0.2, ...

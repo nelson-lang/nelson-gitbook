@@ -223,7 +223,7 @@
       </tr>
       <tr>
         <td><b>FontSizeMode</b></td>
-        <td>'auto' lets Nelson recompute the paired property; 'manual' preserves the assigned value.</td>
+        <td>'auto' (default): FontSize is the default size, reduced on a small plot box (down to 80%, by half points, from the box width under 300 pixels or its height under 240 pixels); title and labels follow. 'manual' (set by assigning FontSize) keeps the assigned value.</td>
         <td>Type: text scalar or character row vector. Supported values: 'auto', 'manual'.</td>
       </tr>
       <tr>
@@ -548,7 +548,7 @@
       </tr>
       <tr>
         <td><b>XAxis</b></td>
-        <td>exposes ruler state used for ticks, limits, scale, and labels.</td>
+        <td>exposes ruler state used for ticks, limits, scale, and labels. Its Exponent property is the power of ten shared by the tick labels, chosen by the axes (ExponentMode 'auto') or given (ExponentMode 'manual'); 0 writes the values in full.</td>
         <td>Type: axis ruler object. Supported values: an axis ruler object associated with the x direction.</td>
       </tr>
       <tr>
@@ -648,7 +648,7 @@
       </tr>
       <tr>
         <td><b>YAxis</b></td>
-        <td>exposes ruler state used for ticks, limits, scale, and labels.</td>
+        <td>exposes ruler state used for ticks, limits, scale, and labels. Its Exponent property is the power of ten shared by the tick labels, chosen by the axes (ExponentMode 'auto') or given (ExponentMode 'manual'); 0 writes the values in full.</td>
         <td>Type: axis ruler object. Supported values: an axis ruler object associated with the y direction.</td>
       </tr>
       <tr>
@@ -748,7 +748,7 @@
       </tr>
       <tr>
         <td><b>ZAxis</b></td>
-        <td>exposes ruler state used for ticks, limits, scale, and labels.</td>
+        <td>exposes ruler state used for ticks, limits, scale, and labels. Its Exponent property is the power of ten shared by the tick labels, chosen by the axes (ExponentMode 'auto') or given (ExponentMode 'manual'); 0 writes the values in full.</td>
         <td>Type: axis ruler object. Supported values: an axis ruler object associated with the z direction.</td>
       </tr>
       <tr>

@@ -1,0 +1,221 @@
+# nflow\_model\_format
+
+The .nflow model file format, explained (JSON schema reference).
+
+## 📝 Syntax
+
+- Reference: the JSON structure of a .nflow model file.
+
+## 📄 Description
+
+
+An nflow model is saved as a single <b>JSON</b> text file with the <b>.nflow</b> extension, encoded in UTF-8. The file is written by <b>save\_system</b> and read back by <b>load\_system</b>. The editor and the scripted API share the same on-disk layout. 
+
+You rarely edit this file by hand, since you build a model with the scripted API (see <b>nflow\_build\_model</b>) or the editor. Reading it is still useful: it shows how a diagram is represented, which helps you inspect a model, compare two versions in a diff, or generate models from your own code. This page describes the structure one part at a time, then lists every key. 
+
+<b>nflow-3, the format of Nelson 2.0.0.</b> Every model file of this version is written in the <code>"nflow-3"</code> format, and this format is frozen: its keys and their meaning will not change. A later version that brings a new format will read nflow-3 files and convert them when it opens them. A file whose <b>format</b> is not <code>"nflow-3"</code> is refused when it is read (see the <b>format</b> key below). 
+
+<b>The structure of a model file</b> 
+
+The root is a JSON object. Its first keys are identity fields: <b>version</b> and <b>format</b> give the schema, <b>metadata</b> records the authoring tool, and <b>name</b> is the model name. Next come the two main arrays: <b>blocks</b> (the boxes) and <b>connections</b> (the wires). Last come the run settings, <b>runtime</b> and <b>sampleTime</b>, which give the duration and the base step. Every model file has this shape: a few identity fields, a list of blocks, a list of wires, and the run settings. The first example below shows a full signal model. 
+
+<b>A block</b> 
+
+Each entry of <b>blocks</b> is one box on the canvas: 
+
+- <b>id</b>: the block identifier, unique within its (sub)system. This is the name you address in <b>add\_line</b> and <b>set\_param</b>, so <code>"id": "Gain"</code> is the block you call <code>'Gain'</code>. 
+- <b>type</b>: the block type, resolved from its library path (for example <code>"Gain"</code>, <code>"Resistor"</code>). 
+- <b>params</b>: the block parameters. The on-canvas label is stored here as <code>"name"</code>. Each documented parameter keeps its own name, so a gain of 2 is <code>"Gain": 2</code>. A numeric parameter is a number, an array (one inner array per row for a matrix: <code>[[1, 2], [3, 4]]</code>) or an expression text evaluated on the model variables, which keeps its shape: <code>"[1 2 1]"</code> is a vector, <code>"[1 2; 3 4]"</code> a 2-by-2 matrix, <code>"K"</code> the array variable K. In a masked subsystem, the mask parameters are variables of the subsystem content. 
+- <b>x</b>, <b>y</b>: the block position on the canvas. <b>rotation</b> is its orientation in degrees. 
+- <b>inputs</b>, <b>outputs</b>: the input and output port counts (whole numbers, 0 or more), for blocks whose port count is explicit. 
+
+Only <b>id</b> and <b>type</b> are required, and a block has no other key than the eight above. Inside <b>params</b>, any block parameter is accepted; the format itself defines these entries: 
+
+- <b>name</b>: the on-canvas label, a string. 
+- <b>Commented</b>: <code>"off"</code> (the default), <code>"on"</code> (the block and the connections that touch it are left out of the run) or <code>"through"</code> (the block is left out and its first input drives what its first output drove). 
+- <b>subsystem</b>: the inner diagram of a subsystem block, an object with its own <b>blocks</b> (required), <b>connections</b> and <b>physicalWires</b> arrays and no other key. The format nests. 
+- <b>Variants</b>: the choices of a variant subsystem (see below). 
+- <b>mask</b>: the mask of the block (see below). 
+
+<b>Variant subsystems.</b> A block of type <b>variantSubsystem</b> lists its choices in <code>params.Variants</code>, each an object with a <b>name</b>, a <b>condition</b> and a <b>subsystem</b> (an inner diagram, as above, with the same ports in every choice). Before the run, the active choice replaces the block: the choice named by <code>params.LabelModeActiveChoice</code> when it is set (label mode), else the first whose condition holds, else the choice whose condition is <code>(default)</code>; when none applies the run stops with an error naming the block. A condition combines the model variables, the typed model parameters and the mask parameters of the enclosing subsystems with arithmetic, <code>== ~= != < <= > >=</code>, <code>&& || !</code> and parentheses, for example <code>MODE == 2 && GAIN > 0</code>. 
+
+<b>Model references.</b> A block of type <b>ModelReference</b> runs another model file, named by <code>params.ModelName</code> (the <code>.nflow</code> extension may be omitted; a relative name is taken from the folder of the referencing model). Its ports are the external ports of the referenced model (Inports and Outports, in port-number order). The variables and typed parameters of the referenced model are its own scope; <code>params.ParameterArguments</code> (name to value) gives instance values. References may nest; a model that references itself, directly or not, is an error. 
+
+<b>Ports and signal labels.</b> The ports of a level (the model, a subsystem content) are its <b>Inport</b> and <b>Outport</b> blocks, in the order of their <code>params.Port</code> (1, 2, ...); their <code>params.name</code> names the port. No list of ports is stored. A <b>Goto</b> block sends a signal under its <code>params.GotoTag</code> and the <b>From</b> blocks of the same level with that tag read it; a From without its Goto is an error (<code>unmatchedFromTag</code>). 
+
+<b>Masks.</b> A block is masked when it has <code>params.mask</code>, an object with <code>type</code>, <code>description</code>, <code>parameters</code>, <code>initialization</code> and <code>display</code>. Each entry of <code>parameters</code> has a <code>name</code>, a <code>prompt</code>, a <code>type</code> (<code>"edit"</code>, <code>"checkbox"</code>, <code>"popup"</code>, ...), <code>evaluate</code>, <code>tunable</code>, a <code>value</code> and, for a list, its <code>options</code>; each parameter is a variable of the block content, which hides the variable of the same name of the parent. This version runs the evaluated <code>"edit"</code> parameters whose value is a number (or a text that is a number); the other parameter types, a parameter that is not evaluated, the initialization code and the icon drawing keep their place in the file but stop the run with <code>maskFeatureUnsupported</code>. In a block file (.nblock), the mask of the block is the root key <code>mask</code>. The mask object and its parameters have no other key than those listed here. <code>params.masked</code> and <code>params.maskParameters</code> are not keys of the format: <b>NFlow.validate</b> reports them and the run does not read them. 
+
+<b>Block sample times.</b> The <code>SampleTime</code> parameter of a block is <code>-1</code> (inherited: the block runs at the base step), <code>0</code> (continuous), <code>inf</code> (constant: the block is sampled at the first step, then holds its value) or a positive period, a whole multiple of the base step. A text is evaluated on the model variables (and the mask parameters around the block): <code>"2*Ts"</code>, <code>"inf"</code>; a text that does not resolve stops the run with <code>sampleTimeUnresolved</code>, never a silent return to the base step. An offset is not supported in this version: <code>[Ts, offset]</code> with an offset other than 0 gives <code>sampleTimeOffsetUnsupported</code>, a negative value other than -1 gives <code>invalidSampleTime</code>. 
+
+<b>A signal connection, and port indexing</b> 
+
+Each entry of <b>connections</b> is a signal wire between two blocks of the same (sub)system: 
+
+- <b>from</b>, <b>to</b>: the source and target block ids. 
+- <b>fromIndex</b>, <b>toIndex</b>: the output port and the input port, as a <b>0-based</b> index. 
+
+Port indices differ between the file and the API. In the <b>file</b> they start at <b>0</b>; in the <b>scripted API</b> they start at <b>1</b>. So <code>add_line(model, 'Src/1', 'K/1')</code> (port 1 to port 1) is written in the file as <code>"fromIndex": 0, "toIndex": 0</code>. The file index is the API number minus one. A connection may also carry an optional <b>label</b> (the signal name, <b>nflow\_lineName</b>), its <b>labelOffset</b> (<code>{"x": dx, "y": dy}</code>, where the editor draws the label) and <b>points</b> (the route the editor draws: <code>[x, y]</code> pairs, <code>[x, y, 1]</code> for a point pinned by the user). 
+
+<b>Physical wires in acausal models</b> 
+
+A causal model flows one way, output to input, so a wire has a <b>from</b> and a <b>to</b>. A physical (acausal) model is different: it joins the <b>pins</b> of real components (a resistor's two ends, a mass's flange) into shared points, with no direction. The file records this with a separate top-level array, <b>physicalWires</b>, beside <b>blocks</b> and <b>connections</b>. 
+
+Each entry of <b>physicalWires</b> is one <b>node</b>: a set of pins that share a single value (electrical voltage, temperature, or position, with the matching through quantity balanced there). 
+
+- <b>pins</b>: an array of strings, each written <code>"BlockId.pinName"</code> (for example <code>"R1.p"</code>, <code>"L1.n"</code>, <code>"M1.flange"</code>). 
+
+A node always joins <b>two or more</b> pins. Successive <b>add\_line</b> calls that share a pin merge into the same node, so a <b>pins</b> array can hold three or more entries. In the acausal example below, <code>["L1.n", "C1.p", "VS.p"]</code> is one such merged junction. Two further marks of a physical model: the solver is <code>"solver": "dae"</code>, and a sensor appears in <b>both</b> arrays, because it has physical pins (in <b>physicalWires</b>) and one signal output (in <b>connections</b>). 
+
+<b>The root keys in full</b> 
+
+- <b>version</b>: a string, the authoring version (for example <code>"1.0.0"</code>). 
+- <b>format</b>: the format identifier, always <code>"nflow-3"</code>; <b>save\_system</b> and the editor always write it. A file without <b>format</b> is read as nflow-3. Any other value is refused when the file is read (<b>load\_system</b>, <b>open\_system</b>, <b>sim</b>, the editor): the earlier development formats <code>"nflow-1"</code> and <code>"nflow-2"</code> with the error <b>Nelson:nflow\_engine:unsupportedFormatVersion</b>, a block file (<code>"nblock-2"</code>) with <b>Nelson:nflow\_engine:unsupportedFormatVersion:reusableBlock</b>, and an unknown value, such as the format of a newer version, with <b>Nelson:nflow\_engine:unsupportedFormatVersion:newer</b>. 
+- <b>metadata</b>: an object recording the authoring tool, <code>"tool"</code> (<code>"Nelson nflow"</code>), and optional provenance strings: <code>"author"</code>, <code>"createdBy"</code>, <code>"created"</code>, <code>"lastSavedBy"</code> and <code>"lastSavedAt"</code>. Other entries (those of another tool) are allowed and kept. 
+- <b>license</b>, <b>comments</b>: optional strings kept with the model, its license text and free comments. They do not change the run. 
+- <b>name</b>: the model name. The loaded model identity is owned by the document and kept stable across edits. 
+- <b>blocks</b>, <b>connections</b>, <b>physicalWires</b>: the arrays described above (the last present only in physical models). 
+- <b>variables</b>: a string of model workspace definitions, empty by default: one <code>name = expression</code> per line, evaluated in order (a line sees the names defined above it, and <code>pi</code> and <code>e</code>); a line starting with <code>#</code> is a comment, and a line that does not give a finite scalar is skipped. 
+- <b>parameters</b>: an optional array of typed model parameters. Each one is an object with <code>"name"</code> and <code>"value"</code>, and optionally <code>"dataType"</code> (<code>"double"</code>, <code>"single"</code>, <code>"int8"</code> to <code>"uint64"</code>, <code>"boolean"</code>), <code>"unit"</code>, <code>"min"</code>, <code>"max"</code> and <code>"description"</code>. At simulation, the value joins the model workspace like a variable: it is checked against <b>min</b> and <b>max</b> and must be representable in its data type, otherwise the simulation stops (<b>parameterOutOfRange</b>, <b>parameterType</b>). An assignment of the same name in <b>variables</b> overrides it. SSP import and export map the parameter connectors of the root system to these parameters. 
+- <b>busTypes</b>: an optional array of the bus types used by the bus blocks. Each one is an object with a <code>"name"</code> and its <code>"members"</code>, and optionally <code>"nonvirtual"</code> (a boolean) and <code>"description"</code>. Each member has a <code>"name"</code> and optionally a <code>"type"</code> (its data type, for example <code>"double"</code>), a <code>"bus"</code> (the name of a nested bus type), <code>"complex"</code>, <code>"dims"</code>, <code>"unit"</code> and <code>"description"</code>. 
+- <b>enumTypes</b>: an optional array of enumeration types, written by SSP import. Each one is an object with a <code>"name"</code>, its <code>"literals"</code> (objects with a <code>"name"</code> and an integer <code>"value"</code>) and optionally a <code>"description"</code>. 
+- <b>startTime</b>: a number, the start time in seconds (<b>set\_param(model, 'StartTime', ...)</b>), 0 when absent. The run covers [<b>startTime</b>, <b>runtime</b>] and blocks see absolute time. Code generation requires a start time of 0. 
+- <b>runtime</b>: a number, the stop time in seconds (<b>set\_param(model, 'StopTime', ...)</b>). It must be greater than <b>startTime</b>. 
+- <b>sampleTime</b>: a number, the base sample time in seconds (<b>set\_param(model, 'SampleTime', ...)</b>). 
+- <b>solver</b>: a string naming the integration method (<b>set\_param(model, 'Solver', ...)</b>). Absent (or <code>"discrete"</code>) keeps the default fixed-step engine; physical models use <code>"dae"</code>. The NFlow names are <code>"auto"</code>, <code>"discrete"</code>, <code>"ode1"</code> to <code>"ode5"</code> (fixed step), <code>"ode23"</code>, <code>"ode45"</code>, <code>"variableNonstiff"</code>, <code>"variableStiff"</code>, <code>"cvodesAdams"</code>, <code>"cvodesBdf"</code>, <code>"dae"</code> and <code>"idas"</code> (variable step). A name of the de facto standard is kept as written: <code>"FixedStepDiscrete"</code> is <code>"discrete"</code>; <code>"ode8"</code>, <code>"ode1be"</code> (fixed step), <code>"ode23s"</code>, <code>"ode23t"</code>, <code>"ode23tb"</code> and <code>"VariableStepDiscrete"</code> (variable step) run as named; <code>"ode113"</code> runs as <code>"cvodesAdams"</code>, <code>"ode15s"</code> as <code>"cvodesBdf"</code>, <code>"daessc"</code> as <code>"idas"</code> and <code>"ode14x"</code> as <code>"ode1be"</code>, each with a <b>solverSubstituted</b> warning. Any other name is an error. 
+- <b>realTime</b>: a boolean, whether the run is paced on the wall clock (<b>EnablePacing</b>). 
+- <b>stopFcn</b>: a string of Nelson commands run in the base workspace when a simulation stops (<b>StopFcn</b>). 
+- <b>autoRoute</b>, <b>locked</b>: booleans, whether wires auto-route and whether the diagram is read-only in the editor. 
+- <b>canvasBackground</b>: a string, the canvas color in the editor (<b>ScreenColor</b>). 
+
+Only <b>format</b>, <b>blocks</b> and <b>connections</b> are required. The root has no other key than those described on this page. 
+
+Optional solver settings are stored as numbers when present: the tolerances <b>relTol</b> and <b>absTol</b>, and the step bounds <b>maxStep</b> (0 = unbounded), <b>minStep</b> and <b>initialStep</b> (0 = solver default) of a variable-step solver, set with <b>set\_param</b> as <b>RelTol</b>, <b>AbsTol</b>, <b>MaxStep</b>, <b>MinStep</b> and <b>InitialStep</b>. The optional string <b>zeroCrossControl</b> (<b>ZeroCrossControl</b>) is <code>"UseLocalSettings"</code> (the default when absent), <code>"EnableAll"</code> or <code>"DisableAll"</code>: the last one detects a zero crossing at the next major step instead of locating it between steps. The other optional solver keys (see [set_param](../nflow_engine/set_param.md) for their meaning and default) are the integers <b>maxOrder</b> (1 to 5), <b>maxConsecutiveZCs</b>, <b>maxConsecutiveMinStep</b> and <b>refine</b>, the number <b>consecutiveZCsStepRelTol</b> (> 0), the strings <b>solverJacobianMethodControl</b> (<code>"auto"</code>, <code>"SparsePerturbation"</code>, <code>"FullPerturbation"</code>), <b>maxConsecutiveZCsMsg</b> (<code>"none"</code>, <code>"warning"</code>, <code>"error"</code>), <b>enableFixedStepZeroCrossing</b> (<code>"on"</code>, <code>"off"</code>) and <b>outputOption</b> (<code>"RefineOutputTimes"</code>, <code>"AdditionalOutputTimes"</code>, <code>"SpecifiedOutputTimes"</code>), and the array of numbers <b>outputTimes</b>. A wrong value of these keys is an error that names the key. <b>FixedStep</b> and <b>SolverType</b> are not keys of the file: <b>FixedStep</b> is <b>sampleTime</b> and <b>SolverType</b> is derived from <b>solver</b> (see [set_param](../nflow_engine/set_param.md)). The timing fields <b>runtime</b> and <b>sampleTime</b> are stored as JSON <b>numbers</b>: a string such as <code>"10"</code> is an error that names the field. 
+
+Optional iterative coupling keys solve the algebraic loops formed by co-simulated FMU blocks at each step of the fixed-step engine: <b>iterativeCoupling</b> (a boolean, <code>false</code> by default) turns it on, <b>couplingMethod</b> chooses <code>"fixedPoint"</code> (the default: successive substitution) or <code>"newton"</code> (Newton iterations on the loop signals with a finite-difference Jacobian, which falls back to substitution when the Jacobian is singular), <b>couplingMaxIter</b> is the maximum number of iterations per step (10 by default) and <b>couplingTol</b> the convergence tolerance on the loop signals (1e-6 by default). A block whose <b>SampleTime</b> parameter is larger than <b>sampleTime</b> is updated at that rate (top-level blocks only). 
+
+The excerpts below are annotated; the comments are illustrative and are not part of JSON. The last two examples produce real files you can open and read. 
+
+<b>Schema.</b> The format is defined by a JSON Schema, <b>resources/schema/nflow-3.schema.json</b> in the <b>nflow\_engine</b> module. <b>NFlow.validate</b> checks a file or a loaded model against it and reports each problem with a JSON pointer. 
+
+<b>Saving.</b> <b>save\_system</b> and the editor write the keys of a loaded model in the order of the file; a key the file does not have takes the order of the format (for a block: <b>id</b>, <b>type</b>, <b>x</b>, <b>y</b>, <b>rotation</b>, <b>params</b>). The editor keeps the keys it does not manage (a <b>metadata</b> entry of another tool, a block parameter it does not know) and writes them back unchanged.
+
+## 💡 Examples
+
+Causal (signal) model: identity fields, blocks, 0-based connections, numeric run settings.
+
+```matlab
+{
+  "version": "1.0.0",
+  "format": "nflow-3",
+  "metadata": { "tool": "Nelson nflow" },
+  "name": "demo",
+  "blocks": [
+    { "id": "Sine",  "type": "Sin", "params": { "name": "Sine" },           "x": 60,  "y": 120, "rotation": 0 },
+    { "id": "Gain",  "type": "Gain", "params": { "name": "Gain", "Gain": 2 }, "x": 220, "y": 120, "rotation": 0 },
+    { "id": "Scope", "type": "Scope","params": { "name": "Scope" },          "x": 380, "y": 120, "rotation": 0 }
+  ],
+  "connections": [
+    { "from": "Sine", "to": "Gain",  "fromIndex": 0, "toIndex": 0 },
+    { "from": "Gain", "to": "Scope", "fromIndex": 0, "toIndex": 0 }
+  ],
+  "startTime": 0,
+  "runtime": 10,
+  "sampleTime": 0.01,
+  "autoRoute": true,
+  "locked": false
+}
+```
+Acausal (physical) series RLC: physicalWires joins named pins; the 3-pin node is a merged junction; solver is "dae".
+
+```matlab
+{
+  "version": "1.0.0",
+  "format": "nflow-3",
+  "metadata": { "tool": "Nelson nflow" },
+  "name": "rlc",
+  "blocks": [
+    { "id": "V1", "type": "ConstantVoltage", "params": { "name": "Vin", "V": 1 }, "x": 50,  "y": 280, "rotation": 90 },
+    { "id": "R1", "type": "Resistor",        "params": { "name": "R1", "R": 1 },  "x": 200, "y": 210, "rotation": 0  },
+    { "id": "L1", "type": "Inductor",        "params": { "name": "L1", "L": 1, "i0": 0 }, "x": 400, "y": 210, "rotation": 0 },
+    { "id": "C1", "type": "Capacitor",       "params": { "name": "C1", "C": 1, "v0": 0 }, "x": 550, "y": 280, "rotation": 90 },
+    { "id": "VS", "type": "VoltageSensor",   "params": { "name": "Vc" },          "x": 690, "y": 280, "rotation": 90 },
+    { "id": "G",  "type": "Ground",          "params": {},                        "x": 50,  "y": 400, "rotation": 90 },
+    { "id": "G2", "type": "Ground",          "params": {},                        "x": 550, "y": 400, "rotation": 90 },
+    { "id": "sc", "type": "Scope",           "params": { "name": "Scope" },       "x": 850, "y": 300, "rotation": 0 }
+  ],
+  "connections": [
+    { "from": "VS", "to": "sc", "fromIndex": 0, "toIndex": 0 }
+  ],
+  "solver": "dae",
+  "runtime": 10,
+  "sampleTime": 0.05,
+  "physicalWires": [
+    { "pins": ["V1.p", "R1.p"] },
+    { "pins": ["R1.n", "L1.p"] },
+    { "pins": ["L1.n", "C1.p", "VS.p"] },
+    { "pins": ["G.p", "V1.n"] },
+    { "pins": ["G2.p", "C1.n", "VS.n"] }
+  ]
+}
+```
+Produce a causal .nflow file and read it back to see the format for yourself.
+
+```matlab
+new_system('fmt_demo');
+add_block('nflow/source/Sin', 'fmt_demo/Sine');
+add_block('nflow/math/Gain', 'fmt_demo/Gain', 'Gain', 2);
+add_block('nflow/sink/Scope', 'fmt_demo/Scope');
+add_line('fmt_demo', 'Sine/1', 'Gain/1');
+add_line('fmt_demo', 'Gain/1', 'Scope/1');
+set_param('fmt_demo', 'StopTime', 10, 'SampleTime', 0.01);
+f = [tempdir(), 'fmt_demo.nflow'];
+save_system('fmt_demo', f);
+disp(fileread(f));
+bdclose('fmt_demo');
+```
+Produce an acausal series RLC .nflow file; the physicalWires block shows the merged node L1.n-C1.p-VS.p.
+
+```matlab
+new_system('rlc_fmt');
+add_block('nflow/acausal_electrical/ConstantVoltage', 'rlc_fmt/V1', 'V', 1);
+add_block('nflow/acausal_electrical/Resistor', 'rlc_fmt/R1', 'R', 1);
+add_block('nflow/acausal_electrical/Inductor', 'rlc_fmt/L1', 'L', 1, 'i0', 0);
+add_block('nflow/acausal_electrical/Capacitor', 'rlc_fmt/C1', 'C', 1, 'v0', 0);
+add_block('nflow/acausal_electrical/VoltageSensor', 'rlc_fmt/VS');
+add_block('nflow/acausal_electrical/Ground', 'rlc_fmt/G1');
+add_block('nflow/acausal_electrical/Ground', 'rlc_fmt/G2');
+add_line('rlc_fmt', 'V1/p', 'R1/p');
+add_line('rlc_fmt', 'R1/n', 'L1/p');
+add_line('rlc_fmt', 'L1/n', 'C1/p');
+add_line('rlc_fmt', 'C1/p', 'VS/p');
+add_line('rlc_fmt', 'G1/p', 'V1/n');
+add_line('rlc_fmt', 'C1/n', 'VS/n');
+add_line('rlc_fmt', 'G2/p', 'C1/n');
+set_param('rlc_fmt', 'StopTime', 10, 'SampleTime', 0.05, 'Solver', 'dae');
+f = [tempdir(), 'rlc_fmt.nflow'];
+save_system('rlc_fmt', f);
+disp(fileread(f));
+bdclose('rlc_fmt');
+```
+
+
+## 🔗 See also
+
+[NFlow.validate](../nflow_engine/NFlow.validate.md), [nflow_library_format](../nflow_engine/nflow_library_format.md), [nflow_build_model](../nflow_engine/nflow_build_model.md), [new_system](../nflow_engine/new_system.md), [add_block](../nflow_engine/add_block.md), [add_line](../nflow_engine/add_line.md), [set_param](../nflow_engine/set_param.md), [save_system](../nflow_engine/save_system.md), [load_system](../nflow_engine/load_system.md).
+
+## 🕔 History
+
+| Version | 📄 Description     |
+| ------- | --------------- |
+| 1.0.0   | initial version |
+| 1.1.0   | nflow-3 format: startTime key. |
+| 1.2.0   | nflow-3: the sine Frequency is in rad/s. |
+| 2.0.0   | nflow-3: the ports are the Inport / Outport blocks (no port lists), From / Goto connect signals by GotoTag; the mask of a block is params.mask.; SampleTime: -1 inherited, 0 continuous, inf constant, a text evaluated on the model variables (an unresolved text is an error). |
+| 2.1.0   | nflow-3: solver names of the de facto standard; minStep, initialStep and zeroCrossControl keys; nflow-3 is frozen: every root key and block key is described, a file in another format is refused. |
+| 2.2.0   | nflow-3: maxOrder, solverJacobianMethodControl, maxConsecutiveZCs, consecutiveZCsStepRelTol, maxConsecutiveZCsMsg, maxConsecutiveMinStep, enableFixedStepZeroCrossing, outputOption, outputTimes and refine keys (optional); ode8, ode1be, ode23s, ode23t, ode23tb and VariableStepDiscrete run as named. |
+
+<!--
+## 👤 Author
+
+Allan CORNET
+-->

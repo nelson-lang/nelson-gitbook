@@ -15,14 +15,14 @@ Obtient le rapport MException.
 
 ## 📤 Argument de sortie
 
-- report - une chaine : rapport formate de l'exception.
+- report - une chaîne : rapport formate de l'exception.
 
 ## 📄 Description
 
 
-<b>getReport</b> renvoie un rapport formate pour un objet MException. 
+<b>getReport</b> renvoie un rapport formaté pour un objet MException. 
 
-Le rapport <b>basic</b> contient le message de l'exception. Le rapport <b>extended</b> inclut des informations de diagnostic supplementaires lorsqu'elles sont disponibles.
+Le rapport <b>basic</b> contient le message de l'exception. Le rapport <b>extended</b> inclut des informations de diagnostic supplémentaires lorsqu'elles sont disponibles.
 
 ## 💡 Exemple
 

@@ -1,6 +1,6 @@
 # timer.get
 
-Obtenir les valeurs des proprietes de timer.
+Obtenir les valeurs des propriétés de timer.
 
 ## 📝 Syntaxe
 
@@ -9,22 +9,22 @@ Obtenir les valeurs des proprietes de timer.
 
 ## 📥 Argument d'entrée
 
-- t - Objet timer. Utilisez un timer scalaire pour demander toutes les proprietes.
-- PropertyName - Nom de la propriete a interroger.
+- t - Objet timer. Utilisez un timer scalaire pour demander toutes les propriétés.
+- PropertyName - Nom de la propriété a interroger.
 
 ## 📤 Argument de sortie
 
-- value - Valeur de propriete demandee.
-- values - Structure scalaire contenant les valeurs des proprietes du timer.
+- value - Valeur de propriété demandée.
+- values - Structure scalaire contenant les valeurs des propriétés du timer.
 
 ## 📄 Description
 
 
-<b>get</b> retourne la valeur d'une propriete de timer nommee. L'appel de <b>get</b> avec seulement un timer scalaire retourne une structure contenant toutes les proprietes du timer, y compris les proprietes en lecture seule comme <b>Running</b>, <b>TasksExecuted</b>, <b>AveragePeriod</b> et <b>InstantPeriod</b>.
+<b>get</b> retourne la valeur d'une propriété de timer nommée. L'appel de <b>get</b> avec seulement un timer scalaire retourne une structure contenant toutes les propriétés du timer, y compris les propriétés en lecture seule comme <b>Running</b>, <b>TasksExecuted</b>, <b>AveragePeriod</b> et <b>InstantPeriod</b>.
 
 ## 💡 Exemples
 
-Interroger une propriete puis toutes les proprietes.
+Interroger une propriété puis toutes les propriétés.
 
 ```matlab
 t = timer('Name', 'getExample', ...
@@ -34,7 +34,7 @@ delay = get(t, 'StartDelay')
 props = get(t)
 delete(t);
 ```
-Lire le nombre de taches terminees apres la fin d'un timer repete.
+Lire le nombre de tâches terminées après la fin d'un timer répète.
 
 ```matlab
 t = timer('ExecutionMode', 'fixedSpacing', ...

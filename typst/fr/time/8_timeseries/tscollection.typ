@@ -2,7 +2,7 @@
 
 = tscollection <time:8_timeseries.tscollection>
 
-Cree une collection de series temporelles alignees.
+Crée une collection de séries temporelles alignées.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Cree une collection de series temporelles alignees.
 
 == Argument d'entrée
 
-/ time: Vecteur de temps partage.
+/ time: Vecteur de temps partagé.
 / ts: Membre timeseries initial.
 / {ts1; ts2; ...}: Tableau cellulaire de membres timeseries.
 
@@ -23,9 +23,9 @@ Cree une collection de series temporelles alignees.
 
 == Description
 
-#strong[tscollection]; groupe des objets timeseries nommes sur un vecteur de temps commun.
+#strong[tscollection]; groupe des objets timeseries nommés sur un vecteur de temps commun.
 
- Les membres peuvent etre ajoutes, supprimes, reechantillonnes, selectionnes par temps et consultes par nom.
+ Les membres peuvent être ajoutés, supprimés, rééchantillonnés, sélectionnés par temps et consultes par nom.
 
 
 == Exemples

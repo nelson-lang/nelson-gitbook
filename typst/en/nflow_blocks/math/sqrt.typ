@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= sqrt <nflow_blocks:math.sqrt>
+= Sqrt <nflow_blocks:math.Sqrt>
 
 Square-root family of the input.
 
 == Syntax
 
-- #raw("Block type: sqrt");
+- #raw("Block type: Sqrt");
 
 == Input argument
 
@@ -26,7 +26,7 @@ Square-root family of the input.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Math blocks], 
-  [Type], [#raw("sqrt");], 
+  [Type], [#raw("Sqrt");], 
   [Label], [Sqrt], 
 )
  #strong[Description];
@@ -53,12 +53,12 @@ Square-root family of the input.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/math/sqrt.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/math/Sqrt.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:math.abs>)[abs];, #nlink(<nflow_blocks:math.sign>)[sign];.
+#nlink(<nflow_blocks:math.Abs>)[Abs];, #nlink(<nflow_blocks:math.Signum>)[Signum];.
 
 == History
 

@@ -166,7 +166,8 @@ Functions for indexing, dimensions, shape checks, rearrangement, and structural 
 - [histcounts2](7_indexing_dimensions/histcounts2.md) - Bivariate histogram bin counts.
 - [ind2sub](7_indexing_dimensions/ind2sub.md) - Linear index to matrix subscript values
 - [ipermute](7_indexing_dimensions/ipermute.md) - Inverse permute array dimensions.
-- [isapprox](7_indexing_dimensions/isapprox.md) - Return true if arguments are approximately equal, within the precision.
+- [isapprox](7_indexing_dimensions/isapprox.md) - Determine approximate equality, element by element.
+- [isapproxnorm](7_indexing_dimensions/isapproxnorm.md) - Determine approximate equality of whole arrays with a norm.
 - [iscolumn](7_indexing_dimensions/iscolumn.md) - Determine whether input is column vector.
 - [isdiag](7_indexing_dimensions/isdiag.md) - Checks if matrix is diagonal.
 - [isequal](7_indexing_dimensions/isequal.md) - Return true if all arguments x1, x2, ... , xn are equal (same dimensions, same values).

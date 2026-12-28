@@ -47,7 +47,7 @@ Propriétés :
 | **CDataMapping** | Méthode de mappage des couleurs : 'direct', 'scaled' (par défaut). | 
 | **CDataMode** | Mode de sélection pour CData : 'manual', 'auto' (par défaut). | 
 | **Children** | actuellement non utilisé : [] | 
-| **DiffuseStrength** | Intensité de la lumière diffuse : scalaire dans [0, 1]. | 
+| **DiffuseStrength** | Intensité de la lumière diffusé : scalaire dans [0, 1]. | 
 | **EdgeAlpha** | Transparence des arêtes : valeur scalaire dans [0, 1]. | 
 | **EdgeColor** | Couleur des arêtes : triplets RGB. | 
 | **EdgeLighting** | Effet des objets lumineux sur les arêtes : 'flat', 'gouraud' ou 'none' (par défaut). | 
@@ -63,7 +63,7 @@ Propriétés :
 | **MeshStyle** | Arêtes à afficher : 'row', 'column' ou 'both' (par défaut). | 
 | **Parent** | Parent : objet axes. | 
 | **SpecularColorReflectance** | Couleur des reflets spéculaires : scalaire dans [0, 1]. | 
-| **SpecularExponent** | Taille de la tache spéculaire : scalaire supérieur ou égal à 1. | 
+| **SpecularExponent** | Taille de la tâche spéculaire : scalaire supérieur ou égal à 1. | 
 | **SpecularStrength** | Intensité du reflet spéculaire : scalaire dans [0, 1]. | 
 | **Tag** | Identifiant de l'objet : vecteur de caractères, chaîne ou ' ' (par défaut). | 
 | **Type** | Type d'objet graphique : 'surface'. | 
@@ -119,7 +119,7 @@ axis square
 | ------- | --------------- |
 | 1.0.0   | version initiale |
 | 1.7.0   | Ajout des callbacks CreateFcn, DeleteFcn. |
-| --   | Ajout de la propriete BeingDeleted. |
+| --   | Ajout de la propriété BeingDeleted. |
 
 <!--
 ## 👤 Auteur

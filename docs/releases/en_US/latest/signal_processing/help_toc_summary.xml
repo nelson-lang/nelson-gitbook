@@ -77,12 +77,13 @@
         <keyword name="filtord" link="4_digital_filters/filtord.html" description="Digital filter order."/>
         <keyword name="fir1" link="4_digital_filters/fir1.html" description="Window-based FIR filter design."/>
         <keyword name="fir2" link="4_digital_filters/fir2.html" description="Frequency sampling FIR filter design."/>
+        <keyword name="freqspace" link="4_digital_filters/freqspace.html" description="Frequency spacing for frequency responses."/>
         <keyword name="freqz" link="4_digital_filters/freqz.html" description="Frequency response of a digital filter."/>
         <keyword name="grpdelay" link="4_digital_filters/grpdelay.html" description="Group delay of a digital filter."/>
         <keyword name="impz" link="4_digital_filters/impz.html" description="Impulse response of a digital filter."/>
         <keyword name="impzlength" link="4_digital_filters/impzlength.html" description="Length estimate for an impulse response."/>
         <keyword name="isfir" link="4_digital_filters/isfir.html" description="Determine whether a digital filter is FIR."/>
-        <keyword name="isstable" link="4_digital_filters/isstable.html" description="Determine whether a digital filter is stable."/>
+        <keyword name="isstable" link="4_digital_filters/isstable.html" description="Determine whether a digital filter or a model is stable."/>
         <keyword name="phasez" link="4_digital_filters/phasez.html" description="Phase response of a digital filter."/>
         <keyword name="sos2tf" link="4_digital_filters/sos2tf.html" description="Convert second-order sections to transfer function coefficients."/>
         <keyword name="sos2zp" link="4_digital_filters/sos2zp.html" description="Convert second-order sections to zero-pole-gain form."/>

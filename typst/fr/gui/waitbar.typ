@@ -2,7 +2,7 @@
 
 = waitbar <gui:waitbar>
 
-Cree ou met a jour une figure de progression.
+Crée ou met à jour une figure de progression.
 
 == Syntaxe
 
@@ -26,7 +26,7 @@ waitbar creates a progress figure or updates an existing one. The handle support
 
 == Exemples
 
-Creer et mettre a jour une barre d attente.
+Créer et mettre à jour une barre d attente.
 
 ``````matlab
 h = waitbar(0.25, 'Starting');
@@ -56,7 +56,7 @@ close(h)
 #table(
   columns: 2,
   table.header([Version], [Description]),
-  [2.0.0], [version aide API dialogue mise a jour.],
+  [2.0.0], [version aide API dialogue mise à jour.],
 )
 
 // Auteur: Allan CORNET

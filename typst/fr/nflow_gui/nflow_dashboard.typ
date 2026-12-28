@@ -32,7 +32,7 @@ Les blocs Dashboard fournissent des contrôles et des affichages directement sur
 
  #strong[Créer une liaison];
 
- Sélectionnez un bloc Dashboard, puis choisissez sa cible dans l'inspecteur. L'état sous le sélecteur indique #strong[Liaison valide];, #strong[Non connecté]; ou une erreur précise. Les liaisons utilisent des identifiants de blocs stables : l'enregistrement, le rechargement, le renommage, la copie et les sous-systèmes imbriqués ne dépendent pas des libellés affichés.
+ Sélectionnez un bloc Dashboard, puis choisissez sa cible dans l'inspecteur. L'état sous le sélecteur indiqué #strong[Liaison valide];, #strong[Non connecté]; ou une erreur précise. Les liaisons utilisent des identifiants de blocs stables : l'enregistrement, le rechargement, le renommage, la copie et les sous-systèmes imbriqués ne dépendent pas des libellés affichés.
 
  
 
@@ -43,7 +43,7 @@ Les blocs Dashboard fournissent des contrôles et des affichages directement sur
   [Paramètre], [Tous les contrôles sauf Callback Button], [Choisissez un bloc, un paramètre numérique réglable et éventuellement un élément scalaire. Une modification validée est visible au pas majeur suivant.], 
   [Variable], [Tous les contrôles sauf Callback Button], [Choisissez l'espace Diagram, Base ou Global, une variable numérique et éventuellement un élément scalaire.], 
 )
- Utilisez une notation d'élément à base un, par exemple #strong[(2)]; ou #strong[(2,3)];. Un champ d'élément vide sélectionne la cible complète et n'est valide que si elle est scalaire. Les blocs, ports, variables ou éléments absents, les valeurs non numériques et les cibles non réglables sont rejetés avant la simulation.
+ Utilisez une notation d'élément à base un, par exemple #strong[(2)]; ou #strong[(2,3)];. Un champ d'élément vide sélectionne la cible complète et n'est validé que si elle est scalaire. Les blocs, ports, variables ou éléments absents, les valeurs non numériques et les cibles non réglables sont rejetés avant la simulation.
 
  
 #align(center)[#image("nflow_dashboard_binding.png")]

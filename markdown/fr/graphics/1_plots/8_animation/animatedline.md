@@ -1,6 +1,6 @@
 # animatedline
 
-Creer une ligne animee.
+Créer une ligne animée.
 
 ## 📝 Syntaxe
 
@@ -12,10 +12,10 @@ Creer une ligne animee.
 
 ## 📥 Argument d'entrée
 
-- x, y, z - coordonnees numeriques: scalaires ou tableaux avec le meme nombre d'elements.
+- x, y, z - coordonnées numériques: scalaires ou tableaux avec le même nombre d'éléments.
 - ax - axes cible ou objet groupe.
-- propertyName - chaine scalaire ou vecteur de caracteres.
-- propertyValue - valeur de propriete.
+- propertyName - chaîne scalaire ou vecteur de caractères.
+- propertyValue - valeur de propriété.
 
 ## 📤 Argument de sortie
 
@@ -24,17 +24,17 @@ Creer une ligne animee.
 ## 📄 Description
 
 
-<b>animatedline</b> cree une ligne animee sans point stocke. 
+<b>animatedline</b> crée une ligne animée sans point stocké. 
 
-<b>animatedline(x, y)</b> cree une ligne animee initialisee avec des coordonnees deux dimensions. 
+<b>animatedline(x, y)</b> crée une ligne animée initialisée avec des coordonnées deux dimensions. 
 
-<b>animatedline(x, y, z)</b> cree une ligne animee initialisee avec des coordonnees trois dimensions. 
+<b>animatedline(x, y, z)</b> crée une ligne animée initialisée avec des coordonnées trois dimensions. 
 
-Utilisez <b>addpoints</b>, <b>clearpoints</b> et <b>getpoints</b> pour modifier ou lire les coordonnees stockees. 
+Utilisez <b>addpoints</b>, <b>clearpoints</b> et <b>getpoints</b> pour modifier ou lire les coordonnées stockées. 
 
-<b>MaximumNumPoints</b> limite le nombre de points stockes et conserve les points les plus recents. 
+<b>MaximumNumPoints</b> limite le nombre de points stockés et conserve les points les plus récents. 
 
-Voir [proprietes de animatedline](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.animatedline.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de animatedline](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.animatedline.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemple
 

@@ -10,9 +10,9 @@ Analyse en composantes principales probabiliste.
 ## 📄 Description
 
 
-<b>ppca</b> calcule un modele probabiliste de composantes principales pour une matrice reelle. Les valeurs manquantes codees par NaN sont estimees iterativement. 
+<b>ppca</b> calcule un modèle probabiliste de composantes principales pour une matrice réelle. Les valeurs manquantes codées par NaN sont estimées itérativement. 
 
-Les options nom-valeur supportees sont W0, v0 et Options. La structure Options peut etre creee avec statset et supporte Display, MaxIter, TolFun et TolX. 
+Les options nom-valeur supportées sont W0, v0 et Options. La structure Options peut être créée avec statset et supporte Display, MaxIter, TolFun et TolX. 
 
 La structure S contient les champs W, Xexp, Recon, v, NumIter, RMSResid et nloglk.
 

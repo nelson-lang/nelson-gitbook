@@ -2,7 +2,7 @@
 
 = stft <signal_processing:6_time_frequency_analysis.stft>
 
-Transformee de Fourier court terme.
+Transformée de Fourier court terme.
 
 == Syntaxe
 
@@ -13,22 +13,22 @@ Transformee de Fourier court terme.
 
 == Argument d'entrée
 
-/ X: vecteur d'entree.
-/ Fs: frequence d'echantillonnage. La valeur par defaut vaut 1.
-/ window: fenetre d'analyse. La valeur par defaut vaut hamming(128).
-/ overlap: longueur de recouvrement. Elle doit etre inferieure a la longueur de la fenetre.
-/ nfft: longueur FFT. Elle doit etre superieure ou egale a la longueur de la fenetre.
-/ range: plage de frequences : 'centered', 'twosided' ou 'onesided'.
+/ X: vecteur d'entrée.
+/ Fs: fréquence d'échantillonnage. La valeur par défaut vaut 1.
+/ window: fenêtre d'analyse. La valeur par défaut vaut hamming(128).
+/ overlap: longueur de recouvrement. Elle doit être inférieure à la longueur de la fenêtre.
+/ nfft: longueur FFT. Elle doit être supérieure ou égale à la longueur de la fenêtre.
+/ range: plage de fréquences : 'centered', 'twosided' ou 'onesided'.
 
 == Argument de sortie
 
-/ S: matrice de transformee court terme.
-/ F: vecteur de frequences.
+/ S: matrice de transformée court terme.
+/ F: vecteur de fréquences.
 / T: vecteur de temps.
 
 == Description
 
-#strong[stft]; decoupe le vecteur d'entree en trames fenetrees recouvrantes puis calcule une FFT par trame. La sortie peut etre centree, bilaterale ou unilaterale.
+#strong[stft]; découpe le vecteur d'entrée en trames fenêtrées recouvrantes puis calcule une FFT par trame. La sortie peut être centrée, bilaterale ou unilaterale.
 
 
 == Exemples
@@ -39,7 +39,7 @@ Transformee de Fourier court terme.
 
 ``````
 
-Afficher la transformee de Fourier a court terme.
+Afficher la transformée de Fourier a court terme.
 
 ``````matlab
 stft(sin((0:127)' * 0.2), 10, 'Window', hamming(16), 'OverlapLength', 8, 'FFTLength', 32, 'FrequencyRange', 'onesided');

@@ -20,7 +20,7 @@ Somme mobile.
 ## 📄 Description
 
 
-<b>movsum</b> calcule les sommes sur une fenetre mobile centree.
+<b>movsum</b> calcule les sommes sur une fenêtre mobile centrée.
 
 ## 💡 Exemple
 

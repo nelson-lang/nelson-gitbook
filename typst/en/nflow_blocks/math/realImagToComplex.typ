@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= realImagToComplex <nflow_blocks:math.realImagToComplex>
+= RealImagToComplex <nflow_blocks:math.RealImagToComplex>
 
 Builds a complex signal from real and imaginary inputs.
 
 == Syntax
 
-- #raw("Block type: realImagToComplex");
+- #raw("Block type: RealImagToComplex");
 
 == Input argument
 
@@ -26,14 +26,14 @@ Builds a complex signal from real and imaginary inputs.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Math blocks], 
-  [Type], [#raw("realImagToComplex");], 
+  [Type], [#raw("RealImagToComplex");], 
   [Label], [Re-Im to Complex], 
 )
  #strong[Description];
 
  Combines input port 1 (real part) and input port 2 (imaginary part) into one complex output signal.
 
- Complexity is a per-port attribute orthogonal to the numeric type: the complex signal flows through the complex-aware math blocks (gain, sum, mult, divide, negate, conjugate) and the routing blocks, and back to real signals through #raw("complexToRealImag");, #raw("complexToMagnitudeAngle"); or #raw("abs"); (magnitude).
+ Complexity is a per-port attribute orthogonal to the numeric type: the complex signal flows through the complex-aware math blocks (Gain, Sum, Product, UnaryMinus, Math with Function "conj") and the routing blocks, and back to real signals through #raw("ComplexToRealImag");, #raw("ComplexToMagnitudeAngle"); or #raw("Abs"); (magnitude).
 
  This page describes the native runtime behavior observed in the module C++ sources. Declared phases indicate when the simulation engine calls the block.
 
@@ -52,7 +52,7 @@ Builds a complex signal from real and imaginary inputs.
 
 == See also
 
-#nlink(<nflow_blocks:math.complexToRealImag>)[complexToRealImag];, #nlink(<nflow_blocks:math.magnitudeAngleToComplex>)[magnitudeAngleToComplex];, #nlink(<nflow_blocks:math.conjugate>)[conjugate];.
+#nlink(<nflow_blocks:math.ComplexToRealImag>)[ComplexToRealImag];, #nlink(<nflow_blocks:math.MagnitudeAngleToComplex>)[MagnitudeAngleToComplex];, #nlink(<nflow_blocks:math.Math>)[Math];.
 
 == History
 

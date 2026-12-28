@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">ClassificationTree</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Modele d'arbre de classification.</div></div>
+<div class="section syntax-section"><div class="subtitle">Modèle d'arbre de classification.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -38,15 +38,15 @@ label = predict(mdl, Xnew)
 </tr>
 <tr>
 <td class="param-name">X</td>
-<td>matrice numerique : les lignes sont les observations et les colonnes sont les predicteurs.</td>
+<td>matrice numérique : les lignes sont les observations et les colonnes sont les prédicteurs.</td>
 </tr>
 <tr>
 <td class="param-name">Y</td>
-<td>vecteur : etiquettes de classes, une etiquette pour chaque ligne de X.</td>
+<td>vecteur : étiquettes de classes, une étiquette pour chaque ligne de X.</td>
 </tr>
 <tr>
 <td class="param-name">Name, Value</td>
-<td>arguments nom-valeur optionnels acceptes par la fonction d'ajustement correspondante.</td>
+<td>arguments nom-valeur optionnels acceptés par la fonction d'ajustement correspondante.</td>
 </tr>
 </table>
 </div>
@@ -60,15 +60,15 @@ label = predict(mdl, Xnew)
 </tr>
 <tr>
 <td class="param-name">mdl</td>
-<td>objet modele de classification renvoye par la fonction d'ajustement.</td>
+<td>objet modèle de classification renvoyé par la fonction d'ajustement.</td>
 </tr>
 <tr>
 <td class="param-name">label</td>
-<td>etiquettes de classes predites pour de nouvelles observations.</td>
+<td>étiquettes de classes prédites pour de nouvelles observations.</td>
 </tr>
 <tr>
 <td class="param-name">score</td>
-<td>scores de classes ou valeurs apparentees aux probabilites a posteriori lorsque le modele les fournit.</td>
+<td>scores de classes ou valeurs apparentées aux probabilités a posteriori lorsque le modèle les fournit.</td>
 </tr>
 </table>
 </div>
@@ -76,15 +76,15 @@ label = predict(mdl, Xnew)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>ClassificationTree stocke un arbre de classification construit a partir de predicteurs et d'etiquettes de classes.</p>
-    <p>Creez cet objet avec fitctree. Utilisez predict pour classer de nouvelles observations.</p>
+    <p>ClassificationTree stocke un arbre de classification construit à partir de prédicteurs et d'étiquettes de classes.</p>
+    <p>Créez cet objet avec fitctree. Utilisez predict pour classer de nouvelles observations.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Entrainer un arbre de classification et classer deux observations.</div>
+<div class="example-title">Entraîner un arbre de classification et classer deux observations.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">X = [0 0; 0 1; 1 0; 5 5; 5 6; 6 5];
 Y = [1; 1; 1; 2; 2; 2];

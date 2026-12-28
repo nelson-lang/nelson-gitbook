@@ -33,6 +33,8 @@ Ouvrir un fichier dans Nelson.
 
  Les fonctions #strong[fprintf];, #strong[fgetl];, #strong[fgets];,#strong[fread]; et#strong[fwrite]; utilisent l'encodage des caractères défini pour les opérations de lecture\/écriture suivantes.
 
+ Des identificateurs de fichier sur des entrées ZIP, des entrées tar, des données gzip et des données Zstandard sont fournis par #strong[nelson.io.zip.fopen];, #strong[nelson.io.tar.fopen]; (ou la méthode #strong[fopen]; de #strong[nelson.io.TarArchive];), #strong[nelson.io.gzip.fopen]; et #strong[nelson.io.zstd.fopen]; ; les mêmes fonctions de fichier s'y appliquent.
+
 
 == Exemples
 
@@ -58,14 +60,14 @@ F = fopen(filename, 'wt', 'n', 'windows-1251');
 W = fwrite(F, TEXT_REF, 'char')
 fclose(F);
 F = fopen(filename, 'rt', 'n', 'windows-1251');
-TXT_READ = fread(F, '*char')
+TXT_READ = fread(F, '*char')'
 fclose(F);
 ``````
 
 
 == Voir aussi
 
-#nlink(<stream_manager:fclose>)[fclose];, #nlink(<stream_manager:feof>)[feof];.
+#nlink(<stream_manager:fclose>)[fclose];, #nlink(<stream_manager:feof>)[feof];, #nlink(<file_archiver:nelson_io_zip>)[nelson.io.zip];, #nlink(<file_archiver:nelson_io_zstd>)[nelson.io.zstd];, #nlink(<file_archiver:nelson_io_gzip>)[nelson.io.gzip];, #nlink(<file_archiver:nelson_io_tar>)[nelson.io.tar];.
 
 == Historique
 
@@ -73,6 +75,7 @@ fclose(F);
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
+  [2.0.0], [identificateurs de fichier sur des entrées ZIP, des entrées tar, des données gzip et Zstandard],
 )
 
 // Auteur: Allan CORNET

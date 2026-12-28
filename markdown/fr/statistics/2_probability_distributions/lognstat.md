@@ -8,8 +8,8 @@ Moyenne et variance lognormales
 
 ## 📥 Argument d'entrée
 
-- mu - scalaire reel ou tableau : moyenne des valeurs logarithmiques.
-- sigma - scalaire non negatif ou tableau : ecart-type des valeurs logarithmiques.
+- mu - scalaire réel ou tableau : moyenne des valeurs logarithmiques.
+- sigma - scalaire non négatif ou tableau : écart-type des valeurs logarithmiques.
 
 ## 📤 Argument de sortie
 
@@ -19,7 +19,7 @@ Moyenne et variance lognormales
 ## 📄 Description
 
 
-<b>lognstat</b> renvoie la moyenne et la variance element par element de lois lognormales.
+<b>lognstat</b> renvoie la moyenne et la variance élément par élément de lois lognormales.
 
 ## 💡 Exemple
 

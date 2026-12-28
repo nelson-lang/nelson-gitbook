@@ -39,7 +39,7 @@ go = sgtitle(...)
 </tr>
 <tr>
 <td class="param-name">text</td>
-<td>Texte a afficher.</td>
+<td>Texte à afficher.</td>
 </tr>
 <tr>
 <td class="param-name">target</td>
@@ -47,11 +47,11 @@ go = sgtitle(...)
 </tr>
 <tr>
 <td class="param-name">propertyName</td>
-<td>Nom de propriete de l'objet texte.</td>
+<td>Nom de propriété de l'objet texte.</td>
 </tr>
 <tr>
 <td class="param-name">propertyValue</td>
-<td>Valeur de propriete de l'objet texte.</td>
+<td>Valeur de propriété de l'objet texte.</td>
 </tr>
 </table>
 </div>
@@ -74,6 +74,7 @@ go = sgtitle(...)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p><b>sgtitle</b> ajoute un titre commun au tiled layout courant s'il existe. Sinon, il ajoute un titre commun au-dessus des axes subplot de la figure courante.</p>
+    <p>Sa <b>FontSize</b> automatique augmente par demi-points de 11 à 15 avec la taille de la figure. La grille des subplots se resserre vers le bas de la figure jusqu'à ce que les titres et étiquettes de graduation de sa rangée du haut tiennent sous le titre commun.</p>
   </div>
 </div>
 <div class="section">
@@ -97,7 +98,7 @@ sgtitle('Titre de la grille')</code></pre>
 <img src="./sgtitle_1.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Definir les proprietes du titre commun.</div>
+<div class="example-title">Définir les propriétés du titre commun.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 subplot(2, 1, 1)

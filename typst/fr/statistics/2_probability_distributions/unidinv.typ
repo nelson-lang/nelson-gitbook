@@ -2,7 +2,7 @@
 
 = unidinv <statistics:2_probability_distributions.unidinv>
 
-Inverse de repartition uniforme discrete
+Inverse de répartition uniforme discrète
 
 == Syntaxe
 
@@ -10,16 +10,16 @@ Inverse de repartition uniforme discrete
 
 == Argument d'entrée
 
-/ p: probabilites dans l'intervalle \[0, 1\].
+/ p: probabilités dans l'intervalle \[0, 1\].
 / n: scalaire entier positif ou tableau : valeur maximale.
 
 == Argument de sortie
 
-/ x: valeurs inverses.
+/ x: valeurs inversés.
 
 == Description
 
-#strong[unidinv]; calcule l'inverse de repartition de la loi uniforme discrete sur les entiers de 1 a #strong[n];.
+#strong[unidinv]; calcule l'inverse de répartition de la loi uniforme discrète sur les entiers de 1 a #strong[n];.
 
 
 == Exemple

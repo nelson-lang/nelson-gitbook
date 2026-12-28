@@ -12,7 +12,7 @@ Recherche du point le plus proche
 ## 📄 Description
 
 
-<b>dsearchn</b> retourne le point le plus proche dans <b>P</b> pour chaque point de requete.
+<b>dsearchn</b> retourne le point le plus proche dans <b>P</b> pour chaque point de requête.
 
 ## 💡 Exemple
 

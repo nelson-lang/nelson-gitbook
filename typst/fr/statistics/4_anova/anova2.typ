@@ -13,9 +13,9 @@ Analyse de variance a deux facteurs.
 
 == Description
 
-#strong[anova2]; effectue une analyse de variance equilibree a deux facteurs. Les lignes representent les niveaux du facteur ligne et les colonnes les niveaux du facteur colonne.
+#strong[anova2]; effectue une analyse de variance équilibrée a deux facteurs. Les lignes représentent les niveaux du facteur ligne et les colonnes les niveaux du facteur colonne.
 
- Lorsque #strong[reps]; est superieur a un, chaque niveau du facteur ligne occupe #strong[reps]; lignes consecutives. Les p-values retournees testent les colonnes, les lignes et l'interaction. Sans repetition, l'interaction n'est pas estimee.
+ Lorsque #strong[reps]; est supérieur à un, chaque niveau du facteur ligne occupé #strong[reps]; lignes consécutives. Les p-values retournées testent les colonnes, les lignes et l'interaction. Sans repetition, l'interaction n'est pas estimée.
 
  #strong[displayopt]; peut valoir #strong['on']; ou #strong['off'];.
 

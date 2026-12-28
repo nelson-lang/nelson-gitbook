@@ -60,6 +60,8 @@ Random Number Generator.
 
 <b>rng(s)</b> restores the settings of the random number generator using a previous struct returned by<b>s = rng</b>. <b>rng(stream)</b> restores the generator from a <b>RandStream</b> object. 
 
+After an older syntax such as rand('state', k) or randn('seed', k), the Type of s is 'Legacy' and its State holds the separate states of rand and randn. rng(seed) and rng('shuffle') then fail: use rng('default') or rng(seed, generator) first. 
+
  
 
 Available generators are: 

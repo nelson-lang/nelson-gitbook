@@ -2,7 +2,7 @@
 
 = class <types:class>
 
-Renvoie le nom de classe d'une variable ou cree un objet nomme ancien style.
+Renvoie le nom de classe d'une variable ou crée un objet nomme ancien style.
 
 == Syntaxe
 
@@ -13,34 +13,34 @@ Renvoie le nom de classe d'une variable ou cree un objet nomme ancien style.
 
 / var: une variable
 / st: une structure
-/ className: un nom de classe sous forme de chaine
+/ className: un nom de classe sous forme de chaîne
 
 == Argument de sortie
 
-/ name: une chaine
+/ name: une chaîne
 / obj: un objet ancien style de type #strong[className]; base sur la structure #strong[st];
 
 == Description
 
 #strong[class(var)]; renvoie le nom de classe de #strong[var];.
 
- Pour les tableaux sparse, #strong[class]; renvoie la classe de valeur stockee, par exemple #strong[double]; ou #strong[logical];. Utiliser #strong[issparse]; pour tester le stockage sparse.
+ Pour les tableaux sparse, #strong[class]; renvoie la classe de valeur stockée, par exemple #strong[double]; ou #strong[logical];. Utiliser #strong[issparse]; pour tester le stockage sparse.
 
- Pour les objets classdef valeur et handle, #strong[class]; renvoie le nom de la classe classdef, avec le paquet si necessaire.
+ Pour les objets classdef valeur et handle, #strong[class]; renvoie le nom de la classe classdef, avec le paquet si nécessaire.
 
- #strong[class(st, className)]; conserve la creation d'objets Nelson ancien style et reste independant des definitions classdef.
+ #strong[class(st, className)]; conserve la création d'objets Nelson ancien style et reste independant des définitions classdef.
 
 
 == Exemples
 
-Renvoie le nom d'une classe integree.
+Renvoie le nom d'une classe intégrée.
 
 ``````matlab
 A = 3;
 name = class(A)
 ``````
 
-Renvoie la classe de valeur stockee d'un tableau sparse.
+Renvoie la classe de valeur stockée d'un tableau sparse.
 
 ``````matlab
 S = sparse([2 0 3]);
@@ -76,7 +76,7 @@ delete(h)
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
   [2.0.0], [comportement des objets classdef valeur et handle documente],
-  [2.0.0], [les tableaux sparse indiquent leur classe de valeur stockee],
+  [2.0.0], [les tableaux sparse indiquent leur classe de valeur stockée],
 )
 
 // Auteur: Allan CORNET

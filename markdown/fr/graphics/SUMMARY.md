@@ -27,7 +27,7 @@
       - [contourc](1_plots/3_contour_plots/contourc.md)
       - [contourf](1_plots/3_contour_plots/contourf.md)
       - [fcontour](1_plots/3_contour_plots/fcontour.md)
-    - Graphiques de distribution de donnees
+    - Graphiques de distribution de données
       - [binscatter](1_plots/4_data_distribution_plots/binscatter.md)
       - [boxchart](1_plots/4_data_distribution_plots/boxchart.md)
       - [boxplot](1_plots/4_data_distribution_plots/boxplot.md)
@@ -67,7 +67,7 @@
       - [streamribbon](1_plots/5_vector_fields/streamribbon.md)
       - [streamslice](1_plots/5_vector_fields/streamslice.md)
       - [streamtube](1_plots/5_vector_fields/streamtube.md)
-    - Graphiques de donnees discretes
+    - Graphiques de données discrètes
       - [bar](1_plots/6_discrete_data_plots/bar.md)
       - [bar3](1_plots/6_discrete_data_plots/bar3.md)
       - [bar3h](1_plots/6_discrete_data_plots/bar3h.md)
@@ -129,12 +129,19 @@
       - [cla](2_graphics_objects/1_object_management/cla.md)
       - [clf](2_graphics_objects/1_object_management/clf.md)
       - [close](2_graphics_objects/1_object_management/close.md)
+      - [copyobj](2_graphics_objects/1_object_management/copyobj.md)
       - [figure](2_graphics_objects/1_object_management/figure.md)
       - [findall](2_graphics_objects/1_object_management/findall.md)
+      - [findfigs](2_graphics_objects/1_object_management/findfigs.md)
       - [findobj](2_graphics_objects/1_object_management/findobj.md)
       - [gca](2_graphics_objects/1_object_management/gca.md)
+      - [gcbf](2_graphics_objects/1_object_management/gcbf.md)
+      - [gcbo](2_graphics_objects/1_object_management/gcbo.md)
       - [gcf](2_graphics_objects/1_object_management/gcf.md)
+      - [gco](2_graphics_objects/1_object_management/gco.md)
       - [getappdata](2_graphics_objects/1_object_management/getappdata.md)
+      - [getpixelposition](2_graphics_objects/1_object_management/getpixelposition.md)
+      - [gobjects](2_graphics_objects/1_object_management/gobjects.md)
       - [groot](2_graphics_objects/1_object_management/groot.md)
       - [hggroup](2_graphics_objects/1_object_management/hggroup.md)
       - [hold](2_graphics_objects/1_object_management/hold.md)
@@ -146,9 +153,11 @@
       - [ishold](2_graphics_objects/1_object_management/ishold.md)
       - [makehgtform](2_graphics_objects/1_object_management/makehgtform.md)
       - [newplot](2_graphics_objects/1_object_management/newplot.md)
+      - [rendererinfo](2_graphics_objects/1_object_management/rendererinfo.md)
       - [rmappdata](2_graphics_objects/1_object_management/rmappdata.md)
       - [rotate](2_graphics_objects/1_object_management/rotate.md)
       - [setappdata](2_graphics_objects/1_object_management/setappdata.md)
+      - [setpixelposition](2_graphics_objects/1_object_management/setpixelposition.md)
       - [shg](2_graphics_objects/1_object_management/shg.md)
     - Objets de disposition
       - [nexttile](2_graphics_objects/2_layout_objects/nexttile.md)
@@ -157,6 +166,11 @@
       - [tilenum](2_graphics_objects/2_layout_objects/tilenum.md)
       - [tilerowcol](2_graphics_objects/2_layout_objects/tilerowcol.md)
     - Objets d'interface utilisateur
+      - [addStyle](2_graphics_objects/3_ui_controls/addStyle.md)
+      - [collapse](2_graphics_objects/3_ui_controls/collapse.md)
+      - [expand](2_graphics_objects/3_ui_controls/expand.md)
+      - [removeStyle](2_graphics_objects/3_ui_controls/removeStyle.md)
+      - [sendEventToHTMLSource](2_graphics_objects/3_ui_controls/sendEventToHTMLSource.md)
       - [uiaxes](2_graphics_objects/3_ui_controls/uiaxes.md)
       - [uibutton](2_graphics_objects/3_ui_controls/uibutton.md)
       - [uibuttongroup](2_graphics_objects/3_ui_controls/uibuttongroup.md)
@@ -178,6 +192,7 @@
       - [uiradiobutton](2_graphics_objects/3_ui_controls/uiradiobutton.md)
       - [uislider](2_graphics_objects/3_ui_controls/uislider.md)
       - [uispinner](2_graphics_objects/3_ui_controls/uispinner.md)
+      - [uistyle](2_graphics_objects/3_ui_controls/uistyle.md)
       - [uiswitch](2_graphics_objects/3_ui_controls/uiswitch.md)
       - [uitab](2_graphics_objects/3_ui_controls/uitab.md)
       - [uitabgroup](2_graphics_objects/3_ui_controls/uitabgroup.md)
@@ -186,7 +201,7 @@
       - [uitogglebutton](2_graphics_objects/3_ui_controls/uitogglebutton.md)
       - [uitree](2_graphics_objects/3_ui_controls/uitree.md)
       - [uitreenode](2_graphics_objects/3_ui_controls/uitreenode.md)
-    - Proprietes des objets graphiques
+    - Propriétés des objets graphiques
       - [animatedline properties](2_graphics_objects/4_properties/nelson.graphics.animatedline.properties.md)
       - [annotation arrow properties](2_graphics_objects/4_properties/nelson.graphics.annotation.arrow.properties.md)
       - [annotation doublearrow properties](2_graphics_objects/4_properties/nelson.graphics.annotation.doublearrow.properties.md)
@@ -243,7 +258,7 @@
       - [uimenu properties](2_graphics_objects/4_properties/nelson.graphics.uimenu.properties.md)
       - [violinplot properties](2_graphics_objects/4_properties/nelson.graphics.violinplot.properties.md)
       - [wordcloud properties](2_graphics_objects/4_properties/nelson.graphics.wordcloud.properties.md)
-  - Etiquettes et style
+  - Étiquettes et style
     - Apparence des axes
       - [axis](3_labels_styling/1_axes_appearance/axis.md)
       - [box](3_labels_styling/1_axes_appearance/box.md)
@@ -309,7 +324,7 @@
       - [shading](3_labels_styling/2_color_styling/shading.md)
       - [theme](3_labels_styling/2_color_styling/theme.md)
       - [validatecolor](3_labels_styling/2_color_styling/validatecolor.md)
-    - Interactions, vues camera et eclairage
+    - Interactions, vues caméra et éclairage
       - [axtoolbar](3_labels_styling/3_interactions_camera_lighting/axtoolbar.md)
       - [camdolly](3_labels_styling/3_interactions_camera_lighting/camdolly.md)
       - [camlight](3_labels_styling/3_interactions_camera_lighting/camlight.md)
@@ -338,7 +353,7 @@
       - [waitfor](3_labels_styling/3_interactions_camera_lighting/waitfor.md)
       - [waitforbuttonpress](3_labels_styling/3_interactions_camera_lighting/waitforbuttonpress.md)
       - [zoom](3_labels_styling/3_interactions_camera_lighting/zoom.md)
-    - Etiquettes et annotations
+    - Étiquettes et annotations
       - [annotation](3_labels_styling/4_labels_annotations/annotation.md)
       - [colorbar](3_labels_styling/4_labels_annotations/colorbar.md)
       - [legend](3_labels_styling/4_labels_annotations/legend.md)

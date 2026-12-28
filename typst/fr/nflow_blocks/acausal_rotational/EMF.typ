@@ -5,7 +5,7 @@
 
 #block-icon(image("EMF.svg"))
 
-Convertisseur electromecanique (moteur\/generateur) : force contre-electromotrice v \= k w, couple tau \= k i.
+Convertisseur électromécanique (moteur\/générateur) : force contre-électromotrice v \= k w, couple tau \= k i.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Convertisseur electromecanique (moteur\/generateur) : force contre-electromotric
 
 == Argument d'entrée
 
-/ broches physiques: 3 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 3 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Convertisseur electromecanique (moteur\/generateur) : force contre-electromotric
 
 == Description
 
-Composant acausal (Rotation (acausal)). Convertisseur electromecanique (moteur\/generateur) : force contre-electromotrice v \= k w, couple tau \= k i.
+Composant acausal (Rotation (acausal)). Convertisseur électromécanique (moteur\/générateur) : force contre-électromotrice v \= k w, couple tau \= k i.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Rotation (acausal)], 
+  [Bibliothèque], [Rotation (acausal)], 
   [Type], [#raw("EMF");], 
-  [Libelle], [EMF], 
-  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [EMF], 
+  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

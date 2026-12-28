@@ -1,6 +1,6 @@
 # nflow
 
-Lance l'editeur nflow, eventuellement sur un fichier modele.
+Lance l'éditeur nflow, éventuellement sur un fichier modèle.
 
 ## 📝 Syntaxe
 
@@ -10,24 +10,28 @@ Lance l'editeur nflow, eventuellement sur un fichier modele.
 
 ## 📥 Argument d'entrée
 
-- file - un vecteur de caracteres : le chemin d'un fichier modele <b>.nflow</b> a ouvrir dans l'editeur. Omis, l'editeur s'ouvre sur un modele vide.
+- file - un vecteur de caractères : le chemin d'un fichier modèle <b>.nflow</b> a ouvrir dans l'éditeur. Omis, l'éditeur s'ouvre sur un modèle vide.
 
 ## 📤 Argument de sortie
 
-- h - un handle vers la fenetre d'editeur ouverte.
+- h - un handle vers la fenêtre d'éditeur ouverte.
 
 ## 📄 Description
 
 
-<b>nflow</b> ouvre l'editeur nflow, un editeur de diagrammes base navigateur pour construire et simuler des modeles. Appele sans argument, il s'ouvre sur un modele vide ; appele avec un fichier <b>.nflow</b>, il ouvre ce modele. 
+<b>nflow</b> ouvre l'éditeur nflow, un éditeur de diagrammes base navigateur pour construire et simuler des modèles. Appele sans argument, il s'ouvre sur un modèle vide ; appele avec un fichier <b>.nflow</b>, il ouvre ce modèle. 
 
-<b>nflow</b> est le lanceur bas niveau. Pour ouvrir un modele deja charge en memoire (par nom ou par handle), ou une archive <b>.ssp</b>, utilisez <b>open\_system</b>, qui resout ces entrees puis ouvre l'editeur. 
+<b>nflow</b> est le lanceur bas niveau. Pour ouvrir un modèle déjà chargé en mémoire (par nom ou par handle), ou une archive <b>.ssp</b>, utilisez <b>open\_system</b>, qui résout ces entrées puis ouvre l'éditeur. 
 
-L'editeur travaille sur le modele avec lequel il a ete ouvert ; les modifications faites cote script pendant que la fenetre est ouverte ne lui sont pas transmises en direct.
+L'éditeur travaille sur le modèle avec lequel il a été ouvert ; les modifications faites cote script pendant que la fenêtre est ouverte ne lui sont pas transmises en direct. 
+
+Pour ajuster une constante, un gain ou une annotation à son texte, faites un clic droit sur le bloc puis choisissez <b>Fit Block to Content</b>. Les connexions sont conservées et la modification peut être annulée ou rétablie. 
+
+Les blocs et les types de données pris en charge dépendent de l'opération et de la cible de simulation ou de génération de code. Consultez l'aide de chaque bloc avant d'utiliser un modèle avec un autre outil.
 
 ## 💡 Exemple
 
-Ouvrir un editeur vide, puis un fichier modele
+Ouvrir un éditeur vide, puis un fichier modèle
 
 ```matlab
 nflow();

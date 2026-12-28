@@ -2,7 +2,7 @@
 
 = area <graphics:1_plots.7_surfaces_volumes_polygons.area>
 
-Creer des graphes d'aires.
+Créer des graphes d'aires.
 
 == Syntaxe
 
@@ -15,9 +15,9 @@ Creer des graphes d'aires.
 
 == Argument d'entrée
 
-/ X: Coordonnees x.
-/ Y: Donnees d'aire. Les colonnes d'une matrice creent des objets area empiles.
-/ basevalue: Valeur de base. Par defaut : 0.
+/ X: Coordonnées x.
+/ Y: Données d'aire. Les colonnes d'une matrice créent des objets area empiles.
+/ basevalue: Valeur de base. Par défaut : 0.
 
 == Argument de sortie
 
@@ -25,9 +25,9 @@ Creer des graphes d'aires.
 
 == Description
 
-#strong[area]; cree un objet graphique area natif par colonne de donnees. Les objets area utilisent un rendu par polygones remplis et acceptent les proprietes de face, bord, ligne, alpha, valeur de base et interaction.
+#strong[area]; crée un objet graphique area natif par colonne de données. Les objets area utilisent un rendu par polygones remplis et acceptent les propriétés de face, bord, ligne, alpha, valeur de base et interaction.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.area.properties>)[proprietes de area]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.area.properties>)[proprietes de area]; pour la liste complète des propriétés.
 
 
 == Exemple

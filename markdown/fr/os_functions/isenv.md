@@ -1,6 +1,6 @@
 # isenv
 
-Determine si une variable d'environnement existe.
+Détermine si une variable d'environnement existe.
 
 ## 📝 Syntaxe
 
@@ -8,18 +8,18 @@ Determine si une variable d'environnement existe.
 
 ## 📥 Argument d'entrée
 
-- env\_name - chaine scalaire, vecteur de caracteres, tableau de chaines, tableau de cellules de vecteurs de caracteres : nom de la variable d'environnement.
+- env\_name - chaîne scalaire, vecteur de caractères, tableau de chaînes, tableau de cellules de vecteurs de caractères : nom de la variable d'environnement.
 
 ## 📤 Argument de sortie
 
-- tf - logique : true si la variable d'environnement est definie, false sinon.
+- tf - logique : true si la variable d'environnement est définie, false sinon.
 
 ## 📄 Description
 
 
-<b>isenv</b> renvoie <b>true</b> si la variable d'environnement <b>env\_name</b> est definie dans l'environnement du processus courant, meme si sa valeur est vide. 
+<b>isenv</b> renvoie <b>true</b> si la variable d'environnement <b>env\_name</b> est définie dans l'environnement du processus courant, même si sa valeur est vide. 
 
-Si <b>env\_name</b> est un tableau de chaines ou un tableau de cellules non scalaire, alors <b>tf</b> a les memes dimensions que <b>env\_name</b>.
+Si <b>env\_name</b> est un tableau de chaînes ou un tableau de cellules non scalaire, alors <b>tf</b> a les mêmes dimensions que <b>env\_name</b>.
 
 ## 💡 Exemple
 

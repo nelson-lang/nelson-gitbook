@@ -1,6 +1,6 @@
 # gevinv
 
-Inverse de repartition de loi extreme generalisee
+Inverse de répartition de loi extrême généralisée
 
 ## 📝 Syntaxe
 
@@ -8,10 +8,10 @@ Inverse de repartition de loi extreme generalisee
 
 ## 📥 Argument d'entrée
 
-- p - tableau reel dans [0, 1] : probabilites.
-- k - tableau reel : parametre de forme.
-- sigma - tableau reel positif : parametre d'echelle.
-- mu - tableau reel : parametre de position.
+- p - tableau réel dans [0, 1] : probabilités.
+- k - tableau réel : paramètre de forme.
+- sigma - tableau réel positif : paramètre d'échelle.
+- mu - tableau réel : paramètre de position.
 
 ## 📤 Argument de sortie
 
@@ -20,7 +20,7 @@ Inverse de repartition de loi extreme generalisee
 ## 📄 Description
 
 
-<b>gevinv</b> calcule les quantiles de loi extreme generalisee element par element.
+<b>gevinv</b> calcule les quantiles de loi extrême généralisée élément par élément.
 
 ## 💡 Exemple
 

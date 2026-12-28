@@ -2,7 +2,7 @@
 
 = renamecats <categorical:renamecats>
 
-Renommer les categories d'un tableau categoriel.
+Renommer les catégories d'un tableau catégoriel.
 
 == Syntaxe
 
@@ -11,30 +11,30 @@ Renommer les categories d'un tableau categoriel.
 
 == Argument d'entrée
 
-/ A: Tableau categoriel d'entree.
-/ oldNames: Noms de categories existantes a renommer.
-/ newNames: Nouveaux noms. Avec deux entrees, il faut fournir un nom pour chaque categorie.
+/ A: Tableau catégoriel d'entrée.
+/ oldNames: Noms de catégories existantes a renommer.
+/ newNames: Nouveaux noms. Avec deux entrées, il faut fournir un nom pour chaque catégorie.
 
 == Argument de sortie
 
-/ B: Tableau categoriel dont les noms de categories ont ete modifies sans changer les codes.
+/ B: Tableau catégoriel dont les noms de catégories ont été modifiés sans changer les codes.
 
 == Description
 
-#strong[renamecats]; modifie les libelles de categories tout en conservant les elements dans leurs categories.
+#strong[renamecats]; modifie les libellés de catégories tout en conservant les éléments dans leurs catégories.
 
- Les nouveaux noms doivent etre valides et uniques apres l'operation.
+ Les nouveaux noms doivent être validés et uniques après l'opération.
 
 
 == Exemples
 
-Renommer une categorie.
+Renommer une catégorie.
 
 ``````matlab
 A = categorical({'red','blue'}); B = renamecats(A, 'red', 'rouge'); categories(B)
 ``````
 
-Renommer toutes les categories.
+Renommer toutes les catégories.
 
 ``````matlab
 A = categorical({'red','blue'}); B = renamecats(A, {'bleu','rouge'}); categories(B)

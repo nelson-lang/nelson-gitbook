@@ -20,4 +20,4 @@ Une installation OpenModelica fonctionnelle est nécessaire. Les erreurs de comp
 
 ## 🔗 Voir aussi
 
-[modelicaToFmu](../../nflow_fmi/modelicaToFmu.md).
+[NFlow.modelica.toFmu](../../nflow_fmi/NFlow.modelica.toFmu.md).

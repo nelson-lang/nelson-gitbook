@@ -9,6 +9,7 @@
       <keyword name="checkupdate" link="checkupdate.html" description="Vérifier la mise à jour de l'application Nelson"/>
       <keyword name="repo" link="repo.html" description="Outil de gestion de dépôt Git pour Nelson"/>
       <keyword name="urlencode" link="urlencode.html" description="Remplacer les caractères spéciaux dans les URLs par des séquences d'échappement."/>
+      <keyword name="webREST" link="webREST.html" description="Requête HTTP de bas niveau utilisée par webread, webwrite et websave."/>
       <keyword name="weboptions" link="weboptions.html" description="Spécifier les paramètres pour les services web RESTful"/>
       <keyword name="webread" link="webread.html" description="Lire des données depuis un service web RESTful vers une variable Nelson"/>
       <keyword name="websave" link="websave.html" description="Enregistrer les données d'un service web RESTful dans un fichier"/>

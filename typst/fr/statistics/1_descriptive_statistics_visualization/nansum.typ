@@ -13,11 +13,11 @@ Somme, en ignorant les valeurs NaN.
 
 == Description
 
-#strong[nansum]; calcule la somme apres suppression des valeurs #strong[NaN]; de chaque tranche traitee ; une tranche uniquement composee de #strong[NaN]; a pour somme #strong[0];.
+#strong[nansum]; calcule la somme après suppression des valeurs #strong[NaN]; de chaque tranche traitée ; une tranche uniquement composée de #strong[NaN]; a pour somme #strong[0];.
 
- La dimension de travail par defaut est la premiere dimension non singuliere.
+ La dimension de travail par défaut est la première dimension non singulière.
 
- Equivalent a #strong[sum(X, ..., 'omitnan')];.
+ Équivalent à #strong[sum(X, ..., 'omitnan')];.
 
 
 == Exemple

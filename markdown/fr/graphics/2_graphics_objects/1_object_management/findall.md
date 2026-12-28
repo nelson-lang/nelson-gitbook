@@ -13,20 +13,20 @@ Trouve des objets graphiques, y compris les handles caches.
 ## 📥 Argument d'entrée
 
 - objhandles - objet graphique ou tableau d'objets graphiques depuis lesquels chercher.
-- prop - nom de propriete sous forme de vecteur de caracteres ou chaine scalaire.
-- value - valeur de propriete a rechercher.
-- d - profondeur de recherche, entiere positive ou nulle, ou Inf.
+- prop - nom de propriété sous forme de vecteur de caractères ou chaîne scalaire.
+- value - valeur de propriété à rechercher.
+- d - profondeur de recherche, entière positive ou nulle, ou Inf.
 
 ## 📤 Argument de sortie
 
-- h - tableau colonne des objets graphiques trouves.
+- h - tableau colonne des objets graphiques trouvés.
 
 ## 📄 Description
 
 
-<b>findall</b> parcourt la hierarchie graphique comme <b>findobj</b>, mais inclut les objets dont <b>HandleVisibility</b> vaut <b>'off'</b> ou <b>'callback'</b>. 
+<b>findall</b> parcourt la hiérarchie graphique comme <b>findobj</b>, mais inclut les objets dont <b>HandleVisibility</b> vaut <b>'off'</b> ou <b>'callback'</b>. 
 
-Quand la recherche demarre depuis <b>groot</b>, les figures cachees sont parcourues meme si <b>ShowHiddenHandles</b> vaut <b>'off'</b>.
+Quand la recherche démarre depuis <b>groot</b>, les figures cachées sont parcourues même si <b>ShowHiddenHandles</b> vaut <b>'off'</b>.
 
 ## 💡 Exemple
 

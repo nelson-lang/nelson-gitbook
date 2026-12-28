@@ -4,89 +4,90 @@
     <module>signal_processing</module>
     <section name="Traitement du signal">
       <chapter_description>
-    <p>Le module Traitement du signal fournit des outils pour analyser, filtrer, transformer et reechantillonner des signaux echantillonnes dans Nelson.</p>
-    <p>Il inclut des fonctions de fenetrage, de conception de filtres FIR et IIR, de filtrage numerique, de conversions poles-zeros et sections du second ordre, de correlation croisee, et de conversions entre representations en magnitude, puissance et decibels.</p>
-    <p>Le module prend egalement en charge le traitement multirate, l'estimation spectrale, l'analyse temps-frequence, la generation de formes d'onde et les mesures courantes de signal.</p>
+    <p>Le module Traitement du signal fournit des outils pour analyser, filtrer, transformer et rééchantillonner des signaux echantillonnes dans Nelson.</p>
+    <p>Il inclut des fonctions de fenêtrage, de conception de filtres FIR et IIR, de filtrage numérique, de conversions pôles-zéros et sections du second ordre, de corrélation croisée, et de conversions entre représentations en magnitude, puissance et décibels.</p>
+    <p>Le module prend également en charge le traitement multirate, l'estimation spectrale, l'analyse temps-fréquence, la génération de formes d'onde et les mesures courantes de signal.</p>
   </chapter_description>
-      <section name="Generation et pretraitement des signaux">
+      <section name="Génération et prétraitement des signaux">
         <chapter_description>
-    <p>Fonctions pour creer, reechantillonner, lisser, filtrer et preparer des signaux.</p>
+    <p>Fonctions pour créer, rééchantillonner, lisser, filtrer et préparer des signaux.</p>
   </chapter_description>
-        <keyword name="chirp" link="1_signal_generation_preprocessing/chirp.html" description="Signal cosinus a frequence balayee."/>
-        <keyword name="decimate" link="1_signal_generation_preprocessing/decimate.html" description="Filtre passe-bas puis sous-echantillonne un vecteur."/>
+        <keyword name="chirp" link="1_signal_generation_preprocessing/chirp.html" description="Signal cosinus a fréquence balayée."/>
+        <keyword name="decimate" link="1_signal_generation_preprocessing/decimate.html" description="Filtre passe-bas puis sous-échantillonne un vecteur."/>
         <keyword name="downsample" link="1_signal_generation_preprocessing/downsample.html" description="Sous-échantillonner un signal par un facteur entier."/>
         <keyword name="filter2" link="1_signal_generation_preprocessing/filter2.html" description="Filtre numérique 2-D."/>
         <keyword name="hampel" link="1_signal_generation_preprocessing/hampel.html" description="Filtrage d'aberrants par Hampel."/>
         <keyword name="interp" link="1_signal_generation_preprocessing/interp.html" description="Interpole un vecteur par un facteur entier."/>
         <keyword name="medfilt1" link="1_signal_generation_preprocessing/medfilt1.html" description="Filtre median unidimensionnel."/>
         <keyword name="rectpuls" link="1_signal_generation_preprocessing/rectpuls.html" description="Impulsion rectangulaire échantillonnée."/>
-        <keyword name="resample" link="1_signal_generation_preprocessing/resample.html" description="Change la frequence d'echantillonnage par un facteur rationnel."/>
+        <keyword name="resample" link="1_signal_generation_preprocessing/resample.html" description="Change la fréquence d'échantillonnage par un facteur rationnel."/>
         <keyword name="sawtooth" link="1_signal_generation_preprocessing/sawtooth.html" description="Signal dent de scie ou triangulaire."/>
         <keyword name="sgolay" link="1_signal_generation_preprocessing/sgolay.html" description="Coefficients de filtre Savitzky-Golay."/>
         <keyword name="sgolayfilt" link="1_signal_generation_preprocessing/sgolayfilt.html" description="Filtre de lissage Savitzky-Golay."/>
         <keyword name="sinc" link="1_signal_generation_preprocessing/sinc.html" description="Fonction sinc."/>
         <keyword name="square" link="1_signal_generation_preprocessing/square.html" description="Signal carré."/>
         <keyword name="tripuls" link="1_signal_generation_preprocessing/tripuls.html" description="Impulsion triangulaire échantillonnée."/>
-        <keyword name="upfirdn" link="1_signal_generation_preprocessing/upfirdn.html" description="Surechantillonne, filtre en FIR, puis sous-echantillonne."/>
+        <keyword name="upfirdn" link="1_signal_generation_preprocessing/upfirdn.html" description="Surechantillonne, filtre en FIR, puis sous-échantillonne."/>
         <keyword name="upsample" link="1_signal_generation_preprocessing/upsample.html" description="Suréchantillonne une séquence par un facteur entier."/>
       </section>
-      <section name="Mesures et extraction de caracteristiques">
+      <section name="Mesures et extraction de caractéristiques">
         <chapter_description>
-    <p>Mesures, caracteristiques et metriques de qualite des signaux.</p>
+    <p>Mesures, caractéristiques et métriques de qualité des signaux.</p>
   </chapter_description>
-        <keyword name="bandpower" link="2_measurements_feature_extraction/bandpower.html" description="Estime la puissance d'un signal dans une bande de frequences."/>
+        <keyword name="bandpower" link="2_measurements_feature_extraction/bandpower.html" description="Estime la puissance d'un signal dans une bande de fréquences."/>
         <keyword name="findpeaks" link="2_measurements_feature_extraction/findpeaks.html" description="localiser les maxima locaux (pics) dans un signal 1-D."/>
-        <keyword name="meanfreq" link="2_measurements_feature_extraction/meanfreq.html" description="Frequence moyenne du spectre d'un signal."/>
-        <keyword name="medfreq" link="2_measurements_feature_extraction/medfreq.html" description="Frequence mediane du spectre d'un signal."/>
-        <keyword name="peak2peak" link="2_measurements_feature_extraction/peak2peak.html" description="Ecart entre maximum et minimum."/>
+        <keyword name="meanfreq" link="2_measurements_feature_extraction/meanfreq.html" description="Fréquence moyenne du spectre d'un signal."/>
+        <keyword name="medfreq" link="2_measurements_feature_extraction/medfreq.html" description="Fréquence médiane du spectre d'un signal."/>
+        <keyword name="peak2peak" link="2_measurements_feature_extraction/peak2peak.html" description="Écart entre maximum et minimum."/>
         <keyword name="rms" link="2_measurements_feature_extraction/rms.html" description="Valeur quadratique moyenne."/>
         <keyword name="snr" link="2_measurements_feature_extraction/snr.html" description="Rapport signal sur bruit."/>
         <keyword name="thd" link="2_measurements_feature_extraction/thd.html" description="Estimation de distorsion harmonique totale."/>
       </section>
-      <section name="Transformees, correlation et modelisation">
+      <section name="Transformées, corrélation et modélisation">
         <chapter_description>
-    <p>Transformees, estimations de correlation, coherence et estimations de fonctions de transfert.</p>
+    <p>Transformées, estimations de corrélation, cohérence et estimations de fonctions de transfert.</p>
   </chapter_description>
         <keyword name="cconv" link="3_transforms_correlation_modeling/cconv.html" description="Convolution circulaire."/>
-        <keyword name="cpsd" link="3_transforms_correlation_modeling/cpsd.html" description="Estimation de densite spectrale croisee."/>
-        <keyword name="dct" link="3_transforms_correlation_modeling/dct.html" description="Transformation en cosinus discrete."/>
+        <keyword name="cpsd" link="3_transforms_correlation_modeling/cpsd.html" description="Estimation de densité spectrale croisée."/>
+        <keyword name="dct" link="3_transforms_correlation_modeling/dct.html" description="Transformation en cosinus discrète."/>
         <keyword name="hilbert" link="3_transforms_correlation_modeling/hilbert.html" description="Signal analytique par transformation de Hilbert."/>
-        <keyword name="idct" link="3_transforms_correlation_modeling/idct.html" description="Transformation en cosinus discrete inverse."/>
-        <keyword name="mscohere" link="3_transforms_correlation_modeling/mscohere.html" description="Estimation de coherence quadratique."/>
-        <keyword name="tfe" link="3_transforms_correlation_modeling/tfe.html" description="Wrapper de compatibilite pour estimation de fonction de transfert."/>
+        <keyword name="idct" link="3_transforms_correlation_modeling/idct.html" description="Transformation en cosinus discrète inverse."/>
+        <keyword name="mscohere" link="3_transforms_correlation_modeling/mscohere.html" description="Estimation de cohérence quadratique."/>
+        <keyword name="tfe" link="3_transforms_correlation_modeling/tfe.html" description="Wrapper de compatibilité pour estimation de fonction de transfert."/>
         <keyword name="tfestimate" link="3_transforms_correlation_modeling/tfestimate.html" description="Estimation de fonction de transfert."/>
         <keyword name="xcorr" link="3_transforms_correlation_modeling/xcorr.html" description="Corrélation croisée de signaux discrets."/>
-        <keyword name="xcorr2" link="3_transforms_correlation_modeling/xcorr2.html" description="CorrÃƒÂ©lation croisÃƒÂ©e 2-D."/>
+        <keyword name="xcorr2" link="3_transforms_correlation_modeling/xcorr2.html" description="Corrélation croisée 2-D."/>
         <keyword name="xcov" link="3_transforms_correlation_modeling/xcov.html" description="Covariance croisée de signaux discrets."/>
       </section>
-      <section name="Filtres numeriques">
+      <section name="Filtres numériques">
         <chapter_description>
-    <p>Fonctions de conception, analyse, conversion et implementation de filtres.</p>
+    <p>Fonctions de conception, analyse, conversion et implémentation de filtres.</p>
   </chapter_description>
         <keyword name="butter" link="4_digital_filters/butter.html" description="Conception de filtre numérique de Butterworth."/>
         <keyword name="buttord" link="4_digital_filters/buttord.html" description="Ordre minimal pour un filtre Butterworth."/>
         <keyword name="cheb1ord" link="4_digital_filters/cheb1ord.html" description="Ordre minimal pour un filtre Chebyshev type I."/>
         <keyword name="cheb2ord" link="4_digital_filters/cheb2ord.html" description="Ordre minimal pour un filtre Chebyshev type II."/>
-        <keyword name="cheby1" link="4_digital_filters/cheby1.html" description="Conception de filtre numerique Chebyshev type I."/>
-        <keyword name="cheby2" link="4_digital_filters/cheby2.html" description="Conception de filtre numerique Chebyshev type II."/>
-        <keyword name="ellip" link="4_digital_filters/ellip.html" description="Conception de filtre numerique elliptique."/>
+        <keyword name="cheby1" link="4_digital_filters/cheby1.html" description="Conception de filtre numérique Chebyshev type I."/>
+        <keyword name="cheby2" link="4_digital_filters/cheby2.html" description="Conception de filtre numérique Chebyshev type II."/>
+        <keyword name="ellip" link="4_digital_filters/ellip.html" description="Conception de filtre numérique elliptique."/>
         <keyword name="ellipord" link="4_digital_filters/ellipord.html" description="Ordre minimal pour un filtre elliptique."/>
         <keyword name="fftfilt" link="4_digital_filters/fftfilt.html" description="Filtrage FIR auxiliaire."/>
-        <keyword name="filtfilt" link="4_digital_filters/filtfilt.html" description="Filtrage numÃ©rique aller-retour."/>
-        <keyword name="filtic" link="4_digital_filters/filtic.html" description="Conditions initiales pour filtrage numÃ©rique."/>
+        <keyword name="filtfilt" link="4_digital_filters/filtfilt.html" description="Filtrage numérique aller-retour."/>
+        <keyword name="filtic" link="4_digital_filters/filtic.html" description="Conditions initiales pour filtrage numérique."/>
         <keyword name="filtord" link="4_digital_filters/filtord.html" description="Ordre d'un filtre numérique."/>
         <keyword name="fir1" link="4_digital_filters/fir1.html" description="Conception de filtre FIR par fenêtrage."/>
-        <keyword name="fir2" link="4_digital_filters/fir2.html" description="Conception de filtre FIR par echantillonnage frequentiel."/>
+        <keyword name="fir2" link="4_digital_filters/fir2.html" description="Conception de filtre FIR par échantillonnage fréquentiel."/>
+        <keyword name="freqspace" link="4_digital_filters/freqspace.html" description="Espacement fréquentiel pour les réponses en fréquence."/>
         <keyword name="freqz" link="4_digital_filters/freqz.html" description="Réponse fréquentielle d'un filtre numérique."/>
-        <keyword name="grpdelay" link="4_digital_filters/grpdelay.html" description="Retard de groupe d'un filtre numerique."/>
+        <keyword name="grpdelay" link="4_digital_filters/grpdelay.html" description="Retard de groupe d'un filtre numérique."/>
         <keyword name="impz" link="4_digital_filters/impz.html" description="Réponse impulsionnelle d'un filtre numérique."/>
-        <keyword name="impzlength" link="4_digital_filters/impzlength.html" description="Longueur estimee d'une reponse impulsionnelle."/>
+        <keyword name="impzlength" link="4_digital_filters/impzlength.html" description="Longueur estimée d'une réponse impulsionnelle."/>
         <keyword name="isfir" link="4_digital_filters/isfir.html" description="Détermine si un filtre numérique est FIR."/>
-        <keyword name="isstable" link="4_digital_filters/isstable.html" description="Détermine si un filtre numérique est stable."/>
-        <keyword name="phasez" link="4_digital_filters/phasez.html" description="Reponse en phase d'un filtre numerique."/>
+        <keyword name="isstable" link="4_digital_filters/isstable.html" description="Détermine si un filtre numérique ou un modèle est stable."/>
+        <keyword name="phasez" link="4_digital_filters/phasez.html" description="Réponse en phase d'un filtre numérique."/>
         <keyword name="sos2tf" link="4_digital_filters/sos2tf.html" description="Convertit des sections du second ordre en coefficients de fonction de transfert."/>
         <keyword name="sos2zp" link="4_digital_filters/sos2zp.html" description="Convertit des sections du second ordre en zéros-pôles-gain."/>
-        <keyword name="sosfilt" link="4_digital_filters/sosfilt.html" description="Filtre des donnees avec des sections du second ordre."/>
+        <keyword name="sosfilt" link="4_digital_filters/sosfilt.html" description="Filtre des données avec des sections du second ordre."/>
         <keyword name="stepz" link="4_digital_filters/stepz.html" description="Réponse indicielle d'un filtre numérique."/>
         <keyword name="tf2sos" link="4_digital_filters/tf2sos.html" description="Convertit des coefficients de fonction de transfert en sections du second ordre."/>
         <keyword name="tf2zp" link="4_digital_filters/tf2zp.html" description="Convertit des coefficients de fonction de transfert en zéros-pôles-gain."/>
@@ -95,7 +96,7 @@
       </section>
       <section name="Analyse spectrale">
         <chapter_description>
-    <p>Fonctions de spectre de puissance, fenetres et conversions d echelle.</p>
+    <p>Fonctions de spectre de puissance, fenêtres et conversions d échelle.</p>
   </chapter_description>
         <keyword name="bartlett" link="5_spectral_analysis/bartlett.html" description="Fenêtre de Bartlett."/>
         <keyword name="blackman" link="5_spectral_analysis/blackman.html" description="Fenêtre de Blackman."/>
@@ -106,24 +107,24 @@
         <keyword name="gausswin" link="5_spectral_analysis/gausswin.html" description="Fenêtre gaussienne."/>
         <keyword name="hamming" link="5_spectral_analysis/hamming.html" description="Fenêtre de Hamming."/>
         <keyword name="hann" link="5_spectral_analysis/hann.html" description="Fenêtre de Hann."/>
-        <keyword name="hanning" link="5_spectral_analysis/hanning.html" description="Fonction de compatibilite pour la fenetre de Hann."/>
+        <keyword name="hanning" link="5_spectral_analysis/hanning.html" description="Fonction de compatibilité pour la fenêtre de Hann."/>
         <keyword name="kaiser" link="5_spectral_analysis/kaiser.html" description="Fenêtre de Kaiser."/>
-        <keyword name="kaiserord" link="5_spectral_analysis/kaiserord.html" description="Parametres de conception FIR par fenetre de Kaiser."/>
+        <keyword name="kaiserord" link="5_spectral_analysis/kaiserord.html" description="Paramètres de conception FIR par fenêtre de Kaiser."/>
         <keyword name="mag2db" link="5_spectral_analysis/mag2db.html" description="Convertit une magnitude en décibels (dB)."/>
-        <keyword name="periodogram" link="5_spectral_analysis/periodogram.html" description="Estimation de densite spectrale de puissance par periodogramme."/>
+        <keyword name="periodogram" link="5_spectral_analysis/periodogram.html" description="Estimation de densité spectrale de puissance par périodogramme."/>
         <keyword name="pow2db" link="5_spectral_analysis/pow2db.html" description="Convertit une puissance en décibels."/>
-        <keyword name="pwelch" link="5_spectral_analysis/pwelch.html" description="Estimation spectrale par la methode de Welch."/>
+        <keyword name="pwelch" link="5_spectral_analysis/pwelch.html" description="Estimation spectrale par la méthode de Welch."/>
         <keyword name="rectwin" link="5_spectral_analysis/rectwin.html" description="Fenêtre rectangulaire."/>
         <keyword name="triang" link="5_spectral_analysis/triang.html" description="Fenêtre triangulaire."/>
         <keyword name="tukeywin" link="5_spectral_analysis/tukeywin.html" description="Fenêtre de Tukey."/>
       </section>
-      <section name="Analyse temps-frequence">
+      <section name="Analyse temps-fréquence">
         <chapter_description>
-    <p>Fonctions de representation temps-frequence et temps court.</p>
+    <p>Fonctions de représentation temps-fréquence et temps court.</p>
   </chapter_description>
-        <keyword name="istft" link="6_time_frequency_analysis/istft.html" description="Transformee de Fourier court terme inverse."/>
-        <keyword name="spectrogram" link="6_time_frequency_analysis/spectrogram.html" description="Spectrogramme par transformees de Fourier locales."/>
-        <keyword name="stft" link="6_time_frequency_analysis/stft.html" description="Transformee de Fourier court terme."/>
+        <keyword name="istft" link="6_time_frequency_analysis/istft.html" description="Transformée de Fourier court terme inverse."/>
+        <keyword name="spectrogram" link="6_time_frequency_analysis/spectrogram.html" description="Spectrogramme par transformées de Fourier locales."/>
+        <keyword name="stft" link="6_time_frequency_analysis/stft.html" description="Transformée de Fourier court terme."/>
       </section>
     </section>
   </toc>

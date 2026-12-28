@@ -12,21 +12,21 @@ Trier les lignes d'un tableau.
 
 == Argument d'entrée
 
-/ A: tableau dont les lignes sont triees.
-/ col: indice de colonne ou vecteur d'indices de colonnes. Un indice negatif demande l'ordre decroissant pour cette cle.
+/ A: tableau dont les lignes sont triées.
+/ col: indice de colonne ou vecteur d'indices de colonnes. Un indice négatif demande l'ordre décroissant pour cette clé.
 
 == Argument de sortie
 
-/ B: tableau dont les lignes sont triees selon les cles selectionnees.
+/ B: tableau dont les lignes sont triées selon les clés sélectionnées.
 / index: indices de lignes tels que B \= A(index,:).
 
 == Description
 
 Les lignes dont les clés sélectionnées sont égales conservent leur ordre initial, y compris pour les clés textuelles en cellule triées par ordre décroissant.
 
- sortrows trie les lignes d'un tableau en utilisant une ou plusieurs colonnes comme cles.
+ sortrows trie les lignes d'un tableau en utilisant une ou plusieurs colonnes comme clés.
 
- Les indices de colonnes negatifs demandent un ordre decroissant pour la cle correspondante.
+ Les indices de colonnes négatifs demandent un ordre décroissant pour la clé correspondante.
 
 
 == Fonction(s) utilisée(s)
@@ -35,7 +35,7 @@ sort
 
 == Exemple
 
-Trier les lignes par la premiere colonne croissante et la deuxieme colonne decroissante.
+Trier les lignes par la première colonne croissante et la deuxième colonne décroissante.
 
 ``````matlab
 A = [2 3; 1 4; 2 1];

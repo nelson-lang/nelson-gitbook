@@ -1,6 +1,6 @@
 # nelson.ode.ODEResults
 
-Objet resultat retourne par solve sur un objet ode.
+Objet résultat retourné par solve sur un objet ode.
 
 ## 📝 Syntaxe
 
@@ -11,28 +11,28 @@ Objet resultat retourne par solve sur un objet ode.
 ## 📄 Description
 
 
-<b>nelson.ode.ODEResults</b> stocke le resultat d'une integration realisee avec le workflow objet <b>ode</b>. L'appel de <b>solve</b> sur un objet <b>ode</b> retourne une instance de cette classe. 
+<b>nelson.ode.ODEResults</b> stocke le résultat d'une intégration réalisée avec le workflow objet <b>ode</b>. L'appel de <b>solve</b> sur un objet <b>ode</b> retourne une instance de cette classe. 
 
-| Propriete | Contenu | 
+| Propriété | Contenu | 
 | --- | --- | 
-| **Time** | Vecteur ligne des points de temps de l'integration. | 
+| **Time** | Vecteur ligne des points de temps de l'intégration. | 
 | **Solution** | Matrice des valeurs de la solution, une ligne par composante et une colonne par point de temps. | 
-| **Sensitivity** | Valeurs de sensibilite lorsqu'une analyse de sensibilite est demandee, vide sinon. | 
-| **EventTime** | Instants auxquels des evenements ont ete detectes, vide lorsqu'aucune fonction d'evenement n'est definie. | 
-| **EventSolution** | Valeurs de la solution aux evenements detectes. | 
-| **EventIndex** | Indices des fonctions d'evenement declenchees. | 
-| **EventSensitivity** | Valeurs de sensibilite aux evenements detectes, vide sinon. | 
-| **AdjointGradient** | Gradient calcule par analyse de sensibilite adjointe, vide sinon. | 
+| **Sensitivity** | Valeurs de sensibilité lorsqu'une analyse de sensibilité est demandée, vide sinon. | 
+| **EventTime** | Instants auxquels des événements ont été détectés, vide lorsqu'aucune fonction d'événement n'est définie. | 
+| **EventSolution** | Valeurs de la solution aux événements détectés. | 
+| **EventIndex** | Indices des fonctions d'événement déclenchées. | 
+| **EventSensitivity** | Valeurs de sensibilité aux événements détectés, vide sinon. | 
+| **AdjointGradient** | Gradient calculé par analyse de sensibilité adjointe, vide sinon. | 
 
  
 
-La classe porte aussi les proprietes cachees <b>RawSolution</b> (la structure de solution sous-jacente, utilisable avec <b>deval</b> et <b>odextend</b>), <b>SolutionValues</b> (la transposee de <b>Solution</b>, une ligne par point de temps) et <b>Stats</b> (les statistiques du solveur lorsqu'elles sont disponibles). 
+La classe porte aussi les propriétés cachées <b>RawSolution</b> (la structure de solution sous-jacente, utilisable avec <b>deval</b> et <b>odextend</b>), <b>SolutionValues</b> (la transposée de <b>Solution</b>, une ligne par point de temps) et <b>Stats</b> (les statistiques du solveur lorsqu'elles sont disponibles). 
 
-Le constructeur <b>nelson.ode.ODEResults(sol)</b> construit un objet resultat a partir d'une structure de solution comportant au moins les champs <b>x</b> et <b>y</b>, telle que la structure retournee par les fonctions solveurs. Les proprietes d'evenement et de sensibilite sont remplies a partir des champs optionnels <b>xe</b>, <b>ye</b>, <b>ie</b>, <b>sensitivity</b>, <b>eventSensitivity</b> et <b>adjointGradient</b>. Appele sans argument, le constructeur retourne un objet dont toutes les proprietes sont vides.
+Le constructeur <b>nelson.ode.ODEResults(sol)</b> construit un objet résultat à partir d'une structure de solution comportant au moins les champs <b>x</b> et <b>y</b>, telle que la structure retournée par les fonctions solveurs. Les propriétés d'événement et de sensibilité sont remplies à partir des champs optionnels <b>xe</b>, <b>ye</b>, <b>ie</b>, <b>sensitivity</b>, <b>eventSensitivity</b> et <b>adjointGradient</b>. Appele sans argument, le constructeur retourne un objet dont toutes les propriétés sont vides.
 
 ## 💡 Exemple
 
-Resoudre un probleme et inspecter l'objet resultat.
+Résoudre un problème et inspecter l'objet résultat.
 
 ```matlab
 problem = ode('ODEFcn', @(t,y) -y, 'InitialValue', 1);

@@ -12,17 +12,17 @@ Description de jacobien pour solveurs EDO.
 
 == Description
 
-#strong[odeJacobian]; stocke une fonction, une matrice ou un motif de differences finies pour le flux objet EDO.
+#strong[odeJacobian]; stocke une fonction, une matrice ou un motif de différences finies pour le flux objet EDO.
 
  
 
 #table(
   columns: 3,
-  [Objet], [Role], [Utilise par], 
-  [#strong[odeJacobian];], [Stocke une definition reutilisable pour le workflow objet #strong[ode];.], [La propriete correspondante de #strong[ode]; et #strong[solve];.], 
-  [Validation], [Verifie les noms et formes supportes au moment de la construction.], [Les tests et erreurs restent explicites avant integration.], 
+  [Objet], [Rôle], [Utilisé par], 
+  [#strong[odeJacobian];], [Stocke une définition reutilisable pour le workflow objet #strong[ode];.], [La propriété correspondante de #strong[ode]; et #strong[solve];.], 
+  [Validation], [Vérifie les noms et formes supportés au moment de la construction.], [Les tests et erreurs restent explicites avant intégration.], 
 )
- Les proprietes publiques sont #strong[Jacobian]; et #strong[SparsityPattern];. L'alias compatible #strong[Pattern]; est accepte par le constructeur. L'indication compatible #strong[Constant]; est aussi acceptee et transmise aux options du solveur.
+ Les propriétés publiques sont #strong[Jacobian]; et #strong[SparsityPattern];. L'alias compatible #strong[Pattern]; est accepté par le constructeur. L'indication compatible #strong[Constant]; est aussi acceptée et transmise aux options du solveur.
 
 
 == Exemples

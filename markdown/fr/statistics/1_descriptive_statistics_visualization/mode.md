@@ -1,6 +1,6 @@
 # mode
 
-Valeurs les plus frequentes.
+Valeurs les plus fréquentes.
 
 ## 📝 Syntaxe
 
@@ -22,7 +22,7 @@ Valeurs les plus frequentes.
 ## 📄 Description
 
 
-<b>mode</b> renvoie les valeurs les plus frequentes de A selon la dimension choisie.
+<b>mode</b> renvoie les valeurs les plus fréquentes de A selon la dimension choisie.
 
 ## Fonction(s) utilisée(s)
 

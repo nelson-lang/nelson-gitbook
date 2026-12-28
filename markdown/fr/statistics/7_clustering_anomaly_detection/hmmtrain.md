@@ -1,6 +1,6 @@
 # hmmtrain
 
-Entraine un modele de Markov cache discret.
+Entraîne un modèle de Markov cache discret.
 
 ## 📝 Syntaxe
 
@@ -10,9 +10,9 @@ Entraine un modele de Markov cache discret.
 ## 📄 Description
 
 
-<b>hmmtrain</b> affine les matrices de transition et d'emission pour une sequence de symboles avec des iterations Baum-Welch.
+<b>hmmtrain</b> affine les matrices de transition et d'émission pour une séquence de symboles avec des itérations Baum-Welch.
 
-Les arguments nom-valeur incluent MaxIterations, Tolerance, Verbose, PseudoTransitions et PseudoEmissions.
+Les arguments nom-valeur incluent MaxIterations, Tolérance, Verbose, PseudoTransitions et PseudoEmissions.
 
 ## 💡 Exemple
 

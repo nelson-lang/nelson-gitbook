@@ -12,11 +12,12 @@ Le module Constructeurs fournit des outils pour créer des valeurs numériques f
 
 - #nlink(<constructors_functions:Inf>)[Inf]: Infini
 - #nlink(<constructors_functions:NaN>)[NaN]: Crée un Not-a-Number
+- #nlink(<constructors_functions:createArray>)[createArray]: Crée un tableau rempli d'une valeur.
 - #nlink(<constructors_functions:diag>)[diag]: Obtenir les éléments diagonaux d'une matrice ou créer une matrice diagonale.
 - #nlink(<constructors_functions:eps>)[eps]: Crée un epsilon (précision machine)
 - #nlink(<constructors_functions:eye>)[eye]: Crée une matrice identité.
 - #nlink(<constructors_functions:i>)[i]: Nombre imaginaire pur.
-- #nlink(<constructors_functions:j>)[j]: Unite imaginaire.
+- #nlink(<constructors_functions:j>)[j]: Unité imaginaire.
 - #nlink(<constructors_functions:ones>)[ones]: Crée une matrice composée de uns.
 - #nlink(<constructors_functions:pi>)[pi]: Rapport de la circonférence d'un cercle à son diamètre.
 - #nlink(<constructors_functions:zeros>)[zeros]: Crée une matrice composée de zéros.
@@ -27,6 +28,8 @@ Le module Constructeurs fournit des outils pour créer des valeurs numériques f
 #include "Inf.typ"
 #pagebreak(weak: true)
 #include "NaN.typ"
+#pagebreak(weak: true)
+#include "createArray.typ"
 #pagebreak(weak: true)
 #include "diag.typ"
 #pagebreak(weak: true)

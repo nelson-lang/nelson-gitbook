@@ -2,7 +2,7 @@
 
 = im2single <image_processing:1_image_basics.1_image_types_color.im2single>
 
-Convertit une image en precision simple.
+Convertit une image en précision simple.
 
 == Syntaxe
 
@@ -11,23 +11,23 @@ Convertit une image en precision simple.
 
 == Argument d'entrée
 
-/ I: Image d'entree.
-/ 'indexed': Mode optionnel pour les images indexees. Les valeurs uint8 et uint16 sont converties en indices single en base un.
+/ I: Image d'entrée.
+/ 'indexed': Mode optionnel pour les images indexées. Les valeurs uint8 et uint16 sont converties en indices single en base un.
 
 == Argument de sortie
 
-/ J: Image convertie en precision simple.
+/ J: Image convertie en précision simple.
 
 == Description
 
-Convertit une image en precision simple.
+Convertit une image en précision simple.
 
- Pour les images indexees, les entrees uint8 et uint16 sont decalees de un dans la sortie single.
+ Pour les images indexées, les entrées uint8 et uint16 sont décalées de un dans la sortie single.
 
 
 == Exemple
 
-Convertir un tableau uint8 en precision simple
+Convertir un tableau uint8 en précision simple
 
 ``````matlab
 I=reshape(uint8(linspace(1,255,25)),[5 5]);

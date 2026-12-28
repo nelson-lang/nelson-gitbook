@@ -2,7 +2,7 @@
 
 = parquetDatastore <parquet:parquetDatastore>
 
-Creer un datastore pour un ou plusieurs fichiers Parquet.
+Créer un datastore pour un ou plusieurs fichiers Parquet.
 
 == Syntaxe
 
@@ -11,8 +11,8 @@ Creer un datastore pour un ou plusieurs fichiers Parquet.
 
 == Argument d'entrée
 
-/ location: un nom de fichier, un dossier, un motif avec jokers, un tableau de chaines ou une cellule de vecteurs de caracteres.
-/ Name, Value: arguments optionnels specifies sous forme de paires nom-valeur.
+/ location: un nom de fichier, un dossier, un motif avec jokers, un tableau de chaînes ou une cellule de vecteurs de caractères.
+/ Name, Value: arguments optionnels spécifiés sous forme de paires nom-valeur.
 
 == Argument de sortie
 
@@ -20,13 +20,13 @@ Creer un datastore pour un ou plusieurs fichiers Parquet.
 
 == Description
 
-#strong[pds \= parquetDatastore(location)]; cree un datastore qui lit les fichiers Parquet locaux de l'emplacement indique.
+#strong[pds \= parquetDatastore(location)]; crée un datastore qui lit les fichiers Parquet locaux de l'emplacement indiqué.
 
- Lorsque #strong[location]; est un dossier, les fichiers qui se terminent par #strong[.parquet]; dans ce dossier sont selectionnes. Les motifs avec jokers peuvent selectionner plusieurs fichiers.
+ Lorsque #strong[location]; est un dossier, les fichiers qui se terminent par #strong[.parquet]; dans ce dossier sont sélectionnés. Les motifs avec jokers peuvent sélectionner plusieurs fichiers.
 
  Les paires nom-valeur prises en charge sont #strong[ReadSize];, #strong[SelectedVariableNames];, #strong[OutputType];, #strong[RowTimes];, #strong[RowFilter]; et #strong[VariableNamingRule];.
 
- Le datastore lit un fichier a la fois. Utilisez #strong[hasdata];, #strong[read];, #strong[readall];, #strong[preview]; et #strong[reset]; pour parcourir les donnees.
+ Le datastore lit un fichier à la fois. Utilisez #strong[hasdata];, #strong[read];, #strong[readall];, #strong[preview]; et #strong[reset]; pour parcourir les données.
 
 
 == Exemples

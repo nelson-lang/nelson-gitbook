@@ -26,20 +26,40 @@ Functions for creating, inspecting, and reducing dynamic system models.
 ### Functions
 
 - [balreal](1_dynamic_system_models/balreal.md) - Gramian-based balancing of state-space realizations.
+- [chgFreqUnit](1_dynamic_system_models/chgFreqUnit.md) - Changes the frequency unit of a frequency response.
+- [drss](1_dynamic_system_models/drss.md) - Random stable discrete-time state-space model.
+- [dss](1_dynamic_system_models/dss.md) - Descriptor state-space model.
+- [fcat](1_dynamic_system_models/fcat.md) - Puts together the frequencies of several responses.
+- [fdel](1_dynamic_system_models/fdel.md) - Removes frequencies from a frequency response.
+- [fnorm](1_dynamic_system_models/fnorm.md) - Norm of a frequency response at each frequency.
+- [frd](1_dynamic_system_models/frd.md) - Frequency response data model.
+- [frdata](1_dynamic_system_models/frdata.md) - Data of a frequency response model.
+- [fselect](1_dynamic_system_models/fselect.md) - Keeps some frequencies of a frequency response.
+- [hasInternalDelay](1_dynamic_system_models/hasInternalDelay.md) - Check if a model has internal delays.
+- [hasdelay](1_dynamic_system_models/hasdelay.md) - Check if a model has time delays.
+- [interp](1_dynamic_system_models/interp.md) - Estimates a frequency response at other frequencies.
 - [isct](1_dynamic_system_models/isct.md) - Checks if dynamic system model is in continuous time.
 - [isdt](1_dynamic_system_models/isdt.md) - Checks if dynamic system model is in discrete time.
 - [islti](1_dynamic_system_models/islti.md) - Checks if variable is an linear model tf, ss or zpk.
+- [isproper](1_dynamic_system_models/isproper.md) - Check if a model is proper.
 - [issiso](1_dynamic_system_models/issiso.md) - Checks if dynamic system model is single input and single output.
 - [isstatic](1_dynamic_system_models/isstatic.md) - Checks if model is static or dynamic.
 - [minreal](1_dynamic_system_models/minreal.md) - Minimal realization or pole-zero cancellation.
+- [nmodels](1_dynamic_system_models/nmodels.md) - Number of models.
+- [order](1_dynamic_system_models/order.md) - Number of states of a model.
 - [pole](1_dynamic_system_models/pole.md) - Poles of dynamic system.
+- [repsys](1_dynamic_system_models/repsys.md) - Repeat a model.
+- [rss](1_dynamic_system_models/rss.md) - Random stable continuous-time state-space model.
 - [ss](1_dynamic_system_models/ss.md) - State-space model.
 - [ssdata](1_dynamic_system_models/ssdata.md) - Access state-space model data.
+- [stack](1_dynamic_system_models/stack.md) - Array of models.
 - [tf](1_dynamic_system_models/tf.md) - Constructs a transfer function model.
 - [tfdata](1_dynamic_system_models/tfdata.md) - Access transfer function model data.
+- [totaldelay](1_dynamic_system_models/totaldelay.md) - Total delay between each input and each output.
 - [tzero](1_dynamic_system_models/tzero.md) - Invariant zeros of linear system.
 - [zero](1_dynamic_system_models/zero.md) - Zeros and gain of SISO dynamic system.
 - [zpk](1_dynamic_system_models/zpk.md) - Constructs a zero-pole-gain model.
+- [zpkdata](1_dynamic_system_models/zpkdata.md) - Access zero-pole-gain model data.
 
 ## Model Conversion and Interconnection
 
@@ -52,15 +72,20 @@ Functions for model conversion, composition, selection, and interconnection.
 ### Functions
 
 - [abcdchk](2_model_conversion_interconnection/abcdchk.md) - Verifies the dimensional compatibility of matrices A, B, C, and D.
+- [absorbDelay](2_model_conversion_interconnection/absorbDelay.md) - Replace time delays.
 - [append](2_model_conversion_interconnection/append.md) - Appends the inputs and outputs of the two models.
 - [augstate](2_model_conversion_interconnection/augstate.md) - Append state vector to output vector.
 - [c2d](2_model_conversion_interconnection/c2d.md) - Convert model from continuous to discrete time.
+- [c2dOptions](2_model_conversion_interconnection/c2dOptions.md) - Options of the conversion from continuous to discrete time.
 - [d2c](2_model_conversion_interconnection/d2c.md) - Convert model from discrete to continuous time.
 - [feedback](2_model_conversion_interconnection/feedback.md) - Feedback connection of multiple models.
 - [gensig](2_model_conversion_interconnection/gensig.md) - Create periodic signals for simulating system response.
+- [getDelayModel](2_model_conversion_interconnection/getDelayModel.md) - Separate the internal delays of a model.
+- [pade](2_model_conversion_interconnection/pade.md) - Rational approximation of time delays.
 - [padecoef](2_model_conversion_interconnection/padecoef.md) - Computes the Pade approximation of time delays.
 - [parallel](2_model_conversion_interconnection/parallel.md) - Parallel connection of two models.
 - [series](2_model_conversion_interconnection/series.md) - Series connection of two models.
+- [setDelayModel](2_model_conversion_interconnection/setDelayModel.md) - Create a model with internal delays.
 - [ss2tf](2_model_conversion_interconnection/ss2tf.md) - Convert state-space representation to transfer function.
 - [ssdelete](2_model_conversion_interconnection/ssdelete.md) - Remove inputs, outputs and states from state-space system.
 - [ssselect](2_model_conversion_interconnection/ssselect.md) - Extract subsystem from larger system.
@@ -77,6 +102,7 @@ Functions for time-domain, frequency-domain, and model-response analysis.
 
 ### Functions
 
+- [allmargin](3_linear_analysis/allmargin.md) - Gain, phase, and delay margins.
 - [bode](3_linear_analysis/bode.md) - Bode plot of frequency response, magnitude and phase data.
 - [bodeoptions](3_linear_analysis/bodeoptions.md) - Options for a Bode plot.
 - [bodeplot](3_linear_analysis/bodeplot.md) - Bode plot of a SISO LTI system with plotting options.

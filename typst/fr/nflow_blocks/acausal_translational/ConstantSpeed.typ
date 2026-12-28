@@ -5,7 +5,7 @@
 
 #block-icon(image("ConstantSpeed.svg"))
 
-Mouvement impose : la bride se deplace a une vitesse constante v.
+Mouvement impose : la bride se déplace a une vitesse constante v.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Mouvement impose : la bride se deplace a une vitesse constante v.
 
 == Argument d'entrée
 
-/ broches physiques: 1 broche(s) physique(s) non dirigee(s) ; 0 entree(s) de signal.
+/ broches physiques: 1 broche(s) physique(s) non dirigée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Mouvement impose : la bride se deplace a une vitesse constante v.
 
 == Description
 
-Composant acausal (Translation (acausal)). Mouvement impose : la bride se deplace a une vitesse constante v.
+Composant acausal (Translation (acausal)). Mouvement impose : la bride se déplace a une vitesse constante v.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Translation (acausal)], 
+  [Bibliothèque], [Translation (acausal)], 
   [Type], [#raw("ConstantSpeed");], 
-  [Libelle], [ConstantSpeed], 
-  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [ConstantSpeed], 
+  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

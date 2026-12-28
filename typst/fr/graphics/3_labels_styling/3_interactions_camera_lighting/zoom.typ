@@ -23,7 +23,7 @@ Activer le mode zoom.
 
 == Argument de sortie
 
-/ z: objet mode zoom. Il désigne la figure cible via sa propriété #strong[Figure]; et expose les propriétés #strong[Enable];, #strong[Motion]; et #strong[Direction];. Appelez #strong[z.setAxes3DPanAndZoomStyle(ax, style)]; pour mémoriser le style de pan et de zoom 3D ('limits' ou 'camera') sur un axes.
+/ z: objet mode zoom. Il désigne la figure cible via sa propriété #strong[Figure]; et expose les propriétés #strong[Enable];, #strong[Motion]; et #strong[Direction];. Appelez #strong[z.setAxes3DPanAndZoomStyle(ax, style)]; pour mémoriser le style de pan et de zoom 3D ('limits' ou 'caméra') sur un axes.
 
 == Description
 
@@ -63,7 +63,7 @@ Utilisez le mode zoom pour ajuster dynamiquement les limites des axes pour une e
 
  
 
- #strong[z \= zoom(fig)]; ou #strong[z \= zoom(ax)]; renvoie l'objet mode zoom de la figure cible sans modifier l'état de zoom courant. Utilisez #strong[z.setAxes3DPanAndZoomStyle(ax, 'camera')]; ou #strong[z.setAxes3DPanAndZoomStyle(ax, 'limits')]; pour choisir le comportement d'un axes lors du pan et du zoom 3D.
+ #strong[z \= zoom(fig)]; ou #strong[z \= zoom(ax)]; renvoie l'objet mode zoom de la figure cible sans modifier l'état de zoom courant. Utilisez #strong[z.setAxes3DPanAndZoomStyle(ax, 'caméra')]; ou #strong[z.setAxes3DPanAndZoomStyle(ax, 'limits')]; pour choisir le comportement d'un axes lors du pan et du zoom 3D.
 
 
 == Exemple

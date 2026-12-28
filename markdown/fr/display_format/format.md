@@ -14,7 +14,7 @@ Format d'affichage et impression des nombres.
 
 ## 📥 Argument d'entrée
 
-- new\_style - une chaine ou un vecteur de caracteres
+- new\_style - une chaîne ou un vecteur de caractères
 - fmt - un objet nelson.display.DisplayFormatOptions
 
 ## 📤 Argument de sortie
@@ -26,7 +26,7 @@ Format d'affichage et impression des nombres.
 
 <b>format(new\_style)</b> modifie le format d'affichage et l'impression des nombres pour la session courante. 
 
-<b>format('default')</b> reinitialise le format par defaut (short, loose, truncateMatrices on). 
+<b>format('default')</b> réinitialise le format par défaut (short, loose, truncateMatrices on). 
 
 <b>fmt = format()</b> retourne un objet <b>nelson.display.DisplayFormatOptions</b> avec les valeurs courantes de <b>NumericFormat</b>, <b>LineSpacing</b> et <b>TruncateMatrices</b>. 
 
@@ -34,7 +34,7 @@ Format d'affichage et impression des nombres.
 
  
 
-Formats numeriques pris en charge : 
+Formats numériques pris en charge : 
 
 <b>short</b> 
 

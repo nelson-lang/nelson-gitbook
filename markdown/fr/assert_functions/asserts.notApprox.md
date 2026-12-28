@@ -1,6 +1,6 @@
 # asserts.notApprox
 
-Verifie que deux valeurs numeriques ne sont pas approximativement egales.
+Vérifie que deux valeurs numériques ne sont pas approximativement égales.
 
 ## 📝 Syntaxe
 
@@ -10,22 +10,22 @@ Verifie que deux valeurs numeriques ne sont pas approximativement egales.
 
 ## 📥 Argument d'entrée
 
-- computed - Valeur numerique calculee.
-- expected - Valeur qui ne doit pas etre approximativement egale a computed.
-- relTol - Tolerance relative finie non negative.
-- absTol - Tolerance absolue finie non negative optionnelle.
+- computed - Valeur numérique calculée.
+- expected - Valeur qui ne doit pas être approximativement égale à computed.
+- relTol - Tolérance relative finie non négative.
+- absTol - Tolérance absolue finie non négative optionnelle.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsque asserts.isapprox echouerait. 
+L'assertion réussit lorsque asserts.isapprox échouerait. 
 
-Les deux tolerances doivent etre des scalaires numeriques finis non negatifs.
+Les deux tolérances doivent être des scalaires numériques finis non négatifs.
 
 ## 💡 Exemples
 

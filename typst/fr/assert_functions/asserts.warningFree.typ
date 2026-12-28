@@ -2,7 +2,7 @@
 
 = asserts.warningFree <assert_functions:asserts.warningFree>
 
-Verifie qu'une commande se termine sans avertissement.
+Vérifie qu'une commande se termine sans avertissement.
 
 == Syntaxe
 
@@ -11,18 +11,18 @@ Verifie qu'une commande se termine sans avertissement.
 
 == Argument d'entrée
 
-/ command: Commande texte evaluee dans le contexte courant.
+/ command: Commande texte évaluée dans le contexte courant.
 
 == Argument de sortie
 
-/ res: true si l'assertion reussit, false sinon.
-/ msg: message d'echec de l'assertion, vide en cas de succes.
+/ res: true si l'assertion réussit, false sinon.
+/ msg: message d'échec de l'assertion, vide en cas de succès.
 
 == Description
 
-L'assertion reussit lorsque la commande n'emet aucun avertissement et ne leve aucune erreur.
+L'assertion réussit lorsque la commande n'émet aucun avertissement et ne lève aucune erreur.
 
- Les avertissements inattendus sont retournes dans msg lorsque des sorties sont demandees.
+ Les avertissements inattendus sont retournés dans msg lorsque des sorties sont demandées.
 
 
 == Exemples

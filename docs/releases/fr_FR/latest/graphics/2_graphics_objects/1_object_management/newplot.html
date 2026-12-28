@@ -61,6 +61,14 @@ go = newplot(ax)
 <div>
     <p>
       <b>newplot</b> prépare une figure et des axes pour les commandes graphiques.          </p>
+    <p>La propriété <b>NextPlot</b> des axes choisit ce qui est préparé :</p>
+    <p>'add' garde les axes et leurs enfants tels quels.</p>
+    <p>'replacechildren' supprime les enfants des axes et garde leurs propriétés.</p>
+    <p>'replace' supprime les enfants des axes et remet toutes leurs propriétés, sauf Position et Units, à leur valeur par défaut. Sur des axes à deux règles y, seul le côté actif est vidé.</p>
+    <p>'replaceall' supprime les enfants des axes et remet toutes leurs propriétés, sauf Position et Units, à leur valeur par défaut, des deux côtés pour des axes à deux règles y.</p>
+    <p>Les fonctions de tracé comme plot, bar ou surf appellent <b>newplot</b> : une propriété fixée sur les axes avant le tracé (taille de police, grille, étiquette Tag) est remise à sa valeur par défaut par le tracé, sauf si NextPlot vaut 'add' ou 'replacechildren'. Fixez-la après le tracé.</p>
+    <p>Un tracé sur des axes dont NextPlot vaut 'replace' active aussi leur cadre (Box). Avec 'replacechildren' ou 'add', Box n'est pas modifié.</p>
+    <p>Pour garder un style d'axes d'un tracé à l'autre, fixez des valeurs par défaut sur la figure, sur un panneau ou sur la racine, avec des noms de la forme DefaultTypePropriété (par exemple 'DefaultAxesColor') : des axes créés ou remis à zéro prennent la valeur par défaut du conteneur le plus proche, puis celle de la racine. Une couleur par défaut est conservée quand le thème de la figure change. La valeur 'remove' supprime une valeur par défaut.</p>
   </div>
 </div>
 <div class="section">
@@ -70,6 +78,18 @@ go = newplot(ax)
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">h = newplot()</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
+<div class="example">
+<div class="example-title">Un style d'axes sombre conservé par le tracé</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">bg = [0.08 0.09 0.11];
+f = figure('Color', bg);
+set(f, 'DefaultAxesColor', bg, 'DefaultAxesXColor', [0.6 0.6 0.6], 'DefaultAxesYColor', [0.6 0.6 0.6]);
+ax = axes('Parent', f);
+plot(ax, 1:10, rand(1, 10));
+get(ax, {'Color', 'XColor', 'YColor'})</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
 </div>
 <div class="section">
 <div class="section-title">

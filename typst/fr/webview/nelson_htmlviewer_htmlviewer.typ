@@ -2,7 +2,7 @@
 
 = nelson.htmlviewer.htmlviewer <webview:nelson_htmlviewer_htmlviewer>
 
-Handle vers une fenetre du visualiseur HTML Nelson.
+Handle vers une fenêtre du visualiseur HTML Nelson.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Handle vers une fenetre du visualiseur HTML Nelson.
 
 == Argument d'entrée
 
-/ input: chaine : chemin local, URL file ou URL text.
+/ input: chaîne : chemin local, URL file ou URL text.
 
 == Argument de sortie
 
@@ -22,7 +22,7 @@ Handle vers une fenetre du visualiseur HTML Nelson.
 
 == Description
 
-La classe #strong[nelson.htmlviewer.htmlviewer]; represente une fenetre du visualiseur HTML. Ses proprietes publiques sont #strong[Input]; et #strong[Visible];.
+La classe #strong[nelson.htmlviewer.htmlviewer]; représente une fenêtre du visualiseur HTML. Ses propriétés publiques sont #strong[Input]; et #strong[Visible];.
 
 
 == Exemple

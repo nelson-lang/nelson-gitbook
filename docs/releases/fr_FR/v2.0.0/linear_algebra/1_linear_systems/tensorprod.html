@@ -39,11 +39,11 @@ C = tensorprod(___, 'NumDimensionsA', value)
 </tr>
 <tr>
 <td class="param-name">A, B</td>
-<td>tableaux numeriques.</td>
+<td>tableaux numériques.</td>
 </tr>
 <tr>
 <td class="param-name">dimA, dimB</td>
-<td>vecteurs listant les dimensions de A et de B a contracter. size(A, dimA(k)) doit etre egal a size(B, dimB(k)).</td>
+<td>vecteurs listant les dimensions de A et de B a contracter. size(A, dimA(k)) doit être égal à size(B, dimB(k)).</td>
 </tr>
 <tr>
 <td class="param-name">value</td>
@@ -61,7 +61,7 @@ C = tensorprod(___, 'NumDimensionsA', value)
 </tr>
 <tr>
 <td class="param-name">C</td>
-<td>produit tensoriel. Ses dimensions sont les dimensions non contractees de A suivies des dimensions non contractees de B.</td>
+<td>produit tensoriel. Ses dimensions sont les dimensions non contractées de A suivies des dimensions non contractées de B.</td>
 </tr>
 </table>
 </div>
@@ -69,10 +69,10 @@ C = tensorprod(___, 'NumDimensionsA', value)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>tensorprod(A, B)</b> retourne le produit exterieur de A et de B, un tableau de taille [size(A) size(B)].</p>
+    <p><b>tensorprod(A, B)</b> retourne le produit extérieur de A et de B, un tableau de taille [size(A) size(B)].</p>
     <p><b>tensorprod(A, B, dimA, dimB)</b> contracte (somme les produits sur) les dimensions dimA de A avec les dimensions dimB de B. Pour des matrices, <b>tensorprod(A, B, 2, 1)</b> est le produit matriciel A*B.</p>
-    <p><b>tensorprod(A, B, 'all')</b> contracte toutes les dimensions et retourne le produit interieur complet ; A et B doivent avoir la meme taille.</p>
-    <p><b>'NumDimensionsA'</b> precise le nombre de dimensions de A afin de pouvoir contracter les dimensions singleton finales.</p>
+    <p><b>tensorprod(A, B, 'all')</b> contracte toutes les dimensions et retourne le produit intérieur complet ; A et B doivent avoir la même taille.</p>
+    <p><b>'NumDimensionsA'</b> précise le nombre de dimensions de A afin de pouvoir contracter les dimensions singleton finales.</p>
   </div>
 </div>
 <div class="section">

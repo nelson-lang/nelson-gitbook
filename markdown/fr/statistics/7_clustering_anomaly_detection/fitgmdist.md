@@ -1,6 +1,6 @@
 # fitgmdist
 
-Ajuster une distribution de melange gaussien.
+Ajuster une distribution de mélange gaussien.
 
 ## 📝 Syntaxe
 
@@ -10,13 +10,13 @@ Ajuster une distribution de melange gaussien.
 ## 📄 Description
 
 
-<b>fitgmdist</b> ajuste un modele de melange gaussien a <b>k</b> composantes aux lignes de <b>X</b> avec l'algorithme esperance-maximisation. 
+<b>fitgmdist</b> ajuste un modèle de mélange gaussien a <b>k</b> composantes aux lignes de <b>X</b> avec l'algorithme espérance-maximisation. 
 
 Les arguments nom-valeur incluent Start, Replicates, RegularizationValue, CovarianceType, SharedCovariance, MaxIter, TolFun et Options.
 
 ## 💡 Exemple
 
-Ajuster et classer un melange simple.
+Ajuster et classer un mélange simple.
 
 ```matlab
 X = [0; 1; 10; 11];

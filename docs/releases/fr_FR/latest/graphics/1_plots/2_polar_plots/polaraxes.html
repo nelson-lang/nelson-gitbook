@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">polaraxes</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Cree des axes configures pour les traces polaires.</div></div>
+<div class="section syntax-section"><div class="subtitle">Crée des axes configurés pour les traces polaires.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -38,11 +38,11 @@ ax = polaraxes(...)
 </tr>
 <tr>
 <td class="param-name">propertyName</td>
-<td>Nom de propriete d'axes : chaine scalaire ou vecteur ligne de caracteres.</td>
+<td>Nom de propriété d'axes : chaîne scalaire ou vecteur ligne de caractères.</td>
 </tr>
 <tr>
 <td class="param-name">propertyValue</td>
-<td>Valeur affectee a la propriete d'axes precedente.</td>
+<td>Valeur affectée à la propriété d'axes précédente.</td>
 </tr>
 </table>
 </div>
@@ -56,7 +56,7 @@ ax = polaraxes(...)
 </tr>
 <tr>
 <td class="param-name">ax</td>
-<td>Objet graphique axes initialise pour les traces polaires.</td>
+<td>Objet graphique axes initialisé pour les traces polaires.</td>
 </tr>
 </table>
 </div>
@@ -64,17 +64,17 @@ ax = polaraxes(...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>polaraxes</b> cree un objet axes et l'initialise pour le rendu en coordonnees polaires.</p>
-    <p>L'etat polaire est stocke sur l'axes et contient les limites radiales, les limites angulaires, les graduations, les etiquettes, les handles de grille et les handles de donnees tracees.</p>
-    <p>L'objet reste un objet graphique axes. Utiliser <b>polarplot</b> pour ajouter des donnees polaires, puis <b>rlim</b>, <b>rticks</b>, <b>rticklabels</b>, <b>thetalim</b>, <b>thetaticks</b> et <b>thetaticklabels</b> pour personnaliser les decorations polaires.</p>
-    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.polaraxes.properties.html">proprietes de polaraxes</a> pour la liste complete des proprietes.</p>
+    <p><b>polaraxes</b> crée un objet axes et l'initialise pour le rendu en coordonnées polaires.</p>
+    <p>L'état polaire est stocké sur l'axes et contient les limites radiales, les limites angulaires, les graduations, les étiquettes, les handles de grille et les handles de données tracées.</p>
+    <p>L'objet reste un objet graphique axes. Utiliser <b>polarplot</b> pour ajouter des données polaires, puis <b>rlim</b>, <b>rticks</b>, <b>rticklabels</b>, <b>thetalim</b>, <b>thetaticks</b> et <b>thetaticklabels</b> pour personnaliser les decorations polaires.</p>
+    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.polaraxes.properties.html">proprietes de polaraxes</a> pour la liste complète des propriétés.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Creer un axes polaire et tracer dedans.</div>
+<div class="example-title">Créer un axes polaire et tracer dedans.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">ax = polaraxes();
 theta = linspace(0, 2*pi, 80);

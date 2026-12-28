@@ -2,7 +2,7 @@
 
 = spalloc <sparse:spalloc>
 
-Cree une matrice sparse avec stockage reserve.
+Crée une matrice sparse avec stockage réserve.
 
 == Syntaxe
 
@@ -12,7 +12,7 @@ Cree une matrice sparse avec stockage reserve.
 
 / m: nombre de lignes.
 / n: nombre de colonnes.
-/ nz: stockage demande pour les elements non nuls.
+/ nz: stockage demandé pour les éléments non nuls.
 
 == Argument de sortie
 
@@ -20,7 +20,7 @@ Cree une matrice sparse avec stockage reserve.
 
 == Description
 
-#strong[spalloc]; cree une matrice sparse double m-par-n et reserve du stockage pour au plus #strong[nz]; elements non nuls.
+#strong[spalloc]; crée une matrice sparse double m-par-n et réserve du stockage pour au plus #strong[nz]; éléments non nuls.
 
 
 == Exemple

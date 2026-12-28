@@ -1,51 +1,51 @@
 #import "../nelson_help.typ": *
 
-= backlash <nflow_blocks:nonlinear.backlash>
+= Backlash <nflow_blocks:nonlinear.Backlash>
 
 
-#block-icon(image("backlash.svg"))
+#block-icon(image("Backlash.svg"))
 
-Modele un jeu avec une bande morte autour de la sortie precedente.
+Modèle un jeu avec une bande morte autour de la sortie précédente.
 
 == Syntaxe
 
-- #raw("Block type: backlash");
+- #raw("Block type: Backlash");
 
 == Argument d'entrée
 
-/ input ports: 1 port(s) d entree declare(s).
+/ input ports: 1 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ output ports: 1 port(s) de sortie declare(s).
+/ output ports: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Modele un jeu avec une bande morte autour de la sortie precedente.
+Modèle un jeu avec une bande morte autour de la sortie précédente.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs non lineaires], 
-  [Type], [#raw("backlash");], 
-  [Libelle], [Backlash], 
+  [Bibliothèque], [Blocs non linéaires], 
+  [Type], [#raw("Backlash");], 
+  [Libellé], [Backlash], 
 )
   #strong[Description];
 
- Modele un jeu avec une bande morte autour de la sortie precedente.
+ Modèle un jeu avec une bande morte autour de la sortie précédente.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [left], [x\=0, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [left], [x\=0, y\=40], 
 )
  #strong[Sortie(s)];
 
@@ -53,55 +53,55 @@ Modele un jeu avec une bande morte autour de la sortie precedente.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [right], [x\=80, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [right], [x\=80, y\=40], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
-  [#raw("width");], [1], 
+  table.header([Paramètre], [Valeur par défaut], ),
+  [#raw("BacklashWidth");], [1], 
 )
- #strong[Cles de l inspecteur];
+ #strong[Clés de l inspecteur];
 
- Ces cles serialisees sont exposees par l inspecteur du bloc.
+ Ces clés sérialisées sont exposées par l inspecteur du bloc.
 
  
 
-- #raw("width"); #strong[Caracteristiques du bloc];
+- #raw("BacklashWidth"); #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [backlash], 
-  [Famille], [Blocs non lineaires], 
+  [Type de bloc], [Backlash], 
+  [Famille], [Blocs non linéaires], 
   [Taille graphique], [80 x 80], 
   [Phases], [INIT, OUTPUT, UPDATE], 
-  [Traversee directe], [voir Algorithmes], 
-  [Etat ou historique interne], [oui], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [voir Algorithmes], 
+  [État ou historique interne], [oui], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- INIT efface la sortie memorisee.
-- OUTPUT emet la valeur memorisee. UPDATE ne bouge que lorsque l entree sort de width \/ 2 autour de la valeur stockee.
-- width est contraint a une valeur positive ou nulle. #strong[Equation ou regle];
+- INIT efface la sortie mémorisée.
+- OUTPUT émet la valeur mémorisée. UPDATE ne bouge que lorsque l entrée sort de BacklashWidth \/ 2 autour de la valeur stockée.
+- BacklashWidth est contraint a une valeur positive ou nulle. #strong[Équation ou règle];
 
- y follows u outside the +\/- width\/2 band
+ y follows u outside the +\/- BacklashWidth\/2 band
 
- #strong[Capacites et limites];
+ #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -109,12 +109,12 @@ Modele un jeu avec une bande morte autour de la sortie precedente.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/nonlinear/backlash.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/nonlinear/Backlash.cpp", title: "Runtime")
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:nonlinear.deadZone>)[deadZone];, #nlink(<nflow_blocks:nonlinear.saturation>)[saturation];.
+#nlink(<nflow_blocks:nonlinear.DeadZone>)[DeadZone];, #nlink(<nflow_blocks:nonlinear.Saturate>)[Saturate];.
 
 == Historique
 

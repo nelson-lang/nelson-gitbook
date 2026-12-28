@@ -25,6 +25,8 @@
 <span class="syntax-icon">📝</span>Syntax</div>
 <pre class="syntax-block"><code class="language-matlab">mustBeNonZero(var)
 mustBeNonZero(var, argPosition)
+mustBeNonzero(var)
+mustBeNonzero(var, argPosition)
 C++: void mustBeNonZero(const ArrayOfVector&amp; args, int argPosition)
 </code></pre>
 </div>
@@ -52,6 +54,9 @@ C++: void mustBeNonZero(const ArrayOfVector&amp; args, int argPosition)
 <div>
     <p>
       <b>mustBeNonZero</b> checks that value is not zero or raise an error.</p>
+    <p>
+      <b>mustBeNonzero</b> is another spelling of <b>mustBeNonZero</b>: both names call the same function and raise the same error.</p>
+    <p>The value is compared with 0 by <b>==</b>, so any type that implements it is accepted (char, duration, ...).</p>
   </div>
 </div>
 <div class="section">
@@ -83,6 +88,14 @@ mustBeNonZero(0)</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>lower case spelling mustBeNonzero added</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>any type that implements == is accepted.</td>
 </tr>
 </table>
 </div>

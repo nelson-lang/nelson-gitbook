@@ -31,10 +31,11 @@
       <keyword name="dlsym" link="dlsym.html" description="Charge un symbole C/Fortran depuis une bibliothèque dynamique"/>
       <keyword name="dlsym_delete" link="dlsym_delete.html" description="Supprime l'objet dlsym"/>
       <keyword name="dlsym_used" link="dlsym_used.html" description="Renvoie la liste des handles dlsym actuellement utilisés"/>
+      <keyword name="dltarget" link="dltarget.html" description="Retourne l'architecture ciblée par les outils de liaison dynamique."/>
       <keyword name="findcmake" link="findcmake.html" description="Trouver le chemin de CMake"/>
       <keyword name="getdynlibext" link="getdynlibext.html" description="Renvoie l'extension des bibliothèques dynamiques"/>
       <keyword name="havecompiler" link="havecompiler.html" description="Détecter si un compilateur C/C++ est configuré"/>
-      <keyword name="isNull" link="isNull.html" description="Determiner si un pointeur de bibliotheque est nul."/>
+      <keyword name="isNull" link="isNull.html" description="Déterminer si un pointeur de bibliothèque est nul."/>
       <keyword name="libpointer" link="libpointer.html" description="Crée un objet pointeur C utilisable dans Nelson"/>
       <keyword name="libpointer_delete" link="libpointer_delete.html" description="Supprime l'objet libpointer"/>
       <keyword name="libpointer_isNull" link="libpointer_isNull.html" description="Vérifie si un handle libpointer pointe vers NULL"/>

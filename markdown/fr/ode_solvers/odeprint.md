@@ -9,13 +9,13 @@ Fonction de sortie EDO pour la console.
 ## 📄 Description
 
 
-<b>odeprint</b> est un callback de sortie pour les solveurs EDO. Il affiche les points de sortie acceptes et retourne <b>0</b> pour poursuivre l'integration. 
+<b>odeprint</b> est un callback de sortie pour les solveurs EDO. Il affiche les points de sortie acceptés et retourne <b>0</b> pour poursuivre l'intégration. 
 
-| Flag | Moment d'appel | Valeur retournee | 
+| Flag | Moment d'appel | Valeur retournée | 
 | --- | --- | --- | 
-| **'init'** | Avant le debut des sorties d'integration. | **0** ou **false** pour continuer. | 
-| **''** | Aux points de sortie acceptes. | **0** ou **false** pour continuer; **1** ou **true** arrete l'integration. | 
-| **'done'** | Apres la fin de l'integration. | La valeur retournee est ignoree. | 
+| **'init'** | Avant le début des sorties d'intégration. | **0** ou **false** pour continuer. | 
+| **''** | Aux points de sortie acceptés. | **0** ou **false** pour continuer; **1** ou **true** arrête l'intégration. | 
+| **'done'** | Après la fin de l'intégration. | La valeur retournée est ignorée. | 
 
 
 

@@ -10,9 +10,9 @@ Calcul de matrice de contours
 
 ## 📥 Argument d'entrée
 
-- X - Coordonnees x : vecteur ou matrice.
-- Y - Coordonnees y : vecteur ou matrice.
-- Z - Coordonnees z : matrice numerique.
+- X - Coordonnées x : vecteur ou matrice.
+- Y - Coordonnées y : vecteur ou matrice.
+- Z - Coordonnées z : matrice numérique.
 - levels - Niveaux de contours : nombre de niveaux, vecteur de niveaux ou [k k] pour un seul niveau.
 
 ## 📤 Argument de sortie
@@ -22,9 +22,9 @@ Calcul de matrice de contours
 ## 📄 Description
 
 
-<b>contourc</b> calcule la matrice de contours utilisee par les fonctions de trace, sans creer de figure, d'axes ou d'objet graphique. 
+<b>contourc</b> calcule la matrice de contours utilisée par les fonctions de trace, sans créer de figure, d'axes ou d'objet graphique. 
 
-Chaque segment commence par une colonne d'en-tete. La premiere ligne contient le niveau et la deuxieme le nombre de points. Les colonnes suivantes contiennent les coordonnees x et y.
+Chaque segment commence par une colonne d'en-tête. La première ligne contient le niveau et la deuxième le nombre de points. Les colonnes suivantes contiennent les coordonnées x et y.
 
 ## 💡 Exemple
 

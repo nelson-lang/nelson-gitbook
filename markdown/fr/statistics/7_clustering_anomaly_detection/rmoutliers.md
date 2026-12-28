@@ -1,6 +1,6 @@
 # rmoutliers
 
-Detecte et supprime les valeurs aberrantes de donnees numeriques.
+Détecte et supprime les valeurs aberrantes de données numériques.
 
 ## 📝 Syntaxe
 
@@ -15,11 +15,11 @@ Detecte et supprime les valeurs aberrantes de donnees numeriques.
 ## 📄 Description
 
 
-<b>rmoutliers</b> detecte les valeurs aberrantes dans un vecteur ou une matrice numerique, puis supprime les entrees qui en contiennent. 
+<b>rmoutliers</b> détecte les valeurs aberrantes dans un vecteur ou une matrice numérique, puis supprime les entrées qui en contiennent. 
 
-Pour les matrices, la detection s'effectue colonne par colonne. Par defaut les lignes contenant des valeurs aberrantes sont supprimees. Avec <b>dim</b> egal a 2, les colonnes contenant des valeurs aberrantes sont supprimees. 
+Pour les matrices, la détection s'effectue colonne par colonne. Par défaut les lignes contenant des valeurs aberrantes sont supprimées. Avec <b>dim</b> égal à 2, les colonnes contenant des valeurs aberrantes sont supprimées. 
 
-Les methodes de detection et arguments nom-valeur sont partages avec <b>isoutlier</b>. L'argument nom-valeur <b>OutlierLocations</b> peut fournir directement un masque logique.
+Les méthodes de détection et arguments nom-valeur sont partagés avec <b>isoutlier</b>. L'argument nom-valeur <b>OutlierLocations</b> peut fournir directement un masque logique.
 
 ## 💡 Exemples
 

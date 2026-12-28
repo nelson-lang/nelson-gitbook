@@ -45,6 +45,8 @@ Table arrays are designed to store column-oriented, such as columns from text fi
 
  - Parentheses (T(rows, vars)) to return a subset of the table.
 
+ #strong[T.varname \= value]; replaces or creates a variable: #strong[value]; must have one row per table row, and any number of columns. #strong[T.varname \= \[\]]; deletes the variable; another empty value, such as #strong[''];, does not.
+
  
 
  #strong[T \= table(var1, ..., varN)]; creates a table from the specified input variables#strong[var1,...,varN];.

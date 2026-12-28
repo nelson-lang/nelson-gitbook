@@ -1,14 +1,14 @@
-# concatenate
+# Concatenate
 
 
 <p align="center">
-<img src="concatenate.svg" width="72"/>
+<img src="Concatenate.svg" width="72"/>
 </p>
 Concatenates input signals along a selected dimension.
 
 ## 📝 Syntax
 
-- Block type: concatenate
+- Block type: Concatenate
 
 ## 📄 Description
 
@@ -26,5 +26,5 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/routing/concatenate.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/routing/Concatenate.cpp`
 

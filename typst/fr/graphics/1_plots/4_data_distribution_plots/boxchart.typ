@@ -2,7 +2,7 @@
 
 = boxchart <graphics:1_plots.4_data_distribution_plots.boxchart>
 
-Afficher une boite a moustaches pour donnees numeriques groupees.
+Afficher une boîte a moustaches pour données numériques groupées.
 
 == Syntaxe
 
@@ -17,16 +17,16 @@ Afficher une boite a moustaches pour donnees numeriques groupees.
 
 == Description
 
-#strong[boxchart]; affiche des boites pour des donnees numeriques. La valeur retournee est un ou plusieurs objets graphiques dont #strong[Type]; vaut #strong[boxchart];.
+#strong[boxchart]; affiche des boîtes pour des données numériques. La valeur retournée est un ou plusieurs objets graphiques dont #strong[Type]; vaut #strong[boxchart];.
 
- Le graphe calcule les quartiles, la mediane, les moustaches, les caps, les valeurs aberrantes et les notches optionnelles pour chaque groupe numerique. Les valeurs NaN sont ignorees pendant le calcul des statistiques.
+ Le graphe calcule les quartiles, la médiane, les moustaches, les caps, les valeurs aberrantes et les notches optionnelles pour chaque groupe numérique. Les valeurs NaN sont ignorées pendant le calcul des statistiques.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.boxchart.properties>)[proprietes de boxchart]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.boxchart.properties>)[proprietes de boxchart]; pour la liste complète des propriétés.
 
 
 == Exemples
 
-Boite simple.
+Boîte simple.
 
 ``````matlab
 f = figure();
@@ -36,7 +36,7 @@ boxchart([1 2 3 4 12], 'BoxFaceColor', [0.2 0.5 0.8]);
 
 
 #align(center)[#image("boxchart_1.svg")]
-Boite groupee.
+Boîte groupée.
 
 ``````matlab
 f = figure();
@@ -61,7 +61,7 @@ boxchart(x, y, 'GroupByColor', c);
 
 
 #align(center)[#image("boxchart_3.svg")]
-Boites pour les colonnes d'une matrice.
+Boîtes pour les colonnes d'une matrice.
 
 ``````matlab
 f = figure();
@@ -88,7 +88,7 @@ ylabel('Value');
 
 
 #align(center)[#image("boxchart_5.svg")]
-Marqueur de valeur aberrante et charnieres de boite.
+Marqueur de valeur aberrante et charnieres de boîte.
 
 ``````matlab
 f = figure();

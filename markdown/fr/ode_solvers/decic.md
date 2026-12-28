@@ -1,6 +1,6 @@
 # decic
 
-Calcule des conditions initiales coherentes pour les EDO implicites.
+Calcule des conditions initiales cohérentes pour les EDO implicites.
 
 ## 📝 Syntaxe
 
@@ -10,13 +10,13 @@ Calcule des conditions initiales coherentes pour les EDO implicites.
 ## 📄 Description
 
 
-<b>decic</b> ajuste les composantes libres de <b>y0</b> et <b>yp0</b> afin que le residu <b>odefun(t0,y0,yp0)</b> soit petit. Les composantes marquees par <b>fixed\_y0</b> et <b>fixed\_yp0</b> restent fixes. 
+<b>decic</b> ajuste les composantes libres de <b>y0</b> et <b>yp0</b> afin que le résidu <b>odefun(t0,y0,yp0)</b> soit petit. Les composantes marquées par <b>fixed\_y0</b> et <b>fixed\_yp0</b> restent fixes. 
 
-| Element | Details | 
+| Élément | Détails | 
 | --- | --- | 
-| Forme du probleme | Residuel totalement implicite **F(t,y,yp) = 0**. | 
-| Composantes fixes | **fixed\_y0** et **fixed\_yp0** marquent les valeurs a conserver. | 
-| Sorties | Conditions initiales coherentes **y0mod** et **yp0mod**. | 
+| Forme du problème | Résiduel totalement implicite **F(t,y,yp) = 0**. | 
+| Composantes fixes | **fixed\_y0** et **fixed\_yp0** marquent les valeurs à conserver. | 
+| Sorties | Conditions initiales cohérentes **y0mod** et **yp0mod**. | 
 | Utilise avec | **ode15i** ou un objet **ode** de type totalement implicite. | 
 
 

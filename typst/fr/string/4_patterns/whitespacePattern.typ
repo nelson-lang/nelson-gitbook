@@ -2,7 +2,7 @@
 
 = whitespacePattern <string:4_patterns.whitespacePattern>
 
-Motif pour les caracteres d'espacement.
+Motif pour les caractères d'espacement.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Motif pour les caracteres d'espacement.
 
 == Description
 
-#strong[whitespacePattern]; Motif pour les caracteres d'espacement.
+#strong[whitespacePattern]; Motif pour les caractères d'espacement.
 
 
 == Exemple

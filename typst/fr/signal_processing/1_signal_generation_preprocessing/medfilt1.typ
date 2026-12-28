@@ -13,19 +13,19 @@ Filtre median unidimensionnel.
 
 == Argument d'entrée
 
-/ X: signal d'entree.
-/ N: longueur de fenetre.
+/ X: signal d'entrée.
+/ N: longueur de fenêtre.
 / DIM: dimension sur laquelle appliquer le filtre.
 / NANFLAG: "includenan" ou "omitnan".
 / PADDING: "zeropad" ou "truncate".
 
 == Argument de sortie
 
-/ Y: signal filtre par mediane.
+/ Y: signal filtre par médiane.
 
 == Description
 
-#strong[medfilt1]; remplace chaque echantillon par une mediane locale.
+#strong[medfilt1]; remplace chaque échantillon par une médiane locale.
 
 
 == Exemple

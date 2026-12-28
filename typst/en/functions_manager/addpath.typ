@@ -34,6 +34,8 @@ Add directories to functions search path.
 
  Non-existent path will not be added and a warning will be issued.
 
+ Directories keep the order in which they are given. A directory already in the search path is moved to the beginning, or to the end with #strong[-end];.
+
  files watchers is disabled for internal modules.
 
 
@@ -50,7 +52,7 @@ path
 
 == See also
 
-#nlink(<functions_manager:path>)[path];, #nlink(<functions_manager:rmpath>)[rmpath];, #nlink(<functions_manager:restoredefaultpath>)[restoredefaultpath];.
+#nlink(<functions_manager:path>)[path];, #nlink(<functions_manager:rmpath>)[rmpath];, #nlink(<functions_manager:restoredefaultpath>)[restoredefaultpath];, #nlink(<functions_manager:savepath>)[savepath];.
 
 == History
 

@@ -47,7 +47,7 @@ This page documents the visible properties returned by <b>properties</b> for a <
 | **FontAngle** | updates rendered output on the next graphics refresh. | Type: text scalar or character row vector. Supported values: 'normal', 'italic'. | 
 | **FontName** | updates rendered output on the next graphics refresh. | Type: text scalar or character row vector. Supported values: a system font name or 'FixedWidth'. | 
 | **FontSize** | recomputes geometry, limits, or layout. | Type: finite numeric scalar. Supported values: finite scalar value. | 
-| **FontSizeMode** | 'auto' lets Nelson recompute the paired property; 'manual' preserves the assigned value. | Type: text scalar or character row vector. Supported values: 'auto', 'manual'. | 
+| **FontSizeMode** | 'auto' (default): FontSize is the default size, reduced on a small plot box (down to 80%, by half points, from the box width under 300 pixels or its height under 240 pixels); title and labels follow. 'manual' (set by assigning FontSize) keeps the assigned value. | Type: text scalar or character row vector. Supported values: 'auto', 'manual'. | 
 | **FontSmoothing** | updates rendered output on the next graphics refresh. | Type: on/off value. Supported values: 'on', 'off', true, or false. | 
 | **FontUnits** | recomputes geometry, limits, or layout. | Type: text scalar or character row vector. Supported values: 'pixels', 'normalized', 'inches', 'centimeters', 'points', 'characters', 'data'. | 
 | **FontWeight** | updates rendered output on the next graphics refresh. | Type: text scalar or character row vector. Supported values: 'normal', 'bold'. | 

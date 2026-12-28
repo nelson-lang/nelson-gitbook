@@ -2,7 +2,7 @@
 
 = seconds <time:2_duration_calendar_duration.seconds>
 
-Cree des durees depuis des secondes ou extrait les secondes de durees.
+Crée des durées depuis des secondes ou extrait les secondes de durées.
 
 == Syntaxe
 
@@ -11,17 +11,17 @@ Cree des durees depuis des secondes ou extrait les secondes de durees.
 
 == Argument d'entrée
 
-/ inputs: Nombres de secondes numeriques ou tableaux duration.
+/ inputs: Nombres de secondes numériques ou tableaux duration.
 
 == Argument de sortie
 
-/ output: Un tableau duration pour une entree numerique, ou des nombres de secondes double pour une entree duration.
+/ output: Un tableau duration pour une entrée numérique, ou des nombres de secondes double pour une entrée duration.
 
 == Description
 
-Cree des durees depuis des secondes ou extrait les secondes de durees.
+Crée des durées depuis des secondes ou extrait les secondes de durées.
 
- seconds est l unite de base de temps ecoule utilisee par duration. Elle est utile pour les comparaisons numeriques, l arithmetique et la conversion depuis d autres unites.
+ seconds est l unité de base de temps écoule utilisée par duration. Elle est utile pour les comparaisons numériques, l arithmétique et la conversion depuis d autres unités.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

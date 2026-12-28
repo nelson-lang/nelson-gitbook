@@ -9,25 +9,25 @@ Créer des variables en lisant les colonnes d'un fichier.
 
 ## 📥 Argument d'entrée
 
-- filename - une chaine de caracteres : un nom de fichier source existant.
+- filename - une chaîne de caractères : un nom de fichier source existant.
 - opts - objet nelson.io.text.DelimitedTextImportOptions
 
 ## 📤 Argument de sortie
 
-- Var1, Var2, ..., VarN - les colonnes du fichier, chacune retournee comme une variable distincte.
+- Var1, Var2, ..., VarN - les colonnes du fichier, chacune retournée comme une variable distincte.
 
 ## 📄 Description
 
 
-<b>[Var1, Var2, ..., VarN] = readvars(filename)</b> cree des variables en important les donnees orientees colonnes d'un fichier texte ou tableur. 
+<b>[Var1, Var2, ..., VarN] = readvars(filename)</b> crée des variables en important les données orientées colonnes d'un fichier texte ou tableur. 
 
-Chaque colonne du fichier est retournee comme une variable de sortie distincte. Les colonnes de texte sont retournees sous forme de tableau de cellules de vecteurs de caracteres, et les colonnes numeriques sous forme de vecteur colonne de type <b>double</b>, selon les memes conventions que <b>readtable</b>. Utilisez l'option nom-valeur <b>'TextType'</b> avec la valeur <b>'string'</b> pour retourner les colonnes de texte sous forme de tableau <b>string</b>. 
+Chaque colonne du fichier est retournée comme une variable de sortie distincte. Les colonnes de texte sont retournées sous forme de tableau de cellules de vecteurs de caractères, et les colonnes numériques sous forme de vecteur colonne de type <b>double</b>, selon les mêmes conventions que <b>readtable</b>. Utilisez l'option nom-valeur <b>'TextType'</b> avec la valeur <b>'string'</b> pour retourner les colonnes de texte sous forme de tableau <b>string</b>. 
 
-Les options nom-valeur acceptees par <b>readtable</b>, comme <b>'Range'</b>, sont transmises. L'utilisation de <b>'Range'</b> restreint les colonnes et les lignes retournees comme variables. 
+Les options nom-valeur acceptées par <b>readtable</b>, comme <b>'Range'</b>, sont transmises. L'utilisation de <b>'Range'</b> restreint les colonnes et les lignes retournées comme variables. 
 
-Si moins de variables de sortie sont demandees que le nombre de colonnes du fichier, seules les premieres colonnes sont retournees. Demander plus de variables de sortie qu'il n'y a de colonnes provoque une erreur. 
+Si moins de variables de sortie sont demandées que le nombre de colonnes du fichier, seules les premières colonnes sont retournées. Demander plus de variables de sortie qu'il n'y a de colonnes provoque une erreur. 
 
-<b>[Var1, Var2, ..., VarN] = readvars(filename, opts)</b> utilise les parametres definis dans l'objet d'options d'import <b>opts</b>. Tout argument supplementaire est transmis a <b>readtable</b>.
+<b>[Var1, Var2, ..., VarN] = readvars(filename, opts)</b> utilise les paramètres définis dans l'objet d'options d'import <b>opts</b>. Tout argument supplémentaire est transmis à <b>readtable</b>.
 
 ## 💡 Exemple
 

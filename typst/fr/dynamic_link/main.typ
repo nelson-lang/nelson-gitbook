@@ -33,10 +33,11 @@ Le module Liens dynamiques permet à Nelson de compiler, charger et appeler du c
 - #nlink(<dynamic_link:dlsym>)[dlsym]: Charge un symbole C\/Fortran depuis une bibliothèque dynamique
 - #nlink(<dynamic_link:dlsym_delete>)[dlsym\_delete]: Supprime l'objet dlsym
 - #nlink(<dynamic_link:dlsym_used>)[dlsym\_used]: Renvoie la liste des handles dlsym actuellement utilisés
+- #nlink(<dynamic_link:dltarget>)[dltarget]: Retourne l'architecture ciblée par les outils de liaison dynamique.
 - #nlink(<dynamic_link:findcmake>)[findcmake]: Trouver le chemin de CMake
 - #nlink(<dynamic_link:getdynlibext>)[getdynlibext]: Renvoie l'extension des bibliothèques dynamiques
 - #nlink(<dynamic_link:havecompiler>)[havecompiler]: Détecter si un compilateur C\/C++ est configuré
-- #nlink(<dynamic_link:isNull>)[isNull]: Determiner si un pointeur de bibliotheque est nul.
+- #nlink(<dynamic_link:isNull>)[isNull]: Déterminer si un pointeur de bibliothèque est nul.
 - #nlink(<dynamic_link:libpointer>)[libpointer]: Crée un objet pointeur C utilisable dans Nelson
 - #nlink(<dynamic_link:libpointer_delete>)[libpointer\_delete]: Supprime l'objet libpointer
 - #nlink(<dynamic_link:libpointer_isNull>)[libpointer\_isNull]: Vérifie si un handle libpointer pointe vers NULL
@@ -96,6 +97,8 @@ Le module Liens dynamiques permet à Nelson de compiler, charger et appeler du c
 #include "dlsym_delete.typ"
 #pagebreak(weak: true)
 #include "dlsym_used.typ"
+#pagebreak(weak: true)
+#include "dltarget.typ"
 #pagebreak(weak: true)
 #include "findcmake.typ"
 #pagebreak(weak: true)

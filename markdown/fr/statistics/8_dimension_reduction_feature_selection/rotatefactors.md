@@ -11,7 +11,7 @@ Rotation de charges factorielles.
 ## 📄 Description
 
 
-<b>rotatefactors</b> applique une rotation aux colonnes de charges factorielles. Les methodes prises en charge incluent varimax, quartimax, equamax, parsimax, orthomax, promax, procrustes et pattern. 
+<b>rotatefactors</b> applique une rotation aux colonnes de charges factorielles. Les méthodes prises en charge incluent varimax, quartimax, equamax, parsimax, orthomax, promax, procrustes et pattern. 
 
 Les arguments nom-valeur incluent Method, Normalize, RelTol, MaxIt, Coeff, Power, Target et Type.
 

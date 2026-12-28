@@ -88,7 +88,11 @@
         <keyword name="isweekend" link="5_query_date_time_arrays/isweekend.html" description="Test whether date values fall on Saturday or Sunday."/>
         <keyword name="leapseconds" link="5_query_date_time_arrays/leapseconds.html" description="Return leap second data available to the time module."/>
         <keyword name="leapyear" link="5_query_date_time_arrays/leapyear.html" description="Determine leap year."/>
+        <keyword name="timezonedst" link="5_query_date_time_arrays/timezonedst.html" description="Tells if daylight saving time is in effect in a time zone at given serial date numbers."/>
+        <keyword name="timezonename" link="5_query_date_time_arrays/timezonename.html" description="Canonical form of a time zone name."/>
+        <keyword name="timezoneoffset" link="5_query_date_time_arrays/timezoneoffset.html" description="Offset from UTC, in seconds, of a time zone at given serial date numbers."/>
         <keyword name="timezones" link="5_query_date_time_arrays/timezones.html" description="List timezone names available in the embedded timezone data."/>
+        <keyword name="timezoneslist" link="5_query_date_time_arrays/timezoneslist.html" description="List the time zone names of a time zone database."/>
         <keyword name="tzoffset" link="5_query_date_time_arrays/tzoffset.html" description="Return UTC offsets for timezone-aware datetime values."/>
       </section>
       <section name="Text and External Time Systems">

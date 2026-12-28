@@ -2,7 +2,7 @@
 
 = wrapTo360 <trigonometric_functions:wrapTo360>
 
-Ramene un angle en degres dans \[0, 360\].
+Ramène un angle en degrés dans \[0, 360\].
 
 == Syntaxe
 
@@ -10,15 +10,15 @@ Ramene un angle en degres dans \[0, 360\].
 
 == Argument d'entrée
 
-/ alpha: angle en degres : scalaire, vecteur ou matrice.
+/ alpha: angle en degrés : scalaire, vecteur ou matrice.
 
 == Argument de sortie
 
-/ beta: angle ramene en degres, dans \[0, 360\].
+/ beta: angle ramène en degrés, dans \[0, 360\].
 
 == Description
 
-#strong[wrapTo360(alpha)]; ramene les angles en degres dans l'intervalle #strong[\[0, 360\]];. Les multiples positifs de 360 donnent 360, et zero donne 0.
+#strong[wrapTo360(alpha)]; ramène les angles en degrés dans l'intervalle #strong[\[0, 360\]];. Les multiples positifs de 360 donnent 360, et zéro donne 0.
 
 
 == Exemple

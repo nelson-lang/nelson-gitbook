@@ -95,6 +95,7 @@
     - [ind2sub](7_indexing_dimensions/ind2sub.md)
     - [ipermute](7_indexing_dimensions/ipermute.md)
     - [isapprox](7_indexing_dimensions/isapprox.md)
+    - [isapproxnorm](7_indexing_dimensions/isapproxnorm.md)
     - [iscolumn](7_indexing_dimensions/iscolumn.md)
     - [isdiag](7_indexing_dimensions/isdiag.md)
     - [isequal](7_indexing_dimensions/isequal.md)

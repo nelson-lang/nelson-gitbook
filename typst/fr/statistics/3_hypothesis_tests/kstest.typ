@@ -2,7 +2,7 @@
 
 = kstest <statistics:3_hypothesis_tests.kstest>
 
-Test de Kolmogorov-Smirnov a un echantillon
+Test de Kolmogorov-Smirnov a un échantillon
 
 == Syntaxe
 
@@ -13,24 +13,24 @@ Test de Kolmogorov-Smirnov a un echantillon
 
 == Argument d'entrée
 
-/ x: vecteur reel : donnees d'echantillon.
-/ cdf: matrice a deux colonnes definissant les valeurs x et les probabilites cumulees, function handle evalue aux valeurs triees, ou objet avec une methode cdf.
-/ cdfFunction: function handle retournant les probabilites cumulees pour chaque valeur d'entree.
-/ alpha: scalaire dans (0,1), 0.05 par defaut : niveau de signification.
+/ x: vecteur réel : données d'échantillon.
+/ cdf: matrice à deux colonnes définissant les valeurs x et les probabilités cumulées, function handle évalue aux valeurs triées, ou objet avec une méthode cdf.
+/ cdfFunction: function handle retournant les probabilités cumulées pour chaque valeur d'entrée.
+/ alpha: scalaire dans (0,1), 0.05 par défaut : niveau de signification.
 / tail: 'unequal', 'larger' ou 'smaller'.
 
 == Argument de sortie
 
-/ h: scalaire logique : decision du test.
+/ h: scalaire logique : décision du test.
 / p: p-value.
 / ksstat: statistique du test.
 / cv: valeur critique.
 
 == Description
 
-#strong[kstest]; compare la distribution empirique de #strong[x]; avec la loi normale standard ou une distribution cumulee fournie.
+#strong[kstest]; compare la distribution empirique de #strong[x]; avec la loi normale standard ou une distribution cumulée fournie.
 
- Les valeurs NaN sont ignorees avant le tri et le calcul de la distribution empirique.
+ Les valeurs NaN sont ignorées avant le tri et le calcul de la distribution empirique.
 
 
 == Exemple

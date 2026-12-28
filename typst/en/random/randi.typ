@@ -12,6 +12,7 @@ Random Integer.
 - #raw("X = randi(imax, ..., typename)");
 - #raw("X = randi(imax, ..., 'like', p)");
 - #raw("X = randi([imin, imax], ...)");
+- #raw("X = randi(imax, ..., 'gpuArray')");
 
 == Input argument
 
@@ -41,6 +42,8 @@ Random Integer.
  X \= randi(imax, ..., 'like', p) returns an array of random integers like p (same type and complexity).
 
  X \= randi(\[imin, imax\], ...) returns random integers between imin and imax.
+
+ X \= randi(imax, ..., 'gpuArray') returns the random integers as a #strong[gpuArray];.
 
 
 == Examples
@@ -93,6 +96,7 @@ X = randi([5, 15], 2, 3)
   columns: 2,
   table.header([Version], [Description]),
   [1.15.0], [initial version],
+  [2.0.0], ['gpuArray' typename added.],
 )
 
 // Author: Allan CORNET

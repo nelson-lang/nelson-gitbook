@@ -11,9 +11,9 @@ Diagramme de Voronoi en N dimensions
 
 == Description
 
-#strong[voronoin]; calcule les sommets et cellules de Voronoi pour les points d'entree.
+#strong[voronoin]; calcule les sommets et cellules de Voronoi pour les points d'entrée.
 
- #strong[V]; contient les sommets et #strong[C]; est un tableau de cellules d'indices a partir de un.
+ #strong[V]; contient les sommets et #strong[C]; est un tableau de cellules d'indices à partir de un.
 
 
 == Exemple

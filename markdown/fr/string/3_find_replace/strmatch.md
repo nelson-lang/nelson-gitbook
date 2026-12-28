@@ -1,6 +1,6 @@
 # strmatch
 
-Recherche les chaines qui commencent par un texte.
+Recherche les chaînes qui commencent par un texte.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Recherche les chaines qui commencent par un texte.
 ## 📄 Description
 
 
-<b>strmatch</b> Recherche les chaines qui commencent par un texte.
+<b>strmatch</b> Recherche les chaînes qui commencent par un texte.
 
 ## 💡 Exemple
 

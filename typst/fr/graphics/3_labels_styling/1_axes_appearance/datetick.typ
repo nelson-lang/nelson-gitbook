@@ -2,7 +2,7 @@
 
 = datetick <graphics:3_labels_styling.1_axes_appearance.datetick>
 
-Etiquettes de graduation au format date.
+Étiquettes de graduation au format date.
 
 == Syntaxe
 
@@ -15,22 +15,22 @@ Etiquettes de graduation au format date.
 
 == Argument d'entrée
 
-/ tickaxis: Axe a etiqueter : 'x' (defaut), 'y' ou 'z'.
-/ dateFormat: Format de date, donne sous la forme d'une chaine de format #strong[datestr]; (par exemple 'yyyy') ou d'un numero de format.
+/ tickaxis: Axe a étiqueter : 'x' (défaut), 'y' ou 'z'.
+/ dateFormat: Format de date, donne sous la forme d'une chaîne de format #strong[datestr]; (par exemple 'yyyy') ou d'un numéro de format.
 / 'keeplimits': Conserve les limites courantes de l'axe.
 / 'keepticks': Conserve les positions courantes des graduations.
-/ ax: Axes cibles. Par defaut, les axes courants.
+/ ax: Axes cibles. Par défaut, les axes courants.
 
 == Description
 
-#strong[datetick]; etiquette les graduations d'un axe avec des dates, en traitant les valeurs des graduations comme des numeros de date serie (voir #strong[datenum];).
+#strong[datetick]; étiquette les graduations d'un axe avec des dates, en traitant les valeurs des graduations comme des numéros de date série (voir #strong[datenum];).
 
- Si aucun format n'est donne, un format est choisi selon l'etendue couverte par les graduations. Utilisez #strong[keepticks]; pour conserver les positions des graduations et #strong[keeplimits]; pour conserver les limites.
+ Si aucun format n'est donné, un format est choisi selon l'étendue couverte par les graduations. Utilisez #strong[keepticks]; pour conserver les positions des graduations et #strong[keeplimits]; pour conserver les limites.
 
 
 == Exemple
 
-Etiqueter l'axe des x avec des annees.
+Étiqueter l'axe des x avec des années.
 
 ``````matlab
 

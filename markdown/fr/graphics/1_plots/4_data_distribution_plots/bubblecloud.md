@@ -1,6 +1,6 @@
 # bubblecloud
 
-Afficher des bulles etiquetees dans une disposition en nuage.
+Afficher des bulles étiquetées dans une disposition en nuage.
 
 ## 📝 Syntaxe
 
@@ -15,23 +15,23 @@ Afficher des bulles etiquetees dans une disposition en nuage.
 ## 📄 Description
 
 
-<b>bubblecloud</b> cree un objet graphique <b>bubblecloud</b> a partir de tailles de bulles numeriques. Les etiquettes et les groupes peuvent etre fournis sous forme de vecteurs ayant le meme nombre d'elements que les tailles. 
+<b>bubblecloud</b> crée un objet graphique <b>bubblecloud</b> à partir de tailles de bulles numériques. Les étiquettes et les groupes peuvent être fournis sous forme de vecteurs ayant le même nombre d'éléments que les tailles. 
 
-Une table peut etre utilisee en indiquant les variables de taille, d'etiquette et de groupe. 
+Une table peut être utilisée en indiquant les variables de taille, d'étiquette et de groupe. 
 
-L'objet retourne expose les donnees avec <b>SizeData</b>, <b>LabelData</b> et <b>GroupData</b>. Les proprietes d'apparence prises en charge incluent <b>Title</b>, <b>LegendTitle</b>, <b>FaceColor</b> et <b>EdgeColor</b>. 
+L'objet retourne expose les données avec <b>SizeData</b>, <b>LabelData</b> et <b>GroupData</b>. Les propriétés d'apparence prises en charge incluent <b>Title</b>, <b>LegendTitle</b>, <b>FaceColor</b> et <b>EdgeColor</b>. 
 
-La page [proprietes de bubblecloud](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.bubblecloud.properties.md) liste les proprietes d'objet prises en charge.
+La page [proprietes de bubblecloud](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.bubblecloud.properties.md) liste les propriétés d'objet prises en charge.
 
 ## 💡 Exemples
 
-Afficher des bulles etiquetees.
+Afficher des bulles étiquetées.
 
 ```matlab
 bubblecloud([10 20 30], {'A','B','C'}, {'G1','G1','G2'}, 'Title', 'Cloud');
 ```
 <img src="bubblecloud_1.svg" align="middle"/>
-Creer un nuage de bulles a partir de variables de table.
+Créer un nuage de bulles à partir de variables de table.
 
 ```matlab
 t = table([5; 10; 20], {'A'; 'B'; 'C'}, {'G1'; 'G1'; 'G2'}, ...

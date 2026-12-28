@@ -24,10 +24,10 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Appelez un solveur avec une sortie pour obtenir une structure de solution. Cette structure stocke les pas internes acceptes; les sorties tableau comme <b>[t, y]</b> utilisent les points demandes ou raffines. Utilisez <b>deval</b> pour evaluer cette structure a d'autres instants.</p>
+    <p>Appelez un solveur avec une sortie pour obtenir une structure de solution. Cette structure stocke les pas internes acceptés; les sorties tableau comme <b>[t, y]</b> utilisent les points demandes ou raffines. Utilisez <b>deval</b> pour évaluer cette structure a d'autres instants.</p>
     <table style="width:100%">
   <tr>
-<th>Tache</th>
+<th>Tâche</th>
 <th>Appel</th>
 <th>Notes</th>
 </tr>
@@ -37,24 +37,24 @@
 <td>Les points doivent rester dans l'intervalle de solution.</td>
 </tr>
   <tr>
-<td>Obtenir les derivees</td>
+<td>Obtenir les dérivées</td>
 <td><b>[y, yp] = deval(sol, tq)</b></td>
-<td>La derivee suit la meme disposition en colonnes que <b>y</b>.</td>
+<td>La dérivée suit la même disposition en colonnes que <b>y</b>.</td>
 </tr>
   <tr>
 <td>Continuer</td>
 <td><b>odextend(sol, odefun, tfinal)</b></td>
-<td>Construit une nouvelle structure sur l'intervalle etendu.</td>
+<td>Construit une nouvelle structure sur l'intervalle étendu.</td>
 </tr>
 </table>
-    <p>Utilisez <b>odextend</b> pour continuer une integration depuis l'etat final tout en conservant les metadonnees et les evenements.</p>
+    <p>Utilisez <b>odextend</b> pour continuer une intégration depuis l'état final tout en conservant les métadonnées et les événements.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Evaluer une solution a des points demandes.</div>
+<div class="example-title">Évaluer une solution a des points demandes.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">sol = ode45(@(t,y) -y, [0 1], 1);
 values = deval(sol, [0 0.25 0.5 1])</code></pre>

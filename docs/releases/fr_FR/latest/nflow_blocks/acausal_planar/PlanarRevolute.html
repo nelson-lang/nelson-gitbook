@@ -37,7 +37,7 @@
 </tr>
 <tr>
 <td class="param-name">broches physiques</td>
-<td>2 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.</td>
+<td>2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.</td>
 </tr>
 </table>
 </div>
@@ -67,7 +67,7 @@
 <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nflow_blocks</code></td>
 </tr>
         <tr>
-<td>Bibliotheque</td>
+<td>Bibliothèque</td>
 <td>Planaire (acausal)</td>
 </tr>
         <tr>
@@ -75,22 +75,22 @@
 <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">PlanarRevolute</code></td>
 </tr>
         <tr>
-<td>Libelle</td>
+<td>Libellé</td>
 <td>PlanarRevolute</td>
 </tr>
         <tr>
 <td>Solveur</td>
-<td>Abaisse vers <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">planarMechanicalIsland</code>. Solveur de reference <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dae</code> (algebro-differentiel) ; la boucle a pas fixe et les solveurs explicites natifs (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode1</code>/<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode4</code>/<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dae</code>).</td>
+<td>Abaisse vers <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">planarMechanicalIsland</code>. Solveur de référence <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dae</code> (algébro-différentiel) ; la boucle à pas fixe et les solveurs explicites natifs (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode1</code>/<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode4</code>/<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dae</code>).</td>
 </tr>
       
     </table>
     
-    <p><b>Sources d implementation</b></p>
+    <p><b>Sources d implémentation</b></p>
     <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/acausal_planar/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
   "id": "builtin.acausal_planar",
   "title": "Planar (acausal)",
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "tool": "Nelson nflow"
@@ -121,6 +121,11 @@
       "defaultParams": {
         "gravity": 9.81
       },
+      "paramSpecs": {
+        "gravity": {
+          "kind": "expression"
+        }
+      },
       "icon": "PlanarWorld.svg",
       "render": {
         "type": "image",
@@ -149,6 +154,14 @@
       "defaultParams": {
         "x": 0,
         "y": 0
+      },
+      "paramSpecs": {
+        "x": {
+          "kind": "expression"
+        },
+        "y": {
+          "kind": "expression"
+        }
       },
       "icon": "PlanarFixed.svg",
       "render": {
@@ -185,6 +198,32 @@
         "vy0": 0,
         "w0": 0
       },
+      "paramSpecs": {
+        "m": {
+          "kind": "expression"
+        },
+        "I": {
+          "kind": "expression"
+        },
+        "x0": {
+          "kind": "expression"
+        },
+        "y0": {
+          "kind": "expression"
+        },
+        "phi0": {
+          "kind": "expression"
+        },
+        "vx0": {
+          "kind": "expression"
+        },
+        "vy0": {
+          "kind": "expression"
+        },
+        "w0": {
+          "kind": "expression"
+        }
+      },
       "icon": "PlanarBody.svg",
       "render": {
         "type": "image",
@@ -216,6 +255,23 @@
         "y0": 0,
         "vx0": 0,
         "vy0": 0
+      },
+      "paramSpecs": {
+        "m": {
+          "kind": "expression"
+        },
+        "x0": {
+          "kind": "expression"
+        },
+        "y0": {
+          "kind": "expression"
+        },
+        "vx0": {
+          "kind": "expression"
+        },
+        "vy0": {
+          "kind": "expression"
+        }
       },
       "icon": "PlanarPointMass.svg",
       "render": {
@@ -250,6 +306,7 @@
       "inputs": [],
       "outputs": [],
       "defaultParams": {},
+      "paramSpecs": {},
       "icon": "PlanarRevolute.svg",
       "render": {
         "type": "image",
@@ -286,6 +343,14 @@
         "dx": 1,
         "dy": 0
       },
+      "paramSpecs": {
+        "dx": {
+          "kind": "expression"
+        },
+        "dy": {
+          "kind": "expression"
+        }
+      },
       "icon": "PlanarPrismatic.svg",
       "render": {
         "type": "image",
@@ -321,6 +386,11 @@
       "defaultParams": {
         "length": 1
       },
+      "paramSpecs": {
+        "length": {
+          "kind": "expression"
+        }
+      },
       "icon": "PlanarDistance.svg",
       "render": {
         "type": "image",
@@ -352,6 +422,23 @@
         "px": 0,
         "py": 0,
         "radius": 1
+      },
+      "paramSpecs": {
+        "dx": {
+          "kind": "expression"
+        },
+        "dy": {
+          "kind": "expression"
+        },
+        "px": {
+          "kind": "expression"
+        },
+        "py": {
+          "kind": "expression"
+        },
+        "radius": {
+          "kind": "expression"
+        }
       },
       "icon": "PlanarRollingWheel.svg",
       "render": {
@@ -388,6 +475,16 @@
       "defaultParams": {
         "axis": "x"
       },
+      "paramSpecs": {
+        "axis": {
+          "kind": "enum",
+          "values": [
+            "x",
+            "y",
+            "phi"
+          ]
+        }
+      },
       "icon": "PlanarPositionSensor.svg",
       "render": {
         "type": "image",
@@ -423,6 +520,16 @@
       "defaultParams": {
         "axis": "x"
       },
+      "paramSpecs": {
+        "axis": {
+          "kind": "enum",
+          "values": [
+            "x",
+            "y",
+            "omega"
+          ]
+        }
+      },
       "icon": "PlanarVelocitySensor.svg",
       "render": {
         "type": "image",
@@ -457,6 +564,16 @@
       ],
       "defaultParams": {
         "axis": "x"
+      },
+      "paramSpecs": {
+        "axis": {
+          "kind": "enum",
+          "values": [
+            "x",
+            "y",
+            "alpha"
+          ]
+        }
       },
       "icon": "PlanarAccelerationSensor.svg",
       "render": {
@@ -500,6 +617,15 @@
       "defaultParams": {
         "axis": "x"
       },
+      "paramSpecs": {
+        "axis": {
+          "kind": "enum",
+          "values": [
+            "x",
+            "y"
+          ]
+        }
+      },
       "icon": "PlanarRelPositionSensor.svg",
       "render": {
         "type": "image",
@@ -540,6 +666,7 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "icon": "PlanarDistanceSensor.svg",
       "render": {
         "type": "image",
@@ -576,6 +703,14 @@
         "c": 100,
         "d": 1
       },
+      "paramSpecs": {
+        "c": {
+          "kind": "expression"
+        },
+        "d": {
+          "kind": "expression"
+        }
+      },
       "icon": "PlanarSpringDamper.svg",
       "render": {
         "type": "image",
@@ -610,6 +745,11 @@
       "outputs": [],
       "defaultParams": {
         "c": 100
+      },
+      "paramSpecs": {
+        "c": {
+          "kind": "expression"
+        }
       },
       "icon": "PlanarSpring.svg",
       "render": {
@@ -646,6 +786,11 @@
       "defaultParams": {
         "d": 10
       },
+      "paramSpecs": {
+        "d": {
+          "kind": "expression"
+        }
+      },
       "icon": "PlanarDamper.svg",
       "render": {
         "type": "image",
@@ -675,6 +820,14 @@
         "fx": 0,
         "fy": 0
       },
+      "paramSpecs": {
+        "fx": {
+          "kind": "expression"
+        },
+        "fy": {
+          "kind": "expression"
+        }
+      },
       "icon": "PlanarForce.svg",
       "render": {
         "type": "image",
@@ -702,6 +855,11 @@
       "outputs": [],
       "defaultParams": {
         "tau": 0
+      },
+      "paramSpecs": {
+        "tau": {
+          "kind": "expression"
+        }
       },
       "icon": "PlanarTorque.svg",
       "render": {
@@ -737,6 +895,11 @@
       "outputs": [],
       "defaultParams": {
         "tau": 0
+      },
+      "paramSpecs": {
+        "tau": {
+          "kind": "expression"
+        }
       },
       "icon": "PlanarRelativeTorque.svg",
       "render": {

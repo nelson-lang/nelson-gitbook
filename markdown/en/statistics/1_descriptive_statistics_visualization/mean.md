@@ -11,11 +11,13 @@ Mean of array elements.
 - R = mean(M, 'all', t)
 - R = mean(M, d, t, f)
 - R = mean(M, 'all', t, f)
+- R = mean(M, vecdim, t, f)
 
 ## 📥 Input argument
 
 - M - an array of double, single, integers, ...
 - d - dimension to operate along: positive integer scalar.
+- vecdim - vector of positive integers: dimensions to operate along.
 - t - a string: 'default', 'double' or 'native'.
 - f - a string: 'includenan' or 'omitnan'.
 
@@ -40,7 +42,11 @@ where
 $$n$$
  
 
-is the number of elements.
+is the number of elements. 
+
+<b>R = mean(M, vecdim)</b> averages over all the dimensions listed in vecdim: each result is the sum of the selected elements divided by their count. With <b>'omitnan'</b>, NaN values are left out of both. With <b>'native'</b>, an integer mean is computed in double and rounded once to the class of M. 
+
+For a logical M, <b>'native'</b> uses the logical sum, which saturates at true: the result is double, 1/n where any selected element is true and 0 otherwise (for example, <b>mean(logical([1 0 1 1]), 'native')</b> is 0.25). <b>'default'</b> and <b>'double'</b> return the true mean.
 
 ## Used function(s)
 

@@ -35,6 +35,8 @@ Add a color scale to axes.
 
 The default location is <b>eastoutside</b>. Outside locations reserve space next to the peer axes. Inside locations draw the colorbar over the axes area. Setting the <b>Position</b> property changes <b>Location</b> to <b>manual</b>. 
 
+Each call creates a new colorbar. It replaces the colorbar of the same axes at the same location; the colorbars of that axes at other locations stay. 
+
 The <b>Location</b> property also accepts <b>layout</b> for tiled layouts. Use <b>colorbar(ax, 'Location', 'layout')</b> and set <b>c.Layout.Tile</b> to a tile number or to 'east', 'west', 'north', or 'south'. The positional form <b>colorbar(ax, 'layout')</b> is not accepted. 
 
 Important visual properties include <b>Box</b>, <b>Color</b>, <b>Direction</b>, <b>FontAngle</b>, <b>FontName</b>, <b>FontSize</b>, <b>FontWeight</b>, <b>Limits</b>, <b>LineWidth</b>, <b>AxisLocation</b>, <b>TickDirection</b>, <b>TickLabelInterpreter</b>, <b>TickLabels</b>, <b>TickLength</b>, <b>Ticks</b>, <b>Units</b>, <b>Visible</b>, and <b>Label</b>. 

@@ -1,6 +1,6 @@
 # asserts.match
 
-Verifie qu'un texte correspond a une expression reguliere.
+Vérifie qu'un texte correspond à une expression régulière.
 
 ## 📝 Syntaxe
 
@@ -9,20 +9,20 @@ Verifie qu'un texte correspond a une expression reguliere.
 
 ## 📥 Argument d'entrée
 
-- text - Vecteur de caracteres ou scalaire string a tester.
-- pattern - Motif d'expression reguliere.
+- text - Vecteur de caractères ou scalaire string à tester.
+- pattern - Motif d'expression régulière.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsque pattern correspond a text. 
+L'assertion réussit lorsque pattern correspond à text. 
 
-Les expressions regulieres invalides levent immediatement une erreur d'argument.
+Les expressions régulières invalides levent immédiatement une erreur d'argument.
 
 ## 💡 Exemples
 

@@ -16,6 +16,7 @@ Ce module permet l'échange de données entre Nelson et des environnements compa
 
 - [ismatfile](ismatfile.md) - Vérifie si le nom de fichier est un fichier .mat valide
 - [loadmat](loadmat.md) - charge des données depuis un fichier .mat dans l'espace de travail de Nelson.
+- [matfile](matfile.md) - Charge et sauvegarde des parties de variables d'un fichier MAT.
 - [savemat](savemat.md) - enregistre les variables de l'espace de travail dans un fichier .mat
 - [whomat](whomat.md) - Liste les variables d'un fichier .mat valide.
 - [whosmat](whosmat.md) - Liste les variables d'un fichier .mat valide avec tailles et types.

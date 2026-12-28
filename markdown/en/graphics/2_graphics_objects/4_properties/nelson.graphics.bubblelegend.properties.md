@@ -22,7 +22,8 @@ This page documents the visible properties returned by properties for a bubblele
 | **EdgeColor** | updates rendered output on the next graphics refresh. | Type: color value or color mode keyword. Supported values: 'red'/'r', 'green'/'g', 'blue'/'b', 'cyan'/'c', 'magenta'/'m', 'yellow'/'y', 'black'/'k', 'white'/'w', RGB triplet [r g b] with values in [0,1], or hexadecimal color '#RRGGBB'/'#RGB', 'none', 'flat', 'interp'. | 
 | **FontAngle** | updates rendered output on the next graphics refresh. | Type: text scalar or character row vector. Supported values: 'normal', 'italic'. | 
 | **FontName** | updates rendered output on the next graphics refresh. | Type: text scalar or character row vector. Supported values: a system font name or 'FixedWidth'. | 
-| **FontSize** | recomputes geometry, limits, or layout. | Type: finite numeric scalar. Supported values: finite scalar value. | 
+| **FontSize** | recomputes geometry, limits, or layout. In 'auto' FontSizeMode it is 0.9 times the FontSize of the peer axes and follows it. | Type: finite numeric scalar. Supported values: finite scalar value. Setting it switches FontSizeMode to 'manual'. | 
+| **FontSizeMode** | 'auto' recomputes FontSize from the peer axes FontSize. | Type: text scalar or character row vector. Supported values: 'auto' (default), 'manual'. | 
 | **FontWeight** | updates rendered output on the next graphics refresh. | Type: text scalar or character row vector. Supported values: 'normal', 'bold'. | 
 | **HandleVisibility** | controls whether handle-search functions can find the object. | Type: text scalar or character row vector. Supported values: 'on', 'off', 'callback'. | 
 | **HitTest** | includes or excludes the object from mouse hit testing. | Type: text scalar or character row vector. Supported values: 'on', 'off'. | 

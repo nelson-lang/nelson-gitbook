@@ -1,6 +1,6 @@
 # istft
 
-Transformee de Fourier court terme inverse.
+Transformée de Fourier court terme inverse.
 
 ## 📝 Syntaxe
 
@@ -11,12 +11,12 @@ Transformee de Fourier court terme inverse.
 
 ## 📥 Argument d'entrée
 
-- S - matrice de transformee court terme.
-- Fs - frequence d'echantillonnage acceptee pour compatibilite d'API.
-- window - fenetre de synthese.
-- overlap - longueur de recouvrement. Elle doit etre inferieure a la longueur de la fenetre.
-- nfft - longueur FFT. Elle doit etre superieure ou egale a la longueur de la fenetre.
-- range - plage de frequences de S : 'centered', 'twosided' ou 'onesided'.
+- S - matrice de transformée court terme.
+- Fs - fréquence d'échantillonnage acceptée pour compatibilité d'API.
+- window - fenêtre de synthèse.
+- overlap - longueur de recouvrement. Elle doit être inférieure à la longueur de la fenêtre.
+- nfft - longueur FFT. Elle doit être supérieure ou égale à la longueur de la fenêtre.
+- range - plage de fréquences de S : 'centered', 'twosided' ou 'onesided'.
 
 ## 📤 Argument de sortie
 

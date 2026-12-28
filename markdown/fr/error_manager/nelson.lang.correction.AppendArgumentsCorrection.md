@@ -8,7 +8,7 @@ Corrige une erreur en ajoutant des arguments manquants.
 
 ## 📥 Argument d'entrée
 
-- arguments - arguments suggeres, specifies sous forme de chaine, vecteur de caracteres ou tableau cellulaire de vecteurs de caracteres.
+- arguments - arguments suggeres, spécifiés sous forme de chaîne, vecteur de caractères ou tableau cellulaire de vecteurs de caractères.
 
 ## 📤 Argument de sortie
 
@@ -19,9 +19,9 @@ Corrige une erreur en ajoutant des arguments manquants.
 
 Utilisez les objets <b>nelson.lang.correction.AppendArgumentsCorrection</b> dans les fonctions qui levent un objet MException. 
 
-<b>correction = nelson.lang.correction.AppendArgumentsCorrection(arguments)</b> cree une correction qui suggere d'ajouter les arguments d'entree <b>arguments</b> a l'appel de fonction qui a leve l'objet MException. 
+<b>correction = nelson.lang.correction.AppendArgumentsCorrection(arguments)</b> crée une correction qui suggere d'ajouter les arguments d'entrée <b>arguments</b> a l'appel de fonction qui a levé l'objet MException. 
 
-La propriete en lecture seule <b>Arguments</b> contient les arguments suggeres.
+La propriété en lecture seule <b>Arguments</b> contient les arguments suggeres.
 
 ## 💡 Exemple
 

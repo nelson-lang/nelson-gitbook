@@ -2,7 +2,7 @@
 
 = ichol <linear_algebra:7_preconditioners.ichol>
 
-Factorisation de Cholesky incomplete.
+Factorisation de Cholesky incomplète.
 
 == Syntaxe
 
@@ -11,36 +11,36 @@ Factorisation de Cholesky incomplete.
 
 == Argument d'entrée
 
-/ A: une matrice carree sparse flottante reelle symetrique ou complexe hermitienne.
+/ A: une matrice carrée sparse flottante réelle symétrique ou complexe hermitienne.
 / opts: une structure scalaire avec les champs optionnels type, droptol, diagcomp, michol et shape.
 
 == Argument de sortie
 
-/ L: facteur sparse triangulaire inferieur ou superieur de Cholesky incomplet.
+/ L: facteur sparse triangulaire inférieur ou supérieur de Cholesky incomplet.
 
 == Description
 
-#strong[ichol]; calcule un facteur sparse triangulaire inferieur #strong[L]; utilisable comme preconditionneur.
+#strong[ichol]; calcule un facteur sparse triangulaire inférieur #strong[L]; utilisable comme préconditionneur.
 
- La matrice d'entree doit etre symetrique definie positive pour les donnees reelles ou hermitienne definie positive pour les donnees complexes.
+ La matrice d'entrée doit être symétrique définie positive pour les données réelles ou hermitienne définie positive pour les données complexes.
 
- #strong[opts.type]; peut valoir 'nofill' ou 'ict'. La valeur par defaut est 'nofill'.
+ #strong[opts.type]; peut valoir 'nofill' ou 'ict'. La valeur par défaut est 'nofill'.
 
- #strong[opts.droptol]; est un scalaire positif ou nul utilise par le mode 'ict'. La valeur par defaut est #strong[0];. Les entrees dont le module est inferieur au seuil relatif a l'echelle de colonne sont supprimees du facteur incomplet.
+ #strong[opts.droptol]; est un scalaire positif ou nul utilisé par le mode 'ict'. La valeur par défaut est #strong[0];. Les entrées dont le module est inférieur au seuil relatif à l'échelle de colonne sont supprimées du facteur incomplet.
 
- #strong[opts.diagcomp]; applique une compensation diagonale relative avant la factorisation. Cela peut rendre utilisables comme preconditionneurs des matrices definies positives limites ou des matrices hermitiennes difficiles, sans modifier la matrice sparse d'entree.
+ #strong[opts.diagcomp]; applique une compensation diagonale relative avant la factorisation. Cela peut rendre utilisables comme préconditionneurs des matrices définies positives limites ou des matrices hermitiennes difficiles, sans modifier la matrice sparse d'entrée.
 
- #strong[opts.michol]; peut valoir 'on' ou 'off'. En mode 'ict', la variante modifiee reporte les entrees structurelles abandonnees sur la diagonale afin de mieux conserver les sommes de lignes.
+ #strong[opts.michol]; peut valoir 'on' ou 'off'. En mode 'ict', la variante modifiée reporte les entrées structurelles abandonnées sur la diagonale afin de mieux conserver les sommes de lignes.
 
- #strong[opts.shape]; peut valoir 'lower' ou 'upper'. La valeur par defaut est 'lower'.
+ #strong[opts.shape]; peut valoir 'lower' ou 'upper'. La valeur par défaut est 'lower'.
 
- Les valeurs textuelles d'options comme #strong[opts.type];, #strong[opts.michol]; et #strong[opts.shape]; peuvent etre des vecteurs lignes de caracteres ou des string scalars.
+ Les valeurs textuelles d'options comme #strong[opts.type];, #strong[opts.michol]; et #strong[opts.shape]; peuvent être des vecteurs lignes de caractères ou des string scalars.
 
- Les matrices sparse double, single, double complexes et single complexes sont prises en charge. Le facteur retourne conserve la classe numerique d'entree.
+ Les matrices sparse double, single, double complexes et single complexes sont prises en charge. Le facteur retourne conserve la classe numérique d'entrée.
 
- Le facteur peut etre utilise directement comme preconditionneur pour #strong[pcg];, par exemple #strong[pcg(A, b, tol, maxit, L, L')];.
+ Le facteur peut être utilisé directement comme préconditionneur pour #strong[pcg];, par exemple #strong[pcg(A, b, tol, maxit, L, L')];.
 
- Les matrices non symetriques, non hermitiennes, avec diagonale structurellement nulle, ou non definies positives sont rejetees avec un message explicite.
+ Les matrices non symétriques, non hermitiennes, avec diagonale structurellement nulle, ou non définies positives sont rejetées avec un message explicite.
 
 
 == Exemples
@@ -52,7 +52,7 @@ full(L * L')
 
 ``````
 
-ICT avec suppression d'entrees.
+ICT avec suppression d'entrées.
 
 ``````matlab
 A = sparse([4 -1 0; -1 4 -1; 0 -1 3]);
@@ -101,7 +101,7 @@ full(L * L')
   columns: 2,
   table.header([Version], [Description]),
   [2.0.0], [version initiale],
-  [2.0.0], [prise en charge des matrices sparse single et sparse single complexes, du mode ict, de diagcomp, de shape, des options string scalar et de l'utilisation comme preconditionneur.],
+  [2.0.0], [prise en charge des matrices sparse single et sparse single complexes, du mode ict, de diagcomp, de shape, des options string scalar et de l'utilisation comme préconditionneur.],
 )
 
 // Auteur: Allan CORNET

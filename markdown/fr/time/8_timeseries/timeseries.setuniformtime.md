@@ -1,6 +1,6 @@
 # timeseries.setuniformtime
 
-Definit un vecteur de temps a pas uniforme.
+Définit un vecteur de temps a pas uniforme.
 
 ## 📝 Syntaxe
 
@@ -8,10 +8,10 @@ Definit un vecteur de temps a pas uniforme.
 
 ## 📥 Argument d'entrée
 
-- ts - Objet timeseries en entree.
-- startTime - Temps du premier echantillon.
-- step - Pas uniforme entre les echantillons.
-- n - Nombre d'echantillons.
+- ts - Objet timeseries en entrée.
+- startTime - Temps du premier échantillon.
+- step - Pas uniforme entre les échantillons.
+- n - Nombre d'échantillons.
 
 ## 📤 Argument de sortie
 
@@ -20,7 +20,7 @@ Definit un vecteur de temps a pas uniforme.
 ## 📄 Description
 
 
-<b>setuniformtime</b> Genere un vecteur de temps uniforme a partir des parametres nom-valeur et l'assigne a l'objet.
+<b>setuniformtime</b> Génère un vecteur de temps uniforme à partir des paramètres nom-valeur et l'assigne à l'objet.
 
 ## 💡 Exemple
 

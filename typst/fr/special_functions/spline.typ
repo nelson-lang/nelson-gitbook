@@ -11,18 +11,20 @@ Interpolation par spline cubique.
 
 == Argument d'entrée
 
-/ x: Points d'echantillonnage.
-/ y: Valeurs echantillonnees.
-/ xq: Points de requete.
+/ x: Points d'échantillonnage.
+/ y: Valeurs échantillonnées.
+/ xq: Points de requête.
 
 == Argument de sortie
 
-/ yq: Valeurs interpolees.
+/ yq: Valeurs interpolées.
 / pp: Structure polynomiale par morceaux.
 
 == Description
 
-#strong[spline]; evalue une spline cubique not-a-knot ou retourne sa forme polynomiale par morceaux.
+#strong[spline]; évalue une spline cubique not-a-knot ou retourne sa forme polynomiale par morceaux.
+
+Les points d'échantillonnage peuvent être donnés dans n'importe quel ordre ; ils sont triés avec leurs valeurs. Les points où #strong[x]; ou #strong[y]; vaut NaN sont ignorés avec un avertissement, et des points d'échantillonnage répétés provoquent une erreur.
 
 
 == Exemple

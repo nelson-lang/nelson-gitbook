@@ -2,7 +2,7 @@
 
 = timeseries.eq <time:8_timeseries.timeseries.eq>
 
-Compare deux objets timeseries echantillon par echantillon.
+Compare deux objets timeseries échantillon par échantillon.
 
 == Syntaxe
 
@@ -16,11 +16,11 @@ Compare deux objets timeseries echantillon par echantillon.
 
 == Argument de sortie
 
-/ tfTs: Objet timeseries resultant.
+/ tfTs: Objet timeseries résultant.
 
 == Description
 
-#strong[eq]; Compare les valeurs de donnees en preservant l'axe temporel lorsqu'une entree timeseries est utilisee.
+#strong[eq]; Compare les valeurs de données en préservant l'axe temporel lorsqu'une entrée timeseries est utilisée.
 
 
 == Exemple

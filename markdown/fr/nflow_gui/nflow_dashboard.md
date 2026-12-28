@@ -30,7 +30,7 @@ Les blocs Dashboard fournissent des contrôles et des affichages directement sur
 
 <b>Créer une liaison</b> 
 
-Sélectionnez un bloc Dashboard, puis choisissez sa cible dans l'inspecteur. L'état sous le sélecteur indique <b>Liaison valide</b>, <b>Non connecté</b> ou une erreur précise. Les liaisons utilisent des identifiants de blocs stables : l'enregistrement, le rechargement, le renommage, la copie et les sous-systèmes imbriqués ne dépendent pas des libellés affichés. 
+Sélectionnez un bloc Dashboard, puis choisissez sa cible dans l'inspecteur. L'état sous le sélecteur indiqué <b>Liaison valide</b>, <b>Non connecté</b> ou une erreur précise. Les liaisons utilisent des identifiants de blocs stables : l'enregistrement, le rechargement, le renommage, la copie et les sous-systèmes imbriqués ne dépendent pas des libellés affichés. 
 
 | Cible | Blocs concernés | Configuration et application | 
 | --- | --- | --- | 
@@ -40,7 +40,7 @@ Sélectionnez un bloc Dashboard, puis choisissez sa cible dans l'inspecteur. L'�
 
  
 
-Utilisez une notation d'élément à base un, par exemple <b>(2)</b> ou <b>(2,3)</b>. Un champ d'élément vide sélectionne la cible complète et n'est valide que si elle est scalaire. Les blocs, ports, variables ou éléments absents, les valeurs non numériques et les cibles non réglables sont rejetés avant la simulation. 
+Utilisez une notation d'élément à base un, par exemple <b>(2)</b> ou <b>(2,3)</b>. Un champ d'élément vide sélectionne la cible complète et n'est validé que si elle est scalaire. Les blocs, ports, variables ou éléments absents, les valeurs non numériques et les cibles non réglables sont rejetés avant la simulation. 
 
 
 <img src="nflow_dashboard_binding.png" align="middle"/>

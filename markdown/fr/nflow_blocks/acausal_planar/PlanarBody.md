@@ -4,7 +4,7 @@
 <p align="center">
 <img src="PlanarBody.svg" width="72"/>
 </p>
-Corps rigide : masse m, inertie centrale I ; six etats (xc, yc, phi, vx, vy, w). Les reperes nommes sont des decalages fixes au corps par rapport au centre de masse.
+Corps rigide : masse m, inertie centrale I ; six états (xc, yc, phi, vx, vy, w). Les reperes nommés sont des décalages fixes au corps par rapport au centre de masse.
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Corps rigide : masse m, inertie centrale I ; six etats (xc, yc, phi, vx, vy, w).
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 1 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+- broches physiques - 1 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ Corps rigide : masse m, inertie centrale I ; six etats (xc, yc, phi, vx, vy, w).
 ## 📄 Description
 
 
-Composant acausal (Planaire (acausal)). Corps rigide : masse m, inertie centrale I ; six etats (xc, yc, phi, vx, vy, w). Les reperes nommes sont des decalages fixes au corps par rapport au centre de masse. 
+Composant acausal (Planaire (acausal)). Corps rigide : masse m, inertie centrale I ; six états (xc, yc, phi, vx, vy, w). Les reperes nommés sont des décalages fixes au corps par rapport au centre de masse. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Planaire (acausal) | 
+| Bibliothèque | Planaire (acausal) | 
 | Type | <code>PlanarBody</code> | 
-| Libelle | PlanarBody | 
-| Solveur | Abaisse vers <code>planarMechanicalIsland</code>. Solveur de reference <code>dae</code> (algebro-differentiel) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | PlanarBody | 
+| Solveur | Abaisse vers <code>planarMechanicalIsland</code>. Solveur de référence <code>dae</code> (algébro-différentiel) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_planar/library.json`
  

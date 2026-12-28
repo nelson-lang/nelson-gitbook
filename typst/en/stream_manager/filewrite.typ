@@ -42,7 +42,7 @@ filewrite([tempdir(), 'example_filewrite.txt'], str, 'native', 'windows-1251')
 
 == See also
 
-#nlink(<stream_manager:fileread>)[fileread];.
+#nlink(<stream_manager:fileread>)[fileread];, #nlink(<stream_manager:writelines>)[writelines];.
 
 == History
 

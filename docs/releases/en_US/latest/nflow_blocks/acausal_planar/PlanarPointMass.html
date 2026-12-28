@@ -90,7 +90,7 @@
   "id": "builtin.acausal_planar",
   "title": "Planar (acausal)",
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "tool": "Nelson nflow"
@@ -121,6 +121,11 @@
       "defaultParams": {
         "gravity": 9.81
       },
+      "paramSpecs": {
+        "gravity": {
+          "kind": "expression"
+        }
+      },
       "icon": "PlanarWorld.svg",
       "render": {
         "type": "image",
@@ -149,6 +154,14 @@
       "defaultParams": {
         "x": 0,
         "y": 0
+      },
+      "paramSpecs": {
+        "x": {
+          "kind": "expression"
+        },
+        "y": {
+          "kind": "expression"
+        }
       },
       "icon": "PlanarFixed.svg",
       "render": {
@@ -185,6 +198,32 @@
         "vy0": 0,
         "w0": 0
       },
+      "paramSpecs": {
+        "m": {
+          "kind": "expression"
+        },
+        "I": {
+          "kind": "expression"
+        },
+        "x0": {
+          "kind": "expression"
+        },
+        "y0": {
+          "kind": "expression"
+        },
+        "phi0": {
+          "kind": "expression"
+        },
+        "vx0": {
+          "kind": "expression"
+        },
+        "vy0": {
+          "kind": "expression"
+        },
+        "w0": {
+          "kind": "expression"
+        }
+      },
       "icon": "PlanarBody.svg",
       "render": {
         "type": "image",
@@ -216,6 +255,23 @@
         "y0": 0,
         "vx0": 0,
         "vy0": 0
+      },
+      "paramSpecs": {
+        "m": {
+          "kind": "expression"
+        },
+        "x0": {
+          "kind": "expression"
+        },
+        "y0": {
+          "kind": "expression"
+        },
+        "vx0": {
+          "kind": "expression"
+        },
+        "vy0": {
+          "kind": "expression"
+        }
       },
       "icon": "PlanarPointMass.svg",
       "render": {
@@ -250,6 +306,7 @@
       "inputs": [],
       "outputs": [],
       "defaultParams": {},
+      "paramSpecs": {},
       "icon": "PlanarRevolute.svg",
       "render": {
         "type": "image",
@@ -286,6 +343,14 @@
         "dx": 1,
         "dy": 0
       },
+      "paramSpecs": {
+        "dx": {
+          "kind": "expression"
+        },
+        "dy": {
+          "kind": "expression"
+        }
+      },
       "icon": "PlanarPrismatic.svg",
       "render": {
         "type": "image",
@@ -321,6 +386,11 @@
       "defaultParams": {
         "length": 1
       },
+      "paramSpecs": {
+        "length": {
+          "kind": "expression"
+        }
+      },
       "icon": "PlanarDistance.svg",
       "render": {
         "type": "image",
@@ -352,6 +422,23 @@
         "px": 0,
         "py": 0,
         "radius": 1
+      },
+      "paramSpecs": {
+        "dx": {
+          "kind": "expression"
+        },
+        "dy": {
+          "kind": "expression"
+        },
+        "px": {
+          "kind": "expression"
+        },
+        "py": {
+          "kind": "expression"
+        },
+        "radius": {
+          "kind": "expression"
+        }
       },
       "icon": "PlanarRollingWheel.svg",
       "render": {
@@ -388,6 +475,16 @@
       "defaultParams": {
         "axis": "x"
       },
+      "paramSpecs": {
+        "axis": {
+          "kind": "enum",
+          "values": [
+            "x",
+            "y",
+            "phi"
+          ]
+        }
+      },
       "icon": "PlanarPositionSensor.svg",
       "render": {
         "type": "image",
@@ -423,6 +520,16 @@
       "defaultParams": {
         "axis": "x"
       },
+      "paramSpecs": {
+        "axis": {
+          "kind": "enum",
+          "values": [
+            "x",
+            "y",
+            "omega"
+          ]
+        }
+      },
       "icon": "PlanarVelocitySensor.svg",
       "render": {
         "type": "image",
@@ -457,6 +564,16 @@
       ],
       "defaultParams": {
         "axis": "x"
+      },
+      "paramSpecs": {
+        "axis": {
+          "kind": "enum",
+          "values": [
+            "x",
+            "y",
+            "alpha"
+          ]
+        }
       },
       "icon": "PlanarAccelerationSensor.svg",
       "render": {
@@ -500,6 +617,15 @@
       "defaultParams": {
         "axis": "x"
       },
+      "paramSpecs": {
+        "axis": {
+          "kind": "enum",
+          "values": [
+            "x",
+            "y"
+          ]
+        }
+      },
       "icon": "PlanarRelPositionSensor.svg",
       "render": {
         "type": "image",
@@ -540,6 +666,7 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "icon": "PlanarDistanceSensor.svg",
       "render": {
         "type": "image",
@@ -576,6 +703,14 @@
         "c": 100,
         "d": 1
       },
+      "paramSpecs": {
+        "c": {
+          "kind": "expression"
+        },
+        "d": {
+          "kind": "expression"
+        }
+      },
       "icon": "PlanarSpringDamper.svg",
       "render": {
         "type": "image",
@@ -610,6 +745,11 @@
       "outputs": [],
       "defaultParams": {
         "c": 100
+      },
+      "paramSpecs": {
+        "c": {
+          "kind": "expression"
+        }
       },
       "icon": "PlanarSpring.svg",
       "render": {
@@ -646,6 +786,11 @@
       "defaultParams": {
         "d": 10
       },
+      "paramSpecs": {
+        "d": {
+          "kind": "expression"
+        }
+      },
       "icon": "PlanarDamper.svg",
       "render": {
         "type": "image",
@@ -675,6 +820,14 @@
         "fx": 0,
         "fy": 0
       },
+      "paramSpecs": {
+        "fx": {
+          "kind": "expression"
+        },
+        "fy": {
+          "kind": "expression"
+        }
+      },
       "icon": "PlanarForce.svg",
       "render": {
         "type": "image",
@@ -702,6 +855,11 @@
       "outputs": [],
       "defaultParams": {
         "tau": 0
+      },
+      "paramSpecs": {
+        "tau": {
+          "kind": "expression"
+        }
       },
       "icon": "PlanarTorque.svg",
       "render": {
@@ -737,6 +895,11 @@
       "outputs": [],
       "defaultParams": {
         "tau": 0
+      },
+      "paramSpecs": {
+        "tau": {
+          "kind": "expression"
+        }
       },
       "icon": "PlanarRelativeTorque.svg",
       "render": {

@@ -1,6 +1,6 @@
 # freqresp
 
-RÃ©ponse en frÃ©quence du systÃ¨me.
+Réponse en fréquence du système.
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ RÃ©ponse en frÃ©quence du systÃ¨me.
 
 ## 📥 Argument d'entrée
 
-- sys - modÃ¨le LTI
-- w - FrÃ©quences : vecteur.
+- sys - modèle LTI
+- w - Fréquences : vecteur.
 
 ## 📤 Argument de sortie
 
-- H - Valeurs de rÃ©ponse en frÃ©quence
-- wout - FrÃ©quences de sortie correspondant Ã  la rÃ©ponse en frÃ©quence : vecteur.
+- H - Valeurs de réponse en fréquence
+- wout - Fréquences de sortie correspondant à la réponse en fréquence : vecteur.
 
 ## 📄 Description
 
 
-Calcule la rÃ©ponse en frÃ©quence (rÃ©ponse complexe) d'un systÃ¨me LTI pour une gamme de frÃ©quences donnÃ©e.
+Calcule la réponse en fréquence (réponse complexe) d'un système LTI pour une gamme de fréquences donnée.
 
 ## 💡 Exemples
 

@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= derivative <nflow_blocks:continuous.derivative>
+= Derivative <nflow_blocks:continuous.Derivative>
 
 
-#block-icon(image("derivative.svg"))
+#block-icon(image("Derivative.svg"))
 
 Estimates the time derivative of an input.
 
 == Syntax
 
-- #raw("Block type: derivative");
+- #raw("Block type: Derivative");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Estimates the time derivative of an input.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Continuous blocks], 
-  [Type], [#raw("derivative");], 
+  [Type], [#raw("Derivative");], 
   [Label], [Derivative], 
 )
   #strong[Description];
@@ -66,7 +66,7 @@ Estimates the time derivative of an input.
 
 #table(
   columns: 2,
-  [Block type], [derivative], 
+  [Block type], [Derivative], 
   [Family], [Continuous blocks], 
   [Rendered size], [80 x 80], 
   [Phases], [INIT, OUTPUT, UPDATE], 
@@ -96,12 +96,12 @@ Estimates the time derivative of an input.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/continuous/derivative.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/continuous/Derivative.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:continuous.integrator>)[integrator];, #nlink(<nflow_blocks:continuous.hpf>)[hpf];, #nlink(<nflow_blocks:continuous.lpf>)[lpf];.
+#nlink(<nflow_blocks:continuous.Integrator>)[Integrator];, #nlink(<nflow_blocks:continuous.hpf>)[hpf];, #nlink(<nflow_blocks:continuous.lpf>)[lpf];.
 
 == History
 

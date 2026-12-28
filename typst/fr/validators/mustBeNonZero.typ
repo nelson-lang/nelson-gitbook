@@ -8,16 +8,22 @@ Vérifie que la valeur n'est pas zéro.
 
 - #raw("mustBeNonZero(var)");
 - #raw("mustBeNonZero(var, argPosition)");
+- #raw("mustBeNonzero(var)");
+- #raw("mustBeNonzero(var, argPosition)");
 - #raw("C++: void mustBeNonZero(const ArrayOfVector& args, int argPosition)");
 
 == Argument d'entrée
 
 / var: une variable : tous les types et classes pris en charge qui implémentent eq, isnumeric et islogical.
-/ argPosition: a positive integer value: Position of input argument.
+/ argPosition: un entier positif : position de l'argument d'entrée.
 
 == Description
 
 #strong[mustBeNonZero]; vérifie que la valeur n'est pas zéro ou renvoie une erreur.
+
+ #strong[mustBeNonzero]; est une autre écriture de #strong[mustBeNonZero]; : les deux noms appellent la même fonction et provoquent la même erreur.
+
+ La valeur est comparée à 0 par #strong[\=\=]; : tout type qui l'implémente est accepté (char, duration, ...).
 
 
 == Exemple
@@ -41,6 +47,8 @@ mustBeNonZero(0)
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
+  [2.0.0], [ajout de l'écriture mustBeNonzero en minuscules],
+  [2.0.0], [tout type qui implémente \=\= est accepté.],
 )
 
 // Auteur: Allan CORNET

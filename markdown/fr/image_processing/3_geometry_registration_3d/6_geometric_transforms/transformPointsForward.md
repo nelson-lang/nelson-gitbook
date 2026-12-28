@@ -1,6 +1,6 @@
 # transformPointsForward
 
-Applique une transformation geometrique directe a des points.
+Applique une transformation géométrique directe a des points.
 
 ## 📝 Syntaxe
 
@@ -10,25 +10,25 @@ Applique une transformation geometrique directe a des points.
 
 ## 📥 Argument d'entrée
 
-- tform - Structure de transformation geometrique creee par affine2d, affine3d ou projective2d.
-- u, v, w - Tableaux de coordonnees de meme taille. Fournir u et v pour une transformation 2-D, ou u, v et w pour une transformation 3-D.
-- U - Matrice de points compactee avec une colonne par dimension : N-by-2 en 2-D, N-by-3 en 3-D.
+- tform - Structure de transformation géométrique créée par affine2d, affine3d ou projective2d.
+- u, v, w - Tableaux de coordonnées de même taille. Fournir u et v pour une transformation 2-D, ou u, v et w pour une transformation 3-D.
+- U - Matrice de points compactée avec une colonne par dimension : N-by-2 en 2-D, N-by-3 en 3-D.
 
 ## 📤 Argument de sortie
 
-- x, y, z - Tableaux de coordonnees transformees, de meme taille que les entrees correspondantes.
-- X - Matrice compactee des points transformes, de meme taille que U.
+- x, y, z - Tableaux de coordonnées transformées, de même taille que les entrées correspondantes.
+- X - Matrice compactée des points transformés, de même taille que U.
 
 ## 📄 Description
 
 
-Applique la transformation geometrique directe contenue dans <b>tform</b> a un ensemble de points, selon la convention vecteur ligne <b>[x ... 1] = [u ... 1] \* tform.T</b>. Pour une transformation projective, le resultat est normalise par sa coordonnee homogene. 
+Applique la transformation géométrique directe contenue dans <b>tform</b> a un ensemble de points, selon la convention vecteur ligne <b>[x ... 1] = [u ... 1] \* tform.T</b>. Pour une transformation projective, le résultat est normalisé par sa coordonnée homogène. 
 
-Les points peuvent etre fournis soit comme des tableaux de coordonnees distincts de meme taille, soit comme une seule matrice compactee avec une colonne par dimension.
+Les points peuvent être fournis soit comme des tableaux de coordonnées distincts de même taille, soit comme une seule matrice compactée avec une colonne par dimension.
 
 ## 💡 Exemple
 
-Rotation de points de 30 degres
+Rotation de points de 30 degrés
 
 ```matlab
 tform = affine2d([cosd(30) sind(30) 0; -sind(30) cosd(30) 0; 0 0 1]);

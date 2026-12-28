@@ -1,6 +1,6 @@
 # surfl
 
-Afficher une surface eclairee.
+Afficher une surface éclairée.
 
 ## 📝 Syntaxe
 
@@ -13,13 +13,13 @@ Afficher une surface eclairee.
 ## 📄 Description
 
 
-<b>surfl</b> affiche une surface avec une reflectance basee sur l'eclairage stockee dans les donnees de couleur de la surface. 
+<b>surfl</b> affiche une surface avec une reflectance basée sur l'éclairage stockée dans les données de couleur de la surface. 
 
-<b>surfl(..., 'light')</b> cree une lumiere infinie et retourne les handles de la surface et de la lumiere.
+<b>surfl(..., 'light')</b> crée une lumière infinie et retourne les handles de la surface et de la lumière.
 
 ## 💡 Exemple
 
-Surface eclairee.
+Surface éclairée.
 
 ```matlab
 surfl(peaks(30));

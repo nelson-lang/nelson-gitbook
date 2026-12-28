@@ -1,10 +1,10 @@
-# if
+# If
 
 Selects an action output from a boolean expression over the inputs.
 
 ## 📝 Syntax
 
-- Block type: if
+- Block type: If
 
 ## 📥 Input argument
 
@@ -35,7 +35,7 @@ The if clause and each elseif clause are evaluated in order over the inputs <cod
 
 | Field | Value |
 | --- | --- |
-| Block type | if | 
+| Block type | If | 
 | Family | Logic blocks | 
 | Phases | ALGEBRAIC | 
 
@@ -48,7 +48,7 @@ Code generation: supported for C and Rust.
 
 ## 🔗 See also
 
-[switchCase](../../nflow_blocks/logic/switchCase.md), [merge](../../nflow_blocks/utility/merge.md).
+[SwitchCase](../../nflow_blocks/logic/SwitchCase.md), [Merge](../../nflow_blocks/utility/Merge.md).
 
 ## 🕔 History
 

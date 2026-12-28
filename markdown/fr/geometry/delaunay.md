@@ -11,11 +11,11 @@ Triangulation de Delaunay de points 2-D ou 3-D
 ## 📄 Description
 
 
-<b>delaunay</b> calcule une triangulation de Delaunay a partir de vecteurs de coordonnees ou d'une matrice de points.
+<b>delaunay</b> calcule une triangulation de Delaunay à partir de vecteurs de coordonnées ou d'une matrice de points.
 
 ## 💡 Exemple
 
-Tracer les triangles de Delaunay de points plans aleatoires.
+Tracer les triangles de Delaunay de points plans aléatoires.
 
 ```matlab
 rng default;

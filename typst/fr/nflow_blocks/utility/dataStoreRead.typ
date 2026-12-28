@@ -1,44 +1,46 @@
 #import "../nelson_help.typ": *
 
-= dataStoreRead <nflow_blocks:utility.dataStoreRead>
+= DataStoreRead <nflow_blocks:utility.DataStoreRead>
 
 
-#block-icon(image("dataStoreRead.svg"))
+#block-icon(image("DataStoreRead.svg"))
 
-Sort la valeur de la memoire de donnees nommee.
+Sort la valeur de la mémoire de données nommée.
 
 == Syntaxe
 
-- #raw("Type de bloc : dataStoreRead");
+- #raw("Type de bloc : DataStoreRead");
 
 == Argument d'entrée
 
-/ ports d entree: Aucun port d entree (ce bloc n en a aucun).
+/ ports d'entrée: Aucun port d entrée (ce bloc n en a aucun).
 
 == Argument de sortie
 
-/ ports de sortie: 1 port(s) de sortie declare(s).
+/ ports de sortie: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Sort la valeur de la memoire de donnees nommee.
+Sort la valeur de la mémoire de données nommée.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Utilitaires], 
-  [Type], [#raw("dataStoreRead");], 
-  [Libelle], [Data Store Read], 
+  [Bibliothèque], [Utilitaires], 
+  [Type], [#raw("DataStoreRead");], 
+  [Libellé], [Data Store Read], 
 )
   #strong[Description];
 
- Sort la valeur courante de la memoire nommee #raw("DataStoreName"); (0 si le magasin n'a jamais ete declare ni ecrit). La lecture a lieu en phase OUTPUT, donc elle renvoie la valeur ecrite au pas precedent. Aucune entree, une sortie. Natif seulement ; scalaire.
+ Sort la valeur courante de la mémoire #raw("DataStoreName"); : le #raw("DataStoreMemory"); de ce nom le plus proche, dans le niveau du bloc ou dans un niveau au-dessus. L'absence de mémoire est une erreur (#raw("dataStoreNotFound");). La sortie a la largeur de la mémoire (scalaire ou vecteur).
+
+ Toutes les écritures de la mémoire s'exécutent avant toutes ses lectures dans le même pas : la lecture renvoie la valeur écrite dans ce pas. Aucune entrée, une sortie.
 
  #strong[Ports];
 
- Ce bloc n'a aucun port d'entree.
+ Ce bloc n'a aucun port d'entrée.
 
  #strong[Sortie(s)];
 
@@ -46,42 +48,40 @@ Sort la valeur de la memoire de donnees nommee.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [droite], [x\=70, y\=30], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [droite], [x\=70, y\=30], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
+  table.header([Paramètre], [Valeur par défaut], ),
   [#raw("DataStoreName");], [A], 
 )
- #strong[Caracteristiques du bloc];
+ #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [dataStoreRead], 
+  [Type de bloc], [DataStoreRead], 
   [Famille], [Utilitaires], 
   [Taille rendue], [70 x 60], 
-  [Phases], [OUTPUT], 
-  [Etat interne ou historique], [non], 
-  [Type de donnees du signal], [valeurs numeriques double], 
+  [Phases], [ALGEBRAIC], 
+  [État interne ou historique], [non], 
+  [Type de données du signal], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- OUTPUT : out \= store\[DataStoreName\] (0 si absent). #strong[Capacites etendues];
+- ALGEBRAIC : out \= store\[mémoire\], après toutes les écritures de cette mémoire. #strong[Capacités étendues];
 
- Execution native seulement (ce bloc n'est pas genere en code).
+ #strong[Sources d implémentation];
 
- #strong[Sources d implementation];
-
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust (lit le champ d'état de sa mémoire).
 
  
 
@@ -94,16 +94,16 @@ Sort la valeur de la memoire de donnees nommee.
 
 == Exemple
 
-Voir l'exemple dataStoreMemory, qui relit 'M' vers un scope.
+Voir l'exemple DataStoreMemory, qui relit 'M' vers un scope.
 
 ``````matlab
-% See the dataStoreMemory example for a complete Memory/Write/Read wiring.
+% See the DataStoreMemory example for a complete Memory/Write/Read wiring.
 ``````
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:utility.dataStoreMemory>)[dataStoreMemory];, #nlink(<nflow_blocks:utility.dataStoreWrite>)[dataStoreWrite];.
+#nlink(<nflow_blocks:utility.DataStoreMemory>)[DataStoreMemory];, #nlink(<nflow_blocks:utility.DataStoreWrite>)[DataStoreWrite];.
 
 == Historique
 
@@ -111,6 +111,7 @@ Voir l'exemple dataStoreMemory, qui relit 'M' vers un scope.
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [mémoire la plus proche en remontant la hiérarchie, l'absence de mémoire est une erreur, mémoires vectorielles],
 )
 
 // Auteur: Allan CORNET

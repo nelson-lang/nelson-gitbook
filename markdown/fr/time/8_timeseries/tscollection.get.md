@@ -1,6 +1,6 @@
 # tscollection.get
 
-Fonction pour objets de serie temporelle.
+Fonction pour objets de série temporelle.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Fonction pour objets de serie temporelle.
 ## 📄 Description
 
 
-<b>get</b> opere sur les objets timeseries, tscollection ou les metadonnees tsdata.
+<b>get</b> opère sur les objets timeseries, tscollection ou les métadonnées tsdata.
 
 ## 💡 Exemple
 

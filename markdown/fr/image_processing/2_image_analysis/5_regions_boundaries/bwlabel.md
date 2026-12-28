@@ -1,6 +1,6 @@
 # bwlabel
 
-Etiquette les composants connexes d une image binaire.
+Étiquette les composants connexes d une image binaire.
 
 ## 📝 Syntaxe
 
@@ -10,22 +10,22 @@ Etiquette les composants connexes d une image binaire.
 
 ## 📥 Argument d'entrée
 
-- BW - Image binaire d'entree. Les valeurs non nulles sont traitees comme true.
-- conn - Connectivite transmise a bwconncomp.
+- BW - Image binaire d'entrée. Les valeurs non nulles sont traitées comme true.
+- conn - Connectivité transmise à bwconncomp.
 
 ## 📤 Argument de sortie
 
-- L - Matrice d'etiquettes avec une etiquette positive par composante connexe.
+- L - Matrice d'étiquettes avec une étiquette positive par composante connexe.
 - num - Nombre de composantes connexes.
 
 ## 📄 Description
 
 
-Etiquette les composants connexes d une image binaire.
+Étiquette les composants connexes d une image binaire.
 
 ## 💡 Exemple
 
-Etiqueter les composants connexes
+Étiqueter les composants connexes
 
 ```matlab
 BW=false(64,64); BW(8:20,8:20)=true; BW(36:52,32:48)=true;

@@ -19,7 +19,7 @@ Retourne tous les enfants directs d'objets graphiques.
 
 <b>allchild</b> retourne les enfants directs quelle que soit la valeur de <b>HandleVisibility</b>. 
 
-Pour <b>groot</b>, il retourne toutes les figures dans l'ordre des enfants de la racine, y compris les figures masquees dans la propriete <b>Children</b> lorsque <b>ShowHiddenHandles</b> vaut <b>'off'</b>.
+Pour <b>groot</b>, il retourne toutes les figures dans l'ordre des enfants de la racine, y compris les figures masquées dans la propriété <b>Children</b> lorsque <b>ShowHiddenHandles</b> vaut <b>'off'</b>.
 
 ## 💡 Exemple
 

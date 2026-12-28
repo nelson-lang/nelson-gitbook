@@ -9,15 +9,20 @@ Affiche les informations de licence.
 - #raw("license");
 - #raw("r = license");
 - #raw("[r, txt] = license");
+- #raw("tf = license('test', feature)");
+- #raw("[tf, msg] = license('checkout', feature)");
 
 == Argument de sortie
 
 / r: a string: minimal string description about license
-/ txt: a string: complete license text.
+/ txt: a string: complète license text.
+/ tf: 1 si #strong[feature]; est Nelson ou un module chargé dans cette session, 0 sinon.
 
 == Description
 
 Affiche ou retourne les informations de licence associées à l'installation de Nelson.
+
+ #strong[license('test', feature)]; indique si une fonctionnalité est disponible : #strong[feature]; vaut #strong['nelson']; ou le nom d'un module. #strong[\[tf, msg\] \= license('checkout', feature)]; fait de même et renvoie aussi un message si elle est absente.
 
 
 == Exemple

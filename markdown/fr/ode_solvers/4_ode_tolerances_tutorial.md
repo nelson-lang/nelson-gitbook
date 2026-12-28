@@ -1,18 +1,18 @@
 # tutoriel tolerances edo
 
-Controler la precision et les statistiques EDO.
+Contrôler la précision et les statistiques EDO.
 
 ## 📄 Description
 
 
-Utilisez <b>RelTol</b> pour la precision relative et <b>AbsTol</b> pour les composantes de petite amplitude. Utilisez <b>InitialStep</b>, <b>MaxStep</b> et <b>MinStep</b> pour borner le controle de pas adaptatif. 
+Utilisez <b>RelTol</b> pour la précision relative et <b>AbsTol</b> pour les composantes de petite amplitude. Utilisez <b>InitialStep</b>, <b>MaxStep</b> et <b>MinStep</b> pour borner le contrôle de pas adaptatif. 
 
 | Option | Effet | Usage typique | 
 | --- | --- | --- | 
-| **RelTol** | Adapte le test d'erreur a la taille de la solution. | Controle principal de precision. | 
-| **AbsTol** | Fixe un plancher pour les petites composantes. | Protege les variables proches de zero. | 
-| **NormControl** | Utilise une norme vectorielle dans le test adaptatif. | Systemes couples avec echelle partagee. | 
-| **Stats** | Affiche les compteurs solveur. | Diagnostics et tests de regression. | 
+| **RelTol** | Adapte le test d'erreur a la taille de la solution. | Contrôle principal de précision. | 
+| **AbsTol** | Fixe un plancher pour les petites composantes. | Protège les variables proches de zéro. | 
+| **NormControl** | Utilise une norme vectorielle dans le test adaptatif. | Systèmes couples avec échelle partagée. | 
+| **Stats** | Affiche les compteurs solveur. | Diagnostics et tests de régression. | 
 
  
 
@@ -20,7 +20,7 @@ Placez <b>Stats</b> a <b>on</b> pour afficher les compteurs, ou lisez le champ <
 
 ## 💡 Exemples
 
-Comparer deux tolerances.
+Comparer deux tolérances.
 
 ```matlab
 loose = odeset('RelTol', 1e-3, 'AbsTol', 1e-6);

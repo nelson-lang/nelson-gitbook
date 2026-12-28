@@ -1,5 +1,5 @@
 - [string](README.md)
-  - Creation et conversion de texte
+  - Création et conversion de texte
     - [append](1_create_convert_text/append.md)
     - [blanks](1_create_convert_text/blanks.md)
     - [char](1_create_convert_text/char.md)
@@ -18,7 +18,7 @@
     - [strcat](1_create_convert_text/strcat.md)
     - [string](1_create_convert_text/string.md)
     - [strings](1_create_convert_text/strings.md)
-  - Proprietes du texte
+  - Propriétés du texte
     - [isStringScalar](2_text_properties/isStringScalar.md)
     - [isletter](2_text_properties/isletter.md)
     - [isspace](2_text_properties/isspace.md)
@@ -61,13 +61,13 @@
     - [whitespaceBoundary](4_patterns/whitespaceBoundary.md)
     - [whitespacePattern](4_patterns/whitespacePattern.md)
     - [wildcardPattern](4_patterns/wildcardPattern.md)
-  - Expressions regulieres
+  - Expressions régulières
     - [regexp](5_regular_expressions/regexp.md)
     - [regexpPattern](5_regular_expressions/regexpPattern.md)
     - [regexpi](5_regular_expressions/regexpi.md)
     - [regexprep](5_regular_expressions/regexprep.md)
     - [regexptranslate](5_regular_expressions/regexptranslate.md)
-  - Joindre, separer et extraire
+  - Joindre, séparer et extraire
     - [extract](6_join_split_extract/extract.md)
     - [extractAfter](6_join_split_extract/extractAfter.md)
     - [extractBefore](6_join_split_extract/extractBefore.md)
@@ -80,7 +80,7 @@
     - [strsplit](6_join_split_extract/strsplit.md)
     - [strtok](6_join_split_extract/strtok.md)
     - [strvcat](6_join_split_extract/strvcat.md)
-  - Edition de texte
+  - Édition de texte
     - [deblank](7_edit_text/deblank.md)
     - [insertAfter](7_edit_text/insertAfter.md)
     - [insertBefore](7_edit_text/insertBefore.md)

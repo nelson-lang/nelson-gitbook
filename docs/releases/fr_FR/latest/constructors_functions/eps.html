@@ -23,12 +23,11 @@
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
-<pre class="syntax-block"><code class="language-matlab">eps
-eps
-eps(n)
-eps(n, m)
-eps('double')
-eps('single')
+<pre class="syntax-block"><code class="language-matlab">d = eps
+d = eps(X)
+d = eps('double')
+d = eps('single')
+d = eps('like', p)
 </code></pre>
 </div>
 <div class="section">
@@ -40,12 +39,26 @@ eps('single')
 <th>Description</th>
 </tr>
 <tr>
-<td class="param-name">n</td>
-<td>une variable : matrice n-par-n</td>
+<td class="param-name">X</td>
+<td>un tableau double ou single (réel ou complexe, plein ou creux).</td>
 </tr>
 <tr>
-<td class="param-name">m</td>
-<td>une variable : matrice n-par-m</td>
+<td class="param-name">p</td>
+<td>un tableau dont la classe, la complexité et le caractère creux sont repris par le résultat.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">d</td>
+<td>un double ou single : l'écart entre nombres flottants.</td>
 </tr>
 </table>
 </div>
@@ -56,6 +69,8 @@ eps('single')
     <p>
       <b>eps</b> retourne la précision machine 2^(-52) pour double et 2^(-23) pour single.</p>
     <p>eps(Inf), eps(-Inf) et eps(NaN) retournent NaN.</p>
+    <p><b>eps(X)</b> renvoie, élément par élément, la distance entre <b>abs(X)</b> et le nombre suivant de même classe ; le résultat est réel et plein, de la taille de <b>X</b>.</p>
+    <p><b>eps('like', p)</b> renvoie la valeur pour la classe de <b>p</b> ; un <b>p</b> complexe ou creux donne un résultat complexe ou creux.</p>
   </div>
 </div>
 <div class="section">
@@ -92,6 +107,10 @@ eps('single')
 <tr>
 <td class="version">1.0.0</td>
 <td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>eps(X) sur les tableaux et forme 'like' ajoutés.</td>
 </tr>
 </table>
 </div>

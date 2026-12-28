@@ -2,7 +2,7 @@
 
 = nelson.unittest.assume <tests_manager:nelson_unittest_assume>
 
-Sauter un test quand une precondition runtime n'est pas satisfaite.
+Sauter un test quand une précondition runtime n'est pas satisfaite.
 
 == Syntaxe
 
@@ -11,12 +11,12 @@ Sauter un test quand une precondition runtime n'est pas satisfaite.
 
 == Argument d'entrée
 
-/ condition: scalaire logique qui doit etre vrai pour continuer le test courant.
-/ reason: texte optionnel expliquant pourquoi le test est ignore.
+/ condition: scalaire logique qui doit être vrai pour continuer le test courant.
+/ reason: texte optionnel expliquant pourquoi le test est ignoré.
 
 == Description
 
-#strong[nelson.unittest.assume]; marque le test courant comme ignore quand une precondition runtime est fausse.
+#strong[nelson.unittest.assume]; marque le test courant comme ignore quand une précondition runtime est fausse.
 
 
 == Exemple

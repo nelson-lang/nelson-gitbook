@@ -2,7 +2,7 @@
 
 = week <time:3_date_time_components.week>
 
-Calcule les numeros de semaine dans l annee calendaire.
+Calcule les numéros de semaine dans l année calendaire.
 
 == Syntaxe
 
@@ -10,17 +10,17 @@ Calcule les numeros de semaine dans l annee calendaire.
 
 == Argument d'entrée
 
-/ inputs: Valeurs datetime, numeros de date serie ou entrees compatibles date.
+/ inputs: Valeurs datetime, numéros de date série ou entrées compatibles date.
 
 == Argument de sortie
 
-/ output: Un tableau double de numeros de semaine commencant a 1.
+/ output: Un tableau double de numéros de semaine commençant a 1.
 
 == Description
 
-Calcule les numeros de semaine dans l annee calendaire.
+Calcule les numéros de semaine dans l année calendaire.
 
- L implementation compte des blocs de sept jours depuis le 1 janvier de chaque annee.
+ L implémentation compte des blocs de sept jours depuis le 1 janvier de chaque année.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

@@ -53,7 +53,15 @@ Options prises en charge : compilation ou édition de liens.
 
 <b>-I</b> Ajoute un chemin à la liste des dossiers recherchés pour les fichiers #include. 
 
-<b>-l</b> Lie avec une bibliothèque dynamique .lib, .so ou .dylib. 
+<b>-l</b> Lie avec une bibliothèque dynamique .lib, .so ou .dylib. <b>-lmwblas</b> lie avec la bibliothèque BLAS utilisée par Nelson : inclure blas.h pour déclarer ses fonctions. <b>-lmwlapack</b> donne accès aux fonctions LAPACK déclarées dans lapack.h. <b>-lmat</b> donne accès aux fonctions déclarées dans mat.h, qui lisent et écrivent les fichiers .mat. 
+
+Dans lapack.h, les entiers sont de type ptrdiff\_t et les tableaux complexes sont entrelacés. Les fonctions de mat.h ont besoin du module matio. 
+
+<b>-L</b> Ajoute un dossier où chercher les bibliothèques données avec -l. 
+
+<b>-outdir</b> L'argument suivant est un dossier existant où le fichier MEX est écrit. 
+
+<b>-largeArrayDims</b> Acceptée pour compatibilité : les dimensions sur 64 bits sont toujours utilisées sur les plateformes 64 bits. 
 
 <b>-g</b> Utilisé pour le débogage (configuration Debug).
 

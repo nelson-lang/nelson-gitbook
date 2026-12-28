@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">spectrogram</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Spectrogramme par transformees de Fourier locales.</div></div>
+<div class="section syntax-section"><div class="subtitle">Spectrogramme par transformées de Fourier locales.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -37,15 +37,15 @@
 </tr>
 <tr>
 <td class="param-name">X</td>
-<td>signal d'entree.</td>
+<td>signal d'entrée.</td>
 </tr>
 <tr>
 <td class="param-name">window</td>
-<td>vecteur de fenetre ou longueur.</td>
+<td>vecteur de fenêtre ou longueur.</td>
 </tr>
 <tr>
 <td class="param-name">noverlap</td>
-<td>nombre d'echantillons de recouvrement.</td>
+<td>nombre d'échantillons de recouvrement.</td>
 </tr>
 <tr>
 <td class="param-name">NFFT</td>
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td class="param-name">Fs</td>
-<td>frequence d'echantillonnage.</td>
+<td>fréquence d'échantillonnage.</td>
 </tr>
 </table>
 </div>
@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td class="param-name">F</td>
-<td>vecteur de frequences.</td>
+<td>vecteur de fréquences.</td>
 </tr>
 <tr>
 <td class="param-name">T</td>
@@ -79,7 +79,7 @@
 </tr>
 <tr>
 <td class="param-name">P</td>
-<td>estimation de densite spectrale de puissance.</td>
+<td>estimation de densité spectrale de puissance.</td>
 </tr>
 </table>
 </div>
@@ -87,7 +87,7 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>spectrogram</b> decoupe le signal en segments fenetres recouvrants et calcule une FFT pour chaque segment.</p>
+    <p><b>spectrogram</b> découpe le signal en segments fenêtres recouvrants et calcule une FFT pour chaque segment.</p>
   </div>
 </div>
 <div class="section">
@@ -98,7 +98,7 @@
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
 <div class="example">
-<div class="example-title">Afficher le spectrogramme (transformee de Fourier a court terme).</div>
+<div class="example-title">Afficher le spectrogramme (transformée de Fourier a court terme).</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">spectrogram(sin((0:255)' * 0.1), 64, 32, 128, 10);</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>

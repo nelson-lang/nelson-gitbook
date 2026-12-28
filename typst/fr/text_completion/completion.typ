@@ -2,7 +2,7 @@
 
 = completion <text_completion:completion>
 
-Calcule les candidats de completion de texte.
+Calcule les candidats de complétion de texte.
 
 == Syntaxe
 
@@ -10,24 +10,24 @@ Calcule les candidats de completion de texte.
 
 == Argument d'entrée
 
-/ line: une chaine : prefixe de ligne de commande a completer.
+/ line: une chaîne : préfixe de ligne de commande à compléter.
 
 == Argument de sortie
 
-/ r: une structure avec le prefixe de completion et les listes de candidats.
+/ r: une structure avec le préfixe de complétion et les listes de candidats.
 
 == Description
 
-#strong[completion]; expose le moteur utilise par la console, le terminal graphique et l'editeur de texte.
+#strong[completion]; expose le moteur utilisé par la console, le terminal graphique et l'éditeur de texte.
 
- La structure retournee contient #strong[prefix];, #strong[showpopup];, #strong[files];, #strong[builtin];, #strong[macros];, #strong[variables];, #strong[fields];, #strong[properties]; et #strong[methods];.
+ La structure retournée contient #strong[prefix];, #strong[showpopup];, #strong[files];, #strong[builtin];, #strong[macros];, #strong[variables];, #strong[fields];, #strong[properties]; et #strong[methods];.
 
- Les objets et noms de classes classdef sont completes a partir de leurs proprietes et methodes publiques, y compris les constantes de classe et methodes statiques.
+ Les objets et noms de classes classdef sont complètes à partir de leurs propriétés et méthodes publiques, y compris les constantes de classe et méthodes statiques.
 
 
 == Exemple
 
-Completer un objet classdef.
+Compléter un objet classdef.
 
 ``````matlab
 clear classes
@@ -50,7 +50,7 @@ classCompletion = completion('NelsonHelpCompletionPointFr.')
 #table(
   columns: 2,
   table.header([Version], [Description]),
-  [2.0.0], [moteur de completion expose pour les tests et scripts],
+  [2.0.0], [moteur de complétion exposé pour les tests et scripts],
 )
 
 // Auteur: Allan CORNET

@@ -2,7 +2,7 @@
 
 = helpdlg <gui:helpdlg>
 
-Cree une boite de dialogue d'aide.
+Crée une boîte de dialogue d'aide.
 
 == Syntaxe
 
@@ -25,7 +25,7 @@ helpdlg creates a help message dialog and returns a graphics figure handle.
 
 == Exemples
 
-Creer une boite d aide.
+Créer une boîte d aide.
 
 ``````matlab
 h = helpdlg('Use the OK button to close this dialog.', 'Help');
@@ -50,7 +50,7 @@ close(h)
 #table(
   columns: 2,
   table.header([Version], [Description]),
-  [2.0.0], [version aide API dialogue mise a jour.],
+  [2.0.0], [version aide API dialogue mise à jour.],
 )
 
 // Auteur: Allan CORNET

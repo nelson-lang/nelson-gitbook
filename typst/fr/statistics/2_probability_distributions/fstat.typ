@@ -10,8 +10,8 @@ Moyenne et variance F
 
 == Argument d'entrée
 
-/ v1: scalaire positif ou tableau : degres de liberte du numerateur.
-/ v2: scalaire positif ou tableau : degres de liberte du denominateur.
+/ v1: scalaire positif ou tableau : degrés de liberté du numérateur.
+/ v2: scalaire positif ou tableau : degrés de liberté du dénominateur.
 
 == Argument de sortie
 

@@ -2,7 +2,7 @@
 
 = timeseries.detrend <time:8_timeseries.timeseries.detrend>
 
-Supprime une tendance des donnees timeseries.
+Supprime une tendance des données timeseries.
 
 == Syntaxe
 
@@ -11,7 +11,7 @@ Supprime une tendance des donnees timeseries.
 
 == Argument d'entrée
 
-/ ts: Objet timeseries en entree.
+/ ts: Objet timeseries en entrée.
 / option: Mode detrend optionnel.
 
 == Argument de sortie
@@ -20,7 +20,7 @@ Supprime une tendance des donnees timeseries.
 
 == Description
 
-#strong[detrend]; Applique detrend aux donnees numeriques et preserve l'axe temporel et les metadonnees.
+#strong[detrend]; Applique detrend aux données numériques et préserve l'axe temporel et les métadonnées.
 
 
 == Exemple

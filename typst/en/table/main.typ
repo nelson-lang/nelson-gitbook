@@ -105,6 +105,7 @@ Functions for timetable ranges, events, synchronization, and retiming.
 - #nlink(<table:8_timetables_events.extractevents>)[extractevents]: Extract an event table from rows of a timetable.
 - #nlink(<table:8_timetables_events.isregular>)[isregular]: Determine if timetable row times are regularly spaced.
 - #nlink(<table:8_timetables_events.issortedrows>)[issortedrows]: Determine if timetable rows are sorted.
+- #nlink(<table:8_timetables_events.labels>)[labels]: Timetable row subscript by row time values.
 - #nlink(<table:8_timetables_events.lag>)[lag]: Shift timetable data by rows.
 - #nlink(<table:8_timetables_events.overlapsrange>)[overlapsrange]: Determine if timetable row times overlap a time range.
 - #nlink(<table:8_timetables_events.retime>)[retime]: Adjust timetable data to new row times.
@@ -210,6 +211,8 @@ Functions for timetable ranges, events, synchronization, and retiming.
 #include "8_timetables_events/isregular.typ"
 #pagebreak(weak: true)
 #include "8_timetables_events/issortedrows.typ"
+#pagebreak(weak: true)
+#include "8_timetables_events/labels.typ"
 #pagebreak(weak: true)
 #include "8_timetables_events/lag.typ"
 #pagebreak(weak: true)

@@ -15,9 +15,9 @@ Tracer des contours depuis une fonction de deux variables.
 ## 📄 Description
 
 
-<b>fcontour</b> echantillonne <b>fun(x,y)</b> sur une grille reguliere et affiche des lignes de contour comme objet graphique <b>functioncontour</b>. 
+<b>fcontour</b> échantillonne <b>fun(x,y)</b> sur une grille régulière et affiche des lignes de contour comme objet graphique <b>functioncontour</b>. 
 
-Voir [proprietes de functioncontour](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.functioncontour.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de functioncontour](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.functioncontour.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemples
 

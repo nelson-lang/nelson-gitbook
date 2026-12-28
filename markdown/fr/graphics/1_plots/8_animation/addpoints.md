@@ -1,6 +1,6 @@
 # addpoints
 
-Ajouter des points a une ligne animee.
+Ajouter des points a une ligne animée.
 
 ## 📝 Syntaxe
 
@@ -10,16 +10,16 @@ Ajouter des points a une ligne animee.
 ## 📥 Argument d'entrée
 
 - an - objet graphique animatedline.
-- x, y, z - coordonnees numeriques avec le meme nombre d'elements.
+- x, y, z - coordonnées numériques avec le même nombre d'éléments.
 
 ## 📄 Description
 
 
-<b>addpoints</b> ajoute des coordonnees a une ligne animee et rafraichit la figure parente. 
+<b>addpoints</b> ajoute des coordonnées a une ligne animée et rafraîchit la figure parente. 
 
-Si <b>z</b> est omis, des coordonnees z nulles sont stockees. 
+Si <b>z</b> est omis, des coordonnées z nulles sont stockées. 
 
-La propriete <b>MaximumNumPoints</b> limite les coordonnees stockees et conserve les points les plus recents.
+La propriété <b>MaximumNumPoints</b> limite les coordonnées stockées et conserve les points les plus récents.
 
 ## 💡 Exemple
 

@@ -32,6 +32,8 @@ Constructs a transfer function model.
 
  Setting #strong[Ts]; to -1 indicates an unspecified sampling time, and, in this scenario, the input arguments are treated as if they pertain to a continuous-time system.
 
+ #strong[sys(:, j) \= \[\]]; removes the inputs #strong[j]; and #strong[sys(i, :) \= \[\]]; removes the outputs #strong[i];. An index is a number, a logical array, or a channel name. The right side must be written #strong[\[\]];: an empty variable raises an error.
+
 
 == Examples
 

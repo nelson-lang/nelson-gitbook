@@ -2,7 +2,7 @@
 
 = isequalwithequalnans <elementary_functions:7_indexing_dimensions.isequalwithequalnans>
 
-Compare des tableaux en considerant les valeurs NaN comme egales.
+Compare des tableaux en considérant les valeurs NaN comme égales.
 
 == Syntaxe
 
@@ -11,7 +11,7 @@ Compare des tableaux en considerant les valeurs NaN comme egales.
 
 == Argument d'entrée
 
-/ A: Tableau d'entree.
+/ A: Tableau d'entrée.
 
 == Argument de sortie
 
@@ -19,7 +19,7 @@ Compare des tableaux en considerant les valeurs NaN comme egales.
 
 == Description
 
-#strong[isequalwithequalnans]; est equivalent a #strong[isequaln];.
+#strong[isequalwithequalnans]; est équivalent à #strong[isequaln];.
 
 
 == Exemple

@@ -13,14 +13,14 @@ Afficher un swarm chart 3-D.
 
 == Description
 
-#strong[swarmchart3]; affiche des points 3-D avec un objet scatter. L'objet retourne conserve les donnees #strong[XData];, #strong[YData]; et #strong[ZData]; originales et utilise les proprietes de jitter de scatter pour les positions x et y affichees.
+#strong[swarmchart3]; affiche des points 3-D avec un objet scatter. L'objet retourne conserve les données #strong[XData];, #strong[YData]; et #strong[ZData]; originales et utilise les propriétés de jitter de scatter pour les positions x et y affichées.
 
- Les proprietes prises en charge sont #strong[XJitter];, #strong[XJitterWidth];, #strong[YJitter];, #strong[YJitterWidth]; et #strong[ColorVariable];.
+ Les propriétés prises en charge sont #strong[XJitter];, #strong[XJitterWidth];, #strong[YJitter];, #strong[YJitterWidth]; et #strong[ColorVariable];.
 
 
 == Exemple
 
-Afficher des observations groupees 3-D.
+Afficher des observations groupées 3-D.
 
 ``````matlab
 swarmchart3([1 1 2 2], [1 2 1 2], [4 5 6 7], 40, [0 0.4 0.8], 'filled');

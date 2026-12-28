@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= rateTransition <nflow_blocks:discrete.rateTransition>
+= RateTransition <nflow_blocks:discrete.RateTransition>
 
 Rééchantillonne un signal à son propre pas d'échantillonnage (bloqueur d'ordre zéro).
 
 == Syntaxe
 
-- #raw("Type de bloc : rateTransition");
+- #raw("Type de bloc : RateTransition");
 
 == Argument d'entrée
 
@@ -38,15 +38,15 @@ Rééchantillonne un signal à son propre pas d'échantillonnage (bloqueur d'ord
 
 #table(
   columns: 2,
-  [Type de bloc], [rateTransition], 
+  [Type de bloc], [RateTransition], 
   [Famille], [Blocs discrets], 
   [Phases], [INIT, OUTPUT, UPDATE], 
 )
  #strong[Extended Capabilities];
 
- #strong[Implementation Sources];
+ #strong[Implémentation Sources];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -54,12 +54,12 @@ Rééchantillonne un signal à son propre pas d'échantillonnage (bloqueur d'ord
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/discrete/rateTransition.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/discrete/RateTransition.cpp", title: "Runtime")
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:discrete.unitDelay>)[unitDelay];, #nlink(<nflow_blocks:discrete.zoh>)[zoh];.
+#nlink(<nflow_blocks:discrete.UnitDelay>)[UnitDelay];, #nlink(<nflow_blocks:discrete.ZeroOrderHold>)[ZeroOrderHold];.
 
 == Historique
 

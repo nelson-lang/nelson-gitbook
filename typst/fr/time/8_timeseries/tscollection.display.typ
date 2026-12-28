@@ -14,7 +14,7 @@ Affiche un objet tscollection.
 
 == Description
 
-#strong[display]; affiche les limites temporelles de la collection et les noms des series membres.
+#strong[display]; affiche les limites temporelles de la collection et les noms des séries membres.
 
 
 == Exemple

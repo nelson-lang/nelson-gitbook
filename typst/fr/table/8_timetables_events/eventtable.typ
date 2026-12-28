@@ -2,7 +2,7 @@
 
 = eventtable <table:8_timetables_events.eventtable>
 
-Creer une table d'evenements pour un timetable.
+Créer une table d'événements pour un timetable.
 
 == Syntaxe
 
@@ -17,28 +17,28 @@ Creer une table d'evenements pour un timetable.
 
 == Argument d'entrée
 
-/ eventTimes: Vecteur datetime ou duration contenant les temps de debut des evenements.
-/ TT: Timetable dont les temps de lignes deviennent les temps d'evenements et dont les variables deviennent les variables d'evenements.
-/ labels: Etiquettes d'evenements. Une valeur scalaire est etendue a tous les evenements.
-/ lengths: Valeurs duration qui indiquent les durees d'evenements.
-/ ends: Valeurs datetime ou duration qui indiquent les fins d'evenements.
-/ name: Nom ou indice d'une variable du timetable d'entree contenant les etiquettes, durees ou fins d'evenements. Valide seulement si la premiere entree est un timetable.
+/ eventTimes: Vecteur datetime ou duration contenant les temps de début des événements.
+/ TT: Timetable dont les temps de lignes deviennent les temps d'événements et dont les variables deviennent les variables d'événements.
+/ labels: Étiquettes d'événements. Une valeur scalaire est étendue à tous les événements.
+/ lengths: Valeurs duration qui indiquent les durées d'événements.
+/ ends: Valeurs datetime ou duration qui indiquent les fins d'événements.
+/ name: Nom ou indice d'une variable du timetable d'entrée contenant les étiquettes, durées ou fins d'événements. Valide seulement si la première entrée est un timetable.
 
 == Argument de sortie
 
-/ E: Eventtable : un timetable dont les temps de lignes sont les temps d'evenements.
+/ E: Eventtable : un timetable dont les temps de lignes sont les temps d'événements.
 
 == Description
 
-#strong[eventtable]; cree une eventtable qui peut etre attachee a un timetable avec #strong[Properties.Events]; ; #strong[syncevents]; copie ensuite ses variables dans le timetable.
+#strong[eventtable]; crée une eventtable qui peut être attachée à un timetable avec #strong[Properties.Events]; ; #strong[syncevents]; copie ensuite ses variables dans le timetable.
 
- Quand l'entree est un vecteur de temps, les etiquettes, durees et fins d'evenements sont indiquees par des arguments nom-valeur. Les variables supplementaires sont fournies en creant d'abord un timetable puis en le passant a #strong[eventtable]; : toute entree positionnelle apres la premiere est une erreur.
+ Quand l'entrée est un vecteur de temps, les étiquettes, durées et fins d'événements sont indiquées par des arguments nom-valeur. Les variables supplémentaires sont fournies en créant d'abord un timetable puis en le passant a #strong[eventtable]; : toute entrée positionnelle après la première est une erreur.
 
- Une eventtable est un timetable : les temps d'evenements sont ses temps de lignes (#strong[E.Properties.RowTimes];, ou #strong[E.Time];) et non une variable ; #strong[size];, #strong[width];, l'indexation et la concatenation se comportent comme pour un timetable.
+ Une eventtable est un timetable : les temps d'événements sont ses temps de lignes (#strong[E.Properties.RowTimes];, ou #strong[E.Time];) et non une variable ; #strong[size];, #strong[width];, l'indexation et la concaténation se comportent comme pour un timetable.
 
- #strong[E.Properties]; commence par #strong[EventLabelsVariable];, #strong[EventLengthsVariable]; et #strong[EventEndsVariable];, les noms des variables contenant les etiquettes, durees et fins d'evenements (\[\] si non definies). On peut leur affecter un nom ou un indice de variable, ou \[\]. Une variable renommee ou supprimee n'est plus utilisee.
+ #strong[E.Properties]; commence par #strong[EventLabelsVariable];, #strong[EventLengthsVariable]; et #strong[EventEndsVariable];, les noms des variables contenant les étiquettes, durées et fins d'événements (\[\] si non définies). On peut leur affecter un nom ou un indice de variable, ou \[\]. Une variable renommée ou supprimée n'est plus utilisée.
 
- Creee a partir de temps d'evenements sans etiquettes, l'eventtable recoit les etiquettes "Event 1", "Event 2", ... dans une variable #strong[EventLabels];. Creee a partir d'un timetable, aucune variable ne sert d'etiquettes sauf indication contraire.
+ Créée à partir de temps d'événements sans étiquettes, l'eventtable reçoit les étiquettes "Event 1", "Event 2", ... dans une variable #strong[EventLabels];. Créée à partir d'un timetable, aucune variable ne sert d'étiquettes sauf indication contraire.
 
 
 == Exemples

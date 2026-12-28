@@ -16,9 +16,9 @@ Trace de contours remplis d'une matrice
 
 == Argument d'entrée
 
-/ X: Coordonnees x : vecteur ou matrice.
-/ Y: Coordonnees y : vecteur ou matrice.
-/ Z: Coordonnees z : matrice numerique.
+/ X: Coordonnées x : vecteur ou matrice.
+/ Y: Coordonnées y : vecteur ou matrice.
+/ Z: Coordonnées z : matrice numérique.
 / levels: Niveaux de contours : nombre de niveaux, vecteur de niveaux ou \[k k\] pour un seul niveau.
 / LineSpec: Style et couleur de ligne.
 / ax: Axes parent.
@@ -30,9 +30,11 @@ Trace de contours remplis d'une matrice
 
 == Description
 
-#strong[contourf]; trace des bandes de contours remplies pour les valeurs de #strong[Z];. La matrice retournee correspond a la propriete #strong[ContourMatrix]; de l'objet.
+#strong[contourf]; trace des bandes de contours remplies pour les valeurs de #strong[Z];. La matrice retournée correspond à la propriété #strong[ContourMatrix]; de l'objet.
 
- L'objet contour prend en charge les proprietes de ligne, de remplissage, de transparence, d'etiquetage et de niveaux, notamment #strong[FaceColor];, #strong[FaceAlpha];, #strong[ShowText];, #strong[LabelColor];, #strong[LabelSpacing];, #strong[LabelFormat];, #strong[TextList];, #strong[TextStep]; et #strong[ZLocation];.
+ L'objet contour prend en charge les propriétés de ligne, de remplissage, de transparence, d'étiquetage et de niveaux, notamment #strong[FaceColor];, #strong[FaceAlpha];, #strong[ShowText];, #strong[LabelColor];, #strong[LabelSpacing];, #strong[LabelFormat];, #strong[TextList];, #strong[TextStep]; et #strong[ZLocation];.
+
+ Les axes gardent des limites ajustées aux données : #strong[XLimitMethod];, #strong[YLimitMethod]; et #strong[ZLimitMethod]; valent #strong[tight];, et les limites couvrent la grille des données, pas seulement les lignes tracées.
 
 
 == Exemples

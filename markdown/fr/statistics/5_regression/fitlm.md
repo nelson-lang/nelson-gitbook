@@ -1,6 +1,6 @@
 # fitlm
 
-Ajuste un modele de regression lineaire.
+Ajuste un modèle de régression linéaire.
 
 ## 📝 Syntaxe
 
@@ -12,9 +12,9 @@ Ajuste un modele de regression lineaire.
 ## 📄 Description
 
 
-<b>fitlm</b> cree un objet <b>LinearModel</b> a partir de predicteurs numeriques <b>X</b> et d'une reponse <b>y</b>. 
+<b>fitlm</b> crée un objet <b>LinearModel</b> à partir de prédicteurs numériques <b>X</b> et d'une réponse <b>y</b>. 
 
-Les specifications de modele prises en charge incluent <b>constant</b>, <b>linear</b>, <b>interactions</b>, <b>quadratic</b>, <b>purequadratic</b> et les matrices numeriques de termes. Les arguments nom-valeur incluent <b>Intercept</b>, <b>PredictorNames</b> et <b>ResponseName</b>.
+Les specifications de modèle prises en charge incluent <b>constant</b>, <b>linear</b>, <b>interactions</b>, <b>quadratic</b>, <b>purequadratic</b> et les matrices numériques de termes. Les arguments nom-valeur incluent <b>Intercept</b>, <b>PredictorNames</b> et <b>ResponseName</b>.
 
 ## 💡 Exemple
 

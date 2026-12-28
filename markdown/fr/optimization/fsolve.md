@@ -19,7 +19,7 @@ Résoudre un système d'équations non linéaires.
 - x - racine estimée, avec la forme de x0.
 - fval - résidu en x, avec la forme retournée par fun.
 - exitflag - raison de l'arrêt : 1 (valeurs de fonction proches de zéro), 2 (pas inférieur à StepTolerance), 3 (variation du résidu inférieure à FunctionTolerance), 4 (direction de recherche inférieure à StepTolerance), 0 (limite d'itérations ou d'évaluations), -1 (arrêt par la fonction de sortie), -2 (convergence vers un point qui n'est pas une racine), -3 (effondrement de la région de confiance ou de la régularisation).
-- output - structure avec les champs iterations, funcCount, algorithm, firstorderopt et message.
+- output - structure avec les champs itérations, funcCount, algorithm, firstorderopt et message.
 - jacobian - approximation finale de la jacobienne.
 
 ## 📄 Description

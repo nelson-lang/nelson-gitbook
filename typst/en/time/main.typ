@@ -98,7 +98,11 @@ Predicates and query functions for date, time, duration, and timezone data.
 - #nlink(<time:5_query_date_time_arrays.isweekend>)[isweekend]: Test whether date values fall on Saturday or Sunday.
 - #nlink(<time:5_query_date_time_arrays.leapseconds>)[leapseconds]: Return leap second data available to the time module.
 - #nlink(<time:5_query_date_time_arrays.leapyear>)[leapyear]: Determine leap year.
+- #nlink(<time:5_query_date_time_arrays.timezonedst>)[timezonedst]: Tells if daylight saving time is in effect in a time zone at given serial date numbers.
+- #nlink(<time:5_query_date_time_arrays.timezonename>)[timezonename]: Canonical form of a time zone name.
+- #nlink(<time:5_query_date_time_arrays.timezoneoffset>)[timezoneoffset]: Offset from UTC, in seconds, of a time zone at given serial date numbers.
 - #nlink(<time:5_query_date_time_arrays.timezones>)[timezones]: List timezone names available in the embedded timezone data.
+- #nlink(<time:5_query_date_time_arrays.timezoneslist>)[timezoneslist]: List the time zone names of a time zone database.
 - #nlink(<time:5_query_date_time_arrays.tzoffset>)[tzoffset]: Return UTC offsets for timezone-aware datetime values.
 
 == Text and External Time Systems
@@ -354,7 +358,15 @@ Time series, time series collections, events, metadata, and related operations.
 #pagebreak(weak: true)
 #include "5_query_date_time_arrays/leapyear.typ"
 #pagebreak(weak: true)
+#include "5_query_date_time_arrays/timezonedst.typ"
+#pagebreak(weak: true)
+#include "5_query_date_time_arrays/timezonename.typ"
+#pagebreak(weak: true)
+#include "5_query_date_time_arrays/timezoneoffset.typ"
+#pagebreak(weak: true)
 #include "5_query_date_time_arrays/timezones.typ"
+#pagebreak(weak: true)
+#include "5_query_date_time_arrays/timezoneslist.typ"
 #pagebreak(weak: true)
 #include "5_query_date_time_arrays/tzoffset.typ"
 #pagebreak(weak: true)

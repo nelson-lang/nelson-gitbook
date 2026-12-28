@@ -29,6 +29,7 @@ X = randi(imax, sz)
 X = randi(imax, ..., typename)
 X = randi(imax, ..., 'like', p)
 X = randi([imin, imax], ...)
+X = randi(imax, ..., 'gpuArray')
 </code></pre>
 </div>
 <div class="section">
@@ -91,6 +92,7 @@ X = randi([imin, imax], ...)
     <p>X = randi(imax, ..., typename) renvoie un tableau d'entiers aléatoires du type typename.</p>
     <p>X = randi(imax, ..., 'like', p) renvoie un tableau d'entiers aléatoires similaire à p (même type et complexité).</p>
     <p>X = randi([imin, imax], ...) renvoie des entiers aléatoires entre imin et imax.</p>
+    <p>X = randi(imax, ..., 'gpuArray') renvoie les entiers aléatoires sous forme de <b>gpuArray</b>.</p>
   </div>
 </div>
 <div class="section">
@@ -140,6 +142,10 @@ X = randi(10, 3, 3, 'like', p)</code></pre>
 <tr>
 <td class="version">1.15.0</td>
 <td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>nom de type 'gpuArray' ajouté.</td>
 </tr>
 </table>
 </div>

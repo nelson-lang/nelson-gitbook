@@ -1,14 +1,14 @@
-# constant
+# Constant
 
 
 <p align="center">
-<img src="constant.svg" width="192"/>
+<img src="Constant.svg" width="192"/>
 </p>
 Outputs a constant numeric value.
 
 ## 📝 Syntax
 
-- Block type: constant
+- Block type: Constant
 
 ## 📤 Output argument
 
@@ -23,7 +23,7 @@ Outputs a constant numeric value.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Source blocks | 
-| Type | <code>constant</code> | 
+| Type | <code>Constant</code> | 
 | Label | Constant | 
 
   
@@ -50,7 +50,8 @@ This block declares no input ports.
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>value</code> | 1 | 
+| <code>Value</code> | 1 | 
+| <code>OutDataType</code> | double | 
 
  
 
@@ -58,13 +59,14 @@ This block declares no input ports.
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>value</code> 
+- <code>Value</code> 
+- <code>OutDataType</code> 
 
 <b>Block Characteristics</b> 
 
 | Field | Value |
 | --- | --- |
-| Block type | constant | 
+| Block type | Constant | 
 | Family | Source blocks | 
 | Rendered size | 80 x 80 | 
 | Phases | OUTPUT | 
@@ -77,10 +79,10 @@ These serialized keys are exposed by the block inspector.
 <b>Algorithms</b> 
 
 - OUTPUT block with no inputs. 
-- value is resolved numerically and written each output phase. 
+- Value is resolved numerically and written each output phase. 
 
 <b>Equation or Rule</b> 
-$$y = value$$
+$$y = Value$$
  
 
 <b>Extended Capabilities</b> 
@@ -94,13 +96,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/source/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/source/constant.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/source/Constant.cpp`
 
 
 
 ## 🔗 See also
 
-[step](../../nflow_blocks/source/step.md), [ramp](../../nflow_blocks/source/ramp.md), [sine](../../nflow_blocks/source/sine.md).
+[Step](../../nflow_blocks/source/Step.md), [Ramp](../../nflow_blocks/source/Ramp.md), [Sin](../../nflow_blocks/source/Sin.md).
 
 ## 🕔 History
 

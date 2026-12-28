@@ -2,7 +2,7 @@
 
 = thetaticklabels <graphics:3_labels_styling.1_axes_appearance.thetaticklabels>
 
-Definit ou retourne les etiquettes angulaires des axes polaires.
+Définit ou retourne les étiquettes angulaires des axes polaires.
 
 == Syntaxe
 
@@ -15,27 +15,27 @@ Definit ou retourne les etiquettes angulaires des axes polaires.
 
 == Argument d'entrée
 
-/ labels: Tableau de cellules, tableau de chaines, vecteur de caracteres ou valeurs numeriques converties en etiquettes.
-/ 'auto': Genere les etiquettes angulaires depuis les valeurs de graduation angulaire.
-/ 'manual': Conserve les etiquettes angulaires courantes.
-/ 'mode': Retourne le mode des etiquettes angulaires.
+/ labels: Tableau de cellules, tableau de chaînes, vecteur de caractères ou valeurs numériques converties en étiquettes.
+/ 'auto': Génère les étiquettes angulaires depuis les valeurs de graduation angulaire.
+/ 'manual': Conserve les étiquettes angulaires courantes.
+/ 'mode': Retourne le mode des étiquettes angulaires.
 / ax: Axes polaire cible.
 
 == Argument de sortie
 
-/ labels: Tableau de cellules d'etiquettes angulaires.
+/ labels: Tableau de cellules d'étiquettes angulaires.
 / m: 'auto' ou 'manual'.
 
 == Description
 
-#strong[thetaticklabels]; retourne ou definit les etiquettes affichees a cote des graduations angulaires.
+#strong[thetaticklabels]; retourne ou définit les étiquettes affichées à cote des graduations angulaires.
 
- La definition d'etiquettes passe le mode a #strong[manual];. Le nombre d'etiquettes affichees est aligne sur le nombre de graduations angulaires visibles.
+ La définition d'étiquettes passe le mode a #strong[manual];. Le nombre d'étiquettes affichées est aligne sur le nombre de graduations angulaires visibles.
 
 
 == Exemple
 
-Definir des etiquettes angulaires personnalisees.
+Définir des étiquettes angulaires personnalisées.
 
 ``````matlab
 

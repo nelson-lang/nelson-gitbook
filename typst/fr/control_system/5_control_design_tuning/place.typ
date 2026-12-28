@@ -30,7 +30,7 @@ La fonction #strong[place]; calcule la matrice de gain #strong[K]; telle que les
 
  Les pôles complexes désirés doivent être fournis par paires conjuguées. La multiplicité d'un pôle ne peut pas dépasser le rang de #strong[B];. Pour des #strong[A];, #strong[B]; et #strong[p]; réels, le gain #strong[K]; obtenu est réel.
 
- L'algorithme est la méthode de mise à jour de rang un décrite dans J. Kautsky, N. K. Nichols et P. Van Dooren, "Robust pole assignment in linear state feedback", International Journal of Control, vol. 41, no. 5, pp. 1129-1155, 1985.
+ L'algorithme est la méthode de mise à jour de rang un décrite dans J. Kautsky, N. K. Nichols et P. Van Dooren, "Robust pôle assignment in linear state feedback", International Journal of Control, vol. 41, no. 5, pp. 1129-1155, 1985.
 
 
 == Bibliographie

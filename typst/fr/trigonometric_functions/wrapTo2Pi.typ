@@ -2,7 +2,7 @@
 
 = wrapTo2Pi <trigonometric_functions:wrapTo2Pi>
 
-Ramene un angle en radians dans \[0, 2\*pi\].
+Ramène un angle en radians dans \[0, 2\*pi\].
 
 == Syntaxe
 
@@ -14,11 +14,11 @@ Ramene un angle en radians dans \[0, 2\*pi\].
 
 == Argument de sortie
 
-/ beta: angle ramene en radians, dans \[0, 2\*pi\].
+/ beta: angle ramène en radians, dans \[0, 2\*pi\].
 
 == Description
 
-#strong[wrapTo2Pi(alpha)]; ramene les angles en radians dans l'intervalle #strong[\[0, 2\*pi\]];. Les multiples positifs de 2\*pi donnent 2\*pi, et zero donne 0.
+#strong[wrapTo2Pi(alpha)]; ramène les angles en radians dans l'intervalle #strong[\[0, 2\*pi\]];. Les multiples positifs de 2\*pi donnent 2\*pi, et zéro donne 0.
 
 
 == Exemple

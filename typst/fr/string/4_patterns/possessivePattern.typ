@@ -2,7 +2,7 @@
 
 = possessivePattern <string:4_patterns.possessivePattern>
 
-Recherche un motif de maniere possessive.
+Recherche un motif de manière possessive.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Recherche un motif de maniere possessive.
 
 == Description
 
-#strong[possessivePattern]; Recherche un motif de maniere possessive.
+#strong[possessivePattern]; Recherche un motif de manière possessive.
 
 
 == Exemple

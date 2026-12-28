@@ -30,6 +30,7 @@ Functions for summarizing, exploring, ranking, and visualizing statistical data.
 - #nlink(<statistics:1_descriptive_statistics_visualization.ksdensity>)[ksdensity]: Kernel smoothing function estimate.
 - #nlink(<statistics:1_descriptive_statistics_visualization.kurtosis>)[kurtosis]: Kurtosis of a data set.
 - #nlink(<statistics:1_descriptive_statistics_visualization.mad>)[mad]: Mean or median absolute deviation.
+- #nlink(<statistics:1_descriptive_statistics_visualization.mape>)[mape]: Mean absolute percentage error.
 - #nlink(<statistics:1_descriptive_statistics_visualization.mean>)[mean]: Mean of array elements.
 - #nlink(<statistics:1_descriptive_statistics_visualization.median>)[median]: Median value of array elements.
 - #nlink(<statistics:1_descriptive_statistics_visualization.mode>)[mode]: Most frequent values.
@@ -46,6 +47,7 @@ Functions for summarizing, exploring, ranking, and visualizing statistical data.
 - #nlink(<statistics:1_descriptive_statistics_visualization.qqplot>)[qqplot]: Quantile-quantile plot.
 - #nlink(<statistics:1_descriptive_statistics_visualization.quantile>)[quantile]: Quantiles of a data set.
 - #nlink(<statistics:1_descriptive_statistics_visualization.range>)[range]: Range of values.
+- #nlink(<statistics:1_descriptive_statistics_visualization.rmse>)[rmse]: Root mean square error.
 - #nlink(<statistics:1_descriptive_statistics_visualization.skewness>)[skewness]: Skewness of a data set.
 - #nlink(<statistics:1_descriptive_statistics_visualization.std>)[std]: Standard deviation
 - #nlink(<statistics:1_descriptive_statistics_visualization.tabulate>)[tabulate]: Frequency table.
@@ -374,6 +376,8 @@ Functions for experimental design and model configuration.
 #pagebreak(weak: true)
 #include "1_descriptive_statistics_visualization/mad.typ"
 #pagebreak(weak: true)
+#include "1_descriptive_statistics_visualization/mape.typ"
+#pagebreak(weak: true)
 #include "1_descriptive_statistics_visualization/mean.typ"
 #pagebreak(weak: true)
 #include "1_descriptive_statistics_visualization/median.typ"
@@ -405,6 +409,8 @@ Functions for experimental design and model configuration.
 #include "1_descriptive_statistics_visualization/quantile.typ"
 #pagebreak(weak: true)
 #include "1_descriptive_statistics_visualization/range.typ"
+#pagebreak(weak: true)
+#include "1_descriptive_statistics_visualization/rmse.typ"
 #pagebreak(weak: true)
 #include "1_descriptive_statistics_visualization/skewness.typ"
 #pagebreak(weak: true)

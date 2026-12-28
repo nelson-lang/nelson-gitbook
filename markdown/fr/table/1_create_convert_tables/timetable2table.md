@@ -20,7 +20,7 @@ Convertir une timetable en table.
 
 <b>timetable2table</b> convertit une timetable en table. 
 
-Lorsque <b>'ConvertRowTimes'</b> vaut vrai, les temps de lignes sont inseres comme premiere variable de la table.
+Lorsque <b>'ConvertRowTimes'</b> vaut vrai, les temps de lignes sont insérés comme première variable de la table.
 
 ## 💡 Exemple
 

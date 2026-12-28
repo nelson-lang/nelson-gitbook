@@ -13,21 +13,21 @@ Redimensionner un volume 3-D
 
 == Argument d'entrée
 
-/ V: Volume d'entree, tableau 3-D reel, non sparse, numerique ou logique.
+/ V: Volume d'entrée, tableau 3-D réel, non sparse, numérique ou logique.
 / scale: Facteur de redimensionnement scalaire positif et fini applique aux lignes, colonnes et plans.
-/ \[numrows numcols numplanes\]: Taille de sortie du volume. Les valeurs sont arrondies en dimensions entieres positives.
-/ method: Methode d'interpolation : 'linear' par defaut, ou 'nearest'.
-/ Name, Value: Les options prises en charge sont 'Method' et 'Antialiasing'. L'option antialiasing est analysee pour compatibilite.
+/ \[numrows numcols numplanes\]: Taille de sortie du volume. Les valeurs sont arrondies en dimensions entières positives.
+/ method: Méthode d'interpolation : 'linear' par défaut, ou 'nearest'.
+/ Name, Value: Les options prises en charge sont 'Method' et 'Antialiasing'. L'option antialiasing est analysée pour compatibilité.
 
 == Argument de sortie
 
-/ B: Volume redimensionne, renvoye avec la meme classe que V.
+/ B: Volume redimensionné, renvoye avec la même classe que V.
 
 == Description
 
-#strong[imresize3]; redimensionne des donnees d'image volumetriques par facteur scalaire ou vers une taille de sortie explicite a trois elements.
+#strong[imresize3]; redimensionne des données d'image volumetriques par facteur scalaire ou vers une taille de sortie explicite a trois éléments.
 
- La methode linear utilise une interpolation trilineaire separable. La methode nearest utilise l'echantillon le plus proche et preserve exactement les volumes logiques.
+ La méthode linear utilise une interpolation trilineaire separable. La méthode nearest utilise l'échantillon le plus proche et préserve exactement les volumes logiques.
 
 
 == Exemple

@@ -11,21 +11,21 @@ Estimation de la moyenne exponentielle
 
 ## 📥 Argument d'entrée
 
-- x - vecteur ou matrice reel non vide de valeurs finies positives ou nulles : donnees observees.
-- alpha - scalaire dans l'intervalle [0, 1] : niveau de signification. La valeur par defaut est 0.05.
-- censoring - tableau contenant des valeurs 0 ou 1 : indicateurs de censure a droite.
-- freq - tableau de valeurs finies positives ou nulles : frequences d'observation.
-- options - structure creee par statset. MaxIter et TolX sont valides pour compatibilite.
+- x - vecteur ou matrice réel non vide de valeurs finies positives ou nulles : données observées.
+- alpha - scalaire dans l'intervalle [0, 1] : niveau de signification. La valeur par défaut est 0.05.
+- censoring - tableau contenant des valeurs 0 ou 1 : indicateurs de censure à droite.
+- freq - tableau de valeurs finies positives ou nulles : fréquences d'observation.
+- options - structure créée par statset. MaxIter et TolX sont validés pour compatibilité.
 
 ## 📤 Argument de sortie
 
-- phat - tableau : estimations du parametre de moyenne.
+- phat - tableau : estimations du paramètre de moyenne.
 - pci - tableau : intervalles de confiance des estimations.
 
 ## 📄 Description
 
 
-<b>expfit</b> estime le parametre de moyenne de la loi exponentielle.
+<b>expfit</b> estime le paramètre de moyenne de la loi exponentielle.
 
 ## 💡 Exemple
 

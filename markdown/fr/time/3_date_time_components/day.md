@@ -12,7 +12,7 @@ Extrait les informations de jour de valeurs de date et heure.
 
 ## 📥 Argument d'entrée
 
-- inputs - Valeurs datetime, numeros de date serie ou entrees compatibles date, avec selecteur de jour optionnel.
+- inputs - Valeurs datetime, numéros de date série ou entrées compatibles date, avec sélecteur de jour optionnel.
 
 ## 📤 Argument de sortie
 
@@ -23,7 +23,7 @@ Extrait les informations de jour de valeurs de date et heure.
 
 Extrait les informations de jour de valeurs de date et heure. 
 
-La valeur par defaut est le jour du mois. dayofyear compte depuis le 1 janvier. name et shortname renvoient les noms de jours. 
+La valeur par défaut est le jour du mois. dayofyear compte depuis le 1 janvier. name et shortname renvoient les noms de jours. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

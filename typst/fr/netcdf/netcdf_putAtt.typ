@@ -2,7 +2,7 @@
 
 = netcdf.putAtt <netcdf:netcdf_putAtt>
 
-Ecrit un attribut netCDF.
+Écrit un attribut netCDF.
 
 == Syntaxe
 
@@ -10,8 +10,8 @@ Ecrit un attribut netCDF.
 
 == Argument d'entrée
 
-/ ncid: Identifiant numerique d'un fichier ou groupe netCDF ouvert.
-/ varid: Identifiant numerique d'une variable netCDF.
+/ ncid: Identifiant numérique d'un fichier ou groupe netCDF ouvert.
+/ varid: Identifiant numérique d'une variable netCDF.
 / attname: Nom de l'attribut netCDF.
 / attvalue: Attribute value.
 
@@ -21,9 +21,9 @@ Ecrit un attribut netCDF.
 
 == Description
 
-netcdf.putAtt expose une operation bas niveau de la bibliotheque netCDF.
+netcdf.putAtt expose une opération bas niveau de la bibliothèque netCDF.
 
- Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+ Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 
 == Exemple

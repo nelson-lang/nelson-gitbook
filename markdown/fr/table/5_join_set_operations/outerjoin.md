@@ -11,9 +11,9 @@ Jointure externe de deux tables.
 
 ## 📥 Argument d'entrée
 
-- left, right - Tables d'entree.
-- keys - Noms des variables cles.
-- leftVars, rightVars - Variables a conserver depuis les tables gauche et droite.
+- left, right - Tables d'entrée.
+- keys - Noms des variables clés.
+- leftVars, rightVars - Variables à conserver depuis les tables gauche et droite.
 
 ## 📤 Argument de sortie
 
@@ -22,7 +22,7 @@ Jointure externe de deux tables.
 ## 📄 Description
 
 
-<b>outerjoin</b> combine les lignes des deux tables et conserve les lignes non appariees selon le type de jointure.
+<b>outerjoin</b> combine les lignes des deux tables et conserve les lignes non appariées selon le type de jointure.
 
 ## 💡 Exemple
 

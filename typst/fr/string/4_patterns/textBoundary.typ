@@ -2,7 +2,7 @@
 
 = textBoundary <string:4_patterns.textBoundary>
 
-Motif de debut ou de fin de texte.
+Motif de début ou de fin de texte.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Motif de debut ou de fin de texte.
 
 == Description
 
-#strong[textBoundary]; Motif de debut ou de fin de texte.
+#strong[textBoundary]; Motif de début ou de fin de texte.
 
 
 == Exemple

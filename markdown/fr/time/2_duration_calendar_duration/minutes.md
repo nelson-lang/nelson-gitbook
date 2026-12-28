@@ -1,6 +1,6 @@
 # minutes
 
-Cree des durees depuis des minutes ou convertit des durees en minutes.
+Crée des durées depuis des minutes ou convertit des durées en minutes.
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Cree des durees depuis des minutes ou convertit des durees en minutes.
 
 ## 📥 Argument d'entrée
 
-- inputs - Nombres de minutes numeriques ou tableaux duration.
+- inputs - Nombres de minutes numériques ou tableaux duration.
 
 ## 📤 Argument de sortie
 
-- output - Un tableau duration pour une entree numerique, ou des nombres de minutes double pour une entree duration.
+- output - Un tableau duration pour une entrée numérique, ou des nombres de minutes double pour une entrée duration.
 
 ## 📄 Description
 
 
-Cree des durees depuis des minutes ou convertit des durees en minutes. 
+Crée des durées depuis des minutes ou convertit des durées en minutes. 
 
-minutes stocke le temps ecoule en secondes en interne et fournit une construction et extraction pratique en minutes. 
+minutes stocke le temps écoule en secondes en interne et fournit une construction et extraction pratique en minutes. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

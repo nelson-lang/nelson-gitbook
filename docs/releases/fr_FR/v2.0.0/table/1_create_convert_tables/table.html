@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">table</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Un tableau de type table avec variables nommees, capable de contenir differents types de donnees</div></div>
+<div class="section syntax-section"><div class="subtitle">Un tableau de type table avec variables nommées, capable de contenir différents types de données</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -40,27 +40,27 @@ T = table(..., 'VariableNames', names, 'RowNames', rowNames)
 </tr>
 <tr>
 <td class="param-name">var1, ... , varN</td>
-<td>Variables d'entree : les variables sont specifiees comme des tableaux ayant tous le meme nombre de lignes. Ces variables peuvent differer en taille et en type de donnees.</td>
+<td>Variables d'entrée : les variables sont spécifiées comme des tableaux ayant tous le même nombre de lignes. Ces variables peuvent differer en taille et en type de données.</td>
 </tr>
 <tr>
 <td class="param-name">Name, Value</td>
-<td>Les arguments optionnels sont specifies sous forme de paires Name1, Value1, ... , NameN, ValueN, ou Name est le nom de l'argument et Value sa valeur correspondante. Ces paires nom-valeur doivent etre placees apres les autres arguments, mais l'ordre des paires entre elles est flexible.</td>
+<td>Les arguments optionnels sont spécifiés sous forme de paires Name1, Value1, ... , NameN, ValueN, ou Name est le nom de l'argument et Value sa valeur correspondante. Ces paires nom-valeur doivent être placées après les autres arguments, mais l'ordre des paires entre elles est flexible.</td>
 </tr>
 <tr>
 <td class="param-name">sz</td>
-<td>Vecteur a deux elements qui specifie le nombre de lignes et de variables pour une table preallouee.</td>
+<td>Vecteur à deux éléments qui spécifie le nombre de lignes et de variables pour une table préallouée.</td>
 </tr>
 <tr>
 <td class="param-name">types</td>
-<td>Types de variables utilises avec <b>Size</b>. Les valeurs prises en charge incluent les types entiers, les types flottants, logical, string, cell, cellstr et char.</td>
+<td>Types de variables utilisés avec <b>Size</b>. Les valeurs prises en charge incluent les types entiers, les types flottants, logical, string, cell, cellstr et char.</td>
 </tr>
 <tr>
 <td class="param-name">names</td>
-<td>Noms de variables specifies comme tableau de chaines ou cellule de vecteurs de caracteres.</td>
+<td>Noms de variables spécifiés comme tableau de chaînes ou cellule de vecteurs de caractères.</td>
 </tr>
 <tr>
 <td class="param-name">rowNames</td>
-<td>Noms de lignes specifies comme tableau de chaines ou cellule de vecteurs de caracteres.</td>
+<td>Noms de lignes spécifiés comme tableau de chaînes ou cellule de vecteurs de caractères.</td>
 </tr>
 </table>
 </div>
@@ -82,27 +82,28 @@ T = table(..., 'VariableNames', names, 'RowNames', rowNames)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Les tableaux de type table sont concus pour stocker des donnees orientees colonne, comme des colonnes provenant de fichiers texte ou de feuilles de calcul.</p>
-    <p>Chaque colonne de donnees est stockee dans une variable au sein de la table, et ces variables peuvent avoir des types et tailles differents, a condition qu'elles partagent toutes le meme nombre de lignes.</p>
+    <p>Les tableaux de type table sont conçus pour stocker des données orientées colonne, comme des colonnes provenant de fichiers texte ou de feuilles de calcul.</p>
+    <p>Chaque colonne de données est stockée dans une variable au sein de la table, et ces variables peuvent avoir des types et tailles différents, à condition qu'elles partagent toutes le même nombre de lignes.</p>
     <p>Les variables de table ont des noms, similaires aux champs d'une structure.</p>
     <p></p>
-    <p>Pour acceder aux donnees d'une table, utilisez les methodes suivantes :</p>
+    <p>Pour accéder aux données d'une table, utilisez les méthodes suivantes :</p>
     <p></p>
     <p>- Notation par point (T.varname) pour extraire une seule variable.</p>
-    <p>- Accolades (T{rows, vars}) pour extraire un tableau a partir de lignes et de variables specifiques.</p>
-    <p>- Parentheses (T(rows, vars)) pour retourner un sous-ensemble de la table.</p>
+    <p>- Accolades (T{rows, vars}) pour extraire un tableau à partir de lignes et de variables spécifiques.</p>
+    <p>- Parenthèses (T(rows, vars)) pour retourner un sous-ensemble de la table.</p>
+    <p><b>T.varname = value</b> remplace ou crée une variable : <b>value</b> doit avoir une ligne par ligne de la table, et un nombre quelconque de colonnes. <b>T.varname = []</b> supprime la variable ; une autre valeur vide, comme <b>''</b>, ne la supprime pas.</p>
     <p></p>
-    <p><b>T = table(var1, ..., varN)</b> cree une table a partir des variables d'entree specifiees <b>var1,...,varN</b>.</p>
-    <p>Les variables peuvent varier en taille et en type de donnees, mais elles doivent toutes avoir le meme nombre de lignes.</p>
-    <p>Si les entrees sont des variables d'espace de travail, leurs noms sont utilises comme noms de variables dans la table resultante.</p>
-    <p>Sinon, la table assigne des noms par defaut au format 'Var1', 'Var2', etc.</p>
+    <p><b>T = table(var1, ..., varN)</b> crée une table à partir des variables d'entrée spécifiées <b>var1,...,varN</b>.</p>
+    <p>Les variables peuvent varier en taille et en type de données, mais elles doivent toutes avoir le même nombre de lignes.</p>
+    <p>Si les entrées sont des variables d'espace de travail, leurs noms sont utilisés comme noms de variables dans la table résultante.</p>
+    <p>Sinon, la table assigne des noms par défaut au format 'Var1', 'Var2', etc.</p>
     <p></p>
-    <p><b>T = table(..., Name, Value)</b> permet de specifier des options supplementaires en utilisant une ou plusieurs paires nom-valeur.</p>
-    <p>Par exemple, vous pouvez definir des noms de variables personnalises avec 'VariableNames'.</p>
-    <p>Les metadonnees publiques sont exposees par <b>T.Properties</b>. Cette structure contient <b>VariableNames</b>, <b>VariableTypes</b>, <b>RowNames</b>, <b>DimensionNames</b>, <b>Description</b>, <b>UserData</b>, les metadonnees de variables et <b>CustomProperties</b>.</p>
-    <p>Une table peut etre preallouee avec <b>Size</b> et <b>VariableTypes</b>. Le constructeur cree les variables avec les types demandes et des noms par defaut ou fournis par l'utilisateur.</p>
+    <p><b>T = table(..., Name, Value)</b> permet de spécifier des options supplémentaires en utilisant une ou plusieurs paires nom-valeur.</p>
+    <p>Par exemple, vous pouvez définir des noms de variables personnalisés avec 'VariableNames'.</p>
+    <p>Les métadonnées publiques sont exposées par <b>T.Properties</b>. Cette structure contient <b>VariableNames</b>, <b>VariableTypes</b>, <b>RowNames</b>, <b>DimensionNames</b>, <b>Description</b>, <b>UserData</b>, les métadonnées de variables et <b>CustomProperties</b>.</p>
+    <p>Une table peut être préallouée avec <b>Size</b> et <b>VariableTypes</b>. Le constructeur crée les variables avec les types demandes et des noms par défaut ou fournis par l'utilisateur.</p>
     <p></p>
-    <p><b>T = table()</b> cree une table vide avec 0 lignes et 0 colonnes.</p>
+    <p><b>T = table()</b> crée une table vide avec 0 lignes et 0 colonnes.</p>
   </div>
 </div>
 <div class="section">
@@ -130,7 +131,7 @@ T = table(N, A, H, W, 'VariableNames', {'Name', 'Age', 'Height', 'Weight'})</cod
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
 <div class="example">
-<div class="example-title">Preallouer une table avec des types de variables</div>
+<div class="example-title">Préallouer une table avec des types de variables</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">T = table('Size', [3 2], 'VariableTypes', {'double', 'string'}, ...
           'VariableNames', {'Value', 'Label'});
@@ -142,7 +143,7 @@ T</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser les proprietes de table</div>
+<div class="example-title">Utiliser les propriétés de table</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">T = table([1; 2], [3; 4], 'VariableNames', {'A', 'B'}, ...
           'RowNames', {'r1', 'r2'});
@@ -175,7 +176,7 @@ T.Properties.DimensionNames</code></pre>
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>table classdef, proprietes de table, preallocation et metadonnees</td>
+<td>table classdef, propriétés de table, preallocation et métadonnées</td>
 </tr>
 </table>
 </div>

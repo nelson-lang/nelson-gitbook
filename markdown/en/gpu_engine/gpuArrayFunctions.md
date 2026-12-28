@@ -5,38 +5,36 @@ List the functions that support gpuArray.
 ## 📝 Syntax
 
 - c = gpuArrayFunctions()
+- [c, onHost] = gpuArrayFunctions()
 - gpuArrayFunctions()
 
 ## 📤 Output argument
 
-- c - a column cell of character vectors: the sorted names of the functions overloaded for <b>gpuArray</b>.
+- c - a column cell of character vectors: the sorted names of the functions that accept a <b>gpuArray</b>.
+- onHost - a logical column, the size of <b>c</b>: true for the functions that gather their <b>gpuArray</b> arguments and run on the host.
 
 ## 📄 Description
 
 
-<b>c = gpuArrayFunctions()</b> returns the list of functions and operators that run on a <b>gpuArray</b>. Calling <b>gpuArrayFunctions()</b> without an output argument displays the list. 
+<b>c = gpuArrayFunctions()</b> returns the list of functions and operators that accept a <b>gpuArray</b>. Calling <b>gpuArrayFunctions()</b> without an output argument displays the list. 
 
-The list is derived from the operations actually registered by the <b>gpu\_engine</b> module (both the device builtins and the method overloads), so it always reflects the current build. It groups, among others: 
+The list joins the operations registered by the <b>gpu\_engine</b> module (device builtins and <b>@gpuArray</b> methods) and the generic functions whose code runs unchanged on <b>gpuArray</b> inputs, so it follows the current build. Most functions compute on the device; a few, such as plots, text output, complex eigenvalues or sparse results, gather the data and run on the host: the second output <b>onHost</b> tells them. When such a call moves at least 1 MiB between host and device, a warning (<b>Nelson:gpuArray:hostFallback</b>) says so, once per function and per session. It groups, among others: 
 
-<b>Operators</b>: plus, minus, times, rdivide, ldivide, power, mtimes, uminus, transpose, ctranspose, eq, ne, lt, le, gt, ge, and, or, xor, not. 
+<b>Operators</b>: plus, minus, times, rdivide, ldivide, power, mtimes, mldivide, mrdivide, mpower, uminus, transpose, ctranspose, eq, ne, lt, le, gt, ge, and, or, xor, not. 
 
-<b>Element-wise math</b>: abs, sqrt, exp, expm1, log, log1p, log2, log10, pow2, sin, cos, tan, sec, csc, cot, asin, acos, atan, asec, acsc, acot, atan2, hypot, sinh, cosh, tanh, sech, csch, coth, asinh, acosh, atanh, deg2rad, rad2deg, floor, ceil, round, fix, sign, mod, rem. 
+<b>Element-wise math</b>: abs, sqrt, exp, log, the trigonometric and hyperbolic functions and their inverses, floor, ceil, round, fix, sign, mod, rem, gamma, gammaln, gammainc, gammaincinv, betainc, betaincinv, erf, erfinv, psi, expint, legendre, besselj, bessely, besseli, besselk. 
 
-<b>Bitwise</b> (integer): bitand, bitor, bitxor, bitshift. 
+<b>Bitwise</b> (integer): bitand, bitor, bitxor, bitshift, bitcmp, bitget, bitset. 
 
-<b>Reductions and scans</b>: sum, prod, mean, var, std, any, all, cumsum, cumprod, cummax, cummin, sort, find, dot, norm. 
+<b>Reductions, scans and statistics</b>: sum, prod, mean, var, std, rms, median, mode, quantile, prctile, iqr, bounds, cov, corrcoef, cumsum, cumprod, cummax, cummin, the moving statistics, normalize, rescale, rmse, mape. 
 
-<b>Linear algebra</b>: mtimes and, on the device where possible, dot and the vector norms; the factorizations (mldivide, inv, lu, qr, eig, svd), the matrix functions (expm, logm, sqrtm) and fft/ifft fall back to the host. 
+<b>Linear algebra</b>: lu, chol, qr, svd, eig (symmetric), det, inv, pinv, rank, null, orth, linsolve, lsqminnorm, lscov, gsvd, expm, logm, sqrtm, the page-wise functions (pagemtimes, pagemldivide, pagemrdivide, pagesvd, pagepinv, pageinv), and the iterative solvers pcg, gmres, bicg, bicgstab, cgs, qmr, lsqr, tfqmr. 
 
-<b>Complex</b>: real, imag, conj, angle, isreal (floor/ceil/round/fix/sign and the NaN/Inf predicates also accept complex). 
+<b>Signal and interpolation</b>: fft, ifft, conv, conv2, convn, filter, filter2, xcorr, interp1, interp2, interp3, interpn, spline, pchip, makima, polyfit, polyval, trapz, cumtrapz. 
 
-<b>Shape</b>: reshape, transpose, ctranspose, flip, fliplr, flipud, rot90, circshift, repmat, squeeze, diff, triu, tril, diag, kron, trace, cross, horzcat, vertcat, cat. 
+<b>Shape, sets and data tools</b>: reshape, permute, flip, circshift, repmat, cat, sort, sortrows, unique, ismember, union, intersect, setdiff, find, trimdata, paddata, fillmissing, rmmissing, ismissing, anynan, numunique, isuniform. 
 
-<b>Order statistics and set functions</b>: median, mode, prctile, histcounts, unique, ismember, sortrows, issorted, nonzeros, gradient (evaluated on the host, re-wrapped as a gpuArray). 
-
-<b>Predicates and sizing</b>: isnan, isinf, isfinite, isreal, isempty, isscalar, isvector, ismatrix, isrow, iscolumn, isnumeric, isfloat, isinteger, islogical, length, nnz, underlyingType, isUnderlyingType. 
-
-<b>Constructors</b>: zeros, ones, eye, nan, inf, true, false, rand, randn (through the <b>'gpuArray'</b> / <b>'like'</b> forms), and linspace / colon from a gpuArray endpoint. 
+<b>Constructors</b>: zeros, ones, eye, nan, inf, true, false, rand, randn, createArray (through the <b>'gpuArray'</b> / <b>'like'</b> forms), and linspace / colon from a gpuArray endpoint. 
 
 Data is moved with <b>gpuArray</b> and <b>gather</b>; use <b>arrayfun</b> to run a fused element-wise expression on the device.
 
@@ -60,6 +58,7 @@ gpuArrayFunctions()
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 2.0.0   | initial version |
+| 2.0.0   | the list also includes generic functions that run on gpuArray inputs |
 
 <!--
 ## 👤 Author

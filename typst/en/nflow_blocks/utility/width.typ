@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= width <nflow_blocks:utility.width>
+= Width <nflow_blocks:utility.Width>
 
 
-#block-icon(image("width.svg"))
+#block-icon(image("Width.svg"))
 
 Outputs the number of elements (width) of its input signal, as a scalar.
 
 == Syntax
 
-- #raw("Block type: width");
+- #raw("Block type: Width");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Outputs the number of elements (width) of its input signal, as a scalar.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Utility], 
-  [Type], [#raw("width");], 
+  [Type], [#raw("Width");], 
   [Label], [Width], 
 )
   #strong[Description];
@@ -71,7 +71,7 @@ Outputs the number of elements (width) of its input signal, as a scalar.
 
 #table(
   columns: 2,
-  [Block type], [width], 
+  [Block type], [Width], 
   [Family], [Utility], 
   [Rendered size], [80 x 50], 
   [Phases], [ALGEBRAIC], 
@@ -96,7 +96,7 @@ Outputs the number of elements (width) of its input signal, as a scalar.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/width.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/Width.cpp", title: "Runtime")
 
 
 == Example
@@ -104,7 +104,7 @@ Outputs the number of elements (width) of its input signal, as a scalar.
 A constant \[10 20 30\] (width 3) into a width block outputs 3.
 
 ``````matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',[10 20 30])), struct('id','wd','type','width','inputs',1,'outputs',1,'params',struct()), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',[10 20 30])), struct('id','wd','type','Width','inputs',1,'outputs',1,'params',struct()), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','wd','fromIndex',0,'toIndex',0), struct('from','wd','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -113,7 +113,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == See also
 
-#nlink(<nflow_blocks:utility.mux>)[mux];, #nlink(<nflow_blocks:utility.demux>)[demux];.
+#nlink(<nflow_blocks:utility.Mux>)[Mux];, #nlink(<nflow_blocks:utility.Demux>)[Demux];.
 
 == History
 

@@ -2,7 +2,7 @@
 
 = isoutlier <statistics:7_clustering_anomaly_detection.isoutlier>
 
-Detecte les valeurs aberrantes dans des donnees numeriques.
+Détecte les valeurs aberrantes dans des données numériques.
 
 == Syntaxe
 
@@ -16,11 +16,11 @@ Detecte les valeurs aberrantes dans des donnees numeriques.
 
 == Description
 
-#strong[isoutlier]; retourne un tableau logique qui marque les elements detectes comme valeurs aberrantes.
+#strong[isoutlier]; retourne un tableau logique qui marque les éléments détectés comme valeurs aberrantes.
 
- Les methodes prises en charge sont #strong[median];, #strong[mean];, #strong[quartiles];, #strong[percentiles];, #strong[grubbs];, #strong[gesd];, #strong[movmedian]; et #strong[movmean];. Les valeurs numeriques #strong[NaN]; sont ignorees pour l'estimation des seuils et ne sont pas marquees comme valeurs aberrantes.
+ Les méthodes prises en charge sont #strong[median];, #strong[mean];, #strong[quartiles];, #strong[percentiles];, #strong[grubbs];, #strong[gesd];, #strong[movmedian]; et #strong[movmean];. Les valeurs numériques #strong[NaN]; sont ignorées pour l'estimation des seuils et ne sont pas marquées comme valeurs aberrantes.
 
- Les arguments nom-valeur incluent #strong[ThresholdFactor];, #strong[MaxNumOutliers]; et #strong[SamplePoints];. Les sorties supplementaires contiennent le seuil inferieur, le seuil superieur et la valeur centrale.
+ Les arguments nom-valeur incluent #strong[ThresholdFactor];, #strong[MaxNumOutliers]; et #strong[SamplePoints];. Les sorties supplémentaires contiennent le seuil inférieur, le seuil supérieur et la valeur centrale.
 
 
 == Exemples

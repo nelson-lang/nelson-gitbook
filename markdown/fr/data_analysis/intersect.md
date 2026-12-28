@@ -9,17 +9,17 @@ Intersection ensembliste de deux tableaux.
 
 ## 📥 Argument d'entrée
 
-- A, B - Tableaux d'entree.
+- A, B - Tableaux d'entrée.
 
 ## 📤 Argument de sortie
 
-- C - Valeurs triees communes a <b>A</b> et <b>B</b>.
+- C - Valeurs triées communes a <b>A</b> et <b>B</b>.
 - ia, ib - Indices dans <b>A</b> et <b>B</b>.
 
 ## 📄 Description
 
 
-<b>intersect(A, B)</b> retourne les valeurs triees presentes dans les deux tableaux.
+<b>intersect(A, B)</b> retourne les valeurs triées présentes dans les deux tableaux.
 
 ## 💡 Exemple
 

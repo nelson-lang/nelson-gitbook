@@ -2,7 +2,7 @@
 
 = exprnd <statistics:2_probability_distributions.exprnd>
 
-Nombres aleatoires exponentiels
+Nombres aléatoires exponentiels
 
 == Syntaxe
 
@@ -13,15 +13,15 @@ Nombres aleatoires exponentiels
 == Argument d'entrée
 
 / mu: scalaire positif ou tableau : moyenne.
-/ sz: scalaire, vecteur ou dimensions separees par des virgules : taille de la sortie.
+/ sz: scalaire, vecteur ou dimensions séparées par des virgules : taille de la sortie.
 
 == Argument de sortie
 
-/ r: tableau : valeurs aleatoires.
+/ r: tableau : valeurs aléatoires.
 
 == Description
 
-#strong[exprnd]; genere des valeurs aleatoires de loi exponentielle.
+#strong[exprnd]; génère des valeurs aléatoires de loi exponentielle.
 
 
 == Exemple

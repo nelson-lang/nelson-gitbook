@@ -27,6 +27,7 @@
 A = accumarray(subs, val, sz)
 A = accumarray(subs, val, sz, fun)
 A = accumarray(subs, val, sz, fun, fillval)
+A = accumarray(subs, val, sz, fun, fillval, issparse)
 </code></pre>
 </div>
 <div class="section">
@@ -39,11 +40,11 @@ A = accumarray(subs, val, sz, fun, fillval)
 </tr>
 <tr>
 <td class="param-name">subs</td>
-<td>subscripts: column vector or matrix of positive integers.</td>
+<td>subscripts: column vector, matrix of positive integers (one column per dimension) or cell array of index vectors.</td>
 </tr>
 <tr>
 <td class="param-name">val</td>
-<td>values to accumulate: column vector or scalar.</td>
+<td>values to accumulate: vector or scalar, numeric, logical or char.</td>
 </tr>
 <tr>
 <td class="param-name">sz</td>
@@ -55,7 +56,11 @@ A = accumarray(subs, val, sz, fun, fillval)
 </tr>
 <tr>
 <td class="param-name">fillval</td>
-<td>value for empty positions (default 0).</td>
+<td>value for empty positions (default 0): a scalar of the output class, or a scalar cell for a cell output.</td>
+</tr>
+<tr>
+<td class="param-name">issparse</td>
+<td>logical scalar: true returns a sparse array (double or single values, zero fill).</td>
 </tr>
 </table>
 </div>
@@ -80,6 +85,8 @@ A = accumarray(subs, val, sz, fun, fillval)
     <p><b>accumarray(subs, val)</b> groups the elements of <b>val</b> by the subscripts in <b>subs</b> and applies <b>@sum</b> to each group.</p>
     <p>Each row of <b>subs</b> is the position in the output where the corresponding value of <b>val</b> is accumulated.</p>
     <p><b>fun</b> replaces the default sum, and <b>fillval</b> sets the value of positions that receive no contribution.</p>
+    <p>Output class: the default sum returns <b>single</b> for single values and <b>double</b> for every other class (integer sums do not saturate). With <b>fun</b>, the output takes the class of the values returned by <b>fun</b>, which receives each group with the class of <b>val</b>; every call must return a scalar of the same class. A function returning a scalar cell gives a cell array.</p>
+    <p><b>fillval</b> must have the class of the output. When no group is formed, <b>fun</b> is never called and the output takes the class of <b>fillval</b> (double by default).</p>
   </div>
 </div>
 <div class="section">
@@ -87,7 +94,9 @@ A = accumarray(subs, val, sz, fun, fillval)
 <span class="syntax-icon">💡</span>Examples</div>
 <div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">accumarray([1;2;1;3], [10;20;30;40])
-accumarray([1;1;2], [3;5;7], [], @max)</code></pre>
+accumarray([1;1;2], [3;5;7], [], @max)
+class(accumarray([1;2;1], single([1;2;3])))
+accumarray([1;2;1], int8([1;2;3]), [], @max)</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
 </div>

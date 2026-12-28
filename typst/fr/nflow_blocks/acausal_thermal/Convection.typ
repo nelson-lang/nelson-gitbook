@@ -5,7 +5,7 @@
 
 #block-icon(image("Convection.svg"))
 
-Convection : Q\_flow \= Gc (T\_a - T\_b) avec un coefficient Gc pilote par signal.
+Convection : Q\_flow \= Gc (T\_a - T\_b) avec un coefficient Gc piloté par signal.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Convection : Q\_flow \= Gc (T\_a - T\_b) avec un coefficient Gc pilote par signa
 
 == Argument d'entrée
 
-/ broches physiques: 2 broche(s) physique(s) non orientee(s) ; 1 entree(s) de signal.
+/ broches physiques: 2 broche(s) physique(s) non orientée(s) ; 1 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Convection : Q\_flow \= Gc (T\_a - T\_b) avec un coefficient Gc pilote par signa
 
 == Description
 
-Composant acausal (Thermique (acausal)). Convection : Q\_flow \= Gc (T\_a - T\_b) avec un coefficient Gc pilote par signal.
+Composant acausal (Thermique (acausal)). Convection : Q\_flow \= Gc (T\_a - T\_b) avec un coefficient Gc piloté par signal.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Thermique (acausal)], 
+  [Bibliothèque], [Thermique (acausal)], 
   [Type], [#raw("Convection");], 
-  [Libelle], [Convection], 
-  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [Convection], 
+  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

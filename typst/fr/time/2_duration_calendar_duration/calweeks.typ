@@ -2,7 +2,7 @@
 
 = calweeks <time:2_duration_calendar_duration.calweeks>
 
-Cree des durees calendaires contenant des semaines entieres.
+Crée des durées calendaires contenant des semaines entières.
 
 == Syntaxe
 
@@ -10,17 +10,17 @@ Cree des durees calendaires contenant des semaines entieres.
 
 == Argument d'entrée
 
-/ inputs: Nombres numeriques de semaines.
+/ inputs: Nombres numériques de semaines.
 
 == Argument de sortie
 
-/ output: Un tableau calendarDuration dont les semaines sont stockees comme sept jours calendaires.
+/ output: Un tableau calendarDuration dont les semaines sont stockées comme sept jours calendaires.
 
 == Description
 
-Cree des durees calendaires contenant des semaines entieres.
+Crée des durées calendaires contenant des semaines entières.
 
- calweeks stocke les semaines dans le composant jours de calendarDuration. C est utile pour une arithmetique de dates qui doit rester en duree calendaire.
+ calweeks stocke les semaines dans le composant jours de calendarDuration. C est utile pour une arithmétique de dates qui doit rester en durée calendaire.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

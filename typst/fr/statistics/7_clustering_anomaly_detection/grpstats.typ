@@ -2,7 +2,7 @@
 
 = grpstats <statistics:7_clustering_anomaly_detection.grpstats>
 
-Statistiques de synthese par groupe.
+Statistiques de synthèse par groupe.
 
 == Syntaxe
 
@@ -15,9 +15,9 @@ Statistiques de synthese par groupe.
 
 == Description
 
-#strong[grpstats]; calcule des statistiques de synthese pour chaque groupe observe.
+#strong[grpstats]; calcule des statistiques de synthèse pour chaque groupe observé.
 
- Les noms de statistiques pris en charge sont mean, sem, std, var, min, max, range, median, mode, numel, gname, meanci et predci. Les fonctions anonymes sont aussi acceptees pour les entrees tableau numerique et les variables de donnees de table.
+ Les noms de statistiques pris en charge sont mean, sem, std, var, min, max, range, median, mode, numel, gname, meanci et predci. Les fonctions anonymes sont aussi acceptées pour les entrées tableau numérique et les variables de données de table.
 
 
 == Exemple

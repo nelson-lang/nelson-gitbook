@@ -2,7 +2,7 @@
 
 = timeseries.mrdivide <time:8_timeseries.timeseries.mrdivide>
 
-Division matricielle droite pour les donnees timeseries.
+Division matricielle droite pour les données timeseries.
 
 == Syntaxe
 
@@ -16,11 +16,11 @@ Division matricielle droite pour les donnees timeseries.
 
 == Argument de sortie
 
-/ tsOut: Objet timeseries resultant.
+/ tsOut: Objet timeseries résultant.
 
 == Description
 
-#strong[mrdivide]; Applique la division matricielle droite aux valeurs de donnees et preserve l'axe temporel d'une entree timeseries.
+#strong[mrdivide]; Applique la division matricielle droite aux valeurs de données et préserve l'axe temporel d'une entrée timeseries.
 
 
 == Exemple

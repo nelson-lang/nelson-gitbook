@@ -2,7 +2,7 @@
 
 = ncwriteatt <netcdf:ncwriteatt>
 
-Ecrit un attribut dans une source netCDF.
+Écrit un attribut dans une source netCDF.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Ecrit un attribut dans une source netCDF.
 
 == Argument d'entrée
 
-/ filename: Chemin du fichier netCDF a creer, ouvrir ou modifier.
+/ filename: Chemin du fichier netCDF à créer, ouvrir ou modifier.
 / location: Chemin de groupe, de variable ou d'attribut dans la source netCDF.
 / attname: Nom de l'attribut netCDF.
 / attvalue: Attribute value. Character and numeric arrays are supported.
@@ -21,9 +21,9 @@ Ecrit un attribut dans une source netCDF.
 
 == Description
 
-ncwriteatt ecrit ou remplace un attribut dans une source netCDF.
+ncwriteatt écrit ou remplace un attribut dans une source netCDF.
 
- L'attribut peut etre global ou associe a une variable selon l'emplacement indique.
+ L'attribut peut être global ou associe à une variable selon l'emplacement indiqué.
 
 
 == Exemple

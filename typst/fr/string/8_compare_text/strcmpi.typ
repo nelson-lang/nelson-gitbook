@@ -19,7 +19,7 @@ Comparaison de chaînes (insensible à la casse).
 
 == Description
 
-#strong[strcmpi]; compares two strings (case insensitive).
+#strong[strcmpi]; comparés two strings (case insensitive).
 
 
 == Exemple

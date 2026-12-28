@@ -12,7 +12,7 @@ Intervalle temporel pour indexer les lignes d'un timetable.
 
 - startTime, endTime - Bornes datetime, duration ou texte scalaire.
 - intervalType - 'openright', 'closedleft', 'openleft', 'closedright', 'open' ou 'closed'.
-- datetimeUnit - Unite calendaire utilisee pour couvrir une periode complete.
+- datetimeUnit - Unité calendaire utilisée pour couvrir une période complète.
 
 ## 📤 Argument de sortie
 
@@ -21,9 +21,9 @@ Intervalle temporel pour indexer les lignes d'un timetable.
 ## 📄 Description
 
 
-<b>timerange</b> cree un indice de lignes pour les timetables. L'intervalle par defaut inclut la borne de debut et exclut la borne de fin. 
+<b>timerange</b> crée un indice de lignes pour les timetables. L'intervalle par défaut inclut la borne de début et exclut la borne de fin. 
 
-Les bornes texte <b>'-inf'</b> et <b>'inf'</b> creent des intervalles non bornes d'un cote.
+Les bornes texte <b>'-inf'</b> et <b>'inf'</b> créent des intervalles non bornes d'un cote.
 
 ## 💡 Exemple
 

@@ -2,7 +2,7 @@
 
 = cumtrapz <linear_algebra:1_linear_systems.cumtrapz>
 
-Integration numerique cumulative par la methode des trapezes.
+Intégration numérique cumulative par la méthode des trapezes.
 
 == Syntaxe
 
@@ -13,21 +13,21 @@ Integration numerique cumulative par la methode des trapezes.
 
 == Argument d'entrée
 
-/ Y: vecteur ou matrice (reel ou single)
+/ Y: vecteur ou matrice (réel ou single)
 / X: espacement des points : vecteur
 / dim: dimension : entier positif scalaire
 
 == Argument de sortie
 
-/ Z: integrale cumulative : meme taille que Y.
+/ Z: intégrale cumulative : même taille que Y.
 
 == Description
 
-#strong[cumtrapz(Y)]; calcule l'integrale cumulative de #strong[Y]; par la methode des trapezes avec un espacement unitaire, selon la premiere dimension non singuliere.
+#strong[cumtrapz(Y)]; calcule l'intégrale cumulative de #strong[Y]; par la méthode des trapezes avec un espacement unitaire, selon la première dimension non singulière.
 
- #strong[cumtrapz(X, Y)]; integre #strong[Y]; par rapport aux coordonnees donnees par #strong[X];.
+ #strong[cumtrapz(X, Y)]; intègre #strong[Y]; par rapport aux coordonnées données par #strong[X];.
 
- Le resultat a la meme taille que #strong[Y];, et sa premiere valeur selon la dimension de travail vaut #strong[0];.
+ Le résultat a la même taille que #strong[Y];, et sa première valeur selon la dimension de travail vaut #strong[0];.
 
 
 == Exemple

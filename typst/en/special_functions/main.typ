@@ -10,8 +10,15 @@ The Special Functions module provides tools for performing advanced mathematical
 
 == Functions
 
+- #nlink(<special_functions:airy>)[airy]: Airy functions.
+- #nlink(<special_functions:besselh>)[besselh]: Bessel function of the third kind (Hankel function).
+- #nlink(<special_functions:besseli>)[besseli]: Modified Bessel function of the first kind.
+- #nlink(<special_functions:besselj>)[besselj]: Bessel function of the first kind.
+- #nlink(<special_functions:besselk>)[besselk]: Modified Bessel function of the second kind.
+- #nlink(<special_functions:bessely>)[bessely]: Bessel function of the second kind.
 - #nlink(<special_functions:beta>)[beta]: Beta function.
 - #nlink(<special_functions:betainc>)[betainc]: Incomplete beta function
+- #nlink(<special_functions:betaincinv>)[betaincinv]: Inverse of the regularized incomplete beta function.
 - #nlink(<special_functions:betaln>)[betaln]: Logarithm of the beta function.
 - #nlink(<special_functions:cross>)[cross]: Cross product.
 - #nlink(<special_functions:dot>)[dot]: Dot product.
@@ -20,9 +27,11 @@ The Special Functions module provides tools for performing advanced mathematical
 - #nlink(<special_functions:erfcinv>)[erfcinv]: Inverse complementary error function
 - #nlink(<special_functions:erfcx>)[erfcx]: Scaled complementary error function
 - #nlink(<special_functions:erfinv>)[erfinv]: Inverse error function
+- #nlink(<special_functions:expint>)[expint]: Exponential integral.
 - #nlink(<special_functions:factor>)[factor]: Prime factors
 - #nlink(<special_functions:gamma>)[gamma]: Gamma special function
 - #nlink(<special_functions:gammainc>)[gammainc]: Incomplete gamma function.
+- #nlink(<special_functions:gammaincinv>)[gammaincinv]: Inverse of the regularized incomplete gamma function.
 - #nlink(<special_functions:gammaln>)[gammaln]: Logarithm of gamma function
 - #nlink(<special_functions:gcd>)[gcd]: Greatest common divisor
 - #nlink(<special_functions:griddedInterpolant>)[griddedInterpolant]: Gridded data interpolant object
@@ -37,20 +46,36 @@ The Special Functions module provides tools for performing advanced mathematical
 - #nlink(<special_functions:interpn>)[interpn]: Interpolation for N-D gridded data in ndgrid format
 - #nlink(<special_functions:isprime>)[isprime]: Determine which array elements are prime.
 - #nlink(<special_functions:lcm>)[lcm]: Least common multiple.
+- #nlink(<special_functions:legendre>)[legendre]: Associated Legendre functions.
 - #nlink(<special_functions:makima>)[makima]: Modified Akima piecewise cubic interpolation.
 - #nlink(<special_functions:membrane>)[membrane]: Eigenfunctions of the L-shaped membrane.
 - #nlink(<special_functions:pchip>)[pchip]: Piecewise Cubic Hermite Interpolating Polynomial (PCHIP).
 - #nlink(<special_functions:peaks>)[peaks]: Peaks function
 - #nlink(<special_functions:primes>)[primes]: Prime numbers less than or equal to input value
+- #nlink(<special_functions:psi>)[psi]: Digamma and polygamma functions.
 - #nlink(<special_functions:quadgk>)[quadgk]: Numerically evaluate an integral with Gauss-Kronrod quadrature.
 - #nlink(<special_functions:spline>)[spline]: Cubic spline interpolation.
 
 
 #nested[
 #pagebreak(weak: true)
+#include "airy.typ"
+#pagebreak(weak: true)
+#include "besselh.typ"
+#pagebreak(weak: true)
+#include "besseli.typ"
+#pagebreak(weak: true)
+#include "besselj.typ"
+#pagebreak(weak: true)
+#include "besselk.typ"
+#pagebreak(weak: true)
+#include "bessely.typ"
+#pagebreak(weak: true)
 #include "beta.typ"
 #pagebreak(weak: true)
 #include "betainc.typ"
+#pagebreak(weak: true)
+#include "betaincinv.typ"
 #pagebreak(weak: true)
 #include "betaln.typ"
 #pagebreak(weak: true)
@@ -68,11 +93,15 @@ The Special Functions module provides tools for performing advanced mathematical
 #pagebreak(weak: true)
 #include "erfinv.typ"
 #pagebreak(weak: true)
+#include "expint.typ"
+#pagebreak(weak: true)
 #include "factor.typ"
 #pagebreak(weak: true)
 #include "gamma.typ"
 #pagebreak(weak: true)
 #include "gammainc.typ"
+#pagebreak(weak: true)
+#include "gammaincinv.typ"
 #pagebreak(weak: true)
 #include "gammaln.typ"
 #pagebreak(weak: true)
@@ -102,6 +131,8 @@ The Special Functions module provides tools for performing advanced mathematical
 #pagebreak(weak: true)
 #include "lcm.typ"
 #pagebreak(weak: true)
+#include "legendre.typ"
+#pagebreak(weak: true)
 #include "makima.typ"
 #pagebreak(weak: true)
 #include "membrane.typ"
@@ -111,6 +142,8 @@ The Special Functions module provides tools for performing advanced mathematical
 #include "peaks.typ"
 #pagebreak(weak: true)
 #include "primes.typ"
+#pagebreak(weak: true)
+#include "psi.typ"
 #pagebreak(weak: true)
 #include "quadgk.typ"
 #pagebreak(weak: true)

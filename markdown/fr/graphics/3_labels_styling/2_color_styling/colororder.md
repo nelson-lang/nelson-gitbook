@@ -1,6 +1,6 @@
 # colororder
 
-Definir ou interroger l'ordre des couleurs des axes.
+Définir ou interroger l'ordre des couleurs des axes.
 
 ## 📝 Syntaxe
 
@@ -12,9 +12,9 @@ Definir ou interroger l'ordre des couleurs des axes.
 
 ## 📥 Argument d'entrée
 
-- colors - matrice numerique reelle n-par-3 contenant des valeurs de couleurs RGB.
-- name - ordre de couleurs nomme : 'default', 'gem', 'glow', 'sail', 'reef', 'meadow', 'dye' ou 'earth'.
-- ax - objet axes cible. S'il est omis, les axes courants sont utilises.
+- colors - matrice numérique réelle n-par-3 contenant des valeurs de couleurs RGB.
+- name - ordre de couleurs nommé : 'default', 'gem', 'glow', 'sail', 'reef', 'meadow', 'dye' ou 'earth'.
+- ax - objet axes cible. S'il est omis, les axes courants sont utilisés.
 
 ## 📤 Argument de sortie
 
@@ -23,13 +23,13 @@ Definir ou interroger l'ordre des couleurs des axes.
 ## 📄 Description
 
 
-<b>colororder</b> definit ou interroge la propriete <b>ColorOrder</b> des axes. 
+<b>colororder</b> définit ou interroge la propriété <b>ColorOrder</b> des axes. 
 
-Definir un ordre de couleurs remet <b>ColorOrderIndex</b> a 1. Les objets bar dont la couleur de face est automatique sont mis a jour avec le nouvel ordre.
+Définir un ordre de couleurs remet <b>ColorOrderIndex</b> a 1. Les objets bar dont la couleur de face est automatique sont mis à jour avec le nouvel ordre.
 
 ## 💡 Exemples
 
-Utiliser un ordre de couleurs nomme pour des barres groupees.
+Utiliser un ordre de couleurs nommé pour des barres groupées.
 
 ```matlab
 f = figure();
@@ -38,7 +38,7 @@ bar([1 3 5; 2 4 6; 3 5 7]);
 
 ```
 <img src="colororder_1.svg" align="middle"/>
-Definir un ordre de couleurs RGB personnalise.
+Définir un ordre de couleurs RGB personnalisé.
 
 ```matlab
 f = figure();

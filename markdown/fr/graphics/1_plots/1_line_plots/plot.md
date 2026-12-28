@@ -17,7 +17,7 @@ Tracé linéaire 2D.
 - Y1 - Coordonnées y : vecteur ou matrice.
 - LineSpec - Style de ligne, marqueur et/ou couleur : vecteur de caractères ou chaîne scalaire.
 - ax - Valeur scalaire d'objet graphique : conteneur parent, spécifié comme axes.
-- propertyName - Chaine scalaire ou vecteur ligne de caracteres. Voir [proprietes de line](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.line.properties.md) pour la liste des proprietes.
+- propertyName - Chaîne scalaire ou vecteur ligne de caractères. Voir [proprietes de line](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.line.properties.md) pour la liste des propriétés.
 - propertyValue - Une valeur.
 
 ## 📤 Argument de sortie
@@ -92,7 +92,7 @@ Voir <b>line</b> pour plus d'informations sur les propriétés.
 
 ## 💡 Exemples
 
-Abscisses par defaut avec les indices :
+Abscisses par défaut avec les indices :
 
 ```matlab
 f = figure()
@@ -107,7 +107,7 @@ x = [0:0.1:2*pi]';
 plot(x, sin(x))
 ```
 <img src="plot_xy.svg" align="middle"/>
-Plusieurs courbes avec abscisses partagees :
+Plusieurs courbes avec abscisses partagées :
 
 ```matlab
 f = figure()
@@ -124,7 +124,7 @@ y = tan(sin(x)) - sin(tan(x));
 plot(x ,y, '--rs', LineWidth=2, MarkerEdgeColor='k', MarkerFaceColor='g', MarkerSize=11)
 ```
 <img src="plot_markers.svg" align="middle"/>
-Ajout d'un titre et d'etiquettes d'axes :
+Ajout d'un titre et d'étiquettes d'axes :
 
 ```matlab
 f = figure();

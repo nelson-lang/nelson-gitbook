@@ -1,6 +1,6 @@
 # hanning
 
-Fonction de compatibilite pour la fenetre de Hann.
+Fonction de compatibilité pour la fenêtre de Hann.
 
 ## 📝 Syntaxe
 
@@ -9,17 +9,17 @@ Fonction de compatibilite pour la fenetre de Hann.
 
 ## 📥 Argument d'entrée
 
-- n - Longueur de la fenetre.
+- n - Longueur de la fenêtre.
 - option - 'symmetric' ou 'periodic'.
 
 ## 📤 Argument de sortie
 
-- w - Vecteur colonne contenant la fenetre.
+- w - Vecteur colonne contenant la fenêtre.
 
 ## 📄 Description
 
 
-<b>hanning</b> retourne la meme fenetre que <b>hann</b>.
+<b>hanning</b> retourne la même fenêtre que <b>hann</b>.
 
 ## 💡 Exemple
 

@@ -27,8 +27,8 @@ Add a block to an nflow model from a library source.
 
 ``````matlab
 new_system('demo');
-add_block('nflow/source/sine', 'demo/Sine');
-add_block('nflow/math/gain', 'demo/Gain', 'Gain', 2);
+add_block('nflow/source/Sin', 'demo/Sine');
+add_block('nflow/math/Gain', 'demo/Gain', 'Gain', 2);
 add_line('demo', 'Sine/1', 'Gain/1');
 bdclose('demo');
 ``````
@@ -36,7 +36,7 @@ bdclose('demo');
 
 == See also
 
-#nlink(<nflow_engine:new_system>)[new\_system];, #nlink(<nflow_engine:add_line>)[add\_line];, #nlink(<nflow_engine:set_param>)[set\_param];, #nlink(<nflow_engine:get_param>)[get\_param];, #nlink(<nflow_engine:save_system>)[save\_system];, #nlink(<nflow_engine:close_system>)[close\_system];.
+#nlink(<nflow_engine:nflow_build_model>)[nflow\_build\_model];, #nlink(<nflow_engine:nflow_model_format>)[nflow\_model\_format];, #nlink(<nflow_engine:new_system>)[new\_system];, #nlink(<nflow_engine:add_line>)[add\_line];, #nlink(<nflow_engine:set_param>)[set\_param];, #nlink(<nflow_engine:get_param>)[get\_param];, #nlink(<nflow_engine:save_system>)[save\_system];, #nlink(<nflow_engine:close_system>)[close\_system];.
 
 == History
 

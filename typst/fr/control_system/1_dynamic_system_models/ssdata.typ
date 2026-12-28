@@ -8,6 +8,7 @@ Accède aux données d'un modèle en espace d'état.
 
 - #raw("[A, B, C, D] = ssdata(sys)");
 - #raw("[A, B, C, D, Ts] = ssdata(sys)");
+- #raw("[A, B, C, D] = ssdata(sysa, k)");
 
 == Argument d'entrée
 
@@ -26,6 +27,8 @@ Accède aux données d'un modèle en espace d'état.
 La fonction #strong[ssdata(sys)]; récupère les matrices #strong[A];, #strong[B];, #strong[C];, #strong[D]; du modèle d'état (tableau LTI) représenté par #strong[sys];.
 
  Si #strong[sys]; est initialement sous la forme d'une fonction de transfert ou d'un modèle zéro-pôle-gain (tableau LTI), il est automatiquement converti en représentation d'état avant l'extraction des données matricielles.
+
+ #strong[ssdata(sysa, k)]; renvoie les matrices du modèle #strong[k]; du tableau #strong[sysa];.
 
 
 == Exemple

@@ -2,7 +2,7 @@
 
 = weeknum <time:3_date_time_components.weeknum>
 
-Renvoie les numeros de semaine dans l annee calendaire.
+Renvoie les numéros de semaine dans l année calendaire.
 
 == Syntaxe
 
@@ -10,17 +10,17 @@ Renvoie les numeros de semaine dans l annee calendaire.
 
 == Argument d'entrée
 
-/ inputs: Valeurs datetime, numeros de date serie ou entrees compatibles date.
+/ inputs: Valeurs datetime, numéros de date série ou entrées compatibles date.
 
 == Argument de sortie
 
-/ output: Un tableau double de numeros de semaine.
+/ output: Un tableau double de numéros de semaine.
 
 == Description
 
-Renvoie les numeros de semaine dans l annee calendaire.
+Renvoie les numéros de semaine dans l année calendaire.
 
- weeknum est un wrapper de style alias autour de week pour compatibilite avec le code utilisant ce nom.
+ weeknum est un wrapper de style alias autour de week pour compatibilité avec le code utilisant ce nom.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

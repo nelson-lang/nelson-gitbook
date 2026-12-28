@@ -42,23 +42,23 @@ D = pdist2(..., 'Largest', K)
 </tr>
 <tr>
 <td class="param-name">X</td>
-<td>matrice numerique reelle pleine. Les lignes sont les observations.</td>
+<td>matrice numérique réelle pleine. Les lignes sont les observations.</td>
 </tr>
 <tr>
 <td class="param-name">Y</td>
-<td>matrice numerique reelle pleine avec le meme nombre de colonnes que X.</td>
+<td>matrice numérique réelle pleine avec le même nombre de colonnes que X.</td>
 </tr>
 <tr>
 <td class="param-name">distance</td>
-<td>nom de distance ou handle de fonction. Les noms supportes incluent euclidean, squaredeuclidean, sqeuclidean, cityblock, chebychev, chebyshev, cosine, correlation, hamming, jaccard, minkowski, seuclidean, mahalanobis, spearman, fasteuclidean et fastseuclidean.</td>
+<td>nom de distance ou handle de fonction. Les noms supportés incluent euclidean, squaredeuclidean, sqeuclidean, cityblock, chebychev, chebyshev, cosine, corrélation, hamming, jaccard, minkowski, seuclidean, mahalanobis, spearman, fasteuclidean et fastseuclidean.</td>
 </tr>
 <tr>
 <td class="param-name">distanceParameter</td>
-<td>parametre optionnel pour minkowski, seuclidean ou mahalanobis.</td>
+<td>paramètre optionnel pour minkowski, seuclidean ou mahalanobis.</td>
 </tr>
 <tr>
 <td class="param-name">K</td>
-<td>entier positif : nombre de plus petites ou plus grandes distances a retourner pour chaque ligne de Y.</td>
+<td>entier positif : nombre de plus petites ou plus grandes distances à retourner pour chaque ligne de Y.</td>
 </tr>
 </table>
 </div>
@@ -76,14 +76,14 @@ D = pdist2(..., 'Largest', K)
 </tr>
 <tr>
 <td class="param-name">I</td>
-<td>indices des lignes de X pour les distances selectionnees. I est disponible uniquement avec Smallest ou Largest.</td>
+<td>indices des lignes de X pour les distances sélectionnées. I est disponible uniquement avec Smallest ou Largest.</td>
 </tr>
 </table>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
-<div><p><b>pdist2</b> calcule les distances deux a deux entre les lignes de <b>X</b> et les lignes de <b>Y</b>. Les distances integrees retournent NaN si l'une des lignes contient NaN. Un handle de fonction de distance doit accepter une ligne de X et toutes les lignes de Y, puis retourner une distance par ligne de Y.</p></div>
+<div><p><b>pdist2</b> calcule les distances deux a deux entre les lignes de <b>X</b> et les lignes de <b>Y</b>. Les distances intégrées retournent NaN si l'une des lignes contient NaN. Un handle de fonction de distance doit accepter une ligne de X et toutes les lignes de Y, puis retourner une distance par ligne de Y.</p></div>
 </div>
 <div class="section">
 <div class="section-title">
@@ -98,7 +98,7 @@ D = pdist2(X, Y)</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Comparer plusieurs metriques de distance.</div>
+<div class="example-title">Comparer plusieurs métriques de distance.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">X = [1 0; 0 1];
 Y = [1 0; 1 1];
@@ -108,7 +108,7 @@ Dhamming = pdist2(X, Y, 'hamming')</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Trouver des distances selectionnees et les indices des lignes.</div>
+<div class="example-title">Trouver des distances sélectionnées et les indices des lignes.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">X = [0 0; 1 0; 0 3];
 Y = [0 0; 0 2];

@@ -1,6 +1,6 @@
 # errordlg
 
-Cree une boite de dialogue d'erreur.
+Crée une boîte de dialogue d'erreur.
 
 ## 📝 Syntaxe
 
@@ -24,7 +24,7 @@ errordlg creates an error message dialog and returns a graphics figure handle.
 
 ## 💡 Exemples
 
-Creer une boite d erreur.
+Créer une boîte d erreur.
 
 ```matlab
 h = errordlg('Invalid value.', 'Error', 'non-modal');
@@ -46,7 +46,7 @@ close(h)
 
 | Version | 📄 Description     |
 | ------- | --------------- |
-| 2.0.0   | version aide API dialogue mise a jour. |
+| 2.0.0   | version aide API dialogue mise à jour. |
 
 <!--
 ## 👤 Auteur

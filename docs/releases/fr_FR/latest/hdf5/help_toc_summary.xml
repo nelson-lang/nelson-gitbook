@@ -18,6 +18,7 @@
       <keyword name="h5writeatt" link="h5writeatt.html" description="Écrit un attribut HDF5."/>
       <keyword name="isnh5file" link="isnh5file.html" description="Vérifie si le nom de fichier est un fichier .nh5 valide"/>
       <keyword name="loadnh5" link="loadnh5.html" description="charge des données depuis un fichier .nh5 dans l'espace de travail de Nelson."/>
+      <keyword name="nh5file" link="nh5file.html" description="Charge et sauvegarde des parties de variables d'un fichier .nh5."/>
       <keyword name="savenh5" link="savenh5.html" description="enregistre des variables de l'espace de travail dans un fichier .nh5"/>
       <keyword name="whonh5" link="whonh5.html" description="Liste les variables d'un fichier .nh5 valide."/>
       <keyword name="whosnh5" link="whosnh5.html" description="Liste les variables d'un fichier .nh5 valide avec tailles et types."/>

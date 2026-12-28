@@ -2,7 +2,7 @@
 
 = geoinv <statistics:2_probability_distributions.geoinv>
 
-Inverse de la fonction de repartition geometrique
+Inverse de la fonction de répartition géométrique
 
 == Syntaxe
 
@@ -10,16 +10,16 @@ Inverse de la fonction de repartition geometrique
 
 == Argument d'entrée
 
-/ y: scalaire reel ou tableau : valeurs de probabilite.
-/ p: scalaire ou tableau dans l'intervalle \[0, 1\] : probabilite de succes.
+/ y: scalaire réel ou tableau : valeurs de probabilité.
+/ p: scalaire ou tableau dans l'intervalle \[0, 1\] : probabilité de succès.
 
 == Argument de sortie
 
-/ x: tableau : valeurs de probabilite inverse.
+/ x: tableau : valeurs de probabilité inverse.
 
 == Description
 
-#strong[geoinv]; evalue les probabilites cumulees inverses geometriques element par element.
+#strong[geoinv]; évalue les probabilités cumulées inversés géométriques élément par élément.
 
 
 == Exemple

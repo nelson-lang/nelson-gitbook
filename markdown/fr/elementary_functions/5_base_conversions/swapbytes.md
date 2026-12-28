@@ -8,7 +8,7 @@ Inverse l'ordre des octets.
 
 ## 📥 Argument d'entrée
 
-- M - une variable : matrice pleine réelle entière, single ou double.
+- M - une variable : matrice pleine entière, single ou double, réelle ou complexe.
 
 ## 📤 Argument de sortie
 
@@ -19,7 +19,9 @@ Inverse l'ordre des octets.
 
 <b>swapbytes</b> inverse l'ordre des octets. 
 
-convertisseur d'endianness (petit-boutiste / gros-boutiste)
+convertisseur d'endianness (petit-boutiste / gros-boutiste) 
+
+Pour une entrée complexe, les octets des parties réelle et imaginaire sont inversés séparément.
 
 ## 💡 Exemple
 

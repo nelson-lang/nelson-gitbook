@@ -2,7 +2,7 @@
 
 = timeseries.loadobj <time:8_timeseries.timeseries.loadobj>
 
-Restaure un objet timeseries depuis des donnees sauvegardees.
+Restaure un objet timeseries depuis des données sauvegardées.
 
 == Syntaxe
 
@@ -18,7 +18,7 @@ Restaure un objet timeseries depuis des donnees sauvegardees.
 
 == Description
 
-#strong[timeseries.loadobj]; reconstruit un objet timeseries depuis un objet ou une structure sauvegardee.
+#strong[timeseries.loadobj]; reconstruit un objet timeseries depuis un objet ou une structure sauvegardée.
 
 
 == Exemple

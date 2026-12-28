@@ -5,7 +5,7 @@
 
 #block-icon(image("xyzScope.svg"))
 
-Stocke des echantillons X\/Y\/Z pour affichage 3D.
+Stocke des échantillons X\/Y\/Z pour affichage 3D.
 
 == Syntaxe
 
@@ -13,76 +13,76 @@ Stocke des echantillons X\/Y\/Z pour affichage 3D.
 
 == Argument d'entrée
 
-/ input ports: 3 port(s) d entree declare(s).
+/ input ports: 3 port(s) d entrée déclare(s).
 
 == Description
 
-Stocke des echantillons X\/Y\/Z pour affichage 3D.
+Stocke des échantillons X\/Y\/Z pour affichage 3D.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs puits], 
+  [Bibliothèque], [Blocs puits], 
   [Type], [#raw("xyzScope");], 
-  [Libelle], [XYZ Scope], 
+  [Libellé], [XYZ Scope], 
 )
   #strong[Description];
 
- Stocke des echantillons X\/Y\/Z pour affichage 3D.
+ Stocke des échantillons X\/Y\/Z pour affichage 3D.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [left], [x\=0, y\=50], 
-  [Port\_2], [Signal numerique lu par le bloc.], [left], [x\=0, y\=90], 
-  [Port\_3], [Signal numerique lu par le bloc.], [left], [x\=0, y\=130], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [left], [x\=0, y\=50], 
+  [Port\_2], [Signal numérique lu par le bloc.], [left], [x\=0, y\=90], 
+  [Port\_3], [Signal numérique lu par le bloc.], [left], [x\=0, y\=130], 
 )
  #strong[Sortie(s)];
 
- Ce bloc ne declare aucune sortie.
+ Ce bloc ne déclare aucune sortie.
 
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
-  [#raw("xMin");], [], 
-  [#raw("xMax");], [], 
-  [#raw("yMin");], [], 
-  [#raw("yMax");], [], 
-  [#raw("zMin");], [], 
-  [#raw("zMax");], [], 
+  table.header([Paramètre], [Valeur par défaut], ),
+  [#raw("XMin");], [], 
+  [#raw("XMax");], [], 
+  [#raw("YMin");], [], 
+  [#raw("YMax");], [], 
+  [#raw("ZMin");], [], 
+  [#raw("ZMax");], [], 
   [#raw("width");], [220], 
   [#raw("height");], [180], 
-  [#raw("rotationX");], [30], 
-  [#raw("rotationY");], [45], 
+  [#raw("RotationX");], [30], 
+  [#raw("RotationY");], [45], 
 )
- #strong[Cles de l inspecteur];
+ #strong[Clés de l inspecteur];
 
- Ces cles serialisees sont exposees par l inspecteur du bloc.
+ Ces clés sérialisées sont exposées par l inspecteur du bloc.
 
  
 
-- #raw("xMin");
-- #raw("xMax");
-- #raw("yMin");
-- #raw("yMax");
-- #raw("zMin");
-- #raw("zMax");
+- #raw("XMin");
+- #raw("XMax");
+- #raw("YMin");
+- #raw("YMax");
+- #raw("ZMin");
+- #raw("ZMax");
 - #raw("width");
 - #raw("height");
-- #raw("rotationX");
-- #raw("rotationY"); #strong[Caracteristiques du bloc];
+- #raw("RotationX");
+- #raw("RotationY"); #strong[Caractéristiques du bloc];
 
  
 
@@ -92,23 +92,23 @@ Stocke des echantillons X\/Y\/Z pour affichage 3D.
   [Famille], [Blocs puits], 
   [Taille graphique], [220 x 180], 
   [Phases], [INIT, AFTER\_STEP], 
-  [Traversee directe], [voir Algorithmes], 
-  [Etat ou historique interne], [non observe dans le code documente], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [voir Algorithmes], 
+  [État ou historique interne], [non observé dans le code documente], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
 - INIT efface xSeries, ySeries et zSeries.
-- AFTER\_STEP ajoute les trois entrees; les entrees absentes ajoutent NaN.
-- Le bloc n a pas de sortie. #strong[Capacites et limites];
+- AFTER\_STEP ajoute les trois entrées; les entrées absentes ajoutent NaN.
+- Le bloc n a pas de sortie. #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -121,7 +121,7 @@ Stocke des echantillons X\/Y\/Z pour affichage 3D.
 
 == Voir aussi
 
-#nlink(<nflow_blocks:sink.scope>)[scope];, #nlink(<nflow_blocks:sink.xyScope>)[xyScope];.
+#nlink(<nflow_blocks:sink.Scope>)[Scope];, #nlink(<nflow_blocks:sink.xyScope>)[xyScope];.
 
 == Historique
 

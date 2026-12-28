@@ -8,6 +8,12 @@ Get Nelson builtin and macro list.
 
 - #raw("list_builtin = what()");
 - #raw("[list_builtin, list_macro] = what()");
+- #raw("list_builtin = what(module_name)");
+- #raw("[list_builtin, list_macro] = what(module_name)");
+
+== Input argument
+
+/ module\_name: a string: an existing module name. Restricts the result to the builtin and macro functions of that module.
 
 == Output argument
 
@@ -18,12 +24,15 @@ Get Nelson builtin and macro list.
 
 #strong[what]; returns the list of all builtin and macro available in current Nelson's session.
 
+ With a #strong[module\_name]; argument, #strong[what]; returns only the builtin and macro functions that belong to that module. An unknown module name raises an error.
+
 
 == Example
 
 ``````matlab
 l = what()
 [l, m] = what()
+[l, m] = what('functions_manager')
 ``````
 
 

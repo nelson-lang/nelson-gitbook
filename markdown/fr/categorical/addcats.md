@@ -1,6 +1,6 @@
 # addcats
 
-Ajouter des categories a un tableau categoriel.
+Ajouter des catégories a un tableau catégoriel.
 
 ## 📝 Syntaxe
 
@@ -10,29 +10,29 @@ Ajouter des categories a un tableau categoriel.
 
 ## 📥 Argument d'entrée
 
-- A - Tableau categoriel d'entree.
-- names - Nom ou liste de noms de categories a ajouter. Les noms deja presents sont ignores.
-- anchor - Categorie existante utilisee comme point d'insertion avec <b>Before</b> ou <b>After</b>.
+- A - Tableau catégoriel d'entrée.
+- names - Nom ou liste de noms de catégories à ajouter. Les noms déjà présents sont ignorés.
+- anchor - Catégorie existante utilisée comme point d'insertion avec <b>Before</b> ou <b>After</b>.
 
 ## 📤 Argument de sortie
 
-- B - Tableau categoriel avec les memes valeurs que <b>A</b> et une liste de categories mise a jour.
+- B - Tableau catégoriel avec les mêmes valeurs que <b>A</b> et une liste de catégories mise à jour.
 
 ## 📄 Description
 
 
-<b>addcats</b> ajoute des categories sans modifier les elements stockes. 
+<b>addcats</b> ajoute des catégories sans modifier les éléments stockés. 
 
-Pour un tableau categoriel ordinal, la position doit etre precisee car l'ordre des categories definit les comparaisons.
+Pour un tableau catégoriel ordinal, la position doit être précisée car l'ordre des catégories définit les comparaisons.
 
 ## 💡 Exemples
 
-Ajouter une categorie a la fin.
+Ajouter une catégorie à la fin.
 
 ```matlab
 A = categorical({'red','blue'}); B = addcats(A, 'green'); categories(B)
 ```
-Inserer une categorie avant une categorie existante.
+Insérer une catégorie avant une catégorie existante.
 
 ```matlab
 A = categorical({'low','high'}, {'low','high'}, 'Ordinal', true); B = addcats(A, 'mid', 'Before', 'high'); categories(B)

@@ -2,7 +2,7 @@
 
 = allbetween <data_analysis:allbetween>
 
-Determine si tous les elements sont compris entre des bornes.
+Détermine si tous les éléments sont compris entre des bornes.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Determine si tous les elements sont compris entre des bornes.
 == Argument d'entrée
 
 / A: tableau ou table.
-/ lower, upper: bornes inferieure et superieure.
+/ lower, upper: bornes inférieure et supérieure.
 / intervalType: 'closed', 'open', 'openleft', 'openright', 'closedleft' ou 'closedright'.
 
 == Argument de sortie
@@ -22,7 +22,7 @@ Determine si tous les elements sont compris entre des bornes.
 
 == Description
 
-#strong[allbetween]; renvoie true si chaque element selectionne de #strong[A]; est dans l'intervalle defini par #strong[lower]; et #strong[upper];.
+#strong[allbetween]; renvoie true si chaque élément sélectionne de #strong[A]; est dans l'intervalle défini par #strong[lower]; et #strong[upper];.
 
 
 == Exemples

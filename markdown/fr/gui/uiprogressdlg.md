@@ -1,6 +1,6 @@
 # uiprogressdlg
 
-Cree une boite de progression UI.
+Crée une boîte de progression UI.
 
 ## 📝 Syntaxe
 
@@ -9,23 +9,23 @@ Cree une boite de progression UI.
 
 ## 📥 Argument d'entrée
 
-- parent - Handle de figure UI parent, generalement cree avec uifigure.
-- Name, Value - Paires optionnelles. 'Title' definit le titre, 'Message' definit le texte, 'Value' definit la progression de 0 a 1 et 'Indeterminate' cree une progression indeterminee si la valeur vaut true.
+- parent - Handle de figure UI parent, généralement crée avec uifigure.
+- Name, Value - Paires optionnelles. 'Title' définit le titre, 'Message' définit le texte, 'Value' définit la progression de 0 a 1 et 'Indeterminate' crée une progression indéterminée si la valeur vaut true.
 
 ## 📤 Argument de sortie
 
-- d - Handle de la boite de dialogue.
+- d - Handle de la boîte de dialogue.
 
 ## 📄 Description
 
 
-uiprogressdlg affiche la progression d'une operation. 
+uiprogressdlg affiche la progression d'une opération. 
 
-Dans un bureau web, la boite de dialogue est non bloquante. Utilisez les proprietes windowTitle, labelText, value, minimum, maximum et visible du handle pour la mettre a jour ou la masquer.
+Dans un bureau web, la boîte de dialogue est non bloquante. Utilisez les propriétés windowTitle, labelText, value, minimum, maximum et visible du handle pour la mettre à jour ou la masquer.
 
 ## 💡 Exemples
 
-Apercu rendu pour l'image d'aide.
+Aperçu rendu pour l'image d'aide.
 
 ```matlab
 f = figure('Name', 'Progress preview', 'Position', [100 100 420 260], 'Color', [1 1 1]);
@@ -41,14 +41,14 @@ text(0.50, 0.29, 'Cancel', 'HorizontalAlignment', 'center', 'FontSize', 10);
 drawnow();
 ```
 <img src="uiprogressdlg_example.svg" align="middle"/>
-Afficher une progression indeterminee.
+Afficher une progression indéterminée.
 
 ```matlab
 f = uifigure('Visible', 'off', 'Name', 'Import');
 d = uiprogressdlg(f, 'Title', 'Import', 'Message', 'Reading data', 'Indeterminate', true);
 close(f)
 ```
-Creer, mettre a jour et supprimer une boite de dialogue de progression.
+Créer, mettre à jour et supprimer une boîte de dialogue de progression.
 
 ```matlab
 f = uifigure('Visible', 'off', 'Name', 'Import');
@@ -68,7 +68,7 @@ close(f)
 
 | Version | 📄 Description     |
 | ------- | --------------- |
-| 2.0.0   | version aide API dialogue mise a jour. |
+| 2.0.0   | version aide API dialogue mise à jour. |
 
 <!--
 ## 👤 Auteur

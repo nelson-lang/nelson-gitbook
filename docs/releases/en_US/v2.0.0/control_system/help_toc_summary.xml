@@ -14,35 +14,60 @@
     <p>Functions for creating, inspecting, and reducing dynamic system models.</p>
   </chapter_description>
         <keyword name="balreal" link="1_dynamic_system_models/balreal.html" description="Gramian-based balancing of state-space realizations."/>
+        <keyword name="chgFreqUnit" link="1_dynamic_system_models/chgFreqUnit.html" description="Changes the frequency unit of a frequency response."/>
+        <keyword name="drss" link="1_dynamic_system_models/drss.html" description="Random stable discrete-time state-space model."/>
+        <keyword name="dss" link="1_dynamic_system_models/dss.html" description="Descriptor state-space model."/>
+        <keyword name="fcat" link="1_dynamic_system_models/fcat.html" description="Puts together the frequencies of several responses."/>
+        <keyword name="fdel" link="1_dynamic_system_models/fdel.html" description="Removes frequencies from a frequency response."/>
+        <keyword name="fnorm" link="1_dynamic_system_models/fnorm.html" description="Norm of a frequency response at each frequency."/>
+        <keyword name="frd" link="1_dynamic_system_models/frd.html" description="Frequency response data model."/>
+        <keyword name="frdata" link="1_dynamic_system_models/frdata.html" description="Data of a frequency response model."/>
+        <keyword name="fselect" link="1_dynamic_system_models/fselect.html" description="Keeps some frequencies of a frequency response."/>
+        <keyword name="hasInternalDelay" link="1_dynamic_system_models/hasInternalDelay.html" description="Check if a model has internal delays."/>
+        <keyword name="hasdelay" link="1_dynamic_system_models/hasdelay.html" description="Check if a model has time delays."/>
+        <keyword name="interp" link="1_dynamic_system_models/interp.html" description="Estimates a frequency response at other frequencies."/>
         <keyword name="isct" link="1_dynamic_system_models/isct.html" description="Checks if dynamic system model is in continuous time."/>
         <keyword name="isdt" link="1_dynamic_system_models/isdt.html" description="Checks if dynamic system model is in discrete time."/>
         <keyword name="islti" link="1_dynamic_system_models/islti.html" description="Checks if variable is an linear model tf, ss or zpk."/>
+        <keyword name="isproper" link="1_dynamic_system_models/isproper.html" description="Check if a model is proper."/>
         <keyword name="issiso" link="1_dynamic_system_models/issiso.html" description="Checks if dynamic system model is single input and single output."/>
         <keyword name="isstatic" link="1_dynamic_system_models/isstatic.html" description="Checks if model is static or dynamic."/>
         <keyword name="minreal" link="1_dynamic_system_models/minreal.html" description="Minimal realization or pole-zero cancellation."/>
+        <keyword name="nmodels" link="1_dynamic_system_models/nmodels.html" description="Number of models."/>
+        <keyword name="order" link="1_dynamic_system_models/order.html" description="Number of states of a model."/>
         <keyword name="pole" link="1_dynamic_system_models/pole.html" description="Poles of dynamic system."/>
+        <keyword name="repsys" link="1_dynamic_system_models/repsys.html" description="Repeat a model."/>
+        <keyword name="rss" link="1_dynamic_system_models/rss.html" description="Random stable continuous-time state-space model."/>
         <keyword name="ss" link="1_dynamic_system_models/ss.html" description="State-space model."/>
         <keyword name="ssdata" link="1_dynamic_system_models/ssdata.html" description="Access state-space model data."/>
+        <keyword name="stack" link="1_dynamic_system_models/stack.html" description="Array of models."/>
         <keyword name="tf" link="1_dynamic_system_models/tf.html" description="Constructs a transfer function model."/>
         <keyword name="tfdata" link="1_dynamic_system_models/tfdata.html" description="Access transfer function model data."/>
+        <keyword name="totaldelay" link="1_dynamic_system_models/totaldelay.html" description="Total delay between each input and each output."/>
         <keyword name="tzero" link="1_dynamic_system_models/tzero.html" description="Invariant zeros of linear system."/>
         <keyword name="zero" link="1_dynamic_system_models/zero.html" description="Zeros and gain of SISO dynamic system."/>
         <keyword name="zpk" link="1_dynamic_system_models/zpk.html" description="Constructs a zero-pole-gain model."/>
+        <keyword name="zpkdata" link="1_dynamic_system_models/zpkdata.html" description="Access zero-pole-gain model data."/>
       </section>
       <section name="Model Conversion and Interconnection">
         <chapter_description>
     <p>Functions for model conversion, composition, selection, and interconnection.</p>
   </chapter_description>
         <keyword name="abcdchk" link="2_model_conversion_interconnection/abcdchk.html" description="Verifies the dimensional compatibility of matrices A, B, C, and D."/>
+        <keyword name="absorbDelay" link="2_model_conversion_interconnection/absorbDelay.html" description="Replace time delays."/>
         <keyword name="append" link="2_model_conversion_interconnection/append.html" description="Appends the inputs and outputs of the two models."/>
         <keyword name="augstate" link="2_model_conversion_interconnection/augstate.html" description="Append state vector to output vector."/>
         <keyword name="c2d" link="2_model_conversion_interconnection/c2d.html" description="Convert model from continuous to discrete time."/>
+        <keyword name="c2dOptions" link="2_model_conversion_interconnection/c2dOptions.html" description="Options of the conversion from continuous to discrete time."/>
         <keyword name="d2c" link="2_model_conversion_interconnection/d2c.html" description="Convert model from discrete to continuous time."/>
         <keyword name="feedback" link="2_model_conversion_interconnection/feedback.html" description="Feedback connection of multiple models."/>
         <keyword name="gensig" link="2_model_conversion_interconnection/gensig.html" description="Create periodic signals for simulating system response."/>
+        <keyword name="getDelayModel" link="2_model_conversion_interconnection/getDelayModel.html" description="Separate the internal delays of a model."/>
+        <keyword name="pade" link="2_model_conversion_interconnection/pade.html" description="Rational approximation of time delays."/>
         <keyword name="padecoef" link="2_model_conversion_interconnection/padecoef.html" description="Computes the Pade approximation of time delays."/>
         <keyword name="parallel" link="2_model_conversion_interconnection/parallel.html" description="Parallel connection of two models."/>
         <keyword name="series" link="2_model_conversion_interconnection/series.html" description="Series connection of two models."/>
+        <keyword name="setDelayModel" link="2_model_conversion_interconnection/setDelayModel.html" description="Create a model with internal delays."/>
         <keyword name="ss2tf" link="2_model_conversion_interconnection/ss2tf.html" description="Convert state-space representation to transfer function."/>
         <keyword name="ssdelete" link="2_model_conversion_interconnection/ssdelete.html" description="Remove inputs, outputs and states from state-space system."/>
         <keyword name="ssselect" link="2_model_conversion_interconnection/ssselect.html" description="Extract subsystem from larger system."/>
@@ -53,6 +78,7 @@
         <chapter_description>
     <p>Functions for time-domain, frequency-domain, and model-response analysis.</p>
   </chapter_description>
+        <keyword name="allmargin" link="3_linear_analysis/allmargin.html" description="Gain, phase, and delay margins."/>
         <keyword name="bode" link="3_linear_analysis/bode.html" description="Bode plot of frequency response, magnitude and phase data."/>
         <keyword name="bodeoptions" link="3_linear_analysis/bodeoptions.html" description="Options for a Bode plot."/>
         <keyword name="bodeplot" link="3_linear_analysis/bodeplot.html" description="Bode plot of a SISO LTI system with plotting options."/>

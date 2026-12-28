@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= rateTransition <nflow_blocks:discrete.rateTransition>
+= RateTransition <nflow_blocks:discrete.RateTransition>
 
 Resamples a signal at its own sample time (zero-order hold).
 
 == Syntax
 
-- #raw("Block type: rateTransition");
+- #raw("Block type: RateTransition");
 
 == Input argument
 
@@ -38,7 +38,7 @@ Resamples a signal at its own sample time (zero-order hold).
 
 #table(
   columns: 2,
-  [Block type], [rateTransition], 
+  [Block type], [RateTransition], 
   [Family], [Discrete blocks], 
   [Phases], [INIT, OUTPUT, UPDATE], 
 )
@@ -54,12 +54,12 @@ Resamples a signal at its own sample time (zero-order hold).
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/discrete/rateTransition.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/discrete/RateTransition.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:discrete.unitDelay>)[unitDelay];, #nlink(<nflow_blocks:discrete.zoh>)[zoh];.
+#nlink(<nflow_blocks:discrete.UnitDelay>)[UnitDelay];, #nlink(<nflow_blocks:discrete.ZeroOrderHold>)[ZeroOrderHold];.
 
 == History
 

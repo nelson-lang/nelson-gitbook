@@ -12,17 +12,17 @@ Jointure interne de deux tables.
 
 == Argument d'entrée
 
-/ left, right: Tables d'entree.
-/ keys: Noms des variables cles.
-/ leftVars, rightVars: Variables a conserver depuis les tables gauche et droite.
+/ left, right: Tables d'entrée.
+/ keys: Noms des variables clés.
+/ leftVars, rightVars: Variables à conserver depuis les tables gauche et droite.
 
 == Argument de sortie
 
-/ T: Table contenant les lignes dont les cles existent dans les deux entrees.
+/ T: Table contenant les lignes dont les clés existent dans les deux entrées.
 
 == Description
 
-#strong[innerjoin]; conserve seulement les lignes avec des cles correspondantes dans les deux tables.
+#strong[innerjoin]; conserve seulement les lignes avec des clés correspondantes dans les deux tables.
 
 
 == Exemple

@@ -2,7 +2,7 @@
 
 = light <graphics:3_labels_styling.3_interactions_camera_lighting.light>
 
-Cree un objet lumiere dans des axes.
+Crée un objet lumière dans des axes.
 
 == Syntaxe
 
@@ -14,8 +14,8 @@ Cree un objet lumiere dans des axes.
 == Argument d'entrée
 
 / ax: Axes cible.
-/ propertyName: Nom de propriete de light.
-/ propertyValue: Valeur de propriete de light.
+/ propertyName: Nom de propriété de light.
+/ propertyValue: Valeur de propriété de light.
 
 == Argument de sortie
 
@@ -23,9 +23,9 @@ Cree un objet lumiere dans des axes.
 
 == Description
 
-#strong[light]; cree une lumiere qui agit sur les surfaces et les patchs du meme axe lorsque leur eclairage est actif.
+#strong[light]; crée une lumière qui agit sur les surfaces et les patchs du même axe lorsque leur éclairage est actif.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.light.properties>)[proprietes de light]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.light.properties>)[proprietes de light]; pour la liste complète des propriétés.
 
 
 == Exemple

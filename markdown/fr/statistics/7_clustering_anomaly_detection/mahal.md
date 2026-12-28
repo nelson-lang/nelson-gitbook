@@ -1,6 +1,6 @@
 # mahal
 
-Distance de Mahalanobis au carre vers des echantillons de reference.
+Distance de Mahalanobis au carré vers des échantillons de référence.
 
 ## 📝 Syntaxe
 
@@ -9,9 +9,9 @@ Distance de Mahalanobis au carre vers des echantillons de reference.
 ## 📄 Description
 
 
-<b>mahal</b> renvoie la distance de Mahalanobis au carre de chaque observation de <b>Y</b> vers la matrice d'echantillons de reference <b>X</b>. 
+<b>mahal</b> renvoie la distance de Mahalanobis au carré de chaque observation de <b>Y</b> vers la matrice d'échantillons de référence <b>X</b>. 
 
-<b>X</b> et <b>Y</b> doivent avoir le meme nombre de colonnes. <b>X</b> doit avoir plus de lignes que de colonnes.
+<b>X</b> et <b>Y</b> doivent avoir le même nombre de colonnes. <b>X</b> doit avoir plus de lignes que de colonnes.
 
 ## 💡 Exemple
 

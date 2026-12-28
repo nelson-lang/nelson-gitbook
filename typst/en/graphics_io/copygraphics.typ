@@ -16,7 +16,7 @@ Copy plot to clipboard.
 
 #strong[copygraphics]; copy figure to clipboard.
 
- On the desktop, the rendered RGBA image is sent to the native clipboard by the optional desktop adapter. In web mode, the same rendering is encoded as an RGBA PNG and sent through #strong[clipboard.image]; to the browser. Browser clipboard access requires a secure context and may require permission or a user gesture. When the automatic request is rejected, a visible #strong[Copy image]; action is displayed so the operation can be retried.
+ On the desktop, the rendered RGBA image is sent to the native clipboard by the optional desktop adapter. In web mode, including WebAssembly, the rendered image is encoded as an RGBA PNG and sent to the browser. Browser clipboard access requires a secure context and may require permission or a user gesture. When the automatic request is rejected, a visible #strong[Copy image]; action is displayed so the operation can be retried.
 
 
 == Example

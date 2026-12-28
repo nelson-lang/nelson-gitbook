@@ -2,7 +2,7 @@
 
 = reordercats <categorical:reordercats>
 
-Reordonner les categories d'un tableau categoriel.
+Reordonner les catégories d'un tableau catégoriel.
 
 == Syntaxe
 
@@ -11,29 +11,29 @@ Reordonner les categories d'un tableau categoriel.
 
 == Argument d'entrée
 
-/ A: Tableau categoriel d'entree.
-/ newOrder: Nouvel ordre des categories, specifie par noms ou par positions numeriques.
+/ A: Tableau catégoriel d'entrée.
+/ newOrder: Nouvel ordre des catégories, spécifié par noms ou par positions numériques.
 
 == Argument de sortie
 
-/ B: Tableau categoriel avec les memes valeurs affichees que #strong[A]; et une liste de categories reordonnee.
+/ B: Tableau catégoriel avec les mêmes valeurs affichées que #strong[A]; et une liste de catégories réordonnée.
 
 == Description
 
-#strong[reordercats]; modifie l'ordre des categories. Si #strong[newOrder]; est omis, les categories sont triees par nom.
+#strong[reordercats]; modifie l'ordre des catégories. Si #strong[newOrder]; est omis, les catégories sont triées par nom.
 
  Pour les tableaux ordinaux, le nouvel ordre modifie les comparaisons et l'ordre de tri.
 
 
 == Exemples
 
-Specifier un nouvel ordre.
+Spécifier un nouvel ordre.
 
 ``````matlab
 A = categorical({'red','blue'}, {'red','blue'}); B = reordercats(A, {'blue','red'}); categories(B)
 ``````
 
-Trier les categories par nom.
+Trier les catégories par nom.
 
 ``````matlab
 A = categorical({'plane','car','train'}); B = reordercats(A); categories(B)

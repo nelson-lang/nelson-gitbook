@@ -23,6 +23,8 @@ Opération ET bit à bit
 
 #strong[C \= bitand(A, B)]; returns the bit-wise AND of #strong[A]; and #strong[B];.
 
+ Les entrées entières doivent être de la même classe, ou combinées avec un double scalaire contenant une valeur de cette classe. Les entrées double et logiques doivent contenir des valeurs entières positives ou nulles inférieures à 2^64, ou des valeurs de #strong[assumedtype]; lorsqu'il est fourni ; le résultat est alors double. Deux entrées logiques donnent un résultat logique. Les entrées single ne sont pas acceptées.
+
 
 == Exemple
 

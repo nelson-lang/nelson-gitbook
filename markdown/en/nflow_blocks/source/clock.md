@@ -1,14 +1,14 @@
-# clock
+# Clock
 
 
 <p align="center">
-<img src="clock.svg" width="192"/>
+<img src="Clock.svg" width="192"/>
 </p>
 Outputs the current simulation time.
 
 ## 📝 Syntax
 
-- Block type: clock
+- Block type: Clock
 
 ## 📤 Output argument
 
@@ -23,7 +23,7 @@ Outputs the current simulation time.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Source blocks | 
-| Type | <code>clock</code> | 
+| Type | <code>Clock</code> | 
 | Label | Clock | 
 
   
@@ -50,8 +50,8 @@ This block declares no input ports.
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>displayTime</code> | false | 
-| <code>decimation</code> | 10 | 
+| <code>DisplayTime</code> | false | 
+| <code>Decimation</code> | 10 | 
 
  
 
@@ -59,14 +59,14 @@ This block declares no input ports.
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>displayTime</code> 
-- <code>decimation</code> 
+- <code>DisplayTime</code> 
+- <code>Decimation</code> 
 
 <b>Block Characteristics</b> 
 
 | Field | Value |
 | --- | --- |
-| Block type | clock | 
+| Block type | Clock | 
 | Family | Source blocks | 
 | Rendered size | 80 x 80 | 
 | Phases | OUTPUT | 
@@ -80,7 +80,7 @@ These serialized keys are exposed by the block inspector.
 
 - OUTPUT block with no inputs. 
 - Writes ctx.t directly to the output. 
-- displayTime and decimation affect icon display only. 
+- DisplayTime and Decimation affect icon display only. 
 
 <b>Equation or Rule</b> 
 $$y = t$$
@@ -97,13 +97,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/source/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/source/clock.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/source/Clock.cpp`
 
 
 
 ## 🔗 See also
 
-[ramp](../../nflow_blocks/source/ramp.md), [sine](../../nflow_blocks/source/sine.md).
+[Ramp](../../nflow_blocks/source/Ramp.md), [Sin](../../nflow_blocks/source/Sin.md).
 
 ## 🕔 History
 

@@ -1,6 +1,6 @@
 # odeset
 
-Creer ou modifier des options EDO.
+Créer ou modifier des options EDO.
 
 ## 📝 Syntaxe
 
@@ -11,20 +11,20 @@ Creer ou modifier des options EDO.
 ## 📄 Description
 
 
-<b>odeset</b> cree une structure d'options pour les solveurs EDO. 
+<b>odeset</b> crée une structure d'options pour les solveurs EDO. 
 
-| Groupe | Options | Role | 
+| Groupe | Options | Rôle | 
 | --- | --- | --- | 
-| Tolerances | **RelTol**, **AbsTol**, **NormControl** | Controle l erreur adaptative. | 
-| Pas et sorties | **InitialStep**, **MaxStep**, **MinStep**, **Refine**, **OutputFcn**, **OutputSel**, **Stats** | Controle les pas publics, les callbacks de sortie et les statistiques. | 
-| Evenements et contraintes | **Events**, **NonNegative** | Localise les zeros et contraint certaines composantes. | 
-| Systemes raides | **Mass**, **Jacobian**, **JPattern**, **JConstant**, **BDF**, **MaxOrder**, **MassSingular**, **MStateDependence**, **MvPattern** | Donne des informations structurelles aux solveurs raides ou implicites. | 
+| Tolérances | **RelTol**, **AbsTol**, **NormControl** | Contrôle l erreur adaptative. | 
+| Pas et sorties | **InitialStep**, **MaxStep**, **MinStep**, **Refine**, **OutputFcn**, **OutputSel**, **Stats** | Contrôle les pas publics, les callbacks de sortie et les statistiques. | 
+| Événements et contraintes | **Events**, **NonNegative** | Localise les zéros et contraint certaines composantes. | 
+| Systèmes raides | **Mass**, **Jacobian**, **JPattern**, **JConstant**, **BDF**, **MaxOrder**, **MassSingular**, **MStateDependence**, **MvPattern** | Donne des informations structurelles aux solveurs raides ou implicites. | 
 
  
 
-Les options courantes incluent <b>RelTol</b>, <b>AbsTol</b>, <b>InitialStep</b>, <b>MaxStep</b>, <b>MinStep</b>, <b>Refine</b>, <b>Stats</b>, <b>Events</b>, <b>OutputFcn</b>, <b>OutputSel</b>, <b>NonNegative</b>, <b>Mass</b>, <b>Jacobian</b>, <b>JPattern</b>, <b>JConstant</b>, <b>BDF</b>, <b>MaxOrder</b>, <b>MassSingular</b>, <b>MStateDependence</b> et <b>MvPattern</b>. Les options explicites de taille de pas doivent etre positives. 
+Les options courantes incluent <b>RelTol</b>, <b>AbsTol</b>, <b>InitialStep</b>, <b>MaxStep</b>, <b>MinStep</b>, <b>Refine</b>, <b>Stats</b>, <b>Events</b>, <b>OutputFcn</b>, <b>OutputSel</b>, <b>NonNegative</b>, <b>Mass</b>, <b>Jacobian</b>, <b>JPattern</b>, <b>JConstant</b>, <b>BDF</b>, <b>MaxOrder</b>, <b>MassSingular</b>, <b>MStateDependence</b> et <b>MvPattern</b>. Les options explicites de taille de pas doivent être positives. 
 
-Quand l'intervalle de temps contient seulement deux valeurs, <b>Refine</b> ajoute des points de sortie dans chaque pas accepte. Avec des intervalles plus longs, les points de temps demandes definissent les points de sortie publics. <b>OutputFcn</b> est appelee sur ces points raffines ou demandes; retourner un scalaire <b>true</b> arrete l'integration au point de sortie courant. <b>Stats</b> a <b>on</b> affiche les compteurs de pas et d'evaluations. <b>NormControl</b> a <b>on</b> utilise une norme vectorielle dans le test d'erreur adaptatif. <b>Vectorized</b> a <b>on</b> autorise les appels vectorises du membre de droite pendant la construction du jacobien par differences finies. <b>JPattern</b> fournit le motif non nul utilise par les entrees raides et l'entree implicite quand un jacobien par differences finies est necessaire. <b>JConstant</b> a <b>on</b> reutilise le jacobien dans chaque pas lineairement implicite.
+Quand l'intervalle de temps contient seulement deux valeurs, <b>Refine</b> ajoute des points de sortie dans chaque pas accepte. Avec des intervalles plus longs, les points de temps demandes définissent les points de sortie publics. <b>OutputFcn</b> est appelée sur ces points raffines ou demandes; retourner un scalaire <b>true</b> arrête l'intégration au point de sortie courant. <b>Stats</b> a <b>on</b> affiche les compteurs de pas et d'évaluations. <b>NormControl</b> a <b>on</b> utilise une norme vectorielle dans le test d'erreur adaptatif. <b>Vectorized</b> a <b>on</b> autorise les appels vectorisés du membre de droite pendant la construction du jacobien par différences finies. <b>JPattern</b> fournit le motif non nul utilisé par les entrées raides et l'entrée implicite quand un jacobien par différences finies est nécessaire. <b>JConstant</b> a <b>on</b> réutilise le jacobien dans chaque pas linéairement implicite.
 
 ## 💡 Exemples
 
@@ -34,20 +34,20 @@ Points de sortie raffines.
 options = odeset('Refine', 4, 'MaxStep', 0.5);
 [t, y] = ode45(@(t,y) y, [0 1], 1, options)
 ```
-Statistiques et jacobien pour une entree raide.
+Statistiques et jacobien pour une entrée raide.
 
 ```matlab
 f = @(t,y) -1000 * (y - cos(t)) - sin(t);
 options = odeset('Jacobian', -1000, 'Stats', 'on');
 [t, y] = ode15s(f, [0 0.5], 1, options)
 ```
-Controle par norme vectorielle.
+Contrôlé par norme vectorielle.
 
 ```matlab
 options = odeset('NormControl', 'on');
 [t, y] = ode45(@(t,y) [y(1); -2*y(2)], [0 1], [1; 1], options)
 ```
-Motif de jacobien par differences finies.
+Motif de jacobien par différences finies.
 
 ```matlab
 pattern = [1 0; 0 1];

@@ -54,7 +54,15 @@ To use mex, C\/C++ compiler must be available and configured. See Supported C\/C
 
  #strong[-I]; Adds pathname to the list of folders to search for \#include files.
 
- #strong[-l]; Links with dynamic object library .lib, .so or .dylib.
+ #strong[-l]; Links with dynamic object library .lib, .so or .dylib. #strong[-lmwblas]; links with the BLAS library used by Nelson: include blas.h to declare its functions. #strong[-lmwlapack]; gives access to the LAPACK functions declared in lapack.h. #strong[-lmat]; gives access to the functions declared in mat.h, which read and write .mat files.
+
+ In lapack.h, integers have the ptrdiff\_t type and complex arrays are interleaved. The functions of mat.h need the matio module.
+
+ #strong[-L]; Adds a folder to search for the libraries given with -l.
+
+ #strong[-outdir]; The next argument is an existing folder where the MEX file is written.
+
+ #strong[-largeArrayDims]; Accepted for compatibility: 64-bit array dimensions are always used on 64-bit platforms.
 
  #strong[-g]; Used for debugging (Debug configuration).
 

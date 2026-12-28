@@ -1,6 +1,6 @@
 # evcdf
 
-Fonction de repartition de la loi extreme value
+Fonction de répartition de la loi extrême value
 
 ## 📝 Syntaxe
 
@@ -11,19 +11,19 @@ Fonction de repartition de la loi extreme value
 
 ## 📥 Argument d'entrée
 
-- x - scalaire ou tableau reel : valeurs.
-- mu - scalaire ou tableau reel : parametre de position. La valeur par defaut est 0.
-- sigma - scalaire ou tableau positif : parametre d'echelle. La valeur par defaut est 1.
-- 'upper' - option pour retourner la probabilite de queue superieure.
+- x - scalaire ou tableau réel : valeurs.
+- mu - scalaire ou tableau réel : paramètre de position. La valeur par défaut est 0.
+- sigma - scalaire ou tableau positif : paramètre d'échelle. La valeur par défaut est 1.
+- 'upper' - option pour retourner la probabilité de queue supérieure.
 
 ## 📤 Argument de sortie
 
-- p - tableau : valeurs de probabilite.
+- p - tableau : valeurs de probabilité.
 
 ## 📄 Description
 
 
-<b>evcdf</b> evalue element par element les probabilites cumulees de la loi extreme value.
+<b>evcdf</b> évalue élément par élément les probabilités cumulées de la loi extrême value.
 
 ## 💡 Exemple
 

@@ -29,6 +29,10 @@ The constructor accepts numeric parts and common colon-separated text forms. Use
 
 <b>duration.empty(m, n, ...)</b> returns an empty duration array. A comparison with <b>missing</b> is false (<b>~=</b> is true), as with a <b>NaN</b> duration. 
 
+An empty or missing text gives <b>NaN</b>: <b>d(2) = ''</b> replaces the element by <b>NaN</b>, and <b>d(2) = []</b> deletes it. The texts <b>NaN</b>, <b>Inf</b> and <b>-Inf</b> are accepted. 
+
+A text is converted by comparisons (<b>d == '00:00:02'</b>) and by <b>isequal</b>, <b>min</b>, <b>max</b>, <b>mod</b>, <b>rem</b>, <b>ismember</b>, and the set functions. In an array of texts, an invalid text gives <b>NaN</b> when at least one other text is valid. A <b>double</b> value is a number of days. The default step of <b>d1:d2</b> is one day. 
+
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 
 ## 💡 Example

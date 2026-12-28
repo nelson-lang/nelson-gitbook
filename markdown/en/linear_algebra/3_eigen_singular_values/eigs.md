@@ -8,7 +8,9 @@ Selected eigenvalues and eigenvectors of a sparse matrix.
 - d = eigs(A, k)
 - d = eigs(A, k, which)
 - d = eigs(A, k, sigma)
+- d = eigs(A, k, sigma, Name, Value)
 - [V, D] = eigs(...)
+- [V, D, flag] = eigs(...)
 
 ## 📥 Input argument
 
@@ -16,12 +18,14 @@ Selected eigenvalues and eigenvectors of a sparse matrix.
 - k - a positive integer smaller than the matrix dimension. Default is 6.
 - which - a string selecting eigenvalues: 'lm', 'sm', 'lr', 'sr', 'li', 'si', 'la', or 'sa'.
 - sigma - a finite scalar. Eigenvalues nearest to sigma are computed by shift-invert mode. Complex sigma values are supported for complex sparse matrices.
+- Name, Value - optional name-value pairs, case-insensitive: 'StartVector' (nonzero finite vector of length size(A, 1) used as the initial ARPACK residual vector, random by default; it must be real when <b>A</b> is real, and a single precision vector selects the single precision default tolerance), 'Tolerance' (convergence tolerance of ARPACK, positive real scalar, default 1e-14, or 1e-6 for single precision inputs), 'MaxIterations' (positive integer, maximum number of ARPACK restart iterations, default 300), and 'SubspaceDimension' (number of Lanczos/Arnoldi basis vectors, default max(2\*k, 20) limited to the matrix dimension; it must be at least k + 1 for real symmetric matrices, k + 2 otherwise, and at most the matrix dimension).
 
 ## 📤 Output argument
 
 - d - selected eigenvalues returned as a dense column vector.
 - V - dense matrix whose columns are the selected eigenvectors.
 - D - dense diagonal matrix containing the selected eigenvalues.
+- flag - 0 when all requested eigenvalues converged, 1 otherwise.
 
 ## 📄 Description
 
@@ -35,6 +39,10 @@ $$A\mathbf{v} = \lambda\mathbf{v}$$
 <b>eigs(A, k, which)</b> selects eigenvalues by magnitude, real part, or imaginary part. The values 'la' and 'sa' are accepted as aliases for largest and smallest algebraic values on symmetric real matrices. 
 
 <b>eigs(A, k, sigma)</b> selects eigenvalues nearest to the scalar <b>sigma</b>. 
+
+When ARPACK reaches its iteration limit before all requested eigenvalues converge, <b>eigs</b> returns the converged ones and sets the others (and their eigenvectors) to NaN. Without the <b>flag</b> output, a warning <b>Nelson:eigs:notAllConverged</b> reports how many converged. 
+
+Increasing <b>MaxIterations</b> or <b>SubspaceDimension</b> usually helps <b>eigs</b> converge; a larger subspace needs more memory per iteration. A larger <b>Tolerance</b> converges in fewer iterations but returns less accurate values. A fixed <b>StartVector</b> makes the results reproducible, and a vector close to the wanted eigenvectors speeds up convergence. Name-value pairs can follow <b>A</b>, <b>k</b> or <b>sigma</b>, for example <b>eigs(A, 3, 'SubspaceDimension', 40)</b>. The options only apply to the ARPACK backend and are ignored by the dense fallback. 
 
 When the optional ARPACK backend is not available, <b>eigs</b> uses a dense fallback for small sparse matrices. Larger sparse matrices still require ARPACK to avoid excessive memory use. 
 
@@ -73,6 +81,18 @@ d = eigs(A, 2)
 ```
 
 
+```matlab
+A = sparse(diag(1:1000));
+[V, D, flag] = eigs(A, 3, 'MaxIterations', 1);
+diag(D)
+flag
+[V, D, flag] = eigs(A, 3, 'SubspaceDimension', 40, 'MaxIterations', 500);
+diag(D)
+flag
+
+```
+
+
 ## 🔗 See also
 
 [eig](../../linear_algebra/3_eigen_singular_values/eig.md), [svds](../../linear_algebra/3_eigen_singular_values/svds.md).
@@ -83,6 +103,8 @@ d = eigs(A, 2)
 | ------- | --------------- |
 | 2.0.0   | dense fallback added for small sparse matrices when ARPACK is unavailable. |
 | 2.0.0   | sparse single and sparse single-complex inputs supported through the sparse double-precision backend. |
+| 2.0.0   | flag output added. Eigenvalues that did not converge are returned as NaN with a warning instead of an error. |
+| 2.0.0   | 'StartVector', 'Tolerance', 'MaxIterations' and 'SubspaceDimension' name-value options added. |
 
 <!--
 ## 👤 Author

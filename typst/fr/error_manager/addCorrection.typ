@@ -20,7 +20,7 @@ Ajoute une correction a MException.
 
 == Description
 
-#strong[addCorrection]; renvoie un nouvel objet MException avec la propriete #strong[Correction]; definie a #strong[correction];.
+#strong[addCorrection]; renvoie un nouvel objet MException avec la propriété #strong[Correction]; définie a #strong[correction];.
 
  Les objets de correction Nelson sont #strong[nelson.lang.correction.AppendArgumentsCorrection];, #strong[nelson.lang.correction.ConvertToFunctionNotationCorrection]; et #strong[nelson.lang.correction.ReplaceIdentifierCorrection];.
 

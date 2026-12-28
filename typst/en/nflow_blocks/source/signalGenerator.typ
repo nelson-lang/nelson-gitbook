@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= signalGenerator <nflow_blocks:source.signalGenerator>
+= SignalGenerator <nflow_blocks:source.SignalGenerator>
 
 
-#block-icon(image("signalGenerator.svg"))
+#block-icon(image("SignalGenerator.svg"))
 
 Configurable periodic source: sine, square or sawtooth (Amplitude, Frequency).
 
 == Syntax
 
-- #raw("Block type: signalGenerator");
+- #raw("Block type: SignalGenerator");
 
 == Input argument
 
@@ -29,12 +29,12 @@ Configurable periodic source: sine, square or sawtooth (Amplitude, Frequency).
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Source], 
-  [Type], [#raw("signalGenerator");], 
+  [Type], [#raw("SignalGenerator");], 
   [Label], [Signal Generator], 
 )
   #strong[Description];
 
- A configurable periodic source with no input. #raw("Waveform"); is "sine", "square" or "sawtooth", scaled by #raw("Amplitude");, with #raw("Frequency"); in Hz. sine \= A\*sin(2\*pi\*f\*t); square \= A\*sign(sin(2\*pi\*f\*t)); sawtooth ramps linearly from -A to +A over each period. Stateless (a pure function of time).
+ A configurable periodic source with no input. #raw("Waveform"); is "sine", "square" or "sawtooth", scaled by #raw("Amplitude");, with #raw("Frequency"); given in the unit chosen by #raw("Units");: "rad\/sec" (the default) or "Hertz". With f the frequency in Hz (Frequency\/(2\*pi) in rad\/sec), sine \= A\*sin(2\*pi\*f\*t); square \= A\*sign(sin(2\*pi\*f\*t)); sawtooth ramps linearly from -A to +A over each period. Stateless (a pure function of time).
 
  #strong[Ports];
 
@@ -59,6 +59,7 @@ Configurable periodic source: sine, square or sawtooth (Amplitude, Frequency).
   [#raw("Waveform");], [sine], 
   [#raw("Amplitude");], [1], 
   [#raw("Frequency");], [1], 
+  [#raw("Units");], [rad\/sec], 
 )
  #strong[Block Characteristics];
 
@@ -66,7 +67,7 @@ Configurable periodic source: sine, square or sawtooth (Amplitude, Frequency).
 
 #table(
   columns: 2,
-  [Block type], [signalGenerator], 
+  [Block type], [SignalGenerator], 
   [Family], [Source], 
   [Rendered size], [80 x 80], 
   [Phases], [OUTPUT], 
@@ -91,7 +92,7 @@ Configurable periodic source: sine, square or sawtooth (Amplitude, Frequency).
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/source/signalGenerator.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/source/SignalGenerator.cpp", title: "Runtime")
 
 
 == Example
@@ -99,7 +100,8 @@ Configurable periodic source: sine, square or sawtooth (Amplitude, Frequency).
 Generate a 1 Hz sine of amplitude 2.
 
 ``````matlab
-d.blocks={ struct('id','g','type','signalGenerator','inputs',0,'outputs',1,'params',struct('Waveform','sine','Amplitude',2,'Frequency',1)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.format='nflow-3';
+d.blocks={ struct('id','g','type','SignalGenerator','inputs',0,'outputs',1,'params',struct('Waveform','sine','Amplitude',2,'Frequency',1,'Units','Hertz')), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','g','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=1.0; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -108,7 +110,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == See also
 
-#nlink(<nflow_blocks:source.sine>)[sine];, #nlink(<nflow_blocks:source.repeatingSequenceInterpolated>)[repeatingSequenceInterpolated];.
+#nlink(<nflow_blocks:source.Sin>)[Sin];, #nlink(<nflow_blocks:source.RepeatingSequenceInterpolated>)[RepeatingSequenceInterpolated];.
 
 == History
 
@@ -116,6 +118,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [1.1.0], [Units parameter ("rad\/sec" by default, or "Hertz").],
 )
 
 // Author: Allan CORNET

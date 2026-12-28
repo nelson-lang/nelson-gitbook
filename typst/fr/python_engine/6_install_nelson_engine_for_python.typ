@@ -12,17 +12,17 @@ Installer le paquet Python qui fournit nelson.engine.
 
 == Description
 
-L'API Nelson Engine pour Python est fournie comme un paquet Python nomme #strong[nelson];. Elle fournit #strong[nelson.engine]; et les classes de tableaux Python compatibles avec Nelson.
+L'API Nelson Engine pour Python est fournie comme un paquet Python nommé #strong[nelson];. Elle fournit #strong[nelson.engine]; et les classes de tableaux Python compatibles avec Nelson.
 
- Installez le paquet dans l'environnement Python qui appellera Nelson. Depuis un arbre source ou de compilation Nelson, le repertoire du paquet est #strong[modules\/python\_engine\/resources\/python];.
+ Installez le paquet dans l'environnement Python qui appellera Nelson. Depuis un arbre source ou de compilation Nelson, le répertoire du paquet est #strong[modules\/python\_engine\/resources\/python];.
 
- Le paquet Python contient uniquement l'API Python. La bibliotheque native Nelson engine doit aussi etre disponible depuis une installation Nelson ou depuis la sortie de compilation. Si la decouverte automatique echoue, definissez #strong[NELSON\_ROOT]; vers le repertoire racine de Nelson, ou definissez #strong[NELSON\_ENGINE\_LIBRARY]; vers le chemin complet de la bibliotheque engine.
+ Le paquet Python contient uniquement l'API Python. La bibliothèque native Nelson engine doit aussi être disponible depuis une installation Nelson ou depuis la sortie de compilation. Si la découverte automatique échoue, définissez #strong[NELSON\_ROOT]; vers le répertoire racine de Nelson, ou définissez #strong[NELSON\_ENGINE\_LIBRARY]; vers le chemin complet de la bibliothèque engine.
 
- Dans un arbre de compilation Windows, la bibliotheque engine est souvent #strong[bin\/x64\/libnlsEngine.dll];. Sous Linux, elle est souvent #strong[libnlsEngine.so];, et sous macOS #strong[libnlsEngine.dylib];.
+ Dans un arbre de compilation Windows, la bibliothèque engine est souvent #strong[bin\/x64\/libnlsEngine.dll];. Sous Linux, elle est souvent #strong[libnlsEngine.so];, et sous macOS #strong[libnlsEngine.dylib];.
 
- Les paquets optionnels comme NumPy et pandas ne sont pas necessaires pour importer le paquet engine, mais ils activent des conversions plus fideles pour les tableaux et les tables.
+ Les paquets optionnels comme NumPy et pandas ne sont pas nécessaires pour importer le paquet engine, mais ils activent des conversions plus fideles pour les tableaux et les tables.
 
- Si l'environnement Python n'a pas acces au reseau pendant l'installation, verifiez d'abord que #strong[setuptools]; et #strong[wheel]; sont deja installes, puis utilisez #strong[--no-build-isolation]; pour eviter que pip telecharge les dependances de construction dans un environnement temporaire.
+ Si l'environnement Python n'a pas accès au réseau pendant l'installation, vérifiez d'abord que #strong[setuptools]; et #strong[wheel]; sont déjà installés, puis utilisez #strong[--no-build-isolation]; pour éviter que pip télécharge les dépendances de construction dans un environnement temporaire.
 
 
 == Exemples
@@ -34,7 +34,7 @@ cd D:\Developpements\Github\nelson-lang\nelson
 python -m pip install .\modules\python_engine\resources\python
 ``````
 
-Installer en mode editable pour le developpement.
+Installer en mode editable pour le développement.
 
 ``````matlab
 cd D:\Developpements\Github\nelson-lang\nelson
@@ -49,14 +49,14 @@ cd D:\Developpements\Github\nelson-lang\nelson
 python -m pip install --no-build-isolation .\modules\python_engine\resources\python
 ``````
 
-Utiliser le paquet installe depuis un autre dossier.
+Utiliser le paquet installé depuis un autre dossier.
 
 ``````matlab
 $env:NELSON_ROOT = "D:\Developpements\Github\nelson-lang\nelson"
 python -c "import nelson.engine; eng = nelson.engine.start_nelson(); print(eng.sqrt(4.0)); eng.quit()"
 ``````
 
-Indiquer directement la bibliotheque engine.
+Indiquer directement la bibliothèque engine.
 
 ``````matlab
 $env:NELSON_ENGINE_LIBRARY = "D:\Developpements\Github\nelson-lang\nelson\bin\x64\libnlsEngine.dll"
@@ -71,7 +71,7 @@ export NELSON_ROOT=/path/to/nelson
 python -c "import nelson.engine; eng = nelson.engine.start_nelson(); print(eng.sqrt(4.0)); eng.quit()"
 ``````
 
-Installer les dependances de conversion optionnelles.
+Installer les dépendances de conversion optionnelles.
 
 ``````matlab
 python -m pip install numpy pandas

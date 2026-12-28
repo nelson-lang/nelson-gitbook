@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= extractBits <nflow_blocks:logic.extractBits>
+= ExtractBits <nflow_blocks:logic.ExtractBits>
 
 
-#block-icon(image("extractBits.svg"))
+#block-icon(image("ExtractBits.svg"))
 
 Extracts NumBitsToExtract bits starting at StartBit, right-aligned.
 
 == Syntax
 
-- #raw("Block type: extractBits");
+- #raw("Block type: ExtractBits");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Extracts NumBitsToExtract bits starting at StartBit, right-aligned.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Logic \/ Bit Operations], 
-  [Type], [#raw("extractBits");], 
+  [Type], [#raw("ExtractBits");], 
   [Label], [Extract Bits], 
 )
   #strong[Description];
@@ -73,7 +73,7 @@ Extracts NumBitsToExtract bits starting at StartBit, right-aligned.
 
 #table(
   columns: 2,
-  [Block type], [extractBits], 
+  [Block type], [ExtractBits], 
   [Family], [Logic \/ Bit Operations], 
   [Rendered size], [90 x 80], 
   [Phases], [ALGEBRAIC], 
@@ -98,7 +98,7 @@ Extracts NumBitsToExtract bits starting at StartBit, right-aligned.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/logic/extractBits.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/logic/ExtractBits.cpp", title: "Runtime")
 
 
 == Example
@@ -106,7 +106,7 @@ Extracts NumBitsToExtract bits starting at StartBit, right-aligned.
 Extract the high nibble of 180 (10110100) starting at bit 4: 1011 \= 11.
 
 ``````matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',180)), struct('id','e','type','extractBits','inputs',1,'outputs',1,'params',struct('StartBit',4,'NumBitsToExtract',4,'NumBits',8)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',180)), struct('id','e','type','ExtractBits','inputs',1,'outputs',1,'params',struct('StartBit',4,'NumBitsToExtract',4,'NumBits',8)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','e','fromIndex',0,'toIndex',0), struct('from','e','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -115,7 +115,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == See also
 
-#nlink(<nflow_blocks:logic.bitwiseOperator>)[bitwiseOperator];, #nlink(<nflow_blocks:logic.shiftArithmetic>)[shiftArithmetic];.
+#nlink(<nflow_blocks:logic.BitwiseOperator>)[BitwiseOperator];, #nlink(<nflow_blocks:logic.ArithShift>)[ArithShift];.
 
 == History
 

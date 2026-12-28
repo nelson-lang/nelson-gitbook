@@ -10,21 +10,21 @@ Limiter des valeurs a un intervalle.
 
 == Argument d'entrée
 
-/ X: un tableau numerique ou logique.
-/ lowerBound: un scalaire numerique : borne inferieure de l'intervalle.
-/ upperBound: un scalaire numerique : borne superieure de l'intervalle.
+/ X: un tableau numérique ou logique.
+/ lowerBound: un scalaire numérique : borne inférieure de l'intervalle.
+/ upperBound: un scalaire numérique : borne supérieure de l'intervalle.
 
 == Argument de sortie
 
-/ Y: le tableau limite, de meme taille que X.
+/ Y: le tableau limite, de même taille que X.
 
 == Description
 
 #strong[clip]; limite les valeurs de #strong[X]; a l'intervalle #strong[\[lowerBound, upperBound\]];.
 
- Les valeurs inferieures a #strong[lowerBound]; sont fixees a #strong[lowerBound]; et les valeurs superieures a #strong[upperBound]; sont fixees a #strong[upperBound];.
+ Les valeurs inférieures à #strong[lowerBound]; sont fixées a #strong[lowerBound]; et les valeurs supérieures à #strong[upperBound]; sont fixées a #strong[upperBound];.
 
- Les valeurs #strong[NaN]; d'une entree en virgule flottante sont preservees.
+ Les valeurs #strong[NaN]; d'une entrée en virgule flottante sont préservées.
 
 
 == Exemple

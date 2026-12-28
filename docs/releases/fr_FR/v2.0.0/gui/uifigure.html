@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">uifigure</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Cree une figure pour des interfaces utilisateur.</div></div>
+<div class="section syntax-section"><div class="subtitle">Crée une figure pour des interfaces utilisateur.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -37,7 +37,7 @@ f = uifigure(Name, Value)
 </tr>
 <tr>
 <td class="param-name">Name, Value</td>
-<td>Paires nom-valeur de proprietes de figure. uifigure applique MenuBar = 'none', ToolBar = 'none', NumberTitle = 'off', Resize = 'on', WindowStyle = 'normal' et une taille par defaut de 560 par 420 pixels avant les proprietes fournies.</td>
+<td>Paires nom-valeur de propriétés de figure. uifigure applique MenuBar = 'none', ToolBar = 'none', NumberTitle = 'off', Resize = 'on', WindowStyle = 'normal' et une taille par défaut de 560 par 420 pixels avant les propriétés fournies.</td>
 </tr>
 </table>
 </div>
@@ -59,8 +59,8 @@ f = uifigure(Name, Value)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>uifigure cree une figure graphique configuree pour les boites de dialogue et controles d'interface. Le handle retourne peut etre utilise avec get, set, close, delete et comme parent des fonctions de dialogue UI.</p>
-    <p>Les proprietes prises en charge sont les proprietes de figure disponibles dans Nelson, dont 'Name', 'Position', 'Visible', 'WindowStyle', 'Resize', 'Color', 'Tag' et les proprietes de callback.</p>
+    <p>uifigure crée une figure graphique configurée pour les boîtes de dialogue et contrôles d'interface. Le handle retourne peut être utilisé avec get, set, close, delete et comme parent des fonctions de dialogue UI.</p>
+    <p>Les propriétés prises en charge sont les propriétés de figure disponibles dans Nelson, dont 'Name', 'Position', 'Visible', 'WindowStyle', 'Resize', 'Color', 'Tag' et les propriétés de callback.</p>
   </div>
 </div>
 <div class="section">
@@ -79,7 +79,7 @@ drawnow();</code></pre>
 <img src="./uifigure_example.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Creer une figure UI modale nommee.</div>
+<div class="example-title">Créer une figure UI modale nommée.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = uifigure('Name', 'Results', 'WindowStyle', 'modal');
 f.Name

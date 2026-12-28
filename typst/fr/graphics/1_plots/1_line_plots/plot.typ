@@ -19,7 +19,7 @@ Tracé linéaire 2D.
 / Y1: Coordonnées y : vecteur ou matrice.
 / LineSpec: Style de ligne, marqueur et\/ou couleur : vecteur de caractères ou chaîne scalaire.
 / ax: Valeur scalaire d'objet graphique : conteneur parent, spécifié comme axes.
-/ propertyName: Chaine scalaire ou vecteur ligne de caracteres. Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.line.properties>)[proprietes de line]; pour la liste des proprietes.
+/ propertyName: Chaîne scalaire ou vecteur ligne de caractères. Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.line.properties>)[proprietes de line]; pour la liste des propriétés.
 / propertyValue: Une valeur.
 
 == Argument de sortie
@@ -97,7 +97,7 @@ Tracé linéaire 2D.
 
 == Exemples
 
-Abscisses par defaut avec les indices :
+Abscisses par défaut avec les indices :
 
 ``````matlab
 f = figure()
@@ -116,7 +116,7 @@ plot(x, sin(x))
 
 
 #align(center)[#image("plot_xy.svg")]
-Plusieurs courbes avec abscisses partagees :
+Plusieurs courbes avec abscisses partagées :
 
 ``````matlab
 f = figure()
@@ -137,7 +137,7 @@ plot(x ,y, '--rs', LineWidth=2, MarkerEdgeColor='k', MarkerFaceColor='g', Marker
 
 
 #align(center)[#image("plot_markers.svg")]
-Ajout d'un titre et d'etiquettes d'axes :
+Ajout d'un titre et d'étiquettes d'axes :
 
 ``````matlab
 f = figure();

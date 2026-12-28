@@ -1,6 +1,6 @@
 # MException.last
 
-Renvoie ou efface la derniere MException non interceptee.
+Renvoie ou efface la dernière MException non interceptée.
 
 ## 📝 Syntaxe
 
@@ -14,9 +14,9 @@ Renvoie ou efface la derniere MException non interceptee.
 ## 📄 Description
 
 
-<b>MException.last</b> renvoie la derniere exception non interceptee enregistree par l'evaluateur. Les exceptions traitees par un bloc catch ne la modifient pas. 
+<b>MException.last</b> renvoie la dernière exception non interceptée enregistrée par l'évaluateur. Les exceptions traitées par un bloc catch ne la modifient pas. 
 
-<b>MException.last('reset')</b> efface l'exception enregistree.
+<b>MException.last('reset')</b> efface l'exception enregistrée.
 
 ## 💡 Exemple
 

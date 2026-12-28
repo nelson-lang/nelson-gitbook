@@ -1,14 +1,14 @@
-# toWorkspace
+# ToWorkspace
 
 
 <p align="center">
-<img src="toWorkspace.svg" width="72"/>
+<img src="ToWorkspace.svg" width="72"/>
 </p>
 Writes the input signal to a Nelson workspace variable.
 
 ## 📝 Syntax
 
-- Block type: toWorkspace
+- Block type: ToWorkspace
 
 ## 📥 Input argument
 
@@ -24,6 +24,8 @@ Accumulates its input signal at major simulation steps and, when the simulation 
 - <code>Structure With Time</code>: fields <code>time</code>, <code>signals.values</code> (NxW), <code>signals.dimensions</code>, <code>signals.label</code>, <code>blockName</code>; 
 - <code>Structure</code>: same with an empty <code>time</code>; 
 - <code>Array</code>: NxW matrix of samples (use the simulation time grid for timing). 
+
+A complex signal gives a complex matrix, an int64 / uint64 signal an exact integer matrix, and a string signal an NxW string array. 
 
 In generated code the block is a no-op (workspace logging has no meaning there). 
 
@@ -43,7 +45,7 @@ In generated code the block is a no-op (workspace logging has no meaning there).
 
 | Field | Value |
 | --- | --- |
-| Block type | toWorkspace | 
+| Block type | ToWorkspace | 
 | Family | Sink blocks | 
 | Phases | INIT, AFTER\_STEP | 
 | Signal data type | any (recorded as double) | 
@@ -56,7 +58,7 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/sink/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/sink/toWorkspace.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/sink/ToWorkspace.cpp`
 
 
 ## 💡 Example
@@ -70,7 +72,7 @@ open_system([modulepath('nflow_blocks'), '/examples/workspace/To_Workspace_Demo.
 
 ## 🔗 See also
 
-[fromWorkspace](../../nflow_blocks/source/fromWorkspace.md), [scope](../../nflow_blocks/sink/scope.md).
+[FromWorkspace](../../nflow_blocks/source/FromWorkspace.md), [Scope](../../nflow_blocks/sink/Scope.md).
 
 ## 🕔 History
 

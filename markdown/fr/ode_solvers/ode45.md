@@ -10,20 +10,20 @@ Solveur EDO non raide.
 ## 📄 Description
 
 
-<b>ode45</b> resout un probleme a valeur initiale avec des pas explicites adaptatifs. 
+<b>ode45</b> résout un problème a valeur initiale avec des pas explicites adaptatifs. 
 
-| Element | Details | 
+| Élément | Détails | 
 | --- | --- | 
-| Forme du probleme | **y' = f(t,y)**, avec valeur initiale **y0**. | 
-| Entrees | **odefun**, **tspan**, **y0**, et options creees avec **odeset**. | 
+| Forme du problème | **y' = f(t,y)**, avec valeur initiale **y0**. | 
+| Entrées | **odefun**, **tspan**, **y0**, et options créées avec **odeset**. | 
 | Sorties | **[t,y]** pour les tableaux ou **sol** pour une structure compatible avec **deval** et **odextend**. | 
-| Evenements | Les options **Events** renseignent **te**, **ye** et **ie** ou les champs **xe**, **ye** et **ie** de la structure. | 
+| Événements | Les options **Events** renseignent **te**, **ye** et **ie** ou les champs **xe**, **ye** et **ie** de la structure. | 
 
 
 
 ## 💡 Exemple
 
-Decroissance exponentielle.
+Décroissance exponentielle.
 
 ```matlab
 [t, y] = ode45(@(t,y) -y, [0 1], 1)

@@ -13,9 +13,9 @@ Variance en ignorant les valeurs NaN.
 ## 📄 Description
 
 
-<b>nanvar</b> calcule la variance apres suppression des valeurs <b>NaN</b> dans chaque tranche traitee. 
+<b>nanvar</b> calcule la variance après suppression des valeurs <b>NaN</b> dans chaque tranche traitée. 
 
-<b>w</b> peut valoir <b>0</b>, <b>1</b>, etre vide pour le comportement par defaut, ou etre un vecteur de poids non negatifs pour une dimension scalaire.
+<b>w</b> peut valoir <b>0</b>, <b>1</b>, être vide pour le comportement par défaut, ou être un vecteur de poids non négatifs pour une dimension scalaire.
 
 ## 💡 Exemple
 

@@ -2,7 +2,7 @@
 
 = chi2gof <statistics:3_hypothesis_tests.chi2gof>
 
-Test d'adequation du chi-carre.
+Test d'adequation du chi-carré.
 
 == Syntaxe
 
@@ -12,9 +12,9 @@ Test d'adequation du chi-carre.
 
 == Description
 
-#strong[chi2gof]; effectue un test d'adequation du chi-carre pour un vecteur numerique reel. Les observations non finies et les frequences non positives ou non finies sont omises.
+#strong[chi2gof]; effectue un test d'adequation du chi-carré pour un vecteur numérique réel. Les observations non finies et les fréquences non positives ou non finies sont omises.
 
- Les arguments nom-valeur incluent #strong[Alpha];, #strong[NBins];, #strong[Ctrs];, #strong[Edges];, #strong[CDF];, #strong[Expected];, #strong[Frequency];, #strong[NParams]; et #strong[EMin];. #strong[CDF]; peut etre une matrice a deux colonnes ou un handle de fonction.
+ Les arguments nom-valeur incluent #strong[Alpha];, #strong[NBins];, #strong[Ctrs];, #strong[Edges];, #strong[CDF];, #strong[Expected];, #strong[Frequency];, #strong[NParams]; et #strong[EMin];. #strong[CDF]; peut être une matrice à deux colonnes ou un handle de fonction.
 
  La sortie #strong[stats]; contient #strong[chi2stat];, #strong[df];, #strong[edges];, #strong[O]; et #strong[E];.
 

@@ -40,11 +40,11 @@ d = donutchart(...)
 </tr>
 <tr>
 <td class="param-name">data</td>
-<td>Vecteur numerique des valeurs des secteurs.</td>
+<td>Vecteur numérique des valeurs des secteurs.</td>
 </tr>
 <tr>
 <td class="param-name">names</td>
-<td>Tableau de chaines, chaine de caracteres ou cellule de chaines utilisee comme noms des secteurs.</td>
+<td>Tableau de chaînes, chaîne de caractères ou cellule de chaînes utilisée comme noms des secteurs.</td>
 </tr>
 <tr>
 <td class="param-name">fig</td>
@@ -52,11 +52,11 @@ d = donutchart(...)
 </tr>
 <tr>
 <td class="param-name">propertyName</td>
-<td>Nom de propriete du graphique.</td>
+<td>Nom de propriété du graphique.</td>
 </tr>
 <tr>
 <td class="param-name">propertyValue</td>
-<td>Valeur assignee a la propriete nommee.</td>
+<td>Valeur assignée à la propriété nommée.</td>
 </tr>
 </table>
 </div>
@@ -78,9 +78,9 @@ d = donutchart(...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>donutchart(data)</b> cree un objet graphique en anneau dans la figure courante.</p>
-    <p><b>InnerRadius</b> controle le rayon du trou comme fraction du rayon externe. <b>CenterLabel</b> affiche un texte au centre de l'anneau.</p>
-    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.donutchart.properties.html">proprietes de donutchart</a> pour la liste complete des proprietes.</p>
+    <p><b>donutchart(data)</b> crée un objet graphique en anneau dans la figure courante.</p>
+    <p><b>InnerRadius</b> contrôle le rayon du trou comme fraction du rayon externe. <b>CenterLabel</b> affiche un texte au centre de l'anneau.</p>
+    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.donutchart.properties.html">proprietes de donutchart</a> pour la liste complète des propriétés.</p>
   </div>
 </div>
 <div class="section">
@@ -96,7 +96,7 @@ d = donutchart([4 3 2], ["A", "B", "C"], 'CenterLabel', '9');</code></pre>
 <img src="./donutchart_1.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Rayon interne et couleurs personnalises.</div>
+<div class="example-title">Rayon interne et couleurs personnalisés.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">figure('Color', [1 1 1]);
 d = donutchart([5 4 3 2], 'InnerRadius', 0.35, 'FaceAlpha', 0.75, ...

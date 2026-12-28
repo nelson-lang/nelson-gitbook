@@ -23,7 +23,9 @@ Construit un modèle de fonction de transfert.
 ## 📄 Description
 
 
-Crée un modèle de fonction de transfert continu ou discret à partir des coefficients du numérateur et du dénominateur, et d'un temps d'échantillonnage optionnel.
+Crée un modèle de fonction de transfert continu ou discret à partir des coefficients du numérateur et du dénominateur, et d'un temps d'échantillonnage optionnel. 
+
+<b>sys(:, j) = []</b> retire les entrées <b>j</b> et <b>sys(i, :) = []</b> retire les sorties <b>i</b>. Un indice est un nombre, un tableau logique ou un nom de voie. Le membre de droite doit être écrit <b>[]</b> : une variable vide provoque une erreur.
 
 ## 💡 Exemples
 

@@ -25,6 +25,7 @@
 <span class="syntax-icon">📝</span>Syntaxe</div>
 <pre class="syntax-block"><code class="language-matlab">[A, B, C, D] = ssdata(sys)
 [A, B, C, D, Ts] = ssdata(sys)
+[A, B, C, D] = ssdata(sysa, k)
 </code></pre>
 </div>
 <div class="section">
@@ -77,6 +78,7 @@
 <div>
     <p>La fonction <b>ssdata(sys)</b> récupère les matrices <b>A</b>, <b>B</b>, <b>C</b>, <b>D</b> du modèle d'état (tableau LTI) représenté par <b>sys</b>.</p>
     <p>Si <b>sys</b> est initialement sous la forme d'une fonction de transfert ou d'un modèle zéro-pôle-gain (tableau LTI), il est automatiquement converti en représentation d'état avant l'extraction des données matricielles.</p>
+    <p><b>ssdata(sysa, k)</b> renvoie les matrices du modèle <b>k</b> du tableau <b>sysa</b>.</p>
   </div>
 </div>
 <div class="section">

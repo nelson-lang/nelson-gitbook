@@ -24,6 +24,8 @@
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntax</div>
 <pre class="syntax-block"><code class="language-matlab">R = set(h, property_name, value)
+set(h, s)
+set(h, names, values)
 </code></pre>
 </div>
 <div class="section">
@@ -46,6 +48,18 @@
 <td class="param-name">value</td>
 <td>a variable.</td>
 </tr>
+<tr>
+<td class="param-name">s</td>
+<td>a struct: field names are property names, field values are property values.</td>
+</tr>
+<tr>
+<td class="param-name">names</td>
+<td>a cell array of N property names (character vectors or string scalars).</td>
+</tr>
+<tr>
+<td class="param-name">values</td>
+<td>a 1-by-N cell array of values for every object, or an M-by-N cell array with row k for the k-th of M graphics objects.</td>
+</tr>
 </table>
 </div>
 <div class="section">
@@ -67,6 +81,10 @@
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>This routine can be used to modify the value of a specified property from an handle object.</p>
+    <p>For graphics objects, set(h, s) sets each field of the struct s as a property. With a struct array, each element is applied in turn.</p>
+    <p>set(h, names, values) sets the properties listed in the cell array names to the matching values.</p>
+    <p>Properties are applied in the given order: Position given before Units is converted to the new units.</p>
+    <p>Struct, cell and name/value forms can be combined in one call.</p>
   </div>
 </div>
 <div class="section">
@@ -87,6 +105,10 @@
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>set(h, s) and set(h, names, values) for graphics objects.</td>
 </tr>
 </table>
 </div>

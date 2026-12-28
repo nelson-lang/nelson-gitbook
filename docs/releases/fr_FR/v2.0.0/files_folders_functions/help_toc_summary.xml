@@ -16,13 +16,13 @@
       <keyword name="filesep" link="filesep.html" description="Renvoie le caractère séparateur de fichiers pour la plateforme courante."/>
       <keyword name="fullfile" link="fullfile.html" description="Construit un nom de fichier complet à partir de ses parties."/>
       <keyword name="fullpath" link="fullpath.html" description="Renvoie le chemin absolu canonique."/>
-      <keyword name="genpath" link="genpath.html" description="Genere une chaine de chemin recursive."/>
+      <keyword name="genpath" link="genpath.html" description="Génère une chaîne de chemin récursive."/>
       <keyword name="isdir" link="isdir.html" description="Retourne vrai si l'argument est un répertoire."/>
       <keyword name="isfile" link="isfile.html" description="Retourne vrai si l'argument est un fichier."/>
       <keyword name="isfolder" link="isfolder.html" description="Retourne vrai si l'argument est un répertoire."/>
       <keyword name="ls" link="ls.html" description="Liste le contenu d'un répertoire."/>
       <keyword name="mkdir" link="mkdir.html" description="Crée un nouveau répertoire."/>
-      <keyword name="movefile" link="movefile.html" description="Deplace un fichier ou un dossier."/>
+      <keyword name="movefile" link="movefile.html" description="Déplace un fichier ou un dossier."/>
       <keyword name="pathsep" link="pathsep.html" description="Renvoie le caractère séparateur de chemins pour la plateforme courante."/>
       <keyword name="pwd" link="pwd.html" description="Renvoie le répertoire courant."/>
       <keyword name="relativepath" link="relativepath.html" description="Renvoie le chemin relatif d'un chemin actuel vers un chemin cible."/>

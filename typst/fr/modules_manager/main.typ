@@ -14,7 +14,7 @@ Le gestionnaire de modules (Modules Manager) de Nelson fournit l'infrastructure 
 
 == Functions
 
-- #nlink(<modules_manager:addgateway>)[addgateway]: Ajoute dynamiquement des builtins au moment de l'execution.
+- #nlink(<modules_manager:addgateway>)[addgateway]: Ajoute dynamiquement des builtins au moment de l'exécution.
 - #nlink(<modules_manager:addmodule>)[addmodule]: Ajouter un module à Nelson.
 - #nlink(<modules_manager:deploytool>)[deploytool]: Ouvrir l'éditeur de projet d'application autonome.
 - #nlink(<modules_manager:deploytool>)[deploytool]: Ouvrir l'éditeur de projet d'application autonome.
@@ -23,11 +23,11 @@ Le gestionnaire de modules (Modules Manager) de Nelson fournit l'infrastructure 
 - #nlink(<modules_manager:ismodule>)[ismodule]: Vérifie si un module est chargé.
 - #nlink(<modules_manager:module-json>)[module.json]: Description du fichier module.json
 - #nlink(<modules_manager:modulepath>)[modulepath]: Renvoie le chemin d'un module.
-- #nlink(<modules_manager:ncc>)[ncc]: Construire un executable natif a partir d'une application Nelson.
+- #nlink(<modules_manager:ncc>)[ncc]: Construire un exécutable natif à partir d'une application Nelson.
 - #nlink(<modules_manager:nmm>)[nmm]: Gestionnaire de modules Nelson.
 - #nlink(<modules_manager:nmm_build_help>)[nmm\_build\_help]: fonction d'aide pour générer l'aide d'un module externe
 - #nlink(<modules_manager:nmm_build_loader>)[nmm\_build\_loader]: fonction d'aide pour générer le loader principal (loader.m) d'un module externe
-- #nlink(<modules_manager:nmm_init>)[nmm init]: Genere un manifeste module.json valide.
+- #nlink(<modules_manager:nmm_init>)[nmm init]: Génère un manifeste module.json valide.
 - #nlink(<modules_manager:removegateway>)[removegateway]: Supprime dynamiquement un builtin au moment de l'exécution.
 - #nlink(<modules_manager:removemodule>)[removemodule]: Supprime un module de Nelson.
 - #nlink(<modules_manager:requiremodule>)[requiremodule]: Renvoie une erreur si le module n'est pas chargé dans Nelson.

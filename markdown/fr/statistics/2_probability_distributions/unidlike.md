@@ -1,6 +1,6 @@
 # unidlike
 
-Oppose de la log-vraisemblance uniforme discrete
+Oppose de la log-vraisemblance uniforme discrète
 
 ## 📝 Syntaxe
 
@@ -10,7 +10,7 @@ Oppose de la log-vraisemblance uniforme discrete
 ## 📥 Argument d'entrée
 
 - n - scalaire entier strictement positif : valeur maximale.
-- x - tableau reel non vide d'entiers finis strictement positifs : donnees echantillon.
+- x - tableau réel non vide d'entiers finis strictement positifs : données échantillon.
 
 ## 📤 Argument de sortie
 
@@ -20,7 +20,7 @@ Oppose de la log-vraisemblance uniforme discrete
 ## 📄 Description
 
 
-<b>unidlike</b> retourne l'oppose de la log-vraisemblance pour des donnees de loi uniforme discrete.
+<b>unidlike</b> retourne l'oppose de la log-vraisemblance pour des données de loi uniforme discrète.
 
 ## 💡 Exemple
 

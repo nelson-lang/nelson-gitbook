@@ -41,6 +41,8 @@ Shell command execution.
 
 <b>[status, output] = system(command, '-echo')</b> forces the output to the Command Window, even though it is also being assigned into a variable. 
 
+With at most one output argument, the output of <b>system(command)</b> is displayed. With <b>[status, output]</b>, it is only returned. 
+
 Callback functions cannot be called until<b>system</b> command is not finished. 
 
 Nelson will convert characters to the encoding that your operating system shell accepts (ANSI on Windows by default, UTF-8 on others systems). 

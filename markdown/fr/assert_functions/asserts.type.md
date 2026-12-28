@@ -1,6 +1,6 @@
 # asserts.type
 
-Verifie qu'une valeur a l'une des classes attendues.
+Vérifie qu'une valeur a l'une des classes attendues.
 
 ## 📝 Syntaxe
 
@@ -9,20 +9,20 @@ Verifie qu'une valeur a l'une des classes attendues.
 
 ## 📥 Argument d'entrée
 
-- value - Valeur a tester.
-- expectedTypes - Nom de classe ou liste de noms de classes sous forme de tableau de strings ou cellule de vecteurs de caracteres.
+- value - Valeur à tester.
+- expectedTypes - Nom de classe ou liste de noms de classes sous forme de tableau de strings ou cellule de vecteurs de caractères.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsque class(value) est present dans expectedTypes. 
+L'assertion réussit lorsque class(value) est present dans expectedTypes. 
 
-La liste des types attendus ne doit pas etre vide.
+La liste des types attendus ne doit pas être vide.
 
 ## 💡 Exemples
 

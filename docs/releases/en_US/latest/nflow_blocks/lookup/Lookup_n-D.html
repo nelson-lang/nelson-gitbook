@@ -1,0 +1,2075 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Lookup_n-D</title>
+<link rel="stylesheet" href="../highlight.css">
+<link rel="stylesheet" href="../nelson_common.css">
+<script src="../nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">Lookup_n-D</span></div></div>
+<div class="section" style="text-align:center;"><img src="./Lookup_n-D.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<div class="section syntax-section"><div class="subtitle">n-D lookup table: interpolation of a static table at one coordinate per dimension.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntax</div>
+<pre class="syntax-block"><code class="language-matlab">Block type: Lookup_n-D
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Input Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">input ports</td>
+<td>NumberOfTableDimensions input port(s) (2 by default).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Output Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">output ports</td>
+<td>1 output port(s) declared.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>n-D lookup table: interpolation of a static table at one coordinate per dimension.</p>
+    <table border="1">
+      
+        <tr>
+<td>Module</td>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nflow_blocks</code></td>
+</tr>
+        <tr>
+<td>Library</td>
+<td>Lookup Tables</td>
+</tr>
+        <tr>
+<td>Type</td>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Lookup_n-D</code></td>
+</tr>
+        <tr>
+<td>Label</td>
+<td>n-D Lookup Table</td>
+</tr>
+      
+    </table>
+    
+    <p><b>Description</b></p>
+    <p><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">NumberOfTableDimensions</code> gives the number of table dimensions N and the number of input ports: input k is the coordinate along dimension k, looked up in <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">BreakpointsForDimension</code>k. <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Table</code> holds the column-major table values.</p>
+    <p><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">InterpMethod</code> selects Flat, Nearest, Linear point-slope, Linear Lagrange, Cubic spline or Akima spline; with N greater than 1 the linear methods blend the 2^N corners of the cell (multilinear) and the splines are separable. <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ExtrapMethod</code> selects Clip, Linear, Cubic spline or Akima spline. With one dimension, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">DiagnosticForOutOfRangeInput</code> (None, Warning or Error) reports an input outside the breakpoints. The block works element-wise, with scalar expansion.</p>
+    <p><b>Ports</b></p>
+    <p><b>Input(s)</b></p>
+    <table border="1">
+      <tr>
+<th>Port</th>
+<th>Role</th>
+<th>Side</th>
+<th>Position</th>
+</tr>
+      
+        <tr>
+<td>Port_1 ... Port_N</td>
+<td>Coordinate along dimension k (N = NumberOfTableDimensions).</td>
+<td>left</td>
+<td>evenly spaced</td>
+</tr>
+      
+    </table>
+    <p><b>Output(s)</b></p>
+    <table border="1">
+      <tr>
+<th>Port</th>
+<th>Role</th>
+<th>Side</th>
+<th>Position</th>
+</tr>
+      
+        <tr>
+<td>Port_1</td>
+<td>Interpolated table value.</td>
+<td>right</td>
+<td>x=90, y=40</td>
+</tr>
+      
+    </table>
+    <p><b>Parameters</b></p>
+    <table border="1">
+      <tr>
+<th>Parameter</th>
+<th>Default value</th>
+</tr>
+      
+        <tr>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">NumberOfTableDimensions</code></td>
+<td>2</td>
+</tr>
+        <tr>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">BreakpointsForDimension1</code></td>
+<td>[1 2 3]</td>
+</tr>
+        <tr>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">BreakpointsForDimension2</code></td>
+<td>[1 2 3]</td>
+</tr>
+        <tr>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Table</code></td>
+<td>[4 5 6 5 7 8 6 8 10]</td>
+</tr>
+        <tr>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">InterpMethod</code></td>
+<td>Linear point-slope</td>
+</tr>
+        <tr>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ExtrapMethod</code></td>
+<td>Linear</td>
+</tr>
+        <tr>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">DiagnosticForOutOfRangeInput</code></td>
+<td>None</td>
+</tr>
+      
+    </table>
+    <p><b>Block Characteristics</b></p>
+    <table border="1">
+      
+        <tr>
+<td>Block type</td>
+<td>Lookup_n-D</td>
+</tr>
+        <tr>
+<td>Family</td>
+<td>Lookup Tables</td>
+</tr>
+        <tr>
+<td>Rendered size</td>
+<td>90 x 80</td>
+</tr>
+        <tr>
+<td>Phases</td>
+<td>ALGEBRAIC</td>
+</tr>
+        <tr>
+<td>Internal state or history</td>
+<td>no</td>
+</tr>
+        <tr>
+<td>Signal data type</td>
+<td>double numeric values</td>
+</tr>
+      
+    </table>
+    <p><b>Algorithms</b></p>
+    <ul>
+      <li>ALGEBRAIC: find the breakpoint cell of each coordinate, then interpolate or extrapolate the table.</li>
+    </ul>
+    <p><b>Extended Capabilities</b></p>
+    <p>Code generation: supported for C and Rust.</p>
+    <p><b>Implementation Sources</b></p>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/lookup/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
+  "id": "builtin.lookup",
+  "title": "Lookup Tables",
+  "version": "0.1.0",
+  "format": "nflow-3",
+  "builtin": true,
+  "blocks": [
+    {
+      "type": "Lookup_n-D",
+      "label": "n-D Lookup Table",
+      "icon": "Lookup_n-D.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 50,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "NumberOfTableDimensions": 2,
+        "BreakpointsForDimension1": [
+          1,
+          2,
+          3
+        ],
+        "BreakpointsForDimension2": [
+          1,
+          2,
+          3
+        ],
+        "Table": [
+          4,
+          5,
+          6,
+          5,
+          7,
+          8,
+          6,
+          8,
+          10
+        ],
+        "InterpMethod": "Linear point-slope",
+        "ExtrapMethod": "Linear"
+      },
+      "paramSpecs": {
+        "NumberOfTableDimensions": {
+          "kind": "expression"
+        },
+        "BreakpointsForDimension1": {
+          "kind": "expression"
+        },
+        "BreakpointsForDimension2": {
+          "kind": "expression"
+        },
+        "Table": {
+          "kind": "expression"
+        },
+        "InterpMethod": {
+          "kind": "enum",
+          "values": [
+            "Flat",
+            "Nearest",
+            "Linear point-slope",
+            "Linear Lagrange",
+            "Cubic spline",
+            "Akima spline"
+          ]
+        },
+        "ExtrapMethod": {
+          "kind": "enum",
+          "values": [
+            "Clip",
+            "Linear",
+            "Cubic spline",
+            "Akima spline"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Lookup_n-D.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 80
+      }
+    },
+    {
+      "type": "LookupNDDirect",
+      "label": "Direct Lookup Table (n-D)",
+      "icon": "LookupNDDirect.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 50,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "NumberOfTableDimensions": 2,
+        "TableDimensions": [
+          2,
+          3
+        ],
+        "Table": [
+          0,
+          1,
+          10,
+          11,
+          20,
+          21
+        ]
+      },
+      "paramSpecs": {
+        "NumberOfTableDimensions": {
+          "kind": "expression"
+        },
+        "TableDimensions": {
+          "kind": "expression"
+        },
+        "Table": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/LookupNDDirect.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 80
+      }
+    },
+    {
+      "type": "PreLookup",
+      "label": "Prelookup",
+      "icon": "PreLookup.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 30,
+          "side": "right"
+        },
+        {
+          "x": 90,
+          "y": 50,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "BreakpointsForDimension1": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "paramSpecs": {
+        "BreakpointsForDimension1": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/PreLookup.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 80
+      }
+    },
+    {
+      "type": "Interpolation_n-D",
+      "label": "Interpolation Using Prelookup",
+      "icon": "Interpolation_n-D.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 50,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Table": [
+          0,
+          1,
+          4,
+          9,
+          16
+        ]
+      },
+      "paramSpecs": {
+        "Table": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Interpolation_n-D.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 80
+      }
+    },
+    {
+      "type": "LookupTableDynamic",
+      "label": "Lookup Table Dynamic",
+      "icon": "LookupTableDynamic.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 60,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "image",
+        "src": "exports/LookupTableDynamic.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 80
+      }
+    }
+  ]
+}
+</code></pre></details>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/lookup/Lookup_n-D.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+// Copyright (c) 2016-present Allan CORNET (Nelson)
+//=============================================================================
+// This file is part of Nelson.
+//=============================================================================
+// LICENCE_BLOCK_BEGIN
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// LICENCE_BLOCK_END
+//=============================================================================
+// Lookup_n-D: the n-D Lookup Table block. NumberOfTableDimensions selects the
+// path that interpolates the table (default 2, as in the de facto standard):
+//   1  -&gt; LookupTable1D.cpp (one input, element-wise);
+//   2  -&gt; LookupTable2D.cpp (row and column coordinates);
+//   3+ -&gt; LookupTableND.cpp (one coordinate per dimension, up to 4).
+// The three paths share the parameters BreakpointsForDimension1..N, Table,
+// InterpMethod and ExtrapMethod.
+//=============================================================================
+#include "SimEngineTypes.hpp"
+#include "BlockRegistry.hpp"
+#include "NFlowBlockDescriptor.hpp"
+#include "lookup_blocks.hpp"
+#include &lt;string&gt;
+#include &lt;vector&gt;
+//=============================================================================
+namespace Nelson {
+namespace NFlow {
+    //=============================================================================
+    static int
+    lookupDimensions(const nflow::BlockDescriptor&amp; bd)
+    {
+        return (int)bd.paramDouble("NumberOfTableDimensions", 2.0);
+    }
+    //=============================================================================
+    bool
+    handleLookupTable(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+    {
+        nflow::BlockDescriptor bd(b, ctx.variables);
+        const int n = lookupDimensions(bd);
+        if (n == 1) {
+            return handleLookup1D(ctx, b, phase);
+        }
+        if (n == 2) {
+            return handleLookup2D(ctx, b, phase);
+        }
+        return handleLookupND(ctx, b, phase);
+    }
+    //=============================================================================
+    bool
+    resolveLookupTableDims(const Block&amp; b, const ValMap&amp; vars, const std::vector&lt;PortSig&gt;&amp; inSigs,
+        std::vector&lt;PortSig&gt;&amp; outSigs, std::string&amp; err)
+    {
+        nflow::BlockDescriptor bd(b, vars);
+        const int n = lookupDimensions(bd);
+        if (n == 1) {
+            return resolveLookup1DDims(b, vars, inSigs, outSigs, err);
+        }
+        if (n == 2) {
+            return resolveLookup2DDims(b, vars, inSigs, outSigs, err);
+        }
+        return resolveLookupNDDims(b, vars, inSigs, outSigs, err);
+    }
+    //=============================================================================
+    static BlockCodegenTemplate
+    lookupTableTemplate(BlockCodegenTemplate t1, BlockCodegenTemplate t2, BlockCodegenTemplate tn)
+    {
+        BlockCodegenTemplate t;
+        t.emitStep = [t1, t2, tn](const BlockCodegenArgs&amp; a) {
+            nflow::BlockDescriptor bd(*a.block, *a.variables);
+            const int n = lookupDimensions(bd);
+            const BlockCodegenTemplate&amp; path = (n == 1) ? t1 : (n == 2) ? t2 : tn;
+            path.emitStep(a);
+        };
+        t.emitShared = [t1, t2, tn](const BlockCodegenStateArgs&amp; a) {
+            nflow::BlockDescriptor bd(*a.block, *a.variables);
+            const int n = lookupDimensions(bd);
+            const BlockCodegenTemplate&amp; path = (n == 1) ? t1 : (n == 2) ? t2 : tn;
+            if (path.emitShared) {
+                path.emitShared(a);
+            }
+        };
+        return t;
+    }
+    //=============================================================================
+    BlockCodegenTemplate
+    getCodeGenCLookupTable()
+    {
+        return lookupTableTemplate(
+            getCodeGenCLookup1D(), getCodeGenCLookup2D(), getCodeGenCLookupND());
+    }
+    //=============================================================================
+    BlockCodegenTemplate
+    getCodeGenRustLookupTable()
+    {
+        return lookupTableTemplate(
+            getCodeGenRustLookup1D(), getCodeGenRustLookup2D(), getCodeGenRustLookupND());
+    }
+    //=============================================================================
+} // namespace NFlow
+} // namespace Nelson
+//=============================================================================
+</code></pre></details>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime (1-D)</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/lookup/LookupTable1D.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+// Copyright (c) 2016-present Allan CORNET (Nelson)
+//=============================================================================
+// This file is part of Nelson.
+//=============================================================================
+// LICENCE_BLOCK_BEGIN
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// LICENCE_BLOCK_END
+//=============================================================================
+// Lookup_n-D, NumberOfTableDimensions = 1: 1-D lookup table. Output = interpolation of a static
+// breakpoint / table pair at the input value, element-wise with scalar expansion.
+//   BreakpointsForDimension1 : strictly increasing vector (param expression)
+//   Table                    : vector, same cardinality
+//   InterpMethod             : Flat | Nearest | Linear point-slope |
+//                              Linear Lagrange
+//   ExtrapMethod             : Clip | Linear
+//   IndexSearchMethod        : (perf only, does not change the value)
+//   UseLastTableValue        : on | off  (Flat: input &gt;= last bp -&gt; last value)
+// Feedthrough (ALGEBRAIC), real double, no state.
+//=============================================================================
+#include "SimEngineTypes.hpp"
+#include "BlockRegistry.hpp"
+#include "FieldNames.hpp"
+#include "NFlowBlockDescriptor.hpp"
+#include "lookup_blocks.hpp"
+#include &lt;string&gt;
+#include &lt;vector&gt;
+#include &lt;cmath&gt;
+#include &lt;algorithm&gt;
+//=============================================================================
+namespace Nelson {
+//=============================================================================
+namespace NFlow {
+    //=============================================================================
+    namespace {
+        // Finds i with bp[i] &lt;= u &lt; bp[i+1] for bp[0] &lt;= u &lt; bp[N-1]. Linear scan:
+        // the search method does not change the value.
+        int
+        findInterval(const std::vector&lt;double&gt;&amp; bp, double u)
+        {
+            const int n = (int)bp.size();
+            for (int i = n - 2; i &gt;= 0; --i) {
+                if (u &gt;= bp[i]) {
+                    return i;
+                }
+            }
+            return 0;
+        }
+        //=============================================================================
+        // Second derivatives M[i] of the not-a-knot cubic spline through
+        // (bp, tbl). For n == 3 the two end conditions become natural (M0 =
+        // M_{n-1} = 0); n &lt; 3 has no spline (linear is used instead). Solved by
+        // Gaussian elimination on the (small) n x n system.
+        std::vector&lt;double&gt;
+        cubicSplineM(const std::vector&lt;double&gt;&amp; x, const std::vector&lt;double&gt;&amp; y)
+        {
+            const int n = (int)x.size();
+            std::vector&lt;double&gt; M(std::max(0, n), 0.0);
+            if (n &lt; 3) {
+                return M;
+            }
+            std::vector&lt;double&gt; h(n - 1);
+            for (int i = 0; i &lt; n - 1; ++i) {
+                h[i] = x[i + 1] - x[i];
+            }
+            std::vector&lt;std::vector&lt;double&gt;&gt; A(n, std::vector&lt;double&gt;(n, 0.0));
+            std::vector&lt;double&gt; rhs(n, 0.0);
+            for (int i = 1; i &lt;= n - 2; ++i) {
+                A[i][i - 1] = h[i - 1];
+                A[i][i] = 2.0 * (h[i - 1] + h[i]);
+                A[i][i + 1] = h[i];
+                rhs[i] = 6.0 * ((y[i + 1] - y[i]) / h[i] - (y[i] - y[i - 1]) / h[i - 1]);
+            }
+            if (n &gt;= 4) {
+                // Not-a-knot: continuous third derivative at x[1] and x[n-2].
+                A[0][0] = h[1];
+                A[0][1] = -(h[0] + h[1]);
+                A[0][2] = h[0];
+                A[n - 1][n - 3] = h[n - 2];
+                A[n - 1][n - 2] = -(h[n - 3] + h[n - 2]);
+                A[n - 1][n - 1] = h[n - 3];
+            } else {
+                // n == 3: natural spline end conditions.
+                A[0][0] = 1.0;
+                A[n - 1][n - 1] = 1.0;
+            }
+            for (int col = 0; col &lt; n; ++col) {
+                int piv = col;
+                for (int r = col + 1; r &lt; n; ++r) {
+                    if (std::fabs(A[r][col]) &gt; std::fabs(A[piv][col])) {
+                        piv = r;
+                    }
+                }
+                std::swap(A[col], A[piv]);
+                std::swap(rhs[col], rhs[piv]);
+                const double d = A[col][col];
+                if (std::fabs(d) &lt; 1e-300) {
+                    continue;
+                }
+                for (int r = 0; r &lt; n; ++r) {
+                    if (r == col) {
+                        continue;
+                    }
+                    const double f = A[r][col] / d;
+                    if (f != 0.0) {
+                        for (int c = col; c &lt; n; ++c) {
+                            A[r][c] -= f * A[col][c];
+                        }
+                        rhs[r] -= f * rhs[col];
+                    }
+                }
+            }
+            for (int i = 0; i &lt; n; ++i) {
+                const double d = A[i][i];
+                M[i] = (std::fabs(d) &gt; 1e-300) ? rhs[i] / d : 0.0;
+            }
+            return M;
+        }
+        //=============================================================================
+        // For an out-of-range u the caller passes the nearest end interval, which
+        // extends the end cubic polynomial.
+        double
+        cubicSplineEval(const std::vector&lt;double&gt;&amp; x, const std::vector&lt;double&gt;&amp; y,
+            const std::vector&lt;double&gt;&amp; M, int i, double u)
+        {
+            const double h = x[i + 1] - x[i];
+            if (h == 0.0) {
+                return y[i];
+            }
+            const double A = (x[i + 1] - u) / h;
+            const double B = (u - x[i]) / h;
+            return A * y[i] + B * y[i + 1]
+                + ((A * A * A - A) * M[i] + (B * B * B - B) * M[i + 1]) * (h * h) / 6.0;
+        }
+        //=============================================================================
+        // Derivatives of the Akima spline at each breakpoint. The secant slopes
+        // are extended by two on each side (Akima 1970); n &lt; 3 has no Akima
+        // spline (linear is used instead).
+        std::vector&lt;double&gt;
+        akimaDerivs(const std::vector&lt;double&gt;&amp; x, const std::vector&lt;double&gt;&amp; y)
+        {
+            const int n = (int)x.size();
+            std::vector&lt;double&gt; t(std::max(0, n), 0.0);
+            if (n &lt; 3) {
+                return t;
+            }
+            const int ns = n - 1; // secant slopes s[0..ns-1]
+            std::vector&lt;double&gt; ext(n + 3, 0.0); // ext[k] = s[k-2]
+            for (int i = 0; i &lt; ns; ++i) {
+                ext[i + 2] = (y[i + 1] - y[i]) / (x[i + 1] - x[i]);
+            }
+            ext[1] = 2.0 * ext[2] - ext[3];
+            ext[0] = 2.0 * ext[1] - ext[2];
+            ext[n + 1] = 2.0 * ext[n] - ext[n - 1];
+            ext[n + 2] = 2.0 * ext[n + 1] - ext[n];
+            for (int i = 0; i &lt; n; ++i) {
+                const double w1 = std::fabs(ext[i + 3] - ext[i + 2]);
+                const double w2 = std::fabs(ext[i + 1] - ext[i]);
+                t[i] = (w1 + w2 == 0.0) ? 0.5 * (ext[i + 1] + ext[i + 2])
+                                        : (w1 * ext[i + 1] + w2 * ext[i + 2]) / (w1 + w2);
+            }
+            return t;
+        }
+        //=============================================================================
+        // Hermite cubic over interval i; extends the end cubic for out-of-range u.
+        double
+        akimaEval(const std::vector&lt;double&gt;&amp; x, const std::vector&lt;double&gt;&amp; y,
+            const std::vector&lt;double&gt;&amp; t, int i, double u)
+        {
+            const double h = x[i + 1] - x[i];
+            if (h == 0.0) {
+                return y[i];
+            }
+            const double p = (y[i + 1] - y[i]) / h;
+            const double dx = u - x[i];
+            const double a2 = (3.0 * p - 2.0 * t[i] - t[i + 1]) / h;
+            const double a3 = (t[i] + t[i + 1] - 2.0 * p) / (h * h);
+            return y[i] + t[i] * dx + a2 * dx * dx + a3 * dx * dx * dx;
+        }
+        //=============================================================================
+        double
+        interp1d(const std::vector&lt;double&gt;&amp; bp, const std::vector&lt;double&gt;&amp; tbl, double u,
+            const std::string&amp; interp, const std::string&amp; extrap, bool useLast,
+            const std::vector&lt;double&gt;&amp; splM)
+        {
+            const int n = (int)bp.size();
+            if (n == 0) {
+                return 0.0;
+            }
+            if (n == 1) {
+                return tbl[0];
+            }
+            const bool spline = (interp == "Cubic spline") &amp;&amp; n &gt;= 3 &amp;&amp; !splM.empty();
+            const bool akima = (interp == "Akima spline") &amp;&amp; n &gt;= 3 &amp;&amp; !splM.empty();
+            if (u &lt;= bp[0]) {
+                if (u == bp[0]) {
+                    return tbl[0];
+                }
+                if (extrap == "Cubic spline" &amp;&amp; spline) {
+                    return cubicSplineEval(bp, tbl, splM, 0, u);
+                }
+                if (extrap == "Akima spline" &amp;&amp; akima) {
+                    return akimaEval(bp, tbl, splM, 0, u);
+                }
+                if (extrap == "Linear") {
+                    const double slope = (tbl[1] - tbl[0]) / (bp[1] - bp[0]);
+                    return tbl[0] + (u - bp[0]) * slope;
+                }
+                return tbl[0]; // Clip
+            }
+            if (u &gt;= bp[n - 1]) {
+                if (u == bp[n - 1] || useLast) {
+                    return tbl[n - 1];
+                }
+                if (extrap == "Cubic spline" &amp;&amp; spline) {
+                    return cubicSplineEval(bp, tbl, splM, n - 2, u);
+                }
+                if (extrap == "Akima spline" &amp;&amp; akima) {
+                    return akimaEval(bp, tbl, splM, n - 2, u);
+                }
+                if (extrap == "Linear") {
+                    const double slope = (tbl[n - 1] - tbl[n - 2]) / (bp[n - 1] - bp[n - 2]);
+                    return tbl[n - 1] + (u - bp[n - 1]) * slope;
+                }
+                return tbl[n - 1]; // Clip
+            }
+            const int i = findInterval(bp, u);
+            const double f = (u - bp[i]) / (bp[i + 1] - bp[i]);
+            if (interp == "Flat") {
+                return tbl[i];
+            }
+            if (interp == "Nearest") {
+                return (f &lt; 0.5) ? tbl[i] : tbl[i + 1];
+            }
+            if (interp == "Cubic spline" &amp;&amp; spline) {
+                return cubicSplineEval(bp, tbl, splM, i, u);
+            }
+            if (interp == "Akima spline" &amp;&amp; akima) {
+                return akimaEval(bp, tbl, splM, i, u);
+            }
+            if (interp == "Linear Lagrange") {
+                return (1.0 - f) * tbl[i] + f * tbl[i + 1];
+            }
+            // "Linear point-slope" (default).
+            return tbl[i] + f * (tbl[i + 1] - tbl[i]);
+        }
+        //=============================================================================
+        bool
+        isStrictlyIncreasing(const std::vector&lt;double&gt;&amp; v)
+        {
+            for (size_t i = 1; i &lt; v.size(); ++i) {
+                if (!(v[i] &gt; v[i - 1])) {
+                    return false;
+                }
+            }
+            return true;
+        }
+        //=============================================================================
+        // Parse a list-valued param through BlockDescriptor so both JSON arrays
+        // and string expressions ("[0 1 2]", "k*[1 2]") resolve, matching the
+        // simulator (an inspector edit turns an array into a string).
+        std::vector&lt;double&gt;
+        paramVec(const BlockCodegenArgs&amp; a, const char* key)
+        {
+            if (!a.block || !a.variables) {
+                return {};
+            }
+            nflow::BlockDescriptor bd(*a.block, *a.variables);
+            return bd.paramList(key);
+        }
+        //=============================================================================
+        // Bakes the breakpoint / table / second-derivative arrays (M is computed
+        // at generation time) and emits the interval search and cubic evaluation.
+        void
+        emitSpline1D(const BlockCodegenArgs&amp; a, bool rust, const std::vector&lt;double&gt;&amp; bp,
+            const std::vector&lt;double&gt;&amp; tbl, const std::string&amp; extrap, bool useLast)
+        {
+            const int n = (int)bp.size();
+            const std::vector&lt;double&gt; M = cubicSplineM(bp, tbl);
+            const std::string id = a.id;
+            const std::string bpv = "nf_sbp_" + id;
+            const std::string tv = "nf_stbl_" + id;
+            const std::string mv = "nf_sM_" + id;
+            const std::string su = "nf_su_" + id;
+            const std::string sy = "nf_sy_" + id;
+            const std::string si = "nf_si_" + id;
+            const std::string last = std::to_string(n - 1);
+            const bool sx = (extrap == "Cubic spline");
+            auto arr = [&amp;](const std::string&amp; name, const std::vector&lt;double&gt;&amp; v) {
+                std::string s
+                    = rust ? ("let " + name + " = [") : ("static const double " + name + "[] = {");
+                for (size_t i = 0; i &lt; v.size(); ++i) {
+                    s += (i ? ", " : "") + a.fmt(v[i]);
+                }
+                s += rust ? "];" : "};";
+                return s;
+            };
+            a.line(arr(bpv, bp));
+            a.line(arr(tv, tbl));
+            a.line(arr(mv, M));
+            auto cubic = [&amp;](const std::string&amp; idx) {
+                const std::string h = "(" + bpv + "[" + idx + "+1] - " + bpv + "[" + idx + "])";
+                const std::string A = "((" + bpv + "[" + idx + "+1] - " + su + ") / " + h + ")";
+                const std::string B = "((" + su + " - " + bpv + "[" + idx + "]) / " + h + ")";
+                return A + " * " + tv + "[" + idx + "] + " + B + " * " + tv + "[" + idx + "+1] + (("
+                    + A + "*" + A + "*" + A + " - " + A + ") * " + mv + "[" + idx + "] + (" + B
+                    + "*" + B + "*" + B + " - " + B + ") * " + mv + "[" + idx + "+1]) * " + h
+                    + " * " + h + " / 6.0";
+            };
+            const std::string slope0
+                = "((" + tv + "[1] - " + tv + "[0]) / (" + bpv + "[1] - " + bpv + "[0]))";
+            const std::string slopeN = "((" + tv + "[" + last + "] - " + tv + "["
+                + std::to_string(n - 2) + "]) / (" + bpv + "[" + last + "] - " + bpv + "["
+                + std::to_string(n - 2) + "]))";
+            const std::string below = sx
+                ? cubic("0")
+                : (extrap == "Linear" ? tv + "[0] + (" + su + " - " + bpv + "[0]) * " + slope0
+                                      : tv + "[0]");
+            const std::string above = sx ? cubic(std::to_string(n - 2))
+                                         : (extrap == "Linear" ? tv + "[" + last + "] + (" + su
+                                                       + " - " + bpv + "[" + last + "]) * " + slopeN
+                                                               : tv + "[" + last + "]");
+            const std::string aboveGuard = useLast ? "1" : "0";
+            if (rust) {
+                a.line("let " + su + " = " + a.in[0] + ";");
+                a.line("let " + sy + ": f64;");
+                a.line("let mut " + si + ": usize = 0;");
+                a.line("if " + su + " &lt;= " + bpv + "[0] { if " + su + " == " + bpv + "[0] { " + sy
+                    + " = " + tv + "[0]; } else { " + sy + " = " + below + "; } }");
+                a.line("else if " + su + " &gt;= " + bpv + "[" + last + "] { if " + su + " == " + bpv
+                    + "[" + last + "] || " + aboveGuard + " != 0 { " + sy + " = " + tv + "[" + last
+                    + "]; } else { " + sy + " = " + above + "; } }");
+                a.line("else { " + si + " = " + std::to_string(n - 2) + "; while " + si + " &gt; 0 &amp;&amp; "
+                    + su + " &lt; " + bpv + "[" + si + "] { " + si + " -= 1; } " + sy + " = "
+                    + cubic(si) + "; }");
+                a.line("out_" + id + " = " + sy + ";");
+            } else {
+                a.line("double " + su + " = " + a.in[0] + ";");
+                a.line("double " + sy + ";");
+                a.line("int " + si + " = 0;");
+                a.line("if (" + su + " &lt;= " + bpv + "[0]) { if (" + su + " == " + bpv + "[0]) " + sy
+                    + " = " + tv + "[0]; else " + sy + " = " + below + "; }");
+                a.line("else if (" + su + " &gt;= " + bpv + "[" + last + "]) { if (" + su
+                    + " == " + bpv + "[" + last + "] || " + aboveGuard + ") " + sy + " = " + tv
+                    + "[" + last + "]; else " + sy + " = " + above + "; }");
+                a.line("else { " + si + " = " + std::to_string(n - 2) + "; while (" + si
+                    + " &gt; 0 &amp;&amp; " + su + " &lt; " + bpv + "[" + si + "]) " + si + "--; " + sy + " = "
+                    + cubic(si) + "; }");
+                a.line("out_" + id + " = " + sy + ";");
+            }
+        }
+        //=============================================================================
+        // Bakes the breakpoint / table / derivative arrays (T is computed at
+        // generation time) and emits the interval search and Hermite cubic.
+        void
+        emitAkima1D(const BlockCodegenArgs&amp; a, bool rust, const std::vector&lt;double&gt;&amp; bp,
+            const std::vector&lt;double&gt;&amp; tbl, const std::string&amp; extrap, bool useLast)
+        {
+            const int n = (int)bp.size();
+            const std::vector&lt;double&gt; T = akimaDerivs(bp, tbl);
+            const std::string id = a.id;
+            const std::string bpv = "nf_abp_" + id;
+            const std::string tv = "nf_atbl_" + id;
+            const std::string dv = "nf_aT_" + id;
+            const std::string su = "nf_au_" + id;
+            const std::string sy = "nf_ay_" + id;
+            const std::string si = "nf_ai_" + id;
+            const std::string last = std::to_string(n - 1);
+            const bool ax = (extrap == "Akima spline");
+            auto arr = [&amp;](const std::string&amp; name, const std::vector&lt;double&gt;&amp; v) {
+                std::string s
+                    = rust ? ("let " + name + " = [") : ("static const double " + name + "[] = {");
+                for (size_t i = 0; i &lt; v.size(); ++i) {
+                    s += (i ? ", " : "") + a.fmt(v[i]);
+                }
+                s += rust ? "];" : "};";
+                return s;
+            };
+            a.line(arr(bpv, bp));
+            a.line(arr(tv, tbl));
+            a.line(arr(dv, T));
+            auto cubic = [&amp;](const std::string&amp; idx) {
+                const std::string h = "(" + bpv + "[" + idx + "+1] - " + bpv + "[" + idx + "])";
+                const std::string p
+                    = "((" + tv + "[" + idx + "+1] - " + tv + "[" + idx + "]) / " + h + ")";
+                const std::string dx = "(" + su + " - " + bpv + "[" + idx + "])";
+                const std::string a2 = "((3.0 * " + p + " - 2.0 * " + dv + "[" + idx + "] - " + dv
+                    + "[" + idx + "+1]) / " + h + ")";
+                const std::string a3 = "((" + dv + "[" + idx + "] + " + dv + "[" + idx
+                    + "+1] - 2.0 * " + p + ") / (" + h + " * " + h + "))";
+                return tv + "[" + idx + "] + " + dv + "[" + idx + "] * " + dx + " + " + a2 + " * "
+                    + dx + " * " + dx + " + " + a3 + " * " + dx + " * " + dx + " * " + dx;
+            };
+            const std::string slope0
+                = "((" + tv + "[1] - " + tv + "[0]) / (" + bpv + "[1] - " + bpv + "[0]))";
+            const std::string slopeN = "((" + tv + "[" + last + "] - " + tv + "["
+                + std::to_string(n - 2) + "]) / (" + bpv + "[" + last + "] - " + bpv + "["
+                + std::to_string(n - 2) + "]))";
+            const std::string below = ax
+                ? cubic("0")
+                : (extrap == "Linear" ? tv + "[0] + (" + su + " - " + bpv + "[0]) * " + slope0
+                                      : tv + "[0]");
+            const std::string above = ax ? cubic(std::to_string(n - 2))
+                                         : (extrap == "Linear" ? tv + "[" + last + "] + (" + su
+                                                       + " - " + bpv + "[" + last + "]) * " + slopeN
+                                                               : tv + "[" + last + "]");
+            const std::string aboveGuard = useLast ? "1" : "0";
+            if (rust) {
+                a.line("let " + su + " = " + a.in[0] + ";");
+                a.line("let " + sy + ": f64;");
+                a.line("let mut " + si + ": usize = 0;");
+                a.line("if " + su + " &lt;= " + bpv + "[0] { if " + su + " == " + bpv + "[0] { " + sy
+                    + " = " + tv + "[0]; } else { " + sy + " = " + below + "; } }");
+                a.line("else if " + su + " &gt;= " + bpv + "[" + last + "] { if " + su + " == " + bpv
+                    + "[" + last + "] || " + aboveGuard + " != 0 { " + sy + " = " + tv + "[" + last
+                    + "]; } else { " + sy + " = " + above + "; } }");
+                a.line("else { " + si + " = " + std::to_string(n - 2) + "; while " + si + " &gt; 0 &amp;&amp; "
+                    + su + " &lt; " + bpv + "[" + si + "] { " + si + " -= 1; } " + sy + " = "
+                    + cubic(si) + "; }");
+                a.line("out_" + id + " = " + sy + ";");
+            } else {
+                a.line("double " + su + " = " + a.in[0] + ";");
+                a.line("double " + sy + ";");
+                a.line("int " + si + " = 0;");
+                a.line("if (" + su + " &lt;= " + bpv + "[0]) { if (" + su + " == " + bpv + "[0]) " + sy
+                    + " = " + tv + "[0]; else " + sy + " = " + below + "; }");
+                a.line("else if (" + su + " &gt;= " + bpv + "[" + last + "]) { if (" + su
+                    + " == " + bpv + "[" + last + "] || " + aboveGuard + ") " + sy + " = " + tv
+                    + "[" + last + "]; else " + sy + " = " + above + "; }");
+                a.line("else { " + si + " = " + std::to_string(n - 2) + "; while (" + si
+                    + " &gt; 0 &amp;&amp; " + su + " &lt; " + bpv + "[" + si + "]) " + si + "--; " + sy + " = "
+                    + cubic(si) + "; }");
+                a.line("out_" + id + " = " + sy + ";");
+            }
+        }
+        //=============================================================================
+        // Static breakpoint / table arrays plus the search and interpolation for
+        // InterpMethod / ExtrapMethod. C and Rust share this structure.
+        void
+        emitLookup1D(const BlockCodegenArgs&amp; a, bool rust)
+        {
+            const std::vector&lt;double&gt; bp = paramVec(a, "BreakpointsForDimension1");
+            const std::vector&lt;double&gt; tbl = paramVec(a, "Table");
+            nflow::BlockDescriptor bdp(*a.block, *a.variables);
+            const std::string interp = bdp.paramStr("InterpMethod", "Linear point-slope");
+            const std::string extrap = bdp.paramStr("ExtrapMethod", "Linear");
+            const std::string useLastStr = bdp.paramStr("UseLastTableValue", "off");
+            const bool useLast = (useLastStr == "on" || useLastStr == "true");
+            const int n = (int)bp.size();
+            if (n &lt; 2 || (int)tbl.size() != n) {
+                a.line("out_" + a.id + (rust ? " = 0.0_f64;" : " = 0.0;"));
+                return;
+            }
+            if (interp == "Cubic spline" &amp;&amp; n &gt;= 3) {
+                emitSpline1D(a, rust, bp, tbl, extrap, useLast);
+                return;
+            }
+            if (interp == "Akima spline" &amp;&amp; n &gt;= 3) {
+                emitAkima1D(a, rust, bp, tbl, extrap, useLast);
+                return;
+            }
+            const std::string bpv = "nf_lu_bp_" + a.id;
+            const std::string tv = "nf_lu_tbl_" + a.id;
+            const std::string N = std::to_string(n);
+            std::string bpd
+                = (rust ? "let " + bpv + " = [" : "static const double " + bpv + "[] = {");
+            std::string tvd
+                = (rust ? "let " + tv + " = [" : "static const double " + tv + "[] = {");
+            for (int i = 0; i &lt; n; ++i) {
+                bpd += (i ? ", " : "") + a.fmt(bp[i]);
+                tvd += (i ? ", " : "") + a.fmt(tbl[i]);
+            }
+            bpd += rust ? "];" : "};";
+            tvd += rust ? "];" : "};";
+            a.line(bpd);
+            a.line(tvd);
+            const std::string idx1 = std::to_string(n - 1);
+            const std::string idx2 = std::to_string(n - 2);
+            auto below = [&amp;]() {
+                if (extrap == "Linear") {
+                    return tv + "[0] + (nf_u_" + a.id + " - " + bpv + "[0]) * ((" + tv + "[1] - "
+                        + tv + "[0]) / (" + bpv + "[1] - " + bpv + "[0]))";
+                }
+                return tv + "[0]";
+            };
+            auto above = [&amp;]() {
+                if (useLast || extrap == "Clip") {
+                    return tv + "[" + idx1 + "]";
+                }
+                return tv + "[" + idx1 + "] + (nf_u_" + a.id + " - " + bpv + "[" + idx1 + "]) * (("
+                    + tv + "[" + idx1 + "] - " + tv + "[" + idx2 + "]) / (" + bpv + "[" + idx1
+                    + "] - " + bpv + "[" + idx2 + "]))";
+            };
+            const std::string ip = "nf_i_" + a.id;
+            const std::string fp = "nf_f_" + a.id;
+            auto inRange = [&amp;]() {
+                if (interp == "Flat") {
+                    return tv + "[" + ip + "]";
+                }
+                if (interp == "Nearest") {
+                    return rust
+                        ? "if " + fp + " &lt; 0.5 { " + tv + "[" + ip + "] } else { " + tv + "[" + ip
+                            + "+1] }"
+                        : "(" + fp + " &lt; 0.5) ? " + tv + "[" + ip + "] : " + tv + "[" + ip + "+1]";
+                }
+                if (interp == "Linear Lagrange") {
+                    return "(1.0 - " + fp + ") * " + tv + "[" + ip + "] + " + fp + " * " + tv + "["
+                        + ip + "+1]";
+                }
+                return tv + "[" + ip + "] + " + fp + " * (" + tv + "[" + ip + "+1] - " + tv + "["
+                    + ip + "])";
+            };
+            const std::string u = "nf_u_" + a.id;
+            const std::string y = "nf_y_" + a.id;
+            if (rust) {
+                a.line("let " + u + " = " + a.in[0] + ";");
+                a.line("let " + y + ";");
+                a.line("if " + u + " &lt;= " + bpv + "[0] { " + y + " = " + below() + "; }");
+                a.line("else if " + u + " &gt;= " + bpv + "[" + idx1 + "] { " + y + " = " + above()
+                    + "; }");
+                a.line("else {");
+                a.line("  let mut " + ip + ": usize = " + idx2 + ";");
+                a.line("  while " + ip + " &gt; 0 &amp;&amp; " + u + " &lt; " + bpv + "[" + ip + "] { " + ip
+                    + " -= 1; }");
+                a.line("  let " + fp + " = (" + u + " - " + bpv + "[" + ip + "]) / (" + bpv + "["
+                    + ip + "+1] - " + bpv + "[" + ip + "]);");
+                a.line("  " + y + " = " + inRange() + ";");
+                a.line("}");
+                a.line("out_" + a.id + " = " + y + ";");
+            } else {
+                a.line("double " + u + " = " + a.in[0] + ";");
+                a.line("double " + y + ";");
+                a.line("if (" + u + " &lt;= " + bpv + "[0]) { " + y + " = " + below() + "; }");
+                a.line("else if (" + u + " &gt;= " + bpv + "[" + idx1 + "]) { " + y + " = " + above()
+                    + "; }");
+                a.line("else {");
+                a.line("  int " + ip + " = " + idx2 + ";");
+                a.line("  while (" + ip + " &gt; 0 &amp;&amp; " + u + " &lt; " + bpv + "[" + ip + "]) " + ip
+                    + "--;");
+                a.line("  double " + fp + " = (" + u + " - " + bpv + "[" + ip + "]) / (" + bpv + "["
+                    + ip + "+1] - " + bpv + "[" + ip + "]);");
+                a.line("  " + y + " = " + inRange() + ";");
+                a.line("}");
+                a.line("out_" + a.id + " = " + y + ";");
+            }
+        }
+        //=============================================================================
+    } // namespace
+    //=============================================================================
+    bool
+    handleLookup1D(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+    {
+        if (phase != Phase::ALGEBRAIC) {
+            return false;
+        }
+        if (!hasInput(ctx, b.nid, 0)) {
+            return false;
+        }
+        nflow::BlockDescriptor bd(b, ctx.variables);
+        const std::vector&lt;double&gt; bp = bd.paramList("BreakpointsForDimension1");
+        const std::vector&lt;double&gt; tbl = bd.paramList("Table");
+        const std::string interp = bd.paramStr("InterpMethod", "Linear point-slope");
+        const std::string extrap = bd.paramStr("ExtrapMethod", "Linear");
+        const std::string useLastStr = bd.paramStr("UseLastTableValue", "off");
+        const bool useLast = (useLastStr == "on" || useLastStr == "true");
+        // Spline coefficients, computed once for all elements.
+        std::vector&lt;double&gt; splM;
+        if (interp == "Cubic spline") {
+            splM = cubicSplineM(bp, tbl);
+        } else if (interp == "Akima spline") {
+            splM = akimaDerivs(bp, tbl);
+        }
+        SigView u = getInputSig(ctx, b.nid, 0);
+        // Out-of-range diagnostic (None / Warning / Error). None extrapolates
+        // silently per ExtrapMethod. Code generation has no diagnostic channel,
+        // so this only applies to simulation.
+        const std::string oorAction = bd.paramStr("DiagnosticForOutOfRangeInput", "None");
+        if (ctx.diag != nullptr &amp;&amp; oorAction != "None" &amp;&amp; !bp.empty()) {
+            const double lo = bp.front();
+            const double hi = bp.back();
+            bool oor = false;
+            for (int i = 0; i &lt; u.width; ++i) {
+                const double x = sigAt(u, i);
+                if (x &lt; lo || x &gt; hi) {
+                    oor = true;
+                    break;
+                }
+            }
+            if (oor) {
+                SimDiagnostic sd;
+                sd.code = "lookup_out_of_range";
+                sd.blockId = b.id;
+                sd.operation = "Lookup_n-D";
+                sd.message = "Lookup_n-D input is outside the breakpoint range";
+                sd.time = ctx.t;
+                if (oorAction == "Error") {
+                    ctx.diag-&gt;fail(sd);
+                } else {
+                    ctx.diag-&gt;warn(sd);
+                }
+            }
+        }
+        return emitElementwise(ctx, b.nid,
+            [&amp;](int i) { return interp1d(bp, tbl, sigAt(u, i), interp, extrap, useLast, splM); });
+    }
+    //=============================================================================
+    // Output dims follow the input (element-wise). The breakpoint / table pair
+    // is validated here so a bad table is a compile-time error, not a silent
+    // wrong result.
+    bool
+    resolveLookup1DDims(const Block&amp; b, const ValMap&amp; vars, const std::vector&lt;PortSig&gt;&amp; inSigs,
+        std::vector&lt;PortSig&gt;&amp; outSigs, std::string&amp; err)
+    {
+        nflow::BlockDescriptor bd(b, vars);
+        const std::vector&lt;double&gt; bp = bd.paramList("BreakpointsForDimension1");
+        const std::vector&lt;double&gt; tbl = bd.paramList("Table");
+        if (bp.size() &lt; 2) {
+            err = "Lookup_n-D requires at least 2 breakpoints";
+            return false;
+        }
+        if (bp.size() != tbl.size()) {
+            err = "Lookup_n-D breakpoints and table must have the same length";
+            return false;
+        }
+        if (!isStrictlyIncreasing(bp)) {
+            err = "Lookup_n-D breakpoints must be strictly increasing";
+            return false;
+        }
+        if (!inSigs.empty()) {
+            outSigs[0].copyShape(inSigs[0]);
+        } else {
+            outSigs[0].setScalar();
+        }
+        outSigs[0].type = SigType::Double;
+        return true;
+    }
+    //=============================================================================
+    BlockCodegenTemplate
+    getCodeGenCLookup1D()
+    {
+        BlockCodegenTemplate t;
+        t.emitStep = [](const BlockCodegenArgs&amp; a) { emitLookup1D(a, false); };
+        return t;
+    }
+    //=============================================================================
+    BlockCodegenTemplate
+    getCodeGenRustLookup1D()
+    {
+        BlockCodegenTemplate t;
+        t.emitStep = [](const BlockCodegenArgs&amp; a) { emitLookup1D(a, true); };
+        return t;
+    }
+    //=============================================================================
+} // namespace NFlow
+//=============================================================================
+} // namespace Nelson
+//=============================================================================
+</code></pre></details>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime (2-D)</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/lookup/LookupTable2D.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+// Copyright (c) 2016-present Allan CORNET (Nelson)
+//=============================================================================
+// This file is part of Nelson.
+//=============================================================================
+// LICENCE_BLOCK_BEGIN
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// LICENCE_BLOCK_END
+//=============================================================================
+// Lookup_n-D, NumberOfTableDimensions = 2: 2-D lookup table. Two inputs (row coordinate on port 0,
+// column coordinate on port 1) index a static matrix Table stored column-major: Table(i,j) at index
+// i + j*R (R = number of row breakpoints). Bilinear / Flat / Nearest interpolation with Clip /
+// Linear extrapolation, element-wise with scalar expansion. ALGEBRAIC feedthrough, real double, no
+// state.
+//
+// The interpolation is expressed with a per-axis weight w in [0,1] (Flat -&gt; 0,
+// Nearest -&gt; round(f), Linear -&gt; f); the output is the four-corner blend
+//   T(i,j)(1-w1)(1-w2) + T(i+1,j) w1 (1-w2) + T(i,j+1)(1-w1) w2 + T(i+1,j+1) w1 w2
+// which reduces to a single corner for Flat / Nearest.
+//=============================================================================
+#include "SimEngineTypes.hpp"
+#include "BlockRegistry.hpp"
+#include "FieldNames.hpp"
+#include "NFlowBlockDescriptor.hpp"
+#include "lookup_blocks.hpp"
+#include "lookup_spline.hpp"
+#include &lt;string&gt;
+#include &lt;vector&gt;
+//=============================================================================
+namespace Nelson {
+//=============================================================================
+namespace NFlow {
+    //=============================================================================
+    namespace {
+        // Locate the lower index i and raw fraction f for value u on a strictly
+        // increasing axis. Clip holds f in [0,1] at the edges; Linear lets f run
+        // past the edge segments so the caller extrapolates.
+        void
+        axisLocate(const std::vector&lt;double&gt;&amp; bp, double u, bool linearExtrap, int&amp; i, double&amp; f)
+        {
+            const int n = (int)bp.size();
+            if (u &lt;= bp[0]) {
+                i = 0;
+                f = linearExtrap ? (u - bp[0]) / (bp[1] - bp[0]) : 0.0;
+                return;
+            }
+            if (u &gt;= bp[n - 1]) {
+                i = n - 2;
+                f = linearExtrap ? (u - bp[n - 2]) / (bp[n - 1] - bp[n - 2]) : 1.0;
+                return;
+            }
+            i = n - 2;
+            while (i &gt; 0 &amp;&amp; u &lt; bp[i]) {
+                --i;
+            }
+            f = (u - bp[i]) / (bp[i + 1] - bp[i]);
+        }
+        //=============================================================================
+        double
+        axisWeight(double f, const std::string&amp; interp)
+        {
+            if (interp == "Flat") {
+                return 0.0;
+            }
+            if (interp == "Nearest") {
+                return (f &lt; 0.5) ? 0.0 : 1.0;
+            }
+            return f;
+        }
+        //=============================================================================
+        bool
+        isStrictlyIncreasing(const std::vector&lt;double&gt;&amp; v)
+        {
+            for (size_t i = 1; i &lt; v.size(); ++i) {
+                if (!(v[i] &gt; v[i - 1])) {
+                    return false;
+                }
+            }
+            return true;
+        }
+        //=============================================================================
+        // Parse via BlockDescriptor so JSON arrays and string expressions both resolve.
+        std::vector&lt;double&gt;
+        paramVec(const BlockCodegenArgs&amp; a, const char* key)
+        {
+            if (!a.block || !a.variables) {
+                return {};
+            }
+            nflow::BlockDescriptor bd(*a.block, *a.variables);
+            return bd.paramList(key);
+        }
+        //=============================================================================
+        std::string
+        emitArray(const BlockCodegenArgs&amp; a, const std::string&amp; name, const std::vector&lt;double&gt;&amp; v,
+            bool rust)
+        {
+            std::string s
+                = rust ? "let " + name + " = [" : "static const double " + name + "[] = {";
+            for (size_t i = 0; i &lt; v.size(); ++i) {
+                s += (i ? ", " : "") + a.fmt(v[i]);
+            }
+            s += rust ? "];" : "};";
+            return s;
+        }
+        //=============================================================================
+        // Emit the per-axis (index, fraction) locate for a strictly increasing
+        // breakpoint array of length n, into integer var `iv` and double var
+        // `fv`. `linExtrap` extends the edge segment's slope; otherwise clip.
+        void
+        emitLocate(const BlockCodegenArgs&amp; a, bool rust, const std::string&amp; arr,
+            const std::string&amp; uv, const std::string&amp; iv, const std::string&amp; fv, int n,
+            bool linExtrap)
+        {
+            const std::string N1 = std::to_string(n - 1);
+            const std::string N2 = std::to_string(n - 2);
+            const std::string belowF = linExtrap
+                ? "(" + uv + " - " + arr + "[0]) / (" + arr + "[1] - " + arr + "[0])"
+                : (rust ? "0.0_f64" : "0.0");
+            const std::string aboveF = linExtrap ? "(" + uv + " - " + arr + "[" + N2 + "]) / ("
+                    + arr + "[" + N1 + "] - " + arr + "[" + N2 + "])"
+                                                 : (rust ? "1.0_f64" : "1.0");
+            if (rust) {
+                a.line("let " + iv + ": usize; let " + fv + ": f64;");
+                a.line("if " + uv + " &lt;= " + arr + "[0] { " + iv + " = 0; " + fv + " = " + belowF
+                    + "; }");
+                a.line("else if " + uv + " &gt;= " + arr + "[" + N1 + "] { " + iv + " = " + N2 + "; "
+                    + fv + " = " + aboveF + "; }");
+                a.line("else { let mut nf_k = " + N2 + "usize; while nf_k &gt; 0 &amp;&amp; " + uv + " &lt; "
+                    + arr + "[nf_k] { nf_k -= 1; } " + iv + " = nf_k; " + fv + " = (" + uv + " - "
+                    + arr + "[nf_k]) / (" + arr + "[nf_k+1] - " + arr + "[nf_k]); }");
+            } else {
+                a.line("int " + iv + "; double " + fv + ";");
+                a.line("if (" + uv + " &lt;= " + arr + "[0]) { " + iv + " = 0; " + fv + " = " + belowF
+                    + "; }");
+                a.line("else if (" + uv + " &gt;= " + arr + "[" + N1 + "]) { " + iv + " = " + N2 + "; "
+                    + fv + " = " + aboveF + "; }");
+                a.line("else { " + iv + " = " + N2 + "; while (" + iv + " &gt; 0 &amp;&amp; " + uv + " &lt; "
+                    + arr + "[" + iv + "]) " + iv + "--; " + fv + " = (" + uv + " - " + arr + "["
+                    + iv + "]) / (" + arr + "[" + iv + "+1] - " + arr + "[" + iv + "]); }");
+            }
+        }
+        //=============================================================================
+        std::string
+        weightExpr(const std::string&amp; fv, const std::string&amp; interp, bool rust)
+        {
+            if (interp == "Flat") {
+                return rust ? "0.0_f64" : "0.0";
+            }
+            if (interp == "Nearest") {
+                return rust ? "(if " + fv + " &lt; 0.5 { 0.0 } else { 1.0 })"
+                            : "((" + fv + " &lt; 0.5) ? 0.0 : 1.0)";
+            }
+            return fv;
+        }
+        //=============================================================================
+        void
+        emitLookup2D(const BlockCodegenArgs&amp; a, bool rust)
+        {
+            const std::vector&lt;double&gt; bp1 = paramVec(a, "BreakpointsForDimension1");
+            const std::vector&lt;double&gt; bp2 = paramVec(a, "BreakpointsForDimension2");
+            const std::vector&lt;double&gt; tbl = paramVec(a, "Table");
+            nflow::BlockDescriptor bdp(*a.block, *a.variables);
+            const std::string interp = bdp.paramStr("InterpMethod", "Linear point-slope");
+            const bool linExtrap = (bdp.paramStr("ExtrapMethod", "Linear") == "Linear");
+            const int R = (int)bp1.size();
+            const int C = (int)bp2.size();
+            if (R &lt; 2 || C &lt; 2 || (int)tbl.size() != R * C) {
+                a.line("out_" + a.id + (rust ? " = 0.0_f64;" : " = 0.0;"));
+                return;
+            }
+            if (lookupspline::isSpline(interp)) {
+                // Separable tensor-product spline: dimension-1 coefficients are
+                // baked per table column; the dimension-2 pass solves its dense
+                // system at run time through the shared generated helpers.
+                lookupspline::emitSplineLookupCodegen(
+                    a, rust, { bp1, bp2 }, tbl, interp, bdp.paramStr("ExtrapMethod", "Linear"));
+                return;
+            }
+            const std::string bp1v = "nf_lu2_bp1_" + a.id;
+            const std::string bp2v = "nf_lu2_bp2_" + a.id;
+            const std::string tv = "nf_lu2_tbl_" + a.id;
+            a.line(emitArray(a, bp1v, bp1, rust));
+            a.line(emitArray(a, bp2v, bp2, rust));
+            a.line(emitArray(a, tv, tbl, rust));
+            const std::string u1 = "nf_u1_" + a.id, u2 = "nf_u2_" + a.id;
+            const std::string i1 = "nf_i1_" + a.id, i2 = "nf_j1_" + a.id;
+            const std::string f1 = "nf_f1_" + a.id, f2 = "nf_f2_" + a.id;
+            a.line((rust ? "let " : "double ") + u1 + " = " + a.in[0] + ";");
+            a.line((rust ? "let " : "double ") + u2 + " = " + a.in[1] + ";");
+            emitLocate(a, rust, bp1v, u1, i1, f1, R, linExtrap);
+            emitLocate(a, rust, bp2v, u2, i2, f2, C, linExtrap);
+            const std::string w1 = "nf_w1_" + a.id, w2 = "nf_w2_" + a.id;
+            a.line((rust ? "let " : "double ") + w1 + " = " + weightExpr(f1, interp, rust) + ";");
+            a.line((rust ? "let " : "double ") + w2 + " = " + weightExpr(f2, interp, rust) + ";");
+            // T(ii,jj) = tv[ii + jj*R]
+            const std::string Rs = std::to_string(R);
+            auto T = [&amp;](const std::string&amp; ii, const std::string&amp; jj) {
+                return tv + "[" + ii + " + (" + jj + ") * " + Rs + "]";
+            };
+            const std::string ip1 = i1 + "+1", jp1 = i2 + "+1";
+            const std::string blend = T(i1, i2) + " * (1.0 - " + w1 + ") * (1.0 - " + w2 + ") + "
+                + T(ip1, i2) + " * " + w1 + " * (1.0 - " + w2 + ") + " + T(i1, jp1) + " * (1.0 - "
+                + w1 + ") * " + w2 + " + " + T(ip1, jp1) + " * " + w1 + " * " + w2;
+            a.line("out_" + a.id + " = " + blend + ";");
+        }
+        //=============================================================================
+        double
+        interp2d(const std::vector&lt;double&gt;&amp; bp1, const std::vector&lt;double&gt;&amp; bp2,
+            const std::vector&lt;double&gt;&amp; tbl, double u1, double u2, const std::string&amp; interp,
+            bool linExtrap, const std::string&amp; extrap)
+        {
+            const int R = (int)bp1.size();
+            if (lookupspline::isSpline(interp)) {
+                const int C = (int)bp2.size();
+                std::vector&lt;double&gt; v((size_t)C, 0.0);
+                std::vector&lt;double&gt; col((size_t)R, 0.0);
+                for (int jj = 0; jj &lt; C; ++jj) {
+                    for (int ii = 0; ii &lt; R; ++ii) {
+                        col[(size_t)ii] = tbl[(size_t)ii + (size_t)jj * (size_t)R];
+                    }
+                    v[(size_t)jj] = lookupspline::spline1DValue(bp1, col, u1, interp, extrap);
+                }
+                return lookupspline::spline1DValue(bp2, v, u2, interp, extrap);
+            }
+            int i = 0, j = 0;
+            double f1 = 0.0, f2 = 0.0;
+            axisLocate(bp1, u1, linExtrap, i, f1);
+            axisLocate(bp2, u2, linExtrap, j, f2);
+            const double w1 = axisWeight(f1, interp);
+            const double w2 = axisWeight(f2, interp);
+            auto T = [&amp;](int ii, int jj) { return tbl[(size_t)ii + (size_t)jj * (size_t)R]; };
+            return T(i, j) * (1.0 - w1) * (1.0 - w2) + T(i + 1, j) * w1 * (1.0 - w2)
+                + T(i, j + 1) * (1.0 - w1) * w2 + T(i + 1, j + 1) * w1 * w2;
+        }
+        //=============================================================================
+    } // namespace
+    //=============================================================================
+    bool
+    handleLookup2D(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+    {
+        if (phase != Phase::ALGEBRAIC) {
+            return false;
+        }
+        if (!hasInput(ctx, b.nid, 0) || !hasInput(ctx, b.nid, 1)) {
+            return false;
+        }
+        nflow::BlockDescriptor bd(b, ctx.variables);
+        const std::vector&lt;double&gt; bp1 = bd.paramList("BreakpointsForDimension1");
+        const std::vector&lt;double&gt; bp2 = bd.paramList("BreakpointsForDimension2");
+        const std::vector&lt;double&gt; tbl = bd.paramList("Table");
+        const std::string interp = bd.paramStr("InterpMethod", "Linear point-slope");
+        const std::string extrap = bd.paramStr("ExtrapMethod", "Linear");
+        const bool linExtrap = (extrap == "Linear");
+        SigView u1 = getInputSig(ctx, b.nid, 0);
+        SigView u2 = getInputSig(ctx, b.nid, 1);
+        return emitElementwise(ctx, b.nid, [&amp;](int k) {
+            return interp2d(bp1, bp2, tbl, sigAt(u1, k), sigAt(u2, k), interp, linExtrap, extrap);
+        });
+    }
+    //=============================================================================
+    bool
+    resolveLookup2DDims(const Block&amp; b, const ValMap&amp; vars, const std::vector&lt;PortSig&gt;&amp; inSigs,
+        std::vector&lt;PortSig&gt;&amp; outSigs, std::string&amp; err)
+    {
+        nflow::BlockDescriptor bd(b, vars);
+        const std::vector&lt;double&gt; bp1 = bd.paramList("BreakpointsForDimension1");
+        const std::vector&lt;double&gt; bp2 = bd.paramList("BreakpointsForDimension2");
+        const std::vector&lt;double&gt; tbl = bd.paramList("Table");
+        if (bp1.size() &lt; 2 || bp2.size() &lt; 2) {
+            err = "Lookup_n-D requires at least 2 breakpoints per dimension";
+            return false;
+        }
+        if (tbl.size() != bp1.size() * bp2.size()) {
+            err = "Lookup_n-D table size must be rows*cols";
+            return false;
+        }
+        if (!isStrictlyIncreasing(bp1) || !isStrictlyIncreasing(bp2)) {
+            err = "Lookup_n-D breakpoints must be strictly increasing";
+            return false;
+        }
+        int w = 1;
+        for (const auto&amp; s : inSigs) {
+            w = std::max(w, s.width());
+        }
+        outSigs[0].setVector(w);
+        outSigs[0].type = SigType::Double;
+        return true;
+    }
+    //=============================================================================
+    // Shared spline helpers, emitted once per target when any lookup block in
+    // the model interpolates with a spline (same `once` key as the n-D path).
+    static void
+    emitLookup2DShared(const BlockCodegenStateArgs&amp; a, bool rust)
+    {
+        nflow::BlockDescriptor bd(*a.block, *a.variables);
+        if (!lookupspline::isSpline(bd.paramStr("InterpMethod", "Linear point-slope"))) {
+            return;
+        }
+        if (!a.once("nflow:spline:helpers")) {
+            return;
+        }
+        lookupspline::emitSplineCodegenHelpers(a, rust);
+    }
+    //=============================================================================
+    BlockCodegenTemplate
+    getCodeGenCLookup2D()
+    {
+        BlockCodegenTemplate t;
+        t.emitStep = [](const BlockCodegenArgs&amp; a) { emitLookup2D(a, false); };
+        t.emitShared = [](const BlockCodegenStateArgs&amp; a) { emitLookup2DShared(a, false); };
+        return t;
+    }
+    //=============================================================================
+    BlockCodegenTemplate
+    getCodeGenRustLookup2D()
+    {
+        BlockCodegenTemplate t;
+        t.emitStep = [](const BlockCodegenArgs&amp; a) { emitLookup2D(a, true); };
+        t.emitShared = [](const BlockCodegenStateArgs&amp; a) { emitLookup2DShared(a, true); };
+        return t;
+    }
+    //=============================================================================
+} // namespace NFlow
+//=============================================================================
+} // namespace Nelson
+//=============================================================================
+</code></pre></details>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime (n-D)</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/lookup/LookupTableND.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+// Copyright (c) 2016-present Allan CORNET (Nelson)
+//=============================================================================
+// This file is part of Nelson.
+//=============================================================================
+// LICENCE_BLOCK_BEGIN
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// LICENCE_BLOCK_END
+//=============================================================================
+// Lookup_n-D, NumberOfTableDimensions &gt;= 3: n-D lookup table (up to 4
+// dimensions). N inputs (one coordinate
+// per dimension) index a static column-major Table: element (i0,i1,...) at
+// sum_k i_k * stride_k with stride_0 = 1, stride_k = prod_{m&lt;k} n_m.
+//
+// Multilinear interpolation as the weighted blend of the 2^N corners: with a
+// per-axis weight w_k in [0,1] (Flat -&gt; 0, Nearest -&gt; round(f), Linear -&gt; f),
+// the corner c contributes prod_k (bit_k ? w_k : 1-w_k) of Table[offset(c)].
+// ALGEBRAIC feedthrough, real double, no state.
+//=============================================================================
+#include "SimEngineTypes.hpp"
+#include "BlockRegistry.hpp"
+#include "FieldNames.hpp"
+#include "NFlowBlockDescriptor.hpp"
+#include "lookup_blocks.hpp"
+#include "lookup_spline.hpp"
+#include &lt;string&gt;
+#include &lt;vector&gt;
+#include &lt;functional&gt;
+//=============================================================================
+namespace Nelson {
+//=============================================================================
+namespace NFlow {
+    //=============================================================================
+    namespace {
+        void
+        axisLocate(const std::vector&lt;double&gt;&amp; bp, double u, bool linExtrap, int&amp; i, double&amp; f)
+        {
+            const int n = (int)bp.size();
+            if (u &lt;= bp[0]) {
+                i = 0;
+                f = linExtrap ? (u - bp[0]) / (bp[1] - bp[0]) : 0.0;
+                return;
+            }
+            if (u &gt;= bp[n - 1]) {
+                i = n - 2;
+                f = linExtrap ? (u - bp[n - 2]) / (bp[n - 1] - bp[n - 2]) : 1.0;
+                return;
+            }
+            i = n - 2;
+            while (i &gt; 0 &amp;&amp; u &lt; bp[i]) {
+                --i;
+            }
+            f = (u - bp[i]) / (bp[i + 1] - bp[i]);
+        }
+        //=============================================================================
+        double
+        axisWeight(double f, const std::string&amp; interp)
+        {
+            if (interp == "Flat") {
+                return 0.0;
+            }
+            if (interp == "Nearest") {
+                return (f &lt; 0.5) ? 0.0 : 1.0;
+            }
+            return f;
+        }
+        //=============================================================================
+        bool
+        isStrictlyIncreasing(const std::vector&lt;double&gt;&amp; v)
+        {
+            for (size_t i = 1; i &lt; v.size(); ++i) {
+                if (!(v[i] &gt; v[i - 1])) {
+                    return false;
+                }
+            }
+            return true;
+        }
+        //=============================================================================
+        int
+        numDims(const nflow::BlockDescriptor&amp; bd)
+        {
+            const int n = (int)bd.paramDouble("NumberOfTableDimensions", 0.0);
+            return (n &gt;= 1) ? n : 0;
+        }
+        //=============================================================================
+        std::string
+        dimKey(int k)
+        {
+            return "BreakpointsForDimension" + std::to_string(k + 1);
+        }
+        //=============================================================================
+        // Parse via BlockDescriptor so JSON arrays and string expressions both resolve.
+        std::vector&lt;double&gt;
+        paramVec(const BlockCodegenArgs&amp; a, const std::string&amp; key)
+        {
+            if (!a.block || !a.variables) {
+                return {};
+            }
+            nflow::BlockDescriptor bd(*a.block, *a.variables);
+            return bd.paramList(key.c_str());
+        }
+        //=============================================================================
+        std::string
+        emitArray(const BlockCodegenArgs&amp; a, const std::string&amp; name, const std::vector&lt;double&gt;&amp; v,
+            bool rust)
+        {
+            std::string s
+                = rust ? "let " + name + " = [" : "static const double " + name + "[] = {";
+            for (size_t i = 0; i &lt; v.size(); ++i) {
+                s += (i ? ", " : "") + a.fmt(v[i]);
+            }
+            s += rust ? "];" : "};";
+            return s;
+        }
+        //=============================================================================
+        void
+        emitLocate(const BlockCodegenArgs&amp; a, bool rust, const std::string&amp; arr,
+            const std::string&amp; uv, const std::string&amp; iv, const std::string&amp; fv, int n,
+            bool linExtrap)
+        {
+            const std::string N1 = std::to_string(n - 1);
+            const std::string N2 = std::to_string(n - 2);
+            const std::string ix = rust ? iv + " as usize" : iv;
+            const std::string belowF = linExtrap
+                ? "(" + uv + " - " + arr + "[0]) / (" + arr + "[1] - " + arr + "[0])"
+                : (rust ? "0.0_f64" : "0.0");
+            const std::string aboveF = linExtrap ? "(" + uv + " - " + arr + "[" + N2 + "]) / ("
+                    + arr + "[" + N1 + "] - " + arr + "[" + N2 + "])"
+                                                 : (rust ? "1.0_f64" : "1.0");
+            if (rust) {
+                a.line("let " + iv + ": i32; let " + fv + ": f64;");
+                a.line("if " + uv + " &lt;= " + arr + "[0] { " + iv + " = 0; " + fv + " = " + belowF
+                    + "; }");
+                a.line("else if " + uv + " &gt;= " + arr + "[" + N1 + "] { " + iv + " = " + N2 + "; "
+                    + fv + " = " + aboveF + "; }");
+                a.line("else { let mut nf_k2 = " + N2 + "i32; while nf_k2 &gt; 0 &amp;&amp; " + uv + " &lt; "
+                    + arr + "[nf_k2 as usize] { nf_k2 -= 1; } " + iv + " = nf_k2; " + fv + " = ("
+                    + uv + " - " + arr + "[nf_k2 as usize]) / (" + arr + "[(nf_k2+1) as usize] - "
+                    + arr + "[nf_k2 as usize]); }");
+            } else {
+                a.line("int " + iv + "; double " + fv + ";");
+                a.line("if (" + uv + " &lt;= " + arr + "[0]) { " + iv + " = 0; " + fv + " = " + belowF
+                    + "; }");
+                a.line("else if (" + uv + " &gt;= " + arr + "[" + N1 + "]) { " + iv + " = " + N2 + "; "
+                    + fv + " = " + aboveF + "; }");
+                a.line("else { " + iv + " = " + N2 + "; while (" + iv + " &gt; 0 &amp;&amp; " + uv + " &lt; "
+                    + arr + "[" + iv + "]) " + iv + "--; " + fv + " = (" + uv + " - " + arr + "["
+                    + iv + "]) / (" + arr + "[" + iv + "+1] - " + arr + "[" + iv + "]); }");
+            }
+            (void)ix;
+        }
+        //=============================================================================
+        std::string
+        weightExpr(const std::string&amp; fv, const std::string&amp; interp, bool rust)
+        {
+            if (interp == "Flat") {
+                return rust ? "0.0_f64" : "0.0";
+            }
+            if (interp == "Nearest") {
+                return rust ? "(if " + fv + " &lt; 0.5 { 0.0 } else { 1.0 })"
+                            : "((" + fv + " &lt; 0.5) ? 0.0 : 1.0)";
+            }
+            return fv;
+        }
+        //=============================================================================
+        void
+        emitLookupND(const BlockCodegenArgs&amp; a, bool rust)
+        {
+            nflow::BlockDescriptor bdp(*a.block, *a.variables);
+            int N = (int)bdp.paramDouble("NumberOfTableDimensions", 0.0);
+            const std::string interp = bdp.paramStr("InterpMethod", "Linear point-slope");
+            const bool linExtrap = (bdp.paramStr("ExtrapMethod", "Linear") == "Linear");
+            std::vector&lt;std::vector&lt;double&gt;&gt; bps;
+            size_t expected = 1;
+            for (int k = 0; k &lt; N; ++k) {
+                std::vector&lt;double&gt; bp = paramVec(a, dimKey(k));
+                if (bp.size() &lt; 2) {
+                    N = 0;
+                    break;
+                }
+                expected *= bp.size();
+                bps.push_back(std::move(bp));
+            }
+            const std::vector&lt;double&gt; tbl = paramVec(a, "Table");
+            if (N &lt; 1 || tbl.size() != expected) {
+                a.line("out_" + a.id + (rust ? " = 0.0_f64;" : " = 0.0;"));
+                return;
+            }
+            if (lookupspline::isSpline(interp)) {
+                // Separable tensor-product spline: axis-0 coefficients are
+                // baked per innermost column; every outer axis reduces at run
+                // time (per-column dense solve) via the shared helpers.
+                lookupspline::emitSplineLookupCodegen(
+                    a, rust, bps, tbl, interp, bdp.paramStr("ExtrapMethod", "Linear"));
+                return;
+            }
+            const std::string tv = "nf_tblN_" + a.id;
+            a.line(emitArray(a, tv, tbl, rust));
+            std::vector&lt;std::string&gt; idxNames, wNames;
+            std::vector&lt;int&gt; strides(N, 1);
+            for (int k = 1; k &lt; N; ++k) {
+                strides[k] = strides[k - 1] * (int)bps[k - 1].size();
+            }
+            for (int k = 0; k &lt; N; ++k) {
+                const std::string ks = std::to_string(k);
+                const std::string bpv = "nf_bpN_" + a.id + "_" + ks;
+                a.line(emitArray(a, bpv, bps[k], rust));
+                const std::string uv = "nf_uN_" + a.id + "_" + ks;
+                const std::string iv = "nf_iN_" + a.id + "_" + ks;
+                const std::string fv = "nf_fN_" + a.id + "_" + ks;
+                const std::string wv = "nf_wN_" + a.id + "_" + ks;
+                a.line((rust ? "let " : "double ") + uv + " = " + a.in[k] + ";");
+                emitLocate(a, rust, bpv, uv, iv, fv, (int)bps[k].size(), linExtrap);
+                a.line(
+                    (rust ? "let " : "double ") + wv + " = " + weightExpr(fv, interp, rust) + ";");
+                idxNames.push_back(iv);
+                wNames.push_back(wv);
+            }
+            const std::string y = "nf_yN_" + a.id;
+            std::string idxArr, wArr, strArr;
+            for (int k = 0; k &lt; N; ++k) {
+                idxArr += (k ? ", " : "") + idxNames[k];
+                wArr += (k ? ", " : "") + wNames[k];
+                strArr += (k ? ", " : "") + std::to_string(strides[k]);
+            }
+            const std::string Ns = std::to_string(N);
+            if (rust) {
+                a.line("let nf_idxN_" + a.id + ": [i32; " + Ns + "] = [" + idxArr + "];");
+                a.line("let nf_wArrN_" + a.id + ": [f64; " + Ns + "] = [" + wArr + "];");
+                a.line("let nf_strideN_" + a.id + ": [i32; " + Ns + "] = [" + strArr + "];");
+                a.line("let mut " + y + " = 0.0_f64;");
+                a.line("for nf_c in 0..(1i32 &lt;&lt; " + Ns + ") {");
+                a.line("  let mut nf_cw = 1.0_f64; let mut nf_off: i32 = 0;");
+                a.line("  for nf_k in 0.." + Ns + " {");
+                a.line("    let nf_bit = (nf_c &gt;&gt; nf_k) &amp; 1;");
+                a.line("    nf_cw *= if nf_bit == 1 { nf_wArrN_" + a.id
+                    + "[nf_k] } else { 1.0 - nf_wArrN_" + a.id + "[nf_k] };");
+                a.line("    nf_off += (nf_idxN_" + a.id + "[nf_k] + nf_bit) * nf_strideN_" + a.id
+                    + "[nf_k];");
+                a.line("  }");
+                a.line("  " + y + " += nf_cw * " + tv + "[nf_off as usize];");
+                a.line("}");
+                a.line("out_" + a.id + " = " + y + ";");
+            } else {
+                a.line("int nf_idxN_" + a.id + "[" + Ns + "] = {" + idxArr + "};");
+                a.line("double nf_wArrN_" + a.id + "[" + Ns + "] = {" + wArr + "};");
+                a.line("static const int nf_strideN_" + a.id + "[" + Ns + "] = {" + strArr + "};");
+                a.line("double " + y + " = 0.0;");
+                a.line("for (int nf_c = 0; nf_c &lt; (1 &lt;&lt; " + Ns + "); nf_c++) {");
+                a.line("  double nf_cw = 1.0; int nf_off = 0;");
+                a.line("  for (int nf_k = 0; nf_k &lt; " + Ns + "; nf_k++) {");
+                a.line("    int nf_bit = (nf_c &gt;&gt; nf_k) &amp; 1;");
+                a.line("    nf_cw *= nf_bit ? nf_wArrN_" + a.id + "[nf_k] : (1.0 - nf_wArrN_" + a.id
+                    + "[nf_k]);");
+                a.line("    nf_off += (nf_idxN_" + a.id + "[nf_k] + nf_bit) * nf_strideN_" + a.id
+                    + "[nf_k];");
+                a.line("  }");
+                a.line("  " + y + " += nf_cw * " + tv + "[nf_off];");
+                a.line("}");
+                a.line("out_" + a.id + " = " + y + ";");
+            }
+        }
+        //=============================================================================
+    } // namespace
+    //=============================================================================
+    bool
+    handleLookupND(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+    {
+        if (phase != Phase::ALGEBRAIC) {
+            return false;
+        }
+        nflow::BlockDescriptor bd(b, ctx.variables);
+        const int N = numDims(bd);
+        if (N &lt; 1) {
+            return false;
+        }
+        std::vector&lt;std::vector&lt;double&gt;&gt; bps(N);
+        std::vector&lt;int&gt; stride(N, 1);
+        for (int k = 0; k &lt; N; ++k) {
+            bps[k] = bd.paramList(dimKey(k).c_str());
+            if (!hasInput(ctx, b.nid, k) || (int)bps[k].size() &lt; 2) {
+                return false;
+            }
+        }
+        for (int k = 1; k &lt; N; ++k) {
+            stride[k] = stride[k - 1] * (int)bps[k - 1].size();
+        }
+        const std::vector&lt;double&gt; tbl = bd.paramList("Table");
+        const std::string interp = bd.paramStr("InterpMethod", "Linear point-slope");
+        const std::string extrap = bd.paramStr("ExtrapMethod", "Linear");
+        const bool linExtrap = (extrap == "Linear");
+        std::vector&lt;SigView&gt; in(N);
+        for (int k = 0; k &lt; N; ++k) {
+            in[k] = getInputSig(ctx, b.nid, k);
+        }
+        if (lookupspline::isSpline(interp)) {
+            // Separable tensor-product spline: interpolate along dimension 0
+            // (innermost stride) first, recursing outward one axis at a time.
+            return emitElementwise(ctx, b.nid, [&amp;](int e) {
+                std::vector&lt;double&gt; uv(N);
+                for (int k = 0; k &lt; N; ++k) {
+                    uv[k] = sigAt(in[k], e);
+                }
+                std::function&lt;double(int, int)&gt; evalDim = [&amp;](int dim, int off) -&gt; double {
+                    const int nk = (int)bps[dim].size();
+                    std::vector&lt;double&gt; col((size_t)nk, 0.0);
+                    for (int i = 0; i &lt; nk; ++i) {
+                        const int o = off + i * stride[dim];
+                        col[(size_t)i] = (dim == 0)
+                            ? ((o &gt;= 0 &amp;&amp; o &lt; (int)tbl.size()) ? tbl[(size_t)o] : 0.0)
+                            : evalDim(dim - 1, o);
+                    }
+                    return lookupspline::spline1DValue(bps[dim], col, uv[dim], interp, extrap);
+                };
+                return evalDim(N - 1, 0);
+            });
+        }
+        return emitElementwise(ctx, b.nid, [&amp;](int e) {
+            std::vector&lt;int&gt; idx(N);
+            std::vector&lt;double&gt; w(N);
+            for (int k = 0; k &lt; N; ++k) {
+                int i = 0;
+                double f = 0.0;
+                axisLocate(bps[k], sigAt(in[k], e), linExtrap, i, f);
+                idx[k] = i;
+                w[k] = axisWeight(f, interp);
+            }
+            double y = 0.0;
+            const int corners = 1 &lt;&lt; N;
+            for (int c = 0; c &lt; corners; ++c) {
+                double cw = 1.0;
+                int off = 0;
+                for (int k = 0; k &lt; N; ++k) {
+                    const int bit = (c &gt;&gt; k) &amp; 1;
+                    cw *= bit ? w[k] : (1.0 - w[k]);
+                    off += (idx[k] + bit) * stride[k];
+                }
+                if (off &gt;= 0 &amp;&amp; off &lt; (int)tbl.size()) {
+                    y += cw * tbl[off];
+                }
+            }
+            return y;
+        });
+    }
+    //=============================================================================
+    bool
+    resolveLookupNDDims(const Block&amp; b, const ValMap&amp; vars, const std::vector&lt;PortSig&gt;&amp; inSigs,
+        std::vector&lt;PortSig&gt;&amp; outSigs, std::string&amp; err)
+    {
+        nflow::BlockDescriptor bd(b, vars);
+        const int N = numDims(bd);
+        if (N &lt; 1) {
+            err = "Lookup_n-D requires NumberOfTableDimensions &gt;= 1";
+            return false;
+        }
+        size_t expected = 1;
+        for (int k = 0; k &lt; N; ++k) {
+            const std::vector&lt;double&gt; bp = bd.paramList(dimKey(k).c_str());
+            if (bp.size() &lt; 2) {
+                err = "Lookup_n-D requires at least 2 breakpoints per dimension";
+                return false;
+            }
+            if (!isStrictlyIncreasing(bp)) {
+                err = "Lookup_n-D breakpoints must be strictly increasing";
+                return false;
+            }
+            expected *= bp.size();
+        }
+        const std::vector&lt;double&gt; tbl = bd.paramList("Table");
+        if (tbl.size() != expected) {
+            err = "Lookup_n-D table size must equal the product of the breakpoint counts";
+            return false;
+        }
+        int w = 1;
+        for (const auto&amp; s : inSigs) {
+            w = std::max(w, s.width());
+        }
+        outSigs[0].setVector(w);
+        outSigs[0].type = SigType::Double;
+        return true;
+    }
+    //=============================================================================
+    // Shared spline helpers, emitted once per target when any lookup block in
+    // the model interpolates with a spline (same `once` key as the 2-D path).
+    static void
+    emitLookupNDShared(const BlockCodegenStateArgs&amp; a, bool rust)
+    {
+        nflow::BlockDescriptor bd(*a.block, *a.variables);
+        if (!lookupspline::isSpline(bd.paramStr("InterpMethod", "Linear point-slope"))) {
+            return;
+        }
+        if (!a.once("nflow:spline:helpers")) {
+            return;
+        }
+        lookupspline::emitSplineCodegenHelpers(a, rust);
+    }
+    //=============================================================================
+    BlockCodegenTemplate
+    getCodeGenCLookupND()
+    {
+        BlockCodegenTemplate t;
+        t.emitStep = [](const BlockCodegenArgs&amp; a) { emitLookupND(a, false); };
+        t.emitShared = [](const BlockCodegenStateArgs&amp; a) { emitLookupNDShared(a, false); };
+        return t;
+    }
+    //=============================================================================
+    BlockCodegenTemplate
+    getCodeGenRustLookupND()
+    {
+        BlockCodegenTemplate t;
+        t.emitStep = [](const BlockCodegenArgs&amp; a) { emitLookupND(a, true); };
+        t.emitShared = [](const BlockCodegenStateArgs&amp; a) { emitLookupNDShared(a, true); };
+        return t;
+    }
+    //=============================================================================
+} // namespace NFlow
+//=============================================================================
+} // namespace Nelson
+//=============================================================================
+</code></pre></details>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Examples</div>
+<div class="example">
+<div class="example-title">One-dimensional table: the value at 1.5 between the breakpoints 1 and 2.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',1.5)), struct('id','l','type','Lookup_n-D','inputs',1,'outputs',1,'params',struct('NumberOfTableDimensions',1,'BreakpointsForDimension1',[0 1 2 3 4],'Table',[0 1 4 9 16],'InterpMethod','Linear point-slope','ExtrapMethod','Linear')), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.connections={ struct('from','c','to','l','fromIndex',0,'toIndex',0), struct('from','l','to','w','fromIndex',0,'toIndex',0) };
+d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
+r=jsondecode(__nflow_simulate__(jsonencode(d)));</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>See Also</div>
+<div>
+<a class="see-also-link" href="../../nflow_blocks/lookup/LookupNDDirect.html">LookupNDDirect</a><a class="see-also-link" href="../../nflow_blocks/lookup/PreLookup.html">PreLookup</a><a class="see-also-link" href="../../nflow_blocks/lookup/Interpolation_n-D.html">Interpolation_n-D</a><a class="see-also-link" href="../../nflow_blocks/lookup/LookupTableDynamic.html">LookupTableDynamic</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Version History</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">1.0.0</td>
+<td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>replaces the former 1-D, 2-D and n-D lookup table blocks (see block_names); NumberOfTableDimensions selects the dimension</td>
+</tr>
+</table>
+</div>
+<!--Author: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Edit this page on GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

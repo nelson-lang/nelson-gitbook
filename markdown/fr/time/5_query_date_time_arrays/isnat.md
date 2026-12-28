@@ -1,6 +1,6 @@
 # isnat
 
-Teste les elements datetime not-a-time.
+Teste les éléments datetime not-a-time.
 
 ## 📝 Syntaxe
 
@@ -12,14 +12,14 @@ Teste les elements datetime not-a-time.
 
 ## 📤 Argument de sortie
 
-- output - Un tableau logique avec true lorsque les dates serie datetime sont NaN.
+- output - Un tableau logique avec true lorsque les dates série datetime sont NaN.
 
 ## 📄 Description
 
 
-Teste les elements datetime not-a-time. 
+Teste les éléments datetime not-a-time. 
 
-isnat rejette les entrees non datetime. C est le test de valeur manquante propre a datetime et il conserve la forme des donnees datetime. 
+isnat rejette les entrées non datetime. C est le test de valeur manquante propre a datetime et il conserve la forme des données datetime. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

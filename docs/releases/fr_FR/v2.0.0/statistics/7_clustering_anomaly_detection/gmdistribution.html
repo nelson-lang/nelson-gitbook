@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">gmdistribution</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Distribution de melange gaussien.</div></div>
+<div class="section syntax-section"><div class="subtitle">Distribution de mélange gaussien.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -35,15 +35,15 @@ R = random(gm, n)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>gmdistribution</b> cree un objet de modele de melange gaussien a partir des moyennes, matrices de covariance et proportions optionnelles des composantes.</p>
-    <p>L'objet prend en charge l'evaluation de densite avec <b>pdf</b>, les probabilites posterieures avec <b>posterior</b>, l'affectation par posteriori maximal avec <b>cluster</b> et l'echantillonnage aleatoire avec <b>random</b>.</p>
+    <p><b>gmdistribution</b> crée un objet de modèle de mélange gaussien à partir des moyennes, matrices de covariance et proportions optionnelles des composantes.</p>
+    <p>L'objet prend en charge l'évaluation de densité avec <b>pdf</b>, les probabilités posterieures avec <b>posterior</b>, l'affectation par posteriori maximal avec <b>cluster</b> et l'échantillonnage aléatoire avec <b>random</b>.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Creer et evaluer un melange a deux composantes.</div>
+<div class="example-title">Créer et évaluer un mélange a deux composantes.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">gm = gmdistribution([0; 10], cat(3, 1, 4), [0.25 0.75]);
 y = pdf(gm, [0; 10; 5])

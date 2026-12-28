@@ -63,7 +63,7 @@ Applies a first-order high-pass filter.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("cutoff");], [1], 
+  [#raw("Cutoff");], [1], 
 )
  #strong[Inspector Keys];
 
@@ -71,7 +71,7 @@ Applies a first-order high-pass filter.
 
  
 
-- #raw("cutoff"); #strong[Block Characteristics];
+- #raw("Cutoff"); #strong[Block Characteristics];
 
  
 
@@ -91,7 +91,7 @@ Applies a first-order high-pass filter.
 
 - INIT clears stored output and previous raw input.
 - OUTPUT emits the stored output. UPDATE applies the discrete high-pass update.
-- If cutoff is not positive, output is forced to 0. #strong[Equation or Rule];
+- If Cutoff is not positive, output is forced to 0. #strong[Equation or Rule];
 
  #latex("y_k = \\alpha\\,(y_{k-1} + u_k - u_{k-1})"); #strong[Extended Capabilities];
 
@@ -112,7 +112,7 @@ Applies a first-order high-pass filter.
 
 == See also
 
-#nlink(<nflow_blocks:continuous.lpf>)[lpf];, #nlink(<nflow_blocks:continuous.derivative>)[derivative];.
+#nlink(<nflow_blocks:continuous.lpf>)[lpf];, #nlink(<nflow_blocks:continuous.Derivative>)[Derivative];.
 
 == History
 

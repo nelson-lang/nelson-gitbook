@@ -2,7 +2,7 @@
 
 = pwelch <signal_processing:5_spectral_analysis.pwelch>
 
-Estimation spectrale par la methode de Welch.
+Estimation spectrale par la méthode de Welch.
 
 == Syntaxe
 
@@ -13,22 +13,22 @@ Estimation spectrale par la methode de Welch.
 
 == Argument d'entrée
 
-/ X: signal d'entree.
-/ window: vecteur de fenetre ou longueur.
-/ noverlap: nombre d'echantillons de recouvrement.
+/ X: signal d'entrée.
+/ window: vecteur de fenêtre ou longueur.
+/ noverlap: nombre d'échantillons de recouvrement.
 / NFFT: longueur de FFT.
-/ Fs: frequence d'echantillonnage.
+/ Fs: fréquence d'échantillonnage.
 / FREQRANGE: #raw("'onesided'");, #raw("'twosided'");, #raw("'centered'");, #raw("'half'"); ou #raw("'whole'");.
 / SPECTRUMTYPE: #raw("'psd'"); ou #raw("'power'");.
 
 == Argument de sortie
 
-/ Pxx: estimation spectrale moyennee.
-/ F: vecteur de frequences.
+/ Pxx: estimation spectrale moyennée.
+/ F: vecteur de fréquences.
 
 == Description
 
-#strong[pwelch]; estime un spectre en moyennant des periodogrammes de segments recouvrants.
+#strong[pwelch]; estime un spectre en moyennant des périodogrammes de segments recouvrants.
 
 
 == Exemples
@@ -39,7 +39,7 @@ Estimation spectrale par la methode de Welch.
 
 ``````
 
-Tracer la densite spectrale de puissance par la methode de Welch.
+Tracer la densité spectrale de puissance par la méthode de Welch.
 
 ``````matlab
 pwelch(sin((0:255)' * 0.1) + 0.5 * sin((0:255)' * 0.4), hamming(64), 32, 128, 1, 'centered');

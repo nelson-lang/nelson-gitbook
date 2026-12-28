@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">nelson.unittest.run</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Executer des tests avec le runner moderne.</div></div>
+<div class="section syntax-section"><div class="subtitle">Exécuter des tests avec le runner moderne.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -42,7 +42,7 @@ results = nelson.unittest.run(plan, Name, Value)
 </tr>
 <tr>
 <td class="param-name">Name, Value</td>
-<td>options d'execution : Workers, Timeout, StopOnFail, Retry, RetryOnlyOn, LogDir,
+<td>options d'exécution : Workers, Timeout, StopOnFail, Retry, RetryOnlyOn, LogDir,
         Format, OutputFile et Launcher.</td>
 </tr>
 </table>
@@ -58,7 +58,7 @@ results = nelson.unittest.run(plan, Name, Value)
 <tr>
 <td class="param-name">results</td>
 <td>structure TestRunResult avec status, summary, cases normalises, diagnostics,
-        registry et donnees brutes de compatibilite.</td>
+        registry et données brutes de compatibilité.</td>
 </tr>
 </table>
 </div>
@@ -66,27 +66,27 @@ results = nelson.unittest.run(plan, Name, Value)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>nelson.unittest.run</b> execute chaque test ou bench dans un processus enfant supervise. Il
-      n'existe pas de mode d'execution in-process pour les tests ou les benches.</p>
-    <p>Les tests et les benches s'executent par defaut dans des processus enfants separes. Un fichier peut
-      autoriser la reutilisation de processus avec le tag <b>&lt;--REUSE PROCESS--&gt;</b>.</p>
-    <p>Le superviseur natif utilise une file dynamique ponderee. Le tag optionnel
-      <b>&lt;--WEIGHT N--&gt;</b> donne la priorite aux fichiers plus lourds sans modifier leur ordre stable
+    <p><b>nelson.unittest.run</b> exécute chaque test ou bench dans un processus enfant supervise. Il
+      n'existe pas de mode d'exécution in-process pour les tests ou les benches.</p>
+    <p>Les tests et les benches s'exécutent par défaut dans des processus enfants séparés. Un fichier peut
+      autoriser la réutilisation de processus avec le tag <b>&lt;--REUSE PROCESS--&gt;</b>.</p>
+    <p>Le superviseur natif utilise une file dynamique pondérée. Le tag optionnel
+      <b>&lt;--WEIGHT N--&gt;</b> donne la priorité aux fichiers plus lourds sans modifier leur ordre stable
       d'affichage.</p>
-    <p>Le tag optionnel <b>&lt;--TIMEOUT N--&gt;</b> remplace le delai d'execution par fichier (en secondes)
-      pour un seul fichier ; l'option globale <b>Timeout</b>, lorsqu'elle est definie, reste
+    <p>Le tag optionnel <b>&lt;--TIMEOUT N--&gt;</b> remplace le délai d'exécution par fichier (en secondes)
+      pour un seul fichier ; l'option globale <b>Timeout</b>, lorsqu'elle est définie, reste
       prioritaire.</p>
-    <p>Les resultats sont affiches progressivement dans l'ordre de decouverte des que les resultats
-      precedents sont disponibles. Chaque ligne contient son statut et son temps d'execution.</p>
-    <p>Si un worker reutilisable crashe ou ne retourne aucun resultat, le runner relance une fois le test par
-      le chemin isole. Un timeout est rapporte directement.</p>
+    <p>Les résultats sont affichés progressivement dans l'ordre de découverte dès que les résultats
+      précédents sont disponibles. Chaque ligne contient son statut et son temps d'exécution.</p>
+    <p>Si un worker reutilisable crashe ou ne retourne aucun résultat, le runner relance une fois le test par
+      le chemin isole. Un timeout est rapporté directement.</p>
     <p>Sans tag GUI ou ADV-CLI, le launcher isole est <b>nelson-cli</b>, y compris lorsque le processus parent
       est graphique.</p>
-    <p>L'option <b>Launcher</b> choisit le backend graphique des tests tagues ADV-CLI : <b>'default'</b>
-      (les executables historiques) ou <b>'webview'</b>, qui execute ces tests via
+    <p>L'option <b>Launcher</b> choisit le backend graphique des tests tagués ADV-CLI : <b>'default'</b>
+      (les exécutables historiques) ou <b>'webview'</b>, qui exécute ces tests via
       <b>nelson-adv-cli --webview</b> afin que les figures soient rendues par le backend web headless
       (RenderWeb). Les tags CLI et GUI ne sont pas affectes. La valeur est aussi lue depuis la variable
-      d'environnement <b>NELSON_UNITTEST_LAUNCHER</b>, pratique en integration continue.</p>
+      d'environnement <b>NELSON_UNITTEST_LAUNCHER</b>, pratique en intégration continue.</p>
   </div>
 </div>
 <div class="section">

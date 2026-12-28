@@ -42,7 +42,7 @@ sysc = d2c(sysd, 'prewarp', w0)
 </tr>
 <tr>
 <td class="param-name">method</td>
-<td>Méthode de discrétisation : 'zoh', 'tustin', 'prewarp'
+<td>Méthode de discrétisation : 'zoh', 'foh', 'tustin', 'prewarp', 'matched'
       </td>
 </tr>
 <tr>
@@ -71,6 +71,7 @@ sysc = d2c(sysd, 'prewarp', w0)
 <div>
     <p>La fonction <b>sysc = d2c(sysd)</b> transforme un modèle de système dynamique en temps discret <b>sysd</b> en un modèle en temps continu, en utilisant un maintien d'ordre zéro sur les entrées.</p>
     <p>Par exemple, vous pouvez utiliser <b>sysc = d2c(sysd, method)</b> pour définir explicitement la méthode de conversion.</p>
+    <p><b>'matched'</b> demande un modèle à une entrée et une sortie.</p>
   </div>
 </div>
 <div class="section">

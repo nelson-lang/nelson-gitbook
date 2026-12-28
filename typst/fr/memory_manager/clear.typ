@@ -22,14 +22,14 @@ Efface une variable de l'espace de travail.
 
 == Argument d'entrée
 
-/ variable\_name: un vecteur de caracteres ou un scalaire string : nom de variable.
-/ -regexp: efface les variables de l'espace de travail courant dont le nom correspond a l'une des expressions regulieres.
+/ variable\_name: un vecteur de caractères ou un scalaire string : nom de variable.
+/ -regexp: efface les variables de l'espace de travail courant dont le nom correspond à l'une des expressions régulières.
 / global: clears all global variables.
 / all: clears all variables in all scopes
 / mex: clears all mex functions in all scopes
 / variables: clears all variables in current scope.
 / functions: clears cache of macros functions and associated persistent variables.
-/ classes: efface les variables classdef vivantes, les metadonnees classdef et le cache des methodes de classe generees.
+/ classes: efface les variables classdef vivantes, les métadonnées classdef et le cache des méthodes de classe générées.
 / function\_name: clears persistent variables of a function.
 / mexfunction\_name: clears mex function (see mexAtExit).
 
@@ -39,9 +39,13 @@ Supprime des variables de l'espace de travail courant ou d'une portée spécifi�
 
  À utiliser avec prudence : cette opération ne peut pas être annulée.
 
- #strong[clear('-regexp', ...)]; efface les variables de l'espace de travail courant dont le nom correspond a l'une des expressions regulieres donnees.
+ #strong[clear('-regexp', ...)]; efface les variables de l'espace de travail courant dont le nom correspond à l'une des expressions régulières données.
 
- #strong[clear classes]; efface les variables classdef vivantes et recharge les definitions classdef depuis le disque lors de la prochaine utilisation.
+ #strong[clear classes]; efface les variables classdef vivantes et recharge les définitions classdef depuis le disque lors de la prochaine utilisation.
+
+ #strong[clear]; avec un nom contenant #strong[\*]; ou #strong[?]; supprime toutes les variables correspondantes. Un nom qui ne correspond à rien est ignoré.
+
+ #strong[clear +pkg\/name]; relit la fonction de package pkg.name depuis le disque au prochain appel.
 
 
 == Exemples
@@ -54,7 +58,7 @@ who
 exist('A', 'var')
 ``````
 
-Effacer des variables avec une expression reguliere.
+Effacer des variables avec une expression régulière.
 
 ``````matlab
 MonValue = 1;
@@ -64,7 +68,7 @@ clear('-regexp', '^Mon', '^Tue')
 who
 ``````
 
-Recharger une definition classdef depuis le disque.
+Recharger une définition classdef depuis le disque.
 
 ``````matlab
 clear classes

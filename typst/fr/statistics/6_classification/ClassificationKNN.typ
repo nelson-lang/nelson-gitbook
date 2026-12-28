@@ -2,7 +2,7 @@
 
 = ClassificationKNN <statistics:6_classification.ClassificationKNN>
 
-Modele de classification par k plus proches voisins.
+Modèle de classification par k plus proches voisins.
 
 == Syntaxe
 
@@ -13,21 +13,21 @@ Modele de classification par k plus proches voisins.
 
 == Argument d'entrée
 
-/ X: matrice numerique : les lignes sont les observations et les colonnes sont les predicteurs.
-/ Y: vecteur : etiquettes de classes, une etiquette pour chaque ligne de X.
-/ Name, Value: arguments nom-valeur optionnels acceptes par la fonction d'ajustement correspondante.
+/ X: matrice numérique : les lignes sont les observations et les colonnes sont les prédicteurs.
+/ Y: vecteur : étiquettes de classes, une étiquette pour chaque ligne de X.
+/ Name, Value: arguments nom-valeur optionnels acceptés par la fonction d'ajustement correspondante.
 
 == Argument de sortie
 
-/ mdl: objet modele de classification renvoye par la fonction d'ajustement.
-/ label: etiquettes de classes predites pour de nouvelles observations.
-/ score: scores de classes ou valeurs apparentees aux probabilites a posteriori lorsque le modele les fournit.
+/ mdl: objet modèle de classification renvoyé par la fonction d'ajustement.
+/ label: étiquettes de classes prédites pour de nouvelles observations.
+/ score: scores de classes ou valeurs apparentées aux probabilités a posteriori lorsque le modèle les fournit.
 
 == Description
 
-ClassificationKNN stocke un classifieur par plus proches voisins avec ses predicteurs d'apprentissage, ses etiquettes, sa distance et son nombre de voisins.
+ClassificationKNN stocke un classifieur par plus proches voisins avec ses prédicteurs d'apprentissage, ses étiquettes, sa distance et son nombre de voisins.
 
- Creez cet objet avec fitcknn. Utilisez predict pour classer des observations a partir de leurs voisins les plus proches.
+ Créez cet objet avec fitcknn. Utilisez predict pour classer des observations à partir de leurs voisins les plus proches.
 
 
 == Fonction(s) utilisée(s)
@@ -36,7 +36,7 @@ fitcknn predict
 
 == Exemple
 
-Entrainer un classifieur par plus proches voisins et classer deux observations.
+Entraîner un classifieur par plus proches voisins et classer deux observations.
 
 ``````matlab
 X = [0 0; 0 1; 1 0; 5 5; 5 6; 6 5];

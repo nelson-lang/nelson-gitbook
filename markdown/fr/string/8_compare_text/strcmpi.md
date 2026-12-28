@@ -18,7 +18,7 @@ Comparaison de chaînes (insensible à la casse).
 ## 📄 Description
 
 
-<b>strcmpi</b> compares two strings (case insensitive).
+<b>strcmpi</b> comparés two strings (case insensitive).
 
 ## 💡 Exemple
 

@@ -53,6 +53,7 @@
     - [filtord](4_digital_filters/filtord.md)
     - [fir1](4_digital_filters/fir1.md)
     - [fir2](4_digital_filters/fir2.md)
+    - [freqspace](4_digital_filters/freqspace.md)
     - [freqz](4_digital_filters/freqz.md)
     - [grpdelay](4_digital_filters/grpdelay.md)
     - [impz](4_digital_filters/impz.md)

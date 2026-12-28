@@ -5,7 +5,7 @@
 
 #block-icon(image("IdealSwitch.svg"))
 
-Interrupteur ideal : commande \> 0.5 -\> court-circuit ferme, sinon ouvert (i \= 0).
+Interrupteur idéal : commande \> 0.5 -\> court-circuit fermé, sinon ouvert (i \= 0).
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Interrupteur ideal : commande \> 0.5 -\> court-circuit ferme, sinon ouvert (i \=
 
 == Argument d'entrée
 
-/ broches physiques: 2 broche(s) physique(s) non orientee(s) ; 1 entree(s) de signal.
+/ broches physiques: 2 broche(s) physique(s) non orientée(s) ; 1 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Interrupteur ideal : commande \> 0.5 -\> court-circuit ferme, sinon ouvert (i \=
 
 == Description
 
-Composant acausal (Electrique (acausal)). Interrupteur ideal : commande \> 0.5 -\> court-circuit ferme, sinon ouvert (i \= 0).
+Composant acausal (Électrique (acausal)). Interrupteur idéal : commande \> 0.5 -\> court-circuit fermé, sinon ouvert (i \= 0).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Electrique (acausal)], 
+  [Bibliothèque], [Électrique (acausal)], 
   [Type], [#raw("IdealSwitch");], 
-  [Libelle], [IdealSwitch], 
-  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [IdealSwitch], 
+  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

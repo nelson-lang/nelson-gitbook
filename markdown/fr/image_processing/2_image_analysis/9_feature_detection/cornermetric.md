@@ -1,6 +1,6 @@
 # cornermetric
 
-Calcule une metrique de force de coin.
+Calcule une métrique de force de coin.
 
 ## 📝 Syntaxe
 
@@ -10,21 +10,21 @@ Calcule une metrique de force de coin.
 
 ## 📥 Argument d'entrée
 
-- I - Image d'entree en niveaux de gris ou RGB.
-- method - Methode de metrique de coin : Harris ou Minimum Eigenvalue.
+- I - Image d'entrée en niveaux de gris ou RGB.
+- method - Méthode de métrique de coin : Harris ou Minimum Eigenvalue.
 
 ## 📤 Argument de sortie
 
-- C - Image de metrique de coin.
+- C - Image de métrique de coin.
 
 ## 📄 Description
 
 
-cornermetric calcule une reponse de coins 2-D a partir des gradients d'image lisses par une fenetre gaussienne. Les options prises en charge sont FilterSize et SensitivityFactor.
+cornermetric calcule une réponse de coins 2-D à partir des gradients d'image lisses par une fenêtre gaussienne. Les options prises en charge sont FilterSize et SensitivityFactor.
 
 ## 💡 Exemple
 
-Afficher une metrique de coins Harris
+Afficher une métrique de coins Harris
 
 ```matlab
 I=zeros(64,64); I(18:46,18:46)=1;

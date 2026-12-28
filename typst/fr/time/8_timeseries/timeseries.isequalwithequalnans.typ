@@ -2,7 +2,7 @@
 
 = timeseries.isequalwithequalnans <time:8_timeseries.timeseries.isequalwithequalnans>
 
-Compare des objets timeseries en considerant comme egales les valeurs numeriques manquantes.
+Compare des objets timeseries en considérant comme égales les valeurs numériques manquantes.
 
 == Syntaxe
 
@@ -11,15 +11,15 @@ Compare des objets timeseries en considerant comme egales les valeurs numeriques
 == Argument d'entrée
 
 / ts1: Premier objet timeseries.
-/ ts2: Objet timeseries a comparer.
+/ ts2: Objet timeseries à comparer.
 
 == Argument de sortie
 
-/ tf: Resultat logique de la comparaison.
+/ tf: Résultat logique de la comparaison.
 
 == Description
 
-#strong[isequalwithequalnans]; Compare des objets timeseries et considere comme egales les valeurs numeriques manquantes correspondantes.
+#strong[isequalwithequalnans]; Compare des objets timeseries et considère comme égales les valeurs numériques manquantes correspondantes.
 
 
 == Exemple

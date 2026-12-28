@@ -33,33 +33,33 @@ python -m pip install -e chemin/vers/nelson/modules/python_engine/resources/pyth
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      L'API Nelson Engine pour Python est fournie comme un paquet Python nomme
+      L'API Nelson Engine pour Python est fournie comme un paquet Python nommé
       <b>nelson</b>. Elle fournit <b>nelson.engine</b> et les classes de tableaux
       Python compatibles avec Nelson.</p>
     <p>
       Installez le paquet dans l'environnement Python qui appellera Nelson. Depuis
-      un arbre source ou de compilation Nelson, le repertoire du paquet est
+      un arbre source ou de compilation Nelson, le répertoire du paquet est
       <b>modules/python_engine/resources/python</b>.</p>
     <p>
-      Le paquet Python contient uniquement l'API Python. La bibliotheque native
-      Nelson engine doit aussi etre disponible depuis une installation Nelson ou
-      depuis la sortie de compilation. Si la decouverte automatique echoue,
-      definissez <b>NELSON_ROOT</b> vers le repertoire racine de Nelson, ou
-      definissez <b>NELSON_ENGINE_LIBRARY</b> vers le chemin complet de la
-      bibliotheque engine.</p>
+      Le paquet Python contient uniquement l'API Python. La bibliothèque native
+      Nelson engine doit aussi être disponible depuis une installation Nelson ou
+      depuis la sortie de compilation. Si la découverte automatique échoue,
+      définissez <b>NELSON_ROOT</b> vers le répertoire racine de Nelson, ou
+      définissez <b>NELSON_ENGINE_LIBRARY</b> vers le chemin complet de la
+      bibliothèque engine.</p>
     <p>
-      Dans un arbre de compilation Windows, la bibliotheque engine est souvent
+      Dans un arbre de compilation Windows, la bibliothèque engine est souvent
       <b>bin/x64/libnlsEngine.dll</b>. Sous Linux, elle est souvent
       <b>libnlsEngine.so</b>, et sous macOS <b>libnlsEngine.dylib</b>.</p>
     <p>
-      Les paquets optionnels comme NumPy et pandas ne sont pas necessaires pour
+      Les paquets optionnels comme NumPy et pandas ne sont pas nécessaires pour
       importer le paquet engine, mais ils activent des conversions plus fideles
       pour les tableaux et les tables.</p>
     <p>
-      Si l'environnement Python n'a pas acces au reseau pendant l'installation,
-      verifiez d'abord que <b>setuptools</b> et <b>wheel</b> sont deja installes,
-      puis utilisez <b>--no-build-isolation</b> pour eviter que pip telecharge les
-      dependances de construction dans un environnement temporaire.</p>
+      Si l'environnement Python n'a pas accès au réseau pendant l'installation,
+      vérifiez d'abord que <b>setuptools</b> et <b>wheel</b> sont déjà installés,
+      puis utilisez <b>--no-build-isolation</b> pour éviter que pip télécharge les
+      dépendances de construction dans un environnement temporaire.</p>
   </div>
 </div>
 <div class="section">
@@ -74,7 +74,7 @@ python -m pip install .\modules\python_engine\resources\python</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Installer en mode editable pour le developpement.</div>
+<div class="example-title">Installer en mode editable pour le développement.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">cd D:\Developpements\Github\nelson-lang\nelson
 python -m pip install -e .\modules\python_engine\resources\python</code></pre>
@@ -91,7 +91,7 @@ python -m pip install --no-build-isolation .\modules\python_engine\resources\pyt
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser le paquet installe depuis un autre dossier.</div>
+<div class="example-title">Utiliser le paquet installé depuis un autre dossier.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">$env:NELSON_ROOT = "D:\Developpements\Github\nelson-lang\nelson"
 python -c "import nelson.engine; eng = nelson.engine.start_nelson(); print(eng.sqrt(4.0)); eng.quit()"</code></pre>
@@ -99,7 +99,7 @@ python -c "import nelson.engine; eng = nelson.engine.start_nelson(); print(eng.s
 </div>
 </div>
 <div class="example">
-<div class="example-title">Indiquer directement la bibliotheque engine.</div>
+<div class="example-title">Indiquer directement la bibliothèque engine.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">$env:NELSON_ENGINE_LIBRARY = "D:\Developpements\Github\nelson-lang\nelson\bin\x64\libnlsEngine.dll"
 python -c "import nelson.engine; eng = nelson.engine.start_nelson(); print(eng.sqrt(4.0)); eng.quit()"</code></pre>
@@ -116,7 +116,7 @@ python -c "import nelson.engine; eng = nelson.engine.start_nelson(); print(eng.s
 </div>
 </div>
 <div class="example">
-<div class="example-title">Installer les dependances de conversion optionnelles.</div>
+<div class="example-title">Installer les dépendances de conversion optionnelles.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">python -m pip install numpy pandas</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>

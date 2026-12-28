@@ -1,6 +1,6 @@
 # phasez
 
-Reponse en phase d'un filtre numerique.
+Réponse en phase d'un filtre numérique.
 
 ## 📝 Syntaxe
 
@@ -12,20 +12,20 @@ Reponse en phase d'un filtre numerique.
 
 ## 📥 Argument d'entrée
 
-- B - coefficients du numerateur.
-- A - coefficients du denominateur.
-- N - nombre de frequences.
-- Fs - frequence d'echantillonnage.
+- B - coefficients du numérateur.
+- A - coefficients du dénominateur.
+- N - nombre de fréquences.
+- Fs - fréquence d'échantillonnage.
 
 ## 📤 Argument de sortie
 
-- P - phase deroulee.
-- W, F - vecteur de frequences.
+- P - phase déroulée.
+- W, F - vecteur de fréquences.
 
 ## 📄 Description
 
 
-<b>phasez</b> calcule la phase deroulee de la reponse frequentielle retournee par freqz.
+<b>phasez</b> calcule la phase déroulée de la réponse fréquentielle retournée par freqz.
 
 ## 💡 Exemple
 

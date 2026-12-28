@@ -1,6 +1,6 @@
 # asserts.lessOrEqual
 
-Verifie que chaque valeur est inferieure ou egale a une limite.
+Vérifie que chaque valeur est inférieure ou égale à une limite.
 
 ## 📝 Syntaxe
 
@@ -9,24 +9,24 @@ Verifie que chaque valeur est inferieure ou egale a une limite.
 
 ## 📥 Argument d'entrée
 
-- value - Scalaire ou tableau reel numerique ou logique.
-- limit - Scalaire ou tableau reel numerique ou logique. L'expansion scalaire est supportee.
+- value - Scalaire ou tableau réel numérique ou logique.
+- limit - Scalaire ou tableau réel numérique ou logique. L'expansion scalaire est supportée.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsque value <= limit pour chaque element compare. 
+L'assertion réussit lorsque value <= limit pour chaque élément comparé. 
 
-Les tableaux doivent avoir les memes dimensions sauf si une entree est scalaire.
+Les tableaux doivent avoir les mêmes dimensions sauf si une entrée est scalaire.
 
 ## 💡 Exemples
 
-Element-wise comparison
+Élément-wise comparison
 
 ```matlab
 asserts.lessOrEqual([1 2], [1 2]);

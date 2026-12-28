@@ -2,7 +2,7 @@
 
 = rmprop <table:4_sort_filter_rearrange.rmprop>
 
-Supprime une propriete personnalisee d'une table.
+Supprime une propriété personnalisée d'une table.
 
 == Syntaxe
 
@@ -10,21 +10,21 @@ Supprime une propriete personnalisee d'une table.
 
 == Argument d'entrée
 
-/ TA: Table d'entree.
-/ name: Nom de la propriete personnalisee.
+/ TA: Table d'entrée.
+/ name: Nom de la propriété personnalisée.
 
 == Argument de sortie
 
-/ TB: Table avec propriete personnalisee supprimee.
+/ TB: Table avec propriété personnalisée supprimée.
 
 == Description
 
-#strong[rmprop]; supprime une propriete personnalisee de #strong[T.Properties.CustomProperties];.
+#strong[rmprop]; supprime une propriété personnalisée de #strong[T.Properties.CustomProperties];.
 
 
 == Exemple
 
-Supprimer une propriete personnalisee
+Supprimer une propriété personnalisée
 
 ``````matlab
 T = table([1; 2], 'VariableNames', {'A'});

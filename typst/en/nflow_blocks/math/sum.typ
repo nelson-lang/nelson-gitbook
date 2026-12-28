@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= sum <nflow_blocks:math.sum>
+= Sum <nflow_blocks:math.Sum>
 
 
-#block-icon(image("sum.svg"))
+#block-icon(image("Sum.svg"))
 
 Adds connected inputs with configurable signs.
 
 == Syntax
 
-- #raw("Block type: sum");
+- #raw("Block type: Sum");
 
 == Input argument
 
@@ -29,12 +29,14 @@ Adds connected inputs with configurable signs.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Math blocks], 
-  [Type], [#raw("sum");], 
+  [Type], [#raw("Sum");], 
   [Label], [Sum], 
 )
   #strong[Description];
 
- Adds up several inputs with optional signs per input.
+ Adds up several inputs with optional signs per input. The spacer #raw("|"); only places the ports on the icon: #raw("\"|+-\""); is the same as #raw("\"+-\"");.
+
+ With one input (#raw("Inputs"); #raw("\"+\""); or 1), the block adds the elements of that input: the output is a scalar.
 
  #strong[Ports];
 
@@ -65,7 +67,7 @@ Adds connected inputs with configurable signs.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("signs");], [\[1, 1, 1\]], 
+  [#raw("Inputs");], [+++], 
 )
  #strong[Inspector Keys];
 
@@ -73,13 +75,13 @@ Adds connected inputs with configurable signs.
 
  
 
-- #raw("signs"); #strong[Block Characteristics];
+- #raw("Inputs"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [sum], 
+  [Block type], [Sum], 
   [Family], [Math blocks], 
   [Rendered size], [20 x 20], 
   [Phases], [ALGEBRAIC], 
@@ -92,7 +94,7 @@ Adds connected inputs with configurable signs.
  
 
 - Algebraic block.
-- signs provides one sign per input; missing signs default to +1, and unconnected ports are skipped. #strong[Equation or Rule];
+- Inputs provides one sign per input; missing signs default to +1, and unconnected ports are skipped. #strong[Equation or Rule];
 
  #latex("y = \\sum_i sign_i\\,u_i"); #strong[Extended Capabilities];
 
@@ -108,12 +110,12 @@ Adds connected inputs with configurable signs.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/math/sum.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/math/Sum.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:math.gain>)[gain];, #nlink(<nflow_blocks:math.bias>)[bias];, #nlink(<nflow_blocks:math.negate>)[negate];.
+#nlink(<nflow_blocks:math.Gain>)[Gain];, #nlink(<nflow_blocks:math.Bias>)[Bias];, #nlink(<nflow_blocks:math.UnaryMinus>)[UnaryMinus];.
 
 == History
 
@@ -121,6 +123,7 @@ Adds connected inputs with configurable signs.
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [replaces the former sum of elements block (see block\_names): one input with Inputs "+"],
 )
 
 // Author: Allan CORNET

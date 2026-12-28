@@ -6,14 +6,14 @@ Vue d'ensemble du recalage d'images.
 
 == Description
 
-Le recalage d'images aligne une image mobile sur une image fixe en estimant une transformation geometrique puis en reechantillonnant l'image mobile sur la grille cible.
+Le recalage d'images aligne une image mobile sur une image fixe en estimant une transformation géométrique puis en rééchantillonnant l'image mobile sur la grille cible.
 
- Utilisez #strong[imregconfig]; pour creer les reglages de recalage, #strong[imregcorr]; pour les estimations par correlation de phase, #strong[imregtform]; pour estimer une transformation, #strong[imregister]; pour le recalage direct et #strong[imwarp]; pour appliquer explicitement les transformations.
+ Utilisez #strong[imregconfig]; pour créer les réglages de recalage, #strong[imregcorr]; pour les estimations par corrélation de phase, #strong[imregtform]; pour estimer une transformation, #strong[imregister]; pour le recalage direct et #strong[imwarp]; pour appliquer explicitement les transformations.
 
 
 == Exemple
 
-Recaler une image translatee.
+Recaler une image translatée.
 
 ``````matlab
 I = zeros(32, 32);

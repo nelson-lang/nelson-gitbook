@@ -20,7 +20,7 @@ Produit mobile.
 ## 📄 Description
 
 
-<b>movprod</b> calcule les produits sur une fenetre mobile centree.
+<b>movprod</b> calcule les produits sur une fenêtre mobile centrée.
 
 ## 💡 Exemple
 

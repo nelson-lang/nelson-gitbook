@@ -1,6 +1,6 @@
 # clearpoints
 
-Effacer les points d'une ligne animee.
+Effacer les points d'une ligne animée.
 
 ## 📝 Syntaxe
 
@@ -13,7 +13,7 @@ Effacer les points d'une ligne animee.
 ## 📄 Description
 
 
-<b>clearpoints</b> supprime toutes les coordonnees stockees dans une ligne animee et rafraichit la figure parente.
+<b>clearpoints</b> supprime toutes les coordonnées stockées dans une ligne animée et rafraîchit la figure parente.
 
 ## 💡 Exemple
 

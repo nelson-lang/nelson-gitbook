@@ -14,7 +14,7 @@ Each identifier is stable and can be used in configuration files or in local sup
 | NLS0001 | error | Syntax | Syntax, lexical, input, or read error. The source file cannot be parsed or cannot be read. | 
 | NLS0002 | warning | Naming | The main function or class name differs from the source file name. | 
 | NLS0003 | warning | Flow | Code can never run: after **return**, **break**, **continue**, **error(id, message)**, **rethrow**, or **throw** in the current block, in a branch under a constant **false** condition or after an **if true** branch, and after a **while true** loop without **break**. | 
-| NLS0004 | info | Dataflow | A local variable is assigned but is never used afterwards. The analyzer ignores text inside comments and character vectors, does not count the left side of an assignment as a use, and skips this rule when dynamic assignment patterns make the local dataflow ambiguous. | 
+| NLS0004 | info | Dataflow | A local variable is assigned but is never used afterwards, or a value assigned to it is overwritten or left unread on every path that follows, loops and try/catch blocks included. A field assignment is not reported because it may update a handle object. The analyzer ignores text inside comments and character vectors, does not count the left side of an assignment as a use, and skips this rule when dynamic assignment patterns make the local dataflow ambiguous. | 
 | NLS0005 | warning | Dataflow | A local variable is used before its first local assignment in a conservative, simple dataflow case. | 
 | NLS0006 | warning | Dataflow | A declared output argument is not assigned by the function body. | 
 | NLS0007 | info | Dataflow | An input argument is never used by the function body. | 

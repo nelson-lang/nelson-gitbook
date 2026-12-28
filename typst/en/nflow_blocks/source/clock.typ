@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= clock <nflow_blocks:source.clock>
+= Clock <nflow_blocks:source.Clock>
 
 
-#block-icon(image("clock.svg"))
+#block-icon(image("Clock.svg"))
 
 Outputs the current simulation time.
 
 == Syntax
 
-- #raw("Block type: clock");
+- #raw("Block type: Clock");
 
 == Output argument
 
@@ -25,7 +25,7 @@ Outputs the current simulation time.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Source blocks], 
-  [Type], [#raw("clock");], 
+  [Type], [#raw("Clock");], 
   [Label], [Clock], 
 )
   #strong[Description];
@@ -54,8 +54,8 @@ Outputs the current simulation time.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("displayTime");], [false], 
-  [#raw("decimation");], [10], 
+  [#raw("DisplayTime");], [false], 
+  [#raw("Decimation");], [10], 
 )
  #strong[Inspector Keys];
 
@@ -63,14 +63,14 @@ Outputs the current simulation time.
 
  
 
-- #raw("displayTime");
-- #raw("decimation"); #strong[Block Characteristics];
+- #raw("DisplayTime");
+- #raw("Decimation"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [clock], 
+  [Block type], [Clock], 
   [Family], [Source blocks], 
   [Rendered size], [80 x 80], 
   [Phases], [OUTPUT], 
@@ -84,7 +84,7 @@ Outputs the current simulation time.
 
 - OUTPUT block with no inputs.
 - Writes ctx.t directly to the output.
-- displayTime and decimation affect icon display only. #strong[Equation or Rule];
+- DisplayTime and Decimation affect icon display only. #strong[Equation or Rule];
 
  #latex("y = t"); #strong[Extended Capabilities];
 
@@ -100,12 +100,12 @@ Outputs the current simulation time.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/source/clock.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/source/Clock.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:source.ramp>)[ramp];, #nlink(<nflow_blocks:source.sine>)[sine];.
+#nlink(<nflow_blocks:source.Ramp>)[Ramp];, #nlink(<nflow_blocks:source.Sin>)[Sin];.
 
 == History
 

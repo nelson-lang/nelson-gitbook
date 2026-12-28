@@ -1,6 +1,6 @@
 # asserts.class
 
-Verifie qu'une valeur a la classe attendue.
+Vérifie qu'une valeur a la classe attendue.
 
 ## 📝 Syntaxe
 
@@ -9,20 +9,20 @@ Verifie qu'une valeur a la classe attendue.
 
 ## 📥 Argument d'entrée
 
-- value - Valeur a tester.
-- expectedClass - Nom de classe attendu sous forme de vecteur de caracteres ou scalaire string.
+- value - Valeur à tester.
+- expectedClass - Nom de classe attendu sous forme de vecteur de caractères ou scalaire string.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsque class(value) correspond a expectedClass. 
+L'assertion réussit lorsque class(value) correspond à expectedClass. 
 
-Utiliser asserts.type pour accepter une classe parmi plusieurs classes autorisees.
+Utiliser asserts.type pour accepter une classe parmi plusieurs classes autorisées.
 
 ## 💡 Exemples
 

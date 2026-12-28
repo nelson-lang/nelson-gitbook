@@ -47,6 +47,7 @@ uiopen(filter, option)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>uiopen asks for a file and loads it into the caller workspace using the existing load behavior.</p>
+    <p>An <b>.m</b> file opens in the editor. An <b>.nflow</b> model, or a file whose extension has a model importer registered with <b>NFlow.registerImporter</b> (for example an <b>.ssp</b> archive), opens in the nflow editor through <b>open_system</b>. Other model file formats (<b>.slx</b>, <b>.mdl</b>) without an importer are refused with an error.</p>
   </div>
 </div>
 <div class="section">
@@ -90,6 +91,10 @@ uicontrol(f, 'Style', 'pushbutton', 'String', 'Cancel', 'Position', [304 28 70 2
 <tr>
 <td class="version">2.0.0</td>
 <td>Updated dialog API help.</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>.nflow models and the files of registered model importers open through open_system.</td>
 </tr>
 </table>
 </div>

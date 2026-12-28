@@ -9,7 +9,7 @@ Exponentielle matricielle pour une matrice réelle, avec estimation de précisio
 ## 📥 Argument d'entrée
 
 - BALANC - Spécifie si une transformation d'équilibrage (réalisée par MB04MD) est requise : = 'N' : ne pas utiliser d'équilibrage ; = 'S' : utiliser l'équilibrage (mise à l'échelle).
-- NDIAG - L'ordre spécifié de l'approximation de Pade diagonale. À défaut d'information, NDIAG = 9. NDIAG ne doit pas dépasser 15. NDIAG ≥ 1.
+- NDIAG - L'ordre spécifié de l'approximation de Padé diagonale. À défaut d'information, NDIAG = 9. NDIAG ne doit pas dépasser 15. NDIAG ≥ 1.
 - DELTA - La valeur scalaire delta du problème.
 - A\_IN - La partie principale N-by-N de ce tableau doit contenir la matrice A du problème.
 
@@ -19,7 +19,7 @@ Exponentielle matricielle pour une matrice réelle, avec estimation de précisio
 - MDIG - Le nombre minimal de chiffres exacts dans la norme 1 de exp(A\*delta).
 - IDIG - Le nombre de chiffres exacts dans la norme 1 de exp(A\*delta) au niveau de confiance 95%.
 - IWARN - = 0 : pas d'avertissement ; = 1 : si MDIG = 0 et IDIG >0, avertissement d'inexactitude possible (l'exponentielle a été calculée) ; = 2 : si MDIG = 0 et IDIG = 0, avertissement d'inexactitude sévère (l'exponentielle a été calculée) ; = 3 : si l'équilibrage a été demandé mais a échoué à réduire la norme et n'a pas été utilisé.
-- INFO - = 0 : sortie réussie ; = 1 : si la norme de A\*delta (après équilibrage éventuel) est trop grande pour obtenir un résultat précis ; = 2 : si la matrice de coefficients (dénominateur de l'approximation de Pade) est exactement singulière ; essayer une autre valeur de NDIAG ; = 3 : si l'exponentielle solution débordera, possiblement dû à une valeur DELTA trop grande ; les calculs ont été interrompus prématurément.
+- INFO - = 0 : sortie réussie ; = 1 : si la norme de A\*delta (après équilibrage éventuel) est trop grande pour obtenir un résultat précis ; = 2 : si la matrice de coefficients (dénominateur de l'approximation de Padé) est exactement singulière ; essayer une autre valeur de NDIAG ; = 3 : si l'exponentielle solution débordera, possiblement dû à une valeur DELTA trop grande ; les calculs ont été interrompus prématurément.
 
 ## 📄 Description
 

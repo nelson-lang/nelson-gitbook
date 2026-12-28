@@ -2,7 +2,7 @@
 
 = fir2 <signal_processing:4_digital_filters.fir2>
 
-Conception de filtre FIR par echantillonnage frequentiel.
+Conception de filtre FIR par échantillonnage fréquentiel.
 
 == Syntaxe
 
@@ -12,17 +12,17 @@ Conception de filtre FIR par echantillonnage frequentiel.
 == Argument d'entrée
 
 / N: ordre du filtre.
-/ F: points de frequence normalises.
-/ M: amplitudes desirees.
-/ window: vecteur de fenetre.
+/ F: points de fréquence normalises.
+/ M: amplitudes désirées.
+/ window: vecteur de fenêtre.
 
 == Argument de sortie
 
-/ B: coefficients FIR du numerateur.
+/ B: coefficients FIR du numérateur.
 
 == Description
 
-#strong[fir2]; concoit un filtre FIR a phase lineaire depuis une reponse frequentielle arbitraire.
+#strong[fir2]; conçoit un filtre FIR a phase linéaire depuis une réponse fréquentielle arbitraire.
 
 
 == Exemple

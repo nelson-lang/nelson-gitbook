@@ -1,6 +1,6 @@
 # delimitedTextImportOptions
 
-Creer des options pour importer des donnees texte delimitees.
+Créer des options pour importer des données texte délimitées.
 
 ## 📝 Syntaxe
 
@@ -18,7 +18,7 @@ Creer des options pour importer des donnees texte delimitees.
 ## 📄 Description
 
 
-<b>delimitedTextImportOptions</b> cree un objet d'options d'importation pour les fichiers texte delimites.
+<b>delimitedTextImportOptions</b> crée un objet d'options d'importation pour les fichiers texte délimités.
 
 ## 💡 Exemple
 

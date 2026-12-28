@@ -11,9 +11,9 @@ Impose des minima regionaux aux pixels marqueurs.
 
 == Argument d'entrée
 
-/ I: Image 2-D reelle finie.
-/ BW: Masque binaire de marqueurs de meme taille que I.
-/ conn: Connectivite, soit 4, 8, ou une matrice 3-by-3 equivalente.
+/ I: Image 2-D réelle finie.
+/ BW: Masque binaire de marqueurs de même taille que I.
+/ conn: Connectivité, soit 4, 8, ou une matrice 3-by-3 équivalente.
 
 == Argument de sortie
 
@@ -21,7 +21,7 @@ Impose des minima regionaux aux pixels marqueurs.
 
 == Description
 
-imimposemin modifie une image pour que les pixels marqueurs deviennent les minima les plus bas. Cette operation est utile avant watershed quand des marqueurs connus doivent initialiser les bassins.
+imimposemin modifie une image pour que les pixels marqueurs deviennent les minima les plus bas. Cette opération est utile avant watershed quand des marqueurs connus doivent initialiser les bassins.
 
 
 == Exemple

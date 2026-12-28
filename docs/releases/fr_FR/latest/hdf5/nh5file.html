@@ -1,0 +1,180 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>nh5file</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">nh5file</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Charge et sauvegarde des parties de variables d'un fichier .nh5.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">m = nh5file(filename)
+m = nh5file(filename, 'Writable', isWritable)
+value = m.name
+value = m.name(i1, ..., iN)
+m.name = value
+m.name(i1, ..., iN) = value
+sz = size(m, name)
+[d1, ..., dN] = size(m, name)
+d = size(m, name, dim)
+names = who(m, pattern1, ..., patternN)
+info = whos(m, pattern1, ..., patternN)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">filename</td>
+<td>vecteur de caractères ou chaîne scalaire : nom du fichier .nh5. Sans extension, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">.nh5</code> est ajouté. Un nom relatif est cherché dans le dossier courant, puis dans le chemin de recherche.</td>
+</tr>
+<tr>
+<td class="param-name">isWritable</td>
+<td>scalaire logique : autorise ou interdit la sauvegarde par l'objet. Par défaut <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">false</code> pour un fichier existant et <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">true</code> pour un nouveau fichier.</td>
+</tr>
+<tr>
+<td class="param-name">i1, ..., iN</td>
+<td>un indice par dimension : un entier positif, un intervalle croissant à pas constant comme <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">10:2:50</code>, ou <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">:</code>.</td>
+</tr>
+<tr>
+<td class="param-name">pattern1, ..., patternN</td>
+<td>noms de variables, avec le joker <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">*</code>, ou <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'-regexp'</code> suivi d'expressions régulières.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">m</td>
+<td>objet handle <b>nelson.io.Nh5File</b> connecté au fichier.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p><b>nh5file</b> crée un objet connecté à un fichier .nh5. Aucune donnée n'est lue à la création de l'objet. Les variables du fichier sont accessibles avec la syntaxe point, comme les champs d'une structure.</p>
+    <p><b>m.name</b> charge la variable entière. <b>m.name(i1, ..., iN)</b> charge seulement le bloc sélectionné : les variables numériques, caractères et logiques sont lues directement dans le fichier, un bloc d'une grande variable est donc lu sans charger la variable. Les autres classes chargent la variable entière avant de l'indexer.</p>
+    <p>Les variables compressées sont sauvegardées par blocs (chunks) d'au plus 512 Ko, et un bloc ne lit que les chunks qu'il traverse. Les fichiers sauvegardés par des versions plus anciennes gardent chaque variable compressée dans un seul chunk : les blocs sont toujours lus et écrits correctement, mais chaque accès décompresse la variable entière. Sauvegarder à nouveau un tel fichier le découpe en chunks.</p>
+    <p><b>m.name = value</b> ajoute ou remplace une variable. <b>m.name(i1, ..., iN) = value</b> modifie un bloc. Un bloc à l'intérieur d'une variable numérique, caractère ou logique est écrit sur place. Un bloc hors de la taille courante agrandit la variable, complétée par des zéros. Une nouvelle variable est créée avec la classe de la valeur affectée. <b>m.name(i1, ..., iN) = []</b> supprime les éléments sélectionnés.</p>
+    <p>Si le fichier n'existe pas, il est créé au format .nh5 lors de la première affectation.</p>
+    <p>L'objet a une propriété, <b>Properties</b>, avec deux champs :</p>
+    <ul>
+      <li>
+<b>Properties.Source :</b> chemin complet du fichier .nh5 (lecture seule).</li>
+      <li>
+<b>Properties.Writable :</b> scalaire logique, indique si les affectations sont autorisées.</li>
+    </ul>
+    <p>Règles des indices :</p>
+    <ul>
+      <li>Donner un indice pour chaque dimension : l'indexation linéaire n'est pas supportée.</li>
+      <li>Seule l'indexation <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">()</code> est supportée, avec des indices numériques. Les intervalles doivent croître à pas constant.</li>
+      <li>Utiliser <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">end</code> dans un indice charge la variable entière. Utiliser <b>size(m, name)</b> pour obtenir la taille sans charger les données.</li>
+      <li>La valeur affectée doit avoir la classe de la variable, ou une autre classe flottante pour une variable flottante, ou une autre classe entière pour une variable entière. Une valeur complexe ne peut pas être affectée dans une variable réelle.</li>
+      <li>Un bloc d'une variable creuse peut être lu mais pas affecté.</li>
+      <li>Les tableaux de chaînes, les handles de fonctions et les objets se chargent ou se sauvegardent seulement en entier.</li>
+    </ul>
+    <p><b>size</b>, <b>who</b> et <b>whos</b> inspectent le fichier sans charger les variables. Les appeler avec la syntaxe fonction, par exemple <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">size(m, 'x')</code>.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Exemples</div>
+<div class="example">
+<div class="example-title">Sauvegarder des blocs d'une variable, puis en charger une partie.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">filename = [tempname(), '.nh5'];
+m = nh5file(filename)
+m.savedVar(81:100, 81:100) = magic(20);
+[nrows, ncols] = size(m, 'savedVar')
+loadVar = m.savedVar(nrows - 19:nrows, 86:95)</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Moyenne de chaque colonne sans charger la variable entière.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">filename = [tempname(), '.nh5'];
+stocks = rand(1000, 4);
+savenh5(filename, 'stocks');
+m = nh5file(filename);
+[nrows, ncols] = size(m, 'stocks');
+avgs = zeros(1, ncols);
+for k = 1:ncols
+  avgs(k) = mean(m.stocks(:, k));
+end
+avgs</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Autoriser l'écriture dans un fichier existant.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">filename = [tempname(), '.nh5'];
+x = magic(4);
+savenh5(filename, 'x');
+m = nh5file(filename);
+m.Properties.Writable = true;
+m.x(2, :) = [0 0 0 0];
+m.y = 'new variable';
+whos(m)</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../hdf5/loadnh5.html">loadnh5</a><a class="see-also-link" href="../hdf5/savenh5.html">savenh5</a><a class="see-also-link" href="../hdf5/whosnh5.html">whosnh5</a><a class="see-also-link" href="../hdf5/whonh5.html">whonh5</a><a class="see-also-link" href="../matio/matfile.html">matfile</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>version initiale</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

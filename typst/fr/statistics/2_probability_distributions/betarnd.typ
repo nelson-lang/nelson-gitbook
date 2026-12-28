@@ -2,7 +2,7 @@
 
 = betarnd <statistics:2_probability_distributions.betarnd>
 
-Nombres aleatoires beta
+Nombres aléatoires beta
 
 == Syntaxe
 
@@ -12,17 +12,17 @@ Nombres aleatoires beta
 
 == Argument d'entrée
 
-/ a: scalaire positif ou tableau : premier parametre de forme.
-/ b: scalaire positif ou tableau : second parametre de forme.
-/ sz: scalaire, vecteur ou dimensions separees par des virgules : taille de la sortie.
+/ a: scalaire positif ou tableau : premier paramètre de forme.
+/ b: scalaire positif ou tableau : second paramètre de forme.
+/ sz: scalaire, vecteur ou dimensions séparées par des virgules : taille de la sortie.
 
 == Argument de sortie
 
-/ r: tableau : valeurs aleatoires.
+/ r: tableau : valeurs aléatoires.
 
 == Description
 
-#strong[betarnd]; genere des valeurs aleatoires de loi beta.
+#strong[betarnd]; génère des valeurs aléatoires de loi beta.
 
 
 == Exemple

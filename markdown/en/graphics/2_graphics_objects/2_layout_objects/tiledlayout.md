@@ -15,7 +15,7 @@ Create tiled chart layout.
 - m - Number of tile rows: positive integer.
 - n - Number of tile columns: positive integer.
 - arrangement - 'flow' or 'vertical' or 'horizontal': automatic arrangement mode.
-- parent - Parent figure handle.
+- parent - Parent container: figure, uipanel, uitab or TiledChartLayout object.
 - propertyName - Property name: 'TileSpacing', 'Padding', 'TileIndexing', or other layout property.
 - propertyValue - Property value corresponding to the property name.
 
@@ -33,6 +33,8 @@ Create tiled chart layout.
 <b>tiledlayout(m, n)</b> creates a layout with m rows and n columns of tiles. 
 
 <b>tiledlayout('flow')</b> creates a layout that automatically adjusts the grid as axes are added. <b>tiledlayout('vertical')</b> stacks axes from top to bottom, and <b>tiledlayout('horizontal')</b> stacks axes from left to right. 
+
+<b>tiledlayout(parent, ...)</b> creates the layout in the figure, panel or tab <b>parent</b>, whose axes and tiled layouts it replaces. The tiles are placed in the content area of that container. The name-value form <b>tiledlayout(..., 'Parent', parent)</b> is equivalent. A TiledChartLayout parent makes a nested layout. 
 
 Use <b>nexttile</b> to create axes within the layout. 
 

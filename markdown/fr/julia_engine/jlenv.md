@@ -29,7 +29,7 @@ Properties:
 
 <b>Version</b>: string: Julia version 
 
-<b>Executable</b>: string: Name of Julia executable file 
+<b>Exécutable</b>: string: Name of Julia executable file 
 
 <b>Library</b>: string: Shared library file 
 
@@ -37,7 +37,7 @@ Properties:
 
 <b>Status</b>: Process status: "NotLoaded" (default), "Loaded", "Terminated" 
 
-<b>ExecutionMode</b>: Execution mode: "InProcess" (default) or "OutOfProcess" 
+<b>ExecutionMode</b>: Exécution mode: "InProcess" (default) or "OutOfProcess" 
 
  
 
@@ -53,7 +53,7 @@ Utilisez des variables d'environnement pour forcer l'environnement Julia au dém
 
 <b>\_\_NELSON\_JULIA\_HOME\_\_</b>: exemple "/usr" 
 
-Toutes les variables d'environnement doivent exister et être valides pour être prises en compte. 
+Toutes les variables d'environnement doivent exister et être validés pour être prises en compte. 
 
 
 

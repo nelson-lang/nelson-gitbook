@@ -15,11 +15,11 @@ Terminal shell en mode GUI
 
 == Argument d'entrée
 
-/ Name: une chaine : titre du terminal. Le titre par defaut est Terminal.
-/ WindowStyle: une chaine : docked cree un terminal ancre dans la fenetre principale Nelson, et normal cree une fenetre de terminal flottante. La valeur par defaut est docked.
-/ Shell: une chaine : executable shell a demarrer. Si la valeur est vide, Nelson utilise le shell par defaut de la plateforme : %COMSPEC% avec cmd.exe en secours sur Windows, et \$SHELL avec \/bin\/sh en secours sur Linux et macOS.
-/ Theme: une chaine : theme de couleurs du terminal. Les valeurs prises en charge sont auto, light et dark. La valeur par defaut est auto.
-/ StartupCommand: une chaine : commande envoyee au shell apres son demarrage. La valeur par defaut est une chaine vide.
+/ Name: une chaîne : titre du terminal. Le titre par défaut est Terminal.
+/ WindowStyle: une chaîne : docked crée un terminal ancre dans la fenêtre principale Nelson, et normal crée une fenêtre de terminal flottante. La valeur par défaut est docked.
+/ Shell: une chaîne : exécutable shell a démarrer. Si la valeur est vide, Nelson utilise le shell par défaut de la plateforme : %COMSPEC% avec cmd.exe en secours sur Windows, et \$SHELL avec \/bin\/sh en secours sur Linux et macOS.
+/ Theme: une chaîne : thème de couleurs du terminal. Les valeurs prises en charge sont auto, light et dark. La valeur par défaut est auto.
+/ StartupCommand: une chaîne : commande envoyée au shell après son démarrage. La valeur par défaut est une chaîne vide.
 
 == Argument de sortie
 
@@ -29,7 +29,7 @@ Terminal shell en mode GUI
 
 #raw("terminal"); ouvre un processus shell dans la GUI Nelson et retourne un objet handle.
 
- L'objet terminal prend en charge les proprietes #raw("Name");, #raw("Shell");, #raw("Place");, #raw("WindowStyle");, #raw("Running");, #raw("ExitCode");, #raw("ProcessId"); et #raw("Theme");.
+ L'objet terminal prend en charge les propriétés #raw("Name");, #raw("Shell");, #raw("Place");, #raw("WindowStyle");, #raw("Running");, #raw("ExitCode");, #raw("ProcessId"); et #raw("Theme");.
 
  Options du constructeur :
 
@@ -37,16 +37,16 @@ Terminal shell en mode GUI
 
 #table(
   columns: 4,
-  [Option], [Valeurs], [Defaut], [Description], 
-  [Name], [scalaire string ou vecteur de caracteres], [Terminal], [Titre du terminal. Cette propriete peut etre modifiee apres la creation.], 
-  [WindowStyle], [docked, normal], [docked], [docked cree un terminal ancre dans la fenetre principale Nelson. normal cree une fenetre de terminal flottante.], 
-  [Shell], [executable shell], [defaut de la plateforme], [Si la valeur est vide, Nelson utilise %COMSPEC% avec cmd.exe en secours sur Windows, et \$SHELL avec \/bin\/sh en secours sur Linux et macOS.], 
-  [Theme], [auto, light, dark], [auto], [Theme de couleurs du terminal. Cette propriete peut etre modifiee apres la creation.], 
-  [StartupCommand], [scalaire string ou vecteur de caracteres], [chaine vide], [Commande envoyee au shell apres son demarrage.], 
+  [Option], [Valeurs], [Défaut], [Description], 
+  [Name], [scalaire string ou vecteur de caractères], [Terminal], [Titre du terminal. Cette propriété peut être modifiée après la création.], 
+  [WindowStyle], [docked, normal], [docked], [docked crée un terminal ancre dans la fenêtre principale Nelson. normal crée une fenêtre de terminal flottante.], 
+  [Shell], [exécutable shell], [défaut de la plateforme], [Si la valeur est vide, Nelson utilise %COMSPEC% avec cmd.exe en secours sur Windows, et \$SHELL avec \/bin\/sh en secours sur Linux et macOS.], 
+  [Thème], [auto, light, dark], [auto], [Thème de couleurs du terminal. Cette propriété peut être modifiée après la création.], 
+  [StartupCommand], [scalaire string ou vecteur de caractères], [chaîne vide], [Commande envoyée au shell après son démarrage.], 
 )
- Les proprietes #raw("Name"); et #raw("Theme"); peuvent etre modifiees apres la creation. Les autres proprietes d'etat du terminal sont en lecture seule.
+ Les propriétés #raw("Name"); et #raw("Theme"); peuvent être modifiées après la création. Les autres propriétés d'état du terminal sont en lecture seule.
 
- La propriete #raw("Place"); retourne #raw("nelson"); dans cette version.
+ La propriété #raw("Place"); retourne #raw("nelson"); dans cette version.
 
 
 == Exemples

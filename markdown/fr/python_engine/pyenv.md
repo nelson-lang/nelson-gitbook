@@ -29,7 +29,7 @@ Propriétés :
 
 <b>Version</b> : string : version de Python 
 
-<b>Executable</b> : string : nom de l'exécutable Python 
+<b>Exécutable</b> : string : nom de l'exécutable Python 
 
 <b>Library</b> : string : fichier de bibliothèque partagée 
 
@@ -53,7 +53,7 @@ Utilisez des variables d'environnement pour forcer l'environnement Python au dé
 
 <b>\_\_NELSON\_PYTHON\_HOME\_\_</b> : exemple "/usr" 
 
-Toutes les variables d'environnement doivent exister et être valides pour être prises en compte. 
+Toutes les variables d'environnement doivent exister et être validés pour être prises en compte. 
 
  
 

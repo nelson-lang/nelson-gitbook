@@ -1,6 +1,6 @@
 #import "nelson_help.typ": *
 
-- Geometrie
+- Géométrie
   - #nlink(<geometry:alphaShape>)[alphaShape]
   - #nlink(<geometry:axes2ecc>)[axes2ecc]
   - #nlink(<geometry:boundary>)[boundary]
@@ -12,6 +12,7 @@
   - #nlink(<geometry:dsearchn>)[dsearchn]
   - #nlink(<geometry:ellipse1>)[ellipse1]
   - #nlink(<geometry:griddata>)[griddata]
+  - #nlink(<geometry:inpolygon>)[inpolygon]
   - #nlink(<geometry:nsidedpoly>)[nsidedpoly]
   - #nlink(<geometry:polyarea>)[polyarea]
   - #nlink(<geometry:polyshape>)[polyshape]

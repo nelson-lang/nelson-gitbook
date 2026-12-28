@@ -2,7 +2,7 @@
 
 = addpoints <graphics:1_plots.8_animation.addpoints>
 
-Ajouter des points a une ligne animee.
+Ajouter des points a une ligne animée.
 
 == Syntaxe
 
@@ -12,15 +12,15 @@ Ajouter des points a une ligne animee.
 == Argument d'entrée
 
 / an: objet graphique animatedline.
-/ x, y, z: coordonnees numeriques avec le meme nombre d'elements.
+/ x, y, z: coordonnées numériques avec le même nombre d'éléments.
 
 == Description
 
-#strong[addpoints]; ajoute des coordonnees a une ligne animee et rafraichit la figure parente.
+#strong[addpoints]; ajoute des coordonnées a une ligne animée et rafraîchit la figure parente.
 
- Si #strong[z]; est omis, des coordonnees z nulles sont stockees.
+ Si #strong[z]; est omis, des coordonnées z nulles sont stockées.
 
- La propriete #strong[MaximumNumPoints]; limite les coordonnees stockees et conserve les points les plus recents.
+ La propriété #strong[MaximumNumPoints]; limite les coordonnées stockées et conserve les points les plus récents.
 
 
 == Exemple

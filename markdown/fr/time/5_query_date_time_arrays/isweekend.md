@@ -8,7 +8,7 @@ Teste si des dates tombent un samedi ou un dimanche.
 
 ## 📥 Argument d'entrée
 
-- inputs - Valeurs datetime, numeros de date serie ou entrees compatibles date.
+- inputs - Valeurs datetime, numéros de date série ou entrées compatibles date.
 
 ## 📤 Argument de sortie
 
@@ -19,7 +19,7 @@ Teste si des dates tombent un samedi ou un dimanche.
 
 Teste si des dates tombent un samedi ou un dimanche. 
 
-isweekend utilise la numerotation weekday ou dimanche et samedi sont des jours de weekend. 
+isweekend utilise la numérotation weekday ou dimanche et samedi sont des jours de weekend. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

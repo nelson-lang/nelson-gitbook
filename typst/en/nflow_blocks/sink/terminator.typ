@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= terminator <nflow_blocks:sink.terminator>
+= Terminator <nflow_blocks:sink.Terminator>
 
 
-#block-icon(image("terminator.svg"))
+#block-icon(image("Terminator.svg"))
 
 Consumes an intentionally unused signal.
 
 == Syntax
 
-- #raw("Block type: terminator");
+- #raw("Block type: Terminator");
 
 == Input argument
 
@@ -25,7 +25,7 @@ Consumes an intentionally unused signal.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Sink blocks], 
-  [Type], [#raw("terminator");], 
+  [Type], [#raw("Terminator");], 
   [Label], [Terminator], 
 )
   #strong[Description];
@@ -57,7 +57,7 @@ Consumes an intentionally unused signal.
 
 #table(
   columns: 2,
-  [Block type], [terminator], 
+  [Block type], [Terminator], 
   [Family], [Sink blocks], 
   [Rendered size], [40 x 40], 
   [Phases], [none], 
@@ -84,12 +84,12 @@ Consumes an intentionally unused signal.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/sink/terminator.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/sink/Terminator.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:sink.display>)[display];, #nlink(<nflow_blocks:sink.scope>)[scope];.
+#nlink(<nflow_blocks:sink.Display>)[Display];, #nlink(<nflow_blocks:sink.Scope>)[Scope];.
 
 == History
 

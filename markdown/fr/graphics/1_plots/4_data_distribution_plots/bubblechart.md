@@ -15,15 +15,15 @@ Afficher un graphique a bulles.
 ## 📄 Description
 
 
-<b>bubblechart</b> affiche un graphique dont les tailles des marqueurs circulaires sont controlees par <b>sz</b>. 
+<b>bubblechart</b> affiche un graphique dont les tailles des marqueurs circulaires sont contrôlées par <b>sz</b>. 
 
-<b>x</b>, <b>y</b> et <b>sz</b> peuvent etre des vecteurs ou des matrices. Avec <b>x</b> et <b>y</b> vectoriels et <b>sz</b> scalaire, un objet bubblechart est cree pour chaque point. Les matrices creent un objet par serie de donnees. 
+<b>x</b>, <b>y</b> et <b>sz</b> peuvent être des vecteurs ou des matrices. Avec <b>x</b> et <b>y</b> vectoriels et <b>sz</b> scalaire, un objet bubblechart est créé pour chaque point. Les matrices créent un objet par série de données. 
 
-<b>c</b> specifie les couleurs des bulles. Cette valeur peut etre un nom de couleur, un nom court, un triplet RGB, un vecteur de couleurs ou une matrice RGB. 
+<b>c</b> spécifie les couleurs des bulles. Cette valeur peut être un nom de couleur, un nom court, un triplet RGB, un vecteur de couleurs ou une matrice RGB. 
 
-La syntaxe table lit les variables depuis <b>tbl</b>. Les selecteurs de variables peuvent etre des noms, des tableaux de chaines, des cellules de noms, des indices numeriques ou des vecteurs logiques. 
+La syntaxe table lit les variables depuis <b>tbl</b>. Les sélecteurs de variables peuvent être des noms, des tableaux de chaînes, des cellules de noms, des indices numériques ou des vecteurs logiques. 
 
-Voir [proprietes de bubblechart](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.bubblechart.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de bubblechart](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.bubblechart.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemples
 
@@ -33,7 +33,7 @@ Afficher un graphique a bulles.
 bubblechart(1:5, [3 5 2 8 4], [20 50 30 80 40], 'r');
 ```
 <img src="bubblechart_1.svg" align="middle"/>
-Afficher plusieurs series depuis des matrices.
+Afficher plusieurs séries depuis des matrices.
 
 ```matlab
 x = [1 2 3; 4 5 6];

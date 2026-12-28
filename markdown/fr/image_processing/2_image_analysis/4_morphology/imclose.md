@@ -8,12 +8,12 @@ Ferme une image par dilatation puis erosion.
 
 ## 📥 Argument d'entrée
 
-- I - Image binaire ou en niveaux de gris d'entree.
-- SE - Structure d'element structurant ou voisinage logique.
+- I - Image binaire ou en niveaux de gris d'entrée.
+- SE - Structure d'élément structurant ou voisinage logique.
 
 ## 📤 Argument de sortie
 
-- J - Image fermee.
+- J - Image fermée.
 
 ## 📄 Description
 

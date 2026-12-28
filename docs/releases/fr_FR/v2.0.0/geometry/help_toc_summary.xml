@@ -2,15 +2,15 @@
 <help_summary>
   <toc>
     <module>geometry</module>
-    <section name="Geometrie">
+    <section name="Géométrie">
       <chapter_description>
-    <p>Le module Geometrie fournit des outils pour effectuer des transformations et calculs geometriques dans Nelson.</p>
-    <p>Il prend en charge les rotations en espace tridimensionnel, les enveloppes convexes, les triangulations de Delaunay, les diagrammes de Voronoi, les recherches spatiales et l'interpolation de donnees dispersees.</p>
-    <p>Ce module est utile pour l'infographie, la robotique, la geometrie algorithmique, l'interpolation et l'analyse spatiale.</p>
+    <p>Le module Géométrie fournit des outils pour effectuer des transformations et calculs géométriques dans Nelson.</p>
+    <p>Il prend en charge les rotations en espace tridimensionnel, les enveloppes convexes, les triangulations de Delaunay, les diagrammes de Voronoi, les recherches spatiales et l'interpolation de données dispersées.</p>
+    <p>Ce module est utile pour l'infographie, la robotique, la géométrie algorithmique, l'interpolation et l'analyse spatiale.</p>
   </chapter_description>
       <keyword name="alphaShape" link="alphaShape.html" description="Objet alpha shape"/>
       <keyword name="axes2ecc" link="axes2ecc.html" description="Excentricité d'une ellipse à partir de ses demi-axes."/>
-      <keyword name="boundary" link="boundary.html" description="Facettes frontiere d'un ensemble de points"/>
+      <keyword name="boundary" link="boundary.html" description="Facettes frontière d'un ensemble de points"/>
       <keyword name="convhull" link="convhull.html" description="Enveloppe convexe de points 2-D ou 3-D"/>
       <keyword name="convhulln" link="convhulln.html" description="Enveloppe convexe en N dimensions"/>
       <keyword name="delaunay" link="delaunay.html" description="Triangulation de Delaunay de points 2-D ou 3-D"/>
@@ -18,7 +18,8 @@
       <keyword name="delaunayn" link="delaunayn.html" description="Triangulation de Delaunay en N dimensions"/>
       <keyword name="dsearchn" link="dsearchn.html" description="Recherche du point le plus proche"/>
       <keyword name="ellipse1" link="ellipse1.html" description="Points d'une petite ellipse sur une sphère."/>
-      <keyword name="griddata" link="griddata.html" description="Interpolation de donnees dispersees"/>
+      <keyword name="griddata" link="griddata.html" description="Interpolation de données dispersées"/>
+      <keyword name="inpolygon" link="inpolygon.html" description="Points à l'intérieur ou sur le bord d'un polygone."/>
       <keyword name="nsidedpoly" link="nsidedpoly.html" description="Crée un polygone régulier."/>
       <keyword name="polyarea" link="polyarea.html" description="Aire d'un polygone."/>
       <keyword name="polyshape" link="polyshape.html" description="Crée un polygone."/>
@@ -27,9 +28,9 @@
       <keyword name="rotx" link="rotx.html" description="Matrice de transformation 3x3 pour rotation autour de l'axe x"/>
       <keyword name="roty" link="roty.html" description="Matrice de transformation 3x3 pour rotation autour de l'axe y"/>
       <keyword name="rotz" link="rotz.html" description="Matrice de transformation 3x3 pour rotation autour de l'axe z"/>
-      <keyword name="scatteredInterpolant" link="scatteredInterpolant.html" description="Objet d'interpolation de donnees dispersees"/>
-      <keyword name="stlread" link="stlread.html" description="Creer une triangulation depuis un fichier STL"/>
-      <keyword name="stlwrite" link="stlwrite.html" description="Creer un fichier STL depuis une triangulation"/>
+      <keyword name="scatteredInterpolant" link="scatteredInterpolant.html" description="Objet d'interpolation de données dispersées"/>
+      <keyword name="stlread" link="stlread.html" description="Créer une triangulation depuis un fichier STL"/>
+      <keyword name="stlwrite" link="stlwrite.html" description="Créer un fichier STL depuis une triangulation"/>
       <keyword name="triangulation" link="triangulation.html" description="Objet de triangulation"/>
       <keyword name="tsearchn" link="tsearchn.html" description="Localisation de point dans une triangulation"/>
       <keyword name="voronoi" link="voronoi.html" description="Diagramme de Voronoi de points plans"/>

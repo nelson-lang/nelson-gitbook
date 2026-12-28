@@ -36,7 +36,7 @@ url = 'https://httpbin.org/get';
 res = webread(url,weboptions('ContentType','json'));
 
 ```
-More demos
+More démos
 
 ```matlab
 edit([modulepath('webtools'),'/examples/webread_demo_1.m'])

@@ -24,6 +24,8 @@
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
 <pre class="syntax-block"><code class="language-matlab">F = chol(A)
+F = chol(A, triangle)
+[F, p] = chol(...)
 </code></pre>
 </div>
 <div class="section">
@@ -37,6 +39,10 @@
 <tr>
 <td class="param-name">A</td>
 <td>une matrice : carrée et définie positive (symétrique définie positive).</td>
+</tr>
+<tr>
+<td class="param-name">triangle</td>
+<td>un vecteur de caractères ou une chaîne : 'upper' (par défaut) ou 'lower', sans distinction de casse et éventuellement abrégé.</td>
 </tr>
 </table>
 </div>
@@ -61,8 +67,11 @@
     <p>
       <b>F = chol(A)</b> factorise la matrice symétrique définie positive <b>A</b> en une matrice triangulaire supérieure <b>F</b> telle que <b>A = F' * F</b>.</p>
     <p>
-      Les matrices sparse single et sparse single complexes definies positives sont prises en
-      charge. Le facteur retourne conserve le stockage sparse et la precision de l'entree.</p>
+      Les matrices sparse single et sparse single complexes définies positives sont prises en
+      charge. Le facteur retourne conserve le stockage sparse et la précision de l'entrée.</p>
+    <p><b>[F, p] = chol(A)</b> ne lève pas d'erreur quand la factorisation échoue : <b>p</b> est l'indice du premier pivot en échec (0 en cas de succès) et <b>F</b> contient le facteur des <b>p</b> - 1 premières lignes et colonnes. Pour une matrice <b>A</b> creuse, <b>F</b> garde toutes ses colonnes : il a <b>p</b> - 1 lignes (colonnes avec 'lower'), sauf pour une matrice réelle tridiagonale dont toutes les sous- et sur-diagonales sont présentes : son facteur reste carré, avec des lignes nulles à partir de <b>p</b>.</p>
+    <p>Un élément diagonal d'une matrice <b>A</b> complexe dont la partie imaginaire est non nulle échoue comme un pivot non positif.</p>
+    <p><b>F = chol(A, 'lower')</b> utilise le triangle inférieur de <b>A</b> et retourne une matrice triangulaire inférieure F telle que <b>A = F * F'</b>.</p>
   </div>
 </div>
 <div class="section">
@@ -102,6 +111,10 @@ R = chol(A)</code></pre>
 <tr>
 <td class="version">2.0.0</td>
 <td>prise en charge des matrices sparse single et sparse single complexes.</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>ajout de l'option de triangle 'upper' ou 'lower'</td>
 </tr>
 </table>
 </div>

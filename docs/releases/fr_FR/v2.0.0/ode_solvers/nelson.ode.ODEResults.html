@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">nelson.ode.ODEResults</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Objet resultat retourne par solve sur un objet ode.</div></div>
+<div class="section syntax-section"><div class="subtitle">Objet résultat retourné par solve sur un objet ode.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -33,15 +33,15 @@ result = nelson.ode.ODEResults(sol)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>nelson.ode.ODEResults</b> stocke le resultat d'une integration realisee avec le workflow objet <b>ode</b>. L'appel de <b>solve</b> sur un objet <b>ode</b> retourne une instance de cette classe.</p>
+      <b>nelson.ode.ODEResults</b> stocke le résultat d'une intégration réalisée avec le workflow objet <b>ode</b>. L'appel de <b>solve</b> sur un objet <b>ode</b> retourne une instance de cette classe.</p>
     <table style="width:100%">
   <tr>
-<th>Propriete</th>
+<th>Propriété</th>
 <th>Contenu</th>
 </tr>
   <tr>
 <td><b>Time</b></td>
-<td>Vecteur ligne des points de temps de l'integration.</td>
+<td>Vecteur ligne des points de temps de l'intégration.</td>
 </tr>
   <tr>
 <td><b>Solution</b></td>
@@ -49,38 +49,38 @@ result = nelson.ode.ODEResults(sol)
 </tr>
   <tr>
 <td><b>Sensitivity</b></td>
-<td>Valeurs de sensibilite lorsqu'une analyse de sensibilite est demandee, vide sinon.</td>
+<td>Valeurs de sensibilité lorsqu'une analyse de sensibilité est demandée, vide sinon.</td>
 </tr>
   <tr>
 <td><b>EventTime</b></td>
-<td>Instants auxquels des evenements ont ete detectes, vide lorsqu'aucune fonction d'evenement n'est definie.</td>
+<td>Instants auxquels des événements ont été détectés, vide lorsqu'aucune fonction d'événement n'est définie.</td>
 </tr>
   <tr>
 <td><b>EventSolution</b></td>
-<td>Valeurs de la solution aux evenements detectes.</td>
+<td>Valeurs de la solution aux événements détectés.</td>
 </tr>
   <tr>
 <td><b>EventIndex</b></td>
-<td>Indices des fonctions d'evenement declenchees.</td>
+<td>Indices des fonctions d'événement déclenchées.</td>
 </tr>
   <tr>
 <td><b>EventSensitivity</b></td>
-<td>Valeurs de sensibilite aux evenements detectes, vide sinon.</td>
+<td>Valeurs de sensibilité aux événements détectés, vide sinon.</td>
 </tr>
   <tr>
 <td><b>AdjointGradient</b></td>
-<td>Gradient calcule par analyse de sensibilite adjointe, vide sinon.</td>
+<td>Gradient calculé par analyse de sensibilité adjointe, vide sinon.</td>
 </tr>
 </table>
-    <p>La classe porte aussi les proprietes cachees <b>RawSolution</b> (la structure de solution sous-jacente, utilisable avec <b>deval</b> et <b>odextend</b>), <b>SolutionValues</b> (la transposee de <b>Solution</b>, une ligne par point de temps) et <b>Stats</b> (les statistiques du solveur lorsqu'elles sont disponibles).</p>
-    <p>Le constructeur <b>nelson.ode.ODEResults(sol)</b> construit un objet resultat a partir d'une structure de solution comportant au moins les champs <b>x</b> et <b>y</b>, telle que la structure retournee par les fonctions solveurs. Les proprietes d'evenement et de sensibilite sont remplies a partir des champs optionnels <b>xe</b>, <b>ye</b>, <b>ie</b>, <b>sensitivity</b>, <b>eventSensitivity</b> et <b>adjointGradient</b>. Appele sans argument, le constructeur retourne un objet dont toutes les proprietes sont vides.</p>
+    <p>La classe porte aussi les propriétés cachées <b>RawSolution</b> (la structure de solution sous-jacente, utilisable avec <b>deval</b> et <b>odextend</b>), <b>SolutionValues</b> (la transposée de <b>Solution</b>, une ligne par point de temps) et <b>Stats</b> (les statistiques du solveur lorsqu'elles sont disponibles).</p>
+    <p>Le constructeur <b>nelson.ode.ODEResults(sol)</b> construit un objet résultat à partir d'une structure de solution comportant au moins les champs <b>x</b> et <b>y</b>, telle que la structure retournée par les fonctions solveurs. Les propriétés d'événement et de sensibilité sont remplies à partir des champs optionnels <b>xe</b>, <b>ye</b>, <b>ie</b>, <b>sensitivity</b>, <b>eventSensitivity</b> et <b>adjointGradient</b>. Appele sans argument, le constructeur retourne un objet dont toutes les propriétés sont vides.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Resoudre un probleme et inspecter l'objet resultat.</div>
+<div class="example-title">Résoudre un problème et inspecter l'objet résultat.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">problem = ode('ODEFcn', @(t,y) -y, 'InitialValue', 1);
 result = solve(problem, 0, 2);

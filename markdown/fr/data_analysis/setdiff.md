@@ -1,6 +1,6 @@
 # setdiff
 
-Difference ensembliste de deux tableaux.
+Différence ensembliste de deux tableaux.
 
 ## 📝 Syntaxe
 
@@ -9,17 +9,17 @@ Difference ensembliste de deux tableaux.
 
 ## 📥 Argument d'entrée
 
-- A, B - Tableaux d'entree.
+- A, B - Tableaux d'entrée.
 
 ## 📤 Argument de sortie
 
-- C - Valeurs triees presentes dans <b>A</b> et absentes de <b>B</b>.
+- C - Valeurs triées présentes dans <b>A</b> et absentes de <b>B</b>.
 - ia - Indices dans <b>A</b>.
 
 ## 📄 Description
 
 
-<b>setdiff(A, B)</b> retourne les valeurs triees presentes dans <b>A</b> mais pas dans <b>B</b>.
+<b>setdiff(A, B)</b> retourne les valeurs triées présentes dans <b>A</b> mais pas dans <b>B</b>.
 
 ## 💡 Exemple
 

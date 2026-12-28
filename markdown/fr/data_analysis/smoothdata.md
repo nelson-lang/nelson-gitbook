@@ -1,6 +1,6 @@
 # smoothdata
 
-Lisse des donnees bruitees.
+Lisse des données bruitées.
 
 ## 📝 Syntaxe
 
@@ -16,46 +16,46 @@ Lisse des donnees bruitees.
 
 ## 📥 Argument d'entrée
 
-- A - vecteur ou matrice d'entree : numerique ou logique.
-- method - un vecteur de caracteres ou une chaine : methode de lissage. Voir la description pour la liste des methodes supportees.
-- window - un scalaire positif ou un vecteur a deux elements <b>[arriere avant]</b> : longueur de la fenetre glissante.
-- dim - dimension le long de laquelle operer : entier positif scalaire.
-- nanflag - un vecteur de caracteres ou une chaine : <b>'omitnan'</b> (par defaut) ou <b>'includenan'</b>.
+- A - vecteur ou matrice d'entrée : numérique ou logique.
+- method - un vecteur de caractères ou une chaîne : méthode de lissage. Voir la description pour la liste des méthodes supportées.
+- window - un scalaire positif ou un vecteur à deux éléments <b>[arriere avant]</b> : longueur de la fenêtre glissante.
+- dim - dimension le long de laquelle opérer : entier positif scalaire.
+- nanflag - un vecteur de caractères ou une chaîne : <b>'omitnan'</b> (par défaut) ou <b>'includenan'</b>.
 - Name, Value - paires nom/valeur : <b>'SamplePoints'</b>, <b>'SmoothingFactor'</b>, <b>'Degree'</b>.
 
 ## 📤 Argument de sortie
 
-- B - donnees lissees.
-- window - longueur de la fenetre glissante utilisee pour le lissage.
+- B - données lissées.
+- window - longueur de la fenêtre glissante utilisée pour le lissage.
 
 ## 📄 Description
 
 
-<b>smoothdata</b> lisse des donnees bruitees dans un vecteur ou dans les colonnes d'une matrice. 
+<b>smoothdata</b> lisse des données bruitées dans un vecteur ou dans les colonnes d'une matrice. 
 
-Par defaut, <b>smoothdata</b> opere le long de la premiere dimension non singleton avec la methode <b>'movmean'</b> et une longueur de fenetre heuristique choisie a partir des donnees. 
+Par défaut, <b>smoothdata</b> opère le long de la première dimension non singleton avec la méthode <b>'movmean'</b> et une longueur de fenêtre heuristique choisie à partir des données. 
 
-Les valeurs supportees de <b>method</b> sont : 
+Les valeurs supportées de <b>method</b> sont : 
 
-<b>'movmean'</b> : moyenne glissante sur chaque fenetre (par defaut). 
+<b>'movmean'</b> : moyenne glissante sur chaque fenêtre (par défaut). 
 
-<b>'movmedian'</b> : mediane glissante sur chaque fenetre. 
+<b>'movmedian'</b> : médiane glissante sur chaque fenêtre. 
 
-<b>'gaussian'</b> : moyenne ponderee glissante avec des poids gaussiens. 
+<b>'gaussian'</b> : moyenne pondérée glissante avec des poids gaussiens. 
 
-<b>'lowess'</b> : regression locale avec un polynome de degre un. 
+<b>'lowess'</b> : régression locale avec un polynôme de degré un. 
 
-<b>'loess'</b> : regression locale avec un polynome de degre deux. 
+<b>'loess'</b> : régression locale avec un polynôme de degré deux. 
 
-<b>'sgolay'</b> : filtre polynomial de Savitzky-Golay (utiliser <b>'Degree'</b> pour fixer le degre du polynome, 2 par defaut). 
+<b>'sgolay'</b> : filtre polynomial de Savitzky-Golay (utiliser <b>'Degree'</b> pour fixer le degré du polynôme, 2 par défaut). 
 
-Le drapeau <b>'omitnan'</b> (par defaut) ignore les valeurs <b>NaN</b> dans chaque fenetre, tandis que <b>'includenan'</b> les propage. 
+Le drapeau <b>'omitnan'</b> (par défaut) ignore les valeurs <b>NaN</b> dans chaque fenêtre, tandis que <b>'includenan'</b> les propage. 
 
-<b>'SmoothingFactor'</b> est un scalaire entre 0 et 1 qui regle la longueur de fenetre choisie automatiquement ; des valeurs plus grandes lissent davantage. 
+<b>'SmoothingFactor'</b> est un scalaire entre 0 et 1 qui règle la longueur de fenêtre choisie automatiquement ; des valeurs plus grandes lissent davantage. 
 
-<b>'SamplePoints'</b> est un vecteur de coordonnees d'echantillonnage uniformement espacees ; la fenetre est alors exprimee dans les unites de ces coordonnees. 
+<b>'SamplePoints'</b> est un vecteur de coordonnées d'échantillonnage uniformément espacées ; la fenêtre est alors exprimée dans les unités de ces coordonnées. 
 
-Les methodes robustes <b>'rlowess'</b> et <b>'rloess'</b> ne sont pas encore supportees.
+Les méthodes robustes <b>'rlowess'</b> et <b>'rloess'</b> ne sont pas encore supportées.
 
 ## 💡 Exemples
 
@@ -71,7 +71,7 @@ lissage gaussien
 A = [1 2 10 4 5];
 B = smoothdata(A, 'gaussian', 3)
 ```
-fenetre choisie automatiquement
+fenêtre choisie automatiquement
 
 ```matlab
 A = [1 2 10 4 5];

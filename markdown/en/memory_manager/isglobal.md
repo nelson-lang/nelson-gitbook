@@ -17,7 +17,7 @@ Checks if a variable is global.
 ## 📄 Description
 
 
-<b>isglobal</b> returns true if <b>variable\_name</b> has been declared as global variable and false otherwise.
+<b>isglobal</b> returns true if <b>variable\_name</b> has been declared as global variable in the current workspace and false otherwise.
 
 ## 💡 Example
 

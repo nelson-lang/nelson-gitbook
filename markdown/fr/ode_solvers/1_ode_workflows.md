@@ -5,17 +5,17 @@ Exemples EDO et interface objet.
 ## 📄 Description
 
 
-L'interface fonction retourne des tableaux ou une structure de solution. L'interface objet stocke le probleme dans un objet <b>ode</b> et retourne un objet resultat avec <b>solve</b>. 
+L'interface fonction retourne des tableaux ou une structure de solution. L'interface objet stocke le problème dans un objet <b>ode</b> et retourne un objet résultat avec <b>solve</b>. 
 
 | Workflow | Appels principaux | Usage | 
 | --- | --- | --- | 
 | Fonctions | **ode45**, **ode15s**, **ode15i** | Scripts compacts qui retournent des tableaux ou une structure de solution. | 
-| Objet | **ode**, **solve**, **deval** | Definitions de probleme reutilisables avec options et objets resultat. | 
-| Post-traitement | **deval**, **odextend** | Interpoler ou continuer une solution calculee. | 
+| Objet | **ode**, **solve**, **deval** | Définitions de problème réutilisables avec options et objets résultat. | 
+| Post-traitement | **deval**, **odextend** | Interpoler ou continuer une solution calculée. | 
 
  
 
-Utilisez une structure de solution avec <b>deval</b> pour interpoler et <b>odextend</b> pour prolonger une integration. Utilisez <b>Events</b> pour localiser les passages par zero, <b>Mass</b> pour les matrices de masse et <b>Jacobian</b> pour aider les solveurs raides.
+Utilisez une structure de solution avec <b>deval</b> pour interpoler et <b>odextend</b> pour prolonger une intégration. Utilisez <b>Events</b> pour localiser les passages par zéro, <b>Mass</b> pour les matrices de masse et <b>Jacobian</b> pour aider les solveurs raides.
 
 ## 💡 Exemples
 
@@ -32,7 +32,7 @@ problem = ode('ODEFcn', @(t,y) -y, 'InitialValue', 1);
 result = solve(problem, 0, 1);
 value = deval(result, 0.5)
 ```
-Sortie raffinee et statistiques.
+Sortie raffinée et statistiques.
 
 ```matlab
 options = odeset('Refine', 4, 'Stats', 'on');

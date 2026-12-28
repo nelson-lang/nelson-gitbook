@@ -21,7 +21,7 @@ The nflow editor is Nelson's block-diagram environment for building and simulati
 - #nlink(<nflow_gui:nflow_solvers>)[nflow\_solvers]: Choosing how a diagram is integrated (solver selection).
 - #nlink(<nflow_gui:nflow_wire_editing>)[nflow\_wire\_editing]: Wire routing and editing in the nflow editor.
 - #nlink(<nflow_gui:nflow_workspace>)[nflow\_workspace]: Using the nflow editor workspace.
-- #nlink(<nflow_gui:open_system>)[open\_system]: Open the nflow editor on a model, a model file, or an SSP archive.
+- #nlink(<nflow_gui:open_system>)[open\_system]: Open the nflow editor on a model, a model file, or a file that an importer converts to a model.
 
 
 #nested[

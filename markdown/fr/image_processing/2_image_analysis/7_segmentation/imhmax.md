@@ -9,13 +9,13 @@ Supprime les maxima peu profonds avec la transformation h-maxima.
 
 ## 📥 Argument d'entrée
 
-- I - Image 2-D reelle finie.
-- h - Hauteur finie non negative utilisee pour supprimer les maxima peu profonds.
-- conn - Connectivite, soit 4, 8, ou une matrice 3-by-3 equivalente.
+- I - Image 2-D réelle finie.
+- h - Hauteur finie non négative utilisée pour supprimer les maxima peu profonds.
+- conn - Connectivité, soit 4, 8, ou une matrice 3-by-3 équivalente.
 
 ## 📤 Argument de sortie
 
-- J - Image apres suppression h-maxima.
+- J - Image après suppression h-maxima.
 
 ## 📄 Description
 

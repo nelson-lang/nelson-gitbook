@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">assert</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Verifie qu'une condition est vraie.</div></div>
+<div class="section syntax-section"><div class="subtitle">Vérifie qu'une condition est vraie.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -41,19 +41,19 @@ assert(condition, identifier, message, value)
 </tr>
 <tr>
 <td class="param-name">condition</td>
-<td>Scalaire ou tableau logique ou numerique reel a tester. Chaque entree doit etre non nulle.</td>
+<td>Scalaire ou tableau logique ou numérique réel à tester. Chaque entrée doit être non nulle.</td>
 </tr>
 <tr>
 <td class="param-name">message</td>
-<td>Message d'echec personnalise optionnel. Les remplacements de format sont pris en charge avec les valeurs suivantes.</td>
+<td>Message d'échec personnalisé optionnel. Les remplacements de format sont pris en charge avec les valeurs suivantes.</td>
 </tr>
 <tr>
 <td class="param-name">identifier</td>
-<td>Identifiant d'erreur optionnel utilise lorsque l'assertion leve une erreur.</td>
+<td>Identifiant d'erreur optionnel utilise lorsque l'assertion lève une erreur.</td>
 </tr>
 <tr>
 <td class="param-name">value</td>
-<td>Valeur optionnelle inseree dans le format du message.</td>
+<td>Valeur optionnelle insérée dans le format du message.</td>
 </tr>
 </table>
 </div>
@@ -67,11 +67,11 @@ assert(condition, identifier, message, value)
 </tr>
 <tr>
 <td class="param-name">res</td>
-<td>true si l'assertion reussit, false sinon.</td>
+<td>true si l'assertion réussit, false sinon.</td>
 </tr>
 <tr>
 <td class="param-name">msg</td>
-<td>Message d'echec de l'assertion, vide en cas de succes.</td>
+<td>Message d'échec de l'assertion, vide en cas de succès.</td>
 </tr>
 </table>
 </div>
@@ -79,9 +79,9 @@ assert(condition, identifier, message, value)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>assert</b> leve une erreur lorsque condition est fausse et qu'aucune sortie n'est demandee.</p>
-    <p>Avec sorties, les echecs d'assertion sont retournes dans <b>res</b> et <b>msg</b> au lieu d'etre leves.</p>
-    <p>Utiliser le package <b>asserts</b> pour les helpers d'assertion qualifies, par exemple <b>asserts.isequal(...)</b>.</p>
+    <p><b>assert</b> lève une erreur lorsque condition est fausse et qu'aucune sortie n'est demandée.</p>
+    <p>Avec sorties, les échecs d'assertion sont retournés dans <b>res</b> et <b>msg</b> au lieu d'être levés.</p>
+    <p>Utiliser le package <b>asserts</b> pour les helpers d'assertion qualifiés, par exemple <b>asserts.isequal(...)</b>.</p>
   </div>
 </div>
 <div class="section">
@@ -95,14 +95,14 @@ assert(condition, identifier, message, value)
 </div>
 </div>
 <div class="example">
-<div class="example-title">Message personnalise</div>
+<div class="example-title">Message personnalisé</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">[res, msg] = assert(false, 'condition failed');</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Message formate</div>
+<div class="example-title">Message formaté</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">[res, msg] = assert(false, 'value %.2f', 1.234);</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
@@ -137,7 +137,7 @@ assert(condition, identifier, message, value)
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>ajout des messages formates, des identifiants d'erreur et du mode avec sorties</td>
+<td>ajout des messages formatés, des identifiants d'erreur et du mode avec sorties</td>
 </tr>
 </table>
 </div>

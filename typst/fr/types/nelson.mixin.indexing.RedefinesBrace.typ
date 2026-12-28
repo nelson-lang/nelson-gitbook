@@ -10,11 +10,11 @@ Personnaliser l'indexation par accolades d'une classe.
 
 == Argument d'entrée
 
-/ obj: objet d'une classe derivee de nelson.mixin.indexing.RedefinesBrace.
+/ obj: objet d'une classe dérivée de nelson.mixin.indexing.RedefinesBrace.
 
 == Argument de sortie
 
-/ obj: objet prenant en charge une indexation par accolades personnalisee.
+/ obj: objet prenant en charge une indexation par accolades personnalisée.
 
 == Description
 

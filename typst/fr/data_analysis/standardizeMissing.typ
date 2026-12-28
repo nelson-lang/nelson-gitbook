@@ -10,16 +10,16 @@ Convertit des indicateurs en valeurs manquantes standard.
 
 == Argument d'entrée
 
-/ A: Tableau ou table d'entree.
-/ indicators: Valeurs a traiter comme manquantes.
+/ A: Tableau ou table d'entrée.
+/ indicators: Valeurs à traiter comme manquantes.
 
 == Argument de sortie
 
-/ B: Donnees avec valeurs manquantes standardisees.
+/ B: Données avec valeurs manquantes standardisées.
 
 == Description
 
-#strong[standardizeMissing]; remplace les indicateurs par des valeurs manquantes standard comme NaN pour les variables numeriques.
+#strong[standardizeMissing]; remplace les indicateurs par des valeurs manquantes standard comme NaN pour les variables numériques.
 
 
 == Exemple

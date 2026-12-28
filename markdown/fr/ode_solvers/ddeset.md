@@ -1,6 +1,6 @@
 # ddeset
 
-Cree ou met a jour des options DDE.
+Crée ou met à jour des options DDE.
 
 ## 📝 Syntaxe
 
@@ -10,19 +10,19 @@ Cree ou met a jour des options DDE.
 ## 📄 Description
 
 
-<b>ddeset</b> cree une structure d'options pour les solveurs d'equations a retard. Elle accepte les options ODE communes ainsi que <b>InitialY</b> et <b>Jumps</b>. 
+<b>ddeset</b> crée une structure d'options pour les solveurs d'équations a retard. Elle accepte les options ODE communes ainsi que <b>InitialY</b> et <b>Jumps</b>. 
 
-| Option | Role | 
+| Option | Rôle | 
 | --- | --- | 
-| **InitialY** | Valeur d historique initiale utilisee quand un historique structure n est pas fourni. | 
-| **Jumps** | Instants de discontinuite connus. | 
-| Options EDO communes | Tolerances, pas, evenements et sorties partages avec **odeset**. | 
+| **InitialY** | Valeur d historique initiale utilisée quand un historique structure n est pas fourni. | 
+| **Jumps** | Instants de discontinuité connus. | 
+| Options EDO communes | Tolérances, pas, événements et sorties partagés avec **odeset**. | 
 
 
 
 ## 💡 Exemple
 
-Exemple complet des fonctionnalites DDE et BVP ajoutees.
+Exemple complet des fonctionnalités DDE et BVP ajoutées.
 
 ```matlab
 rootPath = modulepath('ode_solvers', 'root');

@@ -17,7 +17,7 @@ Déterminer les années bissextiles.
 ## 📄 Description
 
 
-<b>leapyear</b> determines leap years. 
+<b>leapyear</b> déterminés leap years. 
 
 Leap years is done by Gregorian calendar rules.
 

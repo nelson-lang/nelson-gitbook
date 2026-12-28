@@ -28,6 +28,7 @@
         <keyword name="ksdensity" link="1_descriptive_statistics_visualization/ksdensity.html" description="Kernel smoothing function estimate."/>
         <keyword name="kurtosis" link="1_descriptive_statistics_visualization/kurtosis.html" description="Kurtosis of a data set."/>
         <keyword name="mad" link="1_descriptive_statistics_visualization/mad.html" description="Mean or median absolute deviation."/>
+        <keyword name="mape" link="1_descriptive_statistics_visualization/mape.html" description="Mean absolute percentage error."/>
         <keyword name="mean" link="1_descriptive_statistics_visualization/mean.html" description="Mean of array elements."/>
         <keyword name="median" link="1_descriptive_statistics_visualization/median.html" description="Median value of array elements."/>
         <keyword name="mode" link="1_descriptive_statistics_visualization/mode.html" description="Most frequent values."/>
@@ -44,6 +45,7 @@
         <keyword name="qqplot" link="1_descriptive_statistics_visualization/qqplot.html" description="Quantile-quantile plot."/>
         <keyword name="quantile" link="1_descriptive_statistics_visualization/quantile.html" description="Quantiles of a data set."/>
         <keyword name="range" link="1_descriptive_statistics_visualization/range.html" description="Range of values."/>
+        <keyword name="rmse" link="1_descriptive_statistics_visualization/rmse.html" description="Root mean square error."/>
         <keyword name="skewness" link="1_descriptive_statistics_visualization/skewness.html" description="Skewness of a data set."/>
         <keyword name="std" link="1_descriptive_statistics_visualization/std.html" description="Standard deviation"/>
         <keyword name="tabulate" link="1_descriptive_statistics_visualization/tabulate.html" description="Frequency table."/>

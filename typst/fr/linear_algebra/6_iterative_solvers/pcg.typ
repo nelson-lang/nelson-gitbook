@@ -2,7 +2,7 @@
 
 = pcg <linear_algebra:6_iterative_solvers.pcg>
 
-Methode des gradients conjugues preconditionnes.
+Méthode des gradients conjugues préconditionnés.
 
 == Syntaxe
 
@@ -13,28 +13,28 @@ Methode des gradients conjugues preconditionnes.
 
 == Argument d'entrée
 
-/ A: une matrice carree sparse flottante symetrique ou hermitienne definie positive.
+/ A: une matrice carrée réelle ou complexe single ou double, symétrique ou hermitienne définie positive, creuse ou pleine, ou un pointeur de fonction renvoyant #strong[A\*x];.
 / b: un vecteur second membre flottant.
-/ tol: tolerance de convergence scalaire reelle finie. La valeur par defaut est 1e-6.
-/ maxit: nombre maximal d'iterations, entier positif ou nul.
+/ tol: tolérance de convergence scalaire réelle finie. La valeur par défaut est 1e-6.
+/ maxit: nombre maximal d'itérations, entier positif ou nul.
 / M1, M2: matrices sparse optionnelles de preconditionnement ou vecteurs diagonaux.
 / x0: vecteur initial optionnel.
 
 == Argument de sortie
 
-/ x: vecteur solution calcule.
-/ flag: 0 si la convergence est atteinte, 1 si maxit est atteint, 4 en cas de rupture numerique.
-/ relres: norme relative du residu.
-/ iter: nombre d'iterations.
-/ resvec: historique des normes de residu.
+/ x: vecteur solution calculé.
+/ flag: 0 si la convergence est atteinte, 1 si maxit est atteint, 4 en cas de rupture numérique.
+/ relres: norme relative du résidu.
+/ iter: nombre d'itérations.
+/ resvec: historique des normes de résidu.
 
 == Description
 
-#strong[pcg]; resout #strong[A \* x \= b]; avec la methode des gradients conjugues preconditionnes.
+#strong[pcg]; résout #strong[A \* x \= b]; avec la méthode des gradients conjugues préconditionnés.
 
- La methode est destinee aux matrices sparse flottantes symetriques ou hermitiennes definies positives.
+ La méthode est destinée aux matrices sparse flottantes symétriques ou hermitiennes définies positives.
 
- Les matrices sparse single et sparse single complexes sont prises en charge. Si #strong[M1];, #strong[M2]; ou #strong[x0]; est complexe, le calcul utilise le chemin complexe adapte.
+ Les matrices sparse single et sparse single complexes sont prises en charge. Si #strong[M1];, #strong[M2]; ou #strong[x0]; est complexe, le calcul utilise le chemin complexe adapté.
 
 
 == Exemples
@@ -54,7 +54,7 @@ L = ichol(A);
 
 ``````
 
-Resolution sparse single complexe avec ichol.
+Résolution sparse single complexe avec ichol.
 
 ``````matlab
 A = sparse(single([4 1i; -1i 3]));
@@ -74,7 +74,8 @@ L = ichol(A);
   columns: 2,
   table.header([Version], [Description]),
   [2.0.0], [version initiale],
-  [2.0.0], [prise en charge des donnees sparse single et sparse single complexes.],
+  [2.0.0], [prise en charge des données sparse single et sparse single complexes.],
+  [2.0.0], [A peut être une matrice pleine ou un pointeur de fonction],
 )
 
 // Auteur: Allan CORNET

@@ -2,7 +2,7 @@
 
 = dialog <gui:dialog>
 
-Cree une fenetre de dialogue de type figure.
+Crée une fenêtre de dialogue de type figure.
 
 == Syntaxe
 
@@ -11,7 +11,7 @@ Cree une fenetre de dialogue de type figure.
 
 == Argument d'entrée
 
-/ Name, Value: Paires nom-valeur de proprietes de figure. dialog applique MenuBar \= 'none', ToolBar \= 'auto', NumberTitle \= 'off', Resize \= 'off' et WindowStyle \= 'modal' avant les proprietes fournies. Les proprietes courantes incluent 'Name', 'Position', 'Visible', 'WindowStyle', 'Resize' et 'CloseRequestFcn'.
+/ Name, Value: Paires nom-valeur de propriétés de figure. dialog applique MenuBar \= 'none', ToolBar \= 'auto', NumberTitle \= 'off', Resize \= 'off' et WindowStyle \= 'modal' avant les propriétés fournies. Les propriétés courantes incluent 'Name', 'Position', 'Visible', 'WindowStyle', 'Resize' et 'CloseRequestFcn'.
 
 == Argument de sortie
 
@@ -24,7 +24,7 @@ dialog creates a graphics figure configured for dialog content. The returned han
 
 == Exemples
 
-Creer une boite de dialogue avec des controles.
+Créer une boîte de dialogue avec des contrôles.
 
 ``````matlab
 f = dialog('Name', 'Settings', 'WindowStyle', 'normal', 'Position', [100 100 300 150]);
@@ -51,7 +51,7 @@ close(f)
 #table(
   columns: 2,
   table.header([Version], [Description]),
-  [2.0.0], [version aide API dialogue mise a jour.],
+  [2.0.0], [version aide API dialogue mise à jour.],
 )
 
 // Auteur: Allan CORNET

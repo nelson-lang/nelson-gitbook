@@ -2,7 +2,7 @@
 
 = polarbubblechart <graphics:1_plots.2_polar_plots.polarbubblechart>
 
-Affiche un graphique a bulles en coordonnees polaires.
+Affiche un graphique a bulles en coordonnées polaires.
 
 == Syntaxe
 
@@ -15,14 +15,14 @@ Affiche un graphique a bulles en coordonnees polaires.
 
 == Description
 
-#strong[polarbubblechart]; affiche des marqueurs polaires dont la taille depend des donnees de bulles.
+#strong[polarbubblechart]; affiche des marqueurs polaires dont la taille dépend des données de bulles.
 
- L'entree table selectionne les donnees d'angle, de rayon, de taille et de couleur optionnelle depuis les variables de #strong[tbl];. Plusieurs variables selectionnees creent plusieurs objets #strong[bubblechart];.
+ L'entrée table sélectionne les données d'angle, de rayon, de taille et de couleur optionnelle depuis les variables de #strong[tbl];. Plusieurs variables sélectionnées créent plusieurs objets #strong[bubblechart];.
 
 
 == Exemples
 
-Creer un graphique a bulles polaire.
+Créer un graphique a bulles polaire.
 
 ``````matlab
 theta = linspace(0, 2*pi, 12);
@@ -33,7 +33,7 @@ polarbubblechart(theta, rho, taille, 'b');
 
 
 #align(center)[#image("polarbubblechart_1.svg")]
-Creer un graphique a bulles polaire depuis une table.
+Créer un graphique a bulles polaire depuis une table.
 
 ``````matlab
 t = table([0; pi/4; pi/2], [1; 2; 3], [25; 36; 49], [1; 2; 3], ...

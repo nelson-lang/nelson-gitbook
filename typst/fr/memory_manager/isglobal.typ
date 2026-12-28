@@ -18,7 +18,7 @@ Vérifie si une variable est globale.
 
 == Description
 
-#strong[isglobal]; renvoie vrai si#strong[variable\_name]; a été déclarée comme variable globale, et faux sinon.
+#strong[isglobal]; renvoie vrai si #strong[variable\_name]; a été déclarée comme variable globale dans l'espace de travail courant, et faux sinon.
 
 
 == Exemple

@@ -12,18 +12,18 @@ Rapport signal sur bruit.
 ## 📥 Argument d'entrée
 
 - X - signal.
-- Noise - signal de bruit de memes dimensions que X.
-- Fs - frequence d'echantillonnage pour l'estimation spectrale du SNR.
+- Noise - signal de bruit de mêmes dimensions que X.
+- Fs - fréquence d'échantillonnage pour l'estimation spectrale du SNR.
 
 ## 📤 Argument de sortie
 
-- R - rapport en decibels.
-- NoisePower - estimation lineaire de la puissance de bruit avec un bruit direct, ou puissance de bruit en decibels avec l'estimation spectrale.
+- R - rapport en décibels.
+- NoisePower - estimation linéaire de la puissance de bruit avec un bruit direct, ou puissance de bruit en décibels avec l'estimation spectrale.
 
 ## 📄 Description
 
 
-<b>snr</b> calcule un rapport signal sur bruit direct lorsqu'un vecteur de bruit est fourni. Avec une frequence d'echantillonnage scalaire, il estime le SNR sinusoidal depuis le spectre.
+<b>snr</b> calcule un rapport signal sur bruit direct lorsqu'un vecteur de bruit est fourni. Avec une fréquence d'échantillonnage scalaire, il estime le SNR sinusoidal depuis le spectre.
 
 ## 💡 Exemple
 

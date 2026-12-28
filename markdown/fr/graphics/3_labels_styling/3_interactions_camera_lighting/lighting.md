@@ -1,6 +1,6 @@
 # lighting
 
-Definit le mode d'eclairage des surfaces et patchs.
+Définit le mode d'éclairage des surfaces et patchs.
 
 ## 📝 Syntaxe
 
@@ -15,7 +15,7 @@ Definit le mode d'eclairage des surfaces et patchs.
 ## 📄 Description
 
 
-<b>lighting</b> definit <b>FaceLighting</b> et <b>EdgeLighting</b> pour les surfaces et patchs des axes.
+<b>lighting</b> définit <b>FaceLighting</b> et <b>EdgeLighting</b> pour les surfaces et patchs des axes.
 
 ## 💡 Exemple
 

@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">compass</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Afficher des fleches depuis l'origine sur une grille polaire.</div></div>
+<div class="section syntax-section"><div class="subtitle">Afficher des flèches depuis l'origine sur une grille polaire.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -35,17 +35,17 @@ h = compass(...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>compass</b> trace des fleches partant de l'origine vers les points cartesiens definis par les composantes fournies, sur une grille polaire.</p>
-    <p>Avec une seule entree complexe <b>Z</b>, les parties reelles sont les composantes horizontales et les parties imaginaires les composantes verticales; cela equivaut a <b>compass(real(Z), imag(Z))</b>.</p>
-    <p>Avec deux entrees reelles <b>U</b> et <b>V</b>, chaque couple (U, V) est un point cartesien et la fleche va de l'origine vers ce point. Lorsque <b>U</b> et <b>V</b> sont des matrices, une fleche est tracee pour chaque element.</p>
-    <p>Chaque vecteur est trace comme un objet <b>Line</b> compose d'une hampe partant de l'origine et d'une pointe de fleche a deux segments, sur une grille polaire de reference. <b>h = compass(...)</b> retourne un vecteur colonne d'objets <b>Line</b>, un par vecteur.</p>
+    <p><b>compass</b> trace des flèches partant de l'origine vers les points cartésiens définis par les composantes fournies, sur une grille polaire.</p>
+    <p>Avec une seule entrée complexe <b>Z</b>, les parties réelles sont les composantes horizontales et les parties imaginaires les composantes verticales; cela équivaut à <b>compass(real(Z), imag(Z))</b>.</p>
+    <p>Avec deux entrées réelles <b>U</b> et <b>V</b>, chaque couple (U, V) est un point cartésien et la flèche va de l'origine vers ce point. Lorsque <b>U</b> et <b>V</b> sont des matrices, une flèche est tracée pour chaque élément.</p>
+    <p>Chaque vecteur est tracé comme un objet <b>Line</b> compose d'une hampe partant de l'origine et d'une pointe de flèche a deux segments, sur une grille polaire de référence. <b>h = compass(...)</b> retourne un vecteur colonne d'objets <b>Line</b>, un par vecteur.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Afficher des fleches depuis des valeurs complexes.</div>
+<div class="example-title">Afficher des flèches depuis des valeurs complexes.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">Z = [1 + 2i, 2 - 1i, -1 + 1i];
 compass(Z);</code></pre>
@@ -54,7 +54,7 @@ compass(Z);</code></pre>
 <img src="./compass_1.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Utiliser des composantes cartesiennes avec un style et des proprietes de ligne.</div>
+<div class="example-title">Utiliser des composantes cartésiennes avec un style et des propriétés de ligne.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">U = [1 3 2];
 V = [2 1 -1];

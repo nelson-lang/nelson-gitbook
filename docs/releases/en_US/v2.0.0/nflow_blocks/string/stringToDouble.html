@@ -1,0 +1,735 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
+<head>
+<meta charset="UTF-8">
+<title>stringToDouble</title>
+<link rel="stylesheet" href="../highlight.css">
+<link rel="stylesheet" href="../nelson_common.css">
+<script src="../nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">stringToDouble</span></div></div>
+<div class="section" style="text-align:center;"><img src="./stringToDouble.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<div class="section syntax-section"><div class="subtitle">Converts a string signal to a double.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntax</div>
+<pre class="syntax-block"><code class="language-matlab">Block type: stringToDouble
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Input Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">input ports</td>
+<td>1 input port(s) declared.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Output Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">output ports</td>
+<td>1 output port(s) declared.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>Converts a string signal to a double.</p>
+    <table border="1">
+      
+        <tr>
+          <td>Module</td>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nflow_blocks</code></td>
+        </tr>
+        <tr>
+          <td>Library</td>
+          <td>String blocks</td>
+        </tr>
+        <tr>
+          <td>Type</td>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">stringToDouble</code></td>
+        </tr>
+        <tr>
+          <td>Label</td>
+          <td>String to Double</td>
+        </tr>
+      
+    </table>
+    
+    <p><b>Description</b></p>
+    <p>Parses the input text as a decimal number and outputs it as a double. Leading and trailing spaces are ignored; Inf, -Inf and NaN are recognized. A text that is not a number gives NaN.</p>
+    <p><b>Ports</b></p>
+    <p><b>Input(s)</b></p>
+    <table border="1">
+      
+        <tr>
+          <th>Port</th>
+          <th>Role</th>
+          <th>Side</th>
+          <th>Position</th>
+        </tr>
+      
+      
+        <tr>
+          <td>Port_1</td>
+          <td>String signal.</td>
+          <td>left</td>
+          <td>x=0, y=30</td>
+        </tr>
+      
+    </table>
+    <p><b>Output(s)</b></p>
+    <table border="1">
+      
+        <tr>
+          <th>Port</th>
+          <th>Role</th>
+          <th>Side</th>
+          <th>Position</th>
+        </tr>
+      
+      
+        <tr>
+          <td>Port_1</td>
+          <td>Double value.</td>
+          <td>right</td>
+          <td>x=100, y=30</td>
+        </tr>
+      
+    </table>
+    <p><b>Block Characteristics</b></p>
+    <table border="1">
+      
+        <tr>
+          <td>Block type</td>
+          <td>stringToDouble</td>
+        </tr>
+        <tr>
+          <td>Family</td>
+          <td>String blocks</td>
+        </tr>
+        <tr>
+          <td>Rendered size</td>
+          <td>100 x 60</td>
+        </tr>
+        <tr>
+          <td>Phases</td>
+          <td>INIT, ALGEBRAIC</td>
+        </tr>
+        <tr>
+          <td>Direct feedthrough</td>
+          <td>yes</td>
+        </tr>
+        <tr>
+          <td>Internal state or history</td>
+          <td>none</td>
+        </tr>
+        <tr>
+          <td>Signal data type</td>
+          <td>string input, double output</td>
+        </tr>
+      
+    </table>
+    <p><b>Algorithms</b></p>
+    <ul>
+      <li>Algebraic block with direct feedthrough.</li>
+    </ul>
+    <p><b>Equation or Rule</b></p>
+    <span class="math display">$$y = \operatorname{str2double}(u)$$</span>
+    <p><b>Extended Capabilities</b></p>
+    <p>String signals carry text between blocks. They are accepted by the string blocks, the FMU block (String and Binary variables), label and subsystem ports, display, ToWorkspace (a string array) and terminator; any other block rejects them at compile time.</p>
+    <p><b>Implementation Sources</b></p>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/string/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
+  "id": "builtin.string",
+  "title": "String",
+  "version": "0.1.0",
+  "format": "nflow-3",
+  "builtin": true,
+  "renderModule": false,
+  "blocks": [
+    {
+      "type": "stringConstant",
+      "label": "String Constant",
+      "icon": "stringConstant.svg",
+      "phases": [
+        "OUTPUT"
+      ],
+      "width": 100,
+      "height": 60,
+      "inputs": [],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 30,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "String": "Hello"
+      },
+      "paramSpecs": {
+        "String": {
+          "kind": "string"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/stringConstant.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 60
+      }
+    },
+    {
+      "type": "stringCompare",
+      "label": "String Compare",
+      "icon": "stringCompare.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 27,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 53,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "CaseSensitive": true,
+        "NumCharacters": 0
+      },
+      "paramSpecs": {
+        "CaseSensitive": {
+          "kind": "boolean"
+        },
+        "NumCharacters": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/stringCompare.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "stringConcatenate",
+      "label": "String Concatenate",
+      "icon": "stringConcatenate.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 27,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 53,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Inputs": 2
+      },
+      "paramSpecs": {
+        "Inputs": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/stringConcatenate.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "stringLength",
+      "label": "String Length",
+      "icon": "stringLength.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 30,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "image",
+        "src": "exports/stringLength.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 60
+      }
+    },
+    {
+      "type": "toString",
+      "label": "To String",
+      "icon": "toString.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 30,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Format": "%g"
+      },
+      "paramSpecs": {
+        "Format": {
+          "kind": "string"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/toString.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 60
+      }
+    },
+    {
+      "type": "stringToDouble",
+      "label": "String to Double",
+      "icon": "stringToDouble.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 30,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "image",
+        "src": "exports/stringToDouble.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 60
+      }
+    }
+  ]
+}
+</code></pre></details>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/string/stringBlocks.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+// Copyright (c) 2016-present Allan CORNET (Nelson)
+//=============================================================================
+// This file is part of Nelson.
+//=============================================================================
+// LICENCE_BLOCK_BEGIN
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// LICENCE_BLOCK_END
+//=============================================================================
+#define _CRT_SECURE_NO_WARNINGS
+#include "SimEngineTypes.hpp"
+#include "SimEngineStrings.hpp"
+#include "BlockRegistry.hpp"
+#include "FieldNames.hpp"
+#include "NFlowBlockDescriptor.hpp"
+#include "FormatNumber.hpp"
+#include &lt;algorithm&gt;
+#include &lt;cctype&gt;
+#include &lt;cerrno&gt;
+#include &lt;cmath&gt;
+#include &lt;cstdio&gt;
+#include &lt;cstdlib&gt;
+#include &lt;limits&gt;
+#include &lt;string&gt;
+#include &lt;vector&gt;
+#include "string_blocks.hpp"
+//=============================================================================
+// String blocks. A string signal element is an interned id (SimEngineStrings);
+// every handler works on scalar signals.
+//
+//   stringConstant    : 0 -&gt; 1, the String parameter.
+//   stringCompare     : 2 strings -&gt; boolean (1 when equal). CaseSensitive
+//                       (default true); NumCharacters &gt; 0 compares only the
+//                       first N characters.
+//   stringConcatenate : Inputs (default 2) strings -&gt; their concatenation.
+//   stringLength      : string -&gt; int32 number of characters (bytes).
+//   toString          : number -&gt; string, Format (default "%g").
+//   stringToDouble    : string -&gt; double (NaN when the text is not a number).
+//=============================================================================
+namespace Nelson {
+namespace NFlow {
+    //=============================================================================
+    namespace {
+        //=============================================================================
+        void
+        failBlock(SimCtx&amp; ctx, const Block&amp; b, const std::string&amp; code, const std::string&amp; msg)
+        {
+            if (!ctx.diag) {
+                return;
+            }
+            SimDiagnostic d;
+            d.code = code;
+            d.blockId = b.id;
+            d.message = msg;
+            d.time = ctx.t;
+            d.fatal = true;
+            ctx.diag-&gt;fail(d);
+        }
+        //=============================================================================
+        // Connected inputs [first, last) must carry string signals.
+        bool
+        checkStringInputs(SimCtx&amp; ctx, const Block&amp; b, int first, int last)
+        {
+            for (int p = first; p &lt; last; ++p) {
+                SigView u = getInputSig(ctx, b.nid, p);
+                if (u.width &gt; 0 &amp;&amp; !sigTypeIsString(u.type)) {
+                    failBlock(ctx, b, "string_input_type",
+                        "block '" + b.id + "' (" + b.type + "): input " + std::to_string(p + 1)
+                            + " needs a string signal, not " + sigTypeName(u.type));
+                    return false;
+                }
+            }
+            return true;
+        }
+        //=============================================================================
+        std::string
+        inputText(SimCtx&amp; ctx, const Block&amp; b, int port)
+        {
+            SigView u = getInputSig(ctx, b.nid, port);
+            if (u.width &lt;= 0) {
+                return std::string();
+            }
+            return stringOf(sigAt(u, 0));
+        }
+        //=============================================================================
+        std::string
+        lowerText(std::string s)
+        {
+            std::transform(s.begin(), s.end(), s.begin(),
+                [](unsigned char c) { return static_cast&lt;char&gt;(std::tolower(c)); });
+            return s;
+        }
+        //=============================================================================
+        bool
+        emitScalar(SimCtx&amp; ctx, const Block&amp; b, double v)
+        {
+            return emitElementwise(ctx, b.nid, [&amp;](int) { return v; });
+        }
+        //=============================================================================
+        bool
+        paramFlag(const Block&amp; b, const char* key, bool fallback)
+        {
+            const auto&amp; params = asJson(b.params);
+            if (!params.contains(key)) {
+                return fallback;
+            }
+            const auto&amp; v = params[key];
+            if (v.is_boolean()) {
+                return v.get&lt;bool&gt;();
+            }
+            if (v.is_number()) {
+                return v.get&lt;double&gt;() != 0.0;
+            }
+            if (v.is_string()) {
+                const std::string s = lowerText(v.get&lt;std::string&gt;());
+                if (s == "on" || s == "true" || s == "1") {
+                    return true;
+                }
+                if (s == "off" || s == "false" || s == "0") {
+                    return false;
+                }
+            }
+            return fallback;
+        }
+        //=============================================================================
+    } // namespace
+    //=============================================================================
+    bool
+    handleStringConstant(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+    {
+        if (phase != Phase::OUTPUT) {
+            return false;
+        }
+        nflow::BlockDescriptor bd(b, ctx.variables);
+        std::string text = bd.paramStr("String", "");
+        // A quoted literal ("abc" or 'abc') stands for its content.
+        if (text.size() &gt;= 2
+            &amp;&amp; ((text.front() == '"' &amp;&amp; text.back() == '"')
+                || (text.front() == '\'' &amp;&amp; text.back() == '\''))) {
+            text = text.substr(1, text.size() - 2);
+        }
+        setOutput(ctx, b.nid, internString(text));
+        return false;
+    }
+    //=============================================================================
+    bool
+    handleStringCompare(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+    {
+        if (phase == Phase::INIT) {
+            checkStringInputs(ctx, b, 0, b.inputs);
+            return false;
+        }
+        if (phase != Phase::ALGEBRAIC) {
+            return false;
+        }
+        std::string a = inputText(ctx, b, 0);
+        std::string c = inputText(ctx, b, 1);
+        if (!paramFlag(b, "CaseSensitive", true)) {
+            a = lowerText(a);
+            c = lowerText(c);
+        }
+        nflow::BlockDescriptor bd(b, ctx.variables);
+        const double nChars = bd.paramDouble("NumCharacters", 0.0);
+        bool equal;
+        if (nChars &gt;= 1.0) {
+            const size_t n = static_cast&lt;size_t&gt;(nChars);
+            equal = a.substr(0, n) == c.substr(0, n);
+        } else {
+            equal = (a == c);
+        }
+        return emitScalar(ctx, b, equal ? 1.0 : 0.0);
+    }
+    //=============================================================================
+    bool
+    handleStringConcatenate(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+    {
+        if (phase == Phase::INIT) {
+            checkStringInputs(ctx, b, 0, b.inputs);
+            return false;
+        }
+        if (phase != Phase::ALGEBRAIC) {
+            return false;
+        }
+        std::string text;
+        for (int p = 0; p &lt; b.inputs; ++p) {
+            text += inputText(ctx, b, p);
+        }
+        return emitScalar(ctx, b, internString(text));
+    }
+    //=============================================================================
+    bool
+    handleStringLength(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+    {
+        if (phase == Phase::INIT) {
+            checkStringInputs(ctx, b, 0, b.inputs);
+            return false;
+        }
+        if (phase != Phase::ALGEBRAIC) {
+            return false;
+        }
+        return emitScalar(ctx, b, static_cast&lt;double&gt;(inputText(ctx, b, 0).size()));
+    }
+    //=============================================================================
+    bool
+    handleToString(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+    {
+        nflow::BlockDescriptor bd(b, ctx.variables);
+        const std::string format = bd.paramStr("Format", "%g");
+        if (phase == Phase::INIT) {
+            std::string probe;
+            if (!formatNumberWithUserFormat(format, 0.0, probe)) {
+                failBlock(ctx, b, "string_format",
+                    "block '" + b.id + "' (toString): Format '" + format
+                        + "' must hold exactly one numeric conversion (for example %g or %.3f)");
+            }
+            return false;
+        }
+        if (phase != Phase::ALGEBRAIC) {
+            return false;
+        }
+        SigView u = getInputSig(ctx, b.nid, 0);
+        const double v = (u.width &gt; 0) ? sigAt(u, 0) : 0.0;
+        std::string text;
+        if (u.type == SigType::Boolean) {
+            text = (v != 0.0) ? "true" : "false";
+        } else if (!formatNumberWithUserFormat(format, v, text)) {
+            text.clear();
+        }
+        return emitScalar(ctx, b, internString(text));
+    }
+    //=============================================================================
+    bool
+    handleStringToDouble(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+    {
+        if (phase == Phase::INIT) {
+            checkStringInputs(ctx, b, 0, b.inputs);
+            return false;
+        }
+        if (phase != Phase::ALGEBRAIC) {
+            return false;
+        }
+        const std::string text = inputText(ctx, b, 0);
+        size_t first = 0;
+        size_t last = text.size();
+        while (first &lt; last &amp;&amp; std::isspace(static_cast&lt;unsigned char&gt;(text[first]))) {
+            ++first;
+        }
+        while (last &gt; first &amp;&amp; std::isspace(static_cast&lt;unsigned char&gt;(text[last - 1]))) {
+            --last;
+        }
+        double v = std::numeric_limits&lt;double&gt;::quiet_NaN();
+        if (last &gt; first) {
+            const std::string t = text.substr(first, last - first);
+            const std::string lt = lowerText(t);
+            if (lt == "inf" || lt == "+inf") {
+                v = std::numeric_limits&lt;double&gt;::infinity();
+            } else if (lt == "-inf") {
+                v = -std::numeric_limits&lt;double&gt;::infinity();
+            } else if (lt != "nan") {
+                char* end = nullptr;
+                errno = 0;
+                const double r = std::strtod(t.c_str(), &amp;end);
+                if (end != nullptr &amp;&amp; *end == '\0' &amp;&amp; end != t.c_str()) {
+                    v = r;
+                }
+            }
+        }
+        return emitScalar(ctx, b, v);
+    }
+    //=============================================================================
+} // namespace NFlow
+} // namespace Nelson
+//=============================================================================
+</code></pre></details>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>See Also</div>
+<div>
+<a class="see-also-link" href="../../nflow_blocks/string/stringConstant.html">stringConstant</a><a class="see-also-link" href="../../nflow_blocks/string/stringCompare.html">stringCompare</a><a class="see-also-link" href="../../nflow_blocks/string/stringConcatenate.html">stringConcatenate</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Version History</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">1.0.0</td>
+<td>initial version</td>
+</tr>
+</table>
+</div>
+<!--Author: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Edit this page on GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

@@ -13,11 +13,11 @@ Applique un filtre passe-haut du premier ordre.
 
 == Argument d'entrée
 
-/ input ports: 1 port(s) d entree declare(s).
+/ input ports: 1 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ output ports: 1 port(s) de sortie declare(s).
+/ output ports: 1 port(s) de sortie déclare(s).
 
 == Description
 
@@ -28,9 +28,9 @@ Applique un filtre passe-haut du premier ordre.
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs continus], 
+  [Bibliothèque], [Blocs continus], 
   [Type], [#raw("hpf");], 
-  [Libelle], [HPF], 
+  [Libellé], [HPF], 
 )
   #strong[Description];
 
@@ -38,14 +38,14 @@ Applique un filtre passe-haut du premier ordre.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [left], [x\=0, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [left], [x\=0, y\=40], 
 )
  #strong[Sortie(s)];
 
@@ -53,25 +53,25 @@ Applique un filtre passe-haut du premier ordre.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [right], [x\=80, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [right], [x\=80, y\=40], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
-  [#raw("cutoff");], [1], 
+  table.header([Paramètre], [Valeur par défaut], ),
+  [#raw("Cutoff");], [1], 
 )
- #strong[Cles de l inspecteur];
+ #strong[Clés de l inspecteur];
 
- Ces cles serialisees sont exposees par l inspecteur du bloc.
+ Ces clés sérialisées sont exposées par l inspecteur du bloc.
 
  
 
-- #raw("cutoff"); #strong[Caracteristiques du bloc];
+- #raw("Cutoff"); #strong[Caractéristiques du bloc];
 
  
 
@@ -81,25 +81,25 @@ Applique un filtre passe-haut du premier ordre.
   [Famille], [Blocs continus], 
   [Taille graphique], [80 x 80], 
   [Phases], [INIT, OUTPUT, UPDATE], 
-  [Traversee directe], [voir Algorithmes], 
-  [Etat ou historique interne], [oui], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [voir Algorithmes], 
+  [État ou historique interne], [oui], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- INIT efface la sortie memorisee et l entree brute precedente.
-- OUTPUT emet la sortie memorisee. UPDATE applique la mise a jour passe-haut discrete.
-- Si cutoff n est pas positif, la sortie est forcee a 0. #strong[Equation ou regle];
+- INIT efface la sortie mémorisée et l entrée brute précédente.
+- OUTPUT émet la sortie mémorisée. UPDATE applique la mise à jour passe-haut discrète.
+- Si Cutoff n est pas positif, la sortie est forcée a 0. #strong[Équation ou règle];
 
- #latex("y_k = \\alpha\\,(y_{k-1} + u_k - u_{k-1})"); #strong[Capacites et limites];
+ #latex("y_k = \\alpha\\,(y_{k-1} + u_k - u_{k-1})"); #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -112,7 +112,7 @@ Applique un filtre passe-haut du premier ordre.
 
 == Voir aussi
 
-#nlink(<nflow_blocks:continuous.lpf>)[lpf];, #nlink(<nflow_blocks:continuous.derivative>)[derivative];.
+#nlink(<nflow_blocks:continuous.lpf>)[lpf];, #nlink(<nflow_blocks:continuous.Derivative>)[Derivative];.
 
 == Historique
 

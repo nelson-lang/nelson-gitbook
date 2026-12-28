@@ -4,7 +4,7 @@
 <p align="center">
 <img src="constraint.svg" width="72"/>
 </p>
-Etat algebrique (differentiel-algebrique) resolu par le solveur DAE.
+État algébrique (différentiel-algébrique) résolu par le solveur DAE.
 
 ## 📝 Syntaxe
 
@@ -12,61 +12,61 @@ Etat algebrique (differentiel-algebrique) resolu par le solveur DAE.
 
 ## 📥 Argument d'entrée
 
-- ports d entree - 1 port d entree : le residu de contrainte g.
+- ports d'entrée - 1 port d entrée : le résidu de contrainte g.
 
 ## 📤 Argument de sortie
 
-- ports de sortie - 1 port de sortie : l etat algebrique z.
+- ports de sortie - 1 port de sortie : l état algébrique z.
 
 ## 📄 Description
 
 
-Etat algebrique (differentiel-algebrique) resolu par le solveur DAE. 
+État algébrique (différentiel-algébrique) résolu par le solveur DAE. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs continus | 
+| Bibliothèque | Blocs continus | 
 | Type | <code>constraint</code> | 
-| Etiquette | Constraint | 
+| Étiquette | Constraint | 
 
   
 
 <b>Description</b> 
 
-Le bloc Constraint introduit un etat <b>algebrique</b> <b>z</b> (sa sortie). Il n a pas de derivee propre ; le solveur DAE ajuste <b>z</b> pour annuler le signal d entree <b>g</b>. Cablez le diagramme pour que l entree calcule le residu de contrainte <b>g(z, x) = 0</b> (typiquement en utilisant la sortie z du bloc), et le solveur maintient le systeme sur cette variete. 
+Le bloc Constraint introduit un état <b>algebrique</b> <b>z</b> (sa sortie). Il n a pas de dérivée propre ; le solveur DAE ajusté <b>z</b> pour annuler le signal d entrée <b>g</b>. Cablez le diagramme pour que l entrée calcule le résidu de contrainte <b>g(z, x) = 0</b> (typiquement en utilisant la sortie z du bloc), et le solveur maintient le système sur cette variété. 
 
-Ce bloc n a de sens que sous le solveur differentiel-algebrique : mettez le <code>solver</code> du modele a <code>dae</code>. Sous un autre solveur, ou en code C / Rust genere, il est rejete avec un message clair (pas de lowering explicite pour un systeme differentiel-algebrique). 
+Ce bloc n a de sens que sous le solveur différentiel-algébrique : mettez le <code>solver</code> du modèle a <code>dae</code>. Sous un autre solveur, ou en code C / Rust génère, il est rejeté avec un message clair (pas de lowering explicite pour un système différentiel-algébrique). 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Le residu de contrainte g, annule par le solveur. | gauche | x=0, y=40 | 
+| Port\_1 | Le résidu de contrainte g, annulé par le solveur. | gauche | x=0, y=40 | 
 
  
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | L etat algebrique z determine par le solveur. | droite | x=80, y=40 | 
+| Port\_1 | L état algébrique z déterminé par le solveur. | droite | x=80, y=40 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
 | <code>InitialCondition</code> | 0 | 
 
  
 
-La condition initiale n est qu une estimation de depart pour z ; le solveur la raffine vers une valeur coherente avec IDACalcIC. 
+La condition initiale n est qu une estimation de départ pour z ; le solveur la raffine vers une valeur cohérente avec IDACalcIC. 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
@@ -74,16 +74,16 @@ La condition initiale n est qu une estimation de depart pour z ; le solveur la r
 | Famille | Blocs continus | 
 | Taille rendue | 80 x 80 | 
 | Phases | INIT, OUTPUT, DERIVATIVE | 
-| Etat interne ou historique | un etat algebrique (masse-0) | 
-| Type de donnees du signal | valeurs numeriques double | 
+| État interne ou historique | un état algébrique (masse-0) | 
+| Type de données du signal | valeurs numériques double | 
 
  
 
-<b>Equation ou regle</b> 
+<b>Équation ou règle</b> 
 $$0 = g(z, x),\qquad y = z$$
  
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/continuous/library.json`
  
@@ -94,7 +94,7 @@ $$0 = g(z, x),\qquad y = z$$
 
 ## 🔗 Voir aussi
 
-[integrator](../../nflow_blocks/continuous/integrator.md), [stateSpace](../../nflow_blocks/continuous/stateSpace.md).
+[Integrator](../../nflow_blocks/continuous/Integrator.md), [StateSpace](../../nflow_blocks/continuous/StateSpace.md).
 
 ## 🕔 Historique
 

@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= difference <nflow_blocks:discrete.difference>
+= Difference <nflow_blocks:discrete.Difference>
 
 
-#block-icon(image("difference.svg"))
+#block-icon(image("Difference.svg"))
 
 Outputs the difference from the previous input.
 
 == Syntax
 
-- #raw("Block type: difference");
+- #raw("Block type: Difference");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Outputs the difference from the previous input.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Discrete blocks], 
-  [Type], [#raw("difference");], 
+  [Type], [#raw("Difference");], 
   [Label], [Difference], 
 )
   #strong[Description];
@@ -63,7 +63,7 @@ Outputs the difference from the previous input.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("initial");], [0], 
+  [#raw("ICPrevInput");], [0], 
 )
  #strong[Inspector Keys];
 
@@ -71,13 +71,13 @@ Outputs the difference from the previous input.
 
  
 
-- #raw("initial"); #strong[Block Characteristics];
+- #raw("ICPrevInput"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [difference], 
+  [Block type], [Difference], 
   [Family], [Discrete blocks], 
   [Rendered size], [80 x 80], 
   [Phases], [INIT, OUTPUT, UPDATE], 
@@ -89,7 +89,7 @@ Outputs the difference from the previous input.
 
  
 
-- INIT stores initial as the previous input.
+- INIT stores ICPrevInput as the previous input.
 - OUTPUT emits u - previous. UPDATE stores the current input. #strong[Equation or Rule];
 
  #latex("y_k = u_k - u_{k-1}"); #strong[Extended Capabilities];
@@ -106,12 +106,12 @@ Outputs the difference from the previous input.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/discrete/difference.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/discrete/Difference.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:discrete.unitDelay>)[unitDelay];, #nlink(<nflow_blocks:continuous.derivative>)[derivative];, #nlink(<nflow_blocks:discrete.ddelay>)[ddelay];.
+#nlink(<nflow_blocks:discrete.UnitDelay>)[UnitDelay];, #nlink(<nflow_blocks:continuous.Derivative>)[Derivative];, #nlink(<nflow_blocks:discrete.Delay>)[Delay];.
 
 == History
 

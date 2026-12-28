@@ -2,7 +2,7 @@
 
 = xticklabels <graphics:3_labels_styling.1_axes_appearance.xticklabels>
 
-Definir ou obtenir les etiquettes de l'axe des x.
+Définir ou obtenir les étiquettes de l'axe des x.
 
 == Syntaxe
 
@@ -15,27 +15,27 @@ Definir ou obtenir les etiquettes de l'axe des x.
 
 == Argument d'entrée
 
-/ labels: Tableau de cellules de chaines ou tableau de chaines des etiquettes de l'axe des x.
-/ 'auto': Active les etiquettes automatiques de l'axe des x.
-/ 'manual': Fige les etiquettes courantes de l'axe des x.
-/ 'mode': Retourne le mode des etiquettes de l'axe des x.
-/ ax: Axes cibles. Par defaut, les axes courants.
+/ labels: Tableau de cellules de chaînes ou tableau de chaînes des étiquettes de l'axe des x.
+/ 'auto': Active les étiquettes automatiques de l'axe des x.
+/ 'manual': Fige les étiquettes courantes de l'axe des x.
+/ 'mode': Retourne le mode des étiquettes de l'axe des x.
+/ ax: Axes cibles. Par défaut, les axes courants.
 
 == Argument de sortie
 
-/ labels: Tableau de cellules de chaines des etiquettes de l'axe des x.
+/ labels: Tableau de cellules de chaînes des étiquettes de l'axe des x.
 / m: 'auto' ou 'manual'.
 
 == Description
 
-#strong[xticklabels]; obtient ou definit les etiquettes de l'axe des x des axes courants.
+#strong[xticklabels]; obtient ou définit les étiquettes de l'axe des x des axes courants.
 
- Specifier des etiquettes bascule le mode des etiquettes de l'axe des x sur #strong[manual];.
+ Spécifier des étiquettes bascule le mode des étiquettes de l'axe des x sur #strong[manual];.
 
 
 == Exemple
 
-Definir les etiquettes de l'axe des x.
+Définir les étiquettes de l'axe des x.
 
 ``````matlab
 

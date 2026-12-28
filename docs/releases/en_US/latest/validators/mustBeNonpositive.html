@@ -52,6 +52,7 @@ C++: void mustBeNonpositive(const ArrayOfVector&amp; args, int argPosition)
 <div>
     <p>
       <b>mustBeNonpositive</b> checks that value is non positive or raise an error.</p>
+    <p>The value is compared with 0 by the <b>&lt;=</b> operator (<b>le</b>), so any type that implements it is accepted (char, duration, ...): there is no numeric, logical or real restriction. Add <b>mustBeNumericOrLogical</b> and <b>mustBeReal</b> to keep one. Empty values are accepted.</p>
   </div>
 </div>
 <div class="section">
@@ -79,6 +80,10 @@ mustBeNonpositive(1)</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>any type that implements the comparison is accepted.</td>
 </tr>
 </table>
 </div>

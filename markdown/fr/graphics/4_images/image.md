@@ -31,7 +31,7 @@ Affiche une image à partir d'un tableau.
 
 <b>image</b> affiche les données C sous forme d'image. 
 
-Voir [proprietes de image](../../graphics/2_graphics_objects/4_properties/nelson.graphics.image.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de image](../../graphics/2_graphics_objects/4_properties/nelson.graphics.image.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemples
 

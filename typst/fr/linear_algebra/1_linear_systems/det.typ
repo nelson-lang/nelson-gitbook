@@ -20,7 +20,7 @@ Déterminant d'une matrice.
 
 #strong[res \= det(x)]; retourne le déterminant de la matrice carrée x.
 
- Les matrices sparse single et sparse single complexes sont prises en charge. Le resultat conserve la precision single lorsque l'entree est single.
+ Les matrices sparse single et sparse single complexes sont prises en charge. Le résultat conserve la précision single lorsque l'entrée est single.
 
 
 == Exemples
@@ -31,7 +31,7 @@ D = det(A)
 
 ``````
 
-Determinant d'une matrice sparse single.
+Déterminant d'une matrice sparse single.
 
 ``````matlab
 A = sparse(single([4 1; 2 3]));

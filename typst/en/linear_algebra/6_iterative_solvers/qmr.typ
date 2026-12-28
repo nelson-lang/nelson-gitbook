@@ -13,7 +13,7 @@ Quasi-minimal residual method for sparse linear systems.
 
 == Input argument
 
-/ A: sparse square coefficient matrix.
+/ A: a real or complex single or double square matrix, sparse or full, or a function handle: #strong[afun(x, 'notransp')]; returns #strong[A\*x]; and #strong[afun(x, 'transp')]; returns #strong[A'\*x];.
 / b: right-hand side vector.
 / tol: relative residual tolerance. Default is 1e-6.
 / maxit: maximum number of iterations.
@@ -87,6 +87,7 @@ b = single([1; 2]);
   table.header([Version], [Description]),
   [2.0.0], [initial version],
   [2.0.0], [sparse single and sparse single complex inputs, matrix preconditioners, and function handle preconditioners supported.],
+  [2.0.0], [A can be a full matrix or a function handle],
 )
 
 // Author: Allan CORNET

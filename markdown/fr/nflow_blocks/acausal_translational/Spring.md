@@ -4,7 +4,7 @@
 <p align="center">
 <img src="Spring.svg" width="192"/>
 </p>
-Ressort lineaire en translation : F = k (s\_a - s\_b).
+Ressort linéaire en translation : F = k (s\_a - s\_b).
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Ressort lineaire en translation : F = k (s\_a - s\_b).
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 2 broche(s) physique(s) non dirigee(s) ; 0 entree(s) de signal.
+- broches physiques - 2 broche(s) physique(s) non dirigée(s) ; 0 entrée(s) de signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ Ressort lineaire en translation : F = k (s\_a - s\_b).
 ## 📄 Description
 
 
-Composant acausal (Translation (acausal)). Ressort lineaire en translation : F = k (s\_a - s\_b). 
+Composant acausal (Translation (acausal)). Ressort linéaire en translation : F = k (s\_a - s\_b). 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Translation (acausal) | 
+| Bibliothèque | Translation (acausal) | 
 | Type | <code>Spring</code> | 
-| Libelle | Spring | 
-| Solveur | Abaisse vers <code>mechanicalTranslationalIsland</code>. Solveur de reference <code>dae</code> (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | Spring | 
+| Solveur | Abaisse vers <code>mechanicalTranslationalIsland</code>. Solveur de référence <code>dae</code> (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_translational/library.json`
  

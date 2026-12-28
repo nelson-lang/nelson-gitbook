@@ -2,7 +2,7 @@
 
 = structfun <data_structures:structfun>
 
-Applique une fonction a chaque champ d'une structure scalaire.
+Applique une fonction à chaque champ d'une structure scalaire.
 
 == Syntaxe
 
@@ -11,9 +11,9 @@ Applique une fonction a chaque champ d'une structure scalaire.
 
 == Argument d'entrée
 
-/ fun: handle de fonction applique a chaque valeur de champ.
+/ fun: handle de fonction applique à chaque valeur de champ.
 / S: structure scalaire.
-/ tf: option 'UniformOutput' : true (defaut) ou false.
+/ tf: option 'UniformOutput' : true (défaut) ou false.
 
 == Argument de sortie
 
@@ -21,9 +21,9 @@ Applique une fonction a chaque champ d'une structure scalaire.
 
 == Description
 
-#strong[structfun(fun, S)]; applique #strong[fun]; a chaque champ de la structure scalaire #strong[S]; et retourne les resultats sous forme de vecteur colonne.
+#strong[structfun(fun, S)]; applique #strong[fun]; à chaque champ de la structure scalaire #strong[S]; et retourne les résultats sous forme de vecteur colonne.
 
- Avec #strong['UniformOutput']; a #strong[false];, les resultats sont retournes dans une structure ayant les memes champs que #strong[S];.
+ Avec #strong['UniformOutput']; a #strong[false];, les résultats sont retournés dans une structure ayant les mêmes champs que #strong[S];.
 
 
 == Exemple

@@ -2,7 +2,7 @@
 
 = filloutliers <statistics:7_clustering_anomaly_detection.filloutliers>
 
-Detecte et remplace les valeurs aberrantes dans des donnees numeriques.
+Détecte et remplace les valeurs aberrantes dans des données numériques.
 
 == Syntaxe
 
@@ -16,9 +16,9 @@ Detecte et remplace les valeurs aberrantes dans des donnees numeriques.
 
 == Description
 
-#strong[filloutliers]; detecte les valeurs aberrantes dans un tableau numerique et les remplace avec la methode de remplissage choisie.
+#strong[filloutliers]; détecte les valeurs aberrantes dans un tableau numérique et les remplace avec la méthode de remplissage choisie.
 
- Les methodes de remplissage incluent #strong[previous];, #strong[next];, #strong[nearest];, #strong[linear];, #strong[pchip];, #strong[clip]; ou une constante scalaire numerique. Les methodes de detection et arguments nom-valeur sont partages avec #strong[isoutlier];. L'argument nom-valeur #strong[OutlierLocations]; peut fournir directement un masque logique.
+ Les méthodes de remplissage incluent #strong[previous];, #strong[next];, #strong[nearest];, #strong[linear];, #strong[pchip];, #strong[clip]; ou une constante scalaire numérique. Les méthodes de détection et arguments nom-valeur sont partagés avec #strong[isoutlier];. L'argument nom-valeur #strong[OutlierLocations]; peut fournir directement un masque logique.
 
 
 == Exemples

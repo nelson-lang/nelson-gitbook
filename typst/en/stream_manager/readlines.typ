@@ -32,6 +32,8 @@ Read lines of a text file as a string array.
 
  A UTF-8 byte order mark at the beginning of the file is not returned.
 
+ Names and values of the options are case-insensitive and may be shortened when the prefix is unique.
+
 
 == Example
 
@@ -48,7 +50,7 @@ S = readlines(filename, 'WhitespaceRule', 'trim')
 
 == See also
 
-#nlink(<stream_manager:fileread>)[fileread];, #nlink(<stream_manager:fgetl>)[fgetl];, #nlink(<stream_manager:filewrite>)[filewrite];.
+#nlink(<stream_manager:fileread>)[fileread];, #nlink(<stream_manager:fgetl>)[fgetl];, #nlink(<stream_manager:filewrite>)[filewrite];, #nlink(<stream_manager:writelines>)[writelines];.
 
 == History
 

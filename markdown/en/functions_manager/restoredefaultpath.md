@@ -26,7 +26,7 @@ path
 
 ## 🔗 See also
 
-[rmpath](../functions_manager/rmpath.md), [addpath](../functions_manager/addpath.md), [path](../functions_manager/path.md).
+[rmpath](../functions_manager/rmpath.md), [addpath](../functions_manager/addpath.md), [path](../functions_manager/path.md), [savepath](../functions_manager/savepath.md).
 
 ## 🕔 History
 

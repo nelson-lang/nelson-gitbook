@@ -9,6 +9,7 @@
       <keyword name="checkupdate" link="checkupdate.html" description="Check update for Nelson's application"/>
       <keyword name="repo" link="repo.html" description="Git repository tool for Nelson"/>
       <keyword name="urlencode" link="urlencode.html" description="Replace special characters in URLs with escape characters."/>
+      <keyword name="webREST" link="webREST.html" description="Low-level HTTP request used by webread, webwrite and websave."/>
       <keyword name="weboptions" link="weboptions.html" description="Specify parameters for RESTful web service"/>
       <keyword name="webread" link="webread.html" description="Read data from RESTful web service to Nelson's variable"/>
       <keyword name="websave" link="websave.html" description="Save data from RESTful web service to file"/>

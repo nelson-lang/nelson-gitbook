@@ -1,6 +1,6 @@
 # regexpPattern
 
-Motif issu d'une expression reguliere.
+Motif issu d'une expression régulière.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Motif issu d'une expression reguliere.
 ## 📄 Description
 
 
-<b>regexpPattern</b> Motif issu d'une expression reguliere.
+<b>regexpPattern</b> Motif issu d'une expression régulière.
 
 ## 💡 Exemple
 

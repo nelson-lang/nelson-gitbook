@@ -39,7 +39,7 @@ R = flintmax('like', V)
 </tr>
 <tr>
 <td class="param-name">V</td>
-<td>a double or single variable.</td>
+<td>an array whose class, complexity and sparsity are given to the result.</td>
 </tr>
 </table>
 </div>
@@ -63,6 +63,7 @@ R = flintmax('like', V)
 <div>
     <p>
       <b>flintmax</b> returns largest consecutive integer in floating-point format.</p>
+    <p><b>flintmax('like', V)</b> returns the value for the class of <b>V</b>; a complex or sparse <b>V</b> gives a complex or sparse result.</p>
   </div>
 </div>
 <div class="section">
@@ -92,6 +93,10 @@ flintmax('single')</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>'like' keeps the complexity and sparsity of the prototype.</td>
 </tr>
 </table>
 </div>

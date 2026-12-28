@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">reordercats</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Reordonner les categories d'un tableau categoriel.</div></div>
+<div class="section syntax-section"><div class="subtitle">Reordonner les catégories d'un tableau catégoriel.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -37,11 +37,11 @@ B = reordercats(A, newOrder)
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>Tableau categoriel d'entree.</td>
+<td>Tableau catégoriel d'entrée.</td>
 </tr>
 <tr>
 <td class="param-name">newOrder</td>
-<td>Nouvel ordre des categories, specifie par noms ou par positions numeriques.</td>
+<td>Nouvel ordre des catégories, spécifié par noms ou par positions numériques.</td>
 </tr>
 </table>
 </div>
@@ -55,7 +55,7 @@ B = reordercats(A, newOrder)
 </tr>
 <tr>
 <td class="param-name">B</td>
-<td>Tableau categoriel avec les memes valeurs affichees que <b>A</b> et une liste de categories reordonnee.</td>
+<td>Tableau catégoriel avec les mêmes valeurs affichées que <b>A</b> et une liste de catégories réordonnée.</td>
 </tr>
 </table>
 </div>
@@ -63,7 +63,7 @@ B = reordercats(A, newOrder)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>reordercats</b> modifie l'ordre des categories. Si <b>newOrder</b> est omis, les categories sont triees par nom.</p>
+    <p><b>reordercats</b> modifie l'ordre des catégories. Si <b>newOrder</b> est omis, les catégories sont triées par nom.</p>
     <p>Pour les tableaux ordinaux, le nouvel ordre modifie les comparaisons et l'ordre de tri.</p>
   </div>
 </div>
@@ -71,14 +71,14 @@ B = reordercats(A, newOrder)
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Specifier un nouvel ordre.</div>
+<div class="example-title">Spécifier un nouvel ordre.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = categorical({'red','blue'}, {'red','blue'}); B = reordercats(A, {'blue','red'}); categories(B)</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Trier les categories par nom.</div>
+<div class="example-title">Trier les catégories par nom.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = categorical({'plane','car','train'}); B = reordercats(A); categories(B)</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>

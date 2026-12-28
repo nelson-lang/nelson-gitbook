@@ -11,26 +11,26 @@ Objet d'options pour le solveur CVODES BDF optionnel.
 
 == Description
 
-#strong[nelson.ode.options.CVODESStiff]; cree un objet d'options pour la valeur de solveur #strong['cvodesstiff']; utilisee par le workflow objet #strong[ode];.
+#strong[nelson.ode.options.CVODESStiff]; crée un objet d'options pour la valeur de solveur #strong['cvodesstiff']; utilisée par le workflow objet #strong[ode];.
 
  
 
 #table(
   columns: 3,
-  [Groupe d'options], [Noms], [Role], 
-  [Pas et tolerances], [#strong[InitialStep];, #strong[MaxStep];, #strong[MinStep];, #strong[RelTol];, #strong[AbsTol];, #strong[MaxOrder];], [Controle l'integration BDF adaptative.], 
-  [Sortie], [#strong[Refine];, #strong[OutputFcn];, #strong[OutputSelection];], [Choisit les points retournes et les callbacks de sortie optionnels.], 
-  [Algebre lineaire], [#strong[LinearSolver];, #strong[Preconditioner];, #strong[Jacobian];, #strong[JPattern];], [Donne la structure du systeme raide et les indications de preconditionnement.], 
-  [Disponibilite], [#strong['cvodesstiff'];], [Utilise le backend BDF optionnel quand il est compile et active.], 
+  [Groupe d'options], [Noms], [Rôle], 
+  [Pas et tolérances], [#strong[InitialStep];, #strong[MaxStep];, #strong[MinStep];, #strong[RelTol];, #strong[AbsTol];, #strong[MaxOrder];], [Contrôle l'intégration BDF adaptative.], 
+  [Sortie], [#strong[Refine];, #strong[OutputFcn];, #strong[OutputSelection];], [Choisit les points retournés et les callbacks de sortie optionnels.], 
+  [Algèbre linéaire], [#strong[LinearSolver];, #strong[Preconditioner];, #strong[Jacobian];, #strong[JPattern];], [Donne la structure du système raide et les indications de preconditionnement.], 
+  [Disponibilité], [#strong['cvodesstiff'];], [Utilise le backend BDF optionnel quand il est compilé et active.], 
 )
- Cette valeur de solveur est disponible uniquement quand Nelson est construit avec le backend optionnel SUNDIALS. Elle utilise CVODES avec la methode BDF pour les problemes EDO standards raides et les problemes standards avec matrice de masse non singuliere.
+ Cette valeur de solveur est disponible uniquement quand Nelson est construit avec le backend optionnel SUNDIALS. Elle utilise CVODES avec la méthode BDF pour les problèmes EDO standards raides et les problèmes standards avec matrice de masse non singulière.
 
- Les options prises en charge incluent #strong[InitialStep];, #strong[MaxStep];, #strong[MinStep];, #strong[RelTol];, #strong[AbsTol];, #strong[Refine];, #strong[NormControl];, #strong[OutputFcn];, #strong[OutputSelection];, #strong[Vectorization];, #strong[MaxOrder];, #strong[LinearSolver]; et #strong[Preconditioner];. #strong[OutputFcn]; est appelee sur les points de sortie retournes par le backend. #strong[LinearSolver]; accepte #strong['auto'];, #strong['dense'];, #strong['spgmr'];, #strong['spfgmr'];, #strong['spbcgs'];, #strong['sptfqmr'];, #strong['pcg']; ou #strong['klu']; quand la bibliotheque SUNDIALS correspondante est disponible. #strong[Preconditioner]; accepte #strong['auto'];, #strong['none'];, #strong['jacobi'];, #strong['banded']; ou #strong['ilu0'];. Avec un #strong[JPattern]; creux, #strong['ilu0']; construit un preconditionneur LU incomplet creux compact sans workspace dense.
+ Les options prises en charge incluent #strong[InitialStep];, #strong[MaxStep];, #strong[MinStep];, #strong[RelTol];, #strong[AbsTol];, #strong[Refine];, #strong[NormControl];, #strong[OutputFcn];, #strong[OutputSelection];, #strong[Vectorization];, #strong[MaxOrder];, #strong[LinearSolver]; et #strong[Preconditioner];. #strong[OutputFcn]; est appelée sur les points de sortie retournés par le backend. #strong[LinearSolver]; accepte #strong['auto'];, #strong['dense'];, #strong['spgmr'];, #strong['spfgmr'];, #strong['spbcgs'];, #strong['sptfqmr'];, #strong['pcg']; ou #strong['klu']; quand la bibliothèque SUNDIALS correspondante est disponible. #strong[Preconditioner]; accepte #strong['auto'];, #strong['none'];, #strong['jacobi'];, #strong['banded']; ou #strong['ilu0'];. Avec un #strong[JPattern]; creux, #strong['ilu0']; construit un préconditionneur LU incomplet creux compact sans workspace dense.
 
 
 == Exemple
 
-Creer un probleme CVODES raide.
+Créer un problème CVODES raide.
 
 ``````matlab
 options = nelson.ode.options.CVODESStiff('MaxOrder', 5);

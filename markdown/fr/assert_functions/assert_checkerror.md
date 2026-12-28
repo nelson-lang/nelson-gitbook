@@ -10,23 +10,23 @@ Nom historique de asserts.checkerror.
 
 ## 📥 Argument d'entrée
 
-- command - Commande texte evaluee dans le contexte courant.
+- command - Commande texte évaluée dans le contexte courant.
 - expectedMessage - Message d'erreur complet attendu.
 - expectedIdentifier - Identifiant d'erreur attendu optionnel.
 
 ## 📤 Argument de sortie
 
 - res - true si l'erreur attendue est produite, false sinon.
-- msg - Message d'echec de l'assertion, vide en cas de succes.
+- msg - Message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-<b>assert\_checkerror</b> est conservee pour compatibilite. 
+<b>assert\_checkerror</b> est conservée pour compatibilité. 
 
-Pour la documentation complete, utiliser [asserts.checkerror](../assert_functions/asserts.checkerror.md). 
+Pour la documentation complète, utiliser [asserts.checkerror](../assert_functions/asserts.checkerror.md). 
 
-Utiliser [asserts.throws](../assert_functions/asserts.throws.md) lorsque seule une sous-chaine du message doit correspondre.
+Utiliser [asserts.throws](../assert_functions/asserts.throws.md) lorsque seule une sous-chaîne du message doit correspondre.
 
 ## 💡 Exemples
 
@@ -51,7 +51,7 @@ asserts.checkerror('cos', 'Not enough input arguments.');
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
-| 2.0.0   | documentee comme nom historique de asserts.checkerror |
+| 2.0.0   | documentée comme nom historique de asserts.checkerror |
 
 <!--
 ## 👤 Auteur

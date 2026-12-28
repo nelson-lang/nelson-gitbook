@@ -25,7 +25,7 @@ Variance mobile.
 
 == Description
 
-#strong[movvar]; calcule les variances sur une fenetre mobile centree.
+#strong[movvar]; calcule les variances sur une fenêtre mobile centrée.
 
 
 == Exemples

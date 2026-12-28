@@ -2,7 +2,7 @@
 
 = resample <signal_processing:1_signal_generation_preprocessing.resample>
 
-Change la frequence d'echantillonnage par un facteur rationnel.
+Change la fréquence d'échantillonnage par un facteur rationnel.
 
 == Syntaxe
 
@@ -14,21 +14,21 @@ Change la frequence d'echantillonnage par un facteur rationnel.
 
 == Argument d'entrée
 
-/ X: signal ou tableau d'entree.
-/ P: facteur de surechantillonnage.
-/ Q: facteur de sous-echantillonnage.
-/ N: facteur de demi-longueur du filtre. La valeur par defaut est 10.
-/ Beta: parametre de forme de la fenetre de Kaiser. La valeur par defaut est 5.
+/ X: signal ou tableau d'entrée.
+/ P: facteur de suréchantillonnage.
+/ Q: facteur de sous-échantillonnage.
+/ N: facteur de demi-longueur du filtre. La valeur par défaut est 10.
+/ Beta: paramètre de forme de la fenêtre de Kaiser. La valeur par défaut est 5.
 / B: coefficients FIR du filtre anti-repliement.
 / Dim: dimension de travail.
 
 == Argument de sortie
 
-/ Y: signal reechantillonne.
+/ Y: signal rééchantillonne.
 
 == Description
 
-#strong[resample]; change la frequence d'un signal en filtrant entre surechantillonnage et sous-echantillonnage.
+#strong[resample]; change la fréquence d'un signal en filtrant entre suréchantillonnage et sous-échantillonnage.
 
 
 == Exemple

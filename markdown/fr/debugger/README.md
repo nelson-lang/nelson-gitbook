@@ -23,4 +23,5 @@ Les fonctionnalités de débogage prises en charge par l'éditeur de texte s'int
 - [dbstep](dbstep.md) - Exécuter la ligne exécutable suivante lors du débogage.
 - [dbstop](dbstop.md) - Définir des points d'arrêt pour le débogage.
 - [dbup](dbup.md) -  Monter dans la pile d'appels en mode débogage.
+- [debug adapter](debug_adapter.md) - Deboguer des fichiers Nelson depuis un editeur via le Debug Adapter Protocol.
 

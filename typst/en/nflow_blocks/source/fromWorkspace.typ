@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= fromWorkspace <nflow_blocks:source.fromWorkspace>
+= FromWorkspace <nflow_blocks:source.FromWorkspace>
 
 
-#block-icon(image("fromWorkspace.svg"))
+#block-icon(image("FromWorkspace.svg"))
 
 Reads a signal from a Nelson workspace variable.
 
 == Syntax
 
-- #raw("Block type: fromWorkspace");
+- #raw("Block type: FromWorkspace");
 
 == Output argument
 
@@ -46,7 +46,7 @@ Emits the signal stored in the base-workspace variable #raw("VariableName");. Th
 
 #table(
   columns: 2,
-  [Block type], [fromWorkspace], 
+  [Block type], [FromWorkspace], 
   [Family], [Source blocks], 
   [Phases], [INIT, OUTPUT], 
   [Signal data type], [double, scalar or vector], 
@@ -60,7 +60,7 @@ Emits the signal stored in the base-workspace variable #raw("VariableName");. Th
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/source/fromWorkspace.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/source/FromWorkspace.cpp", title: "Runtime")
 
 
 == Example
@@ -74,7 +74,7 @@ run([modulepath('nflow_blocks'), '/examples/workspace/From_Workspace_Demo.m']);
 
 == See also
 
-#nlink(<nflow_blocks:sink.toWorkspace>)[toWorkspace];, #nlink(<nflow_blocks:source.fileSource>)[fileSource];.
+#nlink(<nflow_blocks:sink.ToWorkspace>)[ToWorkspace];, #nlink(<nflow_blocks:source.FromFile>)[FromFile];.
 
 == History
 

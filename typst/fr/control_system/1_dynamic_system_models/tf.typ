@@ -26,6 +26,8 @@ Construit un modèle de fonction de transfert.
 
 Crée un modèle de fonction de transfert continu ou discret à partir des coefficients du numérateur et du dénominateur, et d'un temps d'échantillonnage optionnel.
 
+ #strong[sys(:, j) \= \[\]]; retire les entrées #strong[j]; et #strong[sys(i, :) \= \[\]]; retire les sorties #strong[i];. Un indice est un nombre, un tableau logique ou un nom de voie. Le membre de droite doit être écrit #strong[\[\]]; : une variable vide provoque une erreur.
+
 
 == Exemples
 

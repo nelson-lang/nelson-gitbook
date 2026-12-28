@@ -2,7 +2,7 @@
 
 = unidstat <statistics:2_probability_distributions.unidstat>
 
-Moyenne et variance uniformes discretes
+Moyenne et variance uniformes discrètes
 
 == Syntaxe
 
@@ -20,7 +20,7 @@ Moyenne et variance uniformes discretes
 
 == Description
 
-#strong[unidstat]; calcule la moyenne et la variance de la loi uniforme discrete sur les entiers de 1 a #strong[n];.
+#strong[unidstat]; calcule la moyenne et la variance de la loi uniforme discrète sur les entiers de 1 a #strong[n];.
 
 
 == Exemple

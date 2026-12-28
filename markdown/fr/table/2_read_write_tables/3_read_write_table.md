@@ -23,7 +23,7 @@ Fichier binaire :
 
 Le format binaire est recommandé pour préserver la précision numérique exacte et travailler avec de grands ensembles de données. 
 
-Les tables sauvegardees conservent les metadonnees publiques <b>T.Properties</b>. La representation interne des tables ne fait pas partie du contrat du format de fichier.
+Les tables sauvegardées conservent les métadonnées publiques <b>T.Properties</b>. La représentation interne des tables ne fait pas partie du contrat du format de fichier.
 
 ## 💡 Exemples
 

@@ -1,6 +1,6 @@
 # fitrknn
 
-Ajuste un modele de regression par k plus proches voisins.
+Ajuste un modèle de régression par k plus proches voisins.
 
 ## 📝 Syntaxe
 
@@ -12,9 +12,9 @@ Ajuste un modele de regression par k plus proches voisins.
 ## 📄 Description
 
 
-<b>fitrknn</b> cree un objet <b>RegressionKNN</b> a partir des predicteurs numeriques <b>X</b> et de la reponse numerique <b>Y</b>. 
+<b>fitrknn</b> crée un objet <b>RegressionKNN</b> à partir des prédicteurs numériques <b>X</b> et de la réponse numérique <b>Y</b>. 
 
-Les arguments nom-valeur incluent <b>NumNeighbors</b>, <b>Distance</b>, <b>DistanceWeight</b>, <b>Standardize</b>, <b>P</b>, <b>Scale</b>, <b>PredictorNames</b> et <b>ResponseName</b>. La prediction retourne les moyennes ponderees des reponses voisines.
+Les arguments nom-valeur incluent <b>NumNeighbors</b>, <b>Distance</b>, <b>DistanceWeight</b>, <b>Standardize</b>, <b>P</b>, <b>Scale</b>, <b>PredictorNames</b> et <b>ResponseName</b>. La prédiction retourne les moyennes pondérées des réponses voisines.
 
 ## 💡 Exemple
 

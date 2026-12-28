@@ -2,7 +2,7 @@
 
 = lognrnd <statistics:2_probability_distributions.lognrnd>
 
-Nombres aleatoires lognormaux
+Nombres aléatoires lognormaux
 
 == Syntaxe
 
@@ -12,19 +12,19 @@ Nombres aleatoires lognormaux
 
 == Argument d'entrée
 
-/ mu: scalaire reel ou tableau : moyenne des valeurs logarithmiques.
-/ sigma: scalaire non negatif ou tableau : ecart-type des valeurs logarithmiques.
+/ mu: scalaire réel ou tableau : moyenne des valeurs logarithmiques.
+/ sigma: scalaire non négatif ou tableau : écart-type des valeurs logarithmiques.
 / sz: vecteur de taille ou scalaires de taille pour la sortie.
 
 == Argument de sortie
 
-/ r: tableau : valeurs aleatoires.
+/ r: tableau : valeurs aléatoires.
 
 == Description
 
-#strong[lognrnd]; genere des nombres aleatoires lognormaux avec le generateur global de Nelson.
+#strong[lognrnd]; génère des nombres aléatoires lognormaux avec le générateur global de Nelson.
 
- Les parametres scalaires sont etendus a la taille demandee. Les ecarts-types negatifs produisent des valeurs NaN.
+ Les paramètres scalaires sont étendus a la taille demandée. Les écarts-types négatifs produisent des valeurs NaN.
 
 
 == Exemple

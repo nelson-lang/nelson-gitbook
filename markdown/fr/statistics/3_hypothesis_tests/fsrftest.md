@@ -1,6 +1,6 @@
 # fsrftest
 
-Classement des predicteurs avec des tests F de regression univaries.
+Classement des prédicteurs avec des tests F de régression univaries.
 
 ## 📝 Syntaxe
 
@@ -11,9 +11,9 @@ Classement des predicteurs avec des tests F de regression univaries.
 ## 📄 Description
 
 
-<b>fsrftest</b> classe les predicteurs en appliquant un test F de regression independant a chaque colonne de X. 
+<b>fsrftest</b> classe les prédicteurs en appliquant un test F de régression independant à chaque colonne de X. 
 
-Les options nom-valeur supportees sont CategoricalPredictors, NumBins, UseMissing et Weights. idx contient les indices des predicteurs par score decroissant. scores contient un score par predicteur.
+Les options nom-valeur supportées sont CategoricalPredictors, NumBins, UseMissing et Weights. idx contient les indices des prédicteurs par score décroissant. scores contient un score par prédicteur.
 
 ## 💡 Exemple
 

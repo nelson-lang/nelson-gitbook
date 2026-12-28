@@ -13,9 +13,9 @@ Trace quantile-quantile.
 
 == Description
 
-#strong[qqplot]; cree un trace quantile-quantile pour des donnees d'echantillon.
+#strong[qqplot]; crée un trace quantile-quantile pour des données d'échantillon.
 
- Avec un echantillon, Nelson compare les quantiles de l'echantillon aux quantiles normaux standards. Avec deux echantillons, Nelson compare les quantiles empiriques des deux echantillons. La valeur retournee contient les handles des lignes pour les donnees, la ligne des quartiles et la ligne de reference extrapolee.
+ Avec un échantillon, Nelson compare les quantiles de l'échantillon aux quantiles normaux standards. Avec deux échantillons, Nelson compare les quantiles empiriques des deux échantillons. La valeur retournée contient les handles des lignes pour les données, la ligne des quartiles et la ligne de référence extrapolée.
 
 
 == Exemple

@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">bicg</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Methode du gradient biconjugue pour systemes lineaires sparse.</div></div>
+<div class="section syntax-section"><div class="subtitle">Méthode du gradient biconjugué pour systèmes linéaires sparse.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -39,7 +39,7 @@ x = bicg(A, b, tol, maxit, M1, M2, x0)
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>matrice sparse carree des coefficients.</td>
+<td>une matrice carrée réelle ou complexe single ou double, creuse ou pleine, ou un pointeur de fonction : <b>afun(x, 'notransp')</b> renvoie <b>A*x</b> et <b>afun(x, 'transp')</b> renvoie <b>A'*x</b>.</td>
 </tr>
 <tr>
 <td class="param-name">b</td>
@@ -47,15 +47,15 @@ x = bicg(A, b, tol, maxit, M1, M2, x0)
 </tr>
 <tr>
 <td class="param-name">tol</td>
-<td>tolerance relative sur le residu. La valeur par defaut est 1e-6.</td>
+<td>tolérance relative sur le résidu. La valeur par défaut est 1e-6.</td>
 </tr>
 <tr>
 <td class="param-name">maxit</td>
-<td>nombre maximal d'iterations.</td>
+<td>nombre maximal d'itérations.</td>
 </tr>
 <tr>
 <td class="param-name">M1, M2</td>
-<td>preconditionneurs optionnels : matrices carrees sparse ou pleines, vecteurs diagonaux ou handles de fonction. Les handles de fonction doivent accepter un vecteur et un indicateur de transposition.</td>
+<td>préconditionneurs optionnels : matrices carrées sparse ou pleines, vecteurs diagonaux ou handles de fonction. Les handles de fonction doivent accepter un vecteur et un indicateur de transposition.</td>
 </tr>
 <tr>
 <td class="param-name">x0</td>
@@ -73,23 +73,23 @@ x = bicg(A, b, tol, maxit, M1, M2, x0)
 </tr>
 <tr>
 <td class="param-name">x</td>
-<td>solution calculee.</td>
+<td>solution calculée.</td>
 </tr>
 <tr>
 <td class="param-name">flag</td>
-<td>0 si la convergence est atteinte, 1 si maxit est atteint, 4 en cas de rupture numerique.</td>
+<td>0 si la convergence est atteinte, 1 si maxit est atteint, 4 en cas de rupture numérique.</td>
 </tr>
 <tr>
 <td class="param-name">relres</td>
-<td>norme relative du residu.</td>
+<td>norme relative du résidu.</td>
 </tr>
 <tr>
 <td class="param-name">iter</td>
-<td>nombre d'iterations effectuees.</td>
+<td>nombre d'itérations effectuées.</td>
 </tr>
 <tr>
 <td class="param-name">resvec</td>
-<td>historique des normes de residu.</td>
+<td>historique des normes de résidu.</td>
 </tr>
 </table>
 </div>
@@ -97,11 +97,11 @@ x = bicg(A, b, tol, maxit, M1, M2, x0)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>bicg</b> resout <b>A*x = b</b> avec la methode du gradient biconjugue.</p>
-    <p>La methode vise les systemes sparse non symetriques. Elle supporte les preconditionneurs matriciels sparse ou pleins, les preconditionneurs diagonaux vectoriels et les handles de fonction.</p>
-    <p>Lorsque <b>M1</b> ou <b>M2</b> est une matrice, <b>bicg</b> l'applique par resolution lineaire interne. Un preconditionneur vectoriel est interprete comme la diagonale d'un preconditionneur carre. Un handle de fonction doit accepter un vecteur et un indicateur de transposee, puis retourner un vecteur de meme longueur.</p>
+    <p><b>bicg</b> résout <b>A*x = b</b> avec la méthode du gradient biconjugué.</p>
+    <p>La méthode vise les systèmes sparse non symétriques. Elle supporte les préconditionneurs matriciels sparse ou pleins, les préconditionneurs diagonaux vectoriels et les handles de fonction.</p>
+    <p>Lorsque <b>M1</b> ou <b>M2</b> est une matrice, <b>bicg</b> l'appliqué par résolution linéaire interne. Un préconditionneur vectoriel est interprété comme la diagonale d'un préconditionneur carré. Un handle de fonction doit accepter un vecteur et un indicateur de transposée, puis retourner un vecteur de même longueur.</p>
     <p>Les matrices sparse single et sparse single complexes sont prises en charge. Si <b>M1</b>,
-      <b>M2</b> ou <b>x0</b> est complexe, le calcul utilise le chemin complexe adapte.</p>
+      <b>M2</b> ou <b>x0</b> est complexe, le calcul utilise le chemin complexe adapté.</p>
   </div>
 </div>
 <div class="section">
@@ -114,7 +114,7 @@ b = [1; 2; 3];
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
 <div class="example">
-<div class="example-title">Resolution avec preconditionneurs matriciels separes.</div>
+<div class="example-title">Résolution avec préconditionneurs matriciels séparés.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = sparse([4 1; 2 3]);
 b = [5; 5];
@@ -125,7 +125,7 @@ M2 = [2 0.5; 2 3];
 </div>
 </div>
 <div class="example">
-<div class="example-title">Resolution sparse single complexe.</div>
+<div class="example-title">Résolution sparse single complexe.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = sparse(single([4 1i; 2 3]));
 b = single([1; 2]);
@@ -155,7 +155,11 @@ b = single([1; 2]);
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>prise en charge des donnees sparse single, sparse single complexes, des preconditionneurs matriciels et des handles de fonction.</td>
+<td>prise en charge des données sparse single, sparse single complexes, des préconditionneurs matriciels et des handles de fonction.</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>A peut être une matrice pleine ou un pointeur de fonction</td>
 </tr>
 </table>
 </div>

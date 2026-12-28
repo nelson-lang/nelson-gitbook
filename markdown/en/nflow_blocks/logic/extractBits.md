@@ -1,14 +1,14 @@
-# extractBits
+# ExtractBits
 
 
 <p align="center">
-<img src="extractBits.svg" width="72"/>
+<img src="ExtractBits.svg" width="72"/>
 </p>
 Extracts NumBitsToExtract bits starting at StartBit, right-aligned.
 
 ## 📝 Syntax
 
-- Block type: extractBits
+- Block type: ExtractBits
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Extracts NumBitsToExtract bits starting at StartBit, right-aligned.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Logic / Bit Operations | 
-| Type | <code>extractBits</code> | 
+| Type | <code>ExtractBits</code> | 
 | Label | Extract Bits | 
 
   
@@ -68,7 +68,7 @@ Extracts a contiguous field of <code>NumBitsToExtract</code> bits starting at bi
 
 | Field | Value |
 | --- | --- |
-| Block type | extractBits | 
+| Block type | ExtractBits | 
 | Family | Logic / Bit Operations | 
 | Rendered size | 90 x 80 | 
 | Phases | ALGEBRAIC | 
@@ -94,7 +94,7 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/logic/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/logic/extractBits.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/logic/ExtractBits.cpp`
 
 
 ## 💡 Example
@@ -102,7 +102,7 @@ Code generation: supported for C and Rust.
 Extract the high nibble of 180 (10110100) starting at bit 4: 1011 = 11.
 
 ```matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',180)), struct('id','e','type','extractBits','inputs',1,'outputs',1,'params',struct('StartBit',4,'NumBitsToExtract',4,'NumBits',8)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',180)), struct('id','e','type','ExtractBits','inputs',1,'outputs',1,'params',struct('StartBit',4,'NumBitsToExtract',4,'NumBits',8)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','e','fromIndex',0,'toIndex',0), struct('from','e','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -111,7 +111,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 See also
 
-[bitwiseOperator](../../nflow_blocks/logic/bitwiseOperator.md), [shiftArithmetic](../../nflow_blocks/logic/shiftArithmetic.md).
+[BitwiseOperator](../../nflow_blocks/logic/BitwiseOperator.md), [ArithShift](../../nflow_blocks/logic/ArithShift.md).
 
 ## 🕔 History
 

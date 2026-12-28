@@ -2,7 +2,7 @@
 
 = silhouette <statistics:7_clustering_anomaly_detection.silhouette>
 
-Valeurs silhouette pour des donnees groupees.
+Valeurs silhouette pour des données groupées.
 
 == Syntaxe
 
@@ -12,7 +12,7 @@ Valeurs silhouette pour des donnees groupees.
 
 == Description
 
-#strong[silhouette]; calcule les valeurs silhouette a partir des distances deux a deux. Les handles graphiques sont retournes sous forme de tableau vide.
+#strong[silhouette]; calcule les valeurs silhouette à partir des distances deux a deux. Les handles graphiques sont retournés sous forme de tableau vide.
 
 
 == Fonction(s) utilisée(s)
@@ -29,7 +29,7 @@ clust = [1; 1; 2; 2];
 s = silhouette(X, clust)
 ``````
 
-Calculer les silhouettes apres une classification k-means.
+Calculer les silhouettes après une classification k-means.
 
 ``````matlab
 X = [0 0; 0 1; 5 5; 5 6];

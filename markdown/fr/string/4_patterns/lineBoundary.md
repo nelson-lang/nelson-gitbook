@@ -1,6 +1,6 @@
 # lineBoundary
 
-Motif de debut ou de fin de ligne.
+Motif de début ou de fin de ligne.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Motif de debut ou de fin de ligne.
 ## 📄 Description
 
 
-<b>lineBoundary</b> Motif de debut ou de fin de ligne.
+<b>lineBoundary</b> Motif de début ou de fin de ligne.
 
 ## 💡 Exemple
 

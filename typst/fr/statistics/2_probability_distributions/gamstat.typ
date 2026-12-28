@@ -10,8 +10,8 @@ Moyenne et variance gamma
 
 == Argument d'entrée
 
-/ a: scalaire positif ou tableau : parametre de forme.
-/ b: scalaire positif ou tableau : parametre d'echelle.
+/ a: scalaire positif ou tableau : paramètre de forme.
+/ b: scalaire positif ou tableau : paramètre d'échelle.
 
 == Argument de sortie
 

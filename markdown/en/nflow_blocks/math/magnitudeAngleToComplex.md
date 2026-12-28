@@ -1,10 +1,10 @@
-# magnitudeAngleToComplex
+# MagnitudeAngleToComplex
 
 Builds a complex signal from magnitude and angle inputs.
 
 ## 📝 Syntax
 
-- Block type: magnitudeAngleToComplex
+- Block type: MagnitudeAngleToComplex
 
 ## 📥 Input argument
 
@@ -23,7 +23,7 @@ Builds a complex signal from magnitude and angle inputs.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Math blocks | 
-| Type | <code>magnitudeAngleToComplex</code> | 
+| Type | <code>MagnitudeAngleToComplex</code> | 
 | Label | Mag-Angle to Complex | 
 
  
@@ -47,7 +47,7 @@ Code generation: supported for C and Rust.
 
 ## 🔗 See also
 
-[complexToMagnitudeAngle](../../nflow_blocks/math/complexToMagnitudeAngle.md), [realImagToComplex](../../nflow_blocks/math/realImagToComplex.md).
+[ComplexToMagnitudeAngle](../../nflow_blocks/math/ComplexToMagnitudeAngle.md), [RealImagToComplex](../../nflow_blocks/math/RealImagToComplex.md).
 
 ## 🕔 History
 

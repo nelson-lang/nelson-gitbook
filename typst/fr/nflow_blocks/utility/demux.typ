@@ -1,51 +1,51 @@
 #import "../nelson_help.typ": *
 
-= demux <nflow_blocks:utility.demux>
+= Demux <nflow_blocks:utility.Demux>
 
 
-#block-icon(image("demux.svg"))
+#block-icon(image("Demux.svg"))
 
-Route une entree vers plusieurs ports de sortie.
+Route une entrée vers plusieurs ports de sortie.
 
 == Syntaxe
 
-- #raw("Block type: demux");
+- #raw("Block type: Demux");
 
 == Argument d'entrée
 
-/ input ports: 1 port(s) d entree declare(s).
+/ input ports: 1 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ output ports: 2 port(s) de sortie declare(s).
+/ output ports: 2 port(s) de sortie déclare(s).
 
 == Description
 
-Route une entree vers plusieurs ports de sortie.
+Route une entrée vers plusieurs ports de sortie.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs utilitaires], 
-  [Type], [#raw("demux");], 
-  [Libelle], [Demux], 
+  [Bibliothèque], [Blocs utilitaires], 
+  [Type], [#raw("Demux");], 
+  [Libellé], [Demux], 
 )
   #strong[Description];
 
- Route une entree vers plusieurs ports de sortie.
+ Route une entrée vers plusieurs ports de sortie.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [left], [x\=0, y\=20], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [left], [x\=0, y\=20], 
 )
  #strong[Sortie(s)];
 
@@ -53,64 +53,64 @@ Route une entree vers plusieurs ports de sortie.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [right], [x\=8, y\=10], 
-  [Port\_2], [Signal numerique produit par le bloc.], [right], [x\=8, y\=30], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [right], [x\=8, y\=10], 
+  [Port\_2], [Signal numérique produit par le bloc.], [right], [x\=8, y\=30], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
-  [#raw("outputs");], [2], 
+  table.header([Paramètre], [Valeur par défaut], ),
+  [#raw("Outputs");], [2], 
 )
- #strong[Cles de l inspecteur];
+ #strong[Clés de l inspecteur];
 
- Ces cles serialisees sont exposees par l inspecteur du bloc.
+ Ces clés sérialisées sont exposées par l inspecteur du bloc.
 
  
 
-- #raw("outputs"); #strong[Caracteristiques du bloc];
+- #raw("Outputs"); #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [demux], 
+  [Type de bloc], [Demux], 
   [Famille], [Blocs utilitaires], 
   [Taille graphique], [8 x 40], 
   [Phases], [OUTPUT], 
-  [Traversee directe], [voir Algorithmes], 
-  [Etat ou historique interne], [non observe dans le code documente], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [voir Algorithmes], 
+  [État ou historique interne], [non observé dans le code documente], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- Le manifest controle le nombre de sorties.
-- Le bloc est un utilitaire de routage de graphe plutot qu une transformation numerique avec etat. #strong[Equation ou regle];
+- Le manifest contrôle le nombre de sorties.
+- Le bloc est un utilitaire de routage de graphe plutôt qu une transformation numérique avec état. #strong[Équation ou règle];
 
- #latex("y_i = u"); #strong[Capacites et limites];
+ #latex("y_i = u"); #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
 #source-ref("modules/nflow_blocks/libraries/utility/library.json", title: "Manifest")
 
- Runtime: registre de famille, chemin UI ou codegen; aucun fichier runtime natif dedie trouve.
+ Runtime: registre de famille, chemin UI ou codegen; aucun fichier runtime natif dédie trouvé.
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:utility.mux>)[mux];, #nlink(<nflow_blocks:utility.subsystem>)[subsystem];.
+#nlink(<nflow_blocks:utility.Mux>)[Mux];, #nlink(<nflow_blocks:utility.SubSystem>)[SubSystem];.
 
 == Historique
 

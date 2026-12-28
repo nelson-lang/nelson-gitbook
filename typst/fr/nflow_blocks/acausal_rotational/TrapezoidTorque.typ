@@ -5,7 +5,7 @@
 
 #block-icon(image("TrapezoidTorque.svg"))
 
-Couple trapezoidal sur une bride (montee \/ maintien \/ descente continues).
+Couple trapezoidal sur une bride (montée \/ maintien \/ descente continues).
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Couple trapezoidal sur une bride (montee \/ maintien \/ descente continues).
 
 == Argument d'entrée
 
-/ broches physiques: 1 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 1 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Couple trapezoidal sur une bride (montee \/ maintien \/ descente continues).
 
 == Description
 
-Composant acausal (Rotation (acausal)). Couple trapezoidal sur une bride (montee \/ maintien \/ descente continues).
+Composant acausal (Rotation (acausal)). Couple trapezoidal sur une bride (montée \/ maintien \/ descente continues).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Rotation (acausal)], 
+  [Bibliothèque], [Rotation (acausal)], 
   [Type], [#raw("TrapezoidTorque");], 
-  [Libelle], [TrapezoidTorque], 
-  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [TrapezoidTorque], 
+  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

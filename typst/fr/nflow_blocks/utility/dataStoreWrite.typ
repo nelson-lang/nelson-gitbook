@@ -1,19 +1,19 @@
 #import "../nelson_help.typ": *
 
-= dataStoreWrite <nflow_blocks:utility.dataStoreWrite>
+= DataStoreWrite <nflow_blocks:utility.DataStoreWrite>
 
 
-#block-icon(image("dataStoreWrite.svg"))
+#block-icon(image("DataStoreWrite.svg"))
 
-Ecrit son entree dans la memoire de donnees nommee.
+Écrit son entrée dans la mémoire de données nommée.
 
 == Syntaxe
 
-- #raw("Type de bloc : dataStoreWrite");
+- #raw("Type de bloc : DataStoreWrite");
 
 == Argument d'entrée
 
-/ ports d entree: 1 port(s) d entree declare(s).
+/ ports d'entrée: 1 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
@@ -21,67 +21,68 @@ Ecrit son entree dans la memoire de donnees nommee.
 
 == Description
 
-Ecrit son entree dans la memoire de donnees nommee.
+Écrit son entrée dans la mémoire de données nommée.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Utilitaires], 
-  [Type], [#raw("dataStoreWrite");], 
-  [Libelle], [Data Store Write], 
+  [Bibliothèque], [Utilitaires], 
+  [Type], [#raw("DataStoreWrite");], 
+  [Libellé], [Data Store Write], 
 )
   #strong[Description];
 
- Ecrit la valeur d'entree dans la memoire nommee #raw("DataStoreName"); declaree par un bloc #raw("dataStoreMemory"); (une entree correspondante est creee s'il n'y en a pas). L'ecriture a lieu en phase UPDATE, donc un #raw("dataStoreRead"); du meme nom la voit au pas suivant. Une entree, aucune sortie. Natif seulement ; scalaire.
+ Écrit la valeur d'entrée dans la mémoire #raw("DataStoreName"); : le #raw("DataStoreMemory"); de ce nom le plus proche, dans le niveau du bloc ou dans un niveau au-dessus. L'absence de mémoire est une erreur (#raw("dataStoreNotFound");). L'entrée remplace toute la mémoire et doit avoir sa largeur ; une autre largeur est une erreur à l'initialisation (#raw("dataStoreWidth");).
+
+ Toutes les écritures de la mémoire s'exécutent avant toutes ses lectures dans le même pas : un #raw("DataStoreRead"); renvoie la valeur écrite dans ce pas. Une entrée, aucune sortie.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [gauche], [x\=0, y\=30], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [gauche], [x\=0, y\=30], 
 )
  Ce bloc n'a aucun port de sortie.
 
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
+  table.header([Paramètre], [Valeur par défaut], ),
   [#raw("DataStoreName");], [A], 
 )
- #strong[Caracteristiques du bloc];
+ #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [dataStoreWrite], 
+  [Type de bloc], [DataStoreWrite], 
   [Famille], [Utilitaires], 
   [Taille rendue], [70 x 60], 
-  [Phases], [INIT, UPDATE], 
-  [Etat interne ou historique], [oui], 
-  [Type de donnees du signal], [valeurs numeriques double], 
+  [Phases], [INIT, ALGEBRAIC], 
+  [État interne ou historique], [oui], 
+  [Type de données du signal], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- UPDATE : store\[DataStoreName\] \= u. #strong[Capacites etendues];
+- INIT : vérifie la largeur de l'entrée par rapport à la mémoire.
+- ALGEBRAIC : store\[mémoire\] \= u, avant toutes les lectures de cette mémoire. #strong[Capacités étendues];
 
- Execution native seulement (ce bloc n'est pas genere en code).
+ #strong[Sources d implémentation];
 
- #strong[Sources d implementation];
-
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust (écrit le champ d'état de sa mémoire).
 
  
 
@@ -94,16 +95,16 @@ Ecrit son entree dans la memoire de donnees nommee.
 
 == Exemple
 
-Voir l'exemple dataStoreMemory, qui cable une rampe a travers un Write.
+Voir l'exemple DataStoreMemory, qui cable une rampe à travers un Write.
 
 ``````matlab
-% See the dataStoreMemory example for a complete Memory/Write/Read wiring.
+% See the DataStoreMemory example for a complete Memory/Write/Read wiring.
 ``````
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:utility.dataStoreMemory>)[dataStoreMemory];, #nlink(<nflow_blocks:utility.dataStoreRead>)[dataStoreRead];.
+#nlink(<nflow_blocks:utility.DataStoreMemory>)[DataStoreMemory];, #nlink(<nflow_blocks:utility.DataStoreRead>)[DataStoreRead];.
 
 == Historique
 
@@ -111,6 +112,7 @@ Voir l'exemple dataStoreMemory, qui cable une rampe a travers un Write.
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [mémoire la plus proche en remontant la hiérarchie, l'absence de mémoire et une largeur différente sont des erreurs, mémoires vectorielles],
 )
 
 // Auteur: Allan CORNET

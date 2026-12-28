@@ -1,6 +1,6 @@
 # slice
 
-Afficher des coupes orthogonales dans des donnees volumiques.
+Afficher des coupes orthogonales dans des données volumiques.
 
 ## 📝 Syntaxe
 
@@ -14,20 +14,20 @@ Afficher des coupes orthogonales dans des donnees volumiques.
 
 ## 📥 Argument d'entrée
 
-- V - Donnees volumiques numeriques 3-D.
-- X, Y, Z - Coordonnees ou vecteurs de grille du volume.
+- V - Données volumiques numériques 3-D.
+- X, Y, Z - Coordonnées ou vecteurs de grille du volume.
 - xs, ys, zs - Positions de coupe selon les axes x, y et z. Utiliser [] pour ignorer un axe.
-- XI, YI, ZI - Tableaux definissant une surface de coupe dans le volume.
-- method - Methode d'interpolation : 'linear', 'nearest' ou 'cubic'. La valeur par defaut est 'linear'.
+- XI, YI, ZI - Tableaux définissant une surface de coupe dans le volume.
+- method - Méthode d'interpolation : 'linear', 'nearest' ou 'cubic'. La valeur par défaut est 'linear'.
 
 ## 📤 Argument de sortie
 
-- h - Handles des surfaces creees pour les coupes.
+- h - Handles des surfaces créées pour les coupes.
 
 ## 📄 Description
 
 
-<b>slice</b> echantillonne des donnees volumiques sur les plans demandes ou sur une surface demandee et affiche chaque resultat comme une surface coloree.
+<b>slice</b> échantillonne des données volumiques sur les plans demandes ou sur une surface demandée et affiche chaque résultat comme une surface colorée.
 
 ## 💡 Exemple
 

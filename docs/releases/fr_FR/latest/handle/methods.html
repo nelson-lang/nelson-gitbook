@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">methods</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Renvoie les noms des methodes publiques d'un objet ou d'une classe.</div></div>
+<div class="section syntax-section"><div class="subtitle">Renvoie les noms des méthodes publiques d'un objet ou d'une classe.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -46,7 +46,7 @@ c = methods(className)
 </tr>
 <tr>
 <td class="param-name">className</td>
-<td>un nom de classe sous forme de chaine, y compris les noms qualifies par paquet</td>
+<td>un nom de classe sous forme de chaîne, y compris les noms qualifiés par paquet</td>
 </tr>
 </table>
 </div>
@@ -60,7 +60,7 @@ c = methods(className)
 </tr>
 <tr>
 <td class="param-name">c</td>
-<td>un tableau (cell) de chaines</td>
+<td>un tableau (cell) de chaînes</td>
 </tr>
 </table>
 </div>
@@ -69,16 +69,16 @@ c = methods(className)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>methods</b> renvoie un tableau de chaines contenant les noms des methodes publiques.</p>
-    <p>Pour les classes classdef, les methodes privees ou protegees ne sont pas listees. Les methodes statiques sont listees et peuvent etre appelees avec <b>ClassName.method</b>.</p>
-    <p>Pour les tableaux d'objets classdef, <b>methods</b> renvoie les methodes publiques de la classe des elements.</p>
+      <b>methods</b> renvoie un tableau de chaînes contenant les noms des méthodes publiques.</p>
+    <p>Pour les classes classdef, les méthodes privées ou protégées ne sont pas listées. Les méthodes statiques sont listées et peuvent être appelées avec <b>ClassName.method</b>.</p>
+    <p>Pour les tableaux d'objets classdef, <b>methods</b> renvoie les méthodes publiques de la classe des éléments.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Lister les methodes publiques d'un tableau d'objets classdef.</div>
+<div class="example-title">Lister les méthodes publiques d'un tableau d'objets classdef.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">clear classes
 d = [tempdir(), 'nelson_help_methods/'];
@@ -113,11 +113,11 @@ m = methods([a, b])</code></pre>
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>support des noms de classe classdef ajoute</td>
+<td>support des noms de classe classdef ajouté</td>
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>support des tableaux d'objets classdef ajoute</td>
+<td>support des tableaux d'objets classdef ajouté</td>
 </tr>
 </table>
 </div>

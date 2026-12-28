@@ -23,6 +23,8 @@ Functions for solving, analyzing, and measuring linear systems and vector or mat
 - #nlink(<linear_algebra:1_linear_systems.inv>)[inv]: Matrix inverse.
 - #nlink(<linear_algebra:1_linear_systems.kron>)[kron]: Kronecker tensor product.
 - #nlink(<linear_algebra:1_linear_systems.linsolve>)[linsolve]: Solve a linear system of equations.
+- #nlink(<linear_algebra:1_linear_systems.lscov>)[lscov]: Least-squares solution with known covariance.
+- #nlink(<linear_algebra:1_linear_systems.lsqminnorm>)[lsqminnorm]: Minimum norm least-squares solution of a linear system.
 - #nlink(<linear_algebra:1_linear_systems.null>)[null]: Null space of a matrix.
 - #nlink(<linear_algebra:1_linear_systems.orth>)[orth]: Range space of a matrix.
 - #nlink(<linear_algebra:1_linear_systems.rank>)[rank]: Rank of matrix.
@@ -40,6 +42,7 @@ Matrix factorization and plane rotation functions.
 === Functions
 
 - #nlink(<linear_algebra:2_decompositions.chol>)[chol]: Cholesky factorization.
+- #nlink(<linear_algebra:2_decompositions.decomposition>)[decomposition]: Matrix decomposition to solve several linear systems.
 - #nlink(<linear_algebra:2_decompositions.hess>)[hess]: Hessenberg form of a square matrix.
 - #nlink(<linear_algebra:2_decompositions.lu>)[lu]: LU matrix factorization.
 - #nlink(<linear_algebra:2_decompositions.planerot>)[planerot]: Givens plane rotation.
@@ -52,8 +55,14 @@ Functions for eigenvalue, singular-value, and Schur computations.
 === Functions
 
 - #nlink(<linear_algebra:3_eigen_singular_values.balance>)[balance]: Diagonal scaling to improve eigenvalue accuracy.
+- #nlink(<linear_algebra:3_eigen_singular_values.cdf2rdf>)[cdf2rdf]: Convert complex diagonal form to real block diagonal form.
 - #nlink(<linear_algebra:3_eigen_singular_values.eig>)[eig]: Eigenvalues and eigenvectors.
 - #nlink(<linear_algebra:3_eigen_singular_values.eigs>)[eigs]: Selected eigenvalues and eigenvectors of a sparse matrix.
+- #nlink(<linear_algebra:3_eigen_singular_values.gsvd>)[gsvd]: Generalized singular value decomposition.
+- #nlink(<linear_algebra:3_eigen_singular_values.ordeig>)[ordeig]: Eigenvalues of a matrix in Schur form.
+- #nlink(<linear_algebra:3_eigen_singular_values.ordqz>)[ordqz]: Reorder the eigenvalues of a generalized Schur decomposition.
+- #nlink(<linear_algebra:3_eigen_singular_values.ordschur>)[ordschur]: Reorder the eigenvalues of a Schur decomposition.
+- #nlink(<linear_algebra:3_eigen_singular_values.qz>)[qz]: Generalized Schur decomposition.
 - #nlink(<linear_algebra:3_eigen_singular_values.rsf2csf>)[rsf2csf]: Convert real Schur form to complex Schur form.
 - #nlink(<linear_algebra:3_eigen_singular_values.schur>)[schur]: Schur decomposition.
 - #nlink(<linear_algebra:3_eigen_singular_values.svd>)[svd]: Singular Value Decomposition.
@@ -69,8 +78,13 @@ Functions that evaluate elementary functions on matrices.
 - #nlink(<linear_algebra:4_matrix_functions.logm>)[logm]: Computes the matrix logarithm of a square matrix.
 - #nlink(<linear_algebra:4_matrix_functions.pagectranspose>)[pagectranspose]: Page-wise complex conjugate transpose.
 - #nlink(<linear_algebra:4_matrix_functions.pageinv>)[pageinv]: Page-wise matrix inverse.
+- #nlink(<linear_algebra:4_matrix_functions.pagelsqminnorm>)[pagelsqminnorm]: Page-wise minimum norm least-squares solution.
+- #nlink(<linear_algebra:4_matrix_functions.pagemldivide>)[pagemldivide]: Page-wise left matrix division.
+- #nlink(<linear_algebra:4_matrix_functions.pagemrdivide>)[pagemrdivide]: Page-wise right matrix division.
 - #nlink(<linear_algebra:4_matrix_functions.pagemtimes>)[pagemtimes]: Page-wise matrix multiplication.
 - #nlink(<linear_algebra:4_matrix_functions.pagenorm>)[pagenorm]: Page-wise matrix or vector norm.
+- #nlink(<linear_algebra:4_matrix_functions.pagepinv>)[pagepinv]: Page-wise pseudoinverse.
+- #nlink(<linear_algebra:4_matrix_functions.pagesvd>)[pagesvd]: Page-wise singular value decomposition.
 - #nlink(<linear_algebra:4_matrix_functions.pagetranspose>)[pagetranspose]: Page-wise transpose.
 - #nlink(<linear_algebra:4_matrix_functions.sqrtm>)[sqrtm]: Computes the matrix square root of a square matrix.
 
@@ -104,6 +118,7 @@ Iterative solvers for linear systems.
 - #nlink(<linear_algebra:6_iterative_solvers.minres>)[minres]: Minimum residual method for symmetric or Hermitian sparse systems.
 - #nlink(<linear_algebra:6_iterative_solvers.pcg>)[pcg]: Preconditioned conjugate gradients method.
 - #nlink(<linear_algebra:6_iterative_solvers.qmr>)[qmr]: Quasi-minimal residual method for sparse linear systems.
+- #nlink(<linear_algebra:6_iterative_solvers.tfqmr>)[tfqmr]: Transpose-free quasi-minimal residual method.
 
 == Preconditioners
 
@@ -135,6 +150,10 @@ Incomplete factorization functions used as preconditioners.
 #pagebreak(weak: true)
 #include "1_linear_systems/linsolve.typ"
 #pagebreak(weak: true)
+#include "1_linear_systems/lscov.typ"
+#pagebreak(weak: true)
+#include "1_linear_systems/lsqminnorm.typ"
+#pagebreak(weak: true)
 #include "1_linear_systems/null.typ"
 #pagebreak(weak: true)
 #include "1_linear_systems/orth.typ"
@@ -155,6 +174,8 @@ Incomplete factorization functions used as preconditioners.
 #pagebreak(weak: true)
 #include "2_decompositions/chol.typ"
 #pagebreak(weak: true)
+#include "2_decompositions/decomposition.typ"
+#pagebreak(weak: true)
 #include "2_decompositions/hess.typ"
 #pagebreak(weak: true)
 #include "2_decompositions/lu.typ"
@@ -165,9 +186,21 @@ Incomplete factorization functions used as preconditioners.
 #pagebreak(weak: true)
 #include "3_eigen_singular_values/balance.typ"
 #pagebreak(weak: true)
+#include "3_eigen_singular_values/cdf2rdf.typ"
+#pagebreak(weak: true)
 #include "3_eigen_singular_values/eig.typ"
 #pagebreak(weak: true)
 #include "3_eigen_singular_values/eigs.typ"
+#pagebreak(weak: true)
+#include "3_eigen_singular_values/gsvd.typ"
+#pagebreak(weak: true)
+#include "3_eigen_singular_values/ordeig.typ"
+#pagebreak(weak: true)
+#include "3_eigen_singular_values/ordqz.typ"
+#pagebreak(weak: true)
+#include "3_eigen_singular_values/ordschur.typ"
+#pagebreak(weak: true)
+#include "3_eigen_singular_values/qz.typ"
 #pagebreak(weak: true)
 #include "3_eigen_singular_values/rsf2csf.typ"
 #pagebreak(weak: true)
@@ -185,9 +218,19 @@ Incomplete factorization functions used as preconditioners.
 #pagebreak(weak: true)
 #include "4_matrix_functions/pageinv.typ"
 #pagebreak(weak: true)
+#include "4_matrix_functions/pagelsqminnorm.typ"
+#pagebreak(weak: true)
+#include "4_matrix_functions/pagemldivide.typ"
+#pagebreak(weak: true)
+#include "4_matrix_functions/pagemrdivide.typ"
+#pagebreak(weak: true)
 #include "4_matrix_functions/pagemtimes.typ"
 #pagebreak(weak: true)
 #include "4_matrix_functions/pagenorm.typ"
+#pagebreak(weak: true)
+#include "4_matrix_functions/pagepinv.typ"
+#pagebreak(weak: true)
+#include "4_matrix_functions/pagesvd.typ"
 #pagebreak(weak: true)
 #include "4_matrix_functions/pagetranspose.typ"
 #pagebreak(weak: true)
@@ -226,6 +269,8 @@ Incomplete factorization functions used as preconditioners.
 #include "6_iterative_solvers/pcg.typ"
 #pagebreak(weak: true)
 #include "6_iterative_solvers/qmr.typ"
+#pagebreak(weak: true)
+#include "6_iterative_solvers/tfqmr.typ"
 #pagebreak(weak: true)
 #include "7_preconditioners/ichol.typ"
 #pagebreak(weak: true)

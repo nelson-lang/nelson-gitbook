@@ -1,6 +1,6 @@
 # mscohere
 
-Estimation de coherence quadratique.
+Estimation de cohérence quadratique.
 
 ## 📝 Syntaxe
 
@@ -10,22 +10,22 @@ Estimation de coherence quadratique.
 
 ## 📥 Argument d'entrée
 
-- X, Y - signaux d'entree.
-- window - fenetre d'analyse.
-- noverlap - nombre d'echantillons de recouvrement.
+- X, Y - signaux d'entrée.
+- window - fenêtre d'analyse.
+- noverlap - nombre d'échantillons de recouvrement.
 - nfft - longueur de FFT.
-- fs - frequence d'echantillonnage.
+- fs - fréquence d'échantillonnage.
 - FREQRANGE - <code>'onesided'</code>, <code>'twosided'</code>, <code>'centered'</code>, <code>'half'</code> ou <code>'whole'</code>.
 
 ## 📤 Argument de sortie
 
-- Cxy - estimation de coherence.
-- F - vecteur de frequences.
+- Cxy - estimation de cohérence.
+- F - vecteur de fréquences.
 
 ## 📄 Description
 
 
-<b>mscohere</b> estime la correlation lineaire normalisee dans le domaine frequentiel.
+<b>mscohere</b> estime la corrélation linéaire normalisée dans le domaine fréquentiel.
 
 ## 💡 Exemple
 

@@ -24,6 +24,8 @@ mfilename returns the name of the currently running function or script.
 
  With an option, it can return a path-qualified form supported by Nelson.
 
+ The full path uses the separator returned by filesep: '\\' on Windows and '\/' on other platforms.
+
 
 == Used function(s)
 

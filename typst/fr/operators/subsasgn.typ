@@ -22,6 +22,8 @@ Redéfinir l'affectation par indice.
 
 #strong[B \= subsasgn(A, S, B)]; assigne une valeur à un élément d'une cellule ou d'une matrice.
 
+ #strong[S]; peut contenir plusieurs étapes d'indexation, comme dans #strong[A.name(2) \= B];. Une valeur vide #strong[\[\]]; ou #strong['']; avec une dernière étape #strong[()]; supprime des éléments.
+
 
 == Exemple
 

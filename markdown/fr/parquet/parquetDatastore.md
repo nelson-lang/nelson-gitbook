@@ -1,6 +1,6 @@
 # parquetDatastore
 
-Creer un datastore pour un ou plusieurs fichiers Parquet.
+Créer un datastore pour un ou plusieurs fichiers Parquet.
 
 ## 📝 Syntaxe
 
@@ -9,8 +9,8 @@ Creer un datastore pour un ou plusieurs fichiers Parquet.
 
 ## 📥 Argument d'entrée
 
-- location - un nom de fichier, un dossier, un motif avec jokers, un tableau de chaines ou une cellule de vecteurs de caracteres.
-- Name, Value - arguments optionnels specifies sous forme de paires nom-valeur.
+- location - un nom de fichier, un dossier, un motif avec jokers, un tableau de chaînes ou une cellule de vecteurs de caractères.
+- Name, Value - arguments optionnels spécifiés sous forme de paires nom-valeur.
 
 ## 📤 Argument de sortie
 
@@ -19,13 +19,13 @@ Creer un datastore pour un ou plusieurs fichiers Parquet.
 ## 📄 Description
 
 
-<b>pds = parquetDatastore(location)</b> cree un datastore qui lit les fichiers Parquet locaux de l'emplacement indique. 
+<b>pds = parquetDatastore(location)</b> crée un datastore qui lit les fichiers Parquet locaux de l'emplacement indiqué. 
 
-Lorsque <b>location</b> est un dossier, les fichiers qui se terminent par <b>.parquet</b> dans ce dossier sont selectionnes. Les motifs avec jokers peuvent selectionner plusieurs fichiers. 
+Lorsque <b>location</b> est un dossier, les fichiers qui se terminent par <b>.parquet</b> dans ce dossier sont sélectionnés. Les motifs avec jokers peuvent sélectionner plusieurs fichiers. 
 
 Les paires nom-valeur prises en charge sont <b>ReadSize</b>, <b>SelectedVariableNames</b>, <b>OutputType</b>, <b>RowTimes</b>, <b>RowFilter</b> et <b>VariableNamingRule</b>. 
 
-Le datastore lit un fichier a la fois. Utilisez <b>hasdata</b>, <b>read</b>, <b>readall</b>, <b>preview</b> et <b>reset</b> pour parcourir les donnees.
+Le datastore lit un fichier à la fois. Utilisez <b>hasdata</b>, <b>read</b>, <b>readall</b>, <b>preview</b> et <b>reset</b> pour parcourir les données.
 
 ## 💡 Exemples
 

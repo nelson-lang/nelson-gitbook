@@ -11,7 +11,7 @@ Ignorer le test courant.
 ## 📄 Description
 
 
-<b>nelson.unittest.skip</b> marque le test courant comme ignore. <b>skip\_testsuite</b> est l'alias de compatibilite.
+<b>nelson.unittest.skip</b> marque le test courant comme ignore. <b>skip\_testsuite</b> est l'alias de compatibilité.
 
 
 ## 🔗 Voir aussi

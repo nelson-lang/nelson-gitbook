@@ -2,7 +2,7 @@
 
 = unidcdf <statistics:2_probability_distributions.unidcdf>
 
-Fonction de repartition uniforme discrete
+Fonction de répartition uniforme discrète
 
 == Syntaxe
 
@@ -10,16 +10,16 @@ Fonction de repartition uniforme discrete
 
 == Argument d'entrée
 
-/ x: tableau numerique reel.
+/ x: tableau numérique réel.
 / n: scalaire entier positif ou tableau : valeur maximale.
 
 == Argument de sortie
 
-/ p: probabilites cumulees.
+/ p: probabilités cumulées.
 
 == Description
 
-#strong[unidcdf]; calcule les probabilites cumulees de la loi uniforme discrete sur les entiers de 1 a #strong[n];.
+#strong[unidcdf]; calcule les probabilités cumulées de la loi uniforme discrète sur les entiers de 1 a #strong[n];.
 
 
 == Exemple

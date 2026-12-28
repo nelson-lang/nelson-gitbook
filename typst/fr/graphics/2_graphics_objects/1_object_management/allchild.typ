@@ -20,7 +20,7 @@ Retourne tous les enfants directs d'objets graphiques.
 
 #strong[allchild]; retourne les enfants directs quelle que soit la valeur de #strong[HandleVisibility];.
 
- Pour #strong[groot];, il retourne toutes les figures dans l'ordre des enfants de la racine, y compris les figures masquees dans la propriete #strong[Children]; lorsque #strong[ShowHiddenHandles]; vaut #strong['off'];.
+ Pour #strong[groot];, il retourne toutes les figures dans l'ordre des enfants de la racine, y compris les figures masquées dans la propriété #strong[Children]; lorsque #strong[ShowHiddenHandles]; vaut #strong['off'];.
 
 
 == Exemple

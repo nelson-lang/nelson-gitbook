@@ -36,16 +36,16 @@ Le module core fournit les éléments fondamentaux de l'environnement Nelson.
 - #nlink(<core:evalc>)[evalc]: Évalue une expression et capture la sortie.
 - #nlink(<core:evalin>)[evalin]: Évalue une expression dans un espace de travail spécifié.
 - #nlink(<core:execstr>)[execstr]: Exécute une chaîne comme commande.
-- #nlink(<core:exist>)[exist]: Verifie l'existence d'une variable, fonction ou fichier.
+- #nlink(<core:exist>)[exist]: Vérifie l'existence d'une variable, fonction ou fichier.
 - #nlink(<core:exit>)[exit]: Quitte l'environnement Nelson.
 - #nlink(<core:feature>)[feature]: Interroge les fonctionnalités disponibles.
 - #nlink(<core:inputname>)[inputname]: Renvoie le nom d'une variable d'entrée d'une fonction.
-- #nlink(<core:isMATLABReleaseOlderThan>)[isMATLABReleaseOlderThan]: Compare la version courante à une version MATLAB.
+- #nlink(<core:isMATLABReleaseOlderThan>)[isMATLABReleaseOlderThan]: Compare la version courante à une version donnée.
 - #nlink(<core:isstr>)[isstr]: Détermine si l'entrée est un tableau de caractères (obsolète).
 - #nlink(<core:isunicodesupported>)[isunicodesupported]: Indique si Unicode est supporté.
 - #nlink(<core:license>)[license]: Affiche les informations de licence.
 - #nlink(<core:maxNumCompThreads>)[maxNumCompThreads]: Nombre maximal de threads de calcul.
-- #nlink(<core:mfilename>)[mfilename]: Nom du fichier en cours d'execution.
+- #nlink(<core:mfilename>)[mfilename]: Nom du fichier en cours d'exécution.
 - #nlink(<core:namelengthmax>)[namelengthmax]: Longueur maximale des noms de variables.
 - #nlink(<core:nargchk>)[nargchk]: Valide le nombre d'arguments d'entrée.
 - #nlink(<core:nargin>)[nargin]: Nombre d'arguments d'entrée d'une fonction.

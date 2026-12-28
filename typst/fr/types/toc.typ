@@ -4,6 +4,7 @@
   - #nlink(<types:class>)[class]
   - #nlink(<types:cpp_api>)[cpp\_api]
   - #nlink(<types:inferiorto>)[inferiorto]
+  - #nlink(<types:isUnderlyingType>)[isUnderlyingType]
   - #nlink(<types:isa>)[isa]
   - #nlink(<types:iscell>)[iscell]
   - #nlink(<types:ischar>)[ischar]

@@ -11,7 +11,7 @@ Analyse factorielle.
 ## 📄 Description
 
 
-<b>factoran</b> estime les charges factorielles pour une matrice de donnees reelles ou une matrice de covariance. 
+<b>factoran</b> estime les charges factorielles pour une matrice de données réelles ou une matrice de covariance. 
 
 Les arguments nom-valeur incluent Xtype, Rotate, Scores, Start, Options et Coeff. Les rotations prises en charge incluent varimax, quartimax, equamax, parsimax, orthomax et none.
 

@@ -11,7 +11,7 @@ Trouver les k plus proches voisins.
 ## 📄 Description
 
 
-<b>knnsearch</b> trouve les lignes de <b>X</b> les plus proches de chaque ligne de requete de <b>Y</b> avec une recherche exhaustive native. 
+<b>knnsearch</b> trouve les lignes de <b>X</b> les plus proches de chaque ligne de requête de <b>Y</b> avec une recherche exhaustive native. 
 
 Les options prises en charge incluent K, Distance, IncludeTies, NSMethod, SortIndices, P, Scale, Cov, BucketSize et CacheSize. Quand IncludeTies vaut true, les sorties sont des tableaux de cellules.
 

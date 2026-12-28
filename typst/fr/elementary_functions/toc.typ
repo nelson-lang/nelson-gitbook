@@ -1,7 +1,7 @@
 #import "nelson_help.typ": *
 
-- Fonctions elementaires
-  - Creation et forme des tableaux
+- Fonctions élémentaires
+  - Création et forme des tableaux
     - #nlink(<elementary_functions:1_array_creation_shape.blkdiag>)[blkdiag]
     - #nlink(<elementary_functions:1_array_creation_shape.deal>)[deal]
     - #nlink(<elementary_functions:1_array_creation_shape.linspace>)[linspace]
@@ -12,7 +12,7 @@
     - #nlink(<elementary_functions:1_array_creation_shape.repmat>)[repmat]
     - #nlink(<elementary_functions:1_array_creation_shape.reshape>)[reshape]
     - #nlink(<elementary_functions:1_array_creation_shape.squeeze>)[squeeze]
-  - Mathematiques elementaires
+  - Mathématiques élémentaires
     - #nlink(<elementary_functions:2_elementary_math.abs>)[abs]
     - #nlink(<elementary_functions:2_elementary_math.bsxfun>)[bsxfun]
     - #nlink(<elementary_functions:2_elementary_math.ceil>)[ceil]
@@ -69,7 +69,7 @@
     - #nlink(<elementary_functions:5_base_conversions.num2hex>)[num2hex]
     - #nlink(<elementary_functions:5_base_conversions.swapbytes>)[swapbytes]
     - #nlink(<elementary_functions:5_base_conversions.typecast>)[typecast]
-  - Generation de matrices
+  - Génération de matrices
     - #nlink(<elementary_functions:6_matrix_generation.bernsteinMatrix>)[bernsteinMatrix]
     - #nlink(<elementary_functions:6_matrix_generation.gallery>)[gallery]
     - #nlink(<elementary_functions:6_matrix_generation.hadamard>)[hadamard]
@@ -97,6 +97,7 @@
     - #nlink(<elementary_functions:7_indexing_dimensions.ind2sub>)[ind2sub]
     - #nlink(<elementary_functions:7_indexing_dimensions.ipermute>)[ipermute]
     - #nlink(<elementary_functions:7_indexing_dimensions.isapprox>)[isapprox]
+    - #nlink(<elementary_functions:7_indexing_dimensions.isapproxnorm>)[isapproxnorm]
     - #nlink(<elementary_functions:7_indexing_dimensions.iscolumn>)[iscolumn]
     - #nlink(<elementary_functions:7_indexing_dimensions.isdiag>)[isdiag]
     - #nlink(<elementary_functions:7_indexing_dimensions.isequal>)[isequal]

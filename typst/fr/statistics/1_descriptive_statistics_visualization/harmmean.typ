@@ -2,7 +2,7 @@
 
 = harmmean <statistics:1_descriptive_statistics_visualization.harmmean>
 
-Moyenne harmonique d'un jeu de donnees.
+Moyenne harmonique d'un jeu de données.
 
 == Syntaxe
 
@@ -14,9 +14,9 @@ Moyenne harmonique d'un jeu de donnees.
 
 == Description
 
-#strong[harmmean]; calcule la moyenne harmonique de donnees numeriques.
+#strong[harmmean]; calcule la moyenne harmonique de données numériques.
 
- Par defaut, les valeurs #strong[NaN]; sont incluses. Utiliser #strong[omitnan]; pour les ignorer.
+ Par défaut, les valeurs #strong[NaN]; sont incluses. Utiliser #strong[omitnan]; pour les ignorer.
 
 
 == Exemple

@@ -2,7 +2,7 @@
 
 = nccreate <netcdf:nccreate>
 
-Cree une variable dans un fichier netCDF.
+Crée une variable dans un fichier netCDF.
 
 == Syntaxe
 
@@ -11,7 +11,7 @@ Cree une variable dans un fichier netCDF.
 
 == Argument d'entrée
 
-/ filename: Chemin du fichier netCDF a creer, ouvrir ou modifier.
+/ filename: Chemin du fichier netCDF à créer, ouvrir ou modifier.
 / varname: Nom de la variable netCDF.
 / dimensions: Tableau de cellules contenant des paires nom de dimension et longueur, par exemple {'time', 3}.
 / datatype: Nom optionnel du type Nelson, par exemple 'double', 'single', 'int32' ou 'char'.
@@ -22,9 +22,9 @@ Cree une variable dans un fichier netCDF.
 
 == Description
 
-nccreate definit une variable et ses dimensions dans un fichier netCDF local.
+nccreate définit une variable et ses dimensions dans un fichier netCDF local.
 
- Si le fichier n'existe pas, il est cree avant la definition de la variable.
+ Si le fichier n'existe pas, il est créé avant la définition de la variable.
 
 
 == Exemple

@@ -8,7 +8,7 @@ Swap byte ordering.
 
 ## 📥 Input argument
 
-- M - a variable: integer, single or double real full matrix.
+- M - a variable: integer, single or double full matrix, real or complex.
 
 ## 📤 Output argument
 
@@ -19,7 +19,9 @@ Swap byte ordering.
 
 <b>swapbytes</b> Swap byte ordering. 
 
-endian (little - big) converter
+endian (little - big) converter 
+
+For complex input, the bytes of the real and imaginary parts are reversed separately.
 
 ## 💡 Example
 

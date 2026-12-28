@@ -1,4 +1,4 @@
 #import "nelson_help.typ": *
 
-- Completion de texte
+- Complétion de texte
   - #nlink(<text_completion:completion>)[completion]

@@ -1,0 +1,170 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>uigetpref</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">uigetpref</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Pose une question dans une boîte de dialogue capable de mémoriser la réponse.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">pval = uigetpref(group, pref, title, question, pref_choices)
+pval = uigetpref(group, pref, title, question, pref_choices, Name, Value)
+[pval, tf] = uigetpref(...)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">group</td>
+<td>un vecteur de caractères ou une chaîne scalaire : le nom du groupe. Ce doit être un nom de variable valide.</td>
+</tr>
+<tr>
+<td class="param-name">pref</td>
+<td>un vecteur de caractères ou une chaîne scalaire : le nom de la préférence. Ce doit être un nom de variable valide.</td>
+</tr>
+<tr>
+<td class="param-name">title</td>
+<td>un vecteur de caractères ou une chaîne scalaire : le titre de la boîte de dialogue.</td>
+</tr>
+<tr>
+<td class="param-name">question</td>
+<td>un vecteur de caractères, un tableau de chaînes ou un tableau de cellules de vecteurs de caractères : le texte de la question. Plusieurs éléments sont affichés sur des lignes séparées, et un caractère '|' commence aussi une nouvelle ligne.</td>
+</tr>
+<tr>
+<td class="param-name">pref_choices</td>
+<td>les boutons qui répondent à la question. Soit un tableau de chaînes ou un tableau de cellules de vecteurs de caractères contenant les libellés des boutons, soit un vecteur de caractères avec des libellés séparés par '|' (par exemple 'Yes|No'), soit un tableau de cellules ou de chaînes 2xN dont la première ligne contient les valeurs à enregistrer et la seconde les libellés des boutons associés. Sans seconde ligne, la valeur de chaque bouton est son libellé.</td>
+</tr>
+<tr>
+<td class="param-name">'CheckboxState'</td>
+<td>état initial de la case à cocher : un scalaire logique ou numérique, ou 'on'/'off', 'true'/'false'. Par défaut : non cochée.</td>
+</tr>
+<tr>
+<td class="param-name">'CheckboxString'</td>
+<td>un vecteur de caractères : le libellé de la case à cocher. Par défaut : 'Do not show this dialog again.' (traduit dans la langue courante).</td>
+</tr>
+<tr>
+<td class="param-name">'ExtraOptions'</td>
+<td>un vecteur de caractères, un tableau de chaînes ou un tableau de cellules de vecteurs de caractères : les libellés de boutons supplémentaires. Leur réponse est retournée mais jamais enregistrée.</td>
+</tr>
+<tr>
+<td class="param-name">'DefaultButton'</td>
+<td>un vecteur de caractères : le libellé du bouton par défaut, retourné en minuscules si la boîte de dialogue est fermée sans bouton. Par défaut : le libellé du premier bouton.</td>
+</tr>
+<tr>
+<td class="param-name">'HelpString'</td>
+<td>un vecteur de caractères : le libellé d'un bouton d'aide. Aucun bouton d'aide n'est affiché s'il est vide (par défaut).</td>
+</tr>
+<tr>
+<td class="param-name">'HelpFcn'</td>
+<td>la fonction de rappel du bouton d'aide : un vecteur de caractères évalué comme une commande, un pointeur de fonction appelé sans argument, ou un tableau de cellules {fcn, arg1, ...}. Par défaut : doc sur 'HelpTopic'. Les erreurs de la fonction de rappel sont ignorées.</td>
+</tr>
+<tr>
+<td class="param-name">'HelpTopic'</td>
+<td>un vecteur de caractères : le sujet ouvert par la fonction d'aide par défaut. Par défaut : 'uigetpref'.</td>
+</tr>
+<tr>
+<td class="param-name">'DialogProps'</td>
+<td>une structure de propriétés de figure pour la boîte de dialogue : acceptée pour compatibilité, non utilisée.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">pval</td>
+<td>la réponse en minuscules : la valeur enregistrée de la préférence, la valeur du bouton cliqué, ou le libellé du bouton supplémentaire cliqué. Une valeur enregistrée qui n'est pas du texte est retournée telle quelle.</td>
+</tr>
+<tr>
+<td class="param-name">tf</td>
+<td>un logique : true si la boîte de dialogue a été affichée, false si la valeur enregistrée a été retournée sans poser la question.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p><b>uigetpref</b> affiche une boîte de dialogue avec une question, des boutons et une case à cocher. Lorsque l'utilisateur clique sur l'un des boutons de <b>pref_choices</b> avec la case cochée, la valeur de ce bouton est enregistrée dans la préférence <b>pref</b> du groupe <b>group</b>. Les appels suivants retournent alors directement cette valeur, sans afficher la boîte de dialogue, et <b>tf</b> vaut <b>false</b>.</p>
+    <p>La valeur est enregistrée telle qu'elle est donnée dans <b>pref_choices</b>, et <b>pval</b> est toujours retourné en minuscules, y compris pour une réponse enregistrée.</p>
+    <p>La boîte de dialogue est affichée si la préférence n'existe pas, ou si sa valeur est exactement le vecteur de caractères <b>'ask'</b> (une autre casse comme <b>'ASK'</b> est retournée comme réponse enregistrée). Une préférence absente est d'abord créée avec la valeur <b>'ask'</b>. Avant l'ouverture, la préférence est enregistrée dans une liste, afin que <b>uisetpref('clearall')</b> puisse la réinitialiser plus tard.</p>
+    <p>Si la boîte de dialogue est fermée sans cliquer sur un bouton, <b>pval</b> est le libellé du bouton par défaut en minuscules, et l'état initial de la case décide s'il est enregistré. Un clic sur un bouton <b>ExtraOptions</b> retourne son libellé en minuscules et n'enregistre rien, même si la case est cochée.</p>
+    <p>Si <b>HelpString</b> n'est pas vide, un bouton d'aide est affiché. Un clic ferme la boîte de dialogue, exécute <b>HelpFcn</b>, puis réaffiche la boîte de dialogue avec le même état de la case.</p>
+    <p>Toutes les entrées sont vérifiées avant la lecture de la réponse enregistrée : un appel invalide lève donc une erreur même si la boîte de dialogue ne serait pas affichée, et ne modifie pas les préférences. Les noms des arguments nom-valeur ne tiennent pas compte de la casse et doivent être donnés par paires. Un nom inconnu lève une erreur.</p>
+    <p>La boîte de dialogue nécessite l'interface graphique. Dans une version sans interface graphique, une erreur est levée lorsque la boîte de dialogue doit être affichée. Utilisez <b>getpref</b> ou <b>setpref</b> pour lire ou modifier la réponse enregistrée sans boîte de dialogue.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Exemples</div>
+<div class="example">
+<div class="example-title">Demande une confirmation avant de fermer et permet à l'utilisateur de garder sa réponse.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">[answer, shown] = uigetpref('myToolboxDemo', 'closeConfirm', ...
+  'Close', {'Do you want to close the session?', 'Unsaved data will be lost.'}, ...
+  {'close', 'keep'; 'Close', 'Keep open'}, ...
+  'DefaultButton', 'Keep open', 'ExtraOptions', 'Cancel', ...
+  'HelpString', 'Help', 'HelpFcn', @() doc('uigetpref'))
+% Ask again on the next call
+setpref('myToolboxDemo', 'closeConfirm', 'ask');
+rmpref('myToolboxDemo');</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../preferences/uisetpref.html">uisetpref</a><a class="see-also-link" href="../preferences/getpref.html">getpref</a><a class="see-also-link" href="../preferences/setpref.html">setpref</a><a class="see-also-link" href="../gui/questdlg.html">questdlg</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>version initiale</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

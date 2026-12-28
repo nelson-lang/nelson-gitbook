@@ -1,6 +1,6 @@
 # randsample
 
-Echantillon aleatoire depuis une population.
+Échantillon aléatoire depuis une population.
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Echantillon aleatoire depuis une population.
 ## 📄 Description
 
 
-<b>randsample</b> tire des valeurs avec le generateur aleatoire de Nelson. Le tirage pondere est pris en charge avec remise.
+<b>randsample</b> tire des valeurs avec le générateur aléatoire de Nelson. Le tirage pondère est pris en charge avec remise.
 
 ## Fonction(s) utilisée(s)
 
@@ -23,13 +23,13 @@ Echantillon aleatoire depuis une population.
 
 ## 💡 Exemples
 
-Tirer un echantillon reproductible sans remise.
+Tirer un échantillon reproductible sans remise.
 
 ```matlab
 rng(10);
 y = randsample(10, 4)
 ```
-Tirer un echantillon pondere avec remise.
+Tirer un échantillon pondère avec remise.
 
 ```matlab
 population = [10 20 30];

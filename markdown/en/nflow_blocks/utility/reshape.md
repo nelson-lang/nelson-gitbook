@@ -1,14 +1,14 @@
-# reshape
+# Reshape
 
 
 <p align="center">
-<img src="reshape.svg" width="72"/>
+<img src="Reshape.svg" width="72"/>
 </p>
 Changes signal dimensions without changing element values.
 
 ## 📝 Syntax
 
-- Block type: reshape
+- Block type: Reshape
 
 ## 📄 Description
 
@@ -26,5 +26,5 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/routing/reshape.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/routing/Reshape.cpp`
 

@@ -1,6 +1,6 @@
 # gevpdf
 
-Densite de probabilite de loi extreme generalisee
+Densité de probabilité de loi extrême généralisée
 
 ## 📝 Syntaxe
 
@@ -8,19 +8,19 @@ Densite de probabilite de loi extreme generalisee
 
 ## 📥 Argument d'entrée
 
-- x - tableau reel : valeurs.
-- k - tableau reel : parametre de forme.
-- sigma - tableau reel positif : parametre d'echelle.
-- mu - tableau reel : parametre de position.
+- x - tableau réel : valeurs.
+- k - tableau réel : paramètre de forme.
+- sigma - tableau réel positif : paramètre d'échelle.
+- mu - tableau réel : paramètre de position.
 
 ## 📤 Argument de sortie
 
-- y - tableau : valeurs de densite.
+- y - tableau : valeurs de densité.
 
 ## 📄 Description
 
 
-<b>gevpdf</b> calcule les densites de loi extreme generalisee element par element.
+<b>gevpdf</b> calcule les densités de loi extrême généralisée élément par élément.
 
 ## 💡 Exemple
 

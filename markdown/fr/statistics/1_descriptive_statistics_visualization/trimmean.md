@@ -1,6 +1,6 @@
 # trimmean
 
-Moyenne apres suppression des valeurs extremes.
+Moyenne après suppression des valeurs extrêmes.
 
 ## 📝 Syntaxe
 
@@ -13,9 +13,9 @@ Moyenne apres suppression des valeurs extremes.
 ## 📄 Description
 
 
-<b>trimmean</b> calcule la moyenne apres suppression d'un pourcentage des plus petites et plus grandes valeurs. Les valeurs <b>NaN</b> sont omises. 
+<b>trimmean</b> calcule la moyenne après suppression d'un pourcentage des plus petites et plus grandes valeurs. Les valeurs <b>NaN</b> sont omises. 
 
-<b>flag</b> controle les comptes de rognage non entiers et peut valoir <b>round</b>, <b>floor</b> ou <b>weighted</b>.
+<b>flag</b> contrôle les comptes de rognage non entiers et peut valoir <b>round</b>, <b>floor</b> ou <b>weighted</b>.
 
 ## 💡 Exemple
 

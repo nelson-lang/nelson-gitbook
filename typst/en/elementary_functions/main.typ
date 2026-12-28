@@ -138,7 +138,8 @@ Functions for indexing, dimensions, shape checks, rearrangement, and structural 
 - #nlink(<elementary_functions:7_indexing_dimensions.histcounts2>)[histcounts2]: Bivariate histogram bin counts.
 - #nlink(<elementary_functions:7_indexing_dimensions.ind2sub>)[ind2sub]: Linear index to matrix subscript values
 - #nlink(<elementary_functions:7_indexing_dimensions.ipermute>)[ipermute]: Inverse permute array dimensions.
-- #nlink(<elementary_functions:7_indexing_dimensions.isapprox>)[isapprox]: Return true if arguments are approximately equal, within the precision.
+- #nlink(<elementary_functions:7_indexing_dimensions.isapprox>)[isapprox]: Determine approximate equality, element by element.
+- #nlink(<elementary_functions:7_indexing_dimensions.isapproxnorm>)[isapproxnorm]: Determine approximate equality of whole arrays with a norm.
 - #nlink(<elementary_functions:7_indexing_dimensions.iscolumn>)[iscolumn]: Determine whether input is column vector.
 - #nlink(<elementary_functions:7_indexing_dimensions.isdiag>)[isdiag]: Checks if matrix is diagonal.
 - #nlink(<elementary_functions:7_indexing_dimensions.isequal>)[isequal]: Return true if all arguments x1, x2, ... , xn are equal (same dimensions, same values).
@@ -352,6 +353,8 @@ Functions for indexing, dimensions, shape checks, rearrangement, and structural 
 #include "7_indexing_dimensions/ipermute.typ"
 #pagebreak(weak: true)
 #include "7_indexing_dimensions/isapprox.typ"
+#pagebreak(weak: true)
+#include "7_indexing_dimensions/isapproxnorm.typ"
 #pagebreak(weak: true)
 #include "7_indexing_dimensions/iscolumn.typ"
 #pagebreak(weak: true)

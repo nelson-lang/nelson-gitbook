@@ -1,6 +1,6 @@
 # tfe
 
-Wrapper de compatibilite pour estimation de fonction de transfert.
+Wrapper de compatibilité pour estimation de fonction de transfert.
 
 ## 📝 Syntaxe
 
@@ -9,23 +9,23 @@ Wrapper de compatibilite pour estimation de fonction de transfert.
 
 ## 📥 Argument d'entrée
 
-- u - vecteur du signal d'entree.
+- u - vecteur du signal d'entrée.
 - y - vecteur du signal de sortie.
 - nfft - longueur de FFT.
-- fs - frequence d'echantillonnage.
+- fs - fréquence d'échantillonnage.
 
 ## 📤 Argument de sortie
 
 - Hv - estimation de fonction de transfert.
-- f - vecteur de frequences.
-- Puu, Pyy, Puy - spectres de puissance d'entree, de sortie et croise.
-- coh - estimation de coherence quadratique.
-- Sv - estimation approximative d'ecart type pour <b>Hv</b>.
+- f - vecteur de fréquences.
+- Puu, Pyy, Puy - spectres de puissance d'entrée, de sortie et croise.
+- coh - estimation de cohérence quadratique.
+- Sv - estimation approximative d'écart type pour <b>Hv</b>.
 
 ## 📄 Description
 
 
-<b>tfe</b> estime une fonction de transfert depuis des donnees d'entree et de sortie. Preferer <b>tfestimate</b> pour le nouveau code.
+<b>tfe</b> estime une fonction de transfert depuis des données d'entrée et de sortie. Preferer <b>tfestimate</b> pour le nouveau code.
 
 ## 💡 Exemple
 

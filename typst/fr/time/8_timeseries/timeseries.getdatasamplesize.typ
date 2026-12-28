@@ -2,7 +2,7 @@
 
 = timeseries.getdatasamplesize <time:8_timeseries.timeseries.getdatasamplesize>
 
-Renvoie la taille d'un echantillon de donnees.
+Renvoie la taille d'un échantillon de données.
 
 == Syntaxe
 
@@ -10,15 +10,15 @@ Renvoie la taille d'un echantillon de donnees.
 
 == Argument d'entrée
 
-/ ts: Objet timeseries en entree.
+/ ts: Objet timeseries en entrée.
 
 == Argument de sortie
 
-/ sz: Taille d'un seul echantillon de donnees.
+/ sz: Taille d'un seul échantillon de données.
 
 == Description
 
-#strong[getdatasamplesize]; Renvoie les dimensions d'un seul echantillon, sans la dimension temporelle.
+#strong[getdatasamplesize]; Renvoie les dimensions d'un seul échantillon, sans la dimension temporelle.
 
 
 == Exemple

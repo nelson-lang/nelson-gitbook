@@ -21,7 +21,7 @@
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title">
 <span class="keyword-title">compiler_standalone_tutorial</span>, <span class="keyword-alias">compiler_standalone_tutorial</span>
 </div></div>
-<div class="section syntax-section"><div class="subtitle">Tutoriel : distribuer une application avec plusieurs sources et des donnees.</div></div>
+<div class="section syntax-section"><div class="subtitle">Tutoriel : distribuer une application avec plusieurs sources et des données.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -33,22 +33,22 @@ result = ncc(options)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Ce tutoriel utilise les interfaces disponibles ncc et nelson.compiler. Le module optionnel compiler et ses lanceurs precompiles doivent etre installes. Aucun compilateur C++ n'est requis. Executer les quatre exemples suivants dans l'ordre, dans la meme session Nelson.</p>
-    <p>L'exemple fourni contient trois fichiers dans <b>modules/compiler/examples/standalone</b> : <b>app_entry.m</b> accepte un argument de ligne de commande, le convertit explicitement avec str2double, lit factor.txt et appelle <b>helper_value.m</b>. La fonction auxiliaire multiplie par deux et factor.txt contient trois. L'entree 5 produit donc <b>TUTORIAL_RESULT=30</b>.</p>
-    <p>Le premier exemple prepare une copie de travail privee. Le second inclut explicitement factor.txt car son chemin est calcule relativement a mfilename('fullpath'). L'analyse statique selectionne la fonction auxiliaire. L'executable contient le bytecode applicatif (.nbc) et la ressource ; les fichiers .m d'origine ne sont plus necessaires a l'execution.</p>
-    <p>La construction installed produit un executable sans dossier runtime. Le troisieme exemple selectionne l'installation Nelson courante compatible avec NELSONC_RUNTIME_ROOT, execute l'application puis restaure la variable d'environnement. L'architecture et l'empreinte du moteur doivent correspondre ; le numero de version seul ne suffit pas.</p>
-    <p>Le quatrieme exemple modifie une copie des options pour utiliser bundled. Distribuer les deux chemins de bundledResult.Files : l'executable et le dossier .runtime voisin, en conservant leurs noms. C'est une distribution applicative portable, pas un installateur. Conserver les notices de licence du runtime.</p>
-    <p>Examiner plan.runtime.modules et result.RuntimePlan pour comprendre la taille. Le mode bundled copie les dependances selectionnees. Les graphiques et les appels dynamiques insuffisamment resolus peuvent necessiter davantage de modules. Retirer des dependances sans analyse peut casser l'application deployee.</p>
-    <p>Pour une application Windows sans console, definir <b>NoConsole=true</b> et choisir un nouveau OutputDir ou ExecutableName. Utiliser <b>Mode='gui'</b> pour les graphiques ; NoConsole et le support graphique sont independants. Les callbacks des figures et uicontrol restent pris en charge par la boucle d'evenements tant que les fenetres applicatives existent.</p>
-    <p>Construire sur chaque plateforme cible : Windows produit un .exe ; les autres plateformes prises en charge utilisent leur format executable natif. Le packaging utilise le moteur habituel et ne garantit ni acceleration des calculs ni temps de premier lancement particulier.</p>
-    <p>Utiliser isdeployed pour distinguer l'execution deployee. ctfroot est un dossier d'extraction temporaire, supprime apres l'arret normal. Conserver les resultats persistants ailleurs. Le tutoriel garde le dossier work disponible pour inspection ; ne pas supprimer ni deplacer de fichiers d'installation sans rapport avec cet exemple.</p>
+    <p>Ce tutoriel utilise les interfaces disponibles ncc et nelson.compiler. Le module optionnel compiler et ses lanceurs précompilés doivent être installés. Aucun compilateur C++ n'est requis. Exécuter les quatre exemples suivants dans l'ordre, dans la même session Nelson.</p>
+    <p>L'exemple fourni contient trois fichiers dans <b>modules/compiler/examples/standalone</b> : <b>app_entry.m</b> accepte un argument de ligne de commande, le convertit explicitement avec str2double, lit factor.txt et appelle <b>helper_value.m</b>. La fonction auxiliaire multiplié par deux et factor.txt contient trois. L'entrée 5 produit donc <b>TUTORIAL_RESULT=30</b>.</p>
+    <p>Le premier exemple prépare une copie de travail privée. Le second inclut explicitement factor.txt car son chemin est calculé relativement a mfilename('fullpath'). L'analyse statique sélectionne la fonction auxiliaire. L'exécutable contient le bytecode applicatif (.nbc) et la ressource ; les fichiers .m d'origine ne sont plus nécessaires à l'exécution.</p>
+    <p>La construction installed produit un exécutable sans dossier runtime. Le troisième exemple sélectionne l'installation Nelson courante compatible avec NELSONC_RUNTIME_ROOT, exécute l'application puis restaure la variable d'environnement. L'architecture et l'empreinte du moteur doivent correspondre ; le numéro de version seul ne suffit pas.</p>
+    <p>Le quatrième exemple modifie une copie des options pour utiliser bundled. Distribuer les deux chemins de bundledResult.Files : l'exécutable et le dossier .runtime voisin, en conservant leurs noms. C'est une distribution applicative portable, pas un installateur. Conserver les notices de licence du runtime.</p>
+    <p>Examiner plan.runtime.modules et result.RuntimePlan pour comprendre la taille. Le mode bundled copie les dépendances sélectionnées. Les graphiques et les appels dynamiques insuffisamment résolus peuvent nécessiter davantage de modules. Retirer des dépendances sans analyse peut casser l'application déployée.</p>
+    <p>Pour une application Windows sans console, définir <b>NoConsole=true</b> et choisir un nouveau OutputDir ou ExecutableName. Utiliser <b>Mode='gui'</b> pour les graphiques ; NoConsole et le support graphique sont indépendants. Les callbacks des figures et uicontrol restent pris en charge par la boucle d'événements tant que les fenêtres applicatives existent.</p>
+    <p>Construire sur chaque plateforme cible : Windows produit un .exe ; les autres plateformes prises en charge utilisent leur format exécutable natif. Le packaging utilise le moteur habituel et ne garantit ni accélération des calculs ni temps de premier lancement particulier.</p>
+    <p>Utiliser isdeployed pour distinguer l'exécution déployée. ctfroot est un dossier d'extraction temporaire, supprime après l'arrêt normal. Conserver les résultats persistants ailleurs. Le tutoriel garde le dossier work disponible pour inspection ; ne pas supprimer ni déplacer de fichiers d'installation sans rapport avec cet exemple.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">1. Preparer l'exemple</div>
+<div class="example-title">1. Préparer l'exemple</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">ncc('--help');
 work = tempname();
@@ -63,7 +63,7 @@ end</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">2. Analyser et construire avec un runtime installe</div>
+<div class="example-title">2. Analyser et construire avec un runtime installé</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">options = ncc('options', fullfile(source, 'app_entry.m'), ...
   'ExecutableName', 'application', 'ExecutableVersion', '2.0', ...
@@ -77,7 +77,7 @@ disp(result.Files);</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">3. Executer l'application avec le runtime installe</div>
+<div class="example-title">3. Exécuter l'application avec le runtime installé</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">previousRuntime = getenv('NELSONC_RUNTIME_ROOT');
 restoreRuntime = onCleanup(@() setenv('NELSONC_RUNTIME_ROOT', previousRuntime));
@@ -92,7 +92,7 @@ disp(output);</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">4. Construire et executer avec un runtime distribue</div>
+<div class="example-title">4. Construire et exécuter avec un runtime distribué</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">bundledOptions = options;
 bundledOptions.RuntimeMode = 'bundled';

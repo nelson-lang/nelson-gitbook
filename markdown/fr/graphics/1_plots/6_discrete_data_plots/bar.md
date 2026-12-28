@@ -16,11 +16,11 @@ Diagramme en barres.
 
 ## 📥 Argument d'entrée
 
-- X - abscisses : scalaire, vecteur, tableau categorical, tableau de chaines ou cellule d'etiquettes.
-- Y - ordonnees : vecteur ou matrice.
-- width - scalaire, 0.8 par defaut.
-- color - chaine scalaire ou vecteur ligne de caracteres : nom de couleur ou nom court de couleur.
-- propertyName - chaine scalaire ou vecteur ligne de caracteres.
+- X - abscisses : scalaire, vecteur, tableau categorical, tableau de chaînes ou cellule d'étiquettes.
+- Y - ordonnées : vecteur ou matrice.
+- width - scalaire, 0.8 par défaut.
+- color - chaîne scalaire ou vecteur ligne de caractères : nom de couleur ou nom court de couleur.
+- propertyName - chaîne scalaire ou vecteur ligne de caractères.
 - propertyValue - une valeur.
 - ax - objet axes.
 
@@ -31,17 +31,17 @@ Diagramme en barres.
 ## 📄 Description
 
 
-<b>bar(X, Y)</b> cree un diagramme en barres avec les positions X et les valeurs Y. 
+<b>bar(X, Y)</b> crée un diagramme en barres avec les positions X et les valeurs Y. 
 
-Lorsqu'un seul argument est fourni, <b>bar(Y)</b> genere les positions X de 1 au nombre de lignes de Y. 
+Lorsqu'un seul argument est fourni, <b>bar(Y)</b> génère les positions X de 1 au nombre de lignes de Y. 
 
-Vous pouvez specifier la largeur des barres. Une valeur de 1.0 fait toucher les barres voisines, tandis que la largeur par defaut vaut 0.8. 
+Vous pouvez spécifier la largeur des barres. Une valeur de 1.0 fait toucher les barres voisines, tandis que la largeur par défaut vaut 0.8. 
 
-Lorsque Y est une matrice, <b>bar</b> cree des barres groupees par defaut. Utiliser <b>'stacked'</b> pour empiler les colonnes dans chaque groupe. 
+Lorsque Y est une matrice, <b>bar</b> crée des barres groupées par défaut. Utiliser <b>'stacked'</b> pour empiler les colonnes dans chaque groupe. 
 
-Lorsque X est un tableau categoriel, les barres sont placees dans l'ordre des categories (celui renvoye par <b>categories</b>), Y est reordonne en consequence, et les noms des categories servent d'etiquettes de graduation. 
+Lorsque X est un tableau catégoriel, les barres sont placées dans l'ordre des catégories (celui renvoyé par <b>categories</b>), Y est réordonné en conséquence, et les noms des catégories servent d'étiquettes de graduation. 
 
-Voir [proprietes de bar](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.bar.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de bar](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.bar.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemples
 
@@ -54,7 +54,7 @@ bar(y);
 
 ```
 <img src="bar_1.svg" align="middle"/>
-Diagramme avec des barres plus etroites.
+Diagramme avec des barres plus étroites.
 
 ```matlab
 f = figure();
@@ -73,7 +73,7 @@ bar(x, y, 'r');
 
 ```
 <img src="bar_3.svg" align="middle"/>
-Diagramme avec etiquettes de chaines.
+Diagramme avec étiquettes de chaînes.
 
 ```matlab
 f = figure();
@@ -83,7 +83,7 @@ bar(x, y);
 
 ```
 <img src="bar_4.svg" align="middle"/>
-Diagramme avec proprietes de face et de contour.
+Diagramme avec propriétés de face et de contour.
 
 ```matlab
 f = figure();
@@ -92,7 +92,7 @@ bar(y, 'FaceColor', [0 .5 .5], 'EdgeColor', [0 .9 .9], 'LineWidth', 1.5);
 
 ```
 <img src="bar_5.svg" align="middle"/>
-Barres groupees.
+Barres groupées.
 
 ```matlab
 f = figure();
@@ -101,7 +101,7 @@ bar(y, 'grouped');
 
 ```
 <img src="bar_6.svg" align="middle"/>
-Barres empilees avec valeurs positives et negatives.
+Barres empilées avec valeurs positives et négatives.
 
 ```matlab
 f = figure();
@@ -110,7 +110,7 @@ bar(y, 'stacked');
 
 ```
 <img src="bar_7.svg" align="middle"/>
-Barres empilees a une position scalaire.
+Barres empilées a une position scalaire.
 
 ```matlab
 f = figure();
@@ -120,7 +120,7 @@ bar(x, y, "stacked");
 
 ```
 <img src="bar_8.svg" align="middle"/>
-Diagramme avec etiquettes categoriales.
+Diagramme avec étiquettes catégoriales.
 
 ```matlab
 f = figure();
@@ -143,7 +143,7 @@ bar(tbl.Month, tbl.Sales);
 
 ```
 <img src="bar_10.svg" align="middle"/>
-Barres groupees depuis plusieurs variables de table.
+Barres groupées depuis plusieurs variables de table.
 
 ```matlab
 f = figure();

@@ -2,7 +2,7 @@
 
 = rticks <graphics:3_labels_styling.1_axes_appearance.rticks>
 
-Definit ou retourne les graduations radiales des axes polaires.
+Définit ou retourne les graduations radiales des axes polaires.
 
 == Syntaxe
 
@@ -15,27 +15,27 @@ Definit ou retourne les graduations radiales des axes polaires.
 
 == Argument d'entrée
 
-/ values: Vecteur numerique de valeurs de graduation radiale.
-/ 'auto': Active la selection automatique des graduations et etiquettes radiales.
+/ values: Vecteur numérique de valeurs de graduation radiale.
+/ 'auto': Active la sélection automatique des graduations et étiquettes radiales.
 / 'manual': Conserve les valeurs courantes de graduations radiales.
 / 'mode': Retourne le mode des graduations radiales.
 / ax: Axes polaire cible.
 
 == Argument de sortie
 
-/ ticks: Vecteur ligne numerique de valeurs de graduation radiale.
+/ ticks: Vecteur ligne numérique de valeurs de graduation radiale.
 / m: 'auto' ou 'manual'.
 
 == Description
 
-#strong[rticks]; retourne ou definit les valeurs des graduations radiales de l'axes polaire courant.
+#strong[rticks]; retourne ou définit les valeurs des graduations radiales de l'axes polaire courant.
 
- La definition de valeurs numeriques passe le mode a #strong[manual];. Si les etiquettes radiales sont en mode automatique, elles sont regenerees depuis les nouvelles valeurs.
+ La définition de valeurs numériques passe le mode a #strong[manual];. Si les étiquettes radiales sont en mode automatique, elles sont régénérées depuis les nouvelles valeurs.
 
 
 == Exemple
 
-Definir les graduations radiales.
+Définir les graduations radiales.
 
 ``````matlab
 

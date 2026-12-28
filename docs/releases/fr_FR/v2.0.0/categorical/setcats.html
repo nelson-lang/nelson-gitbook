@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">setcats</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Definir la liste des categories d'un tableau categoriel.</div></div>
+<div class="section syntax-section"><div class="subtitle">Définir la liste des catégories d'un tableau catégoriel.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -36,11 +36,11 @@
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>Tableau categoriel d'entree.</td>
+<td>Tableau catégoriel d'entrée.</td>
 </tr>
 <tr>
 <td class="param-name">newCategories</td>
-<td>Liste complete de remplacement des categories.</td>
+<td>Liste complète de remplacement des catégories.</td>
 </tr>
 </table>
 </div>
@@ -54,7 +54,7 @@
 </tr>
 <tr>
 <td class="param-name">B</td>
-<td>Tableau categoriel utilisant exactement les categories listees dans <b>newCategories</b>.</td>
+<td>Tableau catégoriel utilisant exactement les catégories listées dans <b>newCategories</b>.</td>
 </tr>
 </table>
 </div>
@@ -62,22 +62,22 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>setcats</b> remplace la liste des categories d'un tableau categoriel.</p>
-    <p>Les elements dont l'ancienne categorie n'est pas presente dans <b>newCategories</b> deviennent non definis. Les nouvelles categories absentes auparavant sont ajoutees comme categories inutilisees.</p>
+    <p><b>setcats</b> remplace la liste des catégories d'un tableau catégoriel.</p>
+    <p>Les éléments dont l'ancienne catégorie n'est pas présenté dans <b>newCategories</b> deviennent non définis. Les nouvelles catégories absentes auparavant sont ajoutées comme catégories inutilisées.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Conserver seulement certaines categories.</div>
+<div class="example-title">Conserver seulement certaines catégories.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = categorical({'red','blue','green'}); B = setcats(A, {'red','blue'}); isundefined(B)</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Ajouter une categorie inutilisee avec une liste complete.</div>
+<div class="example-title">Ajouter une catégorie inutilisée avec une liste complète.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = categorical({'red','blue'}); B = setcats(A, {'red','blue','green'}); categories(B)</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>

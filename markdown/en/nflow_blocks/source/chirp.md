@@ -4,7 +4,7 @@
 <p align="center">
 <img src="chirp.svg" width="72"/>
 </p>
-Generates a sine chirp from f0 to f1.
+Generates a sine chirp from f1 to f2.
 
 ## 📝 Syntax
 
@@ -17,7 +17,7 @@ Generates a sine chirp from f0 to f1.
 ## 📄 Description
 
 
-Generates a sine chirp from f0 to f1. 
+Generates a sine chirp from f1 to f2. 
 
 | Field | Value |
 | --- | --- |
@@ -30,7 +30,7 @@ Generates a sine chirp from f0 to f1.
 
 <b>Description</b> 
 
-Frequency-swept sinusoidal signal (chirp) from f0 to f1 over a duration. 
+Frequency-swept sinusoidal signal (chirp) from f1 to f2 over a duration. 
 
 <b>Ports</b> 
 
@@ -50,10 +50,10 @@ This block declares no input ports.
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>f0</code> | 1 | 
-| <code>f1</code> | 10 | 
-| <code>k</code> | 1 | 
-| <code>phase</code> | 0 | 
+| <code>Amplitude</code> | 1 | 
+| <code>f1</code> | 1 | 
+| <code>f2</code> | 10 | 
+| <code>T</code> | 10 | 
 
  
 
@@ -61,10 +61,10 @@ This block declares no input ports.
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>f0</code> 
+- <code>Amplitude</code> 
 - <code>f1</code> 
-- <code>k</code> 
-- <code>phase</code> 
+- <code>f2</code> 
+- <code>T</code> 
 
 <b>Block Characteristics</b> 
 
@@ -83,11 +83,11 @@ These serialized keys are exposed by the block inspector.
 <b>Algorithms</b> 
 
 - OUTPUT block with no inputs. 
-- The native runtime derives k from f0, f1, and max(t1, 0.001). 
-- The manifest k parameter is visual/configuration metadata; the native handler computes the sweep rate. 
+- The native runtime derives k from f1, f2, and max(T, 0.001). 
+- k is not a parameter: the native handler computes the sweep rate k = (f2 - f1) / T. 
 
 <b>Equation or Rule</b> 
-$$y = amp\,\sin\left(2\pi\left(f_0 t + \frac{1}{2} k t^2\right)\right)$$
+$$y = Amplitude\,\sin\left(2\pi\left(f_1 t + \frac{1}{2} k t^2\right)\right)$$
  
 
 <b>Extended Capabilities</b> 
@@ -107,7 +107,7 @@ Code generation: supported for C and Rust.
 
 ## 🔗 See also
 
-[sine](../../nflow_blocks/source/sine.md), [noise](../../nflow_blocks/source/noise.md).
+[Sin](../../nflow_blocks/source/Sin.md), [UniformRandomNumber](../../nflow_blocks/source/UniformRandomNumber.md).
 
 ## 🕔 History
 

@@ -1,6 +1,6 @@
 # asserts.matrix
 
-Verifie qu'une valeur est bidimensionnelle.
+Vérifie qu'une valeur est bidimensionnelle.
 
 ## 📝 Syntaxe
 
@@ -9,19 +9,19 @@ Verifie qu'une valeur est bidimensionnelle.
 
 ## 📥 Argument d'entrée
 
-- value - Valeur a tester.
+- value - Valeur à tester.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsque value est un tableau bidimensionnel. 
+L'assertion réussit lorsque value est un tableau bidimensionnel. 
 
-Utiliser asserts.squareMatrix pour les controles de matrice carree.
+Utiliser asserts.squareMatrix pour les contrôles de matrice carrée.
 
 ## 💡 Exemples
 

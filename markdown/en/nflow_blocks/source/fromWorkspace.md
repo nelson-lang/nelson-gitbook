@@ -1,14 +1,14 @@
-# fromWorkspace
+# FromWorkspace
 
 
 <p align="center">
-<img src="fromWorkspace.svg" width="192"/>
+<img src="FromWorkspace.svg" width="192"/>
 </p>
 Reads a signal from a Nelson workspace variable.
 
 ## 📝 Syntax
 
-- Block type: fromWorkspace
+- Block type: FromWorkspace
 
 ## 📤 Output argument
 
@@ -43,7 +43,7 @@ Code generation bakes the samples into constant tables with the same lookup sema
 
 | Field | Value |
 | --- | --- |
-| Block type | fromWorkspace | 
+| Block type | FromWorkspace | 
 | Family | Source blocks | 
 | Phases | INIT, OUTPUT | 
 | Signal data type | double, scalar or vector | 
@@ -56,7 +56,7 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/source/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/source/fromWorkspace.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/source/FromWorkspace.cpp`
 
 
 ## 💡 Example
@@ -70,7 +70,7 @@ run([modulepath('nflow_blocks'), '/examples/workspace/From_Workspace_Demo.m']);
 
 ## 🔗 See also
 
-[toWorkspace](../../nflow_blocks/sink/toWorkspace.md), [fileSource](../../nflow_blocks/source/fileSource.md).
+[ToWorkspace](../../nflow_blocks/sink/ToWorkspace.md), [FromFile](../../nflow_blocks/source/FromFile.md).
 
 ## 🕔 History
 

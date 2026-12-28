@@ -1,6 +1,6 @@
 # asManyOfPattern
 
-Repete le motif autant de fois que possible.
+Répète le motif autant de fois que possible.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Repete le motif autant de fois que possible.
 ## 📄 Description
 
 
-<b>asManyOfPattern</b> Repete le motif autant de fois que possible.
+<b>asManyOfPattern</b> Répète le motif autant de fois que possible.
 
 ## 💡 Exemple
 

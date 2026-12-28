@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">find</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Trouver les elements non nuls</div></div>
+<div class="section syntax-section"><div class="subtitle">Trouver les éléments non nuls</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -48,11 +48,11 @@ K = find(M, N, D)
 </tr>
 <tr>
 <td class="param-name">N</td>
-<td>entier positif, ou <b>Inf</b> : nombre de non-zeros a trouver.</td>
+<td>entier positif, ou <b>Inf</b> : nombre de non-zéros à trouver.</td>
 </tr>
 <tr>
 <td class="param-name">D</td>
-<td>direction : 'first' (par defaut) ou 'last'. La valeur est insensible a la casse.</td>
+<td>direction : 'first' (par défaut) ou 'last'. La valeur est insensible à la casse.</td>
 </tr>
 </table>
 </div>
@@ -66,7 +66,7 @@ K = find(M, N, D)
 </tr>
 <tr>
 <td class="param-name">K</td>
-<td>indices des elements non nuls (vecteur).</td>
+<td>indices des éléments non nuls (vecteur).</td>
 </tr>
 <tr>
 <td class="param-name">R</td>
@@ -78,7 +78,7 @@ K = find(M, N, D)
 </tr>
 <tr>
 <td class="param-name">V</td>
-<td>elements non nuls de M (vecteur).</td>
+<td>éléments non nuls de M (vecteur).</td>
 </tr>
 </table>
 </div>
@@ -87,13 +87,13 @@ K = find(M, N, D)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>K = find(M)</b> renvoie un vecteur contenant les indices lineaires de chaque element non nul de <b>M</b>.</p>
+      <b>K = find(M)</b> renvoie un vecteur contenant les indices linéaires de chaque élément non nul de <b>M</b>.</p>
     <p>
-      <b>find(M, Inf)</b> renvoie tous les indices non nuls et peut etre combine avec l'argument de direction.</p>
+      <b>find(M, Inf)</b> renvoie tous les indices non nuls et peut être combiné avec l'argument de direction.</p>
     <p>
-      Pour une entree sparse, <b>find</b> accepte les matrices sparse double, single, logiques, double complexes et single complexes. Les valeurs nulles stockees sont ignorees ; seules les entrees dont la valeur est reellement non nulle sont retournees.</p>
+      Pour une entrée sparse, <b>find</b> accepte les matrices sparse double, single, logiques, double complexes et single complexes. Les valeurs nulles stockées sont ignorées ; seules les entrées dont la valeur est réellement non nulle sont retournées.</p>
     <p>
-      Avec trois sorties, <b>V</b> conserve la classe des valeurs de la matrice sparse d'entree, y compris les valeurs single et logiques.</p>
+      Avec trois sorties, <b>V</b> conserve la classe des valeurs de la matrice sparse d'entrée, y compris les valeurs single et logiques.</p>
   </div>
 </div>
 <div class="section">
@@ -132,7 +132,7 @@ M(R(1),C(1),V(1))</code></pre>
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>support sparse single et single complexe etendu</td>
+<td>support sparse single et single complexe étendu</td>
 </tr>
 <tr>
 <td class="version">1.0.0</td>

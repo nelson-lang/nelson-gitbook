@@ -2,7 +2,7 @@
 <html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
 <head>
 <meta charset="UTF-8">
-<title>toWorkspace</title>
+<title>ToWorkspace</title>
 <link rel="stylesheet" href="../highlight.css">
 <link rel="stylesheet" href="../nelson_common.css">
 <script src="../nelson_help.js"></script><style>
@@ -18,13 +18,13 @@
             </style>
 </head>
 <body>
-<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">toWorkspace</span></div></div>
-<div class="section" style="text-align:center;"><img src="./toWorkspace.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">ToWorkspace</span></div></div>
+<div class="section" style="text-align:center;"><img src="./ToWorkspace.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
 <div class="section syntax-section"><div class="subtitle">Writes the input signal to a Nelson workspace variable.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntax</div>
-<pre class="syntax-block"><code class="language-matlab">Block type: toWorkspace
+<pre class="syntax-block"><code class="language-matlab">Block type: ToWorkspace
 </code></pre>
 </div>
 <div class="section">
@@ -56,6 +56,7 @@
       <li>
 <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Array</code>: NxW matrix of samples (use the simulation time grid for timing).</li>
     </ul>
+    <p>A complex signal gives a complex matrix, an int64 / uint64 signal an exact integer matrix, and a string signal an NxW string array.</p>
     <p>In generated code the block is a no-op (workspace logging has no meaning there).</p>
     <p>
       <b>Parameters</b>
@@ -107,7 +108,7 @@
       
         <tr>
           <td>Block type</td>
-          <td>toWorkspace</td>
+          <td>ToWorkspace</td>
         </tr>
         <tr>
           <td>Family</td>
@@ -132,7 +133,7 @@
   "id": "builtin.sink",
   "title": "Sinks",
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-03-21",
@@ -143,9 +144,9 @@
   "builtin": true,
   "blocks": [
     {
-      "type": "scope",
+      "type": "Scope",
       "label": "Scope",
-      "icon": "scope.svg",
+      "icon": "Scope.svg",
       "phases": [
         "INIT",
         "AFTER_STEP"
@@ -178,6 +179,29 @@
         "width": 220,
         "height": 160,
         "ShowTickLabels": false
+      },
+      "paramSpecs": {
+        "TMin": {
+          "kind": "expression"
+        },
+        "TMax": {
+          "kind": "expression"
+        },
+        "YMin": {
+          "kind": "expression"
+        },
+        "YMax": {
+          "kind": "expression"
+        },
+        "width": {
+          "kind": "expression"
+        },
+        "height": {
+          "kind": "expression"
+        },
+        "ShowTickLabels": {
+          "kind": "boolean"
+        }
       },
       "render": {
         "type": "plot",
@@ -215,6 +239,29 @@
         "width": 220,
         "height": 160,
         "ShowTickLabels": false
+      },
+      "paramSpecs": {
+        "XMin": {
+          "kind": "expression"
+        },
+        "XMax": {
+          "kind": "expression"
+        },
+        "YMin": {
+          "kind": "expression"
+        },
+        "YMax": {
+          "kind": "expression"
+        },
+        "width": {
+          "kind": "expression"
+        },
+        "height": {
+          "kind": "expression"
+        },
+        "ShowTickLabels": {
+          "kind": "boolean"
+        }
       },
       "render": {
         "type": "plot",
@@ -261,14 +308,46 @@
         "RotationX": 30,
         "RotationY": 45
       },
+      "paramSpecs": {
+        "XMin": {
+          "kind": "expression"
+        },
+        "XMax": {
+          "kind": "expression"
+        },
+        "YMin": {
+          "kind": "expression"
+        },
+        "YMax": {
+          "kind": "expression"
+        },
+        "ZMin": {
+          "kind": "expression"
+        },
+        "ZMax": {
+          "kind": "expression"
+        },
+        "width": {
+          "kind": "expression"
+        },
+        "height": {
+          "kind": "expression"
+        },
+        "RotationX": {
+          "kind": "expression"
+        },
+        "RotationY": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "plot",
         "path": "M{axisX} {axisY} L{axisRight-2} {axisY-20}"
       }
     },
     {
-      "type": "fileSink",
-      "icon": "fileSink.svg",
+      "type": "ToFile",
+      "icon": "ToFile.svg",
       "label": "Output File",
       "phases": [],
       "width": 80,
@@ -284,15 +363,20 @@
       "defaultParams": {
         "FileName": "output.csv"
       },
+      "paramSpecs": {
+        "FileName": {
+          "kind": "string"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "fileSink.svg"
+        "src": "ToFile.svg"
       }
     },
     {
-      "type": "labelSink",
-      "icon": "labelSink.svg",
-      "label": "Label Sink",
+      "type": "Goto",
+      "icon": "Goto.svg",
+      "label": "Goto",
       "phases": [],
       "width": 40,
       "height": 40,
@@ -305,8 +389,16 @@
       ],
       "outputs": [],
       "defaultParams": {
-        "GotoTag": "x",
+        "GotoTag": "A",
         "ShowNode": true
+      },
+      "paramSpecs": {
+        "GotoTag": {
+          "kind": "string"
+        },
+        "ShowNode": {
+          "kind": "boolean"
+        }
       },
       "render": {
         "type": "math",
@@ -316,8 +408,66 @@
       }
     },
     {
-      "type": "display",
-      "icon": "display.svg",
+      "type": "Outport",
+      "label": "Out",
+      "icon": "Outport.svg",
+      "phases": [],
+      "width": 40,
+      "height": 24,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 12,
+          "side": "left"
+        }
+      ],
+      "outputs": [],
+      "defaultParams": {
+        "Port": 1,
+        "PortDimensions": -1,
+        "OutDataTypeStr": "Inherit: auto",
+        "SampleTime": -1,
+        "Unit": "inherit",
+        "InitialOutput": "[]",
+        "OutputWhenDisabled": "held"
+      },
+      "paramSpecs": {
+        "Port": {
+          "kind": "expression"
+        },
+        "PortDimensions": {
+          "kind": "expression"
+        },
+        "OutDataTypeStr": {
+          "kind": "string"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        },
+        "Unit": {
+          "kind": "string"
+        },
+        "InitialOutput": {
+          "kind": "expression"
+        },
+        "OutputWhenDisabled": {
+          "kind": "enum",
+          "values": [
+            "held",
+            "reset"
+          ]
+        }
+      },
+      "render": {
+        "type": "math",
+        "bodyClass": "nf-block",
+        "mathGroupClass": "nf-port-formula",
+        "formula": "{params.Port}"
+      }
+    },
+    {
+      "type": "Display",
+      "icon": "Display.svg",
       "label": "Display",
       "phases": [
         "INIT",
@@ -339,6 +489,31 @@
         "Decimation": 1,
         "Floating": false
       },
+      "paramSpecs": {
+        "Label": {
+          "kind": "string"
+        },
+        "Format": {
+          "kind": "enum",
+          "values": [
+            "short",
+            "long",
+            "short_e",
+            "long_e",
+            "bank",
+            "hex",
+            "binary",
+            "decimal",
+            "octal"
+          ]
+        },
+        "Decimation": {
+          "kind": "expression"
+        },
+        "Floating": {
+          "kind": "boolean"
+        }
+      },
       "render": {
         "type": "math",
         "bodyClass": "nf-block",
@@ -347,9 +522,9 @@
       }
     },
     {
-      "type": "toWorkspace",
+      "type": "ToWorkspace",
       "label": "To Workspace",
-      "icon": "toWorkspace.svg",
+      "icon": "ToWorkspace.svg",
       "phases": [
         "INIT",
         "AFTER_STEP"
@@ -371,6 +546,28 @@
         "SaveFormat": "Structure With Time",
         "SampleTime": "-1"
       },
+      "paramSpecs": {
+        "VariableName": {
+          "kind": "string"
+        },
+        "MaxDataPoints": {
+          "kind": "expression"
+        },
+        "Decimation": {
+          "kind": "expression"
+        },
+        "SaveFormat": {
+          "kind": "enum",
+          "values": [
+            "Structure With Time",
+            "Structure",
+            "Array"
+          ]
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "formula": "\\mathtt{{params.VariableName}}",
@@ -378,9 +575,9 @@
       }
     },
     {
-      "type": "terminator",
+      "type": "Terminator",
       "label": "Terminator",
-      "icon": "terminator.svg",
+      "icon": "Terminator.svg",
       "phases": [],
       "width": 40,
       "height": 40,
@@ -393,9 +590,10 @@
       ],
       "outputs": [],
       "defaultParams": {},
+      "paramSpecs": {},
       "render": {
         "type": "image",
-        "src": "exports/terminator.svg",
+        "src": "exports/Terminator.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -405,9 +603,9 @@
       }
     },
     {
-      "type": "stopSimulation",
+      "type": "Stop",
       "label": "Stop",
-      "icon": "stopSimulation.svg",
+      "icon": "Stop.svg",
       "phases": [
         "AFTER_STEP"
       ],
@@ -421,12 +619,44 @@
         }
       ],
       "outputs": [],
-      "defaultParams": {}
+      "defaultParams": {},
+      "paramSpecs": {}
+    },
+    {
+      "type": "Assertion",
+      "label": "Assertion",
+      "icon": "Assertion.svg",
+      "phases": [
+        "INIT",
+        "AFTER_STEP"
+      ],
+      "width": 60,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        }
+      ],
+      "outputs": [],
+      "defaultParams": {
+        "Enabled": true,
+        "StopWhenAssertionFail": true
+      },
+      "paramSpecs": {
+        "Enabled": {
+          "kind": "boolean"
+        },
+        "StopWhenAssertionFail": {
+          "kind": "boolean"
+        }
+      }
     }
   ]
 }
 </code></pre></details>
-    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/sink/toWorkspace.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/sink/ToWorkspace.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
 // Copyright (c) 2016-present Allan CORNET (Nelson)
 //=============================================================================
 // This file is part of Nelson.
@@ -444,7 +674,7 @@
 #include &lt;algorithm&gt;
 #include "sink_blocks.hpp"
 //=============================================================================
-// toWorkspace: accumulates its input signal at major steps; the collected
+// ToWorkspace: accumulates its input signal at major steps; the collected
 // samples are written into the Nelson workspace AFTER the simulation by the
 // builtin layer (see NFlowWorkspaceIO / NelsonWorkspaceBridge), according to
 // the SaveFormat parameter.
@@ -471,6 +701,10 @@ Nelson::NFlow::handleToWorkspace(SimCtx&amp; ctx, const Block&amp; b, Phase phas
         }
         if (sigTypeIsExact64(v.type)) {
             st.scopeSeriesI64.assign(std::max(1, v.width), std::vector&lt;long long&gt; {});
+            st.scopeExactType = (int)v.type;
+        }
+        if (sigTypeIsString(v.type)) {
+            // String samples keep their interned ids in scopeSeries.
             st.scopeExactType = (int)v.type;
         }
         st.xSeries.clear();
@@ -547,7 +781,7 @@ Nelson::NFlow::getCodeGenCToWorkspace()
 {
     // Workspace logging has no meaning in generated code: intentional no-op.
     BlockCodegenTemplate t;
-    t.step = "out_{id} = {in0}; /* toWorkspace: no-op in generated code */";
+    t.step = "out_{id} = {in0}; /* ToWorkspace: no-op in generated code */";
     t.observesInputs = true;
     return t;
 }
@@ -556,7 +790,7 @@ Nelson::NFlow::BlockCodegenTemplate
 Nelson::NFlow::getCodeGenRustToWorkspace()
 {
     BlockCodegenTemplate t;
-    t.step = "out_{id} = {in0}; // toWorkspace: no-op in generated code";
+    t.step = "out_{id} = {in0}; // ToWorkspace: no-op in generated code";
     t.observesInputs = true;
     return t;
 }
@@ -579,7 +813,7 @@ Nelson::NFlow::getCodeGenRustToWorkspace()
 <div class="section-title">
 <span class="syntax-icon">🔗</span>See Also</div>
 <div>
-<a class="see-also-link" href="../../nflow_blocks/source/fromWorkspace.html">fromWorkspace</a><a class="see-also-link" href="../../nflow_blocks/sink/scope.html">scope</a>
+<a class="see-also-link" href="../../nflow_blocks/source/FromWorkspace.html">FromWorkspace</a><a class="see-also-link" href="../../nflow_blocks/sink/Scope.html">Scope</a>
 </div>
 </div>
 <div class="section">

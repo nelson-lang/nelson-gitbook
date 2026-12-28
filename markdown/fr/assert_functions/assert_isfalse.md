@@ -11,20 +11,20 @@ Nom historique de asserts.isfalse.
 
 ## 📥 Argument d'entrée
 
-- condition - Scalaire ou tableau logique a tester. Chaque entree doit etre false.
-- message - Message d'echec personnalise optionnel.
+- condition - Scalaire ou tableau logique à tester. Chaque entrée doit être false.
+- message - Message d'échec personnalisé optionnel.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - Message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - Message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-<b>assert\_isfalse</b> est conservee pour compatibilite. 
+<b>assert\_isfalse</b> est conservée pour compatibilité. 
 
-Pour la documentation complete, utiliser [asserts.isfalse](../assert_functions/asserts.isfalse.md).
+Pour la documentation complète, utiliser [asserts.isfalse](../assert_functions/asserts.isfalse.md).
 
 ## 💡 Exemples
 
@@ -49,7 +49,7 @@ asserts.isfalse(false);
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
-| 2.0.0   | documentee comme nom historique de asserts.isfalse |
+| 2.0.0   | documentée comme nom historique de asserts.isfalse |
 
 <!--
 ## 👤 Auteur

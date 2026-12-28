@@ -4,7 +4,7 @@
 <p align="center">
 <img src="PlanarPrismatic.svg" width="72"/>
 </p>
-Liaison prismatique : le repere b glisse selon l axe monde (dx, dy) passant par le repere a, rotation relative bloquee.
+Liaison prismatique : le repère b glisse selon l axe monde (dx, dy) passant par le repère a, rotation relative bloquée.
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Liaison prismatique : le repere b glisse selon l axe monde (dx, dy) passant par 
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 2 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+- broches physiques - 2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ Liaison prismatique : le repere b glisse selon l axe monde (dx, dy) passant par 
 ## 📄 Description
 
 
-Composant acausal (Planaire (acausal)). Liaison prismatique : le repere b glisse selon l axe monde (dx, dy) passant par le repere a, rotation relative bloquee. 
+Composant acausal (Planaire (acausal)). Liaison prismatique : le repère b glisse selon l axe monde (dx, dy) passant par le repère a, rotation relative bloquée. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Planaire (acausal) | 
+| Bibliothèque | Planaire (acausal) | 
 | Type | <code>PlanarPrismatic</code> | 
-| Libelle | PlanarPrismatic | 
-| Solveur | Abaisse vers <code>planarMechanicalIsland</code>. Solveur de reference <code>dae</code> (algebro-differentiel) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | PlanarPrismatic | 
+| Solveur | Abaisse vers <code>planarMechanicalIsland</code>. Solveur de référence <code>dae</code> (algébro-différentiel) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_planar/library.json`
  

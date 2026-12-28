@@ -1,6 +1,6 @@
 # days
 
-Cree des durees depuis des jours ou convertit des durees en jours.
+Crée des durées depuis des jours ou convertit des durées en jours.
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Cree des durees depuis des jours ou convertit des durees en jours.
 
 ## 📥 Argument d'entrée
 
-- inputs - Nombres de jours numeriques ou tableaux duration.
+- inputs - Nombres de jours numériques ou tableaux duration.
 
 ## 📤 Argument de sortie
 
-- output - Un tableau duration pour une entree numerique, ou des nombres de jours double pour une entree duration.
+- output - Un tableau duration pour une entrée numérique, ou des nombres de jours double pour une entrée duration.
 
 ## 📄 Description
 
 
-Cree des durees depuis des jours ou convertit des durees en jours. 
+Crée des durées depuis des jours ou convertit des durées en jours. 
 
-days represente des periodes ecoulees de 24 heures. Pour une arithmetique calendaire en calendarDuration, utilisez caldays. 
+days représente des périodes écoulées de 24 heures. Pour une arithmétique calendaire en calendarDuration, utilisez caldays. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

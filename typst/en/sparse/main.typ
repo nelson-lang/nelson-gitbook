@@ -11,6 +11,8 @@ The Sparse Type module provides tools for creating and manipulating sparse matri
 == Functions
 
 - #nlink(<sparse:IJV>)[IJV]: Returns I,J,V triplets from a sparse matrix.
+- #nlink(<sparse:colperm>)[colperm]: Column permutation sorted by nonzero count.
+- #nlink(<sparse:dmperm>)[dmperm]: Dulmage-Mendelsohn decomposition.
 - #nlink(<sparse:full>)[full]: Sparse to full matrix conversion.
 - #nlink(<sparse:nnz>)[nnz]: Return the number of nonzero elements.
 - #nlink(<sparse:nonzeros>)[nonzeros]: Nonzero matrix elements.
@@ -25,6 +27,7 @@ The Sparse Type module provides tools for creating and manipulating sparse matri
 - #nlink(<sparse:spones>)[spones]: Replaces non zero sparse matrix elements with ones.
 - #nlink(<sparse:sprand>)[sprand]: Sparse uniformly distributed random matrix.
 - #nlink(<sparse:sprandn>)[sprandn]: Sparse normally distributed random matrix.
+- #nlink(<sparse:sprandsym>)[sprandsym]: Random sparse symmetric matrix.
 - #nlink(<sparse:sprank>)[sprank]: Structural rank of a matrix.
 - #nlink(<sparse:symrcm>)[symrcm]: Reverse Cuthill-McKee permutation.
 
@@ -32,6 +35,10 @@ The Sparse Type module provides tools for creating and manipulating sparse matri
 #nested[
 #pagebreak(weak: true)
 #include "IJV.typ"
+#pagebreak(weak: true)
+#include "colperm.typ"
+#pagebreak(weak: true)
+#include "dmperm.typ"
 #pagebreak(weak: true)
 #include "full.typ"
 #pagebreak(weak: true)
@@ -60,6 +67,8 @@ The Sparse Type module provides tools for creating and manipulating sparse matri
 #include "sprand.typ"
 #pagebreak(weak: true)
 #include "sprandn.typ"
+#pagebreak(weak: true)
+#include "sprandsym.typ"
 #pagebreak(weak: true)
 #include "sprank.typ"
 #pagebreak(weak: true)

@@ -1,6 +1,6 @@
 # setcats
 
-Definir la liste des categories d'un tableau categoriel.
+Définir la liste des catégories d'un tableau catégoriel.
 
 ## 📝 Syntaxe
 
@@ -8,28 +8,28 @@ Definir la liste des categories d'un tableau categoriel.
 
 ## 📥 Argument d'entrée
 
-- A - Tableau categoriel d'entree.
-- newCategories - Liste complete de remplacement des categories.
+- A - Tableau catégoriel d'entrée.
+- newCategories - Liste complète de remplacement des catégories.
 
 ## 📤 Argument de sortie
 
-- B - Tableau categoriel utilisant exactement les categories listees dans <b>newCategories</b>.
+- B - Tableau catégoriel utilisant exactement les catégories listées dans <b>newCategories</b>.
 
 ## 📄 Description
 
 
-<b>setcats</b> remplace la liste des categories d'un tableau categoriel. 
+<b>setcats</b> remplace la liste des catégories d'un tableau catégoriel. 
 
-Les elements dont l'ancienne categorie n'est pas presente dans <b>newCategories</b> deviennent non definis. Les nouvelles categories absentes auparavant sont ajoutees comme categories inutilisees.
+Les éléments dont l'ancienne catégorie n'est pas présenté dans <b>newCategories</b> deviennent non définis. Les nouvelles catégories absentes auparavant sont ajoutées comme catégories inutilisées.
 
 ## 💡 Exemples
 
-Conserver seulement certaines categories.
+Conserver seulement certaines catégories.
 
 ```matlab
 A = categorical({'red','blue','green'}); B = setcats(A, {'red','blue'}); isundefined(B)
 ```
-Ajouter une categorie inutilisee avec une liste complete.
+Ajouter une catégorie inutilisée avec une liste complète.
 
 ```matlab
 A = categorical({'red','blue'}); B = setcats(A, {'red','blue','green'}); categories(B)

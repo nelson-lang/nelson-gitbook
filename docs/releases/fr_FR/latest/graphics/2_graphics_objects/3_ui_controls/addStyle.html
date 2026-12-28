@@ -1,0 +1,118 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>addStyle</title>
+<link rel="stylesheet" href="../../highlight.css">
+<link rel="stylesheet" href="../../nelson_common.css">
+<script src="../../nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">addStyle</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Applique un style à des cellules, des lignes ou des colonnes d'une table.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">addStyle(t, s)
+addStyle(t, s, 'cell', indices)
+addStyle(t, s, 'row', rows)
+addStyle(t, s, 'column', columns)
+addStyle(t, s, 'table', '')
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">t</td>
+<td>une uitable, dans une figure ou dans une uifigure.</td>
+</tr>
+<tr>
+<td class="param-name">s</td>
+<td>un objet uistyle scalaire.</td>
+</tr>
+<tr>
+<td class="param-name">indices</td>
+<td>une matrice N x 2 d'entiers positifs : une paire [ligne, colonne] par cellule.</td>
+</tr>
+<tr>
+<td class="param-name">rows</td>
+<td>un entier positif ou un vecteur d'entiers positifs.</td>
+</tr>
+<tr>
+<td class="param-name">columns</td>
+<td>un entier positif, un vecteur d'entiers positifs, ou des noms de variables (un texte, un tableau de string ou un cell de textes) quand <b>Data</b> est une table.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p><b>addStyle(t, s)</b> applique le style <b>s</b> à toute la table, comme <b>addStyle(t, s, 'table', '')</b>.</p>
+    <p><b>addStyle(t, s, target, index)</b> l'applique aux cellules, lignes ou colonnes données par <b>index</b>. Le nom de la cible est insensible à la casse.</p>
+    <p>Chaque appel ajoute une ligne à la propriété en lecture seule <b>StyleConfigurations</b> de la table. Les styles s'appliquent dans l'ordre d'ajout : quand deux styles fixent la même propriété d'une cellule, le dernier ajouté l'emporte, quelle que soit sa cible. Une propriété vide dans un style garde la valeur donnée par les styles précédents, ou par la table (<b>BackgroundColor</b>, <b>ForegroundColor</b>, propriétés de police).</p>
+    <p>Les indices ne sont pas comparés à la taille de <b>Data</b> : un style sur une ligne ou une colonne qui n'existe pas est conservé et ne dessine rien. Changer <b>Data</b> conserve les styles.</p>
+    <p><b>removeStyle</b> retire des styles.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Exemples</div>
+<div class="example">
+<div class="example-title">Styles sur une cellule, une ligne et une colonne.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure('Position', [100 100 420 180]);
+t = uitable(f, 'Data', magic(4), 'Position', [10 10 400 160]);
+addStyle(t, uistyle('BackgroundColor', [1 0.65 0]), 'cell', [2 3; 4 1]);
+addStyle(t, uistyle('FontColor', 'b', 'FontWeight', 'bold'), 'row', 1);
+addStyle(t, uistyle('HorizontalAlignment', 'center', 'FontAngle', 'italic'), 'column', 4);
+t.StyleConfigurations</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../../../graphics/2_graphics_objects/3_ui_controls/uistyle.html">uistyle</a><a class="see-also-link" href="../../../graphics/2_graphics_objects/3_ui_controls/removeStyle.html">removeStyle</a><a class="see-also-link" href="../../../graphics/2_graphics_objects/3_ui_controls/uitable.html">uitable</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>version initiale</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

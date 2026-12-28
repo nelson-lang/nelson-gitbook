@@ -1,6 +1,6 @@
 # strsplit
 
-Decoupe un vecteur de caracteres aux delimiteurs.
+Découpe un vecteur de caractères aux délimiteurs.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Decoupe un vecteur de caracteres aux delimiteurs.
 ## 📄 Description
 
 
-<b>strsplit</b> Decoupe un vecteur de caracteres aux delimiteurs.
+<b>strsplit</b> Découpe un vecteur de caractères aux délimiteurs.
 
 ## 💡 Exemple
 

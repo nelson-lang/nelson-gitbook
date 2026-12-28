@@ -5,7 +5,7 @@
 
 #block-icon(image("Rod.svg"))
 
-Tige rigide sans masse : s\_a \= s\_b (fusion structurelle ; ratio par defaut 1).
+Tige rigide sans masse : s\_a \= s\_b (fusion structurelle ; ratio par défaut 1).
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Tige rigide sans masse : s\_a \= s\_b (fusion structurelle ; ratio par defaut 1)
 
 == Argument d'entrée
 
-/ broches physiques: 2 broche(s) physique(s) non dirigee(s) ; 0 entree(s) de signal.
+/ broches physiques: 2 broche(s) physique(s) non dirigée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Tige rigide sans masse : s\_a \= s\_b (fusion structurelle ; ratio par defaut 1)
 
 == Description
 
-Composant acausal (Translation (acausal)). Tige rigide sans masse : s\_a \= s\_b (fusion structurelle ; ratio par defaut 1).
+Composant acausal (Translation (acausal)). Tige rigide sans masse : s\_a \= s\_b (fusion structurelle ; ratio par défaut 1).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Translation (acausal)], 
+  [Bibliothèque], [Translation (acausal)], 
   [Type], [#raw("Rod");], 
-  [Libelle], [Rod], 
-  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [Rod], 
+  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

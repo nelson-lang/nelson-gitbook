@@ -25,7 +25,9 @@ Add title.
 
 <b>title('text')</b> adds the title to the current axes. 
 
-<b>Visible</b> property is inherited from the parent if not explicitly defined.
+<b>Visible</b> property is inherited from the parent if not explicitly defined. 
+
+In a 3D view the title sits above the plot box as in 2D, whatever the camera. Its <b>Position</b> in data units lies in the plane through <b>CameraTarget</b> that faces the view; in other units it gives the same place as in 2D.
 
 ## 💡 Example
 

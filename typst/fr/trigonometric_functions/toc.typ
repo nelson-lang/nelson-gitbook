@@ -1,6 +1,6 @@
 #import "nelson_help.typ": *
 
-- Fonctions trigonometriques
+- Fonctions trigonométriques
   - #nlink(<trigonometric_functions:acos>)[acos]
   - #nlink(<trigonometric_functions:acosd>)[acosd]
   - #nlink(<trigonometric_functions:acosh>)[acosh]

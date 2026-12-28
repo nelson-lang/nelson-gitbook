@@ -10,7 +10,7 @@ Restreindre une classe à des instances scalaires.
 
 == Argument d'entrée
 
-/ obj: objet d'une classe derivee de nelson.mixin.Scalar.
+/ obj: objet d'une classe dérivée de nelson.mixin.Scalar.
 
 == Argument de sortie
 

@@ -2,7 +2,7 @@
 <html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
 <head>
 <meta charset="UTF-8">
-<title>combinatorialLogic</title>
+<title>CombinatorialLogic</title>
 <link rel="stylesheet" href="../highlight.css">
 <link rel="stylesheet" href="../nelson_common.css">
 <script src="../nelson_help.js"></script><style>
@@ -18,13 +18,13 @@
             </style>
 </head>
 <body>
-<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">combinatorialLogic</span></div></div>
-<div class="section" style="text-align:center;"><img src="./combinatorialLogic.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
-<div class="section syntax-section"><div class="subtitle">Recherche par table de verite : un vecteur d entree de N bits indexe une TruthTable de 2^N entrees.</div></div>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">CombinatorialLogic</span></div></div>
+<div class="section" style="text-align:center;"><img src="./CombinatorialLogic.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<div class="section syntax-section"><div class="subtitle">Recherche par table de vérité : un vecteur d entrée de N bits indexe une TruthTable de 2^N entrées.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
-<pre class="syntax-block"><code class="language-matlab">Type de bloc : combinatorialLogic
+<pre class="syntax-block"><code class="language-matlab">Type de bloc : CombinatorialLogic
 </code></pre>
 </div>
 <div class="section">
@@ -36,8 +36,8 @@
 <th>Description</th>
 </tr>
 <tr>
-<td class="param-name">ports d entree</td>
-<td>1 port(s) d entree declare(s).</td>
+<td class="param-name">ports d'entrée</td>
+<td>1 port(s) d entrée déclare(s).</td>
 </tr>
 </table>
 </div>
@@ -51,7 +51,7 @@
 </tr>
 <tr>
 <td class="param-name">ports de sortie</td>
-<td>1 port(s) de sortie declare(s).</td>
+<td>1 port(s) de sortie déclare(s).</td>
 </tr>
 </table>
 </div>
@@ -59,7 +59,7 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Recherche par table de verite : un vecteur d entree de N bits indexe une TruthTable de 2^N entrees.</p>
+    <p>Recherche par table de vérité : un vecteur d entrée de N bits indexe une TruthTable de 2^N entrées.</p>
     <table border="1">
       
         <tr>
@@ -67,36 +67,36 @@
 <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nflow_blocks</code></td>
 </tr>
         <tr>
-<td>Bibliotheque</td>
-<td>Logique / Operations sur les bits</td>
+<td>Bibliothèque</td>
+<td>Logique / Opérations sur les bits</td>
 </tr>
         <tr>
 <td>Type</td>
-<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">combinatorialLogic</code></td>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">CombinatorialLogic</code></td>
 </tr>
         <tr>
-<td>Libelle</td>
+<td>Libellé</td>
 <td>Combinatorial Logic</td>
 </tr>
       
     </table>
     
     <p><b>Description</b></p>
-    <p>L'unique entree est un vecteur de N elements booleens qui forme un index binaire (l'element 0 est le bit de poids fort) ; la sortie est <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">TruthTable[index]</code>, ou <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">TruthTable</code> est une colonne de 2^N valeurs. Les entrees non nulles comptent pour 1. Le bloc est enregistre "vector-aware" (il accepte une entree vectorielle et produit une sortie scalaire).</p>
-    <p>Execution native seulement : la lecture de ligne a entree vectorielle n'est pas encore generee en code. Un index hors plage ou une table vide donne 0.</p>
+    <p>L'unique entrée est un vecteur de N éléments booléens qui forme un index binaire (l'élément 0 est le bit de poids fort) ; la sortie est <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">TruthTable[index]</code>, ou <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">TruthTable</code> est une colonne de 2^N valeurs. Les entrées non nulles comptent pour 1. Le bloc est enregistré "vector-aware" (il accepte une entrée vectorielle et produit une sortie scalaire).</p>
+    <p>Exécution native seulement : la lecture de ligne a entrée vectorielle n'est pas encore générée en code. Un index hors plage ou une table vide donne 0.</p>
     <p><b>Ports</b></p>
-    <p><b>Entree(s)</b></p>
+    <p><b>Entrée(s)</b></p>
     <table border="1">
       <tr>
 <th>Port</th>
-<th>Role</th>
+<th>Rôle</th>
 <th>Cote</th>
 <th>Position</th>
 </tr>
       
         <tr>
 <td>Port_1</td>
-<td>Signal numerique lu par le bloc.</td>
+<td>Signal numérique lu par le bloc.</td>
 <td>gauche</td>
 <td>x=0, y=40</td>
 </tr>
@@ -106,24 +106,24 @@
     <table border="1">
       <tr>
 <th>Port</th>
-<th>Role</th>
+<th>Rôle</th>
 <th>Cote</th>
 <th>Position</th>
 </tr>
       
         <tr>
 <td>Port_1</td>
-<td>Signal numerique produit par le bloc.</td>
+<td>Signal numérique produit par le bloc.</td>
 <td>droite</td>
 <td>x=90, y=40</td>
 </tr>
       
     </table>
-    <p><b>Parametres</b></p>
+    <p><b>Paramètres</b></p>
     <table border="1">
       <tr>
-<th>Parametre</th>
-<th>Valeur par defaut</th>
+<th>Paramètre</th>
+<th>Valeur par défaut</th>
 </tr>
       
         <tr>
@@ -132,16 +132,16 @@
 </tr>
       
     </table>
-    <p><b>Caracteristiques du bloc</b></p>
+    <p><b>Caractéristiques du bloc</b></p>
     <table border="1">
       
         <tr>
 <td>Type de bloc</td>
-<td>combinatorialLogic</td>
+<td>CombinatorialLogic</td>
 </tr>
         <tr>
 <td>Famille</td>
-<td>Logique / Operations sur les bits</td>
+<td>Logique / Opérations sur les bits</td>
 </tr>
         <tr>
 <td>Taille rendue</td>
@@ -152,12 +152,12 @@
 <td>ALGEBRAIC</td>
 </tr>
         <tr>
-<td>Etat interne ou historique</td>
+<td>État interne ou historique</td>
 <td>non</td>
 </tr>
         <tr>
-<td>Type de donnees du signal</td>
-<td>valeurs numeriques double</td>
+<td>Type de données du signal</td>
+<td>valeurs numériques double</td>
 </tr>
       
     </table>
@@ -165,162 +165,23 @@
     <ul>
       <li>ALGEBRAIC : index = somme sur les bits (u[i] != 0) * 2^(N-1-i) ; out = TruthTable[index].</li>
     </ul>
-    <p><b>Equation ou regle</b></p>
+    <p><b>Équation ou règle</b></p>
     <span class="math display">$$y = \text{TruthTable}\big[\textstyle\sum_i u_i\,2^{N-1-i}\big]$$</span>
-    <p><b>Capacites etendues</b></p>
-    <p>Execution native seulement (ce bloc n'est pas genere en code).</p>
-    <p><b>Sources d implementation</b></p>
-    <p>Generation de code : prise en charge pour C et Rust.</p>
+    <p><b>Capacités étendues</b></p>
+    <p>Exécution native seulement (ce bloc n'est pas généré en code).</p>
+    <p><b>Sources d implémentation</b></p>
+    <p>Génération de code : prise en charge pour C et Rust.</p>
     <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/logic/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
   "id": "builtin.logic",
   "title": "Logic / Bit Operations",
   "version": "0.1.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "builtin": true,
   "blocks": [
     {
-      "type": "and",
-      "label": "AND",
-      "icon": "and.svg",
-      "phases": [
-        "ALGEBRAIC"
-      ],
-      "width": 80,
-      "height": 80,
-      "inputs": [
-        {
-          "x": 0,
-          "y": 20,
-          "side": "left"
-        },
-        {
-          "x": 0,
-          "y": 60,
-          "side": "left"
-        }
-      ],
-      "outputs": [
-        {
-          "x": 80,
-          "y": 40,
-          "side": "right"
-        }
-      ],
-      "render": {
-        "type": "math",
-        "bodyClass": "nf-block",
-        "mathGroupClass": "nf-and-formula",
-        "formula": "\\text{AND}",
-        "textSize": "16px"
-      }
-    },
-    {
-      "type": "or",
-      "label": "OR",
-      "icon": "or.svg",
-      "phases": [
-        "ALGEBRAIC"
-      ],
-      "width": 80,
-      "height": 80,
-      "inputs": [
-        {
-          "x": 0,
-          "y": 20,
-          "side": "left"
-        },
-        {
-          "x": 0,
-          "y": 60,
-          "side": "left"
-        }
-      ],
-      "outputs": [
-        {
-          "x": 80,
-          "y": 40,
-          "side": "right"
-        }
-      ],
-      "render": {
-        "type": "math",
-        "bodyClass": "nf-block",
-        "mathGroupClass": "nf-or-formula",
-        "formula": "\\text{OR}",
-        "textSize": "16px"
-      }
-    },
-    {
-      "type": "xor",
-      "label": "XOR",
-      "icon": "xor.svg",
-      "phases": [
-        "ALGEBRAIC"
-      ],
-      "width": 80,
-      "height": 80,
-      "inputs": [
-        {
-          "x": 0,
-          "y": 20,
-          "side": "left"
-        },
-        {
-          "x": 0,
-          "y": 60,
-          "side": "left"
-        }
-      ],
-      "outputs": [
-        {
-          "x": 80,
-          "y": 40,
-          "side": "right"
-        }
-      ],
-      "render": {
-        "type": "math",
-        "bodyClass": "nf-block",
-        "mathGroupClass": "nf-xor-formula",
-        "formula": "\\text{XOR}",
-        "textSize": "16px"
-      }
-    },
-    {
-      "type": "not",
-      "label": "NOT",
-      "icon": "not.svg",
-      "phases": [
-        "ALGEBRAIC"
-      ],
-      "width": 80,
-      "height": 80,
-      "inputs": [
-        {
-          "x": 0,
-          "y": 40,
-          "side": "left"
-        }
-      ],
-      "outputs": [
-        {
-          "x": 80,
-          "y": 40,
-          "side": "right"
-        }
-      ],
-      "render": {
-        "type": "math",
-        "bodyClass": "nf-block",
-        "mathGroupClass": "nf-not-formula",
-        "formula": "\\text{NOT}",
-        "textSize": "16px"
-      }
-    },
-    {
-      "type": "compareToConstant",
+      "type": "CompareToConstant",
       "label": "Compare Const",
-      "icon": "compareToConstant.svg",
+      "icon": "CompareToConstant.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -341,12 +202,28 @@
         }
       ],
       "defaultParams": {
-        "relop": "ge",
+        "relop": "&gt;=",
         "const": 0
+      },
+      "paramSpecs": {
+        "relop": {
+          "kind": "enum",
+          "values": [
+            "==",
+            "~=",
+            "&lt;",
+            "&lt;=",
+            "&gt;=",
+            "&gt;"
+          ]
+        },
+        "const": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "image",
-        "src": "exports/compareToConstant.svg",
+        "src": "exports/CompareToConstant.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -356,9 +233,9 @@
       }
     },
     {
-      "type": "intervalTest",
+      "type": "IntervalTest",
       "label": "Interval Test",
-      "icon": "intervalTest.svg",
+      "icon": "IntervalTest.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -384,9 +261,23 @@
         "IntervalClosedLeft": 1,
         "IntervalClosedRight": 1
       },
+      "paramSpecs": {
+        "LowerLimit": {
+          "kind": "expression"
+        },
+        "UpperLimit": {
+          "kind": "expression"
+        },
+        "IntervalClosedLeft": {
+          "kind": "expression"
+        },
+        "IntervalClosedRight": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/intervalTest.svg",
+        "src": "exports/IntervalTest.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -396,9 +287,9 @@
       }
     },
     {
-      "type": "intervalTestDynamic",
+      "type": "IntervalTestDynamic",
       "label": "Interval Test Dynamic",
-      "icon": "intervalTestDynamic.svg",
+      "icon": "IntervalTestDynamic.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -432,9 +323,17 @@
         "IntervalClosedLeft": 1,
         "IntervalClosedRight": 1
       },
+      "paramSpecs": {
+        "IntervalClosedLeft": {
+          "kind": "expression"
+        },
+        "IntervalClosedRight": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/intervalTestDynamic.svg",
+        "src": "exports/IntervalTestDynamic.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -444,9 +343,9 @@
       }
     },
     {
-      "type": "bitwiseOperator",
+      "type": "BitwiseOperator",
       "label": "Bitwise Operator",
-      "icon": "bitwiseOperator.svg",
+      "icon": "BitwiseOperator.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -471,9 +370,28 @@
         "BitMask": 0,
         "NumBits": 32
       },
+      "paramSpecs": {
+        "Operation": {
+          "kind": "enum",
+          "values": [
+            "AND",
+            "OR",
+            "XOR",
+            "NAND",
+            "NOR",
+            "NOT"
+          ]
+        },
+        "BitMask": {
+          "kind": "expression"
+        },
+        "NumBits": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/bitwiseOperator.svg",
+        "src": "exports/BitwiseOperator.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -483,9 +401,9 @@
       }
     },
     {
-      "type": "bitSet",
+      "type": "BitSet",
       "label": "Bit Set",
-      "icon": "bitSet.svg",
+      "icon": "BitSet.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -509,9 +427,17 @@
         "BitIndex": 0,
         "NumBits": 32
       },
+      "paramSpecs": {
+        "BitIndex": {
+          "kind": "expression"
+        },
+        "NumBits": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/bitSet.svg",
+        "src": "exports/BitSet.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -521,9 +447,9 @@
       }
     },
     {
-      "type": "bitClear",
+      "type": "BitClear",
       "label": "Bit Clear",
-      "icon": "bitClear.svg",
+      "icon": "BitClear.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -547,9 +473,17 @@
         "BitIndex": 0,
         "NumBits": 32
       },
+      "paramSpecs": {
+        "BitIndex": {
+          "kind": "expression"
+        },
+        "NumBits": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/bitClear.svg",
+        "src": "exports/BitClear.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -559,9 +493,9 @@
       }
     },
     {
-      "type": "extractBits",
+      "type": "ExtractBits",
       "label": "Extract Bits",
-      "icon": "extractBits.svg",
+      "icon": "ExtractBits.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -587,9 +521,27 @@
         "NumBits": 32,
         "OutputScaling": "keepWeight"
       },
+      "paramSpecs": {
+        "StartBit": {
+          "kind": "expression"
+        },
+        "NumBitsToExtract": {
+          "kind": "expression"
+        },
+        "NumBits": {
+          "kind": "expression"
+        },
+        "OutputScaling": {
+          "kind": "enum",
+          "values": [
+            "keepWeight",
+            "rightAligned"
+          ]
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/extractBits.svg",
+        "src": "exports/ExtractBits.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -599,9 +551,9 @@
       }
     },
     {
-      "type": "shiftArithmetic",
+      "type": "ArithShift",
       "label": "Shift Arithmetic",
-      "icon": "shiftArithmetic.svg",
+      "icon": "ArithShift.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -625,9 +577,21 @@
         "ShiftDirection": "Left",
         "ShiftNumber": 1
       },
+      "paramSpecs": {
+        "ShiftDirection": {
+          "kind": "enum",
+          "values": [
+            "Left",
+            "Right"
+          ]
+        },
+        "ShiftNumber": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/shiftArithmetic.svg",
+        "src": "exports/ArithShift.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -637,9 +601,9 @@
       }
     },
     {
-      "type": "combinatorialLogic",
+      "type": "CombinatorialLogic",
       "label": "Combinatorial Logic",
-      "icon": "combinatorialLogic.svg",
+      "icon": "CombinatorialLogic.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -667,9 +631,14 @@
           0
         ]
       },
+      "paramSpecs": {
+        "TruthTable": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/combinatorialLogic.svg",
+        "src": "exports/CombinatorialLogic.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -679,9 +648,9 @@
       }
     },
     {
-      "type": "compareToZero",
+      "type": "CompareToZero",
       "label": "Compare Zero",
-      "icon": "compareToZero.svg",
+      "icon": "CompareToZero.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -702,11 +671,24 @@
         }
       ],
       "defaultParams": {
-        "relop": "ne"
+        "relop": "~="
+      },
+      "paramSpecs": {
+        "relop": {
+          "kind": "enum",
+          "values": [
+            "==",
+            "~=",
+            "&lt;",
+            "&lt;=",
+            "&gt;=",
+            "&gt;"
+          ]
+        }
       },
       "render": {
         "type": "image",
-        "src": "exports/compareToZero.svg",
+        "src": "exports/CompareToZero.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -716,9 +698,9 @@
       }
     },
     {
-      "type": "relationalOperator",
+      "type": "RelationalOperator",
       "label": "Relational",
-      "icon": "relationalOperator.svg",
+      "icon": "RelationalOperator.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -744,11 +726,24 @@
         }
       ],
       "defaultParams": {
-        "Operator": "ge"
+        "Operator": "&gt;="
+      },
+      "paramSpecs": {
+        "Operator": {
+          "kind": "enum",
+          "values": [
+            "==",
+            "~=",
+            "&lt;",
+            "&lt;=",
+            "&gt;=",
+            "&gt;"
+          ]
+        }
       },
       "render": {
         "type": "image",
-        "src": "exports/relationalOperator.svg",
+        "src": "exports/RelationalOperator.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -758,9 +753,9 @@
       }
     },
     {
-      "type": "switchCase",
+      "type": "SwitchCase",
       "label": "Switch Case",
-      "icon": "switchCase.svg",
+      "icon": "SwitchCase.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -789,9 +784,25 @@
         "CaseConditions": "{1}",
         "ShowDefaultCase": "on"
       },
+      "paramSpecs": {
+        "CaseConditions": {
+          "kind": "string"
+        },
+        "ShowDefaultCase": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off",
+            "true",
+            "false",
+            "1",
+            "0"
+          ]
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/switchCase.svg",
+        "src": "exports/SwitchCase.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -801,9 +812,9 @@
       }
     },
     {
-      "type": "if",
+      "type": "If",
       "label": "If",
-      "icon": "if.svg",
+      "icon": "If.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -838,9 +849,28 @@
         "ElseIfExpressions": "",
         "ShowElse": "on"
       },
+      "paramSpecs": {
+        "IfExpression": {
+          "kind": "string"
+        },
+        "ElseIfExpressions": {
+          "kind": "string"
+        },
+        "ShowElse": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off",
+            "true",
+            "false",
+            "1",
+            "0"
+          ]
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/if.svg",
+        "src": "exports/If.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -850,9 +880,9 @@
       }
     },
     {
-      "type": "logicalOperator",
+      "type": "Logic",
       "label": "Logical Operator",
-      "icon": "logicalOperator.svg",
+      "icon": "Logic.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -878,11 +908,29 @@
         }
       ],
       "defaultParams": {
-        "Operator": "AND"
+        "Operator": "AND",
+        "Inputs": "2"
+      },
+      "paramSpecs": {
+        "Operator": {
+          "kind": "enum",
+          "values": [
+            "AND",
+            "OR",
+            "NAND",
+            "NOR",
+            "XOR",
+            "NXOR",
+            "NOT"
+          ]
+        },
+        "Inputs": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "image",
-        "src": "exports/logicalOperator.svg",
+        "src": "exports/Logic.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -894,7 +942,7 @@
   ]
 }
 </code></pre></details>
-    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/logic/combinatorialLogic.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/logic/CombinatorialLogic.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
 // Copyright (c) 2016-present Allan CORNET (Nelson)
 //=============================================================================
 // This file is part of Nelson.
@@ -903,7 +951,7 @@
 // SPDX-License-Identifier: LGPL-3.0-or-later
 // LICENCE_BLOCK_END
 //=============================================================================
-// combinatorialLogic: a truth-table lookup (Combinatorial Logic). The single
+// CombinatorialLogic: a truth-table lookup (Combinatorial Logic). The single
 // input is a vector of N boolean elements forming a binary index (element 0 is
 // the most-significant bit); the output is TruthTable[index], where TruthTable
 // is a 2^N-entry column read from the parameter list. Non-zero inputs count as
@@ -1024,9 +1072,9 @@ namespace NFlow {
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Une table de verite XOR a 2 entrees [0 1 1 0] appliquee au vecteur [1 0] donne 1.</div>
+<div class="example-title">Une table de vérité XOR a 2 entrées [0 1 1 0] appliquée au vecteur [1 0] donne 1.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
-<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',[1 0])), struct('id','cl','type','combinatorialLogic','inputs',1,'outputs',1,'params',struct('TruthTable',[0 1 1 0])), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',[1 0])), struct('id','cl','type','CombinatorialLogic','inputs',1,'outputs',1,'params',struct('TruthTable',[0 1 1 0])), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','cl','fromIndex',0,'toIndex',0), struct('from','cl','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));</code></pre>
@@ -1037,7 +1085,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));</code></pre>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">🔗</span>Voir aussi</div>
-<div><a class="see-also-link" href="../../nflow_blocks/logic/bitwiseOperator.html">bitwiseOperator</a></div>
+<div><a class="see-also-link" href="../../nflow_blocks/logic/BitwiseOperator.html">BitwiseOperator</a></div>
 </div>
 <div class="section">
 <div class="section-title">

@@ -13,27 +13,27 @@ Ajoute des variables a une table ou a une timetable.
 
 == Argument d'entrée
 
-/ TA: Table ou timetable d'entree.
-/ X, X1, ... , XN: Donnees de variables a ajouter. Chaque variable doit avoir le meme nombre de lignes que #strong[TA];.
+/ TA: Table ou timetable d'entrée.
+/ X, X1, ... , XN: Données de variables à ajouter. Chaque variable doit avoir le même nombre de lignes que #strong[TA];.
 / names: Noms des nouvelles variables.
-/ varName: Variable de reference utilisee avec #strong[Before]; ou #strong[After];.
+/ varName: Variable de référence utilisée avec #strong[Before]; ou #strong[After];.
 
 == Argument de sortie
 
-/ TB: Table ou timetable avec variables ajoutees.
+/ TB: Table ou timetable avec variables ajoutées.
 
 == Description
 
-#strong[addvars]; ajoute une ou plusieurs variables et met a jour #strong[T.Properties.VariableNames];.
+#strong[addvars]; ajoute une ou plusieurs variables et met à jour #strong[T.Properties.VariableNames];.
 
- Les nouvelles variables sont ajoutees a la fin par defaut. Utilisez #strong[Before]; ou #strong[After]; pour choisir la position.
+ Les nouvelles variables sont ajoutées à la fin par défaut. Utilisez #strong[Before]; ou #strong[After]; pour choisir la position.
 
- Pour une timetable, les temps des lignes et les proprietes de la timetable sont conserves.
+ Pour une timetable, les temps des lignes et les propriétés de la timetable sont conservés.
 
 
 == Exemples
 
-Ajouter une variable a la fin d'une table
+Ajouter une variable à la fin d'une table
 
 ``````matlab
 T = table([1; 2], 'VariableNames', {'A'});

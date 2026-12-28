@@ -1,10 +1,10 @@
-# busCreator
+# BusCreator
 
 Groups heterogeneous signals (or nested buses) into one bus.
 
 ## 📝 Syntax
 
-- Block type: busCreator
+- Block type: BusCreator
 
 ## 📥 Input argument
 
@@ -23,7 +23,7 @@ Groups heterogeneous signals (or nested buses) into one bus.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Utility blocks | 
-| Type | <code>busCreator</code> | 
+| Type | <code>BusCreator</code> | 
 | Label | Bus Creator | 
 
  
@@ -34,7 +34,7 @@ Packs its input signals into one bus signal. Member names come from the <code>Me
 
 A named <code>BusType</code> (declared in the model-level <code>busTypes</code> array) validates the member layout; <code>NonVirtual</code> marks the bus for struct emission at the generated-code interface. Members keep their full descriptor: numeric type (including exact int64/uint64), complexity and N-D shape. 
 
-Bus members are extracted by path with the <code>busSelector</code> block; a bus wired to any other block is a compile-time error. 
+Bus members are extracted by path with the <code>BusSelector</code> block; a bus wired to any other block is a compile-time error. 
 
 This page describes the native runtime behavior observed in the module C++ sources. Declared phases indicate when the simulation engine calls the block. 
 
@@ -45,13 +45,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/routing/busCreator.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/routing/BusCreator.cpp`
 
 
 
 ## 🔗 See also
 
-[busSelector](../../nflow_blocks/utility/busSelector.md), [mux](../../nflow_blocks/utility/mux.md), [subsystem](../../nflow_blocks/utility/subsystem.md).
+[BusSelector](../../nflow_blocks/utility/BusSelector.md), [Mux](../../nflow_blocks/utility/Mux.md), [SubSystem](../../nflow_blocks/utility/SubSystem.md).
 
 ## 🕔 History
 

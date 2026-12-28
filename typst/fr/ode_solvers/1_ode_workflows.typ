@@ -6,7 +6,7 @@ Exemples EDO et interface objet.
 
 == Description
 
-L'interface fonction retourne des tableaux ou une structure de solution. L'interface objet stocke le probleme dans un objet #strong[ode]; et retourne un objet resultat avec #strong[solve];.
+L'interface fonction retourne des tableaux ou une structure de solution. L'interface objet stocke le problème dans un objet #strong[ode]; et retourne un objet résultat avec #strong[solve];.
 
  
 
@@ -14,10 +14,10 @@ L'interface fonction retourne des tableaux ou une structure de solution. L'inter
   columns: 3,
   [Workflow], [Appels principaux], [Usage], 
   [Fonctions], [#strong[ode45];, #strong[ode15s];, #strong[ode15i];], [Scripts compacts qui retournent des tableaux ou une structure de solution.], 
-  [Objet], [#strong[ode];, #strong[solve];, #strong[deval];], [Definitions de probleme reutilisables avec options et objets resultat.], 
-  [Post-traitement], [#strong[deval];, #strong[odextend];], [Interpoler ou continuer une solution calculee.], 
+  [Objet], [#strong[ode];, #strong[solve];, #strong[deval];], [Définitions de problème réutilisables avec options et objets résultat.], 
+  [Post-traitement], [#strong[deval];, #strong[odextend];], [Interpoler ou continuer une solution calculée.], 
 )
- Utilisez une structure de solution avec #strong[deval]; pour interpoler et #strong[odextend]; pour prolonger une integration. Utilisez #strong[Events]; pour localiser les passages par zero, #strong[Mass]; pour les matrices de masse et #strong[Jacobian]; pour aider les solveurs raides.
+ Utilisez une structure de solution avec #strong[deval]; pour interpoler et #strong[odextend]; pour prolonger une intégration. Utilisez #strong[Events]; pour localiser les passages par zéro, #strong[Mass]; pour les matrices de masse et #strong[Jacobian]; pour aider les solveurs raides.
 
 
 == Exemples
@@ -37,7 +37,7 @@ result = solve(problem, 0, 1);
 value = deval(result, 0.5)
 ``````
 
-Sortie raffinee et statistiques.
+Sortie raffinée et statistiques.
 
 ``````matlab
 options = odeset('Refine', 4, 'Stats', 'on');

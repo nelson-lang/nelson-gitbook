@@ -20,6 +20,8 @@ Conjugué complexe
 
 #strong[conj]; renvoie le conjugué complexe.
 
+ Pour un modèle #strong[tf];, #strong[ss]; ou #strong[zpk];, #strong[conj]; renvoie le modèle dont les coefficients sont conjugués.
+
 
 == Exemple
 

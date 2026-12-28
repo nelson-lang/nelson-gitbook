@@ -2,7 +2,7 @@
 
 = uiconfirm <gui:uiconfirm>
 
-Affiche une boite de confirmation pour une figure UI.
+Affiche une boîte de confirmation pour une figure UI.
 
 == Syntaxe
 
@@ -11,23 +11,23 @@ Affiche une boite de confirmation pour une figure UI.
 
 == Argument d'entrée
 
-/ parent: Handle de figure UI parent, generalement cree avec uifigure.
-/ message: Texte de la question affichee dans la boite de confirmation.
-/ title: Titre de la boite de dialogue.
-/ Name, Value: Paires optionnelles. 'Options' definit les libelles des boutons. 'DefaultOption' definit l'option selectionnee initialement.
+/ parent: Handle de figure UI parent, généralement crée avec uifigure.
+/ message: Texte de la question affichée dans la boîte de confirmation.
+/ title: Titre de la boîte de dialogue.
+/ Name, Value: Paires optionnelles. 'Options' définit les libellés des boutons. 'DefaultOption' définit l'option sélectionnée initialement.
 
 == Argument de sortie
 
-/ selection: Texte de l'option selectionnee, ou vecteur de caracteres vide si la boite est fermee.
+/ selection: Texte de l'option sélectionnée, ou vecteur de caractères vide si la boîte est fermée.
 
 == Description
 
-uiconfirm affiche une boite de confirmation et retourne le texte du bouton selectionne.
+uiconfirm affiche une boîte de confirmation et retourne le texte du bouton sélectionne.
 
 
 == Exemples
 
-Apercu rendu pour l'image d'aide.
+Aperçu rendu pour l'image d'aide.
 
 ``````matlab
 f = figure('Name', 'Confirm preview', 'Position', [100 100 420 260], 'Color', [1 1 1]);
@@ -63,7 +63,7 @@ disp(answer)
 #table(
   columns: 2,
   table.header([Version], [Description]),
-  [2.0.0], [version aide API dialogue mise a jour.],
+  [2.0.0], [version aide API dialogue mise à jour.],
 )
 
 // Auteur: Allan CORNET

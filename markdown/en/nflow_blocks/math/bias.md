@@ -1,14 +1,14 @@
-# bias
+# Bias
 
 
 <p align="center">
-<img src="bias.svg" width="72"/>
+<img src="Bias.svg" width="72"/>
 </p>
 Adds a constant bias to the input.
 
 ## 📝 Syntax
 
-- Block type: bias
+- Block type: Bias
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Adds a constant bias to the input.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Math blocks | 
-| Type | <code>bias</code> | 
+| Type | <code>Bias</code> | 
 | Label | Bias | 
 
   
@@ -58,7 +58,7 @@ Adds a constant offset to the input signal.
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>bias</code> | 1 | 
+| <code>Bias</code> | 1 | 
 
  
 
@@ -66,13 +66,13 @@ Adds a constant offset to the input signal.
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>bias</code> 
+- <code>Bias</code> 
 
 <b>Block Characteristics</b> 
 
 | Field | Value |
 | --- | --- |
-| Block type | bias | 
+| Block type | Bias | 
 | Family | Math blocks | 
 | Rendered size | 80 x 80 | 
 | Phases | ALGEBRAIC | 
@@ -85,10 +85,10 @@ These serialized keys are exposed by the block inspector.
 <b>Algorithms</b> 
 
 - Algebraic block. Requires the first input port. 
-- The bias parameter is resolved through the NFlow numeric parameter resolver. 
+- The Bias parameter is resolved through the NFlow numeric parameter resolver. 
 
 <b>Equation or Rule</b> 
-$$y = u + bias$$
+$$y = u + Bias$$
  
 
 <b>Extended Capabilities</b> 
@@ -102,13 +102,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/math/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/math/bias.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/math/Bias.cpp`
 
 
 
 ## 🔗 See also
 
-[gain](../../nflow_blocks/math/gain.md), [sum](../../nflow_blocks/math/sum.md).
+[Gain](../../nflow_blocks/math/Gain.md), [Sum](../../nflow_blocks/math/Sum.md).
 
 ## 🕔 History
 

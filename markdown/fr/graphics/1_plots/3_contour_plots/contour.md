@@ -37,7 +37,9 @@ Nelson sélectionne automatiquement les lignes de contour à afficher en fonctio
 
 Les matrices X et Y fournissent les coordonnées, tandis que Z contient les valeurs de hauteur pour générer le tracé de contours. 
 
-Voir [proprietes de contour](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.contour.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de contour](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.contour.properties.md) pour la liste complète des propriétés. 
+
+Les axes gardent des limites ajustées aux données : <b>XLimitMethod</b>, <b>YLimitMethod</b> et <b>ZLimitMethod</b> valent <b>tight</b>, et les limites couvrent la grille des données, pas seulement les lignes tracées.
 
 ## 💡 Exemples
 
@@ -90,7 +92,7 @@ f = figure();
     contour(Z)
 ```
 <img src="contour_nan.svg" align="middle"/>
-Lignes de contour avec etiquettes.
+Lignes de contour avec étiquettes.
 
 ```matlab
 
@@ -113,7 +115,7 @@ clabel(C, h);
 | ------- | --------------- |
 | 1.3.0   | version initiale |
 | 1.7.0   | Ajout des callbacks CreateFcn, DeleteFcn. |
-| --   | Ajout de la propriete BeingDeleted. |
+| --   | Ajout de la propriété BeingDeleted. |
 
 <!--
 ## 👤 Auteur

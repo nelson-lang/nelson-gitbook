@@ -1,6 +1,6 @@
 #import "../nelson_help.typ": *
 
-= AccÃ¨s et manipulation des tables dans Nelson <table:4_sort_filter_rearrange.1_accessing_manipulating_table>
+= Accès et manipulation des tables dans Nelson <table:4_sort_filter_rearrange.1_accessing_manipulating_table>
 
 
 
@@ -8,47 +8,47 @@
 
 #strong[Insertion dans une table];
 
- Pour insÃ©rer de nouvelles donnÃ©es dans une table, utilisez la notation par point ou les accolades#strong[{}]; pour une insertion Ã©lÃ©ment par Ã©lÃ©ment. Vous pouvez ajouter de nouvelles lignes, colonnes ou mettre Ã  jour des donnÃ©es existantes.
+ Pour insérer de nouvelles données dans une table, utilisez la notation par point ou les accolades#strong[{}]; pour une insertion élément par élément. Vous pouvez ajouter de nouvelles lignes, colonnes ou mettre à jour des données existantes.
 
- voir exemples : #strong[Ajout d'une nouvelle colonne]; et #strong[Mise Ã  jour d'un Ã©lÃ©ment existant];
+ voir exemples : #strong[Ajout d'une nouvelle colonne]; et #strong[Mise à jour d'un élément existant];
 
  
 
  #strong[Extraction depuis une table];
 
- Vous pouvez extraire des lignes, colonnes ou Ã©lÃ©ments individuels en utilisant l'indexation ou en rÃ©fÃ©rant les noms de variables.
+ Vous pouvez extraire des lignes, colonnes ou éléments individuels en utilisant l'indexation ou en référant les noms de variables.
 
- voir exemples : #strong[Extraction de colonnes spÃ©cifiques]; et #strong[Extraction de lignes spÃ©cifiques];
+ voir exemples : #strong[Extraction de colonnes spécifiques]; et #strong[Extraction de lignes spécifiques];
 
  
 
- #strong[Suppression de donnÃ©es dans une table];
+ #strong[Suppression de données dans une table];
 
- Dans Nelson, vous pouvez supprimer des lignes, colonnes ou Ã©lÃ©ments spÃ©cifiques d'une table en utilisant l'indexation ou la fonction removevars. Les lignes ou colonnes peuvent Ãªtre supprimÃ©es en dÃ©finissant les indices sur des crochets vides \[\].
+ Dans Nelson, vous pouvez supprimer des lignes, colonnes ou éléments spécifiques d'une table en utilisant l'indexation ou la fonction removevars. Les lignes ou colonnes peuvent être supprimées en définissant les indices sur des crochets vides \[\].
 
  voir exemples : #strong[Suppression de lignes]; et #strong[Suppression de colonnes];
 
  
 
- #strong[ConcatÃ©nation horizontale (horzcat)];
+ #strong[Concaténation horizontale (horzcat)];
 
- Vous pouvez concatÃ©ner des tables horizontalement (cÃ´te Ã  cÃ´te) en utilisant la fonction horzcat. Cette fonction combine les tables en ajoutant les colonnes d'une table aux colonnes d'une autre.
+ Vous pouvez concaténer des tables horizontalement (côte à côte) en utilisant la fonction horzcat. Cette fonction combine les tables en ajoutant les colonnes d'une table aux colonnes d'une autre.
 
- voir exemples : #strong[ConcatÃ©nation horizontale];
+ voir exemples : #strong[Concaténation horizontale];
 
  
 
- #strong[ConcatÃ©nation verticale (vertcat)];
+ #strong[Concaténation verticale (vertcat)];
 
- Vous pouvez concatÃ©ner des tables verticalement (l'une sous l'autre) en utilisant la fonction vertcat. Cette fonction combine les tables en ajoutant les lignes d'une table aux lignes d'une autre.
+ Vous pouvez concaténer des tables verticalement (l'une sous l'autre) en utilisant la fonction vertcat. Cette fonction combine les tables en ajoutant les lignes d'une table aux lignes d'une autre.
 
- voir exemples : #strong[ConcatÃ©nation verticale];
+ voir exemples : #strong[Concaténation verticale];
 
  
 
  #strong[Conversion des types de variables];
 
- Vous pouvez convertir les variables d'une table en utilisant la propriÃ©tÃ©#strong[VariableTypes];.
+ Vous pouvez convertir les variables d'une table en utilisant la propriété#strong[VariableTypes];.
 
  voir exemples : exemple #strong[VariableTypes];
 
@@ -56,21 +56,21 @@
 
  #strong[Organisation des variables];
 
- Utilisez #strong[addvars];, #strong[movevars];, #strong[renamevars]; et #strong[removevars]; pour manipuler les variables tout en conservant les metadonnees de table.
+ Utilisez #strong[addvars];, #strong[movevars];, #strong[renamevars]; et #strong[removevars]; pour manipuler les variables tout en conservant les métadonnées de table.
 
  voir exemples : #strong[Organisation des variables];
 
  
 
- #strong[Metadonnees personnalisees];
+ #strong[Métadonnées personnalisées];
 
- Utilisez #strong[addprop]; et #strong[rmprop]; pour gerer les metadonnees personnalisees stockees dans #strong[T.Properties.CustomProperties];.
+ Utilisez #strong[addprop]; et #strong[rmprop]; pour gérer les métadonnées personnalisées stockées dans #strong[T.Properties.CustomProperties];.
 
- voir exemples : #strong[Metadonnees personnalisees];
+ voir exemples : #strong[Métadonnées personnalisées];
 
  
 
- #strong[RÃ©sumÃ©];
+ #strong[Résumé];
 
  Dans Nelson, les tables stockent et manipulent des données hétérogènes. La notation par point et les fonctions de concaténation (horzcat, vertcat) permettent d'insérer des données, d'extraire des parties de table et de concaténer des tables horizontalement ou verticalement.
 
@@ -145,7 +145,7 @@ T(2, :) = [];
 
 ``````
 
-Horizontal Concatenation
+Horizontal Concaténation
 
 ``````matlab
 % Create two tables with the same number of rows
@@ -157,7 +157,7 @@ T_horz = [T1, T2]  % or T_horz = horzcat(T1, T2);
 
 ``````
 
-Vertical Concatenation
+Vertical Concaténation
 
 ``````matlab
 T1 = table([1; 2], {'A'; 'B'}, 'VariableNames', {'ID', 'Label'});
@@ -186,7 +186,7 @@ T{:,2}
 T.Properties.VariableTypes
 ``````
 
-Ajouter et deplacer des variables
+Ajouter et déplacer des variables
 
 ``````matlab
 T = table([1; 2], [5; 6], 'VariableNames', {'A', 'C'});
@@ -194,7 +194,7 @@ T = addvars(T, [3; 4], 'NewVariableNames', {'B'}, 'Before', 'C');
 T = movevars(T, 'C', 'Before', 1)
 ``````
 
-Proprietes personnalisees
+Propriétés personnalisées
 
 ``````matlab
 T = table([1; 2], 'VariableNames', {'A'});
@@ -216,7 +216,7 @@ T = rmprop(T, 'Source')
   table.header([Version], [Description]),
   [1.8.0], [version initiale],
   [1.10.0], [VariableTypes property],
-  [2.0.0], [fonctions d'organisation des variables et proprietes personnalisees],
+  [2.0.0], [fonctions d'organisation des variables et propriétés personnalisées],
 )
 
 // Auteur: Allan CORNET

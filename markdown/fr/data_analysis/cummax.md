@@ -1,6 +1,6 @@
 # cummax
 
-Maximum cumulatif des elements d'un tableau.
+Maximum cumulatif des éléments d'un tableau.
 
 ## 📝 Syntaxe
 

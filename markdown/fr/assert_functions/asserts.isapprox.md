@@ -1,6 +1,6 @@
 # asserts.isapprox
 
-Verifie que les valeurs numeriques calculee et attendue sont approximativement egales.
+Vérifie que les valeurs numériques calculée et attendue sont approximativement égales.
 
 ## 📝 Syntaxe
 
@@ -12,23 +12,23 @@ Verifie que les valeurs numeriques calculee et attendue sont approximativement e
 
 ## 📥 Argument d'entrée
 
-- computed - Valeur numerique calculee.
-- expected - Valeur numerique attendue.
-- relTol - Scalaire numerique fini non negatif utilise comme tolerance relative optionnelle.
-- absTol - Scalaire numerique fini non negatif utilise comme tolerance absolue optionnelle.
-- message - Message d'echec personnalise optionnel.
+- computed - Valeur numérique calculée.
+- expected - Valeur numérique attendue.
+- relTol - Scalaire numérique fini non négatif utilisé comme tolérance relative optionnelle.
+- absTol - Scalaire numérique fini non négatif utilisé comme tolérance absolue optionnelle.
+- message - Message d'échec personnalisé optionnel.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-Forme methode de assert\_isapprox. 
+Forme méthode de assert\_isapprox. 
 
-La comparaison relative initiale suit isapprox. Quand absTol est positive, une comparaison supplémentaire accepte les tableaux numériques de mêmes dimensions si chaque différence est au plus max(absTol, relTol \* max(abs(expected), abs(computed))). Les parties réelles et imaginaires sont contrôlées séparément. Les NaN correspondants et les infinis de même signe sont acceptés. 
+La comparaison relative initiale suit isapproxnorm. Quand absTol est positive, une comparaison supplémentaire accepte les tableaux numériques de mêmes dimensions si chaque différence est au plus max(absTol, relTol \* max(abs(expected), abs(computed))). Les parties réelles et imaginaires sont contrôlées séparément. Les NaN correspondants et les infinis de même signe sont acceptés. 
 
 La comparaison absolue accepte les entrées creuses/creuses et creuses/pleines, y compris les zéros implicites et des motifs de stockage différents. Deux tableaux creux sont comparés sur l'union de leurs coordonnées stockées, sans conversion en tableaux pleins. Un cas mixte parcourt le tableau plein et les coefficients creux stockés. Le diagnostic indique la première coordonnée différente.
 
@@ -39,7 +39,7 @@ Tolérance absolue avec un tableau creux
 ```matlab
 asserts.isapprox(sparse([0; 1e-10]), zeros(2, 1), 0, 1e-9);
 ```
-Absolute tolerance
+Absolute tolérance
 
 ```matlab
 asserts.isapprox(1, 1 + 1e-8, 0, 1e-7);

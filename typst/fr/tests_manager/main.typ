@@ -10,16 +10,16 @@ The Test Manager de Nelson fournit des outils pour les tests automatisés de cod
 
 - #nlink(<tests_manager:bench_run>)[bench\_run]: Exécuter les benchmarks
 - #nlink(<tests_manager:nelson_unittest>)[nelson.unittest]: Namespace moderne du runner de tests
-- #nlink(<tests_manager:nelson_unittest_assume>)[nelson.unittest.assume]: Sauter un test quand une precondition runtime n'est pas satisfaite.
-- #nlink(<tests_manager:nelson_unittest_discover>)[nelson.unittest.discover]: Decouvrir les fichiers de test et retourner une suite structuree.
-- #nlink(<tests_manager:nelson_unittest_makeref>)[nelson.unittest.makeref]: Creer un fichier de reference pour un test.
-- #nlink(<tests_manager:nelson_unittest_plan>)[nelson.unittest.plan]: Creer un plan d'execution pour une suite de tests.
-- #nlink(<tests_manager:nelson_unittest_report>)[nelson.unittest.report]: Ecrire les rapports du runner de tests et de benches.
-- #nlink(<tests_manager:nelson_unittest_run>)[nelson.unittest.run]: Executer des tests avec le runner moderne.
-- #nlink(<tests_manager:nelson_unittest_select>)[nelson.unittest.select]: Filtrer une suite de tests decouverte.
+- #nlink(<tests_manager:nelson_unittest_assume>)[nelson.unittest.assume]: Sauter un test quand une précondition runtime n'est pas satisfaite.
+- #nlink(<tests_manager:nelson_unittest_discover>)[nelson.unittest.discover]: Découvrir les fichiers de test et retourner une suite structurée.
+- #nlink(<tests_manager:nelson_unittest_makeref>)[nelson.unittest.makeref]: Créer un fichier de référence pour un test.
+- #nlink(<tests_manager:nelson_unittest_plan>)[nelson.unittest.plan]: Créer un plan d'exécution pour une suite de tests.
+- #nlink(<tests_manager:nelson_unittest_report>)[nelson.unittest.report]: Écrire les rapports du runner de tests et de benches.
+- #nlink(<tests_manager:nelson_unittest_run>)[nelson.unittest.run]: Exécuter des tests avec le runner moderne.
+- #nlink(<tests_manager:nelson_unittest_select>)[nelson.unittest.select]: Filtrer une suite de tests découverte.
 - #nlink(<tests_manager:nelson_unittest_skip>)[nelson.unittest.skip]: Ignorer le test courant.
-- #nlink(<tests_manager:nelson_unittest_tuneReuse>)[nelson.unittest.tuneReuse]: Calibrer la reutilisation explicite des processus pour les tests et les benches.
-- #nlink(<tests_manager:nelson_unittest_tuneWeights>)[nelson.unittest.tuneWeights]: Calibrer les poids de planification avec les durees mesurees.
+- #nlink(<tests_manager:nelson_unittest_tuneReuse>)[nelson.unittest.tuneReuse]: Calibrer la réutilisation explicite des processus pour les tests et les benches.
+- #nlink(<tests_manager:nelson_unittest_tuneWeights>)[nelson.unittest.tuneWeights]: Calibrer les poids de planification avec les durées mesurées.
 - #nlink(<tests_manager:skip_testsuite>)[skip\_testsuite]: Sauter la suite de tests selon une condition
 - #nlink(<tests_manager:test_makeref>)[test\_makeref]: Crée un fichier '.ref' pour un test
 - #nlink(<tests_manager:test_run>)[test\_run]: Exécute les tests

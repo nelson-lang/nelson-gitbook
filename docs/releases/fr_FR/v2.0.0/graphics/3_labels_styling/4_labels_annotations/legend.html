@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">legend</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Ajoute une legende aux axes.</div></div>
+<div class="section syntax-section"><div class="subtitle">Ajoute une légende aux axes.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -51,39 +51,39 @@ L = legend(...)
 </tr>
 <tr>
 <td class="param-name">label1, ..., labelN</td>
-<td>definit les etiquettes de la legende.</td>
+<td>définit les étiquettes de la légende.</td>
 </tr>
 <tr>
 <td class="param-name">labels</td>
-<td>cellule de vecteurs de caracteres ou tableau de chaines.</td>
+<td>cellule de vecteurs de caractères ou tableau de chaînes.</td>
 </tr>
 <tr>
 <td class="param-name">plotHandles</td>
-<td>objets graphiques a inclure dans la legende.</td>
+<td>objets graphiques a inclure dans la légende.</td>
 </tr>
 <tr>
 <td class="param-name">'off'</td>
-<td>supprime la legende.</td>
+<td>supprime la légende.</td>
 </tr>
 <tr>
 <td class="param-name">'toggle'</td>
-<td>active ou desactive la visibilite de la legende.</td>
+<td>active ou désactive la visibilité de la légende.</td>
 </tr>
 <tr>
 <td class="param-name">'hide'</td>
-<td>masque la legende.</td>
+<td>masque la légende.</td>
 </tr>
 <tr>
 <td class="param-name">'show'</td>
-<td>affiche la legende.</td>
+<td>affiche la légende.</td>
 </tr>
 <tr>
 <td class="param-name">'boxon'</td>
-<td>affiche l'encadre autour de la legende.</td>
+<td>affiche l'encadre autour de la légende.</td>
 </tr>
 <tr>
 <td class="param-name">'boxoff'</td>
-<td>masque l'encadre autour de la legende.</td>
+<td>masque l'encadre autour de la légende.</td>
 </tr>
 <tr>
 <td class="param-name">ax</td>
@@ -91,11 +91,11 @@ L = legend(...)
 </tr>
 <tr>
 <td class="param-name">lcn</td>
-<td>emplacement de la legende. La valeur par defaut est 'northeast'.</td>
+<td>emplacement de la légende. La valeur par défaut est 'northeast'.</td>
 </tr>
 <tr>
 <td class="param-name">propertyName</td>
-<td>chaine scalaire ou vecteur ligne de caracteres.</td>
+<td>chaîne scalaire ou vecteur ligne de caractères.</td>
 </tr>
 <tr>
 <td class="param-name">propertyValue</td>
@@ -117,15 +117,15 @@ L = legend(...)
 </tr>
 <tr>
 <td class="param-name">icons</td>
-<td>vecteur d'objets graphiques reserve aux icones de legende.</td>
+<td>vecteur d'objets graphiques réserve aux icônes de légende.</td>
 </tr>
 <tr>
 <td class="param-name">plots</td>
-<td>objets graphiques representes par la legende.</td>
+<td>objets graphiques représentés par la légende.</td>
 </tr>
 <tr>
 <td class="param-name">text</td>
-<td>vecteur d'objets graphiques reserve aux textes de legende.</td>
+<td>vecteur d'objets graphiques réserve aux textes de légende.</td>
 </tr>
 </table>
 </div>
@@ -133,38 +133,38 @@ L = legend(...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>legend</b> cree ou met a jour une legende attachee aux axes cibles.</p>
+    <p><b>legend</b> crée ou met à jour une légende attachée aux axes cibles.</p>
     <p>
-      Si les etiquettes sont omises, elles sont prises depuis la propriete
+      Si les étiquettes sont omises, elles sont prises depuis la propriété
       <b>DisplayName</b> des objets traces. Quand <b>AutoUpdate</b> vaut
-      <b>on</b>, les nouveaux objets traces sont ajoutes automatiquement.
+      <b>on</b>, les nouveaux objets traces sont ajoutés automatiquement.
     </p>
     <p>
-      L'objet renvoye a le type <b>legend</b> et prend en charge les proprietes
+      L'objet renvoye a le type <b>legend</b> et prend en charge les propriétés
       <b>AutoUpdate</b>, <b>Box</b>, <b>BackgroundAlpha</b>, <b>Color</b>,
       <b>EdgeColor</b>, <b>FontName</b>, <b>FontSize</b>, <b>FontAngle</b>,
-      <b>FontWeight</b>, <b>Interpreter</b>, <b>ItemHitFcn</b>, <b>LineWidth</b>,
+      <b>FontWeight</b>, <b>Interpréter</b>, <b>ItemHitFcn</b>, <b>LineWidth</b>,
       <b>Location</b>, <b>NumColumns</b>, <b>Orientation</b>,
       <b>IconColumnWidth</b>, <b>Direction</b>, <b>Position</b>, <b>String</b>,
-      <b>TextColor</b>, <b>Units</b>, <b>Title</b>, ainsi que les proprietes
+      <b>TextColor</b>, <b>Units</b>, <b>Title</b>, ainsi que les propriétés
       communes des objets graphiques.
     </p>
-    <p><b>Emplacement de la legende sur le graphique :</b></p>
-    <p>'northeast' ou 'NE' : en haut a droite (par defaut).</p>
+    <p><b>Emplacement de la légende sur le graphique :</b></p>
+    <p>'northeast' ou 'NE' : en haut à droite (par défaut).</p>
     <p>'north' ou 'N' : en haut au centre.</p>
     <p>'south' ou 'S' : en bas au centre.</p>
-    <p>'east' ou 'E' : au milieu a droite.</p>
-    <p>'west' ou 'W' : au milieu a gauche.</p>
-    <p>'northwest' ou 'NW' : en haut a gauche.</p>
-    <p>'southeast' ou 'SE' : en bas a droite.</p>
-    <p>'southwest' ou 'SW' : en bas a gauche.</p>
+    <p>'east' ou 'E' : au milieu à droite.</p>
+    <p>'west' ou 'W' : au milieu à gauche.</p>
+    <p>'northwest' ou 'NW' : en haut à gauche.</p>
+    <p>'southeast' ou 'SE' : en bas à droite.</p>
+    <p>'southwest' ou 'SW' : en bas à gauche.</p>
     <p>
-      Les emplacements exterieurs sont aussi pris en charge :
+      Les emplacements extérieurs sont aussi pris en charge :
       'northoutside', 'southoutside', 'eastoutside',
       'westoutside', 'northeastoutside', 'northwestoutside',
       'southeastoutside', 'southwestoutside' et 'bestoutside'.
     </p>
-    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.legend.properties.html">proprietes de legend</a> pour la liste complete des proprietes.</p>
+    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.legend.properties.html">proprietes de legend</a> pour la liste complète des propriétés.</p>
   </div>
 </div>
 <div class="section">

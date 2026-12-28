@@ -1,6 +1,6 @@
 # uimenu
 
-Creer un objet graphique menu ou entree de menu.
+Créer un objet graphique menu ou entrée de menu.
 
 ## 📝 Syntaxe
 
@@ -11,9 +11,9 @@ Creer un objet graphique menu ou entree de menu.
 
 ## 📥 Argument d'entrée
 
-- parent - Objet graphique figure, menu contextuel ou menu. Si cet argument est omis, la figure courante est utilisee.
-- propertyName - Nom de propriete : chaine scalaire ou vecteur ligne de caracteres.
-- propertyValue - Valeur compatible avec le nom de propriete.
+- parent - Objet graphique figure, menu contextuel ou menu. Si cet argument est omis, la figure courante est utilisée.
+- propertyName - Nom de propriété : chaîne scalaire ou vecteur ligne de caractères.
+- propertyValue - Valeur compatible avec le nom de propriété.
 
 ## 📤 Argument de sortie
 
@@ -22,17 +22,17 @@ Creer un objet graphique menu ou entree de menu.
 ## 📄 Description
 
 
-<b>uimenu</b> cree un menu dans la barre de menus d'une figure, un sous-menu ou une entree de menu contextuel selon le parent. 
+<b>uimenu</b> crée un menu dans la barre de menus d'une figure, un sous-menu ou une entrée de menu contextuel selon le parent. 
 
-La propriete <b>Text</b> controle le libelle affiche. Les caracteres esperluette sont conserves afin que la boite a outils native expose les mnemoniques clavier. 
+La propriété <b>Text</b> contrôle le libellé affiché. Les caractères esperluette sont conservés afin que la boîte a outils native expose les mnémoniques clavier. 
 
-La propriete <b>Position</b> ordonne les menus freres. La propriete <b>Children</b> liste les enfants dans la hierarchie graphique. 
+La propriété <b>Position</b> ordonne les menus freres. La propriété <b>Children</b> liste les enfants dans la hiérarchie graphique. 
 
-Voir [proprietes de uimenu](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.uimenu.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de uimenu](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.uimenu.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemple
 
-Creer un menu de figure.
+Créer un menu de figure.
 
 ```matlab
 

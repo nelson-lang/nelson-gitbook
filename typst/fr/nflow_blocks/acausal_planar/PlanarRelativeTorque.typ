@@ -5,7 +5,7 @@
 
 #block-icon(image("PlanarRelativeTorque.svg"))
 
-Couple d actionneur : +tau sur le corps au repere a, -tau sur le corps au repere b (entraine une liaison).
+Couple d actionneur : +tau sur le corps au repère a, -tau sur le corps au repère b (entraîne une liaison).
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Couple d actionneur : +tau sur le corps au repere a, -tau sur le corps au repere
 
 == Argument d'entrée
 
-/ broches physiques: 2 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Couple d actionneur : +tau sur le corps au repere a, -tau sur le corps au repere
 
 == Description
 
-Composant acausal (Planaire (acausal)). Couple d actionneur : +tau sur le corps au repere a, -tau sur le corps au repere b (entraine une liaison).
+Composant acausal (Planaire (acausal)). Couple d actionneur : +tau sur le corps au repère a, -tau sur le corps au repère b (entraîne une liaison).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Planaire (acausal)], 
+  [Bibliothèque], [Planaire (acausal)], 
   [Type], [#raw("PlanarRelativeTorque");], 
-  [Libelle], [PlanarRelativeTorque], 
-  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de reference #raw("dae"); (algebro-differentiel) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [PlanarRelativeTorque], 
+  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de référence #raw("dae"); (algébro-différentiel) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

@@ -1,6 +1,6 @@
 # lightangle
 
-Cree ou positionne une lumiere a partir d'angles.
+Crée ou positionne une lumière à partir d'angles.
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Cree ou positionne une lumiere a partir d'angles.
 ## 📄 Description
 
 
-<b>lightangle</b> convertit un azimut et une elevation en position de lumiere.
+<b>lightangle</b> convertit un azimut et une élévation en position de lumière.
 
 ## 💡 Exemple
 

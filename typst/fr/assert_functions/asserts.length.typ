@@ -2,7 +2,7 @@
 
 = asserts.length <assert_functions:asserts.length>
 
-Verifie la longueur d'une valeur.
+Vérifie la longueur d'une valeur.
 
 == Syntaxe
 
@@ -11,19 +11,19 @@ Verifie la longueur d'une valeur.
 
 == Argument d'entrée
 
-/ value: Valeur a tester.
-/ n: Longueur attendue, scalaire entier fini non negatif.
+/ value: Valeur à tester.
+/ n: Longueur attendue, scalaire entier fini non négatif.
 
 == Argument de sortie
 
-/ res: true si l'assertion reussit, false sinon.
-/ msg: message d'echec de l'assertion, vide en cas de succes.
+/ res: true si l'assertion réussit, false sinon.
+/ msg: message d'échec de l'assertion, vide en cas de succès.
 
 == Description
 
-L'assertion reussit lorsque la plus grande dimension de value est egale a n.
+L'assertion réussit lorsque la plus grande dimension de value est égale à n.
 
- Un n invalide leve immediatement une erreur d'argument.
+ Un n invalide lève immédiatement une erreur d'argument.
 
 
 == Exemples

@@ -1,53 +1,53 @@
 #import "../nelson_help.typ": *
 
-= combinatorialLogic <nflow_blocks:logic.combinatorialLogic>
+= CombinatorialLogic <nflow_blocks:logic.CombinatorialLogic>
 
 
-#block-icon(image("combinatorialLogic.svg"))
+#block-icon(image("CombinatorialLogic.svg"))
 
-Recherche par table de verite : un vecteur d entree de N bits indexe une TruthTable de 2^N entrees.
+Recherche par table de vérité : un vecteur d entrée de N bits indexe une TruthTable de 2^N entrées.
 
 == Syntaxe
 
-- #raw("Type de bloc : combinatorialLogic");
+- #raw("Type de bloc : CombinatorialLogic");
 
 == Argument d'entrée
 
-/ ports d entree: 1 port(s) d entree declare(s).
+/ ports d'entrée: 1 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ ports de sortie: 1 port(s) de sortie declare(s).
+/ ports de sortie: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Recherche par table de verite : un vecteur d entree de N bits indexe une TruthTable de 2^N entrees.
+Recherche par table de vérité : un vecteur d entrée de N bits indexe une TruthTable de 2^N entrées.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Logique \/ Operations sur les bits], 
-  [Type], [#raw("combinatorialLogic");], 
-  [Libelle], [Combinatorial Logic], 
+  [Bibliothèque], [Logique \/ Opérations sur les bits], 
+  [Type], [#raw("CombinatorialLogic");], 
+  [Libellé], [Combinatorial Logic], 
 )
   #strong[Description];
 
- L'unique entree est un vecteur de N elements booleens qui forme un index binaire (l'element 0 est le bit de poids fort) ; la sortie est #raw("TruthTable[index]");, ou #raw("TruthTable"); est une colonne de 2^N valeurs. Les entrees non nulles comptent pour 1. Le bloc est enregistre "vector-aware" (il accepte une entree vectorielle et produit une sortie scalaire).
+ L'unique entrée est un vecteur de N éléments booléens qui forme un index binaire (l'élément 0 est le bit de poids fort) ; la sortie est #raw("TruthTable[index]");, ou #raw("TruthTable"); est une colonne de 2^N valeurs. Les entrées non nulles comptent pour 1. Le bloc est enregistré "vector-aware" (il accepte une entrée vectorielle et produit une sortie scalaire).
 
- Execution native seulement : la lecture de ligne a entree vectorielle n'est pas encore generee en code. Un index hors plage ou une table vide donne 0.
+ Exécution native seulement : la lecture de ligne a entrée vectorielle n'est pas encore générée en code. Un index hors plage ou une table vide donne 0.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [gauche], [x\=0, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [gauche], [x\=0, y\=40], 
 )
  #strong[Sortie(s)];
 
@@ -55,44 +55,44 @@ Recherche par table de verite : un vecteur d entree de N bits indexe une TruthTa
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [droite], [x\=90, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [droite], [x\=90, y\=40], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
+  table.header([Paramètre], [Valeur par défaut], ),
   [#raw("TruthTable");], [\[0 1 1 0\]], 
 )
- #strong[Caracteristiques du bloc];
+ #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [combinatorialLogic], 
-  [Famille], [Logique \/ Operations sur les bits], 
+  [Type de bloc], [CombinatorialLogic], 
+  [Famille], [Logique \/ Opérations sur les bits], 
   [Taille rendue], [90 x 80], 
   [Phases], [ALGEBRAIC], 
-  [Etat interne ou historique], [non], 
-  [Type de donnees du signal], [valeurs numeriques double], 
+  [État interne ou historique], [non], 
+  [Type de données du signal], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- ALGEBRAIC : index \= somme sur les bits (u\[i\] !\= 0) \* 2^(N-1-i) ; out \= TruthTable\[index\]. #strong[Equation ou regle];
+- ALGEBRAIC : index \= somme sur les bits (u\[i\] !\= 0) \* 2^(N-1-i) ; out \= TruthTable\[index\]. #strong[Équation ou règle];
 
- #latex("y = \\text{TruthTable}\\big[\\textstyle\\sum_i u_i\\,2^{N-1-i}\\big]"); #strong[Capacites etendues];
+ #latex("y = \\text{TruthTable}\\big[\\textstyle\\sum_i u_i\\,2^{N-1-i}\\big]"); #strong[Capacités étendues];
 
- Execution native seulement (ce bloc n'est pas genere en code).
+ Exécution native seulement (ce bloc n'est pas généré en code).
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -100,15 +100,15 @@ Recherche par table de verite : un vecteur d entree de N bits indexe une TruthTa
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/logic/combinatorialLogic.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/logic/CombinatorialLogic.cpp", title: "Runtime")
 
 
 == Exemple
 
-Une table de verite XOR a 2 entrees \[0 1 1 0\] appliquee au vecteur \[1 0\] donne 1.
+Une table de vérité XOR a 2 entrées \[0 1 1 0\] appliquée au vecteur \[1 0\] donne 1.
 
 ``````matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',[1 0])), struct('id','cl','type','combinatorialLogic','inputs',1,'outputs',1,'params',struct('TruthTable',[0 1 1 0])), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',[1 0])), struct('id','cl','type','CombinatorialLogic','inputs',1,'outputs',1,'params',struct('TruthTable',[0 1 1 0])), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','cl','fromIndex',0,'toIndex',0), struct('from','cl','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -117,7 +117,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == Voir aussi
 
-#nlink(<nflow_blocks:logic.bitwiseOperator>)[bitwiseOperator];.
+#nlink(<nflow_blocks:logic.BitwiseOperator>)[BitwiseOperator];.
 
 == Historique
 

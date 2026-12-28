@@ -9,19 +9,19 @@ Interface bas niveau du paquet NetCDF.
 
 ## 📥 Argument d'entrée
 
-- method - nom d'une operation NetCDF bas niveau statique.
-- name - nom de constante accepte par getConstant.
+- method - nom d'une opération NetCDF bas niveau statique.
+- name - nom de constante accepté par getConstant.
 
 ## 📤 Argument de sortie
 
-- varargout - sorties renvoyees par l'operation bas niveau selectionnee.
+- varargout - sorties renvoyées par l'opération bas niveau sélectionnée.
 
 ## 📄 Description
 
 
-netcdf est une classe qui regroupe les operations NetCDF bas niveau sous forme de methodes statiques. 
+netcdf est une classe qui regroupe les opérations NetCDF bas niveau sous forme de méthodes statiques. 
 
-Utilisez les fonctions haut niveau ncinfo, ncread, ncwrite et fonctions associees lorsque cela convient a la tache.
+Utilisez les fonctions haut niveau ncinfo, ncread, ncwrite et fonctions associées lorsque cela convient a la tâche.
 
 ## Fonction(s) utilisée(s)
 
@@ -31,7 +31,7 @@ Utilisez les fonctions haut niveau ncinfo, ncread, ncwrite et fonctions associee
 
 ## 💡 Exemple
 
-Interroger la version de la bibliotheque NetCDF liee.
+Interroger la version de la bibliothèque NetCDF liée.
 
 ```matlab
 versionText = netcdf.inqLibVers()

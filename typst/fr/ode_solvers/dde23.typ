@@ -2,7 +2,7 @@
 
 = dde23 <ode_solvers:dde23>
 
-Resout des equations a retard constant.
+Résout des équations a retard constant.
 
 == Syntaxe
 
@@ -11,22 +11,22 @@ Resout des equations a retard constant.
 
 == Description
 
-#strong[dde23]; resout des equations a retard ou chaque retard est un lag positif constant. La fonction derivee est appelee comme #strong[f(t,y,z)];, avec les etats retardes en colonnes de #strong[z];.
+#strong[dde23]; résout des équations a retard ou chaque retard est un lag positif constant. La fonction dérivée est appelée comme #strong[f(t,y,z)];, avec les états retardes en colonnes de #strong[z];.
 
  
 
 #table(
   columns: 2,
-  [Element], [Details], 
+  [Élément], [Détails], 
   [Type de retard], [Retards constants positifs.], 
   [Callback], [#strong[f(t,y,z)];], 
-  [Historique], [Scalaire, vecteur, structure de solution ou fonction selon la forme appelee.], 
+  [Historique], [Scalaire, vecteur, structure de solution ou fonction selon la forme appelée.], 
   [Solution], [Structure #strong[sol]; avec #strong[x];, #strong[y];, #strong[yp];, #strong[solver]; et interpolation par #strong[deval];.], 
 )
 
 == Exemple
 
-Exemple complet des fonctionnalites DDE et BVP ajoutees.
+Exemple complet des fonctionnalités DDE et BVP ajoutées.
 
 ``````matlab
 rootPath = modulepath('ode_solvers', 'root');

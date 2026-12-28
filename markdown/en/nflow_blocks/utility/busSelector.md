@@ -1,10 +1,10 @@
-# busSelector
+# BusSelector
 
 Extracts members from a bus by path.
 
 ## 📝 Syntax
 
-- Block type: busSelector
+- Block type: BusSelector
 
 ## 📥 Input argument
 
@@ -23,7 +23,7 @@ Extracts members from a bus by path.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Utility blocks | 
-| Type | <code>busSelector</code> | 
+| Type | <code>BusSelector</code> | 
 | Label | Bus Selector | 
 
  
@@ -43,13 +43,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/routing/busSelector.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/routing/BusSelector.cpp`
 
 
 
 ## 🔗 See also
 
-[busCreator](../../nflow_blocks/utility/busCreator.md), [demux](../../nflow_blocks/utility/demux.md).
+[BusCreator](../../nflow_blocks/utility/BusCreator.md), [Demux](../../nflow_blocks/utility/Demux.md).
 
 ## 🕔 History
 

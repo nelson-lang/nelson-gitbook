@@ -2,7 +2,7 @@
 
 = writedictionary <dictionary:writedictionary>
 
-Ecrit un dictionnaire dans un fichier.
+Écrit un dictionnaire dans un fichier.
 
 == Syntaxe
 
@@ -11,27 +11,27 @@ Ecrit un dictionnaire dans un fichier.
 
 == Argument d'entrée
 
-/ d: scalaire : objet dictionnaire configure.
+/ d: scalaire : objet dictionnaire configuré.
 / filename: scalaire texte : nom du fichier de destination.
 
 == Description
 
-#strong[writedictionary(d, filename)]; ecrit le dictionnaire configure #strong[d]; dans un fichier JSON.
+#strong[writedictionary(d, filename)]; écrit le dictionnaire configuré #strong[d]; dans un fichier JSON.
 
- Les cles du dictionnaire sont ecrites comme noms de membres de l'objet JSON. Les cles doivent etre des scalaires texte, numeriques ou logiques. Les valeurs peuvent etre des scalaires, tableaux, cellules, structures ou tableaux de structures lorsqu'elles peuvent etre representees comme valeurs JSON.
+ Les clés du dictionnaire sont écrites comme noms de membres de l'objet JSON. Les clés doivent être des scalaires texte, numériques ou logiques. Les valeurs peuvent être des scalaires, tableaux, cellules, structures ou tableaux de structures lorsqu'elles peuvent être représentées comme valeurs JSON.
 
- #strong[writedictionary(d, filename, Name, Value)]; personnalise l'ecriture. Les options supportees sont :
+ #strong[writedictionary(d, filename, Name, Value)]; personnalise l'écriture. Les options supportées sont :
 
  
 
-- #strong[FileType :]; type de fichier. Les valeurs supportees sont #raw("'auto'"); et #raw("'json'");. Seuls les fichiers dictionnaire JSON sont actuellement supportes.
-- #strong[PrettyPrint :]; scalaire logique. Si vrai, ecrit un JSON indente. La valeur par defaut est #raw("true");.
-- #strong[PreserveInfAndNaN :]; scalaire logique. Si vrai, ecrit les jetons #raw("NaN");, #raw("Infinity"); et #raw("-Infinity"); pour les valeurs numeriques non finies. La valeur par defaut est #raw("true");. La persistance MAT et NH5 des variables dictionnaire est geree par #strong[savemat];\/#strong[loadmat]; et #strong[savenh5];\/#strong[loadnh5];.
+- #strong[FileType :]; type de fichier. Les valeurs supportées sont #raw("'auto'"); et #raw("'json'");. Seuls les fichiers dictionnaire JSON sont actuellement supportés.
+- #strong[PrettyPrint :]; scalaire logique. Si vrai, écrit un JSON indenté. La valeur par défaut est #raw("true");.
+- #strong[PreserveInfAndNaN :]; scalaire logique. Si vrai, écrit les jetons #raw("NaN");, #raw("Infinity"); et #raw("-Infinity"); pour les valeurs numériques non finies. La valeur par défaut est #raw("true");. La persistance MAT et NH5 des variables dictionnaire est gérée par #strong[savemat];\/#strong[loadmat]; et #strong[savenh5];\/#strong[loadnh5];.
 
 
 == Exemples
 
-Ecriture puis lecture d'un dictionnaire JSON.
+Écriture puis lecture d'un dictionnaire JSON.
 
 ``````matlab
 filename = [tempdir(), 'products.json'];
@@ -40,7 +40,7 @@ writedictionary(d, filename);
 r = readdictionary(filename)
 ``````
 
-Ecriture de valeurs heterogenes.
+Écriture de valeurs hétérogènes.
 
 ``````matlab
 filename = [tempdir(), 'mixed_dictionary.json'];

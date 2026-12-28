@@ -1,6 +1,6 @@
 # zticklabels
 
-Definir ou obtenir les etiquettes de l'axe des z.
+Définir ou obtenir les étiquettes de l'axe des z.
 
 ## 📝 Syntaxe
 
@@ -13,27 +13,27 @@ Definir ou obtenir les etiquettes de l'axe des z.
 
 ## 📥 Argument d'entrée
 
-- labels - Tableau de cellules de chaines ou tableau de chaines des etiquettes de l'axe des z.
-- 'auto' - Active les etiquettes automatiques de l'axe des z.
-- 'manual' - Fige les etiquettes courantes de l'axe des z.
-- 'mode' - Retourne le mode des etiquettes de l'axe des z.
-- ax - Axes cibles. Par defaut, les axes courants.
+- labels - Tableau de cellules de chaînes ou tableau de chaînes des étiquettes de l'axe des z.
+- 'auto' - Active les étiquettes automatiques de l'axe des z.
+- 'manual' - Fige les étiquettes courantes de l'axe des z.
+- 'mode' - Retourne le mode des étiquettes de l'axe des z.
+- ax - Axes cibles. Par défaut, les axes courants.
 
 ## 📤 Argument de sortie
 
-- labels - Tableau de cellules de chaines des etiquettes de l'axe des z.
+- labels - Tableau de cellules de chaînes des étiquettes de l'axe des z.
 - m - 'auto' ou 'manual'.
 
 ## 📄 Description
 
 
-<b>zticklabels</b> obtient ou definit les etiquettes de l'axe des z des axes courants. 
+<b>zticklabels</b> obtient ou définit les étiquettes de l'axe des z des axes courants. 
 
-Specifier des etiquettes bascule le mode des etiquettes de l'axe des z sur <b>manual</b>.
+Spécifier des étiquettes bascule le mode des étiquettes de l'axe des z sur <b>manual</b>.
 
 ## 💡 Exemple
 
-Definir les etiquettes de l'axe des z.
+Définir les étiquettes de l'axe des z.
 
 ```matlab
 

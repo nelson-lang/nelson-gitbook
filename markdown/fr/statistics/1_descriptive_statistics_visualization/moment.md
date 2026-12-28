@@ -1,6 +1,6 @@
 # moment
 
-Moment centre d'un jeu de donnees.
+Moment centre d'un jeu de données.
 
 ## 📝 Syntaxe
 
@@ -12,9 +12,9 @@ Moment centre d'un jeu de donnees.
 ## 📄 Description
 
 
-<b>moment</b> calcule le moment centre d'ordre entier positif demande. 
+<b>moment</b> calcule le moment centre d'ordre entier positif demandé. 
 
-Le moment centre du premier ordre vaut zero. Le moment centre du second ordre utilise un diviseur <b>n</b>.
+Le moment centre du premier ordre vaut zéro. Le moment centre du second ordre utilise un diviseur <b>n</b>.
 
 ## 💡 Exemple
 

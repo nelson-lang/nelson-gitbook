@@ -2,7 +2,7 @@
 
 = lightangle <graphics:3_labels_styling.3_interactions_camera_lighting.lightangle>
 
-Cree ou positionne une lumiere a partir d'angles.
+Crée ou positionne une lumière à partir d'angles.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Cree ou positionne une lumiere a partir d'angles.
 
 == Description
 
-#strong[lightangle]; convertit un azimut et une elevation en position de lumiere.
+#strong[lightangle]; convertit un azimut et une élévation en position de lumière.
 
 
 == Exemple

@@ -2,7 +2,7 @@
 
 = chi2rnd <statistics:2_probability_distributions.chi2rnd>
 
-Nombres aleatoires khi deux
+Nombres aléatoires khi deux
 
 == Syntaxe
 
@@ -12,16 +12,16 @@ Nombres aleatoires khi deux
 
 == Argument d'entrée
 
-/ nu: scalaire positif ou tableau : degres de liberte.
-/ sz: scalaire, vecteur ou dimensions separees par des virgules : taille de la sortie.
+/ nu: scalaire positif ou tableau : degrés de liberté.
+/ sz: scalaire, vecteur ou dimensions séparées par des virgules : taille de la sortie.
 
 == Argument de sortie
 
-/ r: tableau : valeurs aleatoires.
+/ r: tableau : valeurs aléatoires.
 
 == Description
 
-#strong[chi2rnd]; genere des valeurs aleatoires de loi du khi deux.
+#strong[chi2rnd]; génère des valeurs aléatoires de loi du khi deux.
 
 
 == Exemple

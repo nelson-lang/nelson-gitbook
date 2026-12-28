@@ -19,16 +19,16 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">tutoriel edo complexe</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Resoudre des problemes EDO objet avec des etats complexes.</div></div>
+<div class="section syntax-section"><div class="subtitle">Résoudre des problèmes EDO objet avec des états complexes.</div></div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Utilisez <b>SeparateComplexParts</b> avec le workflow objet quand une equation est ecrite avec des etats complexes mais que l'integration doit avancer les parties reelles et imaginaires separement en interne.</p>
+    <p>Utilisez <b>SeparateComplexParts</b> avec le workflow objet quand une équation est écrite avec des états complexes mais que l'intégration doit avancer les parties réelles et imaginaires séparément en interne.</p>
     <table style="width:100%">
   <tr>
 <th>Mode</th>
-<th>Reglage</th>
+<th>Réglage</th>
 <th>Comportement</th>
 </tr>
   <tr>
@@ -39,27 +39,27 @@
 <td>Utilise les valeurs complexes directement quand le solveur choisi les supporte.</td>
 </tr>
   <tr>
-<td>Systeme reel separe</td>
+<td>Système réel sépare</td>
 <td>
 <b>SeparateComplexParts</b> = <b>'on'</b>
 </td>
-<td>Integre les parties reelles et imaginaires comme un systeme reel.</td>
+<td>Intègre les parties réelles et imaginaires comme un système réel.</td>
 </tr>
   <tr>
-<td>Forme retournee</td>
-<td>Forme de l'etat initial original.</td>
-<td>Les resultats reprennent la disposition de l'etat utilisateur.</td>
+<td>Forme retournée</td>
+<td>Forme de l'état initial original.</td>
+<td>Les résultats reprennent la disposition de l'état utilisateur.</td>
 </tr>
 </table>
-    <p>Les fonctions utilisateur recoivent des valeurs complexes. L'objet resultat retourne conserve aussi des tableaux complexes <b>Solution</b> et <b>EventSolution</b>.</p>
-    <p>Le meme workflow prend en charge l'interpolation avec <b>deval</b>, les objets d'evenement, les fonctions de sortie, les matrices de masse, les jacobiens et les equations totalement implicites.</p>
+    <p>Les fonctions utilisateur reçoivent des valeurs complexes. L'objet résultat retourne conserve aussi des tableaux complexes <b>Solution</b> et <b>EventSolution</b>.</p>
+    <p>Le même workflow prend en charge l'interpolation avec <b>deval</b>, les objets d'événement, les fonctions de sortie, les matrices de masse, les jacobiens et les équations totalement implicites.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Resoudre un probleme complexe scalaire.</div>
+<div class="example-title">Résoudre un problème complexe scalaire.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">problem = ode('ODEFcn', @(t,y) y .* t + 2 * 1i, ...
   'InitialValue', 1 + 1i, ...
@@ -70,7 +70,7 @@ value = result.Solution(:, length(result.Time))</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Interpoler un resultat complexe.</div>
+<div class="example-title">Interpoler un résultat complexe.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">problem = ode('ODEFcn', @(t,y) 1i * y, ...
   'InitialValue', 1, ...
@@ -81,7 +81,7 @@ yhalf = deval(result, 0.5)</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Arreter sur un evenement d'etat complexe.</div>
+<div class="example-title">Arrêter sur un événement d'état complexe.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">event = odeEvent('EventFcn', @(t,y) imag(y) - 0.5, ...
   'Response', 'stop');

@@ -6,6 +6,7 @@ Access state-space model data.
 
 - [A, B, C, D] = ssdata(sys)
 - [A, B, C, D, Ts] = ssdata(sys)
+- [A, B, C, D] = ssdata(sysa, k)
 
 ## 📥 Input argument
 
@@ -24,7 +25,9 @@ Access state-space model data.
 
 The function <b>ssdata(sys)</b> retrieves the matrix data <b>A</b>, <b>B</b>, <b>C</b>, <b>D</b> from the state-space model (LTI array) represented by <b>sys</b>. 
 
-If <b>sys</b> is initially in the form of a transfer function or zero-pole-gain model (LTI array), it is automatically converted to the state-space representation before extracting the matrix data.
+If <b>sys</b> is initially in the form of a transfer function or zero-pole-gain model (LTI array), it is automatically converted to the state-space representation before extracting the matrix data. 
+
+<b>ssdata(sysa, k)</b> returns the matrices of the model <b>k</b> of the array <b>sysa</b>.
 
 ## 💡 Example
 

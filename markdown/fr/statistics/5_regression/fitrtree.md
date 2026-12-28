@@ -1,6 +1,6 @@
 # fitrtree
 
-Ajuste un arbre de regression.
+Ajuste un arbre de régression.
 
 ## 📝 Syntaxe
 
@@ -12,9 +12,9 @@ Ajuste un arbre de regression.
 ## 📄 Description
 
 
-<b>fitrtree</b> cree un objet <b>RegressionTree</b> a partir des predicteurs numeriques <b>X</b> et de la reponse numerique <b>Y</b>. 
+<b>fitrtree</b> crée un objet <b>RegressionTree</b> à partir des prédicteurs numériques <b>X</b> et de la réponse numérique <b>Y</b>. 
 
-Les arguments nom-valeur incluent <b>MaxNumSplits</b>, <b>MinLeafSize</b>, <b>MinParentSize</b>, <b>PredictorNames</b> et <b>ResponseName</b>. Les predicteurs numeriques sont separes par des tests binaires de seuil qui reduisent l'erreur quadratique.
+Les arguments nom-valeur incluent <b>MaxNumSplits</b>, <b>MinLeafSize</b>, <b>MinParentSize</b>, <b>PredictorNames</b> et <b>ResponseName</b>. Les prédicteurs numériques sont séparés par des tests binaires de seuil qui reduisent l'erreur quadratique.
 
 ## 💡 Exemple
 

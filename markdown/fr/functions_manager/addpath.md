@@ -33,6 +33,8 @@ Il est également possible d'ajouter des listes de noms de répertoires séparé
 
 Les chemins inexistants ne seront pas ajoutés et un avertissement sera émis. 
 
+Les répertoires gardent l'ordre dans lequel ils sont donnés. Un répertoire déjà présent dans le chemin de recherche est déplacé au début, ou à la fin avec <b>-end</b>. 
+
 Les observateurs de fichiers sont désactivés pour les modules internes.
 
 ## 💡 Exemple
@@ -50,7 +52,7 @@ path
 
 ## 🔗 Voir aussi
 
-[path](../functions_manager/path.md), [rmpath](../functions_manager/rmpath.md), [restoredefaultpath](../functions_manager/restoredefaultpath.md).
+[path](../functions_manager/path.md), [rmpath](../functions_manager/rmpath.md), [restoredefaultpath](../functions_manager/restoredefaultpath.md), [savepath](../functions_manager/savepath.md).
 
 ## 🕔 Historique
 

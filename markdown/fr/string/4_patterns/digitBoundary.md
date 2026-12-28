@@ -1,6 +1,6 @@
 # digitBoundary
 
-Limite pour le texte numerique.
+Limite pour le texte numérique.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Limite pour le texte numerique.
 ## 📄 Description
 
 
-<b>digitBoundary</b> Limite pour le texte numerique.
+<b>digitBoundary</b> Limite pour le texte numérique.
 
 ## 💡 Exemple
 

@@ -17,6 +17,7 @@
       <keyword name="dbstep" link="dbstep.html" description="Execute next executable line during debugging."/>
       <keyword name="dbstop" link="dbstop.html" description="Set breakpoints for debugging."/>
       <keyword name="dbup" link="dbup.html" description="Move up the call stack in debug mode."/>
+      <keyword name="debug adapter" link="debug_adapter.html" description="Debug Nelson files from an editor over the Debug Adapter Protocol."/>
     </section>
   </toc>
 </help_summary>

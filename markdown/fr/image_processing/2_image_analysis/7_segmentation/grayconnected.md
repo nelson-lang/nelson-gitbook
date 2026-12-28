@@ -1,6 +1,6 @@
 # grayconnected
 
-Selectionne une region en niveaux de gris connectee depuis un pixel germe.
+Sélectionne une région en niveaux de gris connectée depuis un pixel germe.
 
 ## 📝 Syntaxe
 
@@ -10,26 +10,26 @@ Selectionne une region en niveaux de gris connectee depuis un pixel germe.
 
 ## 📥 Argument d'entrée
 
-- I - Image 2-D numerique ou logique, reelle et finie.
+- I - Image 2-D numérique ou logique, réelle et finie.
 - row - Indice de ligne du germe.
 - col - Indice de colonne du germe.
-- tolerance - Tolerance non negative en unites d'intensite normalisee. La valeur par defaut est 0.32.
-- conn - Connectivite, soit 4, 8, ou une matrice 3-by-3 equivalente. La valeur par defaut est 8.
+- tolerance - Tolérance non négative en unités d'intensité normalisée. La valeur par défaut est 0.32.
+- conn - Connectivité, soit 4, 8, ou une matrice 3-by-3 équivalente. La valeur par défaut est 8.
 
 ## 📤 Argument de sortie
 
-- BW - Masque logique contenant les pixels connectes dont l'intensite reste dans la tolerance autour du germe.
+- BW - Masque logique contenant les pixels connectés dont l'intensité reste dans la tolérance autour du germe.
 
 ## 📄 Description
 
 
-grayconnected fait croitre une region connectee depuis un pixel germe. Un pixel est inclus lorsque son intensite normalisee differe de celle du germe d'au plus la tolerance et qu'il est connecte au germe par des pixels inclus. 
+grayconnected fait croître une région connectée depuis un pixel germe. Un pixel est inclus lorsque son intensité normalisée diffère de celle du germe d'au plus la tolérance et qu'il est connecté au germe par des pixels inclus. 
 
-Les entrees entieres et logiques sont converties en valeurs double precision normalisees pour la comparaison de tolerance. La sortie est toujours logique.
+Les entrées entières et logiques sont converties en valeurs double précision normalisées pour la comparaison de tolérance. La sortie est toujours logique.
 
 ## 💡 Exemple
 
-Faire croitre une region en niveaux de gris depuis un pixel germe
+Faire croître une région en niveaux de gris depuis un pixel germe
 
 ```matlab
 [X,Y]=meshgrid(linspace(-1,1,96),linspace(-1,1,64));

@@ -24,7 +24,7 @@ Variance mobile.
 ## 📄 Description
 
 
-<b>movvar</b> calcule les variances sur une fenetre mobile centree.
+<b>movvar</b> calcule les variances sur une fenêtre mobile centrée.
 
 ## 💡 Exemples
 

@@ -12,28 +12,28 @@ Classe de base des classes d'options de solveur.
 ## 📄 Description
 
 
-<b>nelson.ode.Options</b> est la classe de base de toutes les classes <b>nelson.ode.options.\*</b> utilisees par la propriete <b>SolverOptions</b> du workflow objet <b>ode</b>. Elle n'est pas destinee a etre instanciee directement ; utilisez une de ses sous-classes ou la methode statique de fabrique <b>makeSolverOptions</b>. 
+<b>nelson.ode.Options</b> est la classe de base de toutes les classes <b>nelson.ode.options.\*</b> utilisées par la propriété <b>SolverOptions</b> du workflow objet <b>ode</b>. Elle n'est pas destinée à être instanciée directement ; utilisez une de ses sous-classes ou la méthode statique de fabrique <b>makeSolverOptions</b>. 
 
-| Membre | Nature | Role | 
+| Membre | Nature | Rôle | 
 | --- | --- | --- | 
-| **makeSolverOptions** | methode statique | Cree la sous-classe d'options correspondant a un nom de solveur. | 
-| **isDefault** | methode | Retourne vrai lorsque chaque option publique garde sa valeur par defaut. | 
-| **struct** | methode | Convertit l'objet d'options en une structure d'options. | 
-| **Refine** | propriete cachee | Facteur de raffinement de sortie, un scalaire entier positif (par defaut vide, c'est-a-dire la valeur par defaut du solveur). | 
-| **ID** | propriete cachee | Identifiant du solveur stocke dans la structure d'options (par defaut **'ode45'**). | 
-| **DefaultRefine** | propriete cachee | Facteur de raffinement utilise lorsque **Refine** est vide (par defaut 1). | 
+| **makeSolverOptions** | méthode statique | Crée la sous-classe d'options correspondant a un nom de solveur. | 
+| **isDefault** | méthode | Retourne vrai lorsque chaque option publique garde sa valeur par défaut. | 
+| **struct** | méthode | Convertit l'objet d'options en une structure d'options. | 
+| **Refine** | propriété cachée | Facteur de raffinement de sortie, un scalaire entier positif (par défaut vide, c'est-a-dire la valeur par défaut du solveur). | 
+| **ID** | propriété cachée | Identifiant du solveur stocke dans la structure d'options (par défaut **'ode45'**). | 
+| **DefaultRefine** | propriété cachée | Facteur de raffinement utilise lorsque **Refine** est vide (par défaut 1). | 
 
  
 
-<b>makeSolverOptions(solveur, nom, valeur, ...)</b> retourne une instance de la sous-classe d'options correspondant a <b>solveur</b> et transmet les paires nom-valeur a son constructeur. Les noms de solveur acceptes sont <b>'ode45'</b>, <b>'ode23'</b>, <b>'ode78'</b>, <b>'ode89'</b>, <b>'ode113'</b>, <b>'ode15s'</b>, <b>'ode23s'</b>, <b>'ode23t'</b>, <b>'ode23tb'</b>, <b>'ode15i'</b>, <b>'autoswitch'</b>, <b>'cvodesnonstiff'</b>, <b>'cvodesstiff'</b> et <b>'idas'</b>. Tout autre nom declenche une erreur. <b>'autoswitch'</b> et <b>'cvodesnonstiff'</b> correspondent tous deux a <b>nelson.ode.options.CVODESNonstiff</b>. 
+<b>makeSolverOptions(solveur, nom, valeur, ...)</b> retourne une instance de la sous-classe d'options correspondant a <b>solveur</b> et transmet les paires nom-valeur a son constructeur. Les noms de solveur acceptés sont <b>'ode45'</b>, <b>'ode23'</b>, <b>'ode78'</b>, <b>'ode89'</b>, <b>'ode113'</b>, <b>'ode15s'</b>, <b>'ode23s'</b>, <b>'ode23t'</b>, <b>'ode23tb'</b>, <b>'ode15i'</b>, <b>'autoswitch'</b>, <b>'cvodesnonstiff'</b>, <b>'cvodesstiff'</b> et <b>'idas'</b>. Tout autre nom déclenche une erreur. <b>'autoswitch'</b> et <b>'cvodesnonstiff'</b> correspondent tous deux a <b>nelson.ode.options.CVODESNonstiff</b>. 
 
-<b>isDefault(options)</b> retourne vrai lorsque toutes les proprietes publiques de l'objet d'options conservent leurs valeurs par defaut. 
+<b>isDefault(options)</b> retourne vrai lorsque toutes les propriétés publiques de l'objet d'options conservent leurs valeurs par défaut. 
 
-<b>struct(options)</b> retourne une structure d'options avec les memes noms de champs que <b>odeset</b>, remplie a partir des proprietes publiques de l'objet d'options, plus le champ <b>ID</b> et la valeur <b>Refine</b> resolue.
+<b>struct(options)</b> retourne une structure d'options avec les mêmes noms de champs que <b>odeset</b>, remplie à partir des propriétés publiques de l'objet d'options, plus le champ <b>ID</b> et la valeur <b>Refine</b> résolue.
 
 ## 💡 Exemple
 
-Creer des options de solveur avec la methode de fabrique et les inspecter.
+Créer des options de solveur avec la méthode de fabrique et les inspecter.
 
 ```matlab
 options = nelson.ode.Options.makeSolverOptions('ode15s', 'MaxStep', 0.5);

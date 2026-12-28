@@ -1,14 +1,14 @@
-# derivative
+# Derivative
 
 
 <p align="center">
-<img src="derivative.svg" width="192"/>
+<img src="Derivative.svg" width="192"/>
 </p>
 Estimates the time derivative of an input.
 
 ## 📝 Syntax
 
-- Block type: derivative
+- Block type: Derivative
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Estimates the time derivative of an input.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Continuous blocks | 
-| Type | <code>derivative</code> | 
+| Type | <code>Derivative</code> | 
 | Label | Derivative | 
 
   
@@ -62,7 +62,7 @@ No block parameters are declared in the manifest.
 
 | Field | Value |
 | --- | --- |
-| Block type | derivative | 
+| Block type | Derivative | 
 | Family | Continuous blocks | 
 | Rendered size | 80 x 80 | 
 | Phases | INIT, OUTPUT, UPDATE | 
@@ -93,13 +93,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/continuous/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/continuous/derivative.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/continuous/Derivative.cpp`
 
 
 
 ## 🔗 See also
 
-[integrator](../../nflow_blocks/continuous/integrator.md), [hpf](../../nflow_blocks/continuous/hpf.md), [lpf](../../nflow_blocks/continuous/lpf.md).
+[Integrator](../../nflow_blocks/continuous/Integrator.md), [hpf](../../nflow_blocks/continuous/hpf.md), [lpf](../../nflow_blocks/continuous/lpf.md).
 
 ## 🕔 History
 

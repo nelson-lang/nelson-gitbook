@@ -12,30 +12,30 @@ Conditions initiales et configurations de simulation.
 
 ## 📥 Argument d'entrée
 
-- sys - un modÃ¨le lti.
-- x0 - Valeurs initiales de l'Ã©tat : vecteur.
-- t - Ã‰chantillons de temps : vecteur.
-- tFinal - Temps de fin pour la rÃ©ponse Ã  l'Ã©tape : scalaire.
-- [t0, tFinal] - Plage de temps pour la rÃ©ponse Ã  l'Ã©tape : vecteur Ã  deux Ã©lÃ©ments.
+- sys - un modèle lti.
+- x0 - Valeurs initiales de l'état : vecteur.
+- t - Échantillons de temps : vecteur.
+- tFinal - Temps de fin pour la réponse à l'étape : scalaire.
+- [t0, tFinal] - Plage de temps pour la réponse à l'étape : vecteur à deux éléments.
 
 ## 📤 Argument de sortie
 
-- y - DonnÃ©es de rÃ©ponse simulÃ©es : matrice ou vecteur.
+- y - Données de réponse simulées : matrice ou vecteur.
 - tOut - Vecteur temps : vecteur.
-- x - Trajectoires d'Ã©tat : matrice ou vecteur.
+- x - Trajectoires d'état : matrice ou vecteur.
 
 ## 📄 Description
 
 
-<b>[y, tOut] = initial(sys, x0)</b> calcule la rÃ©ponse initiale non forcÃ©e (y) du systÃ¨me dynamique <b>sys</b> Ã  partir de l'Ã©tat initial spÃ©cifiÃ© <b>x0</b>. 
+<b>[y, tOut] = initial(sys, x0)</b> calcule la réponse initiale non forcée (y) du système dynamique <b>sys</b> à partir de l'état initial spécifié <b>x0</b>. 
 
-Le vecteur temps <b>tOut</b> est fourni dans les unitÃ©s de temps de <b>sys</b>, et la fonction initial s'adapte automatiquement les pas de temps et la durÃ©e de la simulation en fonction de la dynamique du systÃ¨me. 
+Le vecteur temps <b>tOut</b> est fourni dans les unités de temps de <b>sys</b>, et la fonction initial s'adapte automatiquement les pas de temps et la durée de la simulation en fonction de la dynamique du système. 
 
-Lorsque vous utilisez <b>[y, tOut] = initial(sys, x0, tFinal)</b>, la fonction simule la rÃ©ponse de t = 0 Ã  l'heure finale t = tFinal. 
+Lorsque vous utilisez <b>[y, tOut] = initial(sys, x0, tFinal)</b>, la fonction simule la réponse de t = 0 à l'heure finale t = tFinal. 
 
-De mÃªme, <b>[y, tOut] = initial(sys, x0, [t0, tFinal])</b> simule la rÃ©ponse de t0 Ã  tFinal. 
+De même, <b>[y, tOut] = initial(sys, x0, [t0, tFinal])</b> simule la réponse de t0 à tFinal. 
 
-De plus, <b>[y, tOut] = initial(sys, x0, t)</b> renvoie la rÃ©ponse initiale de <b>sys</b> aux moments spÃ©cifiÃ©s dans le vecteur <b>t</b>.
+De plus, <b>[y, tOut] = initial(sys, x0, t)</b> renvoie la réponse initiale de <b>sys</b> aux moments spécifiés dans le vecteur <b>t</b>.
 
 ## 💡 Exemple
 

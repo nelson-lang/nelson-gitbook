@@ -32,6 +32,10 @@ Nombre aléatoire.
 
  Les concepteurs du Mersenne Twister considèrent 5489 comme graine par défaut. Nelson utilise 5489 comme graine par défaut.
 
+ rand('state', k), rand('seed', k) et rand('twister', k) sont acceptés pour les anciens codes. Chaque option choisit un générateur différent, avec sa propre suite de nombres. s \= rand('state') renvoie l'état de ce générateur sans le choisir et rand('state', s) le restaure. Les autres options fonctionnent de la même manière.
+
+ Dès que l'une de ces syntaxes, ou celle de randn, est utilisée, rand et randn ont des états séparés : régler ou utiliser l'une ne change pas l'autre. randi et randperm utilisent l'état de rand. s \= rng et rng(s) sauvegardent et restaurent les deux états. rng('default') ou rng(seed, generator) revient au générateur commun à toutes ces fonctions et rng(seed) échoue jusque-là. Utilisez rng dans un nouveau code.
+
 
 == Bibliographie
 

@@ -24,6 +24,8 @@
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
 <pre class="syntax-block"><code class="language-matlab">R = set(h, property_name, value)
+set(h, s)
+set(h, names, values)
 </code></pre>
 </div>
 <div class="section">
@@ -46,6 +48,18 @@
 <td class="param-name">value</td>
 <td>une variable.</td>
 </tr>
+<tr>
+<td class="param-name">s</td>
+<td>une structure : les noms de champs sont des noms de propriétés, les valeurs des champs sont les valeurs.</td>
+</tr>
+<tr>
+<td class="param-name">names</td>
+<td>un tableau de cellules de N noms de propriétés (vecteurs de caractères ou chaînes scalaires).</td>
+</tr>
+<tr>
+<td class="param-name">values</td>
+<td>un tableau de cellules 1xN de valeurs pour tous les objets, ou MxN avec la ligne k pour le k-ième des M objets graphiques.</td>
+</tr>
 </table>
 </div>
 <div class="section">
@@ -67,6 +81,10 @@
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>Cette routine peut être utilisée pour modifier la valeur d'une propriété spécifiée d'un objet handle.</p>
+    <p>Pour les objets graphiques, set(h, s) affecte chaque champ de la structure s comme propriété. Avec un tableau de structures, chaque élément est appliqué tour à tour.</p>
+    <p>set(h, names, values) affecte les propriétés listées dans le tableau de cellules names avec les valeurs correspondantes.</p>
+    <p>Les propriétés sont appliquées dans l'ordre donné : Position donnée avant Units est convertie dans les nouvelles unités.</p>
+    <p>Les formes structure, cellules et nom/valeur peuvent être combinées dans un même appel.</p>
   </div>
 </div>
 <div class="section">
@@ -87,6 +105,10 @@
 <tr>
 <td class="version">1.0.0</td>
 <td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>set(h, s) et set(h, names, values) pour les objets graphiques.</td>
 </tr>
 </table>
 </div>

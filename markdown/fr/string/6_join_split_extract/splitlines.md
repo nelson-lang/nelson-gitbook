@@ -1,6 +1,6 @@
 # splitlines
 
-Decoupe le texte aux sauts de ligne.
+Découpe le texte aux sauts de ligne.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Decoupe le texte aux sauts de ligne.
 ## 📄 Description
 
 
-<b>splitlines</b> Decoupe le texte aux sauts de ligne.
+<b>splitlines</b> Découpe le texte aux sauts de ligne.
 
 ## 💡 Exemple
 

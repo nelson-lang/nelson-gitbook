@@ -21,6 +21,8 @@ Strings comparison.
 
 #strong[strcmp]; compares two strings.
 
+ Two character arrays are equal when they have the same size and the same characters, empty arrays included: #strong[strcmp('', char(zeros(1, 0)))]; is false. A string or a cell element is compared by its text alone.
+
 
 == Example
 
@@ -48,6 +50,7 @@ strcmp(C, 'C')
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [Character arrays compared with their size, every character included.],
 )
 
 // Author: Allan CORNET

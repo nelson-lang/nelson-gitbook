@@ -2,7 +2,7 @@
 
 = annotation <graphics:3_labels_styling.4_labels_annotations.annotation>
 
-Creer des annotations de figure.
+Créer des annotations de figure.
 
 == Syntaxe
 
@@ -18,8 +18,8 @@ Creer des annotations de figure.
 
 / lineType: 'line', 'arrow', 'doublearrow' ou 'textarrow'.
 / shapeType: 'rectangle', 'ellipse' ou 'textbox'.
-/ x, y: Vecteurs a deux elements qui definissent les coordonnees de debut et de fin.
-/ dim: Vecteur a quatre elements \[x y w h\].
+/ x, y: Vecteurs à deux éléments qui définissent les coordonnées de début et de fin.
+/ dim: Vecteur à quatre éléments \[x y w h\].
 / fig: Figure cible.
 
 == Argument de sortie
@@ -28,13 +28,13 @@ Creer des annotations de figure.
 
 == Description
 
-#strong[annotation]; cree des annotations dans les coordonnees de la figure. Les unites par defaut sont normalisees.
+#strong[annotation]; crée des annotations dans les coordonnées de la figure. Les unités par défaut sont normalisées.
 
- Les unites prises en charge sont 'normalized', 'inches', 'centimeters', 'characters', 'points' et 'pixels'.
+ Les unités prises en charge sont 'normalized', 'inches', 'centimeters', 'characters', 'points' et 'pixels'.
 
  Les rectangles et ellipses prennent en charge Position, Rotation, Units, Color, FaceColor, LineStyle et LineWidth. Rectangle prend aussi en charge FaceAlpha.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.annotation.properties>)[proprietes de annotation]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.annotation.properties>)[proprietes de annotation]; pour la liste complète des propriétés.
 
 
 == Exemples

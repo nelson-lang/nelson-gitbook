@@ -38,6 +38,7 @@ Functions for summarizing, exploring, ranking, and visualizing statistical data.
 - [ksdensity](1_descriptive_statistics_visualization/ksdensity.md) - Kernel smoothing function estimate.
 - [kurtosis](1_descriptive_statistics_visualization/kurtosis.md) - Kurtosis of a data set.
 - [mad](1_descriptive_statistics_visualization/mad.md) - Mean or median absolute deviation.
+- [mape](1_descriptive_statistics_visualization/mape.md) - Mean absolute percentage error.
 - [mean](1_descriptive_statistics_visualization/mean.md) - Mean of array elements.
 - [median](1_descriptive_statistics_visualization/median.md) - Median value of array elements.
 - [mode](1_descriptive_statistics_visualization/mode.md) - Most frequent values.
@@ -54,6 +55,7 @@ Functions for summarizing, exploring, ranking, and visualizing statistical data.
 - [qqplot](1_descriptive_statistics_visualization/qqplot.md) - Quantile-quantile plot.
 - [quantile](1_descriptive_statistics_visualization/quantile.md) - Quantiles of a data set.
 - [range](1_descriptive_statistics_visualization/range.md) - Range of values.
+- [rmse](1_descriptive_statistics_visualization/rmse.md) - Root mean square error.
 - [skewness](1_descriptive_statistics_visualization/skewness.md) - Skewness of a data set.
 - [std](1_descriptive_statistics_visualization/std.md) - Standard deviation
 - [tabulate](1_descriptive_statistics_visualization/tabulate.md) - Frequency table.

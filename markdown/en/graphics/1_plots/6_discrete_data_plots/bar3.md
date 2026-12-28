@@ -30,7 +30,9 @@ Display a 3-D vertical bar chart.
 
 <b>bar3</b> displays columns as 3-D cuboids. Matrix columns are shown along the x direction and matrix rows along the y direction. 
 
-Use <b>'grouped'</b> to group matrix columns at each row position and <b>'stacked'</b> to stack matrix columns at each row position.
+Use <b>'grouped'</b> to group matrix columns at each row position and <b>'stacked'</b> to stack matrix columns at each row position. 
+
+The x limits and ticks follow the columns and the y ticks the rows; the y and z limits and the z ticks stay automatic, so they follow the data and the size of the axes.
 
 ## 💡 Examples
 

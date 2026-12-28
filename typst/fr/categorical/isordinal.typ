@@ -2,7 +2,7 @@
 
 = isordinal <categorical:isordinal>
 
-Determiner si un tableau categoriel est ordinal.
+Déterminer si un tableau catégoriel est ordinal.
 
 == Syntaxe
 
@@ -10,22 +10,22 @@ Determiner si un tableau categoriel est ordinal.
 
 == Argument d'entrée
 
-/ A: Valeur d'entree.
+/ A: Valeur d'entrée.
 
 == Argument de sortie
 
-/ tf: Scalaire logique qui vaut #strong[true]; pour les tableaux categoriels ordinaux.
+/ tf: Scalaire logique qui vaut #strong[true]; pour les tableaux catégoriels ordinaux.
 
 == Description
 
-#strong[isordinal]; retourne #strong[true]; lorsque #strong[A]; est categoriel et que l'ordre des categories est significatif.
+#strong[isordinal]; retourne #strong[true]; lorsque #strong[A]; est catégoriel et que l'ordre des catégories est significatif.
 
- Les tableaux ordinaux prennent en charge les comparaisons relationnelles basees sur l'ordre des categories.
+ Les tableaux ordinaux prennent en charge les comparaisons relationnelles basées sur l'ordre des catégories.
 
 
 == Exemple
 
-Creer puis tester un tableau ordinal.
+Créer puis tester un tableau ordinal.
 
 ``````matlab
 A = categorical({'low','high'}, {'low','high'}, 'Ordinal', true); tf = isordinal(A)

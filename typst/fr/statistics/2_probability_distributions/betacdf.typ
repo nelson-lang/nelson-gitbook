@@ -2,7 +2,7 @@
 
 = betacdf <statistics:2_probability_distributions.betacdf>
 
-Fonction de repartition beta
+Fonction de répartition beta
 
 == Syntaxe
 
@@ -11,17 +11,17 @@ Fonction de repartition beta
 
 == Argument d'entrée
 
-/ x: tableau numerique reel.
-/ a: premier parametre de forme positif.
-/ b: second parametre de forme positif.
+/ x: tableau numérique réel.
+/ a: premier paramètre de forme positif.
+/ b: second paramètre de forme positif.
 
 == Argument de sortie
 
-/ p: probabilites cumulees ou de queue superieure.
+/ p: probabilités cumulées ou de queue supérieure.
 
 == Description
 
-#strong[betacdf]; calcule par defaut les probabilites de queue inferieure beta et les probabilites de queue superieure avec #strong['upper'];.
+#strong[betacdf]; calculé par défaut les probabilités de queue inférieure beta et les probabilités de queue supérieure avec #strong['upper'];.
 
 
 == Exemple

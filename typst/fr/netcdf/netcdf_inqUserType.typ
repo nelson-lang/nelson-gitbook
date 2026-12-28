@@ -10,20 +10,20 @@ Retourne les informations d'un type utilisateur netCDF.
 
 == Argument d'entrée
 
-/ ncid: Identifiant numerique d'un fichier ou groupe netCDF ouvert.
-/ xtype: Constante numerique de type netCDF.
+/ ncid: Identifiant numérique d'un fichier ou groupe netCDF ouvert.
+/ xtype: Constante numérique de type netCDF.
 / typeName: Nom du type utilisateur netCDF.
 / baseType: Type de base d'un type utilisateur netCDF.
 
 == Argument de sortie
 
-/ \[name, size, baseType, nfields, classid\]: Valeur retournee par la syntaxe indiquee ci-dessus.
+/ \[name, size, baseType, nfields, classid\]: Valeur retournée par la syntaxe indiquée ci-dessus.
 
 == Description
 
-netcdf.inqUserType expose une operation bas niveau de la bibliotheque netCDF.
+netcdf.inqUserType expose une opération bas niveau de la bibliothèque netCDF.
 
- Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+ Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 
 == Exemple

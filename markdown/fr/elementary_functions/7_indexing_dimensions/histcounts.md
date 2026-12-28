@@ -11,22 +11,22 @@ Comptage par classes d'histogramme.
 
 ## 📥 Argument d'entrée
 
-- X - tableau numerique ou logique contenant les donnees a repartir en classes.
-- nbins - scalaire entier positif : nombre de classes demande.
-- edges - vecteur numerique strictement croissant definissant les bornes des classes.
+- X - tableau numérique ou logique contenant les données a répartir en classes.
+- nbins - scalaire entier positif : nombre de classes demandé.
+- edges - vecteur numérique strictement croissant définissant les bornes des classes.
 
 ## 📤 Argument de sortie
 
 - N - vecteur ligne des effectifs par classe.
-- edges - bornes de classes utilisees pour le comptage.
-- bin - tableau de meme taille que X contenant l'indice de classe de chaque element.
+- edges - bornes de classes utilisées pour le comptage.
+- bin - tableau de même taille que X contenant l'indice de classe de chaque élément.
 
 ## 📄 Description
 
 
-histcounts compte les elements de X qui appartiennent a des classes consecutives d'histogramme. 
+histcounts compte les éléments de X qui appartiennent à des classes consécutives d'histogramme. 
 
-Vous pouvez specifier un nombre de classes ou un vecteur de bornes strictement croissantes. La derniere classe inclut sa borne droite.
+Vous pouvez spécifier un nombre de classes ou un vecteur de bornes strictement croissantes. La dernière classe inclut sa borne droite.
 
 ## Fonction(s) utilisée(s)
 

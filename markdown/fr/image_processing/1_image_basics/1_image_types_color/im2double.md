@@ -22,11 +22,11 @@ Convertit une image en précision double.
 
 Pour une image indexée, <b>IM = im2double(I, 'indexed')</b> convertit également l'image I en précision double, mais ajoute un décalage de 1 aux valeurs de pixels lors de la conversion depuis les types entiers. 
 
-Les images indexees peuvent etre des tableaux uint8, uint16, double, single ou logical.
+Les images indexées peuvent être des tableaux uint8, uint16, double, single ou logical.
 
 ## 💡 Exemple
 
-Convertir une image uint8 en precision double
+Convertir une image uint8 en précision double
 
 ```matlab
 I=reshape(uint8(linspace(1,255,100)),[10 10]);

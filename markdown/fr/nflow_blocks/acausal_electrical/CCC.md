@@ -4,7 +4,7 @@
 <p align="center">
 <img src="CCC.svg" width="192"/>
 </p>
-Source de courant commandee en courant : i\_pn = gain i\_cp (la branche de mesure cp-cn est un court-circuit).
+Source de courant commandée en courant : i\_pn = gain i\_cp (la branche de mesure cp-cn est un court-circuit).
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Source de courant commandee en courant : i\_pn = gain i\_cp (la branche de mesur
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 4 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+- broches physiques - 4 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ Source de courant commandee en courant : i\_pn = gain i\_cp (la branche de mesur
 ## 📄 Description
 
 
-Composant acausal (Electrique (acausal)). Source de courant commandee en courant : i\_pn = gain i\_cp (la branche de mesure cp-cn est un court-circuit). 
+Composant acausal (Électrique (acausal)). Source de courant commandée en courant : i\_pn = gain i\_cp (la branche de mesure cp-cn est un court-circuit). 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Electrique (acausal) | 
+| Bibliothèque | Électrique (acausal) | 
 | Type | <code>CCC</code> | 
-| Libelle | CCC | 
-| Solveur | Abaisse vers <code>physicalIsland</code>. Solveur de reference <code>dae</code> (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | CCC | 
+| Solveur | Abaisse vers <code>physicalIsland</code>. Solveur de référence <code>dae</code> (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_electrical/library.json`
  

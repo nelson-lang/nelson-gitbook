@@ -15,39 +15,39 @@ Lever une erreur.
 
 == Argument d'entrée
 
-/ id: une chaine : identifiant d'erreur.
-/ msg: une chaine : message ou format.
-/ A: valeurs utilisees pour formater le message.
+/ id: une chaîne : identifiant d'erreur.
+/ msg: une chaîne : message ou format.
+/ A: valeurs utilisées pour formater le message.
 / error\_structure: structure scalaire avec les champs message, identifier ou stack.
 / correction: un objet nelson.lang.correction.
 
 == Description
 
-#strong[error]; arrete l'execution du script en cours.
+#strong[error]; arrête l'exécution du script en cours.
 
- #strong[error('')]; sera ignoree et le script continuera a s'executer.
+ #strong[error('')]; sera ignorée et le script continuera a s'exécuter.
 
- #strong[error(msg, A, ...)]; et #strong[error(id, msg, A, ...)]; formatent le message avec les memes regles que #strong[sprintf];.
+ #strong[error(msg, A, ...)]; et #strong[error(id, msg, A, ...)]; formatent le message avec les mêmes règles que #strong[sprintf];.
 
- #strong[error(error\_structure)]; accepte une structure scalaire. Les champs absents sont traites comme des valeurs vides, et les champs supplementaires sont ignores.
+ #strong[error(error\_structure)]; accepte une structure scalaire. Les champs absents sont traités comme des valeurs vides, et les champs supplémentaires sont ignorés.
 
- Quand #strong[error\_structure.stack]; est fourni, seuls les champs #strong[file];, #strong[name]; et #strong[line]; sont utilises. Les champs supplementaires de stack sont ignores. Les valeurs non entieres de #strong[line]; utilisent leur partie reelle entiere ; les valeurs numeriques invalides utilisent #strong[0];.
+ Quand #strong[error\_structure.stack]; est fourni, seuls les champs #strong[file];, #strong[name]; et #strong[line]; sont utilisés. Les champs supplémentaires de stack sont ignorés. Les valeurs non entières de #strong[line]; utilisent leur partie réelle entière ; les valeurs numériques invalides utilisent #strong[0];.
 
- #strong[error(correction, ...)]; conserve l'objet de correction dans la MException levee.
+ #strong[error(correction, ...)]; conserve l'objet de correction dans la MException levée.
 
- L'identifiant inclut un ou plusieurs champs composants et un champ mnemonique (exemple : 'nelson:matrix:empty').
+ L'identifiant inclut un ou plusieurs champs composants et un champ mnémonique (exemple : 'nelson:matrix:empty').
 
- #strong[Comment construire un identifiant d'erreur.]; Un identifiant s'ecrit #strong[composant:mnemonique];, avec un ou plusieurs champs composants suivis d'un mnemonique, chaque champ commencant par une lettre et ne contenant que des lettres, des chiffres ou des tirets bas, separes par des deux-points (exemple : 'Nelson:elementary\_functions:notFinite'). Les identifiants leves par Nelson lui-meme utilisent #strong[Nelson]; comme premier composant ; dans votre propre code, utilisez un composant de votre choix (par exemple le nom de votre module ou de votre boite a outils).
+ #strong[Comment construire un identifiant d'erreur.]; Un identifiant s'écrit #strong[composant:mnemonique];, avec un ou plusieurs champs composants suivis d'un mnémonique, chaque champ commençant par une lettre et ne contenant que des lettres, des chiffres ou des tirets bas, séparés par des deux-points (exemple : 'Nelson:elementary\_functions:notFinite'). Les identifiants levés par Nelson lui-même utilisent #strong[Nelson]; comme premier composant ; dans votre propre code, utilisez un composant de votre choix (par exemple le nom de votre module ou de votre boîte a outils).
 
- Quelques regles gardent les identifiants utiles :
+ Quelques règles gardent les identifiants utiles :
 
- - Le composant devrait pointer vers la zone qui leve l'erreur (un module, une classe ou un nom de fonction) ; le mnemonique devrait nommer la verification precise en camelCase (exemple : 'mustBeFinite', 'tooManyInputs').
+ - Le composant devrait pointer vers la zone qui lève l'erreur (un module, une classe ou un nom de fonction) ; le mnémonique devrait nommer la vérification précise en camelCase (exemple : 'mustBeFinite', 'tooManyInputs').
 
  - Pour les erreurs qui peuvent survenir partout (nombre d'arguments, indexation, forme de valeur attendue), un identifiant court a deux champs suffit (exemple : 'Nelson:tooManyInputs', 'Nelson:badsubscript').
 
- - Donnez a un identifiant un seul texte de message : un identifiant reutilise avec plusieurs messages differents ne peut pas etre traduit et est retire du catalogue de messages.
+ - Donnez a un identifiant un seul texte de message : un identifiant réutilise avec plusieurs messages différents ne peut pas être traduit et est retiré du catalogue de messages.
 
- - Reutilisez un identifiant existant pour la meme condition plutot que de creer un quasi-doublon, et gardez le mnemonique stable et descriptif (n'y encodez pas une valeur d'execution).
+ - Réutilisez un identifiant existant pour la même condition plutôt que de créer un quasi-doublon, et gardez le mnémonique stable et descriptif (n'y encodez pas une valeur d'exécution).
 
 
 == Exemples

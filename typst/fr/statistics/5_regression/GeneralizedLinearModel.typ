@@ -2,7 +2,7 @@
 
 = GeneralizedLinearModel <statistics:5_regression.GeneralizedLinearModel>
 
-Modele de regression lineaire generalisee.
+Modèle de régression linéaire généralisée.
 
 == Syntaxe
 
@@ -12,20 +12,20 @@ Modele de regression lineaire generalisee.
 
 == Argument d'entrée
 
-/ X: matrice numerique : les lignes sont les observations et les colonnes sont les predicteurs.
-/ y: vecteur numerique : reponses, une valeur pour chaque ligne de X.
-/ Name, Value: arguments nom-valeur optionnels acceptes par la fonction d'ajustement correspondante.
+/ X: matrice numérique : les lignes sont les observations et les colonnes sont les prédicteurs.
+/ y: vecteur numérique : réponses, une valeur pour chaque ligne de X.
+/ Name, Value: arguments nom-valeur optionnels acceptés par la fonction d'ajustement correspondante.
 
 == Argument de sortie
 
-/ mdl: objet modele de regression renvoye par la fonction d'ajustement.
-/ yfit: reponses predites pour de nouvelles observations.
+/ mdl: objet modèle de régression renvoyé par la fonction d'ajustement.
+/ yfit: réponses prédites pour de nouvelles observations.
 
 == Description
 
-GeneralizedLinearModel stocke un modele lineaire generalise ajuste a partir de predicteurs et d'une reponse.
+GeneralizedLinearModel stocke un modèle linéaire generalise ajuste à partir de prédicteurs et d'une réponse.
 
- Creez cet objet avec fitglm. Utilisez predict pour evaluer les reponses ajustees pour de nouveaux predicteurs.
+ Créez cet objet avec fitglm. Utilisez predict pour évaluer les réponses ajustées pour de nouveaux prédicteurs.
 
 
 == Fonction(s) utilisée(s)
@@ -34,7 +34,7 @@ fitglm predict
 
 == Exemple
 
-Ajuster un modele lineaire generalise et predire deux reponses.
+Ajuster un modèle linéaire generalise et prédire deux réponses.
 
 ``````matlab
 X = [1 1; 2 1; 3 2; 4 3; 5 3; 6 4];

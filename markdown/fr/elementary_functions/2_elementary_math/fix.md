@@ -19,7 +19,7 @@ Arrondir vers zéro
 
 <b>fix</b> renvoie une matrice d'entiers obtenue en arrondissant chaque élément vers zéro. 
 
-Les entrees sparse single et sparse single complexes sont prises en charge. Seules les entrees non nulles stockees sont arrondies et le resultat conserve le stockage sparse.
+Les entrées sparse single et sparse single complexes sont prises en charge. Seules les entrées non nulles stockées sont arrondies et le résultat conserve le stockage sparse.
 
 ## 💡 Exemples
 
@@ -28,7 +28,7 @@ Les entrees sparse single et sparse single complexes sont prises en charge. Seul
 ```matlab
 fix(pi)
 ```
-Arrondi vers zero d'une matrice sparse single.
+Arrondi vers zéro d'une matrice sparse single.
 
 ```matlab
 S = sparse(single([1.2 0; -2.7 3.1]));
@@ -45,7 +45,7 @@ C = fix(S)
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
-| 2.0.0   | prise en charge des entrees sparse single et sparse single complexes. |
+| 2.0.0   | prise en charge des entrées sparse single et sparse single complexes. |
 
 <!--
 ## 👤 Auteur

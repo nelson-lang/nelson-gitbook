@@ -94,7 +94,8 @@ M = contour(...)
     <p>
       <b>contour(X, Y, Z)</b> permet à l'utilisateur de spécifier les coordonnées x et y correspondant aux valeurs de la matrice Z. Cela permet un contrôle plus précis du positionnement du tracé de contours sur le plan x-y.</p>
     <p>Les matrices X et Y fournissent les coordonnées, tandis que Z contient les valeurs de hauteur pour générer le tracé de contours.</p>
-    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.contour.properties.html">proprietes de contour</a> pour la liste complete des proprietes.</p>
+    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.contour.properties.html">proprietes de contour</a> pour la liste complète des propriétés.</p>
+    <p>Les axes gardent des limites ajustées aux données : <b>XLimitMethod</b>, <b>YLimitMethod</b> et <b>ZLimitMethod</b> valent <b>tight</b>, et les limites couvrent la grille des données, pas seulement les lignes tracées.</p>
   </div>
 </div>
 <div class="section">
@@ -153,7 +154,7 @@ M = contour(...)
 <img src="./contour_nan.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Lignes de contour avec etiquettes.</div>
+<div class="example-title">Lignes de contour avec étiquettes.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">[X, Y, Z] = peaks;
 
@@ -189,7 +190,7 @@ clabel(C, h);</code></pre>
 </tr>
 <tr>
 <td class="version">--</td>
-<td>Ajout de la propriete BeingDeleted.</td>
+<td>Ajout de la propriété BeingDeleted.</td>
 </tr>
 </table>
 </div>

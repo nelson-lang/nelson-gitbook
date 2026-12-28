@@ -12,7 +12,7 @@ Test exact de Fisher pour un tableau 2 par 2.
 
 == Description
 
-#strong[fishertest]; effectue le test exact de Fisher pour un tableau de contingence 2 par 2. L'entree peut etre une matrice numerique ou une table contenant des effectifs entiers non negatifs.
+#strong[fishertest]; effectue le test exact de Fisher pour un tableau de contingence 2 par 2. L'entrée peut être une matrice numérique ou une table contenant des effectifs entiers non négatifs.
 
  Les arguments nom-valeur incluent #strong[Alpha]; et #strong[Tail];. La sortie #strong[stats]; contient #strong[OddsRatio]; et #strong[ConfidenceInterval];.
 

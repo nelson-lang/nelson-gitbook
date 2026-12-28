@@ -20,11 +20,11 @@ NFlow est actuellement publié en version **1.0.0-beta.1** : fonctionnel et test
 - [nflow_tutorial_first_model](1_nflow_tutorial_first_model.md) - Tutoriel 1 sur 3 : construire, câbler et exécuter un premier modèle nflow.
 - [nflow_tutorial_continuous](2_nflow_tutorial_continuous.md) - Tutoriel 2 sur 3 : simuler un système continu et choisir un solveur.
 - [nflow_tutorial_dashboard](3_nflow_tutorial_dashboard.md) - Tutoriel 3 sur 3 : ajouter des commandes dashboard interactives et exécuter en temps réel.
-- [nflow](nflow.md) - Lance l'editeur nflow, eventuellement sur un fichier modele.
+- [nflow](nflow.md) - Lance l'éditeur nflow, éventuellement sur un fichier modèle.
 - [nflow_dashboard](nflow_dashboard.md) - Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs.
 - [nflow_multirate](nflow_multirate.md) - Exécuter des blocs à des cadences différentes (multi-rate).
-- [nflow_solvers](nflow_solvers.md) - Choisir comment un diagramme est integre (choix du solveur).
+- [nflow_solvers](nflow_solvers.md) - Choisir comment un diagramme est intégré (choix du solveur).
 - [nflow_wire_editing](nflow_wire_editing.md) - Routage et édition des fils dans l'éditeur nflow.
 - [nflow_workspace](nflow_workspace.md) - Utiliser l'espace de travail de l'éditeur nflow.
-- [open_system](open_system.md) - Ouvre l'éditeur nflow sur un modèle, un fichier modèle ou une archive SSP.
+- [open_system](open_system.md) - Ouvre l'éditeur nflow sur un modèle, un fichier modèle ou un fichier qu'un importeur convertit en modèle.
 

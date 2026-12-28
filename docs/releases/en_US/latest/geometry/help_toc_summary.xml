@@ -19,6 +19,7 @@
       <keyword name="dsearchn" link="dsearchn.html" description="Nearest point search"/>
       <keyword name="ellipse1" link="ellipse1.html" description="Points on a small ellipse on a sphere."/>
       <keyword name="griddata" link="griddata.html" description="Interpolate scattered data"/>
+      <keyword name="inpolygon" link="inpolygon.html" description="Points inside or on the edge of a polygon."/>
       <keyword name="nsidedpoly" link="nsidedpoly.html" description="Create a regular polygon."/>
       <keyword name="polyarea" link="polyarea.html" description="Area of a polygon."/>
       <keyword name="polyshape" link="polyshape.html" description="Create a polygon."/>

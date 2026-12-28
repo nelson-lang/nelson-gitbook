@@ -24,7 +24,9 @@ Create timetable from variables and row times.
 
 Row times can be provided as the first input or with the <b>'RowTimes'</b> name-value argument. 
 
-Variable names, dimension names, description, user data, and custom properties are stored in <b>TT.Properties</b>.
+Variable names, dimension names, description, user data, and custom properties are stored in <b>TT.Properties</b>. 
+
+Row times may also be real <b>double</b> or <b>single</b> numbers (distance, depth, ...), given with the <b>RowTimes</b> name-value argument, or produced by a numeric <b>StartTime</b> or <b>TimeStep</b> (<b>timetable(x, 'SampleRate', 100, 'StartTime', 1)</b> gives 1, 1.01, 1.02, ...). A numeric subscript stays a row position: use <b>labels</b> to select rows by their numeric row times (<b>TT(labels(3), :)</b>). The first positional input must still be a datetime or duration vector.
 
 ## 💡 Example
 

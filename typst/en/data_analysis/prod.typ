@@ -27,6 +27,8 @@ Product of array elements.
 
 #strong[R \= prod(M)]; returns the product of the array elements of M.
 
+ With #strong['native'];, integer values are multiplied in their own class, in index order, and each partial product saturates to the range of that class: #strong[prod(int8(\[100 2 -1\]), 'native')]; returns -127.
+
 
 == Example
 

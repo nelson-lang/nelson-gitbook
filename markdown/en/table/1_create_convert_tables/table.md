@@ -44,6 +44,8 @@ To access data in a table, use the following methods:
 
 - Parentheses (T(rows, vars)) to return a subset of the table. 
 
+<b>T.varname = value</b> replaces or creates a variable: <b>value</b> must have one row per table row, and any number of columns. <b>T.varname = []</b> deletes the variable; another empty value, such as <b>''</b>, does not. 
+
  
 
 <b>T = table(var1, ..., varN)</b> creates a table from the specified input variables<b>var1,...,varN</b>. 

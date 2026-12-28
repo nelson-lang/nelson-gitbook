@@ -10,6 +10,7 @@ enregistrer des variables de l'espace de travail dans un fichier .nh5 ou .mat
 - save(filename, '-mat', ...)
 - save(filename, '-nh5', ...)
 - save(filename, '-nocompression', ...)
+- save(filename, '-struct', s, field1, ..., fieldN)
 
 ## 📥 Argument d'entrée
 
@@ -26,7 +27,9 @@ enregistrer des variables de l'espace de travail dans un fichier .nh5 ou .mat
 
 <b>save</b> sauvegarde les variables de l'espace de travail dans un fichier .nh5 ou .mat. 
 
-Les objets classdef valeur et les objets handle classdef peuvent etre sauvegardes si leur definition de classe est disponible dans le chemin lors du chargement du fichier.
+Les objets classdef valeur et les objets handle classdef peuvent être sauvegardés si leur définition de classe est disponible dans le chemin lors du chargement du fichier. 
+
+<b>save(filename, '-struct', s, champ1, ..., champN)</b> sauvegarde les champs de la variable structure scalaire <b>s</b> comme des variables séparées ; sans noms de champs, tous les champs sont sauvegardés. Avec <b>-struct</b>, les noms donnés sont des noms de champs.
 
 ## 💡 Exemples
 
@@ -109,6 +112,7 @@ coordinates = [loaded.point.X, loaded.point.Y]
 | ------- | --------------- |
 | 1.0.0   | version initiale |
 | 2.0.0   | comportement de sauvegarde des objets classdef documente |
+| 2.0.0   | option '-struct' ajoutée. |
 
 <!--
 ## 👤 Auteur

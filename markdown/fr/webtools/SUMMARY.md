@@ -2,6 +2,7 @@
   - [checkupdate](checkupdate.md)
   - [repo](repo.md)
   - [urlencode](urlencode.md)
+  - [webREST](webREST.md)
   - [weboptions](weboptions.md)
   - [webread](webread.md)
   - [websave](websave.md)

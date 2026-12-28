@@ -1,6 +1,6 @@
 # spfun
 
-Applique une fonction aux elements non nuls d'une matrice sparse.
+Applique une fonction aux éléments non nuls d'une matrice sparse.
 
 ## 📝 Syntaxe
 
@@ -13,14 +13,14 @@ Applique une fonction aux elements non nuls d'une matrice sparse.
 
 ## 📤 Argument de sortie
 
-- R - une matrice sparse de meme taille et de memes positions non nulles que <b>S</b>, dont les valeurs sont <b>fun</b> appliquee aux valeurs non nulles de <b>S</b>.
+- R - une matrice sparse de même taille et de mêmes positions non nulles que <b>S</b>, dont les valeurs sont <b>fun</b> appliquée aux valeurs non nulles de <b>S</b>.
 
 ## 📄 Description
 
 
-<b>spfun</b> evalue <b>fun</b> uniquement sur les elements non nuls de <b>S</b>, ce qui evite d'appliquer la fonction aux nombreux zeros stockes et preserve la structure sparse. 
+<b>spfun</b> évalue <b>fun</b> uniquement sur les éléments non nuls de <b>S</b>, ce qui évite d'appliquer la fonction aux nombreux zéros stockés et préserve la structure sparse. 
 
-Le handle de fonction doit accepter et retourner un vecteur colonne de meme longueur. Toute valeur nulle produite est retiree du resultat sparse.
+Le handle de fonction doit accepter et retourner un vecteur colonne de même longueur. Toute valeur nulle produite est retirée du résultat sparse.
 
 ## 💡 Exemples
 

@@ -31,32 +31,32 @@
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p><b>nelson-format</b> formate les fichiers source Nelson depuis la ligne de commande.</p>
-    <p>Les fichiers sont formates sur place par defaut. Le formateur traite uniquement les fichiers avec l'extension <b>.m</b>.</p>
-    <p><b>--include-subfolders</b> active le formatage recursif quand un dossier est passe en entree.</p>
-    <p><b>--indent-size</b> definit la taille d'indentation. La valeur par defaut est <b>2</b>.</p>
-    <p><b>--full-format</b> active ou desactive le formatage complet. La valeur par defaut est <b>true</b>. Mettre <b>false</b> pour modifier uniquement l'indentation de debut de ligne.</p>
-    <p><b>--config</b> charge un fichier de configuration JSON. Sans cette option, <b>nelson-format</b> cherche <b>nelson-format.json</b> depuis les chemins d'entree puis depuis le dossier courant.</p>
-    <p><b>--check</b> signale les fichiers qui changeraient sans les ecrire.</p>
+    <p>Les fichiers sont formatés sur place par défaut. Le formateur traite uniquement les fichiers avec l'extension <b>.m</b>.</p>
+    <p><b>--include-subfolders</b> active le formatage récursif quand un dossier est passé en entrée.</p>
+    <p><b>--indent-size</b> définit la taille d'indentation. La valeur par défaut est <b>2</b>.</p>
+    <p><b>--full-format</b> active ou désactive le formatage complet. La valeur par défaut est <b>true</b>. Mettre <b>false</b> pour modifier uniquement l'indentation de début de ligne.</p>
+    <p><b>--config</b> charge un fichier de configuration JSON. Sans cette option, <b>nelson-format</b> cherche <b>nelson-format.json</b> depuis les chemins d'entrée puis depuis le dossier courant.</p>
+    <p><b>--check</b> signale les fichiers qui changeraient sans les écrire.</p>
     <p>Les blocs sur une seule ligne conservent leurs instructions d'ouverture et de fermeture sans modifier l'indentation des lignes suivantes. Les indexations utilisant <b>end</b> restent distinctes des fermetures de blocs.</p>
-    <p>Les clauses catch sur une ligne conservent le separateur apres la variable d'exception facultative, notamment dans <b>catch err, value = err.message;</b>.</p>
-    <p>Les cles de configuration supportees sont <b>indentSize</b>, <b>fullFormat</b>, <b>includeSubfolders</b> et <b>excludePathContains</b>. Les options de ligne de commande remplacent les valeurs chargees depuis JSON.</p>
-    <p>Les fichiers listes par <b>nelson-format-ignore.json</b> ou par <b>excludePathContains</b> dans <b>nelson-format.json</b> sont ignores.</p>
-    <p>Le code retour <b>0</b> signifie succes ou aucun changement requis, <b>1</b> signifie que <b>--check</b> a trouve des fichiers qui changeraient, et <b>2</b> signifie une erreur d'usage, d'entree, de lecture/ecriture ou interne.</p>
-    <p>Le formatage complet preserve les references aux packages, aux membres et aux champs dynamiques comme <b>package.function(value.(name))</b>. Les noms contextuels des blocs de classe restent des identifiants ordinaires dans les instructions executables.</p>
+    <p>Les clauses catch sur une ligne conservent le séparateur après la variable d'exception facultative, notamment dans <b>catch err, value = err.message;</b>.</p>
+    <p>Les clés de configuration supportées sont <b>indentSize</b>, <b>fullFormat</b>, <b>includeSubfolders</b> et <b>excludePathContains</b>. Les options de ligne de commande remplacent les valeurs chargées depuis JSON.</p>
+    <p>Les fichiers listes par <b>nelson-format-ignore.json</b> ou par <b>excludePathContains</b> dans <b>nelson-format.json</b> sont ignorés.</p>
+    <p>Le code retour <b>0</b> signifie succès ou aucun changement requis, <b>1</b> signifie que <b>--check</b> a trouve des fichiers qui changeraient, et <b>2</b> signifie une erreur d'usage, d'entrée, de lecture/écriture ou interne.</p>
+    <p>Le formatage complet préserve les références aux packages, aux membres et aux champs dynamiques comme <b>package.function(value.(name))</b>. Les noms contextuels des blocs de classe restent des identifiants ordinaires dans les instructions exécutables.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Formatter recursivement tous les fichiers Nelson d'un dossier.</div>
+<div class="example-title">Formatter récursivement tous les fichiers Nelson d'un dossier.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">nelson-format --include-subfolders true modules/interpreter/functions</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Verifier qu'un fichier est deja formate.</div>
+<div class="example-title">Vérifier qu'un fichier est déjà formaté.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">nelson-format --check myfile.m</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>

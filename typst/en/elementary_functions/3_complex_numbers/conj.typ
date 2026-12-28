@@ -20,6 +20,8 @@ Complex conjugate
 
 #strong[conj]; returns the complex conjugate.
 
+ For a #strong[tf];, #strong[ss];, or #strong[zpk]; model, #strong[conj]; returns the model with conjugate coefficients.
+
 
 == Example
 

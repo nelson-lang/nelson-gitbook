@@ -2,7 +2,7 @@
 
 = histcounts <categorical:histcounts>
 
-Compter les valeurs categorielles pour des resumes de type histogramme.
+Compter les valeurs catégorielles pour des resumes de type histogramme.
 
 == Syntaxe
 
@@ -10,22 +10,22 @@ Compter les valeurs categorielles pour des resumes de type histogramme.
 
 == Argument d'entrée
 
-/ A: Tableau categoriel d'entree.
+/ A: Tableau catégoriel d'entrée.
 
 == Argument de sortie
 
-/ counts: Comptes pour chaque categorie, dans l'ordre des categories.
+/ counts: Comptes pour chaque catégorie, dans l'ordre des catégories.
 
 == Description
 
-#strong[histcounts]; retourne les comptes de categories d'un tableau categoriel.
+#strong[histcounts]; retourne les comptes de catégories d'un tableau catégoriel.
 
- Le resultat est equivalent a #strong[countcats(A)];; les elements non definis sont ignores.
+ Le résultat est équivalent à #strong[countcats(A)];; les éléments non définis sont ignorés.
 
 
 == Exemple
 
-Compter les valeurs de chaque categorie.
+Compter les valeurs de chaque catégorie.
 
 ``````matlab
 A = categorical({'red','blue','red'}); counts = histcounts(A)

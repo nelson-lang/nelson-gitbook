@@ -9,15 +9,15 @@ Construire et empaqueter une application macOS native.
 ## 📄 Description
 
 
-Ce tutoriel s'execute sous macOS avec les outils Apple en ligne de commande installes. Il construit une application graphique, cree un .pkg produit natif contenant son runtime minimal prive et verifie le contenu du paquet. Executer les blocs dans une meme session Nelson. 
+Ce tutoriel s'exécute sous macOS avec les outils Apple en ligne de commande installés. Il construit une application graphique, crée un .pkg produit natif contenant son runtime minimal privé et vérifie le contenu du paquet. Exécuter les blocs dans une même session Nelson. 
 
-Ouvrir le .pkg genere depuis Finder pour une installation normale. La cible par defaut est /Applications/MacGraphDemo et peut demander une autorisation administrateur. Pour un test automatise, choisir un DefaultInstallationDir absolu isole et appeler /usr/sbin/installer avec une cible appropriee. 
+Ouvrir le .pkg génère depuis Finder pour une installation normale. La cible par défaut est /Applications/MacGraphDemo et peut demander une autorisation administrateur. Pour un test automatise, choisir un DefaultInstallationDir absolu isole et appeler /usr/sbin/installer avec une cible appropriée. 
 
-L'application graphique installee est un bundle .app. Son runtime prive contient les dylib, bundles de frameworks, plugins Qt de plateforme, images et icones ainsi que les ressources Nelson selectionnes. L'application n'a besoin ni de ses sources .m ni du module compiler a l'execution. 
+L'application graphique installée est un bundle .app. Son runtime privé contient les dylib, bundles de frameworks, plugins Qt de plateforme, images et icônes ainsi que les ressources Nelson sélectionnés. L'application n'a besoin ni de ses sources .m ni du module compiler à l'exécution. 
 
-Le paquet produit ici n'est pas signe. Les signatures ad hoc locales des binaires reecrits ne remplacent pas une signature Developer ID Application ou Developer ID Installer. Une distribution hors de la machine locale requiert le processus Apple de signature et notarisation adapte ; ce tutoriel ne revendique pas une validation Gatekeeper. 
+Le paquet produit ici n'est pas signé. Les signatures ad hoc locales des binaires réécrits ne remplacent pas une signature Developer ID Application ou Developer ID Installer. Une distribution hors de la machine locale requiert le processus Apple de signature et notarisation adapté ; ce tutoriel ne revendique pas une validation Gatekeeper. 
 
-Utiliser RuntimeDelivery='none' lorsqu'un runtime compatible est installe separement. compiler.runtime.customInstaller cree son .pkg de runtime partage natif. Le telechargement web automatique est indisponible.
+Utiliser RuntimeDelivery='none' lorsqu'un runtime compatible est installé séparément. compiler.runtime.customInstaller crée son .pkg de runtime partage natif. Le téléchargement web automatique est indisponible.
 
 ## 💡 Exemples
 
@@ -42,7 +42,7 @@ filewrite(entry,[ ...
 result = compiler.build.standaloneApplication(entry, ...
   'OutputDir', fullfile(work, 'build'));
 ```
-Creer et inspecter le paquet
+Créer et inspecter le paquet
 
 ```matlab
 options = compiler.package.InstallerOptions(result, ...
@@ -59,7 +59,7 @@ if status ~= 0 || ~contains(listing, '.app/Contents/MacOS')
 end
 disp(package);
 ```
-Creer le paquet du runtime partage
+Créer le paquet du runtime partagé
 
 ```matlab
 compiler.runtime.customInstaller('Mac Graph Runtime', result, ...

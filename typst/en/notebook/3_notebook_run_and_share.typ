@@ -14,7 +14,7 @@ A Notebook document is more than an editor view. The same file runs from the com
 
  #strong[Run without the editor];
 
- #strong[notebook(filename)]; runs a document without opening it: it reads the code of each code cell, in order, and evaluates it against the base workspace, exactly as the editor would. #strong[run(filename)]; on a #strong[.nlx]; file does the same. This is how a document runs from nelson-cli or in a batch job, where no editor is available. The text blocks, headings, equations and controls are skipped; only the code cells run.
+ #strong[notebook(filename)]; runs a document without opening it: it reads the code of each code cell, in order, and evaluates it against the base workspace, exactly as the editor would. #strong[run(filename)]; on a #strong[.nlx]; file does the same. This is how a document runs from nelson-cli or in a batch job, where no editor is available. Each control first assigns its variable with its saved value, except a variable selector, which is applied just before the next code cell; the text blocks, headings and equations are skipped.
 
  #strong[The .nlx container];
 
@@ -27,6 +27,8 @@ A Notebook document is more than an editor view. The same file runs from the com
  #strong[Export and import];
 
  From the #strong[Export]; menu a document is written as #strong[HTML];, #strong[Markdown];, #strong[Word (.docx)]; or a #strong[Jupyter notebook (.ipynb)];, and #strong[Save as Script]; writes the plain-text #strong[.m]; form. #strong[Open]; reads a #strong[.nlx]; document, a plain #strong[.m]; script or a #strong[.ipynb]; notebook back into the editor.
+
+ The exports look like the editor: each control keeps its label, its variable and its current value (slider position, ticked box, chosen item, color swatch), equations are typeset, and formatted text, tables and check lists are kept. #strong[PDF \/ Print]; opens the print dialog, where #strong[Save as PDF]; writes the file. When #strong[Hide code]; is on, the HTML, PDF, Markdown and Word exports show only the results, which makes a report. Files are named after the document, errors are exported with the results, and a Jupyter notebook written by Nelson opens back with its controls.
 
  #strong[Check that a document runs top to bottom];
 

@@ -5,6 +5,7 @@ Create calendar durations containing calendar months.
 ## 📝 Syntax
 
 - c = calmonths(x)
+- c = calmonths(x, 'ArithmeticMethod', method)
 
 ## 📥 Input argument
 
@@ -21,7 +22,9 @@ Create calendar durations containing calendar months.
 
 Month arithmetic handles variable month lengths and clamps to the end of the destination month when necessary. 
 
-Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
+Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion. 
+
+<b>ArithmeticMethod</b> may be 'default' or 'endofmonth' (see <b>calendarDuration</b>): with 'endofmonth', a month end stays a month end when the calendar duration is added to a datetime.
 
 ## 💡 Example
 

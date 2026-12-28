@@ -1,6 +1,6 @@
 # timeseries.idealfilter
 
-Applique un filtre ideal dans le domaine frequentiel aux donnees timeseries.
+Applique un filtre idéal dans le domaine fréquentiel aux données timeseries.
 
 ## 📝 Syntaxe
 
@@ -8,8 +8,8 @@ Applique un filtre ideal dans le domaine frequentiel aux donnees timeseries.
 
 ## 📥 Argument d'entrée
 
-- ts - Objet timeseries en entree.
-- band - Bande de frequences a deux elements.
+- ts - Objet timeseries en entrée.
+- band - Bande de fréquences a deux éléments.
 
 ## 📤 Argument de sortie
 
@@ -18,7 +18,7 @@ Applique un filtre ideal dans le domaine frequentiel aux donnees timeseries.
 ## 📄 Description
 
 
-<b>idealfilter</b> Filtre les donnees numeriques avec la bande de frequences ideale demandee et preserve l'axe temporel.
+<b>idealfilter</b> Filtre les données numériques avec la bande de fréquences idéale demandée et préserve l'axe temporel.
 
 ## 💡 Exemple
 

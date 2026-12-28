@@ -17,7 +17,7 @@ Objet de triangulation de Delaunay
 
 == Description
 
-#strong[delaunayTriangulation]; construit un objet de triangulation depuis des points et fournit des requetes geometriques associees.
+#strong[delaunayTriangulation]; construit un objet de triangulation depuis des points et fournit des requêtes géométriques associées.
 
 
 == Exemple

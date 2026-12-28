@@ -2,7 +2,7 @@
 
 = enableDefaultInteractivity <graphics:3_labels_styling.3_interactions_camera_lighting.enableDefaultInteractivity>
 
-Active les interactions integrees des axes.
+Active les interactions intégrées des axes.
 
 == Syntaxe
 
@@ -14,11 +14,11 @@ Active les interactions integrees des axes.
 
 == Description
 
-#strong[enableDefaultInteractivity(ax)]; reactive les interactions integrees des axes #strong[ax]; apres qu'elles ont ete desactivees avec #strong[disableDefaultInteractivity];.
+#strong[enableDefaultInteractivity(ax)]; réactive les interactions intégrées des axes #strong[ax]; après qu'elles ont été désactivées avec #strong[disableDefaultInteractivity];.
 
- Avec les interactions integrees activees, glisser le curseur sur les axes deplace le contenu (ou le fait pivoter pour une vue 3-D) et la molette zoome.
+ Avec les interactions intégrées activées, glisser le curseur sur les axes déplace le contenu (ou le fait pivoter pour une vue 3-D) et la molette zoome.
 
- C'est l'etat par defaut d'un nouvel axes.
+ C'est l'état par défaut d'un nouvel axes.
 
 
 == Exemple

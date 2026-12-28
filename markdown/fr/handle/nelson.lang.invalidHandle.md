@@ -1,6 +1,6 @@
 # nelson.lang.invalidHandle
 
-Creer un handle invalide avec une classe handle donnee.
+Créer un handle invalide avec une classe handle donnée.
 
 ## 📝 Syntaxe
 
@@ -11,8 +11,8 @@ Creer un handle invalide avec une classe handle donnee.
 
 ## 📥 Argument d'entrée
 
-- classname - nom d'une classe handle sous forme de vecteur de caracteres ou de string scalaire.
-- n, m, sz - dimensions entieres positives ou nulles du tableau de handles retourne.
+- classname - nom d'une classe handle sous forme de vecteur de caractères ou de string scalaire.
+- n, m, sz - dimensions entières positives ou nulles du tableau de handles retourné.
 
 ## 📤 Argument de sortie
 
@@ -21,45 +21,45 @@ Creer un handle invalide avec une classe handle donnee.
 ## 📄 Description
 
 
-<b>nelson.lang.invalidHandle</b> cree une valeur handle qui possede la classe demandee mais qui n'est pas valide. 
+<b>nelson.lang.invalidHandle</b> crée une valeur handle qui possède la classe demandée mais qui n'est pas validé. 
 
-<b>isvalid(h)</b> retourne faux pour chaque element du resultat. 
+<b>isvalid(h)</b> retourne faux pour chaque élément du résultat. 
 
 Le nom de classe doit identifier une classe classdef handle. Les classes valeur et les noms de classe inconnus provoquent une erreur. 
 
-Sans argument de dimension, le resultat est scalaire. Avec une dimension scalaire numerique <b>n</b>, le resultat est <b>n</b>-par-<b>n</b>. Avec plusieurs dimensions scalaires ou un vecteur numerique <b>sz</b>, le resultat a ces dimensions. 
+Sans argument de dimension, le résultat est scalaire. Avec une dimension scalaire numérique <b>n</b>, le résultat est <b>n</b>-par-<b>n</b>. Avec plusieurs dimensions scalaires ou un vecteur numérique <b>sz</b>, le résultat a ces dimensions. 
 
 Cette fonction est utile pour les API qui doivent conserver la classe d'une cible handle absente. 
 
-La valeur retournee se comporte comme un tableau de handles pour la classe, la taille, la concatenation avec des tableaux de handles compatibles, et <b>isvalid</b>. Aucun objet vivant n'est associe a cette valeur. 
+La valeur retournée se comporte comme un tableau de handles pour la classe, la taille, la concaténation avec des tableaux de handles compatibles, et <b>isvalid</b>. Aucun objet vivant n'est associé à cette valeur. 
 
-Les handles invalides ne deviennent pas valides ensuite. Pour obtenir un handle vivant, construire un nouvel objet de la meme classe. 
+Les handles invalides ne deviennent pas valides ensuite. Pour obtenir un handle vivant, construire un nouvel objet de la même classe. 
 
-Toutes les dimensions doivent etre des entiers positifs ou nuls. Un vecteur de dimensions vide cree un tableau de handles vide. 
+Toutes les dimensions doivent être des entiers positifs ou nuls. Un vecteur de dimensions vide crée un tableau de handles vide. 
 
-Une dimension scalaire unique suit la meme convention que les constructeurs de tableaux courants: <b>nelson.lang.invalidHandle(classname, 3)</b> retourne un tableau 3-par-3. 
+Une dimension scalaire unique suit la même convention que les constructeurs de tableaux courants: <b>nelson.lang.invalidHandle(classname, 3)</b> retourne un tableau 3-par-3. 
 
-La classe est chargee avant la creation du tableau de handles. Les classes handle definies par l'utilisateur et presentes sur le path peuvent donc etre utilisees par nom. 
+La classe est chargée avant la création du tableau de handles. Les classes handle définies par l'utilisateur et présentes sur le path peuvent donc être utilisées par nom. 
 
-Utiliser <b>nelson.lang.HandlePlaceholder</b> quand aucune classe handle plus specifique n'est disponible.
+Utiliser <b>nelson.lang.HandlePlaceholder</b> quand aucune classe handle plus spécifique n'est disponible.
 
 ## 💡 Exemples
 
-Creer un handle placeholder invalide.
+Créer un handle placeholder invalide.
 
 ```matlab
 h = nelson.lang.invalidHandle('nelson.lang.HandlePlaceholder');
 class(h)
 isvalid(h)
 ```
-Creer un tableau de handles invalides.
+Créer un tableau de handles invalides.
 
 ```matlab
 h = nelson.lang.invalidHandle('nelson.lang.HandlePlaceholder', 2, 3);
 size(h)
 isvalid(h)
 ```
-Creer un tableau de handles invalides depuis un vecteur de taille.
+Créer un tableau de handles invalides depuis un vecteur de taille.
 
 ```matlab
 h = nelson.lang.invalidHandle("nelson.lang.HandlePlaceholder", [1 4]);
@@ -67,7 +67,7 @@ size(h)
 class(h)
 isvalid(h)
 ```
-Utiliser une classe handle definie par l'utilisateur.
+Utiliser une classe handle définie par l'utilisateur.
 
 ```matlab
 d = [tempdir(), 'nelson_help_invalid_handle/'];

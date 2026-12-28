@@ -20,7 +20,13 @@ Cross product.
 
 == Description
 
-#strong[R \= cross(A, B)]; returns the cross product of #strong[A]; and#strong[B];.
+#strong[R \= cross(A, B)]; returns the cross product of #strong[A]; and #strong[B];.
+
+ When #strong[A]; and #strong[B]; are vectors, they must have 3 elements. The result is a column when both are columns, and a row otherwise.
+
+ When #strong[A]; and #strong[B]; are arrays, they must have the same size. The product is taken along the first dimension of length 3, or along #strong[dim];, whose length must be 3.
+
+ #strong[R]; has the class of the products of the elements: single when one input is single, the integer class for integer inputs (with saturation), double for logical or char inputs. Sparse inputs give a sparse result.
 
 
 == Bibliography

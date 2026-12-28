@@ -42,6 +42,8 @@ Create patches of colored polygons
 
 <b>go = patch(...)</b> returns the handle <b>go</b> to the created patch object. 
 
+A face can be concave. When its outline crosses itself, a point is filled if a ray from it crosses the outline an odd number of times (even-odd rule): the center of a five-pointed star drawn in one stroke stays empty. NaN vertices split a face into separate outlines. 
+
 See [patch properties](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.patch.properties.md) for the complete property list.
 
 ## 💡 Examples

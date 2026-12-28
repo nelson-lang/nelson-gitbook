@@ -71,7 +71,7 @@ porte le prédicat de continuation d'un sous-système While Iterator
 
 == Voir aussi
 
-#nlink(<nflow_blocks:utility.iteratorNumber>)[iteratorNumber];, #nlink(<nflow_blocks:utility.subsystem>)[subsystem];.
+#nlink(<nflow_blocks:utility.iteratorNumber>)[iteratorNumber];, #nlink(<nflow_blocks:utility.SubSystem>)[SubSystem];.
 
 == Historique
 

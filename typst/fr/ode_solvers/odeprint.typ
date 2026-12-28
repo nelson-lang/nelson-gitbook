@@ -10,16 +10,16 @@ Fonction de sortie EDO pour la console.
 
 == Description
 
-#strong[odeprint]; est un callback de sortie pour les solveurs EDO. Il affiche les points de sortie acceptes et retourne #strong[0]; pour poursuivre l'integration.
+#strong[odeprint]; est un callback de sortie pour les solveurs EDO. Il affiche les points de sortie acceptés et retourne #strong[0]; pour poursuivre l'intégration.
 
  
 
 #table(
   columns: 3,
-  [Flag], [Moment d'appel], [Valeur retournee], 
-  [#strong['init'];], [Avant le debut des sorties d'integration.], [#strong[0]; ou #strong[false]; pour continuer.], 
-  [#strong[''];], [Aux points de sortie acceptes.], [#strong[0]; ou #strong[false]; pour continuer; #strong[1]; ou #strong[true]; arrete l'integration.], 
-  [#strong['done'];], [Apres la fin de l'integration.], [La valeur retournee est ignoree.], 
+  [Flag], [Moment d'appel], [Valeur retournée], 
+  [#strong['init'];], [Avant le début des sorties d'intégration.], [#strong[0]; ou #strong[false]; pour continuer.], 
+  [#strong[''];], [Aux points de sortie acceptés.], [#strong[0]; ou #strong[false]; pour continuer; #strong[1]; ou #strong[true]; arrête l'intégration.], 
+  [#strong['done'];], [Après la fin de l'intégration.], [La valeur retournée est ignorée.], 
 )
 
 == Voir aussi

@@ -12,9 +12,9 @@ Ajuste un classifieur par analyse discriminante.
 ## 📄 Description
 
 
-<b>fitcdiscr</b> cree un objet <b>ClassificationDiscriminant</b> a partir des predicteurs numeriques <b>X</b> et des etiquettes de classe <b>Y</b>. 
+<b>fitcdiscr</b> crée un objet <b>ClassificationDiscriminant</b> à partir des prédicteurs numériques <b>X</b> et des étiquettes de classe <b>Y</b>. 
 
-Les arguments nom-valeur incluent <b>ClassNames</b>, <b>Prior</b>, <b>DiscrimType</b>, <b>Gamma</b> et <b>Delta</b>. Les types discriminants pris en charge sont linear, quadratic, diaglinear et diagquadratic. La prediction retourne des scores de classe posterieurs.
+Les arguments nom-valeur incluent <b>ClassNames</b>, <b>Prior</b>, <b>DiscrimType</b>, <b>Gamma</b> et <b>Delta</b>. Les types discriminants pris en charge sont linear, quadratic, diaglinear et diagquadratic. La prédiction retourne des scores de classe posterieurs.
 
 ## 💡 Exemple
 

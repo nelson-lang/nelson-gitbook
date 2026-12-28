@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">ytickformat</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Definir ou obtenir le format des etiquettes de l'axe des y.</div></div>
+<div class="section syntax-section"><div class="subtitle">Définir ou obtenir le format des étiquettes de l'axe des y.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -38,11 +38,11 @@ ytickformat(ax, ...)
 </tr>
 <tr>
 <td class="param-name">fmt</td>
-<td>Specificateur de format : une conversion de type sprintf ou un mot-cle predefini.</td>
+<td>Spécificateur de format : une conversion de type sprintf ou un mot-clé prédéfini.</td>
 </tr>
 <tr>
 <td class="param-name">ax</td>
-<td>Axes cibles. Par defaut, les axes courants.</td>
+<td>Axes cibles. Par défaut, les axes courants.</td>
 </tr>
 </table>
 </div>
@@ -56,7 +56,7 @@ ytickformat(ax, ...)
 </tr>
 <tr>
 <td class="param-name">fmt</td>
-<td>Format courant des etiquettes.</td>
+<td>Format courant des étiquettes.</td>
 </tr>
 </table>
 </div>
@@ -64,16 +64,16 @@ ytickformat(ax, ...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>ytickformat</b> definit ou obtient le format des etiquettes de l'axe des y des axes courants.</p>
-    <p>Le format s'applique aux etiquettes generees automatiquement.</p>
-    <p>Le format est une conversion de type sprintf (par exemple <b>%.2f</b> ou <b>%g</b>) appliquee a chaque valeur numerique de graduation. Les mots-cles predefinis <b>usd</b>, <b>eur</b>, <b>gbp</b>, <b>jpy</b>, <b>degrees</b> et <b>percentage</b> sont egalement acceptes. Les etiquettes personnalisees definies avec yticklabels ont priorite sur le format.</p>
+    <p><b>ytickformat</b> définit ou obtient le format des étiquettes de l'axe des y des axes courants.</p>
+    <p>Le format s'applique aux étiquettes générées automatiquement.</p>
+    <p>Le format est une conversion de type sprintf (par exemple <b>%.2f</b> ou <b>%g</b>) appliquée à chaque valeur numérique de graduation. Les mots-clés prédéfinis <b>usd</b>, <b>eur</b>, <b>gbp</b>, <b>jpy</b>, <b>degrees</b> et <b>percentage</b> sont également acceptés. Les étiquettes personnalisées définies avec yticklabels ont priorité sur le format.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Formater les etiquettes de l'axe des y.</div>
+<div class="example-title">Formater les étiquettes de l'axe des y.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">plot(1:10, (1:10) * 100);
 ytickformat('usd');</code></pre>

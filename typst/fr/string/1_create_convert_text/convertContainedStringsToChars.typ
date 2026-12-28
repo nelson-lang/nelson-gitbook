@@ -2,7 +2,7 @@
 
 = convertContainedStringsToChars <string:1_create_convert_text.convertContainedStringsToChars>
 
-Convertit les tableaux de chaines contenus en vecteurs de caracteres.
+Convertit les tableaux de chaînes contenus en vecteurs de caractères.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Convertit les tableaux de chaines contenus en vecteurs de caracteres.
 
 == Description
 
-#strong[convertContainedStringsToChars]; Convertit les tableaux de chaines contenus en vecteurs de caracteres.
+#strong[convertContainedStringsToChars]; Convertit les tableaux de chaînes contenus en vecteurs de caractères.
 
 
 == Exemple

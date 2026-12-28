@@ -13,6 +13,7 @@ The Console module manages interaction with Nelson’s command window.
 - #nlink(<console:clc>)[clc]: Clear Command Window.
 - #nlink(<console:consolebox>)[consolebox]: Displays or hides the Windows terminal associated with the Nelson session.
 - #nlink(<console:input>)[input]: Display prompt and wait for user input.
+- #nlink(<console:more>)[more]: Display long output one page at a time.
 - #nlink(<console:terminal_size>)[terminal\_size]: Query the size of the terminal window.
 
 
@@ -23,6 +24,8 @@ The Console module manages interaction with Nelson’s command window.
 #include "consolebox.typ"
 #pagebreak(weak: true)
 #include "input.typ"
+#pagebreak(weak: true)
+#include "more.typ"
 #pagebreak(weak: true)
 #include "terminal_size.typ"
 ]

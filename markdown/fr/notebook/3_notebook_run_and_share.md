@@ -13,7 +13,7 @@ Un document Notebook est plus qu'une vue d'éditeur. Le même fichier s'exécute
 
 <b>Exécuter sans l'éditeur</b> 
 
-<b>notebook(filename)</b> exécute un document sans l'ouvrir : il lit le code de chaque cellule de code, dans l'ordre, et l'évalue dans l'espace de travail de base, exactement comme le ferait l'éditeur. <b>run(filename)</b> sur un fichier <b>.nlx</b> fait de même. C'est ainsi qu'un document s'exécute depuis nelson-cli ou dans un traitement par lots, là où aucun éditeur n'est disponible. Les blocs de texte, les titres, les équations et les contrôles sont ignorés ; seules les cellules de code s'exécutent. 
+<b>notebook(filename)</b> exécute un document sans l'ouvrir : il lit le code de chaque cellule de code, dans l'ordre, et l'évalue dans l'espace de travail de base, exactement comme le ferait l'éditeur. <b>run(filename)</b> sur un fichier <b>.nlx</b> fait de même. C'est ainsi qu'un document s'exécute depuis nelson-cli ou dans un traitement par lots, là où aucun éditeur n'est disponible. Chaque contrôle affecte d'abord sa variable avec sa valeur enregistrée, sauf un sélecteur de variable, appliqué juste avant la cellule de code suivante ; les blocs de texte, les titres et les équations sont ignorés. 
 
 <b>Le conteneur .nlx</b> 
 
@@ -26,6 +26,8 @@ Un Notebook peut aussi être enregistré comme un script texte <b>.m</b>, où ch
 <b>Export et import</b> 
 
 Depuis le menu <b>Exporter</b>, un document est écrit en <b>HTML</b>, <b>Markdown</b>, <b>Word (.docx)</b> ou en notebook <b>Jupyter (.ipynb)</b>, et <b>Enregistrer comme script</b> écrit la forme texte <b>.m</b>. <b>Ouvrir</b> relit un document <b>.nlx</b>, un script <b>.m</b> ordinaire ou un notebook <b>.ipynb</b> dans l'éditeur. 
+
+Les exports ont le même aspect que l'éditeur : chaque contrôle garde son libellé, sa variable et sa valeur courante (position du curseur, case cochée, choix sélectionné, pastille de couleur), les équations sont mises en forme, et le texte enrichi, les tableaux et les listes de cases à cocher sont conservés. <b>PDF / Imprimer</b> ouvre la boîte d'impression, où <b>Enregistrer au format PDF</b> écrit le fichier. Quand <b>Masquer le code</b> est actif, les exports HTML, PDF, Markdown et Word ne montrent que les résultats, ce qui donne un rapport. Les fichiers portent le nom du document, les erreurs sont exportées avec les résultats, et un notebook Jupyter écrit par Nelson se rouvre avec ses contrôles. 
 
 <b>Vérifier qu'un document s'exécute de bout en bout</b> 
 

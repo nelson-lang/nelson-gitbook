@@ -14,24 +14,24 @@ Test du chi-square pour une variance
 
 == Argument d'entrée
 
-/ x: tableau numerique reel : donnees d'echantillon.
-/ v: scalaire reel non negatif : variance supposee.
-/ alpha: scalaire dans (0,1), 0.05 par defaut : niveau de signification.
+/ x: tableau numérique réel : données d'échantillon.
+/ v: scalaire réel non négatif : variance supposée.
+/ alpha: scalaire dans (0,1), 0.05 par défaut : niveau de signification.
 / tail: 'both', 'right' ou 'left'.
 / dim: entier positif : dimension de calcul.
 
 == Argument de sortie
 
-/ h: tableau logique : decision du test.
+/ h: tableau logique : décision du test.
 / p: tableau : p-values.
 / ci: tableau a 2 lignes : intervalles de confiance de la variance.
 / stats: structure avec les champs chisqstat et df.
 
 == Description
 
-#strong[vartest]; effectue un test de variance chi-square le long de la premiere dimension non singleton sauf si #strong[Dim]; est specifie.
+#strong[vartest]; effectue un test de variance chi-square le long de la première dimension non singleton sauf si #strong[Dim]; est spécifié.
 
- Les valeurs NaN sont ignorees dans chaque tranche testee.
+ Les valeurs NaN sont ignorées dans chaque tranche testée.
 
 
 == Exemple

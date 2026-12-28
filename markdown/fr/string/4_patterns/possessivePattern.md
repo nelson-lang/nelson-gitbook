@@ -1,6 +1,6 @@
 # possessivePattern
 
-Recherche un motif de maniere possessive.
+Recherche un motif de manière possessive.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Recherche un motif de maniere possessive.
 ## 📄 Description
 
 
-<b>possessivePattern</b> Recherche un motif de maniere possessive.
+<b>possessivePattern</b> Recherche un motif de manière possessive.
 
 ## 💡 Exemple
 

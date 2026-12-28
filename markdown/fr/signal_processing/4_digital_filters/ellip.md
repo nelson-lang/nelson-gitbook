@@ -1,6 +1,6 @@
 # ellip
 
-Conception de filtre numerique elliptique.
+Conception de filtre numérique elliptique.
 
 ## 📝 Syntaxe
 
@@ -12,18 +12,18 @@ Conception de filtre numerique elliptique.
 
 - N - ordre du filtre.
 - Rp - ondulation de bande passante en dB.
-- Rs - attenuation de bande attenuee en dB.
-- Wn - frequence de coupure normalisee ou paire de frequences.
+- Rs - atténuation de bande atténuée en dB.
+- Wn - fréquence de coupure normalisée ou paire de fréquences.
 
 ## 📤 Argument de sortie
 
 - B, A - coefficients de fonction de transfert.
-- Z, P, K - representation zeros-poles-gain.
+- Z, P, K - représentation zéros-pôles-gain.
 
 ## 📄 Description
 
 
-<b>ellip</b> concoit des filtres numeriques elliptiques passe-bas, passe-haut, passe-bande et coupe-bande.
+<b>ellip</b> conçoit des filtres numériques elliptiques passe-bas, passe-haut, passe-bande et coupe-bande.
 
 ## 💡 Exemple
 

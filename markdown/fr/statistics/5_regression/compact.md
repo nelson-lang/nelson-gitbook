@@ -1,6 +1,6 @@
 # compact
 
-Retourne un modele predictif compact.
+Retourne un modèle predictif compact.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Retourne un modele predictif compact.
 ## 📄 Description
 
 
-<b>compact</b> retourne un modele predictif qui conserve les predictions pour les objets statistiques pris en charge.
+<b>compact</b> retourne un modèle predictif qui conserve les predictions pour les objets statistiques pris en charge.
 
 
 ## 🔗 Voir aussi

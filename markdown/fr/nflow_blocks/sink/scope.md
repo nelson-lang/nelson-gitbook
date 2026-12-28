@@ -1,117 +1,117 @@
-# scope
+# Scope
 
 
 <p align="center">
-<img src="scope.svg" width="72"/>
+<img src="Scope.svg" width="72"/>
 </p>
-Stocke des series temporelles pour affichage.
+Stocke des séries temporelles pour affichage.
 
 ## 📝 Syntaxe
 
-- Block type: scope
+- Block type: Scope
 
 ## 📥 Argument d'entrée
 
-- input ports - 3 port(s) d entree declare(s).
+- input ports - 3 port(s) d entrée déclare(s).
 
 ## 📄 Description
 
 
-Stocke des series temporelles pour affichage. 
+Stocke des séries temporelles pour affichage. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs puits | 
-| Type | <code>scope</code> | 
-| Libelle | Scope | 
+| Bibliothèque | Blocs puits | 
+| Type | <code>Scope</code> | 
+| Libellé | Scope | 
 
   
 
 <b>Description</b> 
 
-Stocke des series temporelles pour affichage. 
+Stocke des séries temporelles pour affichage. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique lu par le bloc. | left | x=0, y=40 | 
-| Port\_2 | Signal numerique lu par le bloc. | left | x=0, y=80 | 
-| Port\_3 | Signal numerique lu par le bloc. | left | x=0, y=120 | 
+| Port\_1 | Signal numérique lu par le bloc. | left | x=0, y=40 | 
+| Port\_2 | Signal numérique lu par le bloc. | left | x=0, y=80 | 
+| Port\_3 | Signal numérique lu par le bloc. | left | x=0, y=120 | 
 
  
 
 <b>Sortie(s)</b> 
 
-Ce bloc ne declare aucune sortie. 
+Ce bloc ne déclare aucune sortie. 
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
-| <code>tMin</code> |  | 
-| <code>tMax</code> |  | 
-| <code>yMin</code> |  | 
-| <code>yMax</code> |  | 
+| <code>TMin</code> |  | 
+| <code>TMax</code> |  | 
+| <code>YMin</code> |  | 
+| <code>YMax</code> |  | 
 | <code>width</code> | 220 | 
 | <code>height</code> | 160 | 
-| <code>showTickLabels</code> | false | 
+| <code>ShowTickLabels</code> | false | 
 
  
 
-<b>Cles de l inspecteur</b> 
+<b>Clés de l inspecteur</b> 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
-- <code>tMin</code> 
-- <code>tMax</code> 
-- <code>yMin</code> 
-- <code>yMax</code> 
+- <code>TMin</code> 
+- <code>TMax</code> 
+- <code>YMin</code> 
+- <code>YMax</code> 
 - <code>width</code> 
 - <code>height</code> 
-- <code>showTickLabels</code> 
+- <code>ShowTickLabels</code> 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | scope | 
+| Type de bloc | Scope | 
 | Famille | Blocs puits | 
 | Taille graphique | 220 x 160 | 
 | Phases | INIT, AFTER\_STEP | 
-| Traversee directe | voir Algorithmes | 
-| Etat ou historique interne | oui | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | voir Algorithmes | 
+| État ou historique interne | oui | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- INIT efface les series stockees. 
-- AFTER\_STEP ajoute une valeur par entree declaree; les entrees absentes ajoutent NaN. 
+- INIT efface les séries stockées. 
+- AFTER\_STEP ajoute une valeur par entrée déclarée; les entrées absentes ajoutent NaN. 
 - Le bloc n a pas de sortie. 
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/sink/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/sink/scope.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/sink/Scope.cpp`
 
 
 
 ## 🔗 Voir aussi
 
-[xyScope](../../nflow_blocks/sink/xyScope.md), [xyzScope](../../nflow_blocks/sink/xyzScope.md), [display](../../nflow_blocks/sink/display.md), [fileSink](../../nflow_blocks/sink/fileSink.md).
+[xyScope](../../nflow_blocks/sink/xyScope.md), [xyzScope](../../nflow_blocks/sink/xyzScope.md), [Display](../../nflow_blocks/sink/Display.md), [ToFile](../../nflow_blocks/sink/ToFile.md).
 
 ## 🕔 Historique
 

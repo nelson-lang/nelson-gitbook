@@ -27,7 +27,7 @@
 
  Les appels finis vectorisés utilisent une règle de Gauss-Kronrod en tuiles. Les bornes infinies et #strong[Method]; égal à #strong['iterated']; utilisent une quadrature adaptative imbriquée.
 
- #strong[Waypoints]; indique des points d'intérêt du domaine d'intégration, comme des extrema locaux ou des discontinuités, que l'intégrateur utilise dans son maillage initial : un tableau à trois colonnes #strong[\[x y z\]]; de points, ou un tableau de cellules #strong[{x y z}]; de vecteurs de grille. Les intervalles en x, y et z sont découpés aux coordonnées correspondantes des points de passage. Les points de passage doivent être réels et finis. N'utilisez pas de points de passage pour indiquer des singularités ; découpez plutôt le domaine.
+ #strong[Waypoints]; indique des points d'intérêt du domaine d'intégration, comme des extrema locaux ou des discontinuités, que l'intégrateur utilisé dans son maillage initial : un tableau à trois colonnes #strong[\[x y z\]]; de points, ou un tableau de cellules #strong[{x y z}]; de vecteurs de grille. Les intervalles en x, y et z sont découpés aux coordonnées correspondantes des points de passage. Les points de passage doivent être réels et finis. N'utilisez pas de points de passage pour indiquer des singularités ; découpez plutôt le domaine.
 
 
 == Exemples

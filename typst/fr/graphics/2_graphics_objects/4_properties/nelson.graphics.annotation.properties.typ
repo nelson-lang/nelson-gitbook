@@ -2,11 +2,11 @@
 
 = annotation properties <graphics:2_graphics_objects.4_properties.nelson.graphics.annotation.properties>
 
-Proprietes des annotations.
+Propriétés des annotations.
 
 == Description
 
-Les annotations ont des ensembles de proprietes differents selon le type cree par annotation.
+Les annotations ont des ensembles de propriétés différents selon le type créé par annotation.
 
  #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.annotation.line.properties>)[line annotation]; \
  #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.annotation.arrow.properties>)[arrow]; \

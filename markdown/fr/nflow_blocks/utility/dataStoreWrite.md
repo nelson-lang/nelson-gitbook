@@ -1,18 +1,18 @@
-# dataStoreWrite
+# DataStoreWrite
 
 
 <p align="center">
-<img src="dataStoreWrite.svg" width="72"/>
+<img src="DataStoreWrite.svg" width="72"/>
 </p>
-Ecrit son entree dans la memoire de donnees nommee.
+Écrit son entrée dans la mémoire de données nommée.
 
 ## 📝 Syntaxe
 
-- Type de bloc : dataStoreWrite
+- Type de bloc : DataStoreWrite
 
 ## 📥 Argument d'entrée
 
-- ports d entree - 1 port(s) d entree declare(s).
+- ports d'entrée - 1 port(s) d entrée déclare(s).
 
 ## 📤 Argument de sortie
 
@@ -21,65 +21,66 @@ Ecrit son entree dans la memoire de donnees nommee.
 ## 📄 Description
 
 
-Ecrit son entree dans la memoire de donnees nommee. 
+Écrit son entrée dans la mémoire de données nommée. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Utilitaires | 
-| Type | <code>dataStoreWrite</code> | 
-| Libelle | Data Store Write | 
+| Bibliothèque | Utilitaires | 
+| Type | <code>DataStoreWrite</code> | 
+| Libellé | Data Store Write | 
 
   
 
 <b>Description</b> 
 
-Ecrit la valeur d'entree dans la memoire nommee <code>DataStoreName</code> declaree par un bloc <code>dataStoreMemory</code> (une entree correspondante est creee s'il n'y en a pas). L'ecriture a lieu en phase UPDATE, donc un <code>dataStoreRead</code> du meme nom la voit au pas suivant. Une entree, aucune sortie. Natif seulement ; scalaire. 
+Écrit la valeur d'entrée dans la mémoire <code>DataStoreName</code> : le <code>DataStoreMemory</code> de ce nom le plus proche, dans le niveau du bloc ou dans un niveau au-dessus. L'absence de mémoire est une erreur (<code>dataStoreNotFound</code>). L'entrée remplace toute la mémoire et doit avoir sa largeur ; une autre largeur est une erreur à l'initialisation (<code>dataStoreWidth</code>). 
+
+Toutes les écritures de la mémoire s'exécutent avant toutes ses lectures dans le même pas : un <code>DataStoreRead</code> renvoie la valeur écrite dans ce pas. Une entrée, aucune sortie. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique lu par le bloc. | gauche | x=0, y=30 | 
+| Port\_1 | Signal numérique lu par le bloc. | gauche | x=0, y=30 | 
 
  
 
 Ce bloc n'a aucun port de sortie. 
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
 | <code>DataStoreName</code> | A | 
 
  
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | dataStoreWrite | 
+| Type de bloc | DataStoreWrite | 
 | Famille | Utilitaires | 
 | Taille rendue | 70 x 60 | 
-| Phases | INIT, UPDATE | 
-| Etat interne ou historique | oui | 
-| Type de donnees du signal | valeurs numeriques double | 
+| Phases | INIT, ALGEBRAIC | 
+| État interne ou historique | oui | 
+| Type de données du signal | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- UPDATE : store[DataStoreName] = u. 
+- INIT : vérifie la largeur de l'entrée par rapport à la mémoire. 
+- ALGEBRAIC : store[mémoire] = u, avant toutes les lectures de cette mémoire. 
 
-<b>Capacites etendues</b> 
+<b>Capacités étendues</b> 
 
-Execution native seulement (ce bloc n'est pas genere en code). 
+<b>Sources d implémentation</b> 
 
-<b>Sources d implementation</b> 
-
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust (écrit le champ d'état de sa mémoire). 
 
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
@@ -89,22 +90,23 @@ Generation de code : prise en charge pour C et Rust.
 
 ## 💡 Exemple
 
-Voir l'exemple dataStoreMemory, qui cable une rampe a travers un Write.
+Voir l'exemple DataStoreMemory, qui cable une rampe à travers un Write.
 
 ```matlab
-% See the dataStoreMemory example for a complete Memory/Write/Read wiring.
+% See the DataStoreMemory example for a complete Memory/Write/Read wiring.
 ```
 
 
 ## 🔗 Voir aussi
 
-[dataStoreMemory](../../nflow_blocks/utility/dataStoreMemory.md), [dataStoreRead](../../nflow_blocks/utility/dataStoreRead.md).
+[DataStoreMemory](../../nflow_blocks/utility/DataStoreMemory.md), [DataStoreRead](../../nflow_blocks/utility/DataStoreRead.md).
 
 ## 🕔 Historique
 
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | mémoire la plus proche en remontant la hiérarchie, l'absence de mémoire et une largeur différente sont des erreurs, mémoires vectorielles |
 
 <!--
 ## 👤 Auteur

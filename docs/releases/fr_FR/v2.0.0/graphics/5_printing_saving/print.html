@@ -40,19 +40,19 @@ print(fig, filename, formatoption, resolution)
 </tr>
 <tr>
 <td class="param-name">fig</td>
-<td>Objet graphique figure. Si omis, la figure courante renvoyee par <b>gcf()</b> est utilisee.</td>
+<td>Objet graphique figure. Si omis, la figure courante renvoyée par <b>gcf()</b> est utilisée.</td>
 </tr>
 <tr>
 <td class="param-name">filename</td>
-<td>Vecteur de caracteres ou chaine scalaire : nom du fichier de destination.</td>
+<td>Vecteur de caractères ou chaîne scalaire : nom du fichier de destination.</td>
 </tr>
 <tr>
 <td class="param-name">formatoption</td>
-<td>Vecteur de caracteres ou chaine scalaire : une option de peripherique <b>-d</b> (par exemple <b>'-dpng'</b>, <b>'-dpdf'</b>, <b>'-dsvg'</b>). Si omis, le format est deduit de l'extension du fichier.</td>
+<td>Vecteur de caractères ou chaîne scalaire : une option de périphérique <b>-d</b> (par exemple <b>'-dpng'</b>, <b>'-dpdf'</b>, <b>'-dsvg'</b>). Si omis, le format est déduit de l'extension du fichier.</td>
 </tr>
 <tr>
 <td class="param-name">resolution</td>
-<td>Vecteur de caracteres ou chaine scalaire : une option de resolution <b>-r</b> (par exemple <b>'-r150'</b>). Acceptee pour compatibilite ; l'export suit la taille de la figure.</td>
+<td>Vecteur de caractères ou chaîne scalaire : une option de résolution <b>-r</b> (par exemple <b>'-r300'</b>) : points par pouce de la sortie. 96 donne un pixel par pixel de figure, <b>'-r0'</b> la résolution de l'écran ; la valeur par défaut est 150.</td>
 </tr>
 </table>
 </div>
@@ -60,12 +60,12 @@ print(fig, filename, formatoption, resolution)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>print</b> exporte une figure vers un fichier image ou document. C'est une enveloppe legere autour de <b>saveas</b> : l'option de peripherique <b>-d</b> selectionne le format de sortie et la figure est exportee via le moteur de rendu partage bureau, web et sans affichage.</p>
-    <p>Si aucune option <b>-d</b> n'est fournie, le format est deduit de l'extension du fichier, et PNG est utilise lorsque le nom de fichier n'a pas d'extension. Une option de resolution <b>-r</b> est acceptee pour compatibilite mais ne reechantillonne pas la sortie.</p>
-    <p>L'option de peripherique correspond au meme registre de formats que <b>saveas</b> :</p>
+    <p><b>print</b> exporte une figure vers un fichier image ou document. C'est une enveloppe légère autour de <b>saveas</b> : l'option de périphérique <b>-d</b> sélectionne le format de sortie et la figure est exportée via le moteur de rendu partage bureau, web et sans affichage.</p>
+    <p>Si aucune option <b>-d</b> n'est fournie, le format est déduit de l'extension du fichier, et PNG est utilisé lorsque le nom de fichier n'a pas d'extension. Une option de résolution <b>-r</b> fixe les points par pouce de la sortie : la figure est dessinée à cette résolution, sans rééchantillonnage.</p>
+    <p>L'option de périphérique correspond au même registre de formats que <b>saveas</b> :</p>
     <table style="width:100%">
       <tr>
-<th>Option de peripherique</th>
+<th>Option de périphérique</th>
 <th>Format</th>
 <th>Extension</th>
 </tr>
@@ -110,7 +110,7 @@ print(fig, filename, formatoption, resolution)
 <td>.pdf</td>
 </tr>
     </table>
-    <p><b>Arriere-plan :</b> comme pour <b>saveas</b>, tant que la propriete <b>InvertHardcopy</b> de la figure vaut <b>'on'</b> (valeur par defaut), l'arriere-plan exporte est blanc quelle que soit la couleur <b>Color</b> de la figure a l'ecran.</p>
+    <p><b>Arrière-plan :</b> comme pour <b>saveas</b>, tant que la propriété <b>InvertHardcopy</b> de la figure vaut <b>'on'</b> (valeur par défaut), l'arrière-plan exporte est blanc quelle que soit la couleur <b>Color</b> de la figure à l'écran.</p>
   </div>
 </div>
 <div class="section">
@@ -130,7 +130,7 @@ close(f);</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Deduire le format de l'extension du fichier.</div>
+<div class="example-title">Déduire le format de l'extension du fichier.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure('Visible', 'off');
 plot(1:5);

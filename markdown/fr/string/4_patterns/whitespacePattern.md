@@ -1,6 +1,6 @@
 # whitespacePattern
 
-Motif pour les caracteres d'espacement.
+Motif pour les caractères d'espacement.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Motif pour les caracteres d'espacement.
 ## 📄 Description
 
 
-<b>whitespacePattern</b> Motif pour les caracteres d'espacement.
+<b>whitespacePattern</b> Motif pour les caractères d'espacement.
 
 ## 💡 Exemple
 

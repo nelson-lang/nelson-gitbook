@@ -37,7 +37,7 @@ Historical name for asserts.isapprox.
 
 == Used function(s)
 
-isapprox
+isapproxnorm
 
 == Examples
 
@@ -56,7 +56,7 @@ asserts.isapprox(1, 1 + 1e-8, 0, 1e-7);
 
 == See also
 
-#nlink(<assert_functions:asserts.isapprox>)[asserts.isapprox];, #nlink(<elementary_functions:7_indexing_dimensions.isapprox>)[isapprox];.
+#nlink(<assert_functions:asserts.isapprox>)[asserts.isapprox];, #nlink(<elementary_functions:7_indexing_dimensions.isapproxnorm>)[isapproxnorm];.
 
 == History
 

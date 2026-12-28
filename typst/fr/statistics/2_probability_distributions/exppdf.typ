@@ -2,7 +2,7 @@
 
 = exppdf <statistics:2_probability_distributions.exppdf>
 
-Densite de probabilite exponentielle
+Densité de probabilité exponentielle
 
 == Syntaxe
 
@@ -11,16 +11,16 @@ Densite de probabilite exponentielle
 
 == Argument d'entrée
 
-/ x: tableau numerique reel.
-/ mu: moyenne positive, 1 par defaut.
+/ x: tableau numérique réel.
+/ mu: moyenne positive, 1 par défaut.
 
 == Argument de sortie
 
-/ y: valeurs de densite de probabilite.
+/ y: valeurs de densité de probabilité.
 
 == Description
 
-#strong[exppdf]; calcule les valeurs de densite de la distribution exponentielle.
+#strong[exppdf]; calcule les valeurs de densité de la distribution exponentielle.
 
 
 == Exemple

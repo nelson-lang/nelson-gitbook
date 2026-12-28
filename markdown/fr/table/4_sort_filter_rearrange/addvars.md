@@ -11,27 +11,27 @@ Ajoute des variables a une table ou a une timetable.
 
 ## 📥 Argument d'entrée
 
-- TA - Table ou timetable d'entree.
-- X, X1, ... , XN - Donnees de variables a ajouter. Chaque variable doit avoir le meme nombre de lignes que <b>TA</b>.
+- TA - Table ou timetable d'entrée.
+- X, X1, ... , XN - Données de variables à ajouter. Chaque variable doit avoir le même nombre de lignes que <b>TA</b>.
 - names - Noms des nouvelles variables.
-- varName - Variable de reference utilisee avec <b>Before</b> ou <b>After</b>.
+- varName - Variable de référence utilisée avec <b>Before</b> ou <b>After</b>.
 
 ## 📤 Argument de sortie
 
-- TB - Table ou timetable avec variables ajoutees.
+- TB - Table ou timetable avec variables ajoutées.
 
 ## 📄 Description
 
 
-<b>addvars</b> ajoute une ou plusieurs variables et met a jour <b>T.Properties.VariableNames</b>. 
+<b>addvars</b> ajoute une ou plusieurs variables et met à jour <b>T.Properties.VariableNames</b>. 
 
-Les nouvelles variables sont ajoutees a la fin par defaut. Utilisez <b>Before</b> ou <b>After</b> pour choisir la position. 
+Les nouvelles variables sont ajoutées à la fin par défaut. Utilisez <b>Before</b> ou <b>After</b> pour choisir la position. 
 
-Pour une timetable, les temps des lignes et les proprietes de la timetable sont conserves.
+Pour une timetable, les temps des lignes et les propriétés de la timetable sont conservés.
 
 ## 💡 Exemples
 
-Ajouter une variable a la fin d'une table
+Ajouter une variable à la fin d'une table
 
 ```matlab
 T = table([1; 2], 'VariableNames', {'A'});

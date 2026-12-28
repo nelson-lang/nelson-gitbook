@@ -33,7 +33,7 @@ Lorsque <b>load</b> vaut vrai et que le modèle n'est pas chargé, il est charg�
 
 ```matlab
 new_system('demo');
-add_block('nflow/math/gain', 'demo/Gain');
+add_block('nflow/math/Gain', 'demo/Gain');
 h = getNFlowBlockHandle('demo/Gain')
 missing = getNFlowBlockHandle('demo/None')
 get_param(h, 'BlockType')

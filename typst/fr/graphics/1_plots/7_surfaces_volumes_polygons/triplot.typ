@@ -14,7 +14,7 @@ Trace de triangles 2-D
 
 == Description
 
-#strong[triplot]; trace un maillage triangulaire 2-D depuis une matrice de connectivite ou un objet de triangulation.
+#strong[triplot]; trace un maillage triangulaire 2-D depuis une matrice de connectivité ou un objet de triangulation.
 
 
 == Exemple

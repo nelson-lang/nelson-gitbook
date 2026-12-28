@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= demux <nflow_blocks:utility.demux>
+= Demux <nflow_blocks:utility.Demux>
 
 
-#block-icon(image("demux.svg"))
+#block-icon(image("Demux.svg"))
 
 Routes one input to multiple output ports.
 
 == Syntax
 
-- #raw("Block type: demux");
+- #raw("Block type: Demux");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Routes one input to multiple output ports.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Utility blocks], 
-  [Type], [#raw("demux");], 
+  [Type], [#raw("Demux");], 
   [Label], [Demux], 
 )
   #strong[Description];
@@ -64,7 +64,7 @@ Routes one input to multiple output ports.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("outputs");], [2], 
+  [#raw("Outputs");], [2], 
 )
  #strong[Inspector Keys];
 
@@ -72,13 +72,13 @@ Routes one input to multiple output ports.
 
  
 
-- #raw("outputs"); #strong[Block Characteristics];
+- #raw("Outputs"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [demux], 
+  [Block type], [Demux], 
   [Family], [Utility blocks], 
   [Rendered size], [8 x 40], 
   [Phases], [OUTPUT], 
@@ -110,7 +110,7 @@ Routes one input to multiple output ports.
 
 == See also
 
-#nlink(<nflow_blocks:utility.mux>)[mux];, #nlink(<nflow_blocks:utility.subsystem>)[subsystem];.
+#nlink(<nflow_blocks:utility.Mux>)[Mux];, #nlink(<nflow_blocks:utility.SubSystem>)[SubSystem];.
 
 == History
 

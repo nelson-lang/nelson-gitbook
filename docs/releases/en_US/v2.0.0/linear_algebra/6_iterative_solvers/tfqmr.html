@@ -1,0 +1,143 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
+<head>
+<meta charset="UTF-8">
+<title>tfqmr</title>
+<link rel="stylesheet" href="../highlight.css">
+<link rel="stylesheet" href="../nelson_common.css">
+<script src="../nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">tfqmr</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Transpose-free quasi-minimal residual method.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntax</div>
+<pre class="syntax-block"><code class="language-matlab">x = tfqmr(A, b)
+x = tfqmr(A, b, tol, maxit, M1, M2, x0)
+[x, flag, relres, iter, resvec] = tfqmr(...)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Input Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">A</td>
+<td>a square matrix (full or sparse) or a function handle returning <b>A*x</b>.</td>
+</tr>
+<tr>
+<td class="param-name">b</td>
+<td>right-hand side column vector.</td>
+</tr>
+<tr>
+<td class="param-name">tol</td>
+<td>relative residual tolerance. Default: 1e-6.</td>
+</tr>
+<tr>
+<td class="param-name">maxit</td>
+<td>maximum number of iterations. Default: <b>min(n, 20)</b>.</td>
+</tr>
+<tr>
+<td class="param-name">M1, M2</td>
+<td>preconditioners (matrices or function handles returning <b>M\x</b>); the system is preconditioned on the right by <b>M = M1*M2</b>.</td>
+</tr>
+<tr>
+<td class="param-name">x0</td>
+<td>initial guess. Default: zeros.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Output Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">x</td>
+<td>the solution, or the iterate with the smallest residual when the method did not converge.</td>
+</tr>
+<tr>
+<td class="param-name">flag</td>
+<td>0: converged, 1: <b>maxit</b> reached, 4: breakdown.</td>
+</tr>
+<tr>
+<td class="param-name">relres</td>
+<td>relative residual <b>norm(b - A*x) / norm(b)</b>.</td>
+</tr>
+<tr>
+<td class="param-name">iter</td>
+<td>iteration number of <b>x</b>.</td>
+</tr>
+<tr>
+<td class="param-name">resvec</td>
+<td>residual norm at every half iteration, starting with <b>norm(b - A*x0)</b>.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p><b>x = tfqmr(A, b)</b> solves the square system <b>A*x = b</b> with the transpose-free quasi-minimal residual method. It needs only products with <b>A</b>, never with its transpose.</p>
+    <p>Each iteration has two half steps; the true residual is checked at every half step and stored in <b>resvec</b>. Inputs may be gpuArray values.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Examples</div>
+<div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">n = 20;
+e = ones(n, 1);
+A = spdiags([-e, 2.5 * e, -0.5 * e], -1:1, n, n);
+b = (1:n).';
+[x, flag, relres, iter] = tfqmr(A, b, 1e-8, 30)</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div></div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>See Also</div>
+<div>
+<a class="see-also-link" href="../../linear_algebra/6_iterative_solvers/qmr.html">qmr</a><a class="see-also-link" href="../../linear_algebra/6_iterative_solvers/bicgstab.html">bicgstab</a><a class="see-also-link" href="../../linear_algebra/6_iterative_solvers/gmres.html">gmres</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Version History</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>initial version</td>
+</tr>
+</table>
+</div>
+<!--Author: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Edit this page on GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

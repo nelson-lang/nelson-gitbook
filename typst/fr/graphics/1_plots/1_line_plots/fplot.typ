@@ -2,7 +2,7 @@
 
 = fplot <graphics:1_plots.1_line_plots.fplot>
 
-Trace une expression ou une fonction parametrique.
+Trace une expression ou une fonction paramétrique.
 
 == Syntaxe
 
@@ -17,12 +17,12 @@ Trace une expression ou une fonction parametrique.
 
 == Argument d'entrée
 
-/ f: fonction evaluee sur les valeurs x.
-/ xfun: fonction evaluee sur le parametre pour produire les donnees x.
-/ yfun: fonction evaluee sur le parametre pour produire les donnees y.
-/ lineSpec: specification de style, marqueur et couleur.
+/ f: fonction évaluée sur les valeurs x.
+/ xfun: fonction évaluée sur le paramètre pour produire les données x.
+/ yfun: fonction évaluée sur le paramètre pour produire les données y.
+/ lineSpec: spécification de style, marqueur et couleur.
 / propertyName: nom d'une #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.line.properties>)[propriete de line];.
-/ propertyValue: valeur d'une propriete de l'objet line.
+/ propertyValue: valeur d'une propriété de l'objet line.
 / ax: objet axes cible.
 
 == Argument de sortie
@@ -31,11 +31,11 @@ Trace une expression ou une fonction parametrique.
 
 == Description
 
-#strong[fplot]; echantillonne des fonctions sur un intervalle fini et trace le resultat comme un objet graphique de fonction. L'intervalle par defaut est \[-5 5\].
+#strong[fplot]; échantillonne des fonctions sur un intervalle fini et trace le résultat comme un objet graphique de fonction. L'intervalle par défaut est \[-5 5\].
 
- Pour y \= f(x), #strong[fplot]; retourne un objet #strong[functionline];. Pour les courbes parametriques, il retourne un objet #strong[parameterizedfunctionline];.
+ Pour y \= f(x), #strong[fplot]; retourne un objet #strong[functionline];. Pour les courbes paramétriques, il retourne un objet #strong[parameterizedfunctionline];.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.functionline.properties>)[proprietes de functionline]; et #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.parameterizedfunctionline.properties>)[proprietes de parameterizedfunctionline]; pour les listes completes des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.functionline.properties>)[proprietes de functionline]; et #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.parameterizedfunctionline.properties>)[proprietes de parameterizedfunctionline]; pour les listes complètes des propriétés.
 
 
 == Exemples

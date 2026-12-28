@@ -12,9 +12,9 @@ Analyse en composantes principales sur une matrice de covariance.
 
 == Description
 
-#strong[pcacov]; effectue une analyse en composantes principales sur une matrice de covariance carree.
+#strong[pcacov]; effectue une analyse en composantes principales sur une matrice de covariance carrée.
 
- Les coefficients sont retournes en colonnes, ordonnees par variance decroissante. Le vecteur latent contient les valeurs propres de V, et explained contient le pourcentage de variance totale represente par chaque composante.
+ Les coefficients sont retournés en colonnes, ordonnées par variance décroissante. Le vecteur latent contient les valeurs propres de V, et explained contient le pourcentage de variance totale représenté par chaque composante.
 
 
 == Exemple

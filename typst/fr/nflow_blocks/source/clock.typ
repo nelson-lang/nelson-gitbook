@@ -1,19 +1,19 @@
 #import "../nelson_help.typ": *
 
-= clock <nflow_blocks:source.clock>
+= Clock <nflow_blocks:source.Clock>
 
 
-#block-icon(image("clock.svg"))
+#block-icon(image("Clock.svg"))
 
 Produit le temps courant de simulation.
 
 == Syntaxe
 
-- #raw("Block type: clock");
+- #raw("Block type: Clock");
 
 == Argument de sortie
 
-/ output ports: 1 port(s) de sortie declare(s).
+/ output ports: 1 port(s) de sortie déclare(s).
 
 == Description
 
@@ -24,9 +24,9 @@ Produit le temps courant de simulation.
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs sources], 
-  [Type], [#raw("clock");], 
-  [Libelle], [Clock], 
+  [Bibliothèque], [Blocs sources], 
+  [Type], [#raw("Clock");], 
+  [Libellé], [Clock], 
 )
   #strong[Description];
 
@@ -34,9 +34,9 @@ Produit le temps courant de simulation.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
- Ce bloc ne declare aucune entree.
+ Ce bloc ne déclare aucune entrée.
 
  #strong[Sortie(s)];
 
@@ -44,55 +44,55 @@ Produit le temps courant de simulation.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [right], [x\=80, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [right], [x\=80, y\=40], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
-  [#raw("displayTime");], [false], 
-  [#raw("decimation");], [10], 
+  table.header([Paramètre], [Valeur par défaut], ),
+  [#raw("DisplayTime");], [false], 
+  [#raw("Decimation");], [10], 
 )
- #strong[Cles de l inspecteur];
+ #strong[Clés de l inspecteur];
 
- Ces cles serialisees sont exposees par l inspecteur du bloc.
+ Ces clés sérialisées sont exposées par l inspecteur du bloc.
 
  
 
-- #raw("displayTime");
-- #raw("decimation"); #strong[Caracteristiques du bloc];
+- #raw("DisplayTime");
+- #raw("Decimation"); #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [clock], 
+  [Type de bloc], [Clock], 
   [Famille], [Blocs sources], 
   [Taille graphique], [80 x 80], 
   [Phases], [OUTPUT], 
-  [Traversee directe], [voir Algorithmes], 
-  [Etat ou historique interne], [non observe dans le code documente], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [voir Algorithmes], 
+  [État ou historique interne], [non observé dans le code documente], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- Bloc OUTPUT sans entree.
-- Ecrit directement ctx.t sur la sortie.
-- displayTime et decimation ne concernent que l affichage de l icone. #strong[Equation ou regle];
+- Bloc OUTPUT sans entrée.
+- Écrit directement ctx.t sur la sortie.
+- DisplayTime et décimation ne concernent que l affichage de l icône. #strong[Équation ou règle];
 
- #latex("y = t"); #strong[Capacites et limites];
+ #latex("y = t"); #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -100,12 +100,12 @@ Produit le temps courant de simulation.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/source/clock.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/source/Clock.cpp", title: "Runtime")
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:source.ramp>)[ramp];, #nlink(<nflow_blocks:source.sine>)[sine];.
+#nlink(<nflow_blocks:source.Ramp>)[Ramp];, #nlink(<nflow_blocks:source.Sin>)[Sin];.
 
 == Historique
 

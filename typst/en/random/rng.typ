@@ -61,6 +61,8 @@ Random Number Generator.
 
  #strong[rng(s)]; restores the settings of the random number generator using a previous struct returned by#strong[s \= rng];. #strong[rng(stream)]; restores the generator from a #strong[RandStream]; object.
 
+ After an older syntax such as rand('state', k) or randn('seed', k), the Type of s is 'Legacy' and its State holds the separate states of rand and randn. rng(seed) and rng('shuffle') then fail: use rng('default') or rng(seed, generator) first.
+
  
 
  Available generators are:

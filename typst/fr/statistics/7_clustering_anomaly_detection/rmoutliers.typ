@@ -2,7 +2,7 @@
 
 = rmoutliers <statistics:7_clustering_anomaly_detection.rmoutliers>
 
-Detecte et supprime les valeurs aberrantes de donnees numeriques.
+Détecte et supprime les valeurs aberrantes de données numériques.
 
 == Syntaxe
 
@@ -16,11 +16,11 @@ Detecte et supprime les valeurs aberrantes de donnees numeriques.
 
 == Description
 
-#strong[rmoutliers]; detecte les valeurs aberrantes dans un vecteur ou une matrice numerique, puis supprime les entrees qui en contiennent.
+#strong[rmoutliers]; détecte les valeurs aberrantes dans un vecteur ou une matrice numérique, puis supprime les entrées qui en contiennent.
 
- Pour les matrices, la detection s'effectue colonne par colonne. Par defaut les lignes contenant des valeurs aberrantes sont supprimees. Avec #strong[dim]; egal a 2, les colonnes contenant des valeurs aberrantes sont supprimees.
+ Pour les matrices, la détection s'effectue colonne par colonne. Par défaut les lignes contenant des valeurs aberrantes sont supprimées. Avec #strong[dim]; égal à 2, les colonnes contenant des valeurs aberrantes sont supprimées.
 
- Les methodes de detection et arguments nom-valeur sont partages avec #strong[isoutlier];. L'argument nom-valeur #strong[OutlierLocations]; peut fournir directement un masque logique.
+ Les méthodes de détection et arguments nom-valeur sont partagés avec #strong[isoutlier];. L'argument nom-valeur #strong[OutlierLocations]; peut fournir directement un masque logique.
 
 
 == Exemples

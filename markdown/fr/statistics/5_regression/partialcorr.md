@@ -1,6 +1,6 @@
 # partialcorr
 
-Coefficients de correlation partielle lineaire ou de rang.
+Coefficients de corrélation partielle linéaire ou de rang.
 
 ## 📝 Syntaxe
 
@@ -13,7 +13,7 @@ Coefficients de correlation partielle lineaire ou de rang.
 ## 📄 Description
 
 
-<b>partialcorr</b> calcule des correlations partielles entre colonnes en controlant d'autres variables. 
+<b>partialcorr</b> calcule des correlations partielles entre colonnes en contrôlant d'autres variables. 
 
 Les options prises en charge sont <b>Type</b> avec <b>pearson</b> ou <b>spearman</b>, <b>Rows</b> avec <b>all</b>, <b>complete</b> ou <b>pairwise</b>, et <b>Tail</b> avec <b>both</b>, <b>right</b> ou <b>left</b>.
 

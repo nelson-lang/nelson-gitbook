@@ -2,7 +2,7 @@
 
 = tscollection.loadobj <time:8_timeseries.tscollection.loadobj>
 
-Restaure un objet tscollection depuis des donnees sauvegardees.
+Restaure un objet tscollection depuis des données sauvegardées.
 
 == Syntaxe
 
@@ -18,7 +18,7 @@ Restaure un objet tscollection depuis des donnees sauvegardees.
 
 == Description
 
-#strong[tscollection.loadobj]; reconstruit une collection depuis un objet ou une structure sauvegardee.
+#strong[tscollection.loadobj]; reconstruit une collection depuis un objet ou une structure sauvegardée.
 
 
 == Exemple

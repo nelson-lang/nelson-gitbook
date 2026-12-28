@@ -1,6 +1,6 @@
 # nonzeros
 
-Elements non nuls d'une matrice.
+Éléments non nuls d'une matrice.
 
 ## 📝 Syntaxe
 
@@ -8,7 +8,7 @@ Elements non nuls d'une matrice.
 
 ## 📥 Argument d'entrée
 
-- A - tableau numerique, logique ou caractere, y compris les matrices sparse numeriques et logiques.
+- A - tableau numérique, logique ou caractère, y compris les matrices sparse numériques et logiques.
 
 ## 📤 Argument de sortie
 
@@ -19,9 +19,9 @@ Elements non nuls d'une matrice.
 
 <b>nonzeros</b> retourne les valeurs non nulles de <b>A</b> dans l'ordre colonne. 
 
-Pour une entree sparse, la sortie est un vecteur colonne dense contenant seulement les valeurs reellement non nulles. Les valeurs nulles stockees dans une matrice sparse sont ignorees. 
+Pour une entrée sparse, la sortie est un vecteur colonne dense contenant seulement les valeurs réellement non nulles. Les valeurs nulles stockées dans une matrice sparse sont ignorées. 
 
-La sortie conserve la classe des valeurs de <b>A</b>, y compris les entrees single, single complexes, logiques et entieres.
+La sortie conserve la classe des valeurs de <b>A</b>, y compris les entrées single, single complexes, logiques et entières.
 
 ## 💡 Exemples
 

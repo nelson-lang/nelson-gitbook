@@ -20,7 +20,7 @@ Arrondir vers le haut
 
 #strong[ceil]; renvoie une matrice d'entiers ou complexes dont les éléments sont arrondis vers le haut.
 
- Les entrees sparse single et sparse single complexes sont prises en charge. Seules les entrees non nulles stockees sont arrondies et le resultat conserve le stockage sparse.
+ Les entrées sparse single et sparse single complexes sont prises en charge. Seules les entrées non nulles stockées sont arrondies et le résultat conserve le stockage sparse.
 
 
 == Exemples
@@ -47,7 +47,7 @@ C = ceil(S)
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
-  [2.0.0], [prise en charge des entrees sparse single et sparse single complexes.],
+  [2.0.0], [prise en charge des entrées sparse single et sparse single complexes.],
 )
 
 // Auteur: Allan CORNET

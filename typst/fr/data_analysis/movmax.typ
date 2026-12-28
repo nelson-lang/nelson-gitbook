@@ -21,7 +21,7 @@ Maximum mobile.
 
 == Description
 
-#strong[movmax]; calcule les valeurs maximales sur une fenetre mobile centree.
+#strong[movmax]; calcule les valeurs maximales sur une fenêtre mobile centrée.
 
 
 == Exemple

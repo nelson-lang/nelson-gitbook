@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">discretize</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Regrouper des donnees numeriques en intervalles.</div></div>
+<div class="section syntax-section"><div class="subtitle">Regrouper des données numériques en intervalles.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -34,16 +34,16 @@ C = discretize(D, 'hour', 'categorical', format)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>discretize</b> affecte chaque valeur numerique de <b>X</b> a un intervalle defini par des bornes consecutives.</p>
-    <p>Les valeurs datetime peuvent etre regroupees par mois calendaire avec des libelles categoriels mois-annee.</p>
-    <p>Les valeurs duration peuvent etre regroupees par heure avec des libelles d'intervalles formates en minutes ou en temps.</p>
+    <p><b>discretize</b> affecte chaque valeur numérique de <b>X</b> a un intervalle défini par des bornes consécutives.</p>
+    <p>Les valeurs datetime peuvent être regroupées par mois calendaire avec des libellés catégoriels mois-année.</p>
+    <p>Les valeurs duration peuvent être regroupées par heure avec des libellés d'intervalles formatés en minutes ou en temps.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Creer des intervalles categoriels.</div>
+<div class="example-title">Créer des intervalles catégoriels.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">X = [5 15 25 NaN];
 C = discretize(X, [0 10 20 30], 'categorical', {'small', 'medium', 'large'})</code></pre>
@@ -51,7 +51,7 @@ C = discretize(X, [0 10 20 30], 'categorical', {'small', 'medium', 'large'})</co
 </div>
 </div>
 <div class="example">
-<div class="example-title">Regrouper des donnees normalement distribuees en intervalles categoriels.</div>
+<div class="example-title">Regrouper des données normalement distribuées en intervalles catégoriels.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">rng(1);
 X = randn(1000, 1);

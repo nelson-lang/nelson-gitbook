@@ -11,17 +11,17 @@ Estimation du maximum uniforme discret
 
 == Argument d'entrée
 
-/ x: vecteur ou matrice reel non vide d'entiers finis strictement positifs : donnees echantillon.
-/ alpha: scalaire dans l'intervalle \[0, 1\] : niveau de signification. La valeur par defaut est 0.05.
+/ x: vecteur ou matrice réel non vide d'entiers finis strictement positifs : données échantillon.
+/ alpha: scalaire dans l'intervalle \[0, 1\] : niveau de signification. La valeur par défaut est 0.05.
 
 == Argument de sortie
 
-/ nHat: tableau : estimations de la valeur entiere maximale.
+/ nHat: tableau : estimations de la valeur entière maximale.
 / nCI: tableau : intervalles de confiance des estimations.
 
 == Description
 
-#strong[unidfit]; estime la valeur maximale d'une loi uniforme discrete sur les entiers de 1 a n.
+#strong[unidfit]; estime la valeur maximale d'une loi uniforme discrète sur les entiers de 1 a n.
 
 
 == Exemple

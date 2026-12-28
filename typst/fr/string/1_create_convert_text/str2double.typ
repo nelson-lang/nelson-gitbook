@@ -22,7 +22,7 @@ Convertit une chaîne en double.
 
  Si#strong[str2double]; ne peut pas convertir la chaîne en nombre, elle renvoie la valeur NaN (Not-a-Number).
 
- Un exposant signe exige le marqueur e ou d : '1e+2' et '1d+2' donnent 100, tandis que '1+2' et '1-2' sont invalides et donnent NaN. Le texte fourni n'est pas evalue comme une expression arithmetique. Les valeurs complexes comme '1+2i' restent prises en charge.
+ Un exposant signe exige le marqueur e ou d : '1e+2' et '1d+2' donnent 100, tandis que '1+2' et '1-2' sont invalides et donnent NaN. Le texte fourni n'est pas évalué comme une expression arithmétique. Les valeurs complexes comme '1+2i' restent prises en charge.
 
 
 == Exemple

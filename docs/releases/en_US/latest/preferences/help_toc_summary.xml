@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help_summary>
+  <toc>
+    <module>preferences</module>
+    <section name="Preferences">
+      <chapter_description>
+    <p>The Preferences module stores named values that persist between Nelson sessions. Values are organized in groups, kept in the preferences.nh5 file of the preferences directory (prefdir), and can be read, changed or removed from any session. The module also provides a preference dialog that remembers the user's answer, and opens the desktop Preferences window.</p>
+  </chapter_description>
+      <keyword name="addpref" link="addpref.html" description="Adds new persistent preferences."/>
+      <keyword name="getpref" link="getpref.html" description="Gets the value of persistent preferences."/>
+      <keyword name="ispref" link="ispref.html" description="Checks whether a preference group or preferences exist."/>
+      <keyword name="preferences" link="preferences.html" description="Opens the Preferences dialog box."/>
+      <keyword name="rmpref" link="rmpref.html" description="Removes a preference group or preferences."/>
+      <keyword name="setpref" link="setpref.html" description="Sets the value of persistent preferences."/>
+      <keyword name="uigetpref" link="uigetpref.html" description="Asks a question in a dialog box that can remember the answer."/>
+      <keyword name="uisetpref" link="uisetpref.html" description="Resets the answers saved by uigetpref dialogs."/>
+    </section>
+  </toc>
+</help_summary>

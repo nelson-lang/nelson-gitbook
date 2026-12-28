@@ -60,7 +60,7 @@ R = fprintf(fid, format, v1, ... , vn)
 </tr>
 <tr>
 <td class="param-name">R</td>
-<td>un entier : nombre d'octets ecrits dans un fichier, ou nombre de caracteres visibles affiches a l'ecran.</td>
+<td>un entier : nombre d'octets écrits dans un fichier, ou nombre de caractères visibles affichés a l'écran.</td>
 </tr>
 </table>
 </div>
@@ -72,7 +72,7 @@ R = fprintf(fid, format, v1, ... , vn)
     <p>L'encodage des caractères utilise le paramètre <b>fopen</b>.</p>
     <p>Si fid vaut 1, la sortie est redirigée vers stdout.</p>
     <p>Si fid vaut 2, la sortie est redirigée vers stderr.</p>
-    <p>Lorsque la sortie est envoyee a l'ecran, les sequences d'echappement ANSI SGR peuvent styliser le texte : gras, italique, souligne, barre, couleurs de premier plan et couleurs d'arriere-plan. Ces sequences sont interpretees pour l'affichage stdout et stderr, mais elles sont ecrites telles quelles lorsque la sortie est envoyee dans un fichier.</p>
+    <p>Lorsque la sortie est envoyée a l'écran, les séquences d'échappement ANSI SGR peuvent styliser le texte : gras, italique, souligne, barre, couleurs de premier plan et couleurs d'arrière-plan. Ces séquences sont interprétées pour l'affichage stdout et stderr, mais elles sont écrites telles quelles lorsque la sortie est envoyée dans un fichier.</p>
     <p>Le paramètre <b>format</b> suit la syntaxe C de <b>fprintf</b>.</p>
     <table style="width:100%">
       <tr>
@@ -103,12 +103,12 @@ R = fprintf(fid, format, v1, ... , vn)
       <tr>
         <td>Integer</td>
         <td>%x</td>
-        <td>Hexadecimal (lowercase)</td>
+        <td>Hexadécimal (lowercase)</td>
       </tr>
       <tr>
         <td>Integer</td>
         <td>%X</td>
-        <td>Hexadecimal (uppercase)</td>
+        <td>Hexadécimal (uppercase)</td>
       </tr>
       <tr>
         <td>Floating-point number</td>
@@ -167,7 +167,7 @@ fprintf(2, "an value %g.", pi);</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
 <div class="example">
-<div class="example-title">Afficher du texte stylise avec des sequences d'echappement ANSI SGR</div>
+<div class="example-title">Afficher du texte stylise avec des séquences d'échappement ANSI SGR</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">esc = char(27);
 fprintf([esc, '[1;34mTexte bleu gras', esc, '[0m\n']);</code></pre>
@@ -175,7 +175,7 @@ fprintf([esc, '[1;34mTexte bleu gras', esc, '[0m\n']);</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Afficher du texte truecolor avec des sequences d'echappement ANSI SGR</div>
+<div class="example-title">Afficher du texte truecolor avec des séquences d'échappement ANSI SGR</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">esc = char(27);
 fprintf([esc, '[38;2;80;120;220mTexte truecolor', esc, '[0m\n']);</code></pre>
@@ -232,7 +232,7 @@ fprintf(1, ' %d %%', 10)</code></pre>
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>Les sequences d'echappement ANSI SGR sont rendues pour la sortie ecran.</td>
+<td>Les séquences d'échappement ANSI SGR sont rendues pour la sortie écran.</td>
 </tr>
 </table>
 </div>

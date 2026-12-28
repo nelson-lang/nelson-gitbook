@@ -2,7 +2,7 @@
 
 = timeseries.append <time:8_timeseries.timeseries.append>
 
-Ajoute des echantillons timeseries.
+Ajoute des échantillons timeseries.
 
 == Syntaxe
 
@@ -12,15 +12,15 @@ Ajoute des echantillons timeseries.
 == Argument d'entrée
 
 / ts1: Premier objet timeseries.
-/ ts2: Objet timeseries a ajouter.
+/ ts2: Objet timeseries à ajouter.
 
 == Argument de sortie
 
-/ tsOut: Objet timeseries en sortie avec les echantillons ajoutes.
+/ tsOut: Objet timeseries en sortie avec les échantillons ajoutés.
 
 == Description
 
-#strong[append]; Concatene les echantillons de deux objets timeseries ou plus le long de la dimension des echantillons.
+#strong[append]; Concatène les échantillons de deux objets timeseries ou plus le long de la dimension des échantillons.
 
 
 == Exemple

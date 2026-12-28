@@ -2,7 +2,7 @@
 
 = expinv <statistics:2_probability_distributions.expinv>
 
-Fonction de repartition inverse exponentielle
+Fonction de répartition inverse exponentielle
 
 == Syntaxe
 
@@ -11,16 +11,16 @@ Fonction de repartition inverse exponentielle
 
 == Argument d'entrée
 
-/ p: tableau numerique reel de probabilites.
-/ mu: moyenne positive, 1 par defaut.
+/ p: tableau numérique réel de probabilités.
+/ mu: moyenne positive, 1 par défaut.
 
 == Argument de sortie
 
-/ x: valeurs inverses de queue inferieure exponentielle.
+/ x: valeurs inversés de queue inférieure exponentielle.
 
 == Description
 
-#strong[expinv]; calcule les probabilites inverses de queue inferieure exponentielle.
+#strong[expinv]; calcule les probabilités inversés de queue inférieure exponentielle.
 
 
 == Exemple

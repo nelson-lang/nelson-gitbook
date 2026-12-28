@@ -31,16 +31,16 @@
       <keyword name="evalc" link="evalc.html" description="Évalue une expression et capture la sortie."/>
       <keyword name="evalin" link="evalin.html" description="Évalue une expression dans un espace de travail spécifié."/>
       <keyword name="execstr" link="execstr.html" description="Exécute une chaîne comme commande."/>
-      <keyword name="exist" link="exist.html" description="Verifie l'existence d'une variable, fonction ou fichier."/>
+      <keyword name="exist" link="exist.html" description="Vérifie l'existence d'une variable, fonction ou fichier."/>
       <keyword name="exit" link="exit.html" description="Quitte l'environnement Nelson."/>
       <keyword name="feature" link="feature.html" description="Interroge les fonctionnalités disponibles."/>
       <keyword name="inputname" link="inputname.html" description="Renvoie le nom d'une variable d'entrée d'une fonction."/>
-      <keyword name="isMATLABReleaseOlderThan" link="isMATLABReleaseOlderThan.html" description="Compare la version courante à une version MATLAB."/>
+      <keyword name="isMATLABReleaseOlderThan" link="isMATLABReleaseOlderThan.html" description="Compare la version courante à une version donnée."/>
       <keyword name="isstr" link="isstr.html" description="Détermine si l'entrée est un tableau de caractères (obsolète)."/>
       <keyword name="isunicodesupported" link="isunicodesupported.html" description="Indique si Unicode est supporté."/>
       <keyword name="license" link="license.html" description="Affiche les informations de licence."/>
       <keyword name="maxNumCompThreads" link="maxNumCompThreads.html" description="Nombre maximal de threads de calcul."/>
-      <keyword name="mfilename" link="mfilename.html" description="Nom du fichier en cours d'execution."/>
+      <keyword name="mfilename" link="mfilename.html" description="Nom du fichier en cours d'exécution."/>
       <keyword name="namelengthmax" link="namelengthmax.html" description="Longueur maximale des noms de variables."/>
       <keyword name="nargchk" link="nargchk.html" description="Valide le nombre d'arguments d'entrée."/>
       <keyword name="nargin" link="nargin.html" description="Nombre d'arguments d'entrée d'une fonction."/>

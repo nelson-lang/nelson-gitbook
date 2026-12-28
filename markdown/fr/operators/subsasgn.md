@@ -19,7 +19,9 @@ Redéfinir l'affectation par indice.
 ## 📄 Description
 
 
-<b>B = subsasgn(A, S, B)</b> assigne une valeur à un élément d'une cellule ou d'une matrice.
+<b>B = subsasgn(A, S, B)</b> assigne une valeur à un élément d'une cellule ou d'une matrice. 
+
+<b>S</b> peut contenir plusieurs étapes d'indexation, comme dans <b>A.name(2) = B</b>. Une valeur vide <b>[]</b> ou <b>''</b> avec une dernière étape <b>()</b> supprime des éléments.
 
 ## 💡 Exemple
 

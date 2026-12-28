@@ -14,14 +14,14 @@ Vérifie un fichier de documentation XML.
 
 ## 📤 Argument de sortie
 
-- state - un booléen : vrai si le document est valide, faux sinon.
+- state - un booléen : vrai si le document est validé, faux sinon.
 - errors\_detected - un tableau (cell) de chaînes : erreurs détectées.
 - warnings\_detected - un tableau (cell) de chaînes : avertissements détectés.
 
 ## 📄 Description
 
 
-<b>xmldocchecker</b> est un outil pour vérifier qu'un document XML est valide. 
+<b>xmldocchecker</b> est un outil pour vérifier qu'un document XML est validé. 
 
 Utilisé pour valider la structure et le contenu des fichiers XML de la documentation de Nelson. 
 

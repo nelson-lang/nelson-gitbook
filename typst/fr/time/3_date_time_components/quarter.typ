@@ -2,7 +2,7 @@
 
 = quarter <time:3_date_time_components.quarter>
 
-Extrait les numeros de trimestre de valeurs de date et heure.
+Extrait les numéros de trimestre de valeurs de date et heure.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Extrait les numeros de trimestre de valeurs de date et heure.
 
 == Argument d'entrée
 
-/ inputs: Valeurs datetime, numeros de date serie ou entrees compatibles date.
+/ inputs: Valeurs datetime, numéros de date série ou entrées compatibles date.
 
 == Argument de sortie
 
@@ -18,9 +18,9 @@ Extrait les numeros de trimestre de valeurs de date et heure.
 
 == Description
 
-Extrait les numeros de trimestre de valeurs de date et heure.
+Extrait les numéros de trimestre de valeurs de date et heure.
 
- quarter est calcule depuis le mois calendaire avec ceil(month(t)\/3).
+ quarter est calculé depuis le mois calendaire avec ceil(month(t)\/3).
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

@@ -16,7 +16,7 @@ Afficher des chemins de courant avec un style ruban.
 
 #strong[streamribbon]; affiche des chemins de courant 3-D sous forme de surfaces ruban.
 
- #strong[streamribbon(vertices, twistangle)]; utilise des sommets de lignes de courant pre-calcules et un tableau de cellules d'angles de torsion. Les handles retournes sont des objets surface.
+ #strong[streamribbon(vertices, twistangle)]; utilise des sommets de lignes de courant pre-calculés et un tableau de cellules d'angles de torsion. Les handles retournés sont des objets surface.
 
 
 == Exemple

@@ -2,7 +2,7 @@
 
 = join <table:5_join_set_operations.join>
 
-Joint des tables par variables cles.
+Joint des tables par variables clés.
 
 == Syntaxe
 
@@ -12,9 +12,9 @@ Joint des tables par variables cles.
 
 == Argument d'entrée
 
-/ left, right: Tables d'entree.
-/ keys: Noms des variables cles.
-/ leftVars, rightVars: Variables a conserver depuis les tables gauche et droite.
+/ left, right: Tables d'entrée.
+/ keys: Noms des variables clés.
+/ leftVars, rightVars: Variables à conserver depuis les tables gauche et droite.
 
 == Argument de sortie
 
@@ -22,7 +22,7 @@ Joint des tables par variables cles.
 
 == Description
 
-#strong[join]; combine les lignes de deux tables en utilisant les valeurs de cles communes.
+#strong[join]; combine les lignes de deux tables en utilisant les valeurs de clés communes.
 
 
 == Exemple

@@ -2,7 +2,7 @@
 
 = imclearborder <image_processing:2_image_analysis.4_morphology.imclearborder>
 
-Supprime les composants binaires connectes au bord de l'image.
+Supprime les composants binaires connectés au bord de l'image.
 
 == Syntaxe
 
@@ -11,16 +11,16 @@ Supprime les composants binaires connectes au bord de l'image.
 
 == Argument d'entrée
 
-/ BW: Image binaire 2-D d'entree.
-/ conn: Connectivite, soit 4, 8, ou une matrice 3-by-3 equivalente.
+/ BW: Image binaire 2-D d'entrée.
+/ conn: Connectivité, soit 4, 8, ou une matrice 3-by-3 équivalente.
 
 == Argument de sortie
 
-/ BW2: Image logique apres suppression des composants connectes au bord.
+/ BW2: Image logique après suppression des composants connectés au bord.
 
 == Description
 
-imclearborder supprime les composants de premier plan qui touchent la premiere ou la derniere ligne ou colonne. Cette fonction est utile apres seuillage ou segmentation lorsque les objets partiels au bord doivent etre retires.
+imclearborder supprime les composants de premier plan qui touchent la première ou la dernière ligne ou colonne. Cette fonction est utile après seuillage ou segmentation lorsque les objets partiels au bord doivent être retirés.
 
 
 == Exemple

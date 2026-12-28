@@ -1,6 +1,6 @@
 # dos
 
-Executer une commande avec l'interpreteur du systeme d'exploitation.
+Exécuter une commande avec l'interpréteur du système d'exploitation.
 
 ## 📝 Syntaxe
 
@@ -9,21 +9,21 @@ Executer une commande avec l'interpreteur du systeme d'exploitation.
 
 ## 📥 Argument d'entrée
 
-- command - chaine scalaire ou vecteur de caracteres : commande a executer dans l'interpreteur du systeme d'exploitation.
-- '-echo' - indicateur optionnel qui affiche aussi la sortie de la commande dans la fenetre de commande.
+- command - chaîne scalaire ou vecteur de caractères : commande à exécuter dans l'interpréteur du système d'exploitation.
+- '-echo' - indicateur optionnel qui affiche aussi la sortie de la commande dans la fenêtre de commande.
 
 ## 📤 Argument de sortie
 
-- status - code de sortie entier renvoye par la commande.
+- status - code de sortie entier renvoyé par la commande.
 - output - texte capture depuis les sorties standard et erreur.
-- duration - duree d'execution en millisecondes.
+- duration - durée d'exécution en millisecondes.
 
 ## 📄 Description
 
 
-dos execute une commande via l'interpreteur du systeme d'exploitation et renvoie le code de sortie. 
+dos exécute une commande via l'interpréteur du système d'exploitation et renvoie le code de sortie. 
 
-Avec des sorties, Nelson peut aussi renvoyer le texte produit par la commande et la duree d'execution. dos suit le meme modele d'execution que system.
+Avec des sorties, Nelson peut aussi renvoyer le texte produit par la commande et la durée d'exécution. dos suit le même modèle d'exécution que system.
 
 ## Fonction(s) utilisée(s)
 
@@ -33,7 +33,7 @@ Avec des sorties, Nelson peut aussi renvoyer le texte produit par la commande et
 
 ## 💡 Exemple
 
-Executer une commande shell et capturer sa sortie.
+Exécuter une commande shell et capturer sa sortie.
 
 ```matlab
 [status, output] = dos('echo Nelson')

@@ -2,7 +2,7 @@
 
 = yticklabels <graphics:3_labels_styling.1_axes_appearance.yticklabels>
 
-Definir ou interroger les etiquettes des graduations de l'axe y.
+Définir ou interroger les étiquettes des graduations de l'axe y.
 
 == Syntaxe
 
@@ -16,24 +16,24 @@ Definir ou interroger les etiquettes des graduations de l'axe y.
 
 == Argument d'entrée
 
-/ labels: tableau de chaines, cellule de vecteurs de caracteres, ou vecteur de caracteres utilise comme etiquettes de graduations de l'axe y.
-/ ax: objet axes cible. S'il est omis, les axes courants sont utilises.
+/ labels: tableau de chaînes, cellule de vecteurs de caractères, ou vecteur de caractères utilisé comme étiquettes de graduations de l'axe y.
+/ ax: objet axes cible. S'il est omis, les axes courants sont utilisés.
 
 == Argument de sortie
 
-/ labels: etiquettes courantes des graduations de l'axe y.
-/ mode: mode courant des etiquettes de l'axe y : 'auto' ou 'manual'.
+/ labels: étiquettes courantes des graduations de l'axe y.
+/ mode: mode courant des étiquettes de l'axe y : 'auto' ou 'manual'.
 
 == Description
 
-#strong[yticklabels]; definit ou interroge la propriete #strong[YTickLabel]; des axes.
+#strong[yticklabels]; définit ou interroge la propriété #strong[YTickLabel]; des axes.
 
- Affecter des etiquettes passe #strong[YTickLabelMode]; a #strong[manual];. Utiliser #strong[yticklabels('auto')]; pour revenir aux etiquettes automatiques.
+ Affecter des étiquettes passe #strong[YTickLabelMode]; a #strong[manual];. Utiliser #strong[yticklabels('auto')]; pour revenir aux étiquettes automatiques.
 
 
 == Exemples
 
-Definir les etiquettes de l'axe y pour un diagramme en barres horizontales.
+Définir les étiquettes de l'axe y pour un diagramme en barres horizontales.
 
 ``````matlab
 f = figure();
@@ -44,7 +44,7 @@ yticklabels({'April', 'May', 'June', 'July'});
 
 
 #align(center)[#image("yticklabels_1.svg")]
-Definir des etiquettes sur des axes specifies et interroger le mode.
+Définir des étiquettes sur des axes spécifiés et interroger le mode.
 
 ``````matlab
 f = figure();

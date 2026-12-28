@@ -46,7 +46,7 @@ H = tf(1, [1 3 2 0]);
 [Gm, Pm, Wcg, Wcp] = margin(H)
 ``````
 
-Tracer la reponse de Bode avec les marges de gain et de phase.
+Tracer la réponse de Bode avec les marges de gain et de phase.
 
 ``````matlab
 margin(tf(1, [1 3 2 0]));

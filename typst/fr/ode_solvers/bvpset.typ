@@ -2,7 +2,7 @@
 
 = bvpset <ode_solvers:bvpset>
 
-Cree ou met a jour des options BVP.
+Crée ou met à jour des options BVP.
 
 == Syntaxe
 
@@ -11,24 +11,24 @@ Cree ou met a jour des options BVP.
 
 == Description
 
-#strong[bvpset]; cree des options pour les solveurs de problemes aux limites.
+#strong[bvpset]; crée des options pour les solveurs de problèmes aux limites.
 
  
 
 #table(
   columns: 2,
-  [Option], [Role], 
-  [#strong[RelTol];, #strong[AbsTol];], [Tolerances de resolution.], 
+  [Option], [Rôle], 
+  [#strong[RelTol];, #strong[AbsTol];], [Tolérances de résolution.], 
   [#strong[NMax];], [Nombre maximal de points de maillage.], 
-  [#strong[FJacobian];, #strong[BCJacobian];], [Jacobiens analytiques pour l equation et les conditions aux limites.], 
+  [#strong[FJacobian];, #strong[BCJacobian];], [Jacobiens analytiques pour l équation et les conditions aux limites.], 
   [#strong[Vectorized];, #strong[SingularTerm];, #strong[Stats];], [Vectorisation, terme singulier et affichage des statistiques.], 
 )
- Les noms pris en charge incluent #strong[AbsTol];, #strong[RelTol];, #strong[NMax];, #strong[Stats];, #strong[Vectorized];, #strong[FJacobian];, #strong[BCJacobian]; et #strong[SingularTerm];. #strong[FJacobian]; et #strong[BCJacobian]; sont utilises ensemble par l'iteration de Newton quand les deux callbacks sont presents.
+ Les noms pris en charge incluent #strong[AbsTol];, #strong[RelTol];, #strong[NMax];, #strong[Stats];, #strong[Vectorized];, #strong[FJacobian];, #strong[BCJacobian]; et #strong[SingularTerm];. #strong[FJacobian]; et #strong[BCJacobian]; sont utilisés ensemble par l'itération de Newton quand les deux callbacks sont présents.
 
 
 == Exemple
 
-Exemple complet des fonctionnalites DDE et BVP ajoutees.
+Exemple complet des fonctionnalités DDE et BVP ajoutées.
 
 ``````matlab
 rootPath = modulepath('ode_solvers', 'root');

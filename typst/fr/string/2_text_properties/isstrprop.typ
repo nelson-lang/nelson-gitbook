@@ -2,7 +2,7 @@
 
 = isstrprop <string:2_text_properties.isstrprop>
 
-Determine les categories de caracteres.
+Détermine les catégories de caractères.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Determine les categories de caracteres.
 
 == Description
 
-#strong[isstrprop]; Determine les categories de caracteres.
+#strong[isstrprop]; Détermine les catégories de caractères.
 
 
 == Exemple

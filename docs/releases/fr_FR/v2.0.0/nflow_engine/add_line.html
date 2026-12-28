@@ -19,12 +19,13 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">add_line</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Connecte deux ports de blocs dans un modèle nflow.</div></div>
+<div class="section syntax-section"><div class="subtitle">Connecte deux ports de blocs ou deux broches physiques dans un modèle nflow.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
 <pre class="syntax-block"><code class="language-matlab">h = add_line(system, outPort, inPort)
 h = add_line(system, outPort, inPort, 'autorouting', 'on')
+h = add_line(system, pinA, pinB)
 </code></pre>
 </div>
 <div class="section">
@@ -36,8 +37,20 @@ h = add_line(system, outPort, inPort, 'autorouting', 'on')
 <th>Description</th>
 </tr>
 <tr>
-<td class="param-name">args</td>
-<td>see the syntaxes above.</td>
+<td class="param-name">system</td>
+<td>une chaîne : le nom du modèle nflow chargé.</td>
+</tr>
+<tr>
+<td class="param-name">outPort</td>
+<td>une chaîne <b>'Block/port'</b> : l'extrémité source. Un port numéroté (par exemple <b>'Src/1'</b>) est un port de sortie de signal indexé à partir de 1.</td>
+</tr>
+<tr>
+<td class="param-name">inPort</td>
+<td>une chaîne <b>'Block/port'</b> : l'extrémité cible, un port d'entrée de signal indexé à partir de 1.</td>
+</tr>
+<tr>
+<td class="param-name">pinA, pinB</td>
+<td>une chaîne <b>'Block/pin'</b> avec une broche nommée (par exemple <b>'R1/p'</b>, <b>'M1/flange'</b>) : une broche physique d'un bloc acausal. Les deux extrémités doivent être des broches nommées.</td>
 </tr>
 </table>
 </div>
@@ -50,33 +63,55 @@ h = add_line(system, outPort, inPort, 'autorouting', 'on')
 <th>Description</th>
 </tr>
 <tr>
-<td class="param-name">varargout</td>
-<td>see the syntaxes above.</td>
+<td class="param-name">h</td>
+<td>un identifiant de la ligne créée.</td>
 </tr>
 </table>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
-<div><p><b>add_line</b> connecte deux ports de blocs dans un modèle nflow.</p></div>
+<div>
+  <p><b>add_line</b> connecte deux ports de blocs dans un modèle nflow.</p>
+  <p>Le type de connexion est déduit des extrémités. Une extrémité <b>numérotée</b> telle que <b>'Src/1'</b> est un port de <b>signal</b> indexé à partir de 1 ; une extrémité <b>nommée</b> telle que <b>'R1/p'</b> ou <b>'M1/flange'</b> est une <b>broche physique</b> d'un bloc acausal (électrique, thermique ou mécanique). Les deux extrémités doivent être de même type ; mélanger un port numéroté et une broche nommée provoque une erreur.</p>
+  <p>Joindre deux broches physiques les fait partager un même nœud (les variables acausales d'effort et de flux y sont équilibrées), de sorte qu'une connexion physique n'a pas de direction fixe. Pour réunir trois broches ou plus sur un même nœud, enchaînez des appels à <b>add_line</b> qui partagent une broche : ils fusionnent dans le même nœud. Les modèles physiques nécessitent le solveur <b>'dae'</b>.</p>
+  </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
-<div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
+<div class="example">
+<div class="example-title">Ports de signaux (extrémités numérotées).</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">new_system('demo');
-add_block('nflow/source/sine', 'demo/Sine');
-add_block('nflow/math/gain', 'demo/Gain', 'Gain', 2);
+add_block('nflow/source/Sin', 'demo/Sine');
+add_block('nflow/math/Gain', 'demo/Gain', 'Gain', 2);
 add_line('demo', 'Sine/1', 'Gain/1');
 bdclose('demo');</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
-</div></div>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Broches physiques (extrémités nommées). Les deux derniers appels partagent la broche 'L1/n', donc L1.n, C1.p et VS.p fusionnent en un seul nœud électrique.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">new_system('rlc');
+add_block('nflow/acausal_electrical/Resistor', 'rlc/R1', 'R', 1);
+add_block('nflow/acausal_electrical/Inductor', 'rlc/L1', 'L', 1);
+add_block('nflow/acausal_electrical/Capacitor', 'rlc/C1', 'C', 1);
+add_block('nflow/acausal_electrical/VoltageSensor', 'rlc/VS');
+add_line('rlc', 'R1/n', 'L1/p');
+add_line('rlc', 'L1/n', 'C1/p');
+add_line('rlc', 'L1/n', 'VS/p');
+bdclose('rlc');</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">🔗</span>Voir aussi</div>
 <div>
-<a class="see-also-link" href="../nflow_engine/new_system.html">new_system</a><a class="see-also-link" href="../nflow_engine/add_block.html">add_block</a><a class="see-also-link" href="../nflow_engine/set_param.html">set_param</a><a class="see-also-link" href="../nflow_engine/get_param.html">get_param</a><a class="see-also-link" href="../nflow_engine/save_system.html">save_system</a><a class="see-also-link" href="../nflow_engine/close_system.html">close_system</a>
+<a class="see-also-link" href="../nflow_engine/nflow_build_model.html">nflow_build_model</a><a class="see-also-link" href="../nflow_engine/nflow_model_format.html">nflow_model_format</a><a class="see-also-link" href="../nflow_engine/new_system.html">new_system</a><a class="see-also-link" href="../nflow_engine/add_block.html">add_block</a><a class="see-also-link" href="../nflow_engine/set_param.html">set_param</a><a class="see-also-link" href="../nflow_engine/get_param.html">get_param</a><a class="see-also-link" href="../nflow_engine/save_system.html">save_system</a><a class="see-also-link" href="../nflow_engine/close_system.html">close_system</a>
 </div>
 </div>
 <div class="section">

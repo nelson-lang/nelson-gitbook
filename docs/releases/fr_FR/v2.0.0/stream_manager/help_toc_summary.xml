@@ -4,14 +4,14 @@
     <module>stream_manager</module>
     <section name="Gestion des flux">
       <chapter_description>
-    <p>Le module Stream Manager fournit des outils pour gerer les flux d'entree et de sortie dans Nelson.</p>
-    <p>Il prend en charge la lecture et l'ecriture de donnees texte et binaires dans des fichiers, la gestion des positions dans les fichiers, la detection de la fin de fichier et la gestion des erreurs de fichier.</p>
-    <p>Le module gere aussi la journalisation de session ainsi que le chargement et la sauvegarde des donnees de l'espace de travail.</p>
+    <p>Le module Stream Manager fournit des outils pour gérer les flux d'entrée et de sortie dans Nelson.</p>
+    <p>Il prend en charge la lecture et l'écriture de données texte et binaires dans des fichiers, la gestion des positions dans les fichiers, la détection de la fin de fichier et la gestion des erreurs de fichier.</p>
+    <p>Le module gère aussi la journalisation de session ainsi que le chargement et la sauvegarde des données de l'espace de travail.</p>
   </chapter_description>
       <keyword name="SEEK_CUR" link="SEEK_CUR.html" description="Valeur d'origine pour fseek : à la position courante."/>
       <keyword name="SEEK_END" link="SEEK_END.html" description="Valeur d'origine pour fseek : à la fin du fichier."/>
       <keyword name="SEEK_SET" link="SEEK_SET.html" description="Valeur d'origine pour fseek : au début du fichier."/>
-      <keyword name="cprintf" link="cprintf.html" description="Ecrit du texte formatte et style vers stdout."/>
+      <keyword name="cprintf" link="cprintf.html" description="Écrit du texte formatte et style vers stdout."/>
       <keyword name="diary" link="diary.html" description="Journal d'une session."/>
       <keyword name="fclose" link="fclose.html" description="Ferme un fichier ouvert."/>
       <keyword name="feof" link="feof.html" description="Teste la fin de fichier."/>
@@ -29,7 +29,7 @@
       <keyword name="fsize" link="fsize.html" description="Retourne la taille d'un fichier ouvert."/>
       <keyword name="ftell" link="ftell.html" description="Retourne le décalage de l'octet courant par rapport au début d'un fichier."/>
       <keyword name="fwrite" link="fwrite.html" description="Écrire des données en binaire dans le fichier spécifié par le descripteur fid."/>
-      <keyword name="load" link="load.html" description="Charge des donnees depuis un fichier .nh5 ou .mat dans l'espace de travail de Nelson."/>
+      <keyword name="load" link="load.html" description="Charge des données depuis un fichier .nh5 ou .mat dans l'espace de travail de Nelson."/>
       <keyword name="readlines" link="readlines.html" description="Lire les lignes d'un fichier texte en tableau de chaînes."/>
       <keyword name="save" link="save.html" description="enregistrer des variables de l'espace de travail dans un fichier .nh5 ou .mat"/>
       <keyword name="sscanf" link="sscanf.html" description="Lire des données formatées depuis des chaînes."/>
@@ -37,6 +37,7 @@
       <keyword name="stdin" link="stdin.html" description="Identifiant du flux d'entrée standard."/>
       <keyword name="stdout" link="stdout.html" description="Identifiant du flux de sortie standard."/>
       <keyword name="textscan" link="textscan.html" description="Lit des données formatées depuis une chaîne ou un fichier."/>
+      <keyword name="writelines" link="writelines.html" description="Écrire des lignes de texte dans un fichier."/>
     </section>
   </toc>
 </help_summary>

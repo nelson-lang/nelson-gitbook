@@ -10,11 +10,13 @@ Returns the effective Nelson WebView launch mode.
 
 == Output argument
 
-/ mode: #strong['webview'];, #strong['server'];, or #strong['none'];.
+/ mode: #strong['webview'];, #strong['server'];, #strong['browser'];, or #strong['none'];.
 
 == Description
 
 #strong[getwebmode()]; reports how the current Nelson WebView desktop was effectively launched. It returns #strong['none']; outside an active web launch.
+
+ WebAssembly returns #strong['browser']; in a web browser and #strong['none']; when launched from the command line under Node.js.
 
 
 == Example

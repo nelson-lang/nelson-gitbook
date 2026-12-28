@@ -5,7 +5,7 @@
 
 #block-icon(image("constraint.svg"))
 
-Etat algebrique (differentiel-algebrique) resolu par le solveur DAE.
+État algébrique (différentiel-algébrique) résolu par le solveur DAE.
 
 == Syntaxe
 
@@ -13,41 +13,41 @@ Etat algebrique (differentiel-algebrique) resolu par le solveur DAE.
 
 == Argument d'entrée
 
-/ ports d entree: 1 port d entree : le residu de contrainte g.
+/ ports d'entrée: 1 port d entrée : le résidu de contrainte g.
 
 == Argument de sortie
 
-/ ports de sortie: 1 port de sortie : l etat algebrique z.
+/ ports de sortie: 1 port de sortie : l état algébrique z.
 
 == Description
 
-Etat algebrique (differentiel-algebrique) resolu par le solveur DAE.
+État algébrique (différentiel-algébrique) résolu par le solveur DAE.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs continus], 
+  [Bibliothèque], [Blocs continus], 
   [Type], [#raw("constraint");], 
-  [Etiquette], [Constraint], 
+  [Étiquette], [Constraint], 
 )
   #strong[Description];
 
- Le bloc Constraint introduit un etat #strong[algebrique]; #strong[z]; (sa sortie). Il n a pas de derivee propre ; le solveur DAE ajuste #strong[z]; pour annuler le signal d entree #strong[g];. Cablez le diagramme pour que l entree calcule le residu de contrainte #strong[g(z, x) \= 0]; (typiquement en utilisant la sortie z du bloc), et le solveur maintient le systeme sur cette variete.
+ Le bloc Constraint introduit un état #strong[algebrique]; #strong[z]; (sa sortie). Il n a pas de dérivée propre ; le solveur DAE ajusté #strong[z]; pour annuler le signal d entrée #strong[g];. Cablez le diagramme pour que l entrée calcule le résidu de contrainte #strong[g(z, x) \= 0]; (typiquement en utilisant la sortie z du bloc), et le solveur maintient le système sur cette variété.
 
- Ce bloc n a de sens que sous le solveur differentiel-algebrique : mettez le #raw("solver"); du modele a #raw("dae");. Sous un autre solveur, ou en code C \/ Rust genere, il est rejete avec un message clair (pas de lowering explicite pour un systeme differentiel-algebrique).
+ Ce bloc n a de sens que sous le solveur différentiel-algébrique : mettez le #raw("solver"); du modèle a #raw("dae");. Sous un autre solveur, ou en code C \/ Rust génère, il est rejeté avec un message clair (pas de lowering explicite pour un système différentiel-algébrique).
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Le residu de contrainte g, annule par le solveur.], [gauche], [x\=0, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Le résidu de contrainte g, annulé par le solveur.], [gauche], [x\=0, y\=40], 
 )
  #strong[Sortie(s)];
 
@@ -55,21 +55,21 @@ Etat algebrique (differentiel-algebrique) resolu par le solveur DAE.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [L etat algebrique z determine par le solveur.], [droite], [x\=80, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [L état algébrique z déterminé par le solveur.], [droite], [x\=80, y\=40], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
+  table.header([Paramètre], [Valeur par défaut], ),
   [#raw("InitialCondition");], [0], 
 )
- La condition initiale n est qu une estimation de depart pour z ; le solveur la raffine vers une valeur coherente avec IDACalcIC.
+ La condition initiale n est qu une estimation de départ pour z ; le solveur la raffine vers une valeur cohérente avec IDACalcIC.
 
- #strong[Caracteristiques du bloc];
+ #strong[Caractéristiques du bloc];
 
  
 
@@ -79,12 +79,12 @@ Etat algebrique (differentiel-algebrique) resolu par le solveur DAE.
   [Famille], [Blocs continus], 
   [Taille rendue], [80 x 80], 
   [Phases], [INIT, OUTPUT, DERIVATIVE], 
-  [Etat interne ou historique], [un etat algebrique (masse-0)], 
-  [Type de donnees du signal], [valeurs numeriques double], 
+  [État interne ou historique], [un état algébrique (masse-0)], 
+  [Type de données du signal], [valeurs numériques double], 
 )
- #strong[Equation ou regle];
+ #strong[Équation ou règle];
 
- #latex("0 = g(z, x),\\qquad y = z"); #strong[Sources d implementation];
+ #latex("0 = g(z, x),\\qquad y = z"); #strong[Sources d implémentation];
 
  
 
@@ -97,7 +97,7 @@ Etat algebrique (differentiel-algebrique) resolu par le solveur DAE.
 
 == Voir aussi
 
-#nlink(<nflow_blocks:continuous.integrator>)[integrator];, #nlink(<nflow_blocks:continuous.stateSpace>)[stateSpace];.
+#nlink(<nflow_blocks:continuous.Integrator>)[Integrator];, #nlink(<nflow_blocks:continuous.StateSpace>)[StateSpace];.
 
 == Historique
 

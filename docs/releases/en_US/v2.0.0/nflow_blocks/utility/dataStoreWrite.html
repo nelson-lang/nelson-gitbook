@@ -2,7 +2,7 @@
 <html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
 <head>
 <meta charset="UTF-8">
-<title>dataStoreWrite</title>
+<title>DataStoreWrite</title>
 <link rel="stylesheet" href="../highlight.css">
 <link rel="stylesheet" href="../nelson_common.css">
 <script src="../nelson_help.js"></script><style>
@@ -18,13 +18,13 @@
             </style>
 </head>
 <body>
-<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">dataStoreWrite</span></div></div>
-<div class="section" style="text-align:center;"><img src="./dataStoreWrite.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">DataStoreWrite</span></div></div>
+<div class="section" style="text-align:center;"><img src="./DataStoreWrite.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
 <div class="section syntax-section"><div class="subtitle">Writes its input to the named data store.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntax</div>
-<pre class="syntax-block"><code class="language-matlab">Block type: dataStoreWrite
+<pre class="syntax-block"><code class="language-matlab">Block type: DataStoreWrite
 </code></pre>
 </div>
 <div class="section">
@@ -72,7 +72,7 @@
 </tr>
         <tr>
 <td>Type</td>
-<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dataStoreWrite</code></td>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">DataStoreWrite</code></td>
 </tr>
         <tr>
 <td>Label</td>
@@ -82,7 +82,8 @@
     </table>
     
     <p><b>Description</b></p>
-    <p>Writes the input value to the named memory <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">DataStoreName</code> declared by a <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dataStoreMemory</code> block (a matching entry is created if none exists). The write happens in the UPDATE phase, so a <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dataStoreRead</code> of the same name observes it on the next step. One input, no output. Native only; scalar.</p>
+    <p>Writes the input value to the memory <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">DataStoreName</code>: the nearest <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">DataStoreMemory</code> of that name in the level of the block or in a level above it. No memory found is an error (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dataStoreNotFound</code>). The input replaces the whole store and must have its width; another width is an error at initialization (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dataStoreWidth</code>).</p>
+    <p>Every write of the store runs before every read of it in the same step, so a <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">DataStoreRead</code> returns the value written in that step. One input, no output.</p>
     <p><b>Ports</b></p>
     <p><b>Input(s)</b></p>
     <table border="1">
@@ -120,7 +121,7 @@
       
         <tr>
 <td>Block type</td>
-<td>dataStoreWrite</td>
+<td>DataStoreWrite</td>
 </tr>
         <tr>
 <td>Family</td>
@@ -132,7 +133,7 @@
 </tr>
         <tr>
 <td>Phases</td>
-<td>INIT, UPDATE</td>
+<td>INIT, ALGEBRAIC</td>
 </tr>
         <tr>
 <td>Internal state or history</td>
@@ -146,17 +147,17 @@
     </table>
     <p><b>Algorithms</b></p>
     <ul>
-      <li>UPDATE: store[DataStoreName] = u.</li>
+      <li>INIT: checks the input width against the store.</li>
+      <li>ALGEBRAIC: store[memory] = u, before every read of that store.</li>
     </ul>
     <p><b>Extended Capabilities</b></p>
-    <p>Native runtime only (this block is not code-generated).</p>
-    <p>Code generation: supported for C and Rust.</p>
+    <p>Code generation: supported for C and Rust (writes the state field of its memory).</p>
     <p><b>Implementation Sources</b></p>
     <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/utility/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
   "id": "builtin.utility",
   "title": "Utility",
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-03-21",
@@ -179,15 +180,23 @@
         "CommentText": "",
         "ShowBorder": true
       },
+      "paramSpecs": {
+        "CommentText": {
+          "kind": "string"
+        },
+        "ShowBorder": {
+          "kind": "boolean"
+        }
+      },
       "render": {
         "type": "comment",
         "bodyClass": "nf-block"
       }
     },
     {
-      "type": "switch",
+      "type": "Switch",
       "label": "Switch",
-      "icon": "switch.svg",
+      "icon": "Switch.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -218,8 +227,21 @@
         }
       ],
       "defaultParams": {
-        "Criteria": "ge",
+        "Criteria": "u2 &gt;= Threshold",
         "Threshold": 0
+      },
+      "paramSpecs": {
+        "Criteria": {
+          "kind": "enum",
+          "values": [
+            "u2 &gt;= Threshold",
+            "u2 &gt; Threshold",
+            "u2 ~= 0"
+          ]
+        },
+        "Threshold": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "math",
@@ -228,9 +250,9 @@
       }
     },
     {
-      "type": "multiportSwitch",
+      "type": "MultiPortSwitch",
       "label": "Multiport Switch",
-      "icon": "multiportSwitch.svg",
+      "icon": "MultiPortSwitch.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -268,9 +290,14 @@
       "defaultParams": {
         "DataPortCount": 3
       },
+      "paramSpecs": {
+        "DataPortCount": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/multiportSwitch.svg",
+        "src": "exports/MultiPortSwitch.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -280,9 +307,9 @@
       }
     },
     {
-      "type": "toggleSwitch",
+      "type": "ManualSwitch",
       "label": "Toggle Switch",
-      "icon": "toggleSwitch.svg",
+      "icon": "ManualSwitch.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -303,13 +330,30 @@
         "OnValue": 1,
         "OffValue": 0
       },
+      "paramSpecs": {
+        "State": {
+          "kind": "expression"
+        },
+        "OnLabel": {
+          "kind": "string"
+        },
+        "OffLabel": {
+          "kind": "string"
+        },
+        "OnValue": {
+          "kind": "expression"
+        },
+        "OffValue": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "toggle"
       }
     },
     {
-      "type": "subsystem",
-      "icon": "subsystem.svg",
+      "type": "SubSystem",
+      "icon": "SubSystem.svg",
       "label": "Subsystem",
       "phases": [
         "INIT",
@@ -335,9 +379,12 @@
       ],
       "defaultParams": {
         "name": "Subsystem",
-        "externalInputs": [],
-        "externalOutputs": [],
         "subsystem": null
+      },
+      "paramSpecs": {
+        "name": {
+          "kind": "string"
+        }
       },
       "render": {
         "type": "math",
@@ -347,9 +394,9 @@
       }
     },
     {
-      "type": "mux",
+      "type": "Mux",
       "label": "Mux",
-      "icon": "mux.svg",
+      "icon": "Mux.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -376,12 +423,17 @@
       ],
       "defaultParams": {
         "Inputs": 2
+      },
+      "paramSpecs": {
+        "Inputs": {
+          "kind": "expression"
+        }
       }
     },
     {
-      "type": "demux",
+      "type": "Demux",
       "label": "Demux",
-      "icon": "demux.svg",
+      "icon": "Demux.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -408,12 +460,17 @@
       ],
       "defaultParams": {
         "Outputs": 2
+      },
+      "paramSpecs": {
+        "Outputs": {
+          "kind": "expression"
+        }
       }
     },
     {
-      "type": "convert",
+      "type": "DataTypeConversion",
       "label": "Convert",
-      "icon": "convert.svg",
+      "icon": "DataTypeConversion.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -437,12 +494,48 @@
         "OutDataType": "double",
         "SaturateOnOverflow": true,
         "Rounding": "nearest"
+      },
+      "paramSpecs": {
+        "OutDataType": {
+          "kind": "enum",
+          "values": [
+            "double",
+            "single",
+            "float",
+            "int8",
+            "uint8",
+            "int16",
+            "uint16",
+            "int32",
+            "uint32",
+            "int64",
+            "uint64",
+            "boolean",
+            "logical",
+            "bool",
+            ""
+          ]
+        },
+        "SaturateOnOverflow": {
+          "kind": "boolean"
+        },
+        "Rounding": {
+          "kind": "enum",
+          "values": [
+            "nearest",
+            "floor",
+            "ceiling",
+            "ceil",
+            "zero",
+            "fix"
+          ]
+        }
       }
     },
     {
-      "type": "initialCondition",
+      "type": "InitialCondition",
       "label": "IC",
-      "icon": "initialCondition.svg",
+      "icon": "InitialCondition.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -464,12 +557,17 @@
       ],
       "defaultParams": {
         "InitialValue": 0
+      },
+      "paramSpecs": {
+        "InitialValue": {
+          "kind": "expression"
+        }
       }
     },
     {
-      "type": "dataStoreMemory",
+      "type": "DataStoreMemory",
       "label": "Data Store Memory",
-      "icon": "dataStoreMemory.svg",
+      "icon": "DataStoreMemory.svg",
       "phases": [
         "INIT"
       ],
@@ -481,9 +579,17 @@
         "DataStoreName": "A",
         "InitialValue": 0
       },
+      "paramSpecs": {
+        "DataStoreName": {
+          "kind": "string"
+        },
+        "InitialValue": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/dataStoreMemory.svg",
+        "src": "exports/DataStoreMemory.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -493,9 +599,9 @@
       }
     },
     {
-      "type": "dataStoreWrite",
+      "type": "DataStoreWrite",
       "label": "Data Store Write",
-      "icon": "dataStoreWrite.svg",
+      "icon": "DataStoreWrite.svg",
       "phases": [
         "INIT",
         "UPDATE"
@@ -513,9 +619,14 @@
       "defaultParams": {
         "DataStoreName": "A"
       },
+      "paramSpecs": {
+        "DataStoreName": {
+          "kind": "string"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/dataStoreWrite.svg",
+        "src": "exports/DataStoreWrite.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -525,9 +636,9 @@
       }
     },
     {
-      "type": "dataStoreRead",
+      "type": "DataStoreRead",
       "label": "Data Store Read",
-      "icon": "dataStoreRead.svg",
+      "icon": "DataStoreRead.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -544,9 +655,14 @@
       "defaultParams": {
         "DataStoreName": "A"
       },
+      "paramSpecs": {
+        "DataStoreName": {
+          "kind": "string"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/dataStoreRead.svg",
+        "src": "exports/DataStoreRead.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -556,9 +672,9 @@
       }
     },
     {
-      "type": "selector",
+      "type": "Selector",
       "label": "Selector",
-      "icon": "selector.svg",
+      "icon": "Selector.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -580,12 +696,17 @@
       ],
       "defaultParams": {
         "Indices": "1"
+      },
+      "paramSpecs": {
+        "Indices": {
+          "kind": "expression"
+        }
       }
     },
     {
-      "type": "reshape",
+      "type": "Reshape",
       "label": "Reshape",
-      "icon": "reshape.svg",
+      "icon": "Reshape.svg",
       "phases": [
         "INIT",
         "ALGEBRAIC"
@@ -608,12 +729,17 @@
       ],
       "defaultParams": {
         "OutputDimensions": ""
+      },
+      "paramSpecs": {
+        "OutputDimensions": {
+          "kind": "expression"
+        }
       }
     },
     {
-      "type": "concatenate",
+      "type": "Concatenate",
       "label": "Concatenate",
-      "icon": "concatenate.svg",
+      "icon": "Concatenate.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -640,12 +766,17 @@
       ],
       "defaultParams": {
         "ConcatenateDimension": 1
+      },
+      "paramSpecs": {
+        "ConcatenateDimension": {
+          "kind": "expression"
+        }
       }
     },
     {
-      "type": "busCreator",
+      "type": "BusCreator",
       "label": "Bus Creator",
-      "icon": "busCreator.svg",
+      "icon": "BusCreator.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -674,12 +805,20 @@
         "BusType": "",
         "NonVirtual": false,
         "MemberNames": []
+      },
+      "paramSpecs": {
+        "BusType": {
+          "kind": "string"
+        },
+        "NonVirtual": {
+          "kind": "boolean"
+        }
       }
     },
     {
-      "type": "busSelector",
+      "type": "BusSelector",
       "label": "Bus Selector",
-      "icon": "busSelector.svg",
+      "icon": "BusSelector.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -707,12 +846,17 @@
       "defaultParams": {
         "SelectedSignals": [],
         "OutputAsBus": false
+      },
+      "paramSpecs": {
+        "OutputAsBus": {
+          "kind": "boolean"
+        }
       }
     },
     {
-      "type": "merge",
+      "type": "Merge",
       "label": "Merge",
-      "icon": "merge.svg",
+      "icon": "Merge.svg",
       "phases": [
         "INIT",
         "ALGEBRAIC"
@@ -741,9 +885,14 @@
       "defaultParams": {
         "InitialOutput": 0
       },
+      "paramSpecs": {
+        "InitialOutput": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/merge.svg",
+        "src": "exports/Merge.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -753,9 +902,9 @@
       }
     },
     {
-      "type": "functionCallGenerator",
+      "type": "Function-CallGenerator",
       "label": "Function-Call Generator",
-      "icon": "functionCallGenerator.svg",
+      "icon": "Function-CallGenerator.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -772,9 +921,14 @@
       "defaultParams": {
         "NumberOfIterations": 1
       },
+      "paramSpecs": {
+        "NumberOfIterations": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/functionCallGenerator.svg",
+        "src": "exports/Function-CallGenerator.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -810,6 +964,7 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "render": {
         "type": "image",
         "src": "exports/functionCallSplit.svg",
@@ -839,6 +994,7 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "render": {
         "type": "image",
         "src": "exports/iteratorNumber.svg",
@@ -874,6 +1030,7 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "render": {
         "type": "image",
         "src": "exports/iteratorCondition.svg",
@@ -886,9 +1043,9 @@
       }
     },
     {
-      "type": "width",
+      "type": "Width",
       "label": "Width",
-      "icon": "width.svg",
+      "icon": "Width.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -908,12 +1065,13 @@
           "side": "right"
         }
       ],
-      "defaultParams": {}
+      "defaultParams": {},
+      "paramSpecs": {}
     },
     {
-      "type": "signalConversion",
+      "type": "SignalConversion",
       "label": "Signal Conversion",
-      "icon": "signalConversion.svg",
+      "icon": "SignalConversion.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -933,12 +1091,13 @@
           "side": "right"
         }
       ],
-      "defaultParams": {}
+      "defaultParams": {},
+      "paramSpecs": {}
     },
     {
-      "type": "assignment",
+      "type": "Assignment",
       "label": "Assignment",
-      "icon": "assignment.svg",
+      "icon": "Assignment.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -967,12 +1126,17 @@
         "Indices": [
           1
         ]
+      },
+      "paramSpecs": {
+        "Indices": {
+          "kind": "expression"
+        }
       }
     },
     {
-      "type": "busAssignment",
+      "type": "BusAssignment",
       "label": "Bus Assignment",
-      "icon": "busAssignment.svg",
+      "icon": "BusAssignment.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -999,7 +1163,8 @@
       ],
       "defaultParams": {
         "AssignedSignals": []
-      }
+      },
+      "paramSpecs": {}
     }
   ]
 }
@@ -1013,44 +1178,115 @@
 // SPDX-License-Identifier: LGPL-3.0-or-later
 // LICENCE_BLOCK_END
 //=============================================================================
-// Data Store Memory / Read / Write: a named scalar memory shared between blocks
-// of a model without a wire (Data Store Memory declares it with an initial
-// value; Data Store Write updates it; Data Store Read outputs it). The store is
-// a per-thread map keyed by DataStoreName, so it persists across steps within a
-// run and is re-seeded each run by the Memory block's INIT. Read observes the
-// value as of the previous step's Write (Read runs in OUTPUT, Write in UPDATE),
-// i.e. one-step latency, matching a unit delay. Scalar only; native (the
-// cross-block store is outside the code-generation model).
+// Data Store Memory / Read / Write: a named memory shared between blocks of a
+// model without a wire. A DataStoreMemory declares it with its initial value
+// (InitialValue: a scalar or a vector, which sets the width of the store); a
+// DataStoreWrite replaces it with its input; a DataStoreRead outputs it.
+//
+// Scope: a memory is visible in its level and in the levels below it; a read
+// or a write uses the nearest memory of its name up its hierarchy. The
+// structural pass of the engine (resolveDiagramStructure) resolves it before
+// the run: it reports two memories of one name at one level and a read or a
+// write without a memory, and gives each block the hidden parameters __dsKey
+// (the identity of its memory), __dsInit (its initial value as a list) and
+// __dsField (the base name of its generated state field). Without them (a
+// block run outside the engine) the name and InitialValue are used.
+//
+// Every write of a store runs before every read of it within a level (the
+// schedules add the ordering edges), so a read answers with the value written
+// in the same step. The store is a per-thread map, re-seeded at each run by
+// the INIT of its memory.
 //=============================================================================
 #include "SimEngineTypes.hpp"
 #include "BlockRegistry.hpp"
 #include "FieldNames.hpp"
 #include "NFlowBlockDescriptor.hpp"
+#include "NFlowCodegenHelpers.hpp"
 #include "NFlowCodegenLang.hpp"
+#include &lt;algorithm&gt;
 #include &lt;cctype&gt;
 #include &lt;string&gt;
 #include &lt;unordered_map&gt;
+#include &lt;vector&gt;
 #include "routing_blocks.hpp"
 //=============================================================================
 namespace Nelson {
 //=============================================================================
 namespace NFlow {
     //=============================================================================
-    // Per-thread named store. A sim run is synchronous on one thread, so this
-    // persists across that run's steps; concurrent runs on other threads get
-    // their own map. Each entry is (re)seeded by the owning Memory block's INIT.
-    static std::unordered_map&lt;std::string, double&gt;&amp;
+    // Per-thread store. A sim run is synchronous on one thread, so this persists
+    // across that run's steps; concurrent runs on other threads get their own
+    // map. Each entry is (re)seeded by the INIT of its memory.
+    static std::unordered_map&lt;std::string, std::vector&lt;double&gt;&gt;&amp;
     dataStoreMap()
     {
-        static thread_local std::unordered_map&lt;std::string, double&gt; store;
+        static thread_local std::unordered_map&lt;std::string, std::vector&lt;double&gt;&gt; store;
         return store;
     }
     //=============================================================================
+    // The key of the store a block uses: __dsKey when the structural pass
+    // resolved it, else its DataStoreName.
     static std::string
-    dataStoreName(const Block&amp; b, const SimCtx&amp; ctx)
+    dataStoreKey(const nlohmann::json&amp; params)
     {
+        if (params.is_object()) {
+            auto it = params.find("__dsKey");
+            if (it != params.end() &amp;&amp; it-&gt;is_string()) {
+                return it-&gt;get&lt;std::string&gt;();
+            }
+            it = params.find("DataStoreName");
+            if (it != params.end() &amp;&amp; it-&gt;is_string()) {
+                return it-&gt;get&lt;std::string&gt;();
+            }
+        }
+        return "A";
+    }
+    //=============================================================================
+    // The initial value of the memory a block uses: __dsInit when the
+    // structural pass resolved it, else the block's own InitialValue (scalar).
+    static std::vector&lt;double&gt;
+    dataStoreInitial(const Block&amp; b, const SimCtx&amp; ctx)
+    {
+        const nlohmann::json&amp; params = asJson(b.params);
+        if (params.is_object()) {
+            auto it = params.find("__dsInit");
+            if (it != params.end() &amp;&amp; it-&gt;is_array() &amp;&amp; !it-&gt;empty()) {
+                std::vector&lt;double&gt; values;
+                for (const auto&amp; v : *it) {
+                    values.push_back(v.is_number() ? v.get&lt;double&gt;() : 0.0);
+                }
+                return values;
+            }
+        }
         nflow::BlockDescriptor bd(b, ctx.variables);
-        return bd.paramStr("DataStoreName", "A");
+        std::vector&lt;double&gt; list = bd.paramList("InitialValue");
+        if (list.empty()) {
+            list.push_back(bd.paramDouble("InitialValue", 0.0));
+        }
+        return list;
+    }
+    //=============================================================================
+    // Width of the store a block uses (1 when unresolved).
+    static int
+    dataStoreWidth(const Block&amp; b)
+    {
+        const nlohmann::json&amp; params = asJson(b.params);
+        if (params.is_object()) {
+            auto it = params.find("__dsInit");
+            if (it != params.end() &amp;&amp; it-&gt;is_array() &amp;&amp; !it-&gt;empty()) {
+                return static_cast&lt;int&gt;(it-&gt;size());
+            }
+        }
+        return 1;
+    }
+    //=============================================================================
+    bool
+    resolveDataStoreReadDims(const Block&amp; b, const ValMap&amp;, const std::vector&lt;PortSig&gt;&amp;,
+        std::vector&lt;PortSig&gt;&amp; outSigs, std::string&amp;)
+    {
+        outSigs[0].setVector(dataStoreWidth(b));
+        outSigs[0].type = SigType::Double;
+        return true;
     }
     //=============================================================================
     bool
@@ -1059,20 +1295,34 @@ namespace NFlow {
         if (phase != Phase::INIT) {
             return false;
         }
-        nflow::BlockDescriptor bd(b, ctx.variables);
-        const std::string name = bd.paramStr("DataStoreName", "A");
-        dataStoreMap()[name] = bd.paramDouble("InitialValue", 0.0);
+        dataStoreMap()[dataStoreKey(asJson(b.params))] = dataStoreInitial(b, ctx);
         return false;
     }
     //=============================================================================
     bool
     handleDataStoreWrite(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
     {
+        const std::string key = dataStoreKey(asJson(b.params));
         if (phase == Phase::INIT) {
-            // Seed the entry if no Memory block declared it, so a lone
-            // Write/Read pair still starts from a defined value.
-            const std::string name = dataStoreName(b, ctx);
-            dataStoreMap().emplace(name, 0.0);
+            // A store the structural pass did not resolve (a block run outside
+            // the engine) starts from its defined value.
+            dataStoreMap().emplace(key, dataStoreInitial(b, ctx));
+            // The input replaces the whole store: same width.
+            const int w = dataStoreWidth(b);
+            if (hasInput(ctx, b.nid, 0) &amp;&amp; ctx.diag != nullptr) {
+                const SigView u = getInputSig(ctx, b.nid, 0);
+                if (u.width &gt; 0 &amp;&amp; u.width != w) {
+                    SimDiagnostic d;
+                    d.code = "dataStoreWidth";
+                    d.blockId = b.id;
+                    d.time = ctx.t;
+                    d.message = "block '" + b.id + "' (DataStoreWrite): the input has "
+                        + std::to_string(u.width) + " element(s); the data store '"
+                        + nflow::BlockDescriptor(b, ctx.variables).paramStr("DataStoreName", "A")
+                        + "' has " + std::to_string(w);
+                    ctx.diag-&gt;fail(d);
+                }
+            }
             return false;
         }
         // The write lands in the topologically ordered phase, not at the end
@@ -1084,7 +1334,13 @@ namespace NFlow {
         if (!hasInput(ctx, b.nid, 0)) {
             return false;
         }
-        dataStoreMap()[dataStoreName(b, ctx)] = getInput(ctx, b.nid, 0, 0.0);
+        std::vector&lt;double&gt;&amp; value = dataStoreMap()[key];
+        const SigView u = getInputSig(ctx, b.nid, 0);
+        const int w = std::max(1, u.width);
+        value.resize(w);
+        for (int i = 0; i &lt; w; ++i) {
+            value[i] = sigAt(u, i);
+        }
         return false;
     }
     //=============================================================================
@@ -1094,35 +1350,35 @@ namespace NFlow {
         if (phase != Phase::ALGEBRAIC) {
             return false;
         }
-        const std::string name = dataStoreName(b, ctx);
         const auto&amp; store = dataStoreMap();
-        auto it = store.find(name);
-        setOutput(ctx, b.nid, (it != store.end()) ? it-&gt;second : 0.0);
+        auto it = store.find(dataStoreKey(asJson(b.params)));
+        const int w = std::max(1, outputWidth(ctx, b.nid, 0));
+        if (w == 1) {
+            setOutput(ctx, b.nid, (it != store.end() &amp;&amp; !it-&gt;second.empty()) ? it-&gt;second[0] : 0.0);
+            return false;
+        }
+        double* y = outputSlice(ctx, b.nid, 0);
+        for (int i = 0; i &lt; w; ++i) {
+            y[i] = (it != store.end() &amp;&amp; i &lt; (int)it-&gt;second.size()) ? it-&gt;second[i] : 0.0;
+        }
         return false;
     }
     //=============================================================================
-    // The named store becomes ONE shared ModelState field ds_&lt;name&gt; per DataStoreName.
-    // A Read has no wired input, so the topological sort emits it in the first wave,
-    // before any Write. That gives the simulator's one-step latency without synthetic
-    // edges. The field is declared once (seeded 0.0); a Memory block appends its
-    // InitialValue init after the seed, so it wins whatever the block order.
+    // Generated code: the store is ONE shared ModelState field per memory,
+    // __dsField (ds_&lt;name&gt; for a memory of the model level). A vector store has
+    // been split per element by NFlowVectorExpand (__dsField &lt;field&gt;__e&lt;k&gt;,
+    // __dsInit a scalar). The field is declared once (seeded 0.0); the memory
+    // appends its initial value after the seed, so it wins whatever the block
+    // order. Every write of a store is emitted before every read of it.
     //=============================================================================
     static std::string
-    dataStoreField(const BlockCodegenStateArgs&amp; a)
+    dataStoreFieldOf(const nlohmann::json&amp; block, const nflow::VarMap&amp; vars)
     {
-        nflow::BlockDescriptor bd(*a.block, *a.variables);
-        const std::string name = bd.paramStr("DataStoreName", "A");
-        std::string field = "ds_";
-        for (char c : name) {
-            field += (std::isalnum(static_cast&lt;unsigned char&gt;(c)) != 0) ? c : '_';
+        const nlohmann::json params = nflow::jval(block, nflow::kParams);
+        if (params.is_object() &amp;&amp; params.contains("__dsField") &amp;&amp; params["__dsField"].is_string()) {
+            return params["__dsField"].get&lt;std::string&gt;();
         }
-        return field;
-    }
-    //=============================================================================
-    static std::string
-    dataStoreFieldStep(const BlockCodegenArgs&amp; a)
-    {
-        nflow::BlockDescriptor bd(*a.block, *a.variables);
+        nflow::BlockDescriptor bd(block, vars);
         const std::string name = bd.paramStr("DataStoreName", "A");
         std::string field = "ds_";
         for (char c : name) {
@@ -1134,7 +1390,7 @@ namespace NFlow {
     static void
     ensureDataStoreField(const BlockCodegenStateArgs&amp; a, CodegenLang L)
     {
-        const std::string field = dataStoreField(a);
+        const std::string field = dataStoreFieldOf(*a.block, *a.variables);
         if (!a.once("dsdecl:" + field)) {
             return;
         }
@@ -1153,9 +1409,21 @@ namespace NFlow {
         BlockCodegenTemplate t;
         t.emitState = [L](const BlockCodegenStateArgs&amp; a) {
             ensureDataStoreField(a, L);
-            nflow::BlockDescriptor bd(*a.block, *a.variables);
-            const std::string field = dataStoreField(a);
-            const std::string init = a.fmt(bd.paramDouble("InitialValue", 0.0));
+            const std::string field = dataStoreFieldOf(*a.block, *a.variables);
+            const nlohmann::json params = nflow::jval(*a.block, nflow::kParams);
+            double initial = 0.0;
+            if (params.is_object() &amp;&amp; params.contains("__dsInit")) {
+                const nlohmann::json&amp; v = params["__dsInit"];
+                if (v.is_number()) {
+                    initial = v.get&lt;double&gt;();
+                } else if (v.is_array() &amp;&amp; !v.empty() &amp;&amp; v[0].is_number()) {
+                    initial = v[0].get&lt;double&gt;();
+                }
+            } else {
+                nflow::BlockDescriptor bd(*a.block, *a.variables);
+                initial = bd.paramDouble("InitialValue", 0.0);
+            }
+            const std::string init = a.fmt(initial);
             if (L.rust) {
                 a.addInit("    s." + field + " = " + init + ";");
             } else {
@@ -1163,7 +1431,7 @@ namespace NFlow {
             }
         };
         t.emitStep = [L](const BlockCodegenArgs&amp; a) {
-            a.line("out_" + a.id + " = " + L.sref(dataStoreFieldStep(a)) + ";");
+            a.line("out_" + a.id + " = " + L.sref(dataStoreFieldOf(*a.block, *a.variables)) + ";");
         };
         return t;
     }
@@ -1175,7 +1443,7 @@ namespace NFlow {
         t.emitState = [L](const BlockCodegenStateArgs&amp; a) { ensureDataStoreField(a, L); };
         t.emitStep = [L](const BlockCodegenArgs&amp; a) {
             a.line("out_" + a.id + " = " + a.in[0] + ";");
-            a.line(L.sref(dataStoreFieldStep(a)) + " = out_" + a.id + ";");
+            a.line(L.sref(dataStoreFieldOf(*a.block, *a.variables)) + " = out_" + a.id + ";");
         };
         return t;
     }
@@ -1186,7 +1454,7 @@ namespace NFlow {
         BlockCodegenTemplate t;
         t.emitState = [L](const BlockCodegenStateArgs&amp; a) { ensureDataStoreField(a, L); };
         t.emitStep = [L](const BlockCodegenArgs&amp; a) {
-            a.line("out_" + a.id + " = " + L.sref(dataStoreFieldStep(a)) + ";");
+            a.line("out_" + a.id + " = " + L.sref(dataStoreFieldOf(*a.block, *a.variables)) + ";");
         };
         return t;
     }
@@ -1238,9 +1506,9 @@ namespace NFlow {
 <div class="section-title">
 <span class="syntax-icon">💡</span>Examples</div>
 <div class="example">
-<div class="example-title">See the dataStoreMemory example, which wires a ramp through a Write.</div>
+<div class="example-title">See the DataStoreMemory example, which wires a ramp through a Write.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
-<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">% See the dataStoreMemory example for a complete Memory/Write/Read wiring.</code></pre>
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">% See the DataStoreMemory example for a complete Memory/Write/Read wiring.</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div>
 </div>
@@ -1249,7 +1517,7 @@ namespace NFlow {
 <div class="section-title">
 <span class="syntax-icon">🔗</span>See Also</div>
 <div>
-<a class="see-also-link" href="../../nflow_blocks/utility/dataStoreMemory.html">dataStoreMemory</a><a class="see-also-link" href="../../nflow_blocks/utility/dataStoreRead.html">dataStoreRead</a>
+<a class="see-also-link" href="../../nflow_blocks/utility/DataStoreMemory.html">DataStoreMemory</a><a class="see-also-link" href="../../nflow_blocks/utility/DataStoreRead.html">DataStoreRead</a>
 </div>
 </div>
 <div class="section">
@@ -1263,6 +1531,10 @@ namespace NFlow {
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>nearest memory up the hierarchy, no memory found and width mismatch are errors, vector stores</td>
 </tr>
 </table>
 </div>

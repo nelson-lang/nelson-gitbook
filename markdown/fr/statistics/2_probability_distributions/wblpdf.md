@@ -1,6 +1,6 @@
 # wblpdf
 
-Densite de probabilite Weibull
+Densité de probabilité Weibull
 
 ## 📝 Syntaxe
 
@@ -10,18 +10,18 @@ Densite de probabilite Weibull
 
 ## 📥 Argument d'entrée
 
-- x - scalaire reel ou tableau : valeurs.
-- a - scalaire positif ou tableau : parametre d'echelle. La valeur par defaut est 1.
-- b - scalaire positif ou tableau : parametre de forme. La valeur par defaut est 1.
+- x - scalaire réel ou tableau : valeurs.
+- a - scalaire positif ou tableau : paramètre d'échelle. La valeur par défaut est 1.
+- b - scalaire positif ou tableau : paramètre de forme. La valeur par défaut est 1.
 
 ## 📤 Argument de sortie
 
-- y - tableau : valeurs de densite.
+- y - tableau : valeurs de densité.
 
 ## 📄 Description
 
 
-<b>wblpdf</b> evalue les densites Weibull element par element.
+<b>wblpdf</b> évalue les densités Weibull élément par élément.
 
 ## 💡 Exemple
 

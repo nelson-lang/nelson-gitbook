@@ -43,6 +43,10 @@ Maximum elements of an array.
 
  If #strong[A]; If A is complex number then #strong[M \= max(A)]; will return founded complex number with the largest magnitude.
 
+ If #strong[A]; is a character array, #strong[max]; returns double values. A character array is not accepted as second input #strong[B];.
+
+ If #strong[A]; or #strong[B]; is sparse, #strong[C \= max(A, B)]; is sparse.
+
 
 == Example
 

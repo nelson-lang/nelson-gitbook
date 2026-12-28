@@ -10,17 +10,17 @@ Trouver les lignes d'une timetable dans une plage de temps.
 
 == Argument d'entrée
 
-/ TT: Timetable d'entree.
-/ timeSpec: Specification de plage de temps.
+/ TT: Timetable d'entrée.
+/ timeSpec: Spécification de plage de temps.
 
 == Argument de sortie
 
 / tf: Scalaire logique.
-/ tfRow: Selecteur logique de lignes.
+/ tfRow: Sélecteur logique de lignes.
 
 == Description
 
-#strong[withinrange]; teste si les temps de lignes sont dans une plage de temps specifiee.
+#strong[withinrange]; teste si les temps de lignes sont dans une plage de temps spécifiée.
 
 
 == Exemple

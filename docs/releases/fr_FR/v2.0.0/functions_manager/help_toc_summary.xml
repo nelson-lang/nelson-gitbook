@@ -20,10 +20,12 @@
       <keyword name="localfunctions" link="localfunctions.html" description="Retourne les handles des fonctions locales du fichier courant."/>
       <keyword name="macroargs" link="macroargs.html" description="Retourne les noms des variables d'une fonction."/>
       <keyword name="path" link="path.html" description="Modifie ou affiche le chemin de chargement de Nelson."/>
+      <keyword name="pathdef" link="pathdef.html" description="Chemin de recherche enregistré par savepath."/>
       <keyword name="private functions" link="private_functions.html" description="Fonctions privées."/>
       <keyword name="rehash" link="rehash.html" description="Réinitialise le cache des répertoires du chemin de recherche de Nelson."/>
       <keyword name="restoredefaultpath" link="restoredefaultpath.html" description="Restaure le chemin de Nelson à son état initial au démarrage."/>
       <keyword name="rmpath" link="rmpath.html" description="Supprime un répertoire du chemin de recherche."/>
+      <keyword name="savepath" link="savepath.html" description="Enregistre le chemin de recherche pour les prochaines sessions."/>
       <keyword name="userpath" link="userpath.html" description="Affiche ou modifie le répertoire par défaut des fonctions utilisateur."/>
       <keyword name="what" link="what.html" description="Obtient la liste des fonctions intégrées et macros de Nelson."/>
       <keyword name="which" link="which.html" description="Localise les fonctions et intégrées."/>

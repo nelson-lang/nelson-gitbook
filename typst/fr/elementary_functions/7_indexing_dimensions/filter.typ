@@ -34,9 +34,9 @@ La fonction #strong[filter(b, a, x)]; applique une fonction de transfert rationn
 
  Lorsque #strong[x]; est un vecteur, la fonction renvoie un vecteur de même taille contenant les données filtrées.
 
- Les entrees sparse ne sont pas prises en charge.
+ Les entrées sparse ne sont pas prises en charge.
 
- Les conditions initiales et finales ont l'ordre du filtre comme premiere dimension, suivi des dimensions de #strong[x]; sauf la dimension filtree.
+ Les conditions initiales et finales ont l'ordre du filtre comme première dimension, suivi des dimensions de #strong[x]; sauf la dimension filtrée.
 
 
 == Exemple
@@ -68,7 +68,7 @@ legend('Input Data', 'Filtered Data');
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
-  [2.0.0], [documentation des conditions initiales et finales, du support de dimension et de la validation des entrees sparse],
+  [2.0.0], [documentation des conditions initiales et finales, du support de dimension et de la validation des entrées sparse],
 )
 
 // Auteur: Allan CORNET

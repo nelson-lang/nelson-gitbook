@@ -19,13 +19,13 @@ Le module Optimization fournit la minimisation scalaire, la minimisation sans co
 - #nlink(<optimization:fzero>)[fzero]: Zéro d'une fonction scalaire.
 - #nlink(<optimization:intlinprog>)[intlinprog]: Programmation linéaire mixte en nombres entiers.
 - #nlink(<optimization:linprog>)[linprog]: Programmation linéaire.
-- #nlink(<optimization:lsqcurvefit>)[lsqcurvefit]: Ajustement de courbe par moindres carres.
+- #nlink(<optimization:lsqcurvefit>)[lsqcurvefit]: Ajustement de courbe par moindres carrés.
 - #nlink(<optimization:lsqnonlin>)[lsqnonlin]: Moindres carrés non linéaires.
 - #nlink(<optimization:lsqnonneg>)[lsqnonneg]: Moindres carrés linéaires non négatifs.
 - #nlink(<optimization:optim.options.SolverOptions>)[optim.options.SolverOptions]: Objet d'options de solveur.
 - #nlink(<optimization:optim.problemdef.OptimizationConstraint>)[optim.problemdef.OptimizationConstraint]: Contraintes d'optimisation.
 - #nlink(<optimization:optim.problemdef.OptimizationExpression>)[optim.problemdef.OptimizationExpression]: Expression d'optimisation.
-- #nlink(<optimization:optim.problemdef.OptimizationProblem>)[optim.problemdef.OptimizationProblem]: Objet probleme d'optimisation.
+- #nlink(<optimization:optim.problemdef.OptimizationProblem>)[optim.problemdef.OptimizationProblem]: Objet problème d'optimisation.
 - #nlink(<optimization:optim.problemdef.OptimizationVariable>)[optim.problemdef.OptimizationVariable]: Variable pour expressions d'optimisation.
 - #nlink(<optimization:optimconstr>)[optimconstr]: Créer une contrainte d'optimization.
 - #nlink(<optimization:optimexpr>)[optimexpr]: Créer une expression d'optimization.

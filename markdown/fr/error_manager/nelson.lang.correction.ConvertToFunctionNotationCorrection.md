@@ -8,7 +8,7 @@ Corrige une erreur en convertissant vers la notation fonction.
 
 ## 📥 Argument d'entrée
 
-- method - nom de methode qui doit etre appelee avec la notation fonction.
+- method - nom de méthode qui doit être appelée avec la notation fonction.
 
 ## 📤 Argument de sortie
 
@@ -17,11 +17,11 @@ Corrige une erreur en convertissant vers la notation fonction.
 ## 📄 Description
 
 
-Utilisez les objets <b>nelson.lang.correction.ConvertToFunctionNotationCorrection</b> dans les classes dont les methodes ne doivent pas etre appelees avec la notation point. 
+Utilisez les objets <b>nelson.lang.correction.ConvertToFunctionNotationCorrection</b> dans les classes dont les méthodes ne doivent pas être appelées avec la notation point. 
 
-<b>correction = nelson.lang.correction.ConvertToFunctionNotationCorrection(method)</b> cree une correction qui suggere de convertir la notation point en notation fonction pour appeler <b>method</b>. 
+<b>correction = nelson.lang.correction.ConvertToFunctionNotationCorrection(method)</b> crée une correction qui suggere de convertir la notation point en notation fonction pour appeler <b>method</b>. 
 
-La propriete en lecture seule <b>Method</b> contient le nom de la methode.
+La propriété en lecture seule <b>Method</b> contient le nom de la méthode.
 
 ## 💡 Exemple
 

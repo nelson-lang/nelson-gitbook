@@ -1,14 +1,14 @@
-# bitClear
+# BitClear
 
 
 <p align="center">
-<img src="bitClear.svg" width="72"/>
+<img src="BitClear.svg" width="72"/>
 </p>
 Clears the bit at position BitIndex of the integer input to 0.
 
 ## 📝 Syntax
 
-- Block type: bitClear
+- Block type: BitClear
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Clears the bit at position BitIndex of the integer input to 0.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Logic / Bit Operations | 
-| Type | <code>bitClear</code> | 
+| Type | <code>BitClear</code> | 
 | Label | Bit Clear | 
 
   
@@ -67,7 +67,7 @@ Clears a single bit (0-based <code>BitIndex</code>) of the integer-valued input 
 
 | Field | Value |
 | --- | --- |
-| Block type | bitClear | 
+| Block type | BitClear | 
 | Family | Logic / Bit Operations | 
 | Rendered size | 80 x 80 | 
 | Phases | ALGEBRAIC | 
@@ -93,7 +93,7 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/logic/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/logic/bitClear.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/logic/BitClear.cpp`
 
 
 ## 💡 Example
@@ -101,7 +101,7 @@ Code generation: supported for C and Rust.
 Clear bit 3 of 8 (1000) to get 0.
 
 ```matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',8)), struct('id','b','type','bitClear','inputs',1,'outputs',1,'params',struct('BitIndex',3,'NumBits',8)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',8)), struct('id','b','type','BitClear','inputs',1,'outputs',1,'params',struct('BitIndex',3,'NumBits',8)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','b','fromIndex',0,'toIndex',0), struct('from','b','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -110,7 +110,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 See also
 
-[bitSet](../../nflow_blocks/logic/bitSet.md), [bitwiseOperator](../../nflow_blocks/logic/bitwiseOperator.md).
+[BitSet](../../nflow_blocks/logic/BitSet.md), [BitwiseOperator](../../nflow_blocks/logic/BitwiseOperator.md).
 
 ## 🕔 History
 

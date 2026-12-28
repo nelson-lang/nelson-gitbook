@@ -2,7 +2,7 @@
 
 = mode <statistics:1_descriptive_statistics_visualization.mode>
 
-Valeurs les plus frequentes.
+Valeurs les plus fréquentes.
 
 == Syntaxe
 
@@ -23,7 +23,7 @@ Valeurs les plus frequentes.
 
 == Description
 
-#strong[mode]; renvoie les valeurs les plus frequentes de A selon la dimension choisie.
+#strong[mode]; renvoie les valeurs les plus fréquentes de A selon la dimension choisie.
 
 
 == Fonction(s) utilisée(s)

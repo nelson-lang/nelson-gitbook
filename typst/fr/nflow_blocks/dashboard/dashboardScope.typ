@@ -1,50 +1,50 @@
 #import "../nelson_help.typ": *
 
-= dashboardScope <nflow_blocks:dashboard.dashboardScope>
+= DashboardScope <nflow_blocks:dashboard.DashboardScope>
 
 
-#block-icon(image("dashboardScope.svg"))
+#block-icon(image("DashboardScope.svg"))
 
-Trace les signaux lies en fonction du temps de simulation.
+Trace les signaux liés en fonction du temps de simulation.
 
 == Syntaxe
 
-- #raw("Block type: dashboardScope");
+- #raw("Block type: DashboardScope");
 
 == Description
 
-Trace les signaux lies en fonction du temps de simulation.
+Trace les signaux liés en fonction du temps de simulation.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs tableau de bord], 
-  [Type], [#raw("dashboardScope");], 
-  [Libelle], [Dashboard Scope], 
+  [Bibliothèque], [Blocs tableau de bord], 
+  [Type], [#raw("DashboardScope");], 
+  [Libellé], [Dashboard Scope], 
 )
   #strong[Description];
 
- Le bloc Dashboard Scope affiche un ou plusieurs signaux lies sous forme de courbes sur une fenetre temporelle glissante. Il echantillonne les signaux connectes apres chaque pas de simulation et rafraichit le trace, permettant de suivre l evolution des signaux pendant l execution.
+ Le bloc Dashboard Scope affiche un ou plusieurs signaux liés sous forme de courbes sur une fenêtre temporelle glissante. Il échantillonne les signaux connectés après chaque pas de simulation et rafraîchit le trace, permettant de suivre l evolution des signaux pendant l exécution.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
- Ce bloc ne declare aucune entree.
+ Ce bloc ne déclare aucune entrée.
 
  #strong[Sortie(s)];
 
- Ce bloc ne declare aucune sortie.
+ Ce bloc ne déclare aucune sortie.
 
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
+  table.header([Paramètre], [Valeur par défaut], ),
   [#raw("LabelPosition");], [Hide], 
   [#raw("Binding");], [], 
   [#raw("ShowInitialText");], [on], 
@@ -62,9 +62,9 @@ Trace les signaux lies en fonction du temps de simulation.
   [#raw("YLimits");], [\[-3, 3\]], 
   [#raw("Colors");], [\[\]], 
 )
- #strong[Cles de l inspecteur];
+ #strong[Clés de l inspecteur];
 
- Ces cles serialisees sont exposees par l inspecteur du bloc.
+ Ces clés sérialisées sont exposées par l inspecteur du bloc.
 
  
 
@@ -83,33 +83,33 @@ Trace les signaux lies en fonction du temps de simulation.
 - #raw("Markers");
 - #raw("FontColor");
 - #raw("YLimits");
-- #raw("Colors"); #strong[Caracteristiques du bloc];
+- #raw("Colors"); #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [dashboardScope], 
+  [Type de bloc], [DashboardScope], 
   [Famille], [Blocs tableau de bord], 
   [Taille graphique], [230 x 165], 
   [Phases], [INIT, AFTER\_STEP], 
-  [Traversee directe], [voir Algorithmes], 
-  [Etat ou historique interne], [oui], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [voir Algorithmes], 
+  [État ou historique interne], [oui], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- INIT reinitialise le widget a son affichage initial.
-- AFTER\_STEP echantillonne le signal lie et rafraichit l affichage.
-- Le bloc ne fait que visualiser le signal; il ne declare aucun port de signal en entree ou sortie. #strong[Capacites et limites];
+- INIT réinitialise le widget a son affichage initial.
+- AFTER\_STEP échantillonne le signal lié et rafraîchit l affichage.
+- Le bloc ne fait que visualiser le signal; il ne déclare aucun port de signal en entrée ou sortie. #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -122,7 +122,7 @@ Trace les signaux lies en fonction du temps de simulation.
 
 == Voir aussi
 
-#nlink(<nflow_blocks:dashboard.dashboardDisplay>)[dashboardDisplay];, #nlink(<nflow_blocks:dashboard.dashboardEdit>)[dashboardEdit];, #nlink(<nflow_blocks:dashboard.dashboardGauge>)[dashboardGauge];, #nlink(<nflow_blocks:dashboard.dashboardHalfGauge>)[dashboardHalfGauge];.
+#nlink(<nflow_blocks:dashboard.DashboardDisplay>)[DashboardDisplay];, #nlink(<nflow_blocks:dashboard.Edit>)[Edit];, #nlink(<nflow_blocks:dashboard.Gauge>)[Gauge];, #nlink(<nflow_blocks:dashboard.HalfGauge>)[HalfGauge];.
 
 == Historique
 

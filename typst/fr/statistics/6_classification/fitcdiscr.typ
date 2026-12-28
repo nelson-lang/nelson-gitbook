@@ -13,9 +13,9 @@ Ajuste un classifieur par analyse discriminante.
 
 == Description
 
-#strong[fitcdiscr]; cree un objet #strong[ClassificationDiscriminant]; a partir des predicteurs numeriques #strong[X]; et des etiquettes de classe #strong[Y];.
+#strong[fitcdiscr]; crée un objet #strong[ClassificationDiscriminant]; à partir des prédicteurs numériques #strong[X]; et des étiquettes de classe #strong[Y];.
 
- Les arguments nom-valeur incluent #strong[ClassNames];, #strong[Prior];, #strong[DiscrimType];, #strong[Gamma]; et #strong[Delta];. Les types discriminants pris en charge sont linear, quadratic, diaglinear et diagquadratic. La prediction retourne des scores de classe posterieurs.
+ Les arguments nom-valeur incluent #strong[ClassNames];, #strong[Prior];, #strong[DiscrimType];, #strong[Gamma]; et #strong[Delta];. Les types discriminants pris en charge sont linear, quadratic, diaglinear et diagquadratic. La prédiction retourne des scores de classe posterieurs.
 
 
 == Exemple

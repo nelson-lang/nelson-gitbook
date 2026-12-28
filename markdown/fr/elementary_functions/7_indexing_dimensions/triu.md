@@ -23,7 +23,7 @@ Partie triangulaire supérieure d'une matrice
 
 <b>R = triu(M, k)</b> renvoie les éléments situés sur et au-dessus de la k-ième diagonale de M. 
 
-Les matrices sparse single et sparse single complexes sont prises en charge. Le resultat conserve le stockage sparse et la precision de l'entree.
+Les matrices sparse single et sparse single complexes sont prises en charge. Le résultat conserve le stockage sparse et la précision de l'entrée.
 
 ## 💡 Exemples
 
@@ -33,7 +33,7 @@ Les matrices sparse single et sparse single complexes sont prises en charge. Le 
 x = [1+i,-i;i,2i];
 r = triu(x)
 ```
-Partie triangulaire superieure sparse single.
+Partie triangulaire supérieure sparse single.
 
 ```matlab
 S = sparse(single([1 2; 3 4]));

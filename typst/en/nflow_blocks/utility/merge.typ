@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= merge <nflow_blocks:utility.merge>
+= Merge <nflow_blocks:utility.Merge>
 
 Recombines the outputs of mutually-exclusive conditional subsystems.
 
 == Syntax
 
-- #raw("Block type: merge");
+- #raw("Block type: Merge");
 
 == Input argument
 
@@ -37,7 +37,7 @@ Recombines the outputs of mutually-exclusive conditional subsystems.
 
 #table(
   columns: 2,
-  [Block type], [merge], 
+  [Block type], [Merge], 
   [Family], [Utility blocks], 
   [Phases], [INIT, ALGEBRAIC], 
 )
@@ -48,7 +48,7 @@ Recombines the outputs of mutually-exclusive conditional subsystems.
 
 == See also
 
-#nlink(<nflow_blocks:logic.if>)[if];, #nlink(<nflow_blocks:logic.switchCase>)[switchCase];.
+#nlink(<nflow_blocks:logic.If>)[If];, #nlink(<nflow_blocks:logic.SwitchCase>)[SwitchCase];.
 
 == History
 

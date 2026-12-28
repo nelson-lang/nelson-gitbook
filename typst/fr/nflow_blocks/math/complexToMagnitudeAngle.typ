@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= complexToMagnitudeAngle <nflow_blocks:math.complexToMagnitudeAngle>
+= ComplexToMagnitudeAngle <nflow_blocks:math.ComplexToMagnitudeAngle>
 
 Émet le module et l’angle d’un signal complexe.
 
 == Syntaxe
 
-- #raw("Block type: complexToMagnitudeAngle");
+- #raw("Block type: ComplexToMagnitudeAngle");
 
 == Argument d'entrée
 
@@ -26,7 +26,7 @@
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Blocs math], 
-  [Type], [#raw("complexToMagnitudeAngle");], 
+  [Type], [#raw("ComplexToMagnitudeAngle");], 
   [Label], [Complex to Mag-Angle], 
 )
  #strong[Description];
@@ -37,7 +37,7 @@
 
  #strong[Sources d’implémentation];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -50,7 +50,7 @@
 
 == Voir aussi
 
-#nlink(<nflow_blocks:math.magnitudeAngleToComplex>)[magnitudeAngleToComplex];, #nlink(<nflow_blocks:math.atan2>)[atan2];.
+#nlink(<nflow_blocks:math.MagnitudeAngleToComplex>)[MagnitudeAngleToComplex];, #nlink(<nflow_blocks:math.Trigonometry>)[Trigonometry];.
 
 == Historique
 

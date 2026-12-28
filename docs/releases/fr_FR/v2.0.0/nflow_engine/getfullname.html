@@ -59,8 +59,8 @@
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p><b>getfullname</b> renvoie le chemin complet qui identifie le bloc ou le
-    modèle désigné par un handle. Un handle de bloc donne
-    <b>'modèle/NomDeBloc'</b> ; un handle de modèle donne <b>'modèle'</b>.</p>
+    modèle désigné par un handle. Un handle de bloc donné
+    <b>'modèle/NomDeBloc'</b> ; un handle de modèle donné <b>'modèle'</b>.</p>
     <p>C'est l'inverse de <b>getNFlowBlockHandle</b>. Un chemin (char) est
     déjà un nom complet et est renvoyé tel quel. Un tableau de cellules de
     handles renvoie un tableau de cellules de chemins de même forme.</p>
@@ -72,7 +72,7 @@
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">new_system('demo');
-add_block('nflow/math/gain', 'demo/Gain');
+add_block('nflow/math/Gain', 'demo/Gain');
 h = getNFlowBlockHandle('demo/Gain');
 path = getfullname(h)
 bdclose('demo');</code></pre>

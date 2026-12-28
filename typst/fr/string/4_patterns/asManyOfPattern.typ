@@ -2,7 +2,7 @@
 
 = asManyOfPattern <string:4_patterns.asManyOfPattern>
 
-Repete le motif autant de fois que possible.
+Répète le motif autant de fois que possible.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Repete le motif autant de fois que possible.
 
 == Description
 
-#strong[asManyOfPattern]; Repete le motif autant de fois que possible.
+#strong[asManyOfPattern]; Répète le motif autant de fois que possible.
 
 
 == Exemple

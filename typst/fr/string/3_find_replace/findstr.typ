@@ -2,7 +2,7 @@
 
 = findstr <string:3_find_replace.findstr>
 
-Recherche un vecteur de caracteres dans un autre.
+Recherche un vecteur de caractères dans un autre.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Recherche un vecteur de caracteres dans un autre.
 
 == Description
 
-#strong[findstr]; Recherche un vecteur de caracteres dans un autre.
+#strong[findstr]; Recherche un vecteur de caractères dans un autre.
 
 
 == Exemple

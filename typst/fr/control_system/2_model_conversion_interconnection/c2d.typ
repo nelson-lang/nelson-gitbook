@@ -10,6 +10,7 @@ Convertit le modèle du temps continu au temps discret.
 - #raw("sysd = c2d(sysc, Ts)");
 - #raw("sysd = c2d(sysc, Ts, method)");
 - #raw("sysd = c2d(sysc, Ts, 'prewarp', w0)");
+- #raw("sysd = c2d(sysc, Ts, opts)");
 
 == Argument d'entrée
 
@@ -17,8 +18,9 @@ Convertit le modèle du temps continu au temps discret.
 / B: Matrice entrée-état : matrice Nx-par-Nu.
 / Ts: Temps d'échantillonnage : scalaire positif.
 / sysc: Système dynamique en temps continu : modèle LTI.
-/ method: Méthode de discrétisation : 'zoh', 'tustin', 'prewarp'
+/ method: Méthode de discrétisation : 'zoh', 'foh', 'impulse', 'tustin', 'prewarp', 'matched', 'least-squares'
 / w0: fréquence de pré-distorsion.
+/ opts: options créées par c2dOptions.
 
 == Argument de sortie
 
@@ -31,6 +33,10 @@ Convertit le modèle du temps continu au temps discret.
 La fonction #strong[sysd \= c2d(sysc, Ts)]; discrétise le modèle dynamique en temps continu #strong[sysc]; en utilisant un maintien d'ordre zéro sur les entrées avec un temps d'échantillonnage de #strong[Ts];.
 
  Par exemple, vous pouvez utiliser #strong[sysd \= c2d(sysc, Ts, method)]; pour spécifier explicitement la méthode de discrétisation.
+
+ #strong['zoh']; suppose des entrées constantes entre deux échantillons, et #strong['foh']; des entrées linéaires. #strong['impulse']; conserve la réponse impulsionnelle aux instants d'échantillonnage. #strong['matched']; transforme les pôles et les zéros d'un modèle à une entrée et une sortie.
+
+ #strong['least-squares']; cherche un modèle stable dont la réponse en fréquence est proche. Utilisez #strong[c2dOptions]; pour les autres réglages.
 
 
 == Exemple
@@ -49,7 +55,7 @@ sysd = c2d(sys, Ts, 'zoh')
 
 == Voir aussi
 
-#nlink(<control_system:2_model_conversion_interconnection.d2c>)[d2c];, #nlink(<control_system:1_dynamic_system_models.ss>)[ss];.
+#nlink(<control_system:2_model_conversion_interconnection.c2dOptions>)[c2dOptions];, #nlink(<control_system:2_model_conversion_interconnection.d2c>)[d2c];, #nlink(<control_system:1_dynamic_system_models.ss>)[ss];.
 
 == Historique
 

@@ -1,16 +1,16 @@
 #import "nelson_help.typ": *
 
-= Fonctions elementaires
+= Fonctions élémentaires
 
-Le module Fonctions elementaires fournit les operations mathematiques de base et les manipulations de matrices dans Nelson.
+Le module Fonctions élémentaires fournit les opérations mathématiques de base et les manipulations de matrices dans Nelson.
 
- Il inclut les calculs numeriques, les operations sur tableaux et matrices, la gestion des nombres complexes, l'arrondi et la mise a l'echelle, ainsi que les fonctions qui interrogent les proprietes des tableaux et matrices.
+ Il inclut les calculs numériques, les opérations sur tableaux et matrices, la gestion des nombres complexes, l'arrondi et la mise à l'échelle, ainsi que les fonctions qui interrogent les propriétés des tableaux et matrices.
 
- Le module construit aussi des matrices speciales, des grilles et des sequences pour les algorithmes mathematiques et l'analyse numerique.
+ Le module construit aussi des matrices spéciales, des grilles et des séquences pour les algorithmes mathématiques et l'analyse numérique.
 
-== Creation et forme des tableaux
+== Création et forme des tableaux
 
-Fonctions pour creer, remodeler et organiser des tableaux.
+Fonctions pour créer, remodeler et organiser des tableaux.
 
 === Functions
 
@@ -20,14 +20,14 @@ Fonctions pour creer, remodeler et organiser des tableaux.
 - #nlink(<elementary_functions:1_array_creation_shape.logspace>)[logspace]: constructeur de vecteur à espacement logarithmique.
 - #nlink(<elementary_functions:1_array_creation_shape.meshgrid>)[meshgrid]: grille rectangulaire cartésienne en 2-D ou 3-D.
 - #nlink(<elementary_functions:1_array_creation_shape.ndgrid>)[ndgrid]: Grille rectangulaire dans un espace à N dimensions
-- #nlink(<elementary_functions:1_array_creation_shape.repelem>)[repelem]: Repete les elements d'un tableau.
+- #nlink(<elementary_functions:1_array_creation_shape.repelem>)[repelem]: Répète les éléments d'un tableau.
 - #nlink(<elementary_functions:1_array_creation_shape.repmat>)[repmat]: Répliquer et paver un tableau.
 - #nlink(<elementary_functions:1_array_creation_shape.reshape>)[reshape]: Redimensionne un vecteur ou une matrice en une matrice de taille différente.
 - #nlink(<elementary_functions:1_array_creation_shape.squeeze>)[squeeze]: Supprimer les dimensions de longueur 1.
 
-== Mathematiques elementaires
+== Mathématiques élémentaires
 
-Fonctions numeriques elementaires, normes, arrondis, puissances, racines, logarithmes et restes.
+Fonctions numériques élémentaires, normes, arrondis, puissances, racines, logarithmes et restes.
 
 === Functions
 
@@ -41,7 +41,7 @@ Fonctions numeriques elementaires, normes, arrondis, puissances, racines, logari
 - #nlink(<elementary_functions:2_elementary_math.fix>)[fix]: Arrondir vers zéro
 - #nlink(<elementary_functions:2_elementary_math.floor>)[floor]: Arrondir vers le bas
 - #nlink(<elementary_functions:2_elementary_math.hypot>)[hypot]: Racine carrée de la somme des carrés
-- #nlink(<elementary_functions:2_elementary_math.idivide>)[idivide]: Division entiere avec option d'arrondi.
+- #nlink(<elementary_functions:2_elementary_math.idivide>)[idivide]: Division entière avec option d'arrondi.
 - #nlink(<elementary_functions:2_elementary_math.log>)[log]: Logarithme naturel.
 - #nlink(<elementary_functions:2_elementary_math.log10>)[log10]: Logarithme décimal (base 10).
 - #nlink(<elementary_functions:2_elementary_math.log1p>)[log1p]: log(1 + x) avec précision pour de petites valeurs de x.
@@ -66,7 +66,7 @@ Fonctions numeriques elementaires, normes, arrondis, puissances, racines, logari
 
 == Nombres complexes
 
-Fonctions pour valeurs complexes et variantes reelles de fonctions elementaires.
+Fonctions pour valeurs complexes et variantes réelles de fonctions élémentaires.
 
 === Functions
 
@@ -75,14 +75,14 @@ Fonctions pour valeurs complexes et variantes reelles de fonctions elementaires.
 - #nlink(<elementary_functions:3_complex_numbers.conj>)[conj]: Conjugué complexe
 - #nlink(<elementary_functions:3_complex_numbers.imag>)[imag]: Partie imaginaire d'un nombre complexe.
 - #nlink(<elementary_functions:3_complex_numbers.real>)[real]: Partie réelle d'un nombre complexe.
-- #nlink(<elementary_functions:3_complex_numbers.reallog>)[reallog]: Logarithme naturel avec resultat reel uniquement.
-- #nlink(<elementary_functions:3_complex_numbers.realpow>)[realpow]: Puissance element par element avec resultat reel.
-- #nlink(<elementary_functions:3_complex_numbers.realsqrt>)[realsqrt]: Racine carree avec resultat reel uniquement.
+- #nlink(<elementary_functions:3_complex_numbers.reallog>)[reallog]: Logarithme naturel avec résultat réel uniquement.
+- #nlink(<elementary_functions:3_complex_numbers.realpow>)[realpow]: Puissance élément par élément avec résultat réel.
+- #nlink(<elementary_functions:3_complex_numbers.realsqrt>)[realsqrt]: Racine carrée avec résultat réel uniquement.
 - #nlink(<elementary_functions:3_complex_numbers.unwrap>)[unwrap]: Corrige les angles de phase pour supprimer les sauts.
 
 == Conversions de base
 
-Fonctions pour conversion de base numerique, conversion de type et ordre des octets.
+Fonctions pour conversion de base numérique, conversion de type et ordre des octets.
 
 === Functions
 
@@ -100,9 +100,9 @@ Fonctions pour conversion de base numerique, conversion de type et ordre des oct
 - #nlink(<elementary_functions:5_base_conversions.swapbytes>)[swapbytes]: Inverse l'ordre des octets.
 - #nlink(<elementary_functions:5_base_conversions.typecast>)[typecast]: Convertit le type sans modifier les données sous-jacentes.
 
-== Generation de matrices
+== Génération de matrices
 
-Fonctions pour generer des matrices speciales.
+Fonctions pour générer des matrices spéciales.
 
 === Functions
 
@@ -121,14 +121,14 @@ Fonctions pour generer des matrices speciales.
 
 == Indexation et dimensions
 
-Fonctions pour indexation, dimensions, controles de forme, reorganisation et predicats structurels.
+Fonctions pour indexation, dimensions, contrôles de forme, reorganisation et prédicats structurels.
 
 === Functions
 
 - #nlink(<elementary_functions:7_indexing_dimensions.allfinite>)[allfinite]: Vérifie si tous les éléments du tableau sont finis.
 - #nlink(<elementary_functions:7_indexing_dimensions.circshift>)[circshift]: Rotation circulaire
 - #nlink(<elementary_functions:7_indexing_dimensions.filter>)[filter]: Filtre numérique 1-D
-- #nlink(<elementary_functions:7_indexing_dimensions.find>)[find]: Trouver les elements non nuls
+- #nlink(<elementary_functions:7_indexing_dimensions.find>)[find]: Trouver les éléments non nuls
 - #nlink(<elementary_functions:7_indexing_dimensions.flip>)[flip]: Inverser l'ordre des éléments
 - #nlink(<elementary_functions:7_indexing_dimensions.flipdim>)[flipdim]: Inverser un tableau selon une dimension spécifiée
 - #nlink(<elementary_functions:7_indexing_dimensions.fliplr>)[fliplr]: Inverser l'ordre des éléments de gauche à droite
@@ -138,13 +138,14 @@ Fonctions pour indexation, dimensions, controles de forme, reorganisation et pre
 - #nlink(<elementary_functions:7_indexing_dimensions.histcounts2>)[histcounts2]: Comptage par classes d'histogramme bivarie.
 - #nlink(<elementary_functions:7_indexing_dimensions.ind2sub>)[ind2sub]: Convertir un indice linéaire en indices de sous-script
 - #nlink(<elementary_functions:7_indexing_dimensions.ipermute>)[ipermute]: Inverse de permute
-- #nlink(<elementary_functions:7_indexing_dimensions.isapprox>)[isapprox]: Renvoie vrai si les arguments sont approximativement égaux, dans la précision donnée.
+- #nlink(<elementary_functions:7_indexing_dimensions.isapprox>)[isapprox]: Détermine l'égalité approchée, élément par élément.
+- #nlink(<elementary_functions:7_indexing_dimensions.isapproxnorm>)[isapproxnorm]: Détermine l'égalité approchée de tableaux entiers avec une norme.
 - #nlink(<elementary_functions:7_indexing_dimensions.iscolumn>)[iscolumn]: Déterminer si l'entrée est un vecteur colonne.
 - #nlink(<elementary_functions:7_indexing_dimensions.isdiag>)[isdiag]: Vérifie si une matrice est diagonale.
 - #nlink(<elementary_functions:7_indexing_dimensions.isequal>)[isequal]: Renvoie true si tous les arguments x1, x2, ... , xn sont égaux (mêmes dimensions, mêmes valeurs).
 - #nlink(<elementary_functions:7_indexing_dimensions.isequaln>)[isequaln]: Renvoie true si tous les arguments x1, x2, ... , xn sont égaux (mêmes dimensions, mêmes valeurs ou NaN).
 - #nlink(<elementary_functions:7_indexing_dimensions.isequalto>)[isequalto]: Renvoie true si tous les arguments x1, x2, ... , xn sont égaux (même type, mêmes dimensions, mêmes valeurs ou NaN).
-- #nlink(<elementary_functions:7_indexing_dimensions.isequalwithequalnans>)[isequalwithequalnans]: Compare des tableaux en considerant les valeurs NaN comme egales.
+- #nlink(<elementary_functions:7_indexing_dimensions.isequalwithequalnans>)[isequalwithequalnans]: Compare des tableaux en considérant les valeurs NaN comme égales.
 - #nlink(<elementary_functions:7_indexing_dimensions.isfinite>)[isfinite]: Recherche les éléments finis.
 - #nlink(<elementary_functions:7_indexing_dimensions.isinf>)[isinf]: Recherche les éléments infinis.
 - #nlink(<elementary_functions:7_indexing_dimensions.ismatrix>)[ismatrix]: détermine si l'entrée est une matrice ou non
@@ -152,7 +153,7 @@ Fonctions pour indexation, dimensions, controles de forme, reorganisation et pre
 - #nlink(<elementary_functions:7_indexing_dimensions.isrow>)[isrow]: Déterminer si l'entrée est un vecteur ligne.
 - #nlink(<elementary_functions:7_indexing_dimensions.isscalar>)[isscalar]: Tester si l'entrée est un scalaire
 - #nlink(<elementary_functions:7_indexing_dimensions.issortedrows>)[issortedrows]: Détermine si les lignes d'une matrice sont triées.
-- #nlink(<elementary_functions:7_indexing_dimensions.istril>)[istril]: Tester si une matrice est triangulaire infÃ©rieure
+- #nlink(<elementary_functions:7_indexing_dimensions.istril>)[istril]: Tester si une matrice est triangulaire inférieure
 - #nlink(<elementary_functions:7_indexing_dimensions.istriu>)[istriu]: Vérifie si une matrice est triangulaire supérieure.
 - #nlink(<elementary_functions:7_indexing_dimensions.isvector>)[isvector]: Vérifie si l'entrée est un vecteur.
 - #nlink(<elementary_functions:7_indexing_dimensions.length>)[length]: Longueur d'un objet.
@@ -352,6 +353,8 @@ Fonctions pour indexation, dimensions, controles de forme, reorganisation et pre
 #include "7_indexing_dimensions/ipermute.typ"
 #pagebreak(weak: true)
 #include "7_indexing_dimensions/isapprox.typ"
+#pagebreak(weak: true)
+#include "7_indexing_dimensions/isapproxnorm.typ"
 #pagebreak(weak: true)
 #include "7_indexing_dimensions/iscolumn.typ"
 #pagebreak(weak: true)

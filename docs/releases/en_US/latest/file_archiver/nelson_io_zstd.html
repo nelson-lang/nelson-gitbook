@@ -1,0 +1,266 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
+<head>
+<meta charset="UTF-8">
+<title>nelson.io.zstd</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">nelson.io.zstd</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Compress and decompress Zstandard data and .zst files.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntax</div>
+<pre class="syntax-block"><code class="language-matlab">bytes = nelson.io.zstd.compress(data)
+bytes = nelson.io.zstd.compress(data, 'Level', level)
+bytes = nelson.io.zstd.compress(data, 'Level', level, 'Workers', workers)
+data = nelson.io.zstd.decompress(bytes)
+data = nelson.io.zstd.decompress(bytes, 'MaxSize', maxsize)
+data = nelson.io.zstd.decompress(bytes, 'MaxSize', maxsize, 'MaxCompressionRatio', maxratio)
+txt = nelson.io.zstd.decompresstext(bytes)
+txt = nelson.io.zstd.decompresstext(bytes, 'Encoding', encoding, 'MaxSize', maxsize)
+txt = nelson.io.zstd.decompresstext(bytes, 'MaxCompressionRatio', maxratio)
+destination = nelson.io.zstd.compressfile(source)
+destination = nelson.io.zstd.compressfile(source, destination, 'Level', level)
+destination = nelson.io.zstd.compressfile(source, destination, 'Level', level, 'Workers', workers)
+destination = nelson.io.zstd.decompressfile(source)
+destination = nelson.io.zstd.decompressfile(source, destination, 'MaxSize', maxsize)
+destination = nelson.io.zstd.decompressfile(source, destination, 'MaxSize', maxsize, 'MaxCompressionRatio', maxratio)
+fid = nelson.io.zstd.fopen(source)
+fid = nelson.io.zstd.fopen(source, 'r', encoding, 'MaxSize', maxsize)
+fid = nelson.io.zstd.fopen(source, 'w', encoding, 'Level', level)
+fid = nelson.io.zstd.fopen(source, 'w', encoding, 'Level', level, 'Workers', workers)
+fid = nelson.io.zstd.fopen(filename, 'w', 'Seekable', true)
+fid = nelson.io.zstd.fopen(filename, 'a')
+bytes = nelson.io.zstd.tobytes(fid)
+tf = nelson.io.zstd.isavailable()
+v = nelson.io.zstd.version()
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Input Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">data</td>
+<td>uint8 vector, character vector or string scalar (text is compressed as UTF-8).</td>
+</tr>
+<tr>
+<td class="param-name">bytes</td>
+<td>a uint8 vector: one or more Zstandard frames.</td>
+</tr>
+<tr>
+<td class="param-name">level</td>
+<td>compression level: 1 (fast) to 22 (small), negative values for faster compression, 0 for the default (3).</td>
+</tr>
+<tr>
+<td class="param-name">workers</td>
+<td>'auto' or an integer from 0 to 256: number of compression threads. 'auto' (default for compress and compressfile) uses the computational threads (see maxNumCompThreads) when the data is 4 MiB or more. Writers opened with fopen use one thread unless Workers is given.</td>
+</tr>
+<tr>
+<td class="param-name">seekable</td>
+<td>a logical: true writes the seekable Zstandard format (default: false). Only with 'w'.</td>
+</tr>
+<tr>
+<td class="param-name">maxsize</td>
+<td>largest accepted decompressed size in bytes (default: Inf).</td>
+</tr>
+<tr>
+<td class="param-name">maxratio</td>
+<td>a positive number: data whose decompressed size is more than maxratio times its compressed size raises an error (default: Inf, no limit).</td>
+</tr>
+<tr>
+<td class="param-name">encoding</td>
+<td>a character vector: text encoding used to decode the data (default: 'UTF-8').</td>
+</tr>
+<tr>
+<td class="param-name">source, destination</td>
+<td>strings: file names. By default compressfile adds '.zst' and decompressfile removes it.</td>
+</tr>
+<tr>
+<td class="param-name">source</td>
+<td>file name, http or https URL (read only), uint8 bytes to read, or [] to write in memory.</td>
+</tr>
+<tr>
+<td class="param-name">permission</td>
+<td>'r' (read, default), 'w' (write) or 'a' (append a new frame to a file).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Output Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">bytes, data</td>
+<td>uint8 row vectors.</td>
+</tr>
+<tr>
+<td class="param-name">txt</td>
+<td>a character vector: decompressed text.</td>
+</tr>
+<tr>
+<td class="param-name">destination</td>
+<td>a character vector: name of the written file.</td>
+</tr>
+<tr>
+<td class="param-name">tf</td>
+<td>a logical: true when this build has the zstd library.</td>
+</tr>
+<tr>
+<td class="param-name">v</td>
+<td>a string: version of the zstd library, empty when it is not available.</td>
+</tr>
+<tr>
+<td class="param-name">fid</td>
+<td>a file identifier for fread, fgetl, fgets, fscanf, textscan, fwrite, fprintf, feof, ftell, fseek, frewind, fsize and fclose.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p><b>nelson.io.zstd</b> compresses and decompresses data with Zstandard, in memory or between files.</p>
+    <p>Compression writes one frame with a content checksum. Decompression reads every frame of the input, checks the checksums, and stops with an error on truncated or damaged data.</p>
+    <p><b>decompresstext</b> decodes the decompressed bytes as text, like <b>nelson.io.zip.readtext</b> for a ZIP entry.</p>
+    <p><b>MaxSize</b> protects against data that expands far beyond what is expected.</p>
+    <p><b>MaxCompressionRatio</b> is checked while decompressing with <b>decompress</b>, <b>decompresstext</b> and <b>decompressfile</b>. <b>decompressfile</b> also stops when the output would be larger than the free disk space of the destination. When it fails, no destination file is left.</p>
+    <p>Files are processed in blocks, so their size is not limited by memory. The destination is written to a temporary file and replaced only when the operation succeeds.</p>
+    <p>Zstandard is available when Nelson is built with the zstd library; otherwise every function except <b>isavailable</b> and <b>version</b> raises an error.</p>
+    <p><b>fopen</b> opens Zstandard data as a file identifier: the usual file functions read or write it block by block. A .zst file written this way appears under its name when <b>fclose</b> succeeds.</p>
+    <p><b>tobytes</b> finishes a writer opened with <b>fopen([], 'w')</b>, closes its identifier and returns the compressed bytes.</p>
+    <p>Positioning is exact. The first move backward reads the data again from its start. The decoded bytes are kept in a temporary file, so the next moves backward are fast. <b>fscanf</b> reads this cache directly. <b>fsize</b> reads the data once when its size is not stored in the frame header.</p>
+    <p><b>Workers</b> compresses with several threads. The output is still a standard Zstandard frame. A bad value raises the error Nelson:io:zstd:invalidWorkers.</p>
+    <p><b>fopen(filename, 'a')</b> adds a new frame at the end of an existing .zst file. The file must be empty, missing, or contain Zstandard data; otherwise the error is Nelson:io:zstd:invalidData. Reading returns the content of all frames in sequence.</p>
+    <p><b>fopen(filename, 'w', 'Seekable', true)</b> writes the seekable Zstandard format: independent frames of 1 MiB, followed by a seek table stored in a skippable frame. Seekable data is read with random access: <b>fseek</b> decodes only the frame that holds the target, and the size is known without decoding. Usual zstd tools still read these files. <b>Seekable</b> cannot be used with 'a' (error Nelson:io:zstd:seekableAppend).</p>
+    <p>The source of <b>fopen</b> can be an http or https URL. The data is downloaded first and can only be read; a write mode raises the error Nelson:io:urlReadOnly.</p>
+    <p><b>tobytes</b> on an identifier that is not an in-memory writer raises the error Nelson:io:notMemoryWriter.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Examples</div>
+<div class="example">
+<div class="example-title">Compress text in memory</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">if nelson.io.zstd.isavailable()
+  text = repmat('Zstandard ', 1, 100);
+  packed = nelson.io.zstd.compress(text, 'Level', 9);
+  [numel(text), numel(packed)]
+  isequal(nelson.io.zstd.decompresstext(packed), text)
+end</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Compress a file</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">if nelson.io.zstd.isavailable()
+  source = [tempdir(), 'zstd_example.txt'];
+  filewrite(source, repmat(sprintf('line\n'), 1, 1000));
+  packed = nelson.io.zstd.compressfile(source)
+  restored = nelson.io.zstd.decompressfile(packed, [tempdir(), 'zstd_example_restored.txt'])
+end</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Write and read Zstandard data with file identifiers</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">if nelson.io.zstd.isavailable()
+  fid = nelson.io.zstd.fopen([], 'w');
+  fprintf(fid, 'line %d\n', 1:3);
+  bytes = nelson.io.zstd.tobytes(fid);
+  fid = nelson.io.zstd.fopen(bytes);
+  first = fgetl(fid)
+  rest = fread(fid, '*char')'
+  fclose(fid);
+end</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Append frames and write seekable data</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">if nelson.io.zstd.isavailable()
+  filename = [tempname(), '.zst'];
+  fid = nelson.io.zstd.fopen(filename, 'w');
+  fprintf(fid, 'first frame
+');
+  fclose(fid);
+  fid = nelson.io.zstd.fopen(filename, 'a');
+  fprintf(fid, 'second frame
+');
+  fclose(fid);
+  fid = nelson.io.zstd.fopen(filename);
+  txt = fread(fid, '*char')'
+  fclose(fid);
+  delete(filename);
+  data = uint8(mod(1:3000000, 251));
+  fid = nelson.io.zstd.fopen(filename, 'w', 'Seekable', true, 'Workers', 'auto');
+  fwrite(fid, data);
+  fclose(fid);
+  fid = nelson.io.zstd.fopen(filename);
+  fseek(fid, 2500000, 'bof');
+  value = fread(fid, 4, 'uint8=&gt;uint8')'
+  fclose(fid);
+  delete(filename);
+end</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>See Also</div>
+<div>
+<a class="see-also-link" href="../file_archiver/nelson_io_zip.html">nelson.io.zip</a><a class="see-also-link" href="../file_archiver/nelson_io_gzip.html">nelson.io.gzip</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Version History</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>Workers, Seekable, mode 'a' and MaxCompressionRatio added</td>
+</tr>
+</table>
+</div>
+<!--Author: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Edit this page on GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

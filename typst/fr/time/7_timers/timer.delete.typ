@@ -2,7 +2,7 @@
 
 = timer.delete <time:7_timers.timer.delete>
 
-Arreter et invalider des objets timer.
+Arrêter et invalider des objets timer.
 
 == Syntaxe
 
@@ -14,14 +14,14 @@ Arreter et invalider des objets timer.
 
 == Description
 
-#strong[delete]; arrete les objets timer et invalide leurs handles. Apres suppression, #strong[isvalid]; retourne false pour ces handles.
+#strong[delete]; arrête les objets timer et invalide leurs handles. Après suppression, #strong[isvalid]; retourne false pour ces handles.
 
- Supprimez les timers lorsqu'ils ne sont plus necessaires. Un timer supprime ne peut pas etre redemarre.
+ Supprimez les timers lorsqu'ils ne sont plus nécessaires. Un timer supprime ne peut pas être redémarré.
 
 
 == Exemples
 
-Supprimer un timer apres la fin de son execution.
+Supprimer un timer après la fin de son exécution.
 
 ``````matlab
 t = timer('StartDelay', 0.1, ...
@@ -32,7 +32,7 @@ delete(t);
 isvalid(t)
 ``````
 
-Supprimer un timer en cours. Le timer est arrete avant que le handle soit invalide.
+Supprimer un timer en cours. Le timer est arrêté avant que le handle soit invalide.
 
 ``````matlab
 t = timer('ExecutionMode', 'fixedSpacing', ...

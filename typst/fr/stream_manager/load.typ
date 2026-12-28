@@ -2,7 +2,7 @@
 
 = load <stream_manager:load>
 
-Charge des donnees depuis un fichier .nh5 ou .mat dans l'espace de travail de Nelson.
+Charge des données depuis un fichier .nh5 ou .mat dans l'espace de travail de Nelson.
 
 == Syntaxe
 
@@ -15,19 +15,19 @@ Charge des donnees depuis un fichier .nh5 ou .mat dans l'espace de travail de Ne
 
 == Argument d'entrée
 
-/ filename: une chaine : nom de fichier .nh5 ou .mat.
+/ filename: une chaîne : nom de fichier .nh5 ou .mat.
 / '-mat' ou '-nh5': force la lecture du fichier comme fichier nh5 ou mat.
-/ var1, ..., varN: chaines : noms des variables a charger dans l'espace de travail de Nelson.
+/ var1, ..., varN: chaînes : noms des variables à charger dans l'espace de travail de Nelson.
 
 == Argument de sortie
 
-/ st: une structure dont les champs sont les noms des variables chargees.
+/ st: une structure dont les champs sont les noms des variables chargées.
 
 == Description
 
-#strong[load]; charge des donnees depuis un fichier .nh5 ou .mat vers l'espace de travail de Nelson.
+#strong[load]; charge des données depuis un fichier .nh5 ou .mat vers l'espace de travail de Nelson.
 
- Les objets classdef sauvegardes par Nelson sont restaures comme objets classdef lorsque leur definition de classe est disponible dans le chemin.
+ Les objets classdef sauvegardes par Nelson sont restaurés comme objets classdef lorsque leur définition de classe est disponible dans le chemin.
 
 
 == Exemples

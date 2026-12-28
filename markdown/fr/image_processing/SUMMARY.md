@@ -1,6 +1,7 @@
 - [image_processing](README.md)
   - Bases de l'image
     - Types d'image et couleur
+      - [getrangefromclass](1_image_basics/1_image_types_color/getrangefromclass.md)
       - [hsv2rgb](1_image_basics/1_image_types_color/hsv2rgb.md)
       - [im2double](1_image_basics/1_image_types_color/im2double.md)
       - [im2gray](1_image_basics/1_image_types_color/im2gray.md)
@@ -45,7 +46,7 @@
       - [imopen](2_image_analysis/4_morphology/imopen.md)
       - [imtophat](2_image_analysis/4_morphology/imtophat.md)
       - [strel](2_image_analysis/4_morphology/strel.md)
-    - Regions et frontieres
+    - Regions et frontières
       - [bwboundaries](2_image_analysis/5_regions_boundaries/bwboundaries.md)
       - [bwconncomp](2_image_analysis/5_regions_boundaries/bwconncomp.md)
       - [bwlabel](2_image_analysis/5_regions_boundaries/bwlabel.md)
@@ -65,12 +66,12 @@
       - [imregionalmax](2_image_analysis/7_segmentation/imregionalmax.md)
       - [imregionalmin](2_image_analysis/7_segmentation/imregionalmin.md)
       - [watershed](2_image_analysis/7_segmentation/watershed.md)
-    - Detection de points caracteristiques
+    - Détection de points caractéristiques
       - [cornermetric](2_image_analysis/9_feature_detection/cornermetric.md)
       - [detectFASTFeatures](2_image_analysis/9_feature_detection/detectFASTFeatures.md)
       - [detectHarrisFeatures](2_image_analysis/9_feature_detection/detectHarrisFeatures.md)
-  - Geometrie, recalage et 3-D
-    - Transformations geometriques
+  - Géométrie, recalage et 3-D
+    - Transformations géométriques
       - [affine2d](3_geometry_registration_3d/6_geometric_transforms/affine2d.md)
       - [affine3d](3_geometry_registration_3d/6_geometric_transforms/affine3d.md)
       - [fitgeotrans](3_geometry_registration_3d/6_geometric_transforms/fitgeotrans.md)

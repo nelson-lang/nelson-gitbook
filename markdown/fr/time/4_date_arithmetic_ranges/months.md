@@ -8,7 +8,7 @@ Renvoie les mois calendaires entiers entre deux dates.
 
 ## 📥 Argument d'entrée
 
-- inputs - Deux entrees datetime ou compatibles date avec tailles identiques ou expansion scalaire.
+- inputs - Deux entrées datetime ou compatibles date avec tailles identiques ou expansion scalaire.
 
 ## 📤 Argument de sortie
 
@@ -19,7 +19,7 @@ Renvoie les mois calendaires entiers entre deux dates.
 
 Renvoie les mois calendaires entiers entre deux dates. 
 
-Le resultat compte les mois calendaires complets et ajuste lorsque le jour du second argument precede le premier. 
+Le résultat compte les mois calendaires complets et ajuste lorsque le jour du second argument precede le premier. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

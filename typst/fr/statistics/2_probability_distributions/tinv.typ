@@ -2,7 +2,7 @@
 
 = tinv <statistics:2_probability_distributions.tinv>
 
-Fonction de repartition inverse de Student t
+Fonction de répartition inverse de Student t
 
 == Syntaxe
 
@@ -10,16 +10,16 @@ Fonction de repartition inverse de Student t
 
 == Argument d'entrée
 
-/ p: tableau numerique reel : probabilites.
-/ v: tableau numerique reel positif ou scalaire : degres de liberte.
+/ p: tableau numérique réel : probabilités.
+/ v: tableau numérique réel positif ou scalaire : degrés de liberté.
 
 == Argument de sortie
 
-/ x: valeurs inverses de queue inferieure de Student t.
+/ x: valeurs inversés de queue inférieure de Student t.
 
 == Description
 
-#strong[tinv]; calcule les probabilites inverses de queue inferieure de Student t.
+#strong[tinv]; calcule les probabilités inversés de queue inférieure de Student t.
 
 
 == Exemple

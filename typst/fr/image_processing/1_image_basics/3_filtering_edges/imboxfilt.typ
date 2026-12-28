@@ -13,18 +13,18 @@ Applique un filtrage par moyenne locale.
 
 == Argument d'entrée
 
-/ A: Image 2-D numerique\/logique ou image RGB.
-/ filterSize: Scalaire entier positif ou vecteur a deux elements. La valeur par defaut est \[3 3\].
-/ 'Padding': Methode de padding ou valeur scalaire finie de remplissage transmise a imfilter. La valeur par defaut est replicate.
-/ 'NormalizationFactor': Scalaire numerique fini multiplie par le noyau de moyenne locale. La valeur par defaut calcule une moyenne locale.
+/ A: Image 2-D numérique\/logique ou image RGB.
+/ filterSize: Scalaire entier positif ou vecteur à deux éléments. La valeur par défaut est \[3 3\].
+/ 'Padding': Méthode de padding ou valeur scalaire finie de remplissage transmise à imfilter. La valeur par défaut est replicate.
+/ 'NormalizationFactor': Scalaire numérique fini multiplié par le noyau de moyenne locale. La valeur par défaut calcule une moyenne locale.
 
 == Argument de sortie
 
-/ B: Image filtree par moyenne locale.
+/ B: Image filtrée par moyenne locale.
 
 == Description
 
-Applique un filtrage par moyenne locale. FilterSize doit contenir des entiers positifs. Par defaut, le filtre calcule une moyenne locale avec un padding par replication. Utiliser NormalizationFactor egal a 1 pour calculer des sommes locales.
+Applique un filtrage par moyenne locale. FilterSize doit contenir des entiers positifs. Par défaut, le filtre calcule une moyenne locale avec un padding par réplication. Utiliser NormalizationFactor égal à 1 pour calculer des sommes locales.
 
 
 == Exemples

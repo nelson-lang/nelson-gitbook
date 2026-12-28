@@ -10,17 +10,17 @@ Solveur EDO non raide bas ordre.
 
 == Description
 
-#strong[ode23]; resout un probleme a valeur initiale avec le moteur adaptatif partage.
+#strong[ode23]; résout un problème a valeur initiale avec le moteur adaptatif partagé.
 
  
 
 #table(
   columns: 2,
-  [Element], [Details], 
-  [Forme du probleme], [#strong[y' \= f(t,y)];, avec valeur initiale #strong[y0];.], 
-  [Entrees], [#strong[odefun];, #strong[tspan];, #strong[y0];, et options creees avec #strong[odeset];.], 
+  [Élément], [Détails], 
+  [Forme du problème], [#strong[y' \= f(t,y)];, avec valeur initiale #strong[y0];.], 
+  [Entrées], [#strong[odefun];, #strong[tspan];, #strong[y0];, et options créées avec #strong[odeset];.], 
   [Sorties], [#strong[\[t,y\]]; pour les tableaux ou #strong[sol]; pour une structure compatible avec #strong[deval]; et #strong[odextend];.], 
-  [Evenements], [Les options #strong[Events]; renseignent #strong[te];, #strong[ye]; et #strong[ie]; ou les champs #strong[xe];, #strong[ye]; et #strong[ie]; de la structure.], 
+  [Événements], [Les options #strong[Events]; renseignent #strong[te];, #strong[ye]; et #strong[ie]; ou les champs #strong[xe];, #strong[ye]; et #strong[ie]; de la structure.], 
 )
 
 == Exemple

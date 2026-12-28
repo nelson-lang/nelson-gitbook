@@ -2,22 +2,22 @@
 
 = tutoriel masse implicite edo <ode_solvers:5_ode_mass_implicit_tutorial>
 
-Resoudre des problemes EDO avec matrice de masse ou forme implicite.
+Résoudre des problèmes EDO avec matrice de masse ou forme implicite.
 
 == Description
 
-Utilisez l'option #strong[Mass]; quand le systeme est ecrit #strong[M(t,y)y'\=f(t,y)];. Une matrice constante, un scalaire ou un handle de fonction peut definir la matrice de masse.
+Utilisez l'option #strong[Mass]; quand le système est écrit #strong[M(t,y)y'\=f(t,y)];. Une matrice constante, un scalaire ou un handle de fonction peut définir la matrice de masse.
 
  
 
 #table(
   columns: 3,
-  [Forme du probleme], [Entree], [Donnees requises], 
+  [Forme du problème], [Entrée], [Données requises], 
   [#strong[M(t,y)y' \= f(t,y)];], [#strong[ode15s];, #strong[ode23t];, #strong[ode23tb];], [Option #strong[Mass]; et valeur initiale.], 
   [#strong[F(t,y,yp) \= 0];], [#strong[ode15i];], [Valeur initiale et pente initiale.], 
-  [Workflow objet], [#strong[ode]; avec #strong[EquationType];], [Fonction residuelle, valeur initiale et pente initiale optionnelle.], 
+  [Workflow objet], [#strong[ode]; avec #strong[EquationType];], [Fonction résiduelle, valeur initiale et pente initiale optionnelle.], 
 )
- Utilisez #strong[ode15i]; pour les equations residuelles implicites #strong[F(t,y,yp)\=0];. La forme fonction utilise la valeur initiale et la pente initiale fournies. Dans le workflow objet, #strong[ComputeConsistentInitialConditions]; peut ajuster la pente initiale en gardant la valeur initiale fixe.
+ Utilisez #strong[ode15i]; pour les équations résiduelles implicites #strong[F(t,y,yp)\=0];. La forme fonction utilise la valeur initiale et la pente initiale fournies. Dans le workflow objet, #strong[ComputeConsistentInitialConditions]; peut ajuster la pente initiale en gardant la valeur initiale fixe.
 
 
 == Exemples
@@ -29,7 +29,7 @@ options = odeset('Mass', 2, 'Jacobian', 1);
 [t, y] = ode15s(@(t,y) y, [0 0.5], 1, options)
 ``````
 
-Equation residuelle implicite.
+Équation résiduelle implicite.
 
 ``````matlab
 f = @(t,y,yp) yp + y;

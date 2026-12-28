@@ -1,0 +1,99 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="nelson_common.css">
+<style>
+          @media (prefers-color-scheme: dark) {
+            .chapter-desc { color: #FFF !important; }
+            .chapter-desc p { color: inherit !important; }
+          }
+          @media (prefers-color-scheme: light) {
+            .chapter-desc { color: #444 !important; }
+            .chapter-desc p { color: inherit !important; }
+          }
+        </style>
+</head>
+<body>
+<img src="banner_nelson_small.png" alt="Nelson banner" style="display:block;margin:16px auto;max-width:50%;height:auto;" onerror="this.style.display='none';"><a href="../summary.html" style="position:fixed;top:18px;right:18px;z-index:1000;text-decoration:none;"><button style="background:#1976d2;color:#fff;border:none;padding:8px 14px;font-size:1.3em;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,0.07);cursor:pointer;transition:background 0.2s;display:flex;align-items:center;justify-content:center;width:44px;height:44px;"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="section">
+<div class="section-title">NFlow SSP</div>
+<div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
+    <p>The NFlow SSP module reads, validates and writes files of the <b>System Structure and Parameterization</b> standard (SSP), versions <b>1.0</b> and <b>2.0</b>, and converts them to and from NFlow models.</p>
+    <p>An SSP file describes a system made of components (usually FMUs), their connectors and the connections between them, with parameter values, parameter mappings, signal dictionaries, units and a default experiment. A package (<b>.ssp</b>) is a ZIP archive that holds the descriptions (<b>.ssd</b>) and the component models.</p>
+    <table style="width:100%">
+      <tr>
+        <th>Area</th>
+        <th>Main entries</th>
+      </tr>
+      <tr>
+        <td>Standard level: read, write, validate</td>
+        <td>
+          <b>NFlow.ssp.read</b>, <b>NFlow.ssp.write</b>, <b>NFlow.ssp.validate</b>
+</td>
+      </tr>
+      <tr>
+        <td>Conversion to an NFlow model</td>
+        <td>
+          <b>NFlow.ssp.import</b>
+</td>
+      </tr>
+      <tr>
+        <td>Conversion from an NFlow model</td>
+        <td>
+          <b>NFlow.ssp.export</b>
+</td>
+      </tr>
+      <tr>
+        <td>Summary of a package</td>
+        <td>
+          <b>NFlow.ssp.info</b>
+</td>
+      </tr>
+      <tr>
+        <td>Composition of NFlow models</td>
+        <td>
+          <b>NFlow.ssp.compose</b>
+</td>
+      </tr>
+      <tr>
+        <td>Parameter set files (.ssv)</td>
+        <td>
+          <b>NFlow.ssp.readSsv</b>, <b>NFlow.ssp.writeSsv</b>
+</td>
+      </tr>
+    </table>
+    <p><b>Versions.</b> Each file is read and written in its own version without loss: annotations, metadata and vendor extensions are kept. SSP 1.0 content upgrades to SSP 2.0 as is. SSP 2.0 content is written as SSP 1.0 when it has an SSP 1.0 equivalent; by default <b>NFlow.ssp.write</b> refuses content that SSP 1.0 cannot represent, and its <b>'Tolerant'</b> option drops that content and records it in the file so that a later SSP 2.0 write restores it.</p>
+    <p>The XML schemas of the standard ship with the module, under <b>resources/schema</b>.</p>
+  </div>
+<ul class="toc-list">
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.compose.html" target="contentFrame">NFlow.ssp.compose</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Compose NFlow models into an SSP package.</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.export.html" target="contentFrame">NFlow.ssp.export</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Export an NFlow model as an SSP 1.0 or 2.0 package or description.</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.import.html" target="contentFrame">NFlow.ssp.import</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Import an SSP 1.0 or 2.0 package or description as an NFlow model.</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.info.html" target="contentFrame">NFlow.ssp.info</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Summary of an SSP package or system structure description.</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.read.html" target="contentFrame">NFlow.ssp.read</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Read an SSP 1.0 or 2.0 package (.ssp) or system structure description (.ssd).</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.readSsv.html" target="contentFrame">NFlow.ssp.readSsv</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Read the parameter values of a parameter set file (.ssv).</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.validate.html" target="contentFrame">NFlow.ssp.validate</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Validate an SSP file against the SSP 1.0 or 2.0 schemas and structural rules.</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.write.html" target="contentFrame">NFlow.ssp.write</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Write an SSP 1.0 or 2.0 package (.ssp) or system structure description (.ssd).</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.writeSsv.html" target="contentFrame">NFlow.ssp.writeSsv</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Write parameter values as a parameter set file (.ssv).</div>
+</li>
+</ul>
+</div>
+</body>
+</html>

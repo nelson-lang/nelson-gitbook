@@ -1,6 +1,6 @@
 # warndlg
 
-Cree une boite de dialogue d'avertissement.
+Crée une boîte de dialogue d'avertissement.
 
 ## 📝 Syntaxe
 
@@ -24,7 +24,7 @@ warndlg creates a warning message dialog and returns a graphics figure handle.
 
 ## 💡 Exemples
 
-Creer une boite d avertissement.
+Créer une boîte d avertissement.
 
 ```matlab
 f = warndlg('Check the input value.', 'Warning', 'non-modal');
@@ -47,7 +47,7 @@ close(h)
 
 | Version | 📄 Description     |
 | ------- | --------------- |
-| 2.0.0   | version aide API dialogue mise a jour. |
+| 2.0.0   | version aide API dialogue mise à jour. |
 
 <!--
 ## 👤 Auteur

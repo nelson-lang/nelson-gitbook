@@ -1,6 +1,6 @@
 # spalloc
 
-Cree une matrice sparse avec stockage reserve.
+Crée une matrice sparse avec stockage réserve.
 
 ## 📝 Syntaxe
 
@@ -10,7 +10,7 @@ Cree une matrice sparse avec stockage reserve.
 
 - m - nombre de lignes.
 - n - nombre de colonnes.
-- nz - stockage demande pour les elements non nuls.
+- nz - stockage demandé pour les éléments non nuls.
 
 ## 📤 Argument de sortie
 
@@ -19,7 +19,7 @@ Cree une matrice sparse avec stockage reserve.
 ## 📄 Description
 
 
-<b>spalloc</b> cree une matrice sparse double m-par-n et reserve du stockage pour au plus <b>nz</b> elements non nuls.
+<b>spalloc</b> crée une matrice sparse double m-par-n et réserve du stockage pour au plus <b>nz</b> éléments non nuls.
 
 ## 💡 Exemple
 

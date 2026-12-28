@@ -1,51 +1,51 @@
 #import "../nelson_help.typ": *
 
-= quantizer <nflow_blocks:nonlinear.quantizer>
+= Quantizer <nflow_blocks:nonlinear.Quantizer>
 
 
-#block-icon(image("quantizer.svg"))
+#block-icon(image("Quantizer.svg"))
 
-Arrondit l entree au plus proche intervalle.
+Arrondit l entrée au plus proche intervalle.
 
 == Syntaxe
 
-- #raw("Block type: quantizer");
+- #raw("Block type: Quantizer");
 
 == Argument d'entrée
 
-/ input ports: 1 port(s) d entree declare(s).
+/ input ports: 1 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ output ports: 1 port(s) de sortie declare(s).
+/ output ports: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Arrondit l entree au plus proche intervalle.
+Arrondit l entrée au plus proche intervalle.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs non lineaires], 
-  [Type], [#raw("quantizer");], 
-  [Libelle], [Quantizer], 
+  [Bibliothèque], [Blocs non linéaires], 
+  [Type], [#raw("Quantizer");], 
+  [Libellé], [Quantizer], 
 )
   #strong[Description];
 
- Arrondit l entree au plus proche intervalle.
+ Arrondit l entrée au plus proche intervalle.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [left], [x\=0, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [left], [x\=0, y\=40], 
 )
  #strong[Sortie(s)];
 
@@ -53,52 +53,52 @@ Arrondit l entree au plus proche intervalle.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [right], [x\=80, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [right], [x\=80, y\=40], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
-  [#raw("interval");], [1], 
+  table.header([Paramètre], [Valeur par défaut], ),
+  [#raw("QuantizationInterval");], [1], 
 )
- #strong[Cles de l inspecteur];
+ #strong[Clés de l inspecteur];
 
- Ces cles serialisees sont exposees par l inspecteur du bloc.
+ Ces clés sérialisées sont exposées par l inspecteur du bloc.
 
  
 
-- #raw("interval"); #strong[Caracteristiques du bloc];
+- #raw("QuantizationInterval"); #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [quantizer], 
-  [Famille], [Blocs non lineaires], 
+  [Type de bloc], [Quantizer], 
+  [Famille], [Blocs non linéaires], 
   [Taille graphique], [80 x 80], 
   [Phases], [ALGEBRAIC], 
-  [Traversee directe], [oui], 
-  [Etat ou historique interne], [non observe dans le code documente], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [oui], 
+  [État ou historique interne], [non observé dans le code documente], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- Bloc algebrique. L entree 1 est requise.
-- interval est converti en abs(interval); les valeurs sous 1e-12 sont remplacees par 1. #strong[Equation ou regle];
+- Bloc algébrique. L entrée 1 est requise.
+- QuantizationInterval est converti en abs(QuantizationInterval); les valeurs sous 1e-12 sont remplacées par 1. #strong[Équation ou règle];
 
- #latex("y = interval\\,\\operatorname{round}\\left(\\frac{u}{interval}\\right)"); #strong[Capacites et limites];
+ #latex("y = QuantizationInterval\\,\\operatorname{round}\\left(\\frac{u}{QuantizationInterval}\\right)"); #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -106,12 +106,12 @@ Arrondit l entree au plus proche intervalle.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/nonlinear/quantizer.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/nonlinear/Quantizer.cpp", title: "Runtime")
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:nonlinear.rate>)[rate];, #nlink(<nflow_blocks:nonlinear.saturation>)[saturation];.
+#nlink(<nflow_blocks:nonlinear.RateLimiter>)[RateLimiter];, #nlink(<nflow_blocks:nonlinear.Saturate>)[Saturate];.
 
 == Historique
 

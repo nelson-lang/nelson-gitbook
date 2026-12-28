@@ -14,13 +14,13 @@ Synchronise deux objets timeseries ou plus.
 
 ## 📤 Argument de sortie
 
-- ts1Out - Premier objet timeseries reechantillonne sur le vecteur de temps commun.
-- ts2Out - Second objet timeseries reechantillonne sur le vecteur de temps commun.
+- ts1Out - Premier objet timeseries rééchantillonne sur le vecteur de temps commun.
+- ts2Out - Second objet timeseries rééchantillonne sur le vecteur de temps commun.
 
 ## 📄 Description
 
 
-<b>synchronize</b> Construit un vecteur de temps commun a partir de tous les objets d'entree et reechantillonne chaque serie sur ce vecteur.
+<b>synchronize</b> Construit un vecteur de temps commun à partir de tous les objets d'entrée et rééchantillonne chaque série sur ce vecteur.
 
 ## 💡 Exemple
 

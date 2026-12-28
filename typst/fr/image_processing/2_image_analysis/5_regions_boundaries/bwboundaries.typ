@@ -2,7 +2,7 @@
 
 = bwboundaries <image_processing:2_image_analysis.5_regions_boundaries.bwboundaries>
 
-Trouve les pixels de frontiere des regions binaires.
+Trouve les pixels de frontière des regions binaires.
 
 == Syntaxe
 
@@ -12,24 +12,24 @@ Trouve les pixels de frontiere des regions binaires.
 
 == Argument d'entrée
 
-/ BW: Image binaire d'entree. Les valeurs non nulles sont traitees comme true.
-/ conn: Connectivite, 4 ou 8.
-/ option: Option de frontiere : 'holes' ou 'noholes'.
+/ BW: Image binaire d'entrée. Les valeurs non nulles sont traitées comme true.
+/ conn: Connectivité, 4 ou 8.
+/ option: Option de frontière : 'holes' ou 'noholes'.
 
 == Argument de sortie
 
-/ B: Cell array de matrices de coordonnees de frontiere.
-/ L: Matrice d'etiquettes pour les composantes de premier plan.
+/ B: Cell array de matrices de coordonnées de frontière.
+/ L: Matrice d'étiquettes pour les composantes de premier plan.
 / n: Nombre de composantes de premier plan.
 
 == Description
 
-Trouve les coordonnees de perimetre des regions binaires connexes. Les connectivites prises en charge sont 4 et 8. L option 'holes' ajoute les frontieres des trous remplis.
+Trouve les coordonnées de périmètre des regions binaires connexes. Les connectivités prises en charge sont 4 et 8. L option 'holes' ajoute les frontières des trous remplis.
 
 
 == Exemple
 
-Afficher les frontieres de regions binaires
+Afficher les frontières de regions binaires
 
 ``````matlab
 BW=false(64,64); BW(10:28,10:30)=true; BW(36:54,38:56)=true;

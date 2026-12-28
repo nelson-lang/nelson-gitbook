@@ -10,8 +10,8 @@ Moyenne et variance uniformes continues
 
 == Argument d'entrée
 
-/ a: scalaire reel ou tableau : borne inferieure.
-/ b: scalaire reel ou tableau : borne superieure.
+/ a: scalaire réel ou tableau : borne inférieure.
+/ b: scalaire réel ou tableau : borne supérieure.
 
 == Argument de sortie
 
@@ -20,9 +20,9 @@ Moyenne et variance uniformes continues
 
 == Description
 
-#strong[unifstat]; renvoie la moyenne et la variance element par element de lois uniformes continues.
+#strong[unifstat]; renvoie la moyenne et la variance élément par élément de lois uniformes continues.
 
- Les bornes scalaires sont etendues pour correspondre aux bornes tableau. Les intervalles invalides produisent des valeurs NaN.
+ Les bornes scalaires sont étendues pour correspondre aux bornes tableau. Les intervalles invalides produisent des valeurs NaN.
 
 
 == Exemple

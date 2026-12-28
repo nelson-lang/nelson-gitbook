@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= abs <nflow_blocks:math.abs>
+= Abs <nflow_blocks:math.Abs>
 
 
-#block-icon(image("abs.svg"))
+#block-icon(image("Abs.svg"))
 
 Outputs the absolute value of its input.
 
 == Syntax
 
-- #raw("Block type: abs");
+- #raw("Block type: Abs");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Outputs the absolute value of its input.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Math blocks], 
-  [Type], [#raw("abs");], 
+  [Type], [#raw("Abs");], 
   [Label], [Abs], 
 )
   #strong[Description];
@@ -66,7 +66,7 @@ Outputs the absolute value of its input.
 
 #table(
   columns: 2,
-  [Block type], [abs], 
+  [Block type], [Abs], 
   [Family], [Math blocks], 
   [Rendered size], [80 x 80], 
   [Phases], [ALGEBRAIC], 
@@ -95,12 +95,12 @@ Outputs the absolute value of its input.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/math/abs.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/math/Abs.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:math.negate>)[negate];, #nlink(<nflow_blocks:math.min>)[min];, #nlink(<nflow_blocks:math.max>)[max];.
+#nlink(<nflow_blocks:math.UnaryMinus>)[UnaryMinus];, #nlink(<nflow_blocks:math.MinMax>)[MinMax];.
 
 == History
 

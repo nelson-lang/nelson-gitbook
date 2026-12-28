@@ -1,6 +1,6 @@
 # spreadsheetImportOptions
 
-Creer des options pour importer des donnees de feuille de calcul.
+Créer des options pour importer des données de feuille de calcul.
 
 ## 📝 Syntaxe
 
@@ -18,7 +18,7 @@ Creer des options pour importer des donnees de feuille de calcul.
 ## 📄 Description
 
 
-<b>spreadsheetImportOptions</b> cree un objet d'options d'importation pour les fichiers de feuille de calcul (xlsx). 
+<b>spreadsheetImportOptions</b> crée un objet d'options d'importation pour les fichiers de feuille de calcul (xlsx). 
 
 L'objet utilise la classe Nelson <b>nelson.io.spreadsheet.SpreadsheetImportOptions</b> et est consomme par <b>readtable</b> avec l'option 'UseExcel' a false. 
 

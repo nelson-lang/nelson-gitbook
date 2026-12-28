@@ -1,6 +1,6 @@
 # fitrsvm
 
-Ajuste un modele de regression par machine a vecteurs de support.
+Ajuste un modèle de régression par machine a vecteurs de support.
 
 ## 📝 Syntaxe
 
@@ -11,7 +11,7 @@ Ajuste un modele de regression par machine a vecteurs de support.
 ## 📄 Description
 
 
-<b>fitrsvm</b> cree un objet <b>RegressionSVM</b> a partir de predicteurs numeriques <b>X</b> et de la reponse numerique <b>Y</b>. 
+<b>fitrsvm</b> crée un objet <b>RegressionSVM</b> à partir de prédicteurs numériques <b>X</b> et de la réponse numérique <b>Y</b>. 
 
 Les arguments nom-valeur incluent <b>KernelFunction</b>, <b>KernelScale</b>, <b>PolynomialOrder</b>, <b>BoxConstraint</b>, <b>Epsilon</b>, <b>Standardize</b>, <b>PredictorNames</b> et <b>ResponseName</b>. Les noyaux pris en charge sont <b>linear</b>, <b>gaussian</b>, <b>rbf</b> et <b>polynomial</b>.
 

@@ -2,7 +2,7 @@
 
 = regexptranslate <string:5_regular_expressions.regexptranslate>
 
-Traduit du texte en expression reguliere.
+Traduit du texte en expression régulière.
 
 == Syntaxe
 
@@ -20,7 +20,7 @@ Traduit du texte en expression reguliere.
 
 == Description
 
-#strong[regexptranslate]; echappe les caracteres speciaux ou traduit les jokers en syntaxe d'expression reguliere.
+#strong[regexptranslate]; échappe les caractères spéciaux ou traduit les jokers en syntaxe d'expression régulière.
 
 
 == Exemple

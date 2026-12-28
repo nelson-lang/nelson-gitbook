@@ -1,6 +1,6 @@
 # unidpdf
 
-Probabilites de loi uniforme discrete
+Probabilités de loi uniforme discrète
 
 ## 📝 Syntaxe
 
@@ -8,17 +8,17 @@ Probabilites de loi uniforme discrete
 
 ## 📥 Argument d'entrée
 
-- x - tableau numerique reel.
+- x - tableau numérique réel.
 - n - scalaire entier positif ou tableau : valeur maximale.
 
 ## 📤 Argument de sortie
 
-- y - probabilites.
+- y - probabilités.
 
 ## 📄 Description
 
 
-<b>unidpdf</b> calcule les probabilites de la loi uniforme discrete sur les entiers de 1 a <b>n</b>.
+<b>unidpdf</b> calcule les probabilités de la loi uniforme discrète sur les entiers de 1 a <b>n</b>.
 
 ## 💡 Exemple
 

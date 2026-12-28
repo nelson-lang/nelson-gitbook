@@ -39,6 +39,7 @@ The Stream Manager module provides tools for managing input and output streams i
 - #nlink(<stream_manager:stdin>)[stdin]: File identifier of the standard input stream.
 - #nlink(<stream_manager:stdout>)[stdout]: File identifier of the standard output stream.
 - #nlink(<stream_manager:textscan>)[textscan]: Read formatted data from a character vector, string or file.
+- #nlink(<stream_manager:writelines>)[writelines]: Write lines of text to a file.
 
 
 #nested[
@@ -100,4 +101,6 @@ The Stream Manager module provides tools for managing input and output streams i
 #include "stdout.typ"
 #pagebreak(weak: true)
 #include "textscan.typ"
+#pagebreak(weak: true)
+#include "writelines.typ"
 ]

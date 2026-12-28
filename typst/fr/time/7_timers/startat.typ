@@ -2,7 +2,7 @@
 
 = startat <time:7_timers.startat>
 
-Demarrer un timer a une date et une heure specifiees.
+Démarrer un timer a une date et une heure spécifiées.
 
 == Syntaxe
 
@@ -13,19 +13,19 @@ Demarrer un timer a une date et une heure specifiees.
 == Argument d'entrée
 
 / t: Objet timer ou tableau d'objets timer.
-/ firingTime: Heure de demarrage sous forme de numero de date serie, vecteur de date, valeur datetime, vecteur de caracteres ou chaine scalaire.
-/ year, month, day, hour, minute, second: Composants de date et d'heure. Les entrees hour, minute et second sont optionnelles.
+/ firingTime: Heure de démarrage sous forme de numéro de date série, vecteur de date, valeur datetime, vecteur de caractères ou chaîne scalaire.
+/ year, month, day, hour, minute, second: Composants de date et d'heure. Les entrées hour, minute et second sont optionnelles.
 
 == Description
 
-#strong[startat]; demarre le timer a une date et une heure futures. L'heure de demarrage doit etre dans le futur et a au plus 25 jours de l'heure courante.
+#strong[startat]; démarre le timer a une date et une heure futures. L'heure de démarrage doit être dans le futur et a au plus 25 jours de l'heure courante.
 
- Pour un tableau de timers, l'heure de demarrage peut etre scalaire ou contenir une heure de demarrage pour chaque timer du tableau.
+ Pour un tableau de timers, l'heure de démarrage peut être scalaire ou contenir une heure de démarrage pour chaque timer du tableau.
 
 
 == Exemples
 
-Demarrer un timer environ deux secondes apres l'instant courant.
+Démarrer un timer environ deux secondes après l'instant courant.
 
 ``````matlab
 t = timer('TimerFcn', @(src, event) disp('future timer fired'));

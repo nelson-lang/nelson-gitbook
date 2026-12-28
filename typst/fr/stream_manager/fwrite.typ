@@ -47,7 +47,7 @@
 #table(
   columns: 3,
   [Type valeur], [Précision], [Bits (Octets)], 
-  [Logical], ['logical'], [platform-dependent], 
+  [Logical], ['logical'], [platform-dépendent], 
   table.cell(rowspan: 2)[nombre à virgule flottante], ['double', 'real\*8', 'float64'], [64 (8)], 
   ['single', 'real\*4', 'float32'], [32 (4)], 
   table.cell(rowspan: 5)[Integers, signed], ['int'], [32 (4)], 

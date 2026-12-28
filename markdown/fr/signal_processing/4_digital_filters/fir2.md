@@ -1,6 +1,6 @@
 # fir2
 
-Conception de filtre FIR par echantillonnage frequentiel.
+Conception de filtre FIR par échantillonnage fréquentiel.
 
 ## 📝 Syntaxe
 
@@ -10,18 +10,18 @@ Conception de filtre FIR par echantillonnage frequentiel.
 ## 📥 Argument d'entrée
 
 - N - ordre du filtre.
-- F - points de frequence normalises.
-- M - amplitudes desirees.
-- window - vecteur de fenetre.
+- F - points de fréquence normalises.
+- M - amplitudes désirées.
+- window - vecteur de fenêtre.
 
 ## 📤 Argument de sortie
 
-- B - coefficients FIR du numerateur.
+- B - coefficients FIR du numérateur.
 
 ## 📄 Description
 
 
-<b>fir2</b> concoit un filtre FIR a phase lineaire depuis une reponse frequentielle arbitraire.
+<b>fir2</b> conçoit un filtre FIR a phase linéaire depuis une réponse fréquentielle arbitraire.
 
 ## 💡 Exemple
 

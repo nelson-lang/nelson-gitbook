@@ -13,7 +13,7 @@ Gyrateur : i1 \= G2 v2, i2 \= -G1 v1 (transducteur across\<-\>through).
 
 == Argument d'entrée
 
-/ broches physiques: 4 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 4 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Gyrateur : i1 \= G2 v2, i2 \= -G1 v1 (transducteur across\<-\>through).
 
 == Description
 
-Composant acausal (Electrique (acausal)). Gyrateur : i1 \= G2 v2, i2 \= -G1 v1 (transducteur across\<-\>through).
+Composant acausal (Électrique (acausal)). Gyrateur : i1 \= G2 v2, i2 \= -G1 v1 (transducteur across\<-\>through).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Electrique (acausal)], 
+  [Bibliothèque], [Électrique (acausal)], 
   [Type], [#raw("Gyrator");], 
-  [Libelle], [Gyrator], 
-  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [Gyrator], 
+  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

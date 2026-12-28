@@ -1,6 +1,6 @@
 # imextendedmin
 
-Trouve les minima etendus dans une image 2-D.
+Trouve les minima étendus dans une image 2-D.
 
 ## 📝 Syntaxe
 
@@ -9,13 +9,13 @@ Trouve les minima etendus dans une image 2-D.
 
 ## 📥 Argument d'entrée
 
-- I - Image 2-D reelle finie.
-- h - Hauteur finie non negative pour la transformation h-minima.
-- conn - Connectivite, soit 4, 8, ou une matrice 3-by-3 equivalente.
+- I - Image 2-D réelle finie.
+- h - Hauteur finie non négative pour la transformation h-minima.
+- conn - Connectivité, soit 4, 8, ou une matrice 3-by-3 équivalente.
 
 ## 📤 Argument de sortie
 
-- BW - Masque logique des minima regionaux apres suppression h-minima.
+- BW - Masque logique des minima regionaux après suppression h-minima.
 
 ## 📄 Description
 
@@ -24,7 +24,7 @@ imextendedmin applique imhmin puis trouve les minima regionaux. Cette fonction a
 
 ## 💡 Exemple
 
-Trouver les minima etendus
+Trouver les minima étendus
 
 ```matlab
 I=[5 5 5 5 5;5 1 5 2 5;5 5 5 5 5];

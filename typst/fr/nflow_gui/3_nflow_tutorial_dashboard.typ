@@ -30,7 +30,7 @@ Ce troisième tutoriel ajoute des commandes interactives à un modèle en cours 
 
 + Sélectionnez le #strong[Slider];. Dans la section #strong[Liaison]; de l'inspecteur, réglez le type sur #strong[Paramètre];, puis choisissez un bloc et l'un de ses paramètres ajustables, par exemple le Gain du modèle. Réglez les limites du slider.
 + Sélectionnez le #strong[Display];. Réglez le type de liaison sur #strong[Signal];, puis choisissez une sortie de bloc et son port en numérotation à partir de un.
-+ Sélectionnez le #strong[Gauge];. Liez-le à un signal de la même façon et réglez ses limites. L'état sous le sélecteur de liaison indique si la liaison est valide ou pourquoi elle ne l'est pas. Les liaisons utilisent des identifiants de bloc stables : renommer ou déplacer un bloc ne les casse pas. Voir #strong[nflow\_dashboard]; pour toutes les commandes et tous les afficheurs, ainsi que pour les cibles de type signal, paramètre et variable.
++ Sélectionnez le #strong[Gauge];. Liez-le à un signal de la même façon et réglez ses limites. L'état sous le sélecteur de liaison indique si la liaison est validé ou pourquoi elle ne l'est pas. Les liaisons utilisent des identifiants de bloc stables : renommer ou déplacer un bloc ne les casse pas. Voir #strong[nflow\_dashboard]; pour toutes les commandes et tous les afficheurs, ainsi que pour les cibles de type signal, paramètre et variable.
 
  
 #image("nflow_tutorial_dashboard_binding.png")

@@ -1,6 +1,6 @@
 # canoncorr
 
-Analyse de correlation canonique.
+Analyse de corrélation canonique.
 
 ## 📝 Syntaxe
 
@@ -12,11 +12,11 @@ Analyse de correlation canonique.
 ## 📄 Description
 
 
-<b>canoncorr</b> calcule les coefficients canoniques pour deux matrices reelles ayant les memes lignes d'observation. 
+<b>canoncorr</b> calcule les coefficients canoniques pour deux matrices réelles ayant les mêmes lignes d'observation. 
 
-Le vecteur r contient les correlations canoniques d'echantillon. U et V contiennent les scores canoniques centres. La structure stats contient les champs Wilks, df1, df2, F, pF, chisq, pChisq, dfe et p. 
+Le vecteur r contient les correlations canoniques d'échantillon. U et V contiennent les scores canoniques centres. La structure stats contient les champs Wilks, df1, df2, F, pF, chisq, pChisq, dfe et p. 
 
-Si une matrice d'entree est de rang deficient, les lignes de coefficients dependantes sont mises a zero.
+Si une matrice d'entrée est de rang déficient, les lignes de coefficients dépendantes sont mises à zéro.
 
 ## 💡 Exemple
 

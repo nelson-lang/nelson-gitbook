@@ -14,13 +14,13 @@ Trace de champ vectoriel 2-D.
 
 ## 📥 Argument d'entrée
 
-- X, Y - Coordonnees des bases des fleches, sous forme de scalaires, vecteurs ou matrices.
-- U, V - Composantes vectorielles, sous forme de tableaux numeriques de meme taille.
-- scale - Facteur d'echelle automatique. Utiliser 0 pour desactiver l'echelle automatique.
-- LineSpec - Specification de style de ligne, marqueur et couleur.
+- X, Y - Coordonnées des bases des flèches, sous forme de scalaires, vecteurs ou matrices.
+- U, V - Composantes vectorielles, sous forme de tableaux numériques de même taille.
+- scale - Facteur d'échelle automatique. Utiliser 0 pour désactiver l'échelle automatique.
+- LineSpec - Spécification de style de ligne, marqueur et couleur.
 - parent - Parent axes ou hggroup.
-- propertyName - Nom de propriete sous forme de chaine scalaire ou de vecteur de caracteres.
-- propertyValue - Valeur de propriete.
+- propertyName - Nom de propriété sous forme de chaîne scalaire ou de vecteur de caractères.
+- propertyValue - Valeur de propriété.
 
 ## 📤 Argument de sortie
 
@@ -29,17 +29,17 @@ Trace de champ vectoriel 2-D.
 ## 📄 Description
 
 
-<b>quiver(U,V)</b> trace des fleches avec les composantes vectorielles <b>U</b> et <b>V</b> sur une grille reguliere. 
+<b>quiver(U,V)</b> trace des flèches avec les composantes vectorielles <b>U</b> et <b>V</b> sur une grille régulière. 
 
-<b>quiver(X,Y,U,V)</b> trace les fleches aux coordonnees donnees par <b>X</b> et <b>Y</b>. 
+<b>quiver(X,Y,U,V)</b> trace les flèches aux coordonnées données par <b>X</b> et <b>Y</b>. 
 
-L'objet retourne a le type <b>quiver</b>. Ses proprietes publiques incluent <b>XData</b>, <b>YData</b>, <b>UData</b>, <b>VData</b>, <b>WData</b>, <b>AutoScale</b>, <b>AutoScaleFactor</b>, <b>ScaleFactor</b>, <b>Color</b>, <b>LineStyle</b>, <b>LineWidth</b>, <b>Marker</b>, <b>MarkerSize</b>, <b>MaxHeadSize</b>, <b>ShowArrowHead</b>, <b>Alignment</b>, <b>DisplayName</b> et les proprietes graphiques communes. 
+L'objet retourne à le type <b>quiver</b>. Ses propriétés publiques incluent <b>XData</b>, <b>YData</b>, <b>UData</b>, <b>VData</b>, <b>WData</b>, <b>AutoScale</b>, <b>AutoScaleFactor</b>, <b>ScaleFactor</b>, <b>Color</b>, <b>LineStyle</b>, <b>LineWidth</b>, <b>Marker</b>, <b>MarkerSize</b>, <b>MaxHeadSize</b>, <b>ShowArrowHead</b>, <b>Alignment</b>, <b>DisplayName</b> et les propriétés graphiques communes. 
 
-Voir [proprietes de quiver](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.quiver.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de quiver](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.quiver.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemples
 
-Tracer un champ vectoriel sur une grille reguliere.
+Tracer un champ vectoriel sur une grille régulière.
 
 ```matlab
 [X, Y] = meshgrid(-2:0.5:2, -2:0.5:2);
@@ -49,7 +49,7 @@ h = quiver(X, Y, U, V);
 axis equal
 ```
 <img src="quiver_1.svg" align="middle"/>
-Styliser les fleches et desactiver l'echelle automatique.
+Styliser les flèches et désactiver l'échelle automatique.
 
 ```matlab
 x = 1:5;

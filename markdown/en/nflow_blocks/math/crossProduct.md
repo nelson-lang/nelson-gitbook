@@ -47,7 +47,7 @@ Code generation: supported for C and Rust.
 
 ## 🔗 See also
 
-[sum](../../nflow_blocks/math/sum.md).
+[Sum](../../nflow_blocks/math/Sum.md).
 
 ## 🕔 History
 

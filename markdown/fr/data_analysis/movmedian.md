@@ -1,6 +1,6 @@
 # movmedian
 
-Mediane mobile.
+Médiane mobile.
 
 ## 📝 Syntaxe
 
@@ -20,7 +20,7 @@ Mediane mobile.
 ## 📄 Description
 
 
-<b>movmedian</b> calcule les medianes sur une fenetre mobile centree.
+<b>movmedian</b> calcule les médianes sur une fenêtre mobile centrée.
 
 ## 💡 Exemple
 

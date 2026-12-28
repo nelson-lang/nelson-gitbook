@@ -1,6 +1,6 @@
 # isprotected
 
-Determiner si un tableau categoriel est protege.
+Déterminer si un tableau catégoriel est protégé.
 
 ## 📝 Syntaxe
 
@@ -8,22 +8,22 @@ Determiner si un tableau categoriel est protege.
 
 ## 📥 Argument d'entrée
 
-- A - Valeur d'entree.
+- A - Valeur d'entrée.
 
 ## 📤 Argument de sortie
 
-- tf - Scalaire logique qui vaut <b>true</b> pour les tableaux categoriels proteges.
+- tf - Scalaire logique qui vaut <b>true</b> pour les tableaux catégoriels protégés.
 
 ## 📄 Description
 
 
-<b>isprotected</b> indique si un tableau categoriel empeche l'ajout implicite de categories pendant une affectation. 
+<b>isprotected</b> indique si un tableau catégoriel empêche l'ajout implicite de catégories pendant une affectation. 
 
-Les tableaux categoriels ordinaux sont automatiquement proteges.
+Les tableaux catégoriels ordinaux sont automatiquement protégés.
 
 ## 💡 Exemple
 
-Creer puis tester un tableau protege.
+Créer puis tester un tableau protège.
 
 ```matlab
 A = categorical({'low','high'}, {'low','high'}, 'Protected', true); tf = isprotected(A)

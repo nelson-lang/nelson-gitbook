@@ -1,6 +1,6 @@
 # extractAfter
 
-Extrait le texte apres une limite.
+Extrait le texte après une limite.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Extrait le texte apres une limite.
 ## 📄 Description
 
 
-<b>extractAfter</b> Extrait le texte apres une limite.
+<b>extractAfter</b> Extrait le texte après une limite.
 
 ## 💡 Exemple
 

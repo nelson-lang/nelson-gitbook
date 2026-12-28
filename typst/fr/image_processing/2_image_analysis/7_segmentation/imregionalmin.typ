@@ -11,8 +11,8 @@ Trouve les minima regionaux dans une image 2-D.
 
 == Argument d'entrée
 
-/ I: Image 2-D reelle finie.
-/ conn: Connectivite, soit 4, 8, ou une matrice 3-by-3 equivalente.
+/ I: Image 2-D réelle finie.
+/ conn: Connectivité, soit 4, 8, ou une matrice 3-by-3 équivalente.
 
 == Argument de sortie
 
@@ -20,7 +20,7 @@ Trouve les minima regionaux dans une image 2-D.
 
 == Description
 
-imregionalmin marque les zones plates connectees qui n'ont aucun voisin de valeur plus basse selon la connectivite choisie. Cette fonction aide a inspecter les marqueurs naturels avant une segmentation watershed.
+imregionalmin marque les zones plates connectées qui n'ont aucun voisin de valeur plus basse selon la connectivité choisie. Cette fonction aide à inspecter les marqueurs naturels avant une segmentation watershed.
 
 
 == Exemple

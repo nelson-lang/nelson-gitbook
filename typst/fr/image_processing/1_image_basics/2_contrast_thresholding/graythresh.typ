@@ -2,7 +2,7 @@
 
 = graythresh <image_processing:1_image_basics.2_contrast_thresholding.graythresh>
 
-Calcule un seuil global par la methode d Otsu.
+Calcule un seuil global par la méthode d Otsu.
 
 == Syntaxe
 
@@ -11,16 +11,16 @@ Calcule un seuil global par la methode d Otsu.
 
 == Argument d'entrée
 
-/ I: Image d'entree utilisee pour calculer le seuil d'histogramme.
+/ I: Image d'entrée utilisée pour calculer le seuil d'histogramme.
 
 == Argument de sortie
 
 / level: Seuil normalise dans l'intervalle \[0, 1\].
-/ effectiveness: Mesure d'efficacite de separabilite dans l'intervalle \[0, 1\].
+/ effectiveness: Mesure d'efficacité de séparabilité dans l'intervalle \[0, 1\].
 
 == Description
 
-Calcule un seuil global par la methode d Otsu. La seconde sortie optionnelle est une mesure d efficacite comprise entre 0 et 1.
+Calcule un seuil global par la méthode d Otsu. La seconde sortie optionnelle est une mesure d efficacité comprise entre 0 et 1.
 
 
 == Exemple

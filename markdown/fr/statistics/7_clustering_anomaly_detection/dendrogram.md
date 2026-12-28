@@ -1,6 +1,6 @@
 # dendrogram
 
-Trace d'un dendrogramme pour un arbre de classification hierarchique.
+Trace d'un dendrogramme pour un arbre de classification hiérarchique.
 
 ## 📝 Syntaxe
 
@@ -13,7 +13,7 @@ Trace d'un dendrogramme pour un arbre de classification hierarchique.
 ## 📄 Description
 
 
-<b>dendrogram</b> trace un arbre de classification hierarchique binaire retourne par <b>linkage</b>. 
+<b>dendrogram</b> trace un arbre de classification hiérarchique binaire retourné par <b>linkage</b>. 
 
 La fonction prend en charge les options nom-valeur Reorder, CheckCrossing, ClusterIndices, ColorThreshold, ShowCut, ShowMarkers, Orientation, Labels et Parent.
 

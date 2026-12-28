@@ -23,7 +23,7 @@ Create an HTML UI component.
 
 #strong[h \= uihtml()]; creates a component that displays an HTML page inside a UI figure and exchanges data with it.
 
- #strong[uihtml requires the WebView desktop.]; Anywhere else it raises #strong[Nelson:uihtml:webviewDesktopRequired];, because no page can be displayed there. Start the WebView desktop to use it.
+ #strong[uihtml runs in the WebView and WebAssembly desktops.]; Other modes raise #strong[Nelson:uihtml:webviewDesktopRequired];. In WebAssembly, provide the page as inline HTML in #strong[HTMLSource];. The WebView desktop also accepts HTML files.
 
  #strong[HTMLSource]; accepts two forms: HTML markup, or the name of an HTML file (relative or absolute). It is stored exactly as given. A URL is not accepted.
 

@@ -4,7 +4,7 @@
 <p align="center">
 <img src="comment.svg" width="72"/>
 </p>
-Ajoute un texte d annotation non execute au diagramme.
+Ajoute un texte d annotation non exécute au diagramme.
 
 ## 📝 Syntaxe
 
@@ -13,48 +13,48 @@ Ajoute un texte d annotation non execute au diagramme.
 ## 📄 Description
 
 
-Ajoute un texte d annotation non execute au diagramme. 
+Ajoute un texte d annotation non exécute au diagramme. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs utilitaires | 
+| Bibliothèque | Blocs utilitaires | 
 | Type | <code>comment</code> | 
-| Libelle | Comment | 
+| Libellé | Comment | 
 
   
 
 <b>Description</b> 
 
-Ajoute un texte d annotation non execute au diagramme. 
+Ajoute un texte d annotation non exécute au diagramme. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-Ce bloc ne declare aucune entree. 
+Ce bloc ne déclare aucune entrée. 
 
 <b>Sortie(s)</b> 
 
-Ce bloc ne declare aucune sortie. 
+Ce bloc ne déclare aucune sortie. 
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
-| <code>commentText</code> |  | 
-| <code>showBorder</code> | true | 
+| <code>CommentText</code> |  | 
+| <code>ShowBorder</code> | true | 
 
  
 
-<b>Cles de l inspecteur</b> 
+<b>Clés de l inspecteur</b> 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
-- <code>commentText</code> 
-- <code>showBorder</code> 
+- <code>CommentText</code> 
+- <code>ShowBorder</code> 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
@@ -62,32 +62,32 @@ Ces cles serialisees sont exposees par l inspecteur du bloc.
 | Famille | Blocs utilitaires | 
 | Taille graphique | 220 x 120 | 
 | Phases | none | 
-| Traversee directe | voir Algorithmes | 
-| Etat ou historique interne | non observe dans le code documente | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | voir Algorithmes | 
+| État ou historique interne | non observé dans le code documente | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- Aucun handler numerique natif et aucun port de signal. 
-- Utilise par l editeur et le rendu pour le texte de commentaire et l affichage de bordure. 
+- Aucun handler numérique natif et aucun port de signal. 
+- Utilisé par l éditeur et le rendu pour le texte de commentaire et l affichage de bordure. 
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
 
-Runtime: registre de famille, chemin UI ou codegen; aucun fichier runtime natif dedie trouve.
+Runtime: registre de famille, chemin UI ou codegen; aucun fichier runtime natif dédie trouvé.
 
 
 ## 🔗 Voir aussi
 
-[subsystem](../../nflow_blocks/utility/subsystem.md).
+[SubSystem](../../nflow_blocks/utility/SubSystem.md).
 
 ## 🕔 Historique
 

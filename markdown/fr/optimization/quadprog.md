@@ -25,7 +25,7 @@ Programmation quadratique.
 
 <b>quadprog</b> résout des programmes quadratiques convexes denses avec contraintes linéaires et bornes par une stratégie active-set. 
 
-La forme structure accepte <b>H</b>, <b>f</b>, <b>Aineq</b> ou <b>A</b>, <b>bineq</b> ou <b>b</b>, <b>Aeq</b>, <b>beq</b>, <b>lb</b>, <b>ub</b>, <b>x0</b> et <b>options</b>. Les expressions quadratiques problem-based compilées par <b>prob2struct</b> sont dirigées vers <b>quadprog</b>.
+La forme structure accepté <b>H</b>, <b>f</b>, <b>Aineq</b> ou <b>A</b>, <b>bineq</b> ou <b>b</b>, <b>Aeq</b>, <b>beq</b>, <b>lb</b>, <b>ub</b>, <b>x0</b> et <b>options</b>. Les expressions quadratiques problem-based compilées par <b>prob2struct</b> sont dirigées vers <b>quadprog</b>.
 
 ## Fonction(s) utilisée(s)
 

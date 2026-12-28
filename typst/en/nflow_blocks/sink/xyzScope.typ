@@ -56,16 +56,16 @@ Stores X\/Y\/Z samples for 3D display.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("xMin");], [], 
-  [#raw("xMax");], [], 
-  [#raw("yMin");], [], 
-  [#raw("yMax");], [], 
-  [#raw("zMin");], [], 
-  [#raw("zMax");], [], 
+  [#raw("XMin");], [], 
+  [#raw("XMax");], [], 
+  [#raw("YMin");], [], 
+  [#raw("YMax");], [], 
+  [#raw("ZMin");], [], 
+  [#raw("ZMax");], [], 
   [#raw("width");], [220], 
   [#raw("height");], [180], 
-  [#raw("rotationX");], [30], 
-  [#raw("rotationY");], [45], 
+  [#raw("RotationX");], [30], 
+  [#raw("RotationY");], [45], 
 )
  #strong[Inspector Keys];
 
@@ -73,16 +73,16 @@ Stores X\/Y\/Z samples for 3D display.
 
  
 
-- #raw("xMin");
-- #raw("xMax");
-- #raw("yMin");
-- #raw("yMax");
-- #raw("zMin");
-- #raw("zMax");
+- #raw("XMin");
+- #raw("XMax");
+- #raw("YMin");
+- #raw("YMax");
+- #raw("ZMin");
+- #raw("ZMax");
 - #raw("width");
 - #raw("height");
-- #raw("rotationX");
-- #raw("rotationY"); #strong[Block Characteristics];
+- #raw("RotationX");
+- #raw("RotationY"); #strong[Block Characteristics];
 
  
 
@@ -121,7 +121,7 @@ Stores X\/Y\/Z samples for 3D display.
 
 == See also
 
-#nlink(<nflow_blocks:sink.scope>)[scope];, #nlink(<nflow_blocks:sink.xyScope>)[xyScope];.
+#nlink(<nflow_blocks:sink.Scope>)[Scope];, #nlink(<nflow_blocks:sink.xyScope>)[xyScope];.
 
 == History
 

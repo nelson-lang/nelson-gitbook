@@ -13,7 +13,7 @@ Convertit un modèle du temps discret au temps continu.
 == Argument d'entrée
 
 / sysd: Système dynamique en temps discret : modèle LTI.
-/ method: Méthode de discrétisation : 'zoh', 'tustin', 'prewarp'
+/ method: Méthode de discrétisation : 'zoh', 'foh', 'tustin', 'prewarp', 'matched'
 / w0: fréquence de pré-distorsion.
 
 == Argument de sortie
@@ -25,6 +25,8 @@ Convertit un modèle du temps discret au temps continu.
 La fonction #strong[sysc \= d2c(sysd)]; transforme un modèle de système dynamique en temps discret #strong[sysd]; en un modèle en temps continu, en utilisant un maintien d'ordre zéro sur les entrées.
 
  Par exemple, vous pouvez utiliser #strong[sysc \= d2c(sysd, method)]; pour définir explicitement la méthode de conversion.
+
+ #strong['matched']; demande un modèle à une entrée et une sortie.
 
 
 == Exemple

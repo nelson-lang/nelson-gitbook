@@ -1,6 +1,6 @@
 # geornd
 
-Nombres aleatoires geometriques
+Nombres aléatoires géométriques
 
 ## 📝 Syntaxe
 
@@ -10,17 +10,17 @@ Nombres aleatoires geometriques
 
 ## 📥 Argument d'entrée
 
-- p - scalaire ou tableau dans l'intervalle [0, 1] : probabilite de succes.
-- sz - scalaire, vecteur ou dimensions separees par des virgules : taille de la sortie.
+- p - scalaire ou tableau dans l'intervalle [0, 1] : probabilité de succès.
+- sz - scalaire, vecteur ou dimensions séparées par des virgules : taille de la sortie.
 
 ## 📤 Argument de sortie
 
-- r - tableau : valeurs aleatoires.
+- r - tableau : valeurs aléatoires.
 
 ## 📄 Description
 
 
-<b>geornd</b> genere des valeurs aleatoires de loi geometrique.
+<b>geornd</b> génère des valeurs aléatoires de loi géométrique.
 
 ## 💡 Exemple
 

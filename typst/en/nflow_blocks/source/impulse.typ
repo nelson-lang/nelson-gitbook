@@ -54,8 +54,8 @@ Outputs an impulse at a configured time.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("time");], [0], 
-  [#raw("amp");], [1], 
+  [#raw("Time");], [0], 
+  [#raw("Amplitude");], [1], 
 )
  #strong[Inspector Keys];
 
@@ -63,8 +63,8 @@ Outputs an impulse at a configured time.
 
  
 
-- #raw("time");
-- #raw("amp"); #strong[Block Characteristics];
+- #raw("Time");
+- #raw("Amplitude"); #strong[Block Characteristics];
 
  
 
@@ -83,9 +83,9 @@ Outputs an impulse at a configured time.
  
 
 - OUTPUT block with no inputs.
-- The output is amp when abs(t - time) \<\= dt \/ 2, otherwise 0. #strong[Equation or Rule];
+- The output is Amplitude when abs(t - Time) \<\= dt \/ 2, otherwise 0. #strong[Equation or Rule];
 
- #latex("y = \\begin{cases} amp, & t \\approx time \\\\ 0, & \\mathrm{otherwise} \\end{cases}"); #strong[Extended Capabilities];
+ #latex("y = \\begin{cases} Amplitude, & t \\approx Time \\\\ 0, & \\mathrm{otherwise} \\end{cases}"); #strong[Extended Capabilities];
 
  This page describes the native runtime behavior observed in the module C++ sources. Declared phases indicate when the simulation engine calls the block.
 
@@ -104,7 +104,7 @@ Outputs an impulse at a configured time.
 
 == See also
 
-#nlink(<nflow_blocks:source.step>)[step];, #nlink(<nflow_blocks:source.constant>)[constant];.
+#nlink(<nflow_blocks:source.Step>)[Step];, #nlink(<nflow_blocks:source.Constant>)[Constant];.
 
 == History
 

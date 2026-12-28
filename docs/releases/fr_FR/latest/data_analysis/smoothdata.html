@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">smoothdata</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Lisse des donnees bruitees.</div></div>
+<div class="section syntax-section"><div class="subtitle">Lisse des données bruitées.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -44,23 +44,23 @@ B = smoothdata(__, Name, Value)
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>vecteur ou matrice d'entree : numerique ou logique.</td>
+<td>vecteur ou matrice d'entrée : numérique ou logique.</td>
 </tr>
 <tr>
 <td class="param-name">method</td>
-<td>un vecteur de caracteres ou une chaine : methode de lissage. Voir la description pour la liste des methodes supportees.</td>
+<td>un vecteur de caractères ou une chaîne : méthode de lissage. Voir la description pour la liste des méthodes supportées.</td>
 </tr>
 <tr>
 <td class="param-name">window</td>
-<td>un scalaire positif ou un vecteur a deux elements <b>[arriere avant]</b> : longueur de la fenetre glissante.</td>
+<td>un scalaire positif ou un vecteur à deux éléments <b>[arriere avant]</b> : longueur de la fenêtre glissante.</td>
 </tr>
 <tr>
 <td class="param-name">dim</td>
-<td>dimension le long de laquelle operer : entier positif scalaire.</td>
+<td>dimension le long de laquelle opérer : entier positif scalaire.</td>
 </tr>
 <tr>
 <td class="param-name">nanflag</td>
-<td>un vecteur de caracteres ou une chaine : <b>'omitnan'</b> (par defaut) ou <b>'includenan'</b>.</td>
+<td>un vecteur de caractères ou une chaîne : <b>'omitnan'</b> (par défaut) ou <b>'includenan'</b>.</td>
 </tr>
 <tr>
 <td class="param-name">Name, Value</td>
@@ -78,11 +78,11 @@ B = smoothdata(__, Name, Value)
 </tr>
 <tr>
 <td class="param-name">B</td>
-<td>donnees lissees.</td>
+<td>données lissées.</td>
 </tr>
 <tr>
 <td class="param-name">window</td>
-<td>longueur de la fenetre glissante utilisee pour le lissage.</td>
+<td>longueur de la fenêtre glissante utilisée pour le lissage.</td>
 </tr>
 </table>
 </div>
@@ -90,19 +90,19 @@ B = smoothdata(__, Name, Value)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>smoothdata</b> lisse des donnees bruitees dans un vecteur ou dans les colonnes d'une matrice.</p>
-    <p>Par defaut, <b>smoothdata</b> opere le long de la premiere dimension non singleton avec la methode <b>'movmean'</b> et une longueur de fenetre heuristique choisie a partir des donnees.</p>
-    <p>Les valeurs supportees de <b>method</b> sont :</p>
-    <p><b>'movmean'</b> : moyenne glissante sur chaque fenetre (par defaut).</p>
-    <p><b>'movmedian'</b> : mediane glissante sur chaque fenetre.</p>
-    <p><b>'gaussian'</b> : moyenne ponderee glissante avec des poids gaussiens.</p>
-    <p><b>'lowess'</b> : regression locale avec un polynome de degre un.</p>
-    <p><b>'loess'</b> : regression locale avec un polynome de degre deux.</p>
-    <p><b>'sgolay'</b> : filtre polynomial de Savitzky-Golay (utiliser <b>'Degree'</b> pour fixer le degre du polynome, 2 par defaut).</p>
-    <p>Le drapeau <b>'omitnan'</b> (par defaut) ignore les valeurs <b>NaN</b> dans chaque fenetre, tandis que <b>'includenan'</b> les propage.</p>
-    <p><b>'SmoothingFactor'</b> est un scalaire entre 0 et 1 qui regle la longueur de fenetre choisie automatiquement ; des valeurs plus grandes lissent davantage.</p>
-    <p><b>'SamplePoints'</b> est un vecteur de coordonnees d'echantillonnage uniformement espacees ; la fenetre est alors exprimee dans les unites de ces coordonnees.</p>
-    <p>Les methodes robustes <b>'rlowess'</b> et <b>'rloess'</b> ne sont pas encore supportees.</p>
+    <p><b>smoothdata</b> lisse des données bruitées dans un vecteur ou dans les colonnes d'une matrice.</p>
+    <p>Par défaut, <b>smoothdata</b> opère le long de la première dimension non singleton avec la méthode <b>'movmean'</b> et une longueur de fenêtre heuristique choisie à partir des données.</p>
+    <p>Les valeurs supportées de <b>method</b> sont :</p>
+    <p><b>'movmean'</b> : moyenne glissante sur chaque fenêtre (par défaut).</p>
+    <p><b>'movmedian'</b> : médiane glissante sur chaque fenêtre.</p>
+    <p><b>'gaussian'</b> : moyenne pondérée glissante avec des poids gaussiens.</p>
+    <p><b>'lowess'</b> : régression locale avec un polynôme de degré un.</p>
+    <p><b>'loess'</b> : régression locale avec un polynôme de degré deux.</p>
+    <p><b>'sgolay'</b> : filtre polynomial de Savitzky-Golay (utiliser <b>'Degree'</b> pour fixer le degré du polynôme, 2 par défaut).</p>
+    <p>Le drapeau <b>'omitnan'</b> (par défaut) ignore les valeurs <b>NaN</b> dans chaque fenêtre, tandis que <b>'includenan'</b> les propage.</p>
+    <p><b>'SmoothingFactor'</b> est un scalaire entre 0 et 1 qui règle la longueur de fenêtre choisie automatiquement ; des valeurs plus grandes lissent davantage.</p>
+    <p><b>'SamplePoints'</b> est un vecteur de coordonnées d'échantillonnage uniformément espacées ; la fenêtre est alors exprimée dans les unités de ces coordonnées.</p>
+    <p>Les méthodes robustes <b>'rlowess'</b> et <b>'rloess'</b> ne sont pas encore supportées.</p>
   </div>
 </div>
 <div class="section">
@@ -125,7 +125,7 @@ B = smoothdata(A, 'gaussian', 3)</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">fenetre choisie automatiquement</div>
+<div class="example-title">fenêtre choisie automatiquement</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = [1 2 10 4 5];
 [B, window] = smoothdata(A)</code></pre>

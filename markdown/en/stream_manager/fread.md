@@ -15,14 +15,14 @@ Read data in binary form to the file specified by the file descriptor fid.
 
 - fid - a file descriptor
 - sz - Dimensions of output array: scalar, [m,n] or [m, Inf]
-- precision - class of values to read
+- precision - class read and class returned: 'source=>output', '\*source' (same class) or 'source' (returns double). Default: 'uint8' (double values).
 - skip - number of bytes to skip
 - arch - a string specifying the data format for the file.
 
 ## 📤 Output argument
 
-- res - a vector of floating point or integer type numbers
-- count - number of characters reads into res
+- res - values in the output class: a column vector, or an m-by-n array when sz is [m,n] or [m, Inf].
+- count - number of elements read into res.
 
 ## 📄 Description
 
@@ -37,7 +37,9 @@ supported architecture:
 
 <b>ieee-le</b>, <b>l</b>: IEEE little endian. 
 
-characters encoding uses <b>fopen</b> parameter.
+characters encoding uses <b>fopen</b> parameter. 
+
+Without '=>' or '\*', values are returned as double: fread(fid, 'int16') reads 2-byte integers and returns doubles, fread(fid, 'char') returns character codes. Use '\*char', 'char=>char' or 'uint8=>char' to get characters.
 
 ## 💡 Examples
 
@@ -79,6 +81,7 @@ fclose(fileID);
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | 'source=>output' reads the source class, 'source' alone returns double, results are columns. |
 
 <!--
 ## 👤 Author

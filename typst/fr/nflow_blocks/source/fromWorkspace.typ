@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= fromWorkspace <nflow_blocks:source.fromWorkspace>
+= FromWorkspace <nflow_blocks:source.FromWorkspace>
 
 
-#block-icon(image("fromWorkspace.svg"))
+#block-icon(image("FromWorkspace.svg"))
 
 Lit un signal depuis une variable du workspace Nelson.
 
 == Syntaxe
 
-- #raw("Type de bloc : fromWorkspace");
+- #raw("Type de bloc : FromWorkspace");
 
 == Argument de sortie
 
@@ -46,13 +46,13 @@ Lit un signal depuis une variable du workspace Nelson.
 
 #table(
   columns: 2,
-  [Type de bloc], [fromWorkspace], 
+  [Type de bloc], [FromWorkspace], 
   [Famille], [Blocs sources], 
   [Phases], [INIT, OUTPUT], 
   [Type de signal], [double, scalaire ou vecteur], 
   [Génération de code], [oui (tables constantes, signaux scalaires)], 
 )
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -60,7 +60,7 @@ Lit un signal depuis une variable du workspace Nelson.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/source/fromWorkspace.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/source/FromWorkspace.cpp", title: "Runtime")
 
 
 == Exemple
@@ -74,7 +74,7 @@ run([modulepath('nflow_blocks'), '/examples/workspace/From_Workspace_Demo.m']);
 
 == Voir aussi
 
-#nlink(<nflow_blocks:sink.toWorkspace>)[toWorkspace];, #nlink(<nflow_blocks:source.fileSource>)[fileSource];.
+#nlink(<nflow_blocks:sink.ToWorkspace>)[ToWorkspace];, #nlink(<nflow_blocks:source.FromFile>)[FromFile];.
 
 == Historique
 

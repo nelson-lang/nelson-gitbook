@@ -1,6 +1,6 @@
 # genpath
 
-Genere une chaine de chemin recursive.
+Génère une chaîne de chemin récursive.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Genere une chaine de chemin recursive.
 ## 📄 Description
 
 
-<b>genpath</b> retourne une chaine contenant <b>folder</b> et ses sous-dossiers inclus, separes par <b>pathsep</b>.
+<b>genpath</b> retourne une chaîne contenant <b>folder</b> et ses sous-dossiers inclus, séparés par <b>pathsep</b>.
 
 ## 💡 Exemple
 

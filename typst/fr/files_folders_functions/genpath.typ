@@ -2,7 +2,7 @@
 
 = genpath <files_folders_functions:genpath>
 
-Genere une chaine de chemin recursive.
+Génère une chaîne de chemin récursive.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Genere une chaine de chemin recursive.
 
 == Description
 
-#strong[genpath]; retourne une chaine contenant #strong[folder]; et ses sous-dossiers inclus, separes par #strong[pathsep];.
+#strong[genpath]; retourne une chaîne contenant #strong[folder]; et ses sous-dossiers inclus, séparés par #strong[pathsep];.
 
 
 == Exemple

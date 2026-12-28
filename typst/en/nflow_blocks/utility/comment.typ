@@ -45,8 +45,8 @@ Adds non-executed annotation text to a diagram.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("commentText");], [], 
-  [#raw("showBorder");], [true], 
+  [#raw("CommentText");], [], 
+  [#raw("ShowBorder");], [true], 
 )
  #strong[Inspector Keys];
 
@@ -54,8 +54,8 @@ Adds non-executed annotation text to a diagram.
 
  
 
-- #raw("commentText");
-- #raw("showBorder"); #strong[Block Characteristics];
+- #raw("CommentText");
+- #raw("ShowBorder"); #strong[Block Characteristics];
 
  
 
@@ -89,7 +89,7 @@ Adds non-executed annotation text to a diagram.
 
 == See also
 
-#nlink(<nflow_blocks:utility.subsystem>)[subsystem];.
+#nlink(<nflow_blocks:utility.SubSystem>)[SubSystem];.
 
 == History
 

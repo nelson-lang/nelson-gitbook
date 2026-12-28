@@ -1,6 +1,6 @@
 # odeEvent
 
-Description d'evenement pour le flux objet EDO.
+Description d'événement pour le flux objet EDO.
 
 ## 📝 Syntaxe
 
@@ -10,22 +10,22 @@ Description d'evenement pour le flux objet EDO.
 ## 📄 Description
 
 
-<b>odeEvent</b> stocke une fonction d'evenement et sa politique pour le flux objet <b>ode</b>. 
+<b>odeEvent</b> stocke une fonction d'événement et sa politique pour le flux objet <b>ode</b>. 
 
-| Objet | Role | Utilise par | 
+| Objet | Rôle | Utilisé par | 
 | --- | --- | --- | 
-| **odeEvent** | Stocke une definition reutilisable pour le workflow objet **ode**. | La propriete correspondante de **ode** et **solve**. | 
-| Validation | Verifie les noms et formes supportes au moment de la construction. | Les tests et erreurs restent explicites avant integration. | 
+| **odeEvent** | Stocke une définition reutilisable pour le workflow objet **ode**. | La propriété correspondante de **ode** et **solve**. | 
+| Validation | Vérifie les noms et formes supportés au moment de la construction. | Les tests et erreurs restent explicites avant intégration. | 
 
  
 
-<b>EventFcn</b> peut retourner seulement les valeurs d'evenement. Dans ce cas <b>Direction</b> controle le sens de croisement et <b>Response</b> controle si le solveur continue ou s'arrete. Les fonctions d'evenement historiques qui retournent valeur, drapeaux terminaux et direction sont aussi acceptees. Ces trois sorties doivent contenir le meme nombre d'elements finis. 
+<b>EventFcn</b> peut retourner seulement les valeurs d'événement. Dans ce cas <b>Direction</b> contrôle le sens de croisement et <b>Response</b> contrôle si le solveur continue ou s'arrête. Les fonctions d'événement historiques qui retournent valeur, drapeaux terminaux et direction sont aussi acceptées. Ces trois sorties doivent contenir le même nombre d'éléments finis. 
 
-<b>Direction</b> accepte <b>both</b>, <b>increasing</b> ou <b>decreasing</b>. <b>Response</b> accepte <b>proceed</b>, <b>stop</b> ou <b>callback</b>. Quand <b>Response</b> vaut <b>callback</b>, <b>CallbackFcn</b> est appelee avec le temps d'evenement, la solution d'evenement, l'indice d'evenement et les parametres optionnels du probleme. Elle peut retourner un drapeau d'arret scalaire et une solution d'evenement mise a jour.
+<b>Direction</b> accepte <b>both</b>, <b>increasing</b> ou <b>decreasing</b>. <b>Response</b> accepte <b>proceed</b>, <b>stop</b> ou <b>callback</b>. Quand <b>Response</b> vaut <b>callback</b>, <b>CallbackFcn</b> est appelée avec le temps d'événement, la solution d'événement, l'indice d'événement et les paramètres optionnels du problème. Elle peut retourner un drapeau d'arrêt scalaire et une solution d'événement mise à jour.
 
 ## 💡 Exemples
 
-Arreter quand la solution atteint un demi.
+Arrêter quand la solution atteint un demi.
 
 ```matlab
 E = odeEvent('EventFcn', @(t,y) y - 0.5, ...
@@ -34,7 +34,7 @@ E = odeEvent('EventFcn', @(t,y) y - 0.5, ...
 problem = ode('ODEFcn', @(t,y) 1, 'InitialValue', 0, 'EventDefinition', E);
 result = solve(problem, 0, 1)
 ```
-Appeler un callback au point d'evenement.
+Appeler un callback au point d'événement.
 
 ```matlab
 function [stop, y] = myEventCallback(t, y, index)

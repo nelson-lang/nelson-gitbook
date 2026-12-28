@@ -18,7 +18,7 @@ Il sert d'interface principale entre Nelson et le système d'exploitation sous-j
 ## Functions
 
 - [argv](argv.md) - Arguments de la ligne de commande de Nelson.
-- [executable](executable.md) - Executables pour demarrer le logiciel Nelson.
+- [executable](executable.md) - Exécutables pour démarrer le logiciel Nelson.
 - [finish](finish.md) - Script de terminaison défini par l'utilisateur pour Nelson.
 - [getnelsonmode](getnelsonmode.md) - Retourne le mode courant de Nelson.
 - [getwebmode](getwebmode.md) - Renvoie le mode de lancement effectif de Nelson WebView.

@@ -2,7 +2,7 @@
 
 = summary <data_analysis:summary>
 
-Resumer les variables de table ou les valeurs categorielles.
+Resumer les variables de table ou les valeurs catégorielles.
 
 == Syntaxe
 
@@ -11,20 +11,20 @@ Resumer les variables de table ou les valeurs categorielles.
 
 == Argument d'entrée
 
-/ T: Table d'entree.
-/ A: Tableau categoriel d'entree.
+/ T: Table d'entrée.
+/ A: Tableau catégoriel d'entrée.
 
 == Argument de sortie
 
-/ S: Structure contenant les informations de resume des variables de table.
+/ S: Structure contenant les informations de résume des variables de table.
 
 == Description
 
 #strong[summary]; retourne la taille et le type de chaque variable de table.
 
- Les variables numeriques de table incluent aussi le minimum, le maximum, la moyenne, la mediane, l'ecart type et le nombre de valeurs manquantes.
+ Les variables numériques de table incluent aussi le minimum, le maximum, la moyenne, la médiane, l'écart type et le nombre de valeurs manquantes.
 
- Pour les tableaux categoriels, #strong[summary]; affiche le nombre d'elements pour chaque categorie et pour les valeurs non definies.
+ Pour les tableaux catégoriels, #strong[summary]; affiche le nombre d'éléments pour chaque catégorie et pour les valeurs non définies.
 
 
 == Exemples
@@ -36,7 +36,7 @@ T = table([1; 2; 3], ["a"; "b"; "c"], 'VariableNames', {'A', 'Label'});
 S = summary(T)
 ``````
 
-Afficher les comptes categoriels.
+Afficher les comptes catégoriels.
 
 ``````matlab
 A = categorical({'red','blue','red',''});

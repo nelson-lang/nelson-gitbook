@@ -2,7 +2,7 @@
 
 = MException.last <error_manager:MException.last>
 
-Renvoie ou efface la derniere MException non interceptee.
+Renvoie ou efface la dernière MException non interceptée.
 
 == Syntaxe
 
@@ -15,9 +15,9 @@ Renvoie ou efface la derniere MException non interceptee.
 
 == Description
 
-#strong[MException.last]; renvoie la derniere exception non interceptee enregistree par l'evaluateur. Les exceptions traitees par un bloc catch ne la modifient pas.
+#strong[MException.last]; renvoie la dernière exception non interceptée enregistrée par l'évaluateur. Les exceptions traitées par un bloc catch ne la modifient pas.
 
- #strong[MException.last('reset')]; efface l'exception enregistree.
+ #strong[MException.last('reset')]; efface l'exception enregistrée.
 
 
 == Exemple

@@ -2,7 +2,7 @@
 
 = isKey <handle:isKey>
 
-Determiner si un objet contient une cle.
+Déterminer si un objet contient une clé.
 
 == Syntaxe
 
@@ -10,18 +10,18 @@ Determiner si un objet contient une cle.
 
 == Argument d'entrée
 
-/ obj: objet qui implemente la recherche par cle.
-/ key: cle a rechercher.
+/ obj: objet qui implémente la recherche par clé.
+/ key: clé à rechercher.
 
 == Argument de sortie
 
-/ tf: valeur logique : true lorsque la cle existe.
+/ tf: valeur logique : true lorsque la clé existe.
 
 == Description
 
-isKey delegue la recherche de cle au type de l'objet passe en premier argument.
+isKey delegue la recherche de clé au type de l'objet passe en premier argument.
 
- Si le premier argument n'implemente pas la recherche par cle, Nelson signale que la fonction n'est pas implementee pour ce type.
+ Si le premier argument n'implémente pas la recherche par clé, Nelson signale que la fonction n'est pas implémentée pour ce type.
 
 
 == Fonction(s) utilisée(s)
@@ -30,7 +30,7 @@ dictionary
 
 == Exemple
 
-Tester si un dictionnaire contient une cle.
+Tester si un dictionnaire contient une clé.
 
 ``````matlab
 d = dictionary(["one" "two"], [1 2]);

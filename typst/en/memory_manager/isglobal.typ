@@ -18,7 +18,7 @@ Checks if a variable is global.
 
 == Description
 
-#strong[isglobal]; returns true if #strong[variable\_name]; has been declared as global variable and false otherwise.
+#strong[isglobal]; returns true if #strong[variable\_name]; has been declared as global variable in the current workspace and false otherwise.
 
 
 == Example

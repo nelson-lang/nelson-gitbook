@@ -62,7 +62,11 @@
     - #nlink(<time:5_query_date_time_arrays.isweekend>)[isweekend]
     - #nlink(<time:5_query_date_time_arrays.leapseconds>)[leapseconds]
     - #nlink(<time:5_query_date_time_arrays.leapyear>)[leapyear]
+    - #nlink(<time:5_query_date_time_arrays.timezonedst>)[timezonedst]
+    - #nlink(<time:5_query_date_time_arrays.timezonename>)[timezonename]
+    - #nlink(<time:5_query_date_time_arrays.timezoneoffset>)[timezoneoffset]
     - #nlink(<time:5_query_date_time_arrays.timezones>)[timezones]
+    - #nlink(<time:5_query_date_time_arrays.timezoneslist>)[timezoneslist]
     - #nlink(<time:5_query_date_time_arrays.tzoffset>)[tzoffset]
   - Text and External Time Systems
     - #nlink(<time:6_text_and_external_time_systems.convertTo>)[convertTo]

@@ -14,9 +14,9 @@ Affiche un dictionnaire.
 
 == Description
 
-#strong[disp(d)]; affiche un resume du dictionnaire #strong[d];, avec les types des cles et des valeurs, le nombre d'entrees et les paires cle-valeur visibles.
+#strong[disp(d)]; affiche un résume du dictionnaire #strong[d];, avec les types des clés et des valeurs, le nombre d'entrées et les paires clé-valeur visibles.
 
- Les dictionnaires non configures et les dictionnaires configures sans entree sont affiches avec des messages de resume dedies.
+ Les dictionnaires non configurés et les dictionnaires configurés sans entrée sont affichés avec des messages de résume dédiés.
 
 
 == Exemple

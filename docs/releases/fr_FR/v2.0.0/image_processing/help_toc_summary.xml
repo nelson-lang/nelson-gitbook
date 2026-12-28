@@ -4,49 +4,50 @@
     <module>image_processing</module>
     <section name="Fonctions de traitement d'image">
       <chapter_description>
-    <p>Le module Image Processing fournit des operations pour manipuler les images et volumes, notamment conversion de type, conversion couleur, ajustement du contraste, filtrage, morphologie, composants connexes, mesures de regions, transformations geometriques, redimensionnement, rotation, detection de points caracteristiques, bases du traitement 3-D et recalage d'images.</p>
-    <p>Les pages d'aide sont regroupees en chapitres thematiques : bases de l'image, analyse et segmentation d'images, puis geometrie, recalage et traitement 3-D.</p>
+    <p>Le module Image Processing fournit des opérations pour manipuler les images et volumes, notamment conversion de type, conversion couleur, ajustement du contraste, filtrage, morphologie, composants connexes, mesures de regions, transformations géométriques, redimensionnement, rotation, détection de points caractéristiques, bases du traitement 3-D et recalage d'images.</p>
+    <p>Les pages d'aide sont regroupées en chapitres thematiques : bases de l'image, analyse et segmentation d'images, puis géométrie, recalage et traitement 3-D.</p>
   </chapter_description>
       <section name="Bases de l'image">
         <chapter_description>
-    <p>Fonctions pour classes d'images, espaces couleur, ajustement du contraste, seuillage, filtrage, padding et detection de contours.</p>
+    <p>Fonctions pour classes d'images, espaces couleur, ajustement du contraste, seuillage, filtrage, padding et détection de contours.</p>
   </chapter_description>
         <section name="Types d'image et couleur">
           <chapter_description>
-    <p>Fonctions pour la conversion de type d'image, la conversion d'espace couleur et la conversion d'images indexees.</p>
+    <p>Fonctions pour la conversion de type d'image, la conversion d'espace couleur et la conversion d'images indexées.</p>
   </chapter_description>
+          <keyword name="getrangefromclass" link="1_image_basics/1_image_types_color/getrangefromclass.html" description="Plage d'affichage par défaut d'une classe d'image."/>
           <keyword name="hsv2rgb" link="1_image_basics/1_image_types_color/hsv2rgb.html" description="Convertit des valeurs couleur HSV en valeurs RGB."/>
           <keyword name="im2double" link="1_image_basics/1_image_types_color/im2double.html" description="Convertit une image en précision double."/>
-          <keyword name="im2gray" link="1_image_basics/1_image_types_color/im2gray.html" description="Convertit une image RGB en niveaux de gris et conserve les images deja grises."/>
-          <keyword name="im2single" link="1_image_basics/1_image_types_color/im2single.html" description="Convertit une image en precision simple."/>
+          <keyword name="im2gray" link="1_image_basics/1_image_types_color/im2gray.html" description="Convertit une image RGB en niveaux de gris et conserve les images déjà grises."/>
+          <keyword name="im2single" link="1_image_basics/1_image_types_color/im2single.html" description="Convertit une image en précision simple."/>
           <keyword name="im2uint16" link="1_image_basics/1_image_types_color/im2uint16.html" description="Convertit une image en entier non signe 16 bits."/>
           <keyword name="im2uint8" link="1_image_basics/1_image_types_color/im2uint8.html" description="Convertit une image en entier non signe 8 bits."/>
-          <keyword name="ind2gray" link="1_image_basics/1_image_types_color/ind2gray.html" description="Convertit une image indexee en niveaux de gris avec une palette."/>
-          <keyword name="ind2rgb" link="1_image_basics/1_image_types_color/ind2rgb.html" description="Convertit une image indexee en RGB avec une palette."/>
+          <keyword name="ind2gray" link="1_image_basics/1_image_types_color/ind2gray.html" description="Convertit une image indexée en niveaux de gris avec une palette."/>
+          <keyword name="ind2rgb" link="1_image_basics/1_image_types_color/ind2rgb.html" description="Convertit une image indexée en RGB avec une palette."/>
           <keyword name="rgb2gray" link="1_image_basics/1_image_types_color/rgb2gray.html" description="Convertit une image RGB en niveaux de gris."/>
           <keyword name="rgb2hsv" link="1_image_basics/1_image_types_color/rgb2hsv.html" description="Convertit des valeurs couleur RGB en valeurs HSV."/>
-          <keyword name="rgb2ind" link="1_image_basics/1_image_types_color/rgb2ind.html" description="Convertit une image RGB en image indexee."/>
+          <keyword name="rgb2ind" link="1_image_basics/1_image_types_color/rgb2ind.html" description="Convertit une image RGB en image indexée."/>
           <keyword name="rgb2ycbcr" link="1_image_basics/1_image_types_color/rgb2ycbcr.html" description="Convertit des valeurs couleur RGB en valeurs YCbCr."/>
           <keyword name="ycbcr2rgb" link="1_image_basics/1_image_types_color/ycbcr2rgb.html" description="Convertit des valeurs couleur YCbCr en valeurs RGB."/>
         </section>
         <section name="Contraste et seuillage">
           <chapter_description>
-    <p>Fonctions pour l'ajustement du contraste, le choix de seuil, l'analyse d'histogramme et la creation d'images binaires.</p>
+    <p>Fonctions pour l'ajustement du contraste, le choix de seuil, l'analyse d'histogramme et la création d'images binaires.</p>
   </chapter_description>
           <keyword name="adaptthresh" link="1_image_basics/2_contrast_thresholding/adaptthresh.html" description="Calcule un seuil adaptatif d image."/>
-          <keyword name="graythresh" link="1_image_basics/2_contrast_thresholding/graythresh.html" description="Calcule un seuil global par la methode d Otsu."/>
-          <keyword name="imadjust" link="1_image_basics/2_contrast_thresholding/imadjust.html" description="Ajuste les intensites d une image."/>
+          <keyword name="graythresh" link="1_image_basics/2_contrast_thresholding/graythresh.html" description="Calcule un seuil global par la méthode d Otsu."/>
+          <keyword name="imadjust" link="1_image_basics/2_contrast_thresholding/imadjust.html" description="Ajuste les intensités d une image."/>
           <keyword name="imbinarize" link="1_image_basics/2_contrast_thresholding/imbinarize.html" description="Binarise une image avec un seuil."/>
-          <keyword name="imcomplement" link="1_image_basics/2_contrast_thresholding/imcomplement.html" description="Calcule le complement des valeurs d une image."/>
+          <keyword name="imcomplement" link="1_image_basics/2_contrast_thresholding/imcomplement.html" description="Calcule le complément des valeurs d une image."/>
           <keyword name="imhist" link="1_image_basics/2_contrast_thresholding/imhist.html" description="Calcule les effectifs de l histogramme d image."/>
-          <keyword name="stretchlim" link="1_image_basics/2_contrast_thresholding/stretchlim.html" description="Determine les limites pour etirer le contraste."/>
+          <keyword name="stretchlim" link="1_image_basics/2_contrast_thresholding/stretchlim.html" description="Détermine les limites pour étirer le contraste."/>
         </section>
         <section name="Filtrage et contours">
           <chapter_description>
-    <p>Fonctions pour le filtrage spatial, le filtrage gaussien ou median, le remplissage, les noyaux de filtre et la detection de contours.</p>
+    <p>Fonctions pour le filtrage spatial, le filtrage gaussien ou median, le remplissage, les noyaux de filtre et la détection de contours.</p>
   </chapter_description>
-          <keyword name="edge" link="1_image_basics/3_filtering_edges/edge.html" description="Detecte les contours dans une image en niveaux de gris."/>
-          <keyword name="fspecial" link="1_image_basics/3_filtering_edges/fspecial.html" description="Cree des filtres image 2D predefinis."/>
+          <keyword name="edge" link="1_image_basics/3_filtering_edges/edge.html" description="Détecte les contours dans une image en niveaux de gris."/>
+          <keyword name="fspecial" link="1_image_basics/3_filtering_edges/fspecial.html" description="Crée des filtres image 2D prédéfinis."/>
           <keyword name="imboxfilt" link="1_image_basics/3_filtering_edges/imboxfilt.html" description="Applique un filtrage par moyenne locale."/>
           <keyword name="imfilter" link="1_image_basics/3_filtering_edges/imfilter.html" description="Filtre une image avec un noyau 2D."/>
           <keyword name="imgaussfilt" link="1_image_basics/3_filtering_edges/imgaussfilt.html" description="Applique un filtrage gaussien a une image."/>
@@ -57,45 +58,45 @@
       </section>
       <section name="Analyse et segmentation d'images">
         <chapter_description>
-    <p>Fonctions pour morphologie, composants connexes, suivi de frontieres, mesures de regions, reconstruction et segmentation.</p>
+    <p>Fonctions pour morphologie, composants connexes, suivi de frontières, mesures de regions, reconstruction et segmentation.</p>
   </chapter_description>
         <section name="Morphologie">
           <chapter_description>
-    <p>Fonctions pour les operations morphologiques binaires et en niveaux de gris, le nettoyage d'objets, le nettoyage des bords et les elements structurants.</p>
+    <p>Fonctions pour les opérations morphologiques binaires et en niveaux de gris, le nettoyage d'objets, le nettoyage des bords et les éléments structurants.</p>
   </chapter_description>
           <keyword name="bwareaopen" link="2_image_analysis/4_morphology/bwareaopen.html" description="Supprime les petits composants connexes d une image binaire."/>
-          <keyword name="bwmorph" link="2_image_analysis/4_morphology/bwmorph.html" description="Applique des operations morphologiques aux images binaires."/>
-          <keyword name="bwperim" link="2_image_analysis/4_morphology/bwperim.html" description="Trouve les pixels de perimetre des objets binaires."/>
+          <keyword name="bwmorph" link="2_image_analysis/4_morphology/bwmorph.html" description="Applique des opérations morphologiques aux images binaires."/>
+          <keyword name="bwperim" link="2_image_analysis/4_morphology/bwperim.html" description="Trouve les pixels de périmètre des objets binaires."/>
           <keyword name="imbothat" link="2_image_analysis/4_morphology/imbothat.html" description="Applique un filtrage chapeau bas."/>
-          <keyword name="imclearborder" link="2_image_analysis/4_morphology/imclearborder.html" description="Supprime les composants binaires connectes au bord de l'image."/>
+          <keyword name="imclearborder" link="2_image_analysis/4_morphology/imclearborder.html" description="Supprime les composants binaires connectés au bord de l'image."/>
           <keyword name="imclose" link="2_image_analysis/4_morphology/imclose.html" description="Ferme une image par dilatation puis erosion."/>
           <keyword name="imdilate" link="2_image_analysis/4_morphology/imdilate.html" description="Dilate une image ou un volume binaire ou en niveaux de gris."/>
           <keyword name="imerode" link="2_image_analysis/4_morphology/imerode.html" description="Erode une image ou un volume binaire ou en niveaux de gris."/>
           <keyword name="imfill" link="2_image_analysis/4_morphology/imfill.html" description="Remplit les trous dans les images binaires."/>
           <keyword name="imopen" link="2_image_analysis/4_morphology/imopen.html" description="Ouvre une image par erosion puis dilatation."/>
           <keyword name="imtophat" link="2_image_analysis/4_morphology/imtophat.html" description="Applique un filtrage chapeau haut."/>
-          <keyword name="strel" link="2_image_analysis/4_morphology/strel.html" description="Cree un element structurant."/>
+          <keyword name="strel" link="2_image_analysis/4_morphology/strel.html" description="Crée un élément structurant."/>
         </section>
-        <section name="Regions et frontieres">
+        <section name="Regions et frontières">
           <chapter_description>
-    <p>Fonctions pour les composants connexes, les etiquettes, les mesures de regions, la selection et le suivi de frontieres.</p>
+    <p>Fonctions pour les composants connexes, les étiquettes, les mesures de regions, la sélection et le suivi de frontières.</p>
   </chapter_description>
-          <keyword name="bwboundaries" link="2_image_analysis/5_regions_boundaries/bwboundaries.html" description="Trouve les pixels de frontiere des regions binaires."/>
+          <keyword name="bwboundaries" link="2_image_analysis/5_regions_boundaries/bwboundaries.html" description="Trouve les pixels de frontière des regions binaires."/>
           <keyword name="bwconncomp" link="2_image_analysis/5_regions_boundaries/bwconncomp.html" description="Trouver les composantes connexes dans une image ou un volume binaire."/>
-          <keyword name="bwlabel" link="2_image_analysis/5_regions_boundaries/bwlabel.html" description="Etiquette les composants connexes d une image binaire."/>
-          <keyword name="bwselect" link="2_image_analysis/5_regions_boundaries/bwselect.html" description="Selectionne des objets binaires connexes."/>
-          <keyword name="bwtraceboundary" link="2_image_analysis/5_regions_boundaries/bwtraceboundary.html" description="Trace les pixels de frontiere d un objet binaire."/>
-          <keyword name="labelmatrix" link="2_image_analysis/5_regions_boundaries/labelmatrix.html" description="Cree une matrice d etiquettes depuis des composants connexes."/>
-          <keyword name="regionprops" link="2_image_analysis/5_regions_boundaries/regionprops.html" description="Mesure les proprietes de regions d image."/>
+          <keyword name="bwlabel" link="2_image_analysis/5_regions_boundaries/bwlabel.html" description="Étiquette les composants connexes d une image binaire."/>
+          <keyword name="bwselect" link="2_image_analysis/5_regions_boundaries/bwselect.html" description="Sélectionne des objets binaires connexes."/>
+          <keyword name="bwtraceboundary" link="2_image_analysis/5_regions_boundaries/bwtraceboundary.html" description="Trace les pixels de frontière d un objet binaire."/>
+          <keyword name="labelmatrix" link="2_image_analysis/5_regions_boundaries/labelmatrix.html" description="Crée une matrice d étiquettes depuis des composants connexes."/>
+          <keyword name="regionprops" link="2_image_analysis/5_regions_boundaries/regionprops.html" description="Mesure les propriétés de regions d image."/>
         </section>
         <section name="Segmentation">
           <chapter_description>
-    <p>Fonctions pour segmenter les images avec la croissance de region, les contours actifs, la reconstruction morphologique, les h-minima/maxima, les extrema regionaux, les minima imposes et les transformations watershed.</p>
+    <p>Fonctions pour segmenter les images avec la croissance de région, les contours actifs, la reconstruction morphologique, les h-minima/maxima, les extrema regionaux, les minima imposés et les transformations watershed.</p>
   </chapter_description>
           <keyword name="activecontour" link="2_image_analysis/7_segmentation/activecontour.html" description="Segmente une image depuis un masque initial de contour."/>
-          <keyword name="grayconnected" link="2_image_analysis/7_segmentation/grayconnected.html" description="Selectionne une region en niveaux de gris connectee depuis un pixel germe."/>
-          <keyword name="imextendedmax" link="2_image_analysis/7_segmentation/imextendedmax.html" description="Trouve les maxima etendus dans une image 2-D."/>
-          <keyword name="imextendedmin" link="2_image_analysis/7_segmentation/imextendedmin.html" description="Trouve les minima etendus dans une image 2-D."/>
+          <keyword name="grayconnected" link="2_image_analysis/7_segmentation/grayconnected.html" description="Sélectionne une région en niveaux de gris connectée depuis un pixel germe."/>
+          <keyword name="imextendedmax" link="2_image_analysis/7_segmentation/imextendedmax.html" description="Trouve les maxima étendus dans une image 2-D."/>
+          <keyword name="imextendedmin" link="2_image_analysis/7_segmentation/imextendedmin.html" description="Trouve les minima étendus dans une image 2-D."/>
           <keyword name="imhmax" link="2_image_analysis/7_segmentation/imhmax.html" description="Supprime les maxima peu profonds avec la transformation h-maxima."/>
           <keyword name="imhmin" link="2_image_analysis/7_segmentation/imhmin.html" description="Supprime les minima peu profonds avec la transformation h-minima."/>
           <keyword name="imimposemin" link="2_image_analysis/7_segmentation/imimposemin.html" description="Impose des minima regionaux aux pixels marqueurs."/>
@@ -104,57 +105,57 @@
           <keyword name="imregionalmin" link="2_image_analysis/7_segmentation/imregionalmin.html" description="Trouve les minima regionaux dans une image 2-D."/>
           <keyword name="watershed" link="2_image_analysis/7_segmentation/watershed.html" description="Calcule les regions watershed d une image 2-D ou d un volume 3-D."/>
         </section>
-        <section name="Detection de points caracteristiques">
+        <section name="Détection de points caractéristiques">
           <chapter_description>
-    <p>Fonctions pour les metriques de coins et la detection de points caracteristiques locaux.</p>
+    <p>Fonctions pour les métriques de coins et la détection de points caractéristiques locaux.</p>
   </chapter_description>
-          <keyword name="cornermetric" link="2_image_analysis/9_feature_detection/cornermetric.html" description="Calcule une metrique de force de coin."/>
-          <keyword name="detectFASTFeatures" link="2_image_analysis/9_feature_detection/detectFASTFeatures.html" description="Detecte les coins FAST."/>
-          <keyword name="detectHarrisFeatures" link="2_image_analysis/9_feature_detection/detectHarrisFeatures.html" description="Detecte les coins de Harris."/>
+          <keyword name="cornermetric" link="2_image_analysis/9_feature_detection/cornermetric.html" description="Calcule une métrique de force de coin."/>
+          <keyword name="detectFASTFeatures" link="2_image_analysis/9_feature_detection/detectFASTFeatures.html" description="Détecte les coins FAST."/>
+          <keyword name="detectHarrisFeatures" link="2_image_analysis/9_feature_detection/detectHarrisFeatures.html" description="Détecte les coins de Harris."/>
         </section>
       </section>
-      <section name="Geometrie, recalage et 3-D">
+      <section name="Géométrie, recalage et 3-D">
         <chapter_description>
-    <p>Fonctions pour transformations geometriques, references spatiales, recalage d'images, filtrage volumique, redimensionnement et mesures 3-D.</p>
+    <p>Fonctions pour transformations géométriques, références spatiales, recalage d'images, filtrage volumique, redimensionnement et mesures 3-D.</p>
   </chapter_description>
-        <section name="Transformations geometriques">
+        <section name="Transformations géométriques">
           <chapter_description>
-    <p>Fonctions et objets pour le recadrage, le redimensionnement, la rotation, la translation, le referencement spatial et les transformations geometriques dans les workflows 2-D et les bases 3-D.</p>
+    <p>Fonctions et objets pour le recadrage, le redimensionnement, la rotation, la translation, le referencement spatial et les transformations géométriques dans les workflows 2-D et les bases 3-D.</p>
   </chapter_description>
-          <keyword name="affine2d" link="3_geometry_registration_3d/6_geometric_transforms/affine2d.html" description="Cree une structure de transformation affine 2-D."/>
-          <keyword name="affine3d" link="3_geometry_registration_3d/6_geometric_transforms/affine3d.html" description="Cree une structure de transformation affine 3-D."/>
-          <keyword name="fitgeotrans" link="3_geometry_registration_3d/6_geometric_transforms/fitgeotrans.html" description="Ajuste une transformation geometrique 2-D depuis des points de controle."/>
+          <keyword name="affine2d" link="3_geometry_registration_3d/6_geometric_transforms/affine2d.html" description="Crée une structure de transformation affine 2-D."/>
+          <keyword name="affine3d" link="3_geometry_registration_3d/6_geometric_transforms/affine3d.html" description="Crée une structure de transformation affine 3-D."/>
+          <keyword name="fitgeotrans" link="3_geometry_registration_3d/6_geometric_transforms/fitgeotrans.html" description="Ajuste une transformation géométrique 2-D depuis des points de contrôle."/>
           <keyword name="imcrop" link="3_geometry_registration_3d/6_geometric_transforms/imcrop.html" description="Rogne une image avec un rectangle."/>
-          <keyword name="imref2d" link="3_geometry_registration_3d/6_geometric_transforms/imref2d.html" description="Cree une structure de reference spatiale 2-D."/>
-          <keyword name="imref3d" link="3_geometry_registration_3d/6_geometric_transforms/imref3d.html" description="Cree une structure de reference spatiale 3-D."/>
-          <keyword name="imregconfig" link="3_geometry_registration_3d/6_geometric_transforms/imregconfig.html" description="Cree des structures d'optimiseur et de metrique pour le recalage d'images."/>
-          <keyword name="imregcorr" link="3_geometry_registration_3d/6_geometric_transforms/imregcorr.html" description="Estime une transformation de recalage 2-D par correlation de phase."/>
+          <keyword name="imref2d" link="3_geometry_registration_3d/6_geometric_transforms/imref2d.html" description="Crée une structure de référence spatiale 2-D."/>
+          <keyword name="imref3d" link="3_geometry_registration_3d/6_geometric_transforms/imref3d.html" description="Crée une structure de référence spatiale 3-D."/>
+          <keyword name="imregconfig" link="3_geometry_registration_3d/6_geometric_transforms/imregconfig.html" description="Crée des structures d'optimiseur et de métrique pour le recalage d'images."/>
+          <keyword name="imregcorr" link="3_geometry_registration_3d/6_geometric_transforms/imregcorr.html" description="Estime une transformation de recalage 2-D par corrélation de phase."/>
           <keyword name="imregister" link="3_geometry_registration_3d/6_geometric_transforms/imregister.html" description="Recale une image mobile sur une image fixe."/>
-          <keyword name="imregtform" link="3_geometry_registration_3d/6_geometric_transforms/imregtform.html" description="Estime une transformation de recalage 2-D a partir d'images."/>
+          <keyword name="imregtform" link="3_geometry_registration_3d/6_geometric_transforms/imregtform.html" description="Estime une transformation de recalage 2-D à partir d'images."/>
           <keyword name="imresize" link="3_geometry_registration_3d/6_geometric_transforms/imresize.html" description="Redimensionne une image par échelle ou taille de sortie"/>
           <keyword name="imrotate" link="3_geometry_registration_3d/6_geometric_transforms/imrotate.html" description="Fait pivoter une image d'un angle spécifié"/>
           <keyword name="imtranslate" link="3_geometry_registration_3d/6_geometric_transforms/imtranslate.html" description="Translate une image en 2D."/>
-          <keyword name="imwarp" link="3_geometry_registration_3d/6_geometric_transforms/imwarp.html" description="Transforme une image ou un volume avec une matrice numerique."/>
-          <keyword name="intrinsicToWorld" link="3_geometry_registration_3d/6_geometric_transforms/intrinsicToWorld.html" description="Convertit des coordonnees intrinseques en coordonnees monde."/>
-          <keyword name="projective2d" link="3_geometry_registration_3d/6_geometric_transforms/projective2d.html" description="Cree une structure de transformation projective 2-D."/>
-          <keyword name="sizesMatch" link="3_geometry_registration_3d/6_geometric_transforms/sizesMatch.html" description="Determine si une reference spatiale correspond a une taille d'image."/>
-          <keyword name="transformPointsForward" link="3_geometry_registration_3d/6_geometric_transforms/transformPointsForward.html" description="Applique une transformation geometrique directe a des points."/>
-          <keyword name="transformPointsInverse" link="3_geometry_registration_3d/6_geometric_transforms/transformPointsInverse.html" description="Applique une transformation geometrique inverse a des points."/>
+          <keyword name="imwarp" link="3_geometry_registration_3d/6_geometric_transforms/imwarp.html" description="Transforme une image ou un volume avec une matrice numérique."/>
+          <keyword name="intrinsicToWorld" link="3_geometry_registration_3d/6_geometric_transforms/intrinsicToWorld.html" description="Convertit des coordonnées intrinseques en coordonnées monde."/>
+          <keyword name="projective2d" link="3_geometry_registration_3d/6_geometric_transforms/projective2d.html" description="Crée une structure de transformation projective 2-D."/>
+          <keyword name="sizesMatch" link="3_geometry_registration_3d/6_geometric_transforms/sizesMatch.html" description="Détermine si une référence spatiale correspond à une taille d'image."/>
+          <keyword name="transformPointsForward" link="3_geometry_registration_3d/6_geometric_transforms/transformPointsForward.html" description="Applique une transformation géométrique directe a des points."/>
+          <keyword name="transformPointsInverse" link="3_geometry_registration_3d/6_geometric_transforms/transformPointsInverse.html" description="Applique une transformation géométrique inverse a des points."/>
           <keyword name="warp" link="3_geometry_registration_3d/6_geometric_transforms/warp.html" description="Affiche une image plaquée en texture sur une surface."/>
-          <keyword name="worldToIntrinsic" link="3_geometry_registration_3d/6_geometric_transforms/worldToIntrinsic.html" description="Convertit des coordonnees monde en coordonnees intrinseques."/>
-          <keyword name="worldToSubscript" link="3_geometry_registration_3d/6_geometric_transforms/worldToSubscript.html" description="Convertit des coordonnees monde en indices d'image."/>
+          <keyword name="worldToIntrinsic" link="3_geometry_registration_3d/6_geometric_transforms/worldToIntrinsic.html" description="Convertit des coordonnées monde en coordonnées intrinseques."/>
+          <keyword name="worldToSubscript" link="3_geometry_registration_3d/6_geometric_transforms/worldToSubscript.html" description="Convertit des coordonnées monde en indices d'image."/>
         </section>
         <section name="Volumes 3-D">
           <chapter_description>
-    <p>Fonctions de filtrage et traitement de donnees d'image volumetriques.</p>
+    <p>Fonctions de filtrage et traitement de données d'image volumetriques.</p>
   </chapter_description>
           <keyword name="imgaussfilt3" link="3_geometry_registration_3d/8_volumes_3d/imgaussfilt3.html" description="Filtre un volume 3-D avec un noyau gaussien."/>
           <keyword name="imresize3" link="3_geometry_registration_3d/8_volumes_3d/imresize3.html" description="Redimensionner un volume 3-D"/>
-          <keyword name="regionprops3" link="3_geometry_registration_3d/8_volumes_3d/regionprops3.html" description="Mesurer les proprietes de regions de volumes 3-D"/>
+          <keyword name="regionprops3" link="3_geometry_registration_3d/8_volumes_3d/regionprops3.html" description="Mesurer les propriétés de regions de volumes 3-D"/>
         </section>
         <section name="Recalage d'images">
           <chapter_description>
-    <p>Guides et points d'entree pour aligner des images, estimer des transformations de recalage et appliquer les sorties recalees.</p>
+    <p>Guides et points d'entrée pour aligner des images, estimer des transformations de recalage et appliquer les sorties recalées.</p>
   </chapter_description>
           <keyword name="image_registration" link="3_geometry_registration_3d/9a_image_registration/image_registration.html" description="Vue d'ensemble du recalage d'images."/>
         </section>

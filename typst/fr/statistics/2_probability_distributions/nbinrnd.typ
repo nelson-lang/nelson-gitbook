@@ -2,7 +2,7 @@
 
 = nbinrnd <statistics:2_probability_distributions.nbinrnd>
 
-Nombres aleatoires binomiaux negatifs
+Nombres aléatoires binomiaux négatifs
 
 == Syntaxe
 
@@ -12,17 +12,17 @@ Nombres aleatoires binomiaux negatifs
 
 == Argument d'entrée
 
-/ r: scalaire positif ou tableau : nombre de succes.
-/ p: scalaire ou tableau dans l'intervalle \[0, 1\] : probabilite de succes.
-/ sz: scalaire, vecteur ou dimensions separees par des virgules : taille de la sortie.
+/ r: scalaire positif ou tableau : nombre de succès.
+/ p: scalaire ou tableau dans l'intervalle \[0, 1\] : probabilité de succès.
+/ sz: scalaire, vecteur ou dimensions séparées par des virgules : taille de la sortie.
 
 == Argument de sortie
 
-/ rout: tableau : valeurs aleatoires.
+/ rout: tableau : valeurs aléatoires.
 
 == Description
 
-#strong[nbinrnd]; genere des valeurs aleatoires de loi binomiale negative.
+#strong[nbinrnd]; génère des valeurs aléatoires de loi binomiale négative.
 
 
 == Exemple

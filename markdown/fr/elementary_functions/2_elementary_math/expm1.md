@@ -17,7 +17,7 @@ Calcule exp(x) - 1.
 ## 📄 Description
 
 
-<b>expm1</b> calcule exp(X) - 1 element par element.
+<b>expm1</b> calcule exp(X) - 1 élément par élément.
 
 ## 💡 Exemple
 

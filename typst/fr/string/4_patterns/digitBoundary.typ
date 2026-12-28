@@ -2,7 +2,7 @@
 
 = digitBoundary <string:4_patterns.digitBoundary>
 
-Limite pour le texte numerique.
+Limite pour le texte numérique.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Limite pour le texte numerique.
 
 == Description
 
-#strong[digitBoundary]; Limite pour le texte numerique.
+#strong[digitBoundary]; Limite pour le texte numérique.
 
 
 == Exemple

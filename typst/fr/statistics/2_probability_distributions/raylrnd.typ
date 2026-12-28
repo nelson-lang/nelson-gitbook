@@ -2,7 +2,7 @@
 
 = raylrnd <statistics:2_probability_distributions.raylrnd>
 
-Nombres aleatoires Rayleigh
+Nombres aléatoires Rayleigh
 
 == Syntaxe
 
@@ -12,16 +12,16 @@ Nombres aleatoires Rayleigh
 
 == Argument d'entrée
 
-/ b: scalaire positif ou tableau : parametre d'echelle.
+/ b: scalaire positif ou tableau : paramètre d'échelle.
 / sz: vecteur de taille ou scalaires de taille pour la sortie.
 
 == Argument de sortie
 
-/ r: tableau : valeurs aleatoires.
+/ r: tableau : valeurs aléatoires.
 
 == Description
 
-#strong[raylrnd]; genere des nombres aleatoires Rayleigh avec le generateur global de Nelson.
+#strong[raylrnd]; génère des nombres aléatoires Rayleigh avec le générateur global de Nelson.
 
 
 == Exemple

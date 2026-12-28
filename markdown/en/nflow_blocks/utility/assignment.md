@@ -1,14 +1,14 @@
-# assignment
+# Assignment
 
 
 <p align="center">
-<img src="assignment.svg" width="72"/>
+<img src="Assignment.svg" width="72"/>
 </p>
 Writes elements into a signal: out = base with out[Indices] = values.
 
 ## 📝 Syntax
 
-- Block type: assignment
+- Block type: Assignment
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Writes elements into a signal: out = base with out[Indices] = values.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Utility | 
-| Type | <code>assignment</code> | 
+| Type | <code>Assignment</code> | 
 | Label | Assignment | 
 
   
@@ -67,7 +67,7 @@ Writes elements into a signal (Assignment). Port 0 is the base signal; its width
 
 | Field | Value |
 | --- | --- |
-| Block type | assignment | 
+| Block type | Assignment | 
 | Family | Utility | 
 | Rendered size | 90 x 60 | 
 | Phases | ALGEBRAIC | 
@@ -91,7 +91,7 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/routing/assignment.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/routing/Assignment.cpp`
 
 
 ## 💡 Example
@@ -99,7 +99,7 @@ Code generation: supported for C and Rust.
 base [1 2 3 4], values [90 70], Indices [2 4] -> [1 90 3 70].
 
 ```matlab
-d.blocks={ struct('id','b','type','constant','inputs',0,'outputs',1,'params',struct('Value',[1 2 3 4])), struct('id','v','type','constant','inputs',0,'outputs',1,'params',struct('Value',[90 70])), struct('id','a','type','assignment','inputs',2,'outputs',1,'params',struct('Indices',[2 4])), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','b','type','Constant','inputs',0,'outputs',1,'params',struct('Value',[1 2 3 4])), struct('id','v','type','Constant','inputs',0,'outputs',1,'params',struct('Value',[90 70])), struct('id','a','type','Assignment','inputs',2,'outputs',1,'params',struct('Indices',[2 4])), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','b','to','a','fromIndex',0,'toIndex',0), struct('from','v','to','a','fromIndex',0,'toIndex',1), struct('from','a','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.1; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -108,7 +108,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 See also
 
-[selector](../../nflow_blocks/utility/selector.md), [reshape](../../nflow_blocks/utility/reshape.md).
+[Selector](../../nflow_blocks/utility/Selector.md), [Reshape](../../nflow_blocks/utility/Reshape.md).
 
 ## 🕔 History
 

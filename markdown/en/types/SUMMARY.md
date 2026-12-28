@@ -2,6 +2,7 @@
   - [class](class.md)
   - [cpp_api](cpp_api.md)
   - [inferiorto](inferiorto.md)
+  - [isUnderlyingType](isUnderlyingType.md)
   - [isa](isa.md)
   - [iscell](iscell.md)
   - [ischar](ischar.md)

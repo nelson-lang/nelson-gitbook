@@ -16,26 +16,26 @@ Supprime des variables de l'espace de travail courant.
 
 == Argument d'entrée
 
-/ variable\_name: un vecteur de caracteres ou un scalaire string : nom de variable ou motif avec le joker \*.
-/ keep\_variable: un vecteur de caracteres ou un scalaire string : nom de variable ou motif avec le joker \* a conserver.
-/ -regexp: selectionne les variables dont le nom correspond a l'une des expressions regulieres.
-/ -except: conserve les variables correspondantes et supprime les autres variables selectionnees.
-/ -global: supprime les variables globales correspondantes. Cette option doit etre le premier argument.
+/ variable\_name: un vecteur de caractères ou un scalaire string : nom de variable ou motif avec le joker \*.
+/ keep\_variable: un vecteur de caractères ou un scalaire string : nom de variable ou motif avec le joker \* a conserver.
+/ -regexp: sélectionne les variables dont le nom correspond à l'une des expressions régulières.
+/ -except: conserve les variables correspondantes et supprime les autres variables sélectionnées.
+/ -global: supprime les variables globales correspondantes. Cette option doit être le premier argument.
 
 == Description
 
-#strong[clearvars]; supprime des variables de l'espace de travail courant. Sans argument, toutes les variables de l'espace de travail courant sont supprimees.
+#strong[clearvars]; supprime des variables de l'espace de travail courant. Sans argument, toutes les variables de l'espace de travail courant sont supprimées.
 
- Les variables nommees peuvent etre passees sous forme commande ou sous forme fonction. Les options sont passees sous forme fonction.
+ Les variables nommées peuvent être passées sous forme commande ou sous forme fonction. Les options sont passées sous forme fonction.
 
- Les motifs avec joker utilisent #strong[\*]; pour correspondre a toute suite de caracteres. Les expressions regulieres sont activees avec #strong[-regexp];.
+ Les motifs avec joker utilisent #strong[\*]; pour correspondre à toute suite de caractères. Les expressions régulières sont activées avec #strong[-regexp];.
 
- Quand une variable est globale, #strong[clearvars]; sans #strong[-global]; la retire seulement de l'espace de travail courant. Avec #strong[-global];, les variables globales correspondantes sont supprimees de l'espace global.
+ Quand une variable est globale, #strong[clearvars]; sans #strong[-global]; la retire seulement de l'espace de travail courant. Avec #strong[-global];, les variables globales correspondantes sont supprimées de l'espace global.
 
 
 == Exemples
 
-Supprimer des variables nommees.
+Supprimer des variables nommées.
 
 ``````matlab
 a = 1;
@@ -45,7 +45,7 @@ clearvars a c
 who
 ``````
 
-Supprimer toutes les variables sauf celles indiquees.
+Supprimer toutes les variables sauf celles indiquées.
 
 ``````matlab
 A = 1;
@@ -65,7 +65,7 @@ clearvars('a*', '-except', 'angle')
 who
 ``````
 
-Supprimer des variables avec des expressions regulieres.
+Supprimer des variables avec des expressions régulières.
 
 ``````matlab
 MonValue = 1;
@@ -75,7 +75,7 @@ clearvars('-regexp', '^(Mon|Tue)')
 who
 ``````
 
-Supprimer des variables globales sauf celles indiquees.
+Supprimer des variables globales sauf celles indiquées.
 
 ``````matlab
 global gx gy

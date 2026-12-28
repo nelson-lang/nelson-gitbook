@@ -1,6 +1,6 @@
 # filtic
 
-Conditions initiales pour filtrage numÃ©rique.
+Conditions initiales pour filtrage numérique.
 
 ## 📝 Syntaxe
 
@@ -10,8 +10,8 @@ Conditions initiales pour filtrage numÃ©rique.
 ## 📥 Argument d'entrée
 
 - B, A - coefficients du filtre.
-- Y - valeurs passÃ©es de sortie.
-- X - valeurs passÃ©es d'entrÃ©e.
+- Y - valeurs passées de sortie.
+- X - valeurs passées d'entrée.
 
 ## 📤 Argument de sortie
 

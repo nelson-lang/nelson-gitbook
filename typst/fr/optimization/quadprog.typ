@@ -26,7 +26,7 @@ Programmation quadratique.
 
 #strong[quadprog]; résout des programmes quadratiques convexes denses avec contraintes linéaires et bornes par une stratégie active-set.
 
- La forme structure accepte #strong[H];, #strong[f];, #strong[Aineq]; ou #strong[A];, #strong[bineq]; ou #strong[b];, #strong[Aeq];, #strong[beq];, #strong[lb];, #strong[ub];, #strong[x0]; et #strong[options];. Les expressions quadratiques problem-based compilées par #strong[prob2struct]; sont dirigées vers #strong[quadprog];.
+ La forme structure accepté #strong[H];, #strong[f];, #strong[Aineq]; ou #strong[A];, #strong[bineq]; ou #strong[b];, #strong[Aeq];, #strong[beq];, #strong[lb];, #strong[ub];, #strong[x0]; et #strong[options];. Les expressions quadratiques problem-based compilées par #strong[prob2struct]; sont dirigées vers #strong[quadprog];.
 
 
 == Fonction(s) utilisée(s)

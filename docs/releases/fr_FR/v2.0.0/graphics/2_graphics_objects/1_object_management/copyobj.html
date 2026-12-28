@@ -1,0 +1,125 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>copyobj</title>
+<link rel="stylesheet" href="../../highlight.css">
+<link rel="stylesheet" href="../../nelson_common.css">
+<script src="../../nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">copyobj</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Copie des objets graphiques et leurs enfants.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">c = copyobj(h)
+c = copyobj(h, parent)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">h</td>
+<td>un objet graphique ou un tableau d'objets graphiques à copier.</td>
+</tr>
+<tr>
+<td class="param-name">parent</td>
+<td>un objet graphique scalaire : le parent des copies.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">c</td>
+<td>un tableau d'objets graphiques de même taille que h : les nouveaux objets.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>
+      <b>c = copyobj(h, parent)</b> crée un nouvel objet graphique pour chaque élément de <b>h</b>, lui donne les valeurs de propriétés de l'original et le rattache à <b>parent</b>. Les enfants sont copiés eux aussi : copier des axes copie également leurs lignes, surfaces, textes, etc.</p>
+    <p>
+      <b>c = copyobj(h)</b> rattache chaque copie au parent de son original.</p>
+    <p>Les copies sont indépendantes : modifier une propriété d'une copie ne modifie pas l'original.</p>
+    <p>Les propriétés de mode comme <b>XLimMode</b> ou <b>XTickMode</b> gardent leur valeur 'auto' ou 'manual' sur la copie : des axes copiés avec des limites automatiques continuent de les ajuster aux données qu'ils reçoivent ensuite.</p>
+    <p>Copier une figure crée toujours une nouvelle figure de premier niveau, quel que soit <b>parent</b> ; la nouvelle figure devient la figure courante.</p>
+    <p>Lorsque plusieurs objets sont copiés dans un parent qui empile ses enfants (comme des axes), les copies apparaissent dans <b>c</b> dans le même ordre que dans <b>h</b>.</p>
+    <p>L'objet racine ne peut pas être copié (erreur <b>Nelson:copyobj:cannotCopyRoot</b>). Une entrée qui n'est pas un objet graphique lève une erreur.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Exemples</div>
+<div class="example">
+<div class="example-title">Copie d'une ligne dans les axes d'une autre figure.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f1 = figure('Visible', 'off');
+ax1 = axes(f1);
+l = plot(ax1, 1:10, (1:10).^2, 'r');
+f2 = figure('Visible', 'off');
+ax2 = axes(f2);
+c = copyobj(l, ax2);
+isequal(c.Parent, ax2)
+isequal(c.YData, l.YData)
+c.Color = [0 0 1];
+l.Color</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../../../graphics/2_graphics_objects/1_object_management/findobj.html">findobj</a><a class="see-also-link" href="../../../graphics/2_graphics_objects/1_object_management/allchild.html">allchild</a><a class="see-also-link" href="../../../graphics/2_graphics_objects/1_object_management/gobjects.html">gobjects</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>version initiale</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

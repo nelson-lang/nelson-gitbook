@@ -15,9 +15,9 @@ Objet racine graphique.
 
 <b>groot</b> retourne l'objet racine graphique. 
 
-Voir [proprietes de groot](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.groot.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de groot](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.groot.properties.md) pour la liste complète des propriétés.
 
-Les valeurs par defaut racine utilisent des noms de la forme <b>Default</b><i>Objet</i><i>Propriete</i>. Par exemple, <b>set(groot(), 'DefaultFigureColormap', cmap)</b> change la colormap des nouvelles figures. Utiliser la valeur <b>'remove'</b> restaure la valeur d'usine.
+Les valeurs par défaut racine utilisent des noms de la forme <b>Default</b><i>Objet</i><i>Propriété</i>. Par exemple, <b>set(groot(), 'DefaultFigureColormap', cmap)</b> change la colormap des nouvelles figures. Utiliser la valeur <b>'remove'</b> restaure la valeur d'usine.
 
 ## 💡 Exemple
 

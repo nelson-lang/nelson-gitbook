@@ -2,11 +2,11 @@
 <help_summary>
   <toc>
     <module>text_completion</module>
-    <section name="Completion de texte">
+    <section name="Complétion de texte">
       <chapter_description>
-    <p>Le module Text completion fournit les candidats de completion pour les lignes de commande, editeurs et terminaux Nelson.</p>
+    <p>Le module Text complétion fournit les candidats de complétion pour les lignes de commande, éditeurs et terminaux Nelson.</p>
   </chapter_description>
-      <keyword name="completion" link="completion.html" description="Calcule les candidats de completion de texte."/>
+      <keyword name="completion" link="completion.html" description="Calcule les candidats de complétion de texte."/>
     </section>
   </toc>
 </help_summary>

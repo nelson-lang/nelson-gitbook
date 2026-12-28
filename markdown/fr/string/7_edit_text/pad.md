@@ -1,6 +1,6 @@
 # pad
 
-Complete le texte jusqu'a la largeur demandee.
+Complète le texte jusqu'a la largeur demandée.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Complete le texte jusqu'a la largeur demandee.
 ## 📄 Description
 
 
-<b>pad</b> Complete le texte jusqu'a la largeur demandee.
+<b>pad</b> Complète le texte jusqu'a la largeur demandée.
 
 ## 💡 Exemple
 

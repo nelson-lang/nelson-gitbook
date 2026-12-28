@@ -2,7 +2,7 @@
 
 = nanstd <statistics:1_descriptive_statistics_visualization.nanstd>
 
-Ecart type en ignorant les valeurs NaN.
+Écart type en ignorant les valeurs NaN.
 
 == Syntaxe
 
@@ -14,9 +14,9 @@ Ecart type en ignorant les valeurs NaN.
 
 == Description
 
-#strong[nanstd]; calcule l'ecart type apres suppression des valeurs #strong[NaN]; dans chaque tranche traitee.
+#strong[nanstd]; calcule l'écart type après suppression des valeurs #strong[NaN]; dans chaque tranche traitée.
 
- #strong[flag]; vaut #strong[0]; pour la normalisation echantillon et #strong[1]; pour la normalisation population.
+ #strong[flag]; vaut #strong[0]; pour la normalisation échantillon et #strong[1]; pour la normalisation population.
 
 
 == Exemple

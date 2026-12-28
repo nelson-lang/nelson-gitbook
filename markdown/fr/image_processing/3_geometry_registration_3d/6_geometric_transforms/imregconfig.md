@@ -1,6 +1,6 @@
 # imregconfig
 
-Cree des structures d'optimiseur et de metrique pour le recalage d'images.
+Crée des structures d'optimiseur et de métrique pour le recalage d'images.
 
 ## 📝 Syntaxe
 
@@ -8,21 +8,21 @@ Cree des structures d'optimiseur et de metrique pour le recalage d'images.
 
 ## 📥 Argument d'entrée
 
-- modality - Nom de modalite de recalage : monomodal ou multimodal.
+- modality - Nom de modalité de recalage : monomodal ou multimodal.
 
 ## 📤 Argument de sortie
 
-- optimizer - Structure avec les parametres de recherche simples utilises par imregtform, dont AngleSearch, ScaleSearch et ShearSearch.
-- metric - Structure de metrique. Monomodal utilise MeanSquares. Multimodal utilise Correlation.
+- optimizer - Structure avec les paramètres de recherche simples utilisés par imregtform, dont AngleSearch, ScaleSearch et ShearSearch.
+- metric - Structure de métrique. Monomodal utilise MeanSquares. Multimodal utilise Corrélation.
 
 ## 📄 Description
 
 
-imregconfig retourne des structures legeres d'optimiseur et de metrique pour le recalage d'images. Ces structures sont des valeurs Nelson ordinaires et peuvent etre modifiees avant imregtform ou imregister.
+imregconfig retourne des structures légères d'optimiseur et de métrique pour le recalage d'images. Ces structures sont des valeurs Nelson ordinaires et peuvent être modifiées avant imregtform ou imregister.
 
 ## 💡 Exemple
 
-Creer des reglages de recalage
+Créer des réglages de recalage
 
 ```matlab
 [optimizer, metric] = imregconfig('monomodal');

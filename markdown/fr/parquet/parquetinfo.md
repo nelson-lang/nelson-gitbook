@@ -1,6 +1,6 @@
 # parquetinfo
 
-Retourner les metadonnees d'un fichier Parquet.
+Retourner les métadonnées d'un fichier Parquet.
 
 ## 📝 Syntaxe
 
@@ -8,7 +8,7 @@ Retourner les metadonnees d'un fichier Parquet.
 
 ## 📥 Argument d'entrée
 
-- filename - une chaine : fichier Parquet a inspecter.
+- filename - une chaîne : fichier Parquet à inspecter.
 
 ## 📤 Argument de sortie
 
@@ -17,9 +17,9 @@ Retourner les metadonnees d'un fichier Parquet.
 ## 📄 Description
 
 
-<b>info = parquetinfo(filename)</b> lit les metadonnees Parquet sans importer toute la table. 
+<b>info = parquetinfo(filename)</b> lit les métadonnées Parquet sans importer toute la table. 
 
-L'objet retourne expose les metadonnees du fichier : nom du fichier, taille, nombre de lignes, nombre de variables, nombre de groupes de lignes, tailles des groupes, noms de variables, types de variables, compression et description du writer si disponible.
+L'objet retourne expose les métadonnées du fichier : nom du fichier, taille, nombre de lignes, nombre de variables, nombre de groupes de lignes, tailles des groupes, noms de variables, types de variables, compression et description du writer si disponible.
 
 ## 💡 Exemple
 

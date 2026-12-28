@@ -10,19 +10,19 @@ Retourne l'identifiant d'un groupe netCDF.
 
 == Argument d'entrée
 
-/ ncid: Identifiant numerique d'un fichier ou groupe netCDF ouvert.
+/ ncid: Identifiant numérique d'un fichier ou groupe netCDF ouvert.
 / grpid: Group identifier.
-/ name: Nom utilise par l'operation netCDF.
+/ name: Nom utilisé par l'opération netCDF.
 
 == Argument de sortie
 
-/ grpid: Identifiant numerique du groupe netCDF.
+/ grpid: Identifiant numérique du groupe netCDF.
 
 == Description
 
-netcdf.inqNcid expose une operation bas niveau de la bibliotheque netCDF.
+netcdf.inqNcid expose une opération bas niveau de la bibliothèque netCDF.
 
- Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+ Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 
 == Exemple

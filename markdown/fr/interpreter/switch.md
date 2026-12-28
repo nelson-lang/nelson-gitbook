@@ -11,7 +11,9 @@ instruction switch.
 
 L'instruction <b>switch</b> est utilisée pour exécuter sélectivement du code en fonction de la valeur d'un scalaire ou d'une chaîne. 
 
-La clause <b>otherwise</b> est optionnelle.
+La clause <b>otherwise</b> est optionnelle. 
+
+Un cas correspond à un texte quand les deux sont du texte avec les mêmes caractères, et à une valeur à un élément quand les deux sont égales, comparées exactement quelles que soient leurs classes : <b>int8(3)</b> ne correspond pas à <b>3.4</b>, <b>'a'</b> correspond à <b>97</b>, NaN ne correspond à rien. Un cas cellule correspond quand l'un de ses éléments correspond. Comparer une chaîne (string) à une valeur qui n'est pas du texte est une erreur.
 
 ## 💡 Exemples
 
@@ -49,6 +51,7 @@ demo_switch('?')
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
+| 2.0.0   | Comparaison exacte entre classes ; comparer une chaîne (string) à une valeur qui n'est pas du texte est une erreur. |
 
 <!--
 ## 👤 Auteur

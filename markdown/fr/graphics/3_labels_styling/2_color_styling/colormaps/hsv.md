@@ -9,7 +9,7 @@ Tableau de colormap teinte-saturation-valeur.
 
 ## 📥 Argument d'entrée
 
-- m - une valeur entiere scalaire : Nombre de couleurs (256 par defaut).
+- m - une valeur entière scalaire : Nombre de couleurs (256 par défaut).
 
 ## 📤 Argument de sortie
 

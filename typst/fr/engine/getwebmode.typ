@@ -10,11 +10,13 @@ Renvoie le mode de lancement effectif de Nelson WebView.
 
 == Argument de sortie
 
-/ mode: #strong['webview'];, #strong['server']; ou #strong['none'];.
+/ mode: #strong['webview'];, #strong['server'];, #strong['browser']; ou #strong['none'];.
 
 == Description
 
-#strong[getwebmode()]; indique comment le bureau Nelson WebView courant a effectivement ete lance. La fonction renvoie #strong['none']; en dehors d'un lancement web actif.
+#strong[getwebmode()]; indique comment le bureau Nelson WebView courant a effectivement été lancé. La fonction renvoie #strong['none']; en dehors d'un lancement web actif.
+
+ En WebAssembly, la fonction renvoie #strong['browser']; dans un navigateur web et #strong['none']; lors d'un lancement en ligne de commande sous Node.js.
 
 
 == Exemple

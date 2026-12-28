@@ -37,7 +37,7 @@ NFlow.plotScopes(out);
 
 == See also
 
-#nlink(<nflow_engine:sim>)[sim];, #nlink(<nflow_blocks:sink.scope>)[scope];.
+#nlink(<nflow_engine:sim>)[sim];, #nlink(<nflow_blocks:sink.Scope>)[Scope];.
 
 == History
 

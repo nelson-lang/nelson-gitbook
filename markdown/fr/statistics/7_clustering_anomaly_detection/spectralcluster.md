@@ -12,13 +12,13 @@ Clustering spectral.
 ## 📄 Description
 
 
-<b>spectralcluster</b> partitionne les observations en construisant un graphe de similarite, en calculant un plongement par laplacien de graphe, puis en classant les lignes du plongement. 
+<b>spectralcluster</b> partitionne les observations en construisant un graphe de similarité, en calculant un plongement par laplacien de graphe, puis en classant les lignes du plongement. 
 
 Les arguments nom-valeur incluent Distance, P, Cov, Scale, SimilarityGraph, NumNeighbors, KNNGraphType, Radius, KernelScale, LaplacianNormalization et ClusterMethod.
 
 ## 💡 Exemple
 
-Classer deux groupes separes.
+Classer deux groupes séparés.
 
 ```matlab
 X = [0 0; 0 1; 1 0; 10 10; 10 11; 11 10];

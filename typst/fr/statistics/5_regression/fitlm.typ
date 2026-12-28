@@ -2,7 +2,7 @@
 
 = fitlm <statistics:5_regression.fitlm>
 
-Ajuste un modele de regression lineaire.
+Ajuste un modèle de régression linéaire.
 
 == Syntaxe
 
@@ -13,9 +13,9 @@ Ajuste un modele de regression lineaire.
 
 == Description
 
-#strong[fitlm]; cree un objet #strong[LinearModel]; a partir de predicteurs numeriques #strong[X]; et d'une reponse #strong[y];.
+#strong[fitlm]; crée un objet #strong[LinearModel]; à partir de prédicteurs numériques #strong[X]; et d'une réponse #strong[y];.
 
- Les specifications de modele prises en charge incluent #strong[constant];, #strong[linear];, #strong[interactions];, #strong[quadratic];, #strong[purequadratic]; et les matrices numeriques de termes. Les arguments nom-valeur incluent #strong[Intercept];, #strong[PredictorNames]; et #strong[ResponseName];.
+ Les specifications de modèle prises en charge incluent #strong[constant];, #strong[linear];, #strong[interactions];, #strong[quadratic];, #strong[purequadratic]; et les matrices numériques de termes. Les arguments nom-valeur incluent #strong[Intercept];, #strong[PredictorNames]; et #strong[ResponseName];.
 
 
 == Exemple

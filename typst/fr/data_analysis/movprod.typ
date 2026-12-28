@@ -21,7 +21,7 @@ Produit mobile.
 
 == Description
 
-#strong[movprod]; calcule les produits sur une fenetre mobile centree.
+#strong[movprod]; calcule les produits sur une fenêtre mobile centrée.
 
 
 == Exemple

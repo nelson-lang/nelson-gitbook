@@ -2,7 +2,7 @@
 
 = rgb2ind <image_processing:1_image_basics.1_image_types_color.rgb2ind>
 
-Convertit une image RGB en image indexee.
+Convertit une image RGB en image indexée.
 
 == Syntaxe
 
@@ -15,21 +15,21 @@ Convertit une image RGB en image indexee.
 == Argument d'entrée
 
 / RGB: Image RGB, un tableau M-par-N-par-3 de classe uint8, uint16, single ou double.
-/ n: Nombre de couleurs de la palette de sortie, un entier scalaire superieur ou egal a 1. Une quantification a variance minimale est utilisee.
-/ tol: Tolerance dans l'intervalle (0, 1). Une quantification uniforme est utilisee et la palette contient les couleurs distinctes de la grille qui apparaissent.
-/ map: Palette, un tableau M-par-3 de valeurs dans l'intervalle \[0, 1\]. Chaque pixel est associe a la couleur la plus proche de la palette.
-/ dither\_option: 'dither' (defaut) applique la diffusion d'erreur de Floyd-Steinberg, 'nodither' associe chaque pixel a sa couleur la plus proche sans tramage.
+/ n: Nombre de couleurs de la palette de sortie, un entier scalaire supérieur ou égal à 1. Une quantification a variance minimale est utilisée.
+/ tol: Tolérance dans l'intervalle (0, 1). Une quantification uniforme est utilisée et la palette contient les couleurs distinctes de la grille qui apparaissent.
+/ map: Palette, un tableau M-par-3 de valeurs dans l'intervalle \[0, 1\]. Chaque pixel est associé à la couleur la plus proche de la palette.
+/ dither\_option: 'dither' (défaut) applique la diffusion d'erreur de Floyd-Steinberg, 'nodither' associe chaque pixel a sa couleur la plus proche sans tramage.
 
 == Argument de sortie
 
-/ X: Image indexee avec des indices en base zero. La classe est uint8 lorsque la palette a 256 entrees ou moins, sinon uint16.
+/ X: Image indexée avec des indices en base zéro. La classe est uint8 lorsque la palette a 256 entrées ou moins, sinon uint16.
 / map: Palette, un tableau double a trois colonnes avec des valeurs dans l'intervalle \[0, 1\].
 
 == Description
 
-Convertit une image RGB en image indexee et sa palette associee. Lorsque le deuxieme argument est un entier scalaire, une quantification a variance minimale construit une palette d'au plus ce nombre de couleurs ; lorsque l'image a ce nombre de couleurs distinctes ou moins, le resultat est sans perte. Lorsque le deuxieme argument est un scalaire dans l'intervalle (0, 1), une quantification uniforme est utilisee. Lorsque le deuxieme argument est une palette M-par-3, chaque pixel est associe a la couleur la plus proche de la palette.
+Convertit une image RGB en image indexée et sa palette associée. Lorsque le deuxième argument est un entier scalaire, une quantification a variance minimale construit une palette d'au plus ce nombre de couleurs ; lorsque l'image a ce nombre de couleurs distinctes ou moins, le résultat est sans perte. Lorsque le deuxième argument est un scalaire dans l'intervalle (0, 1), une quantification uniforme est utilisée. Lorsque le deuxième argument est une palette M-par-3, chaque pixel est associé à la couleur la plus proche de la palette.
 
- Les indices de #strong[X]; sont en base zero, comme les images indexees produites a partir d'entrees entieres. Le tramage de Floyd-Steinberg est applique par defaut et peut etre desactive avec 'nodither'.
+ Les indices de #strong[X]; sont en base zéro, comme les images indexées produites à partir d'entrées entières. Le tramage de Floyd-Steinberg est appliqué par défaut et peut être désactivé avec 'nodither'.
 
 
 == Exemples

@@ -32,7 +32,7 @@ Exécute les tests
 
 / module\_name: une chaîne ou une cellule de chaînes : nom du module ou liste de modules. Les cellules sont parcourues dans l'ordre des indices linéaires, y compris les vecteurs ligne et colonne.
 / file\_to\_test: une chaîne ou une cellule de chaînes : fichier à tester ou liste de noms de fichiers. Les cellules sont parcourues dans l'ordre des indices linéaires, y compris les vecteurs ligne et colonne.
-/ test\_name: une string ou une cellule de chaines : nom de fichier de test dans le repertoire tests du module. L'extension .m est optionnelle.
+/ test\_name: une string ou une cellule de chaînes : nom de fichier de test dans le répertoire tests du module. L'extension .m est optionnelle.
 / options: une string ou une cellule de chaînes : options supportées 'all', 'all\_tests', 'unitary\_tests', 'nonreg\_tests' ou 'benchs'. La valeur par défaut est 'all\_tests'.
 / xunitfile: une string : nom de fichier pour exporter les résultats en .xml ou .json compatible avec le format Xunit.
 / '-stoponfail': une string : arrêter l'exécution des tests à la première erreur détectée.
@@ -44,7 +44,7 @@ Exécute les tests
 
 == Description
 
-#strong[test\_run]; est un wrapper de compatibilite au dessus de #strong[nelson.unittest.run];.
+#strong[test\_run]; est un wrapper de compatibilité au dessus de #strong[nelson.unittest.run];.
 
  La paire optionnelle #strong['Launcher', 'webview']; peut être placée n'importe où dans la liste d'arguments. Elle route les tests tagués ADV-CLI vers #strong[nelson-adv-cli --webview]; afin que les figures utilisent le backend web headless (RenderWeb) ; les tags CLI et GUI sont inchangés. Le même choix peut être fixé via la variable d'environnement #strong[NELSON\_UNITTEST\_LAUNCHER];.
 
@@ -52,13 +52,13 @@ Exécute les tests
 
  Utilisez l'option explicite #strong[all]; pour inclure les fichiers 'bench\_\*.m' ou utilisez #strong[bench\_run]; pour exécuter les benchmarks séparément.
 
- Chaque test ou bench est execute par un processus enfant supervise. La reutilisation exige le tag explicite #strong[\<--REUSE PROCESS--\>];.
+ Chaque test ou bench est exécuté par un processus enfant supervise. La réutilisation exige le tag explicite #strong[\<--REUSE PROCESS--\>];.
 
  Cela permet à la commande courante de continuer, même si le test a créé un environnement instable.
 
  Cela permet également aux tests d'être indépendants les uns des autres.
 
- Utilisez #strong[test\_run(module\_name, test\_name)]; pour executer un fichier de test du repertoire tests d'un module.
+ Utilisez #strong[test\_run(module\_name, test\_name)]; pour exécuter un fichier de test du répertoire tests d'un module.
 
  Certains tags spéciaux peuvent être insérés dans les fichiers .m pour aider au traitement du test correspondant.
 
@@ -116,23 +116,23 @@ Exécute les tests
 
  #strong[\<--JULIA ENVIRONMENT REQUIRED--\>]; This test will be executed if julia environment is available and configured.
 
- #strong[\<--REUSE PROCESS--\>]; Ce test ou bench autorise le runner a reutiliser le meme processus enfant pour plusieurs fichiers tagues.
+ #strong[\<--REUSE PROCESS--\>]; Ce test ou bench autorise le runner a réutiliser le même processus enfant pour plusieurs fichiers tagués.
 
- #strong[nelson.unittest.tuneReuse]; audite ces tags avec des campagnes natives isolees et reutilisees. L'ajout exige l'option explicite #strong[AllowAdd]; ; les modifications exigent #strong[Apply];.
+ #strong[nelson.unittest.tuneReuse]; audite ces tags avec des campagnes natives isolées et réutilisées. L'ajout exige l'option explicite #strong[AllowAdd]; ; les modifications exigent #strong[Apply];.
 
- #strong[\<--WEIGHT N--\>]; Poids positif de planification. La file dynamique demarre les fichiers les plus lourds en premier.
+ #strong[\<--WEIGHT N--\>]; Poids positif de planification. La file dynamique démarre les fichiers les plus lourds en premier.
 
- #strong[nelson.unittest.tuneWeights]; peut proposer ou mettre explicitement a jour ces tags depuis les resultats mesures.
+ #strong[nelson.unittest.tuneWeights]; peut proposer ou mettre explicitement à jour ces tags depuis les résultats mesures.
 
- #strong[\<--TIMEOUT N--\>]; Delai d'execution positif par fichier, en secondes, qui remplace le minuteur par defaut pour ce seul fichier. Il ne modifie pas la priorite de planification (c'est #strong[\<--WEIGHT N--\>];). A utiliser pour un test ou un bench legitimement long qui serait sinon interrompu par le minuteur par defaut. L'option globale #strong[Timeout];, lorsqu'elle est definie, reste prioritaire sur le tag.
+ #strong[\<--TIMEOUT N--\>]; Délai d'exécution positif par fichier, en secondes, qui remplace le minuteur par défaut pour ce seul fichier. Il ne modifie pas la priorité de planification (c'est #strong[\<--WEIGHT N--\>];). A utiliser pour un test ou un bench légitimement long qui serait sinon interrompu par le minuteur par défaut. L'option globale #strong[Timeout];, lorsqu'elle est définie, reste prioritaire sur le tag.
 
  Les tests peuvent également être sautés dynamiquement en utilisant la fonction #strong[skip\_testsuite];.
 
  Pour éviter de bloquer l'application, les tests ont un temps d'exécution de 2 minutes et les benchs ont un temps de 6 minutes, sauf si un tag #strong[\<--TIMEOUT N--\>]; fixe une valeur par fichier.
 
- #strong[test\_run]; utilise des workers pour executer les tests. Les fichiers non tagues sont executes dans des processus enfants separes ; les fichiers tagues avec #strong[\<--REUSE PROCESS--\>]; peuvent partager un processus enfant.
+ #strong[test\_run]; utilise des workers pour exécuter les tests. Les fichiers non tagués sont exécutés dans des processus enfants séparés ; les fichiers tagués avec #strong[\<--REUSE PROCESS--\>]; peuvent partager un processus enfant.
 
- Les resultats sont affiches progressivement dans un ordre stable. Chaque ligne contient une icone de statut et son temps d'execution au format #strong[🟢\[ 9.800s\]];.
+ Les résultats sont affichés progressivement dans un ordre stable. Chaque ligne contient une icône de statut et son temps d'exécution au format #strong[🟢\[ 9.800s\]];.
 
  Les tests avec#strong[\<--SEQUENTIAL TEST REQUIRED--\>]; sont évalués en dernier.
 
@@ -140,7 +140,7 @@ Exécute les tests
 
  Pour l'API namespaced, utilisez #strong[nelson.unittest.discover];, #strong[nelson.unittest.select];, #strong[nelson.unittest.plan];, #strong[nelson.unittest.run];, #strong[nelson.unittest.tuneWeights];, #strong[nelson.unittest.tuneReuse]; et #strong[nelson.unittest.report];.
 
- L'executeur interne de fichier de test est prive et n'est pas documente comme fonction utilisateur.
+ L'executeur interne de fichier de test est privé et n'est pas documente comme fonction utilisateur.
 
 
 == Exemples
@@ -161,7 +161,7 @@ test_run({'string', 'time'})
 test_run({'string', 'time'}, 'all', [tempdir(), 'tests.xml'])
 ``````
 
-Calibrer les tags de reutilisation des processus et les poids de planification des tests et benches de tous les modules. Une cible vide selectionne tous les modules. Ces commandes modifient les fichiers sources.
+Calibrer les tags de réutilisation des processus et les poids de planification des tests et benches de tous les modules. Une cible vide sélectionne tous les modules. Ces commandes modifient les fichiers sources.
 
 ``````matlab
 

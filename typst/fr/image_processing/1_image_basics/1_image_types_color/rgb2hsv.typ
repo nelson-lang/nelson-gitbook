@@ -16,19 +16,19 @@ Convertit des valeurs couleur RGB en valeurs HSV.
 
 == Argument de sortie
 
-/ HSV: Image HSV. La sortie est single uniquement lorsque l'image d'entree est single ; sinon elle est double.
-/ hsvmap: Colormap HSV avec le meme nombre de lignes que map.
+/ HSV: Image HSV. La sortie est single uniquement lorsque l'image d'entrée est single ; sinon elle est double.
+/ hsvmap: Colormap HSV avec le même nombre de lignes que map.
 
 == Description
 
-Convertit des valeurs couleur RGB en valeurs HSV. Les images RGB doivent etre des tableaux reels double, single, uint8 ou uint16. Les valeurs d images RGB flottantes sont converties sans clipping. Les images RGB vides conservent leur taille.
+Convertit des valeurs couleur RGB en valeurs HSV. Les images RGB doivent être des tableaux réels double, single, uint8 ou uint16. Les valeurs d images RGB flottantes sont converties sans clipping. Les images RGB vides conservent leur taille.
 
  Une colormap RGB double avec des valeurs dans \[0, 1\] est convertie ligne par ligne.
 
 
 == Exemple
 
-Afficher le canal teinte apres conversion RGB vers HSV
+Afficher le canal teinte après conversion RGB vers HSV
 
 ``````matlab
 RGB=zeros(64,64,3);

@@ -30,7 +30,7 @@ Utilisez#strong[jlenv]; pour modifier la version par défaut ou le mode d'exécu
 
  #strong[Version];: string: Julia version
 
- #strong[Executable];: string: Name of Julia executable file
+ #strong[Exécutable];: string: Name of Julia executable file
 
  #strong[Library];: string: Shared library file
 
@@ -38,7 +38,7 @@ Utilisez#strong[jlenv]; pour modifier la version par défaut ou le mode d'exécu
 
  #strong[Status];: Process status: "NotLoaded" (default), "Loaded", "Terminated"
 
- #strong[ExecutionMode];: Execution mode: "InProcess" (default) or "OutOfProcess"
+ #strong[ExecutionMode];: Exécution mode: "InProcess" (default) or "OutOfProcess"
 
  
 
@@ -54,7 +54,7 @@ Utilisez#strong[jlenv]; pour modifier la version par défaut ou le mode d'exécu
 
  #strong[\_\_NELSON\_JULIA\_HOME\_\_];: exemple "\/usr"
 
- Toutes les variables d'environnement doivent exister et être valides pour être prises en compte.
+ Toutes les variables d'environnement doivent exister et être validés pour être prises en compte.
 
  
 

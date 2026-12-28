@@ -2,7 +2,7 @@
 
 = interp3 <special_functions:interp3>
 
-Interpolation de donnees grillees 3-D au format meshgrid
+Interpolation de données grillées 3-D au format meshgrid
 
 == Syntaxe
 
@@ -16,21 +16,21 @@ Interpolation de donnees grillees 3-D au format meshgrid
 == Argument d'entrée
 
 / X, Y, Z: Points de grille : vecteurs ou tableaux meshgrid.
-/ V: Valeurs : tableau 3-D reel ou complexe.
-/ Xq, Yq, Zq: Points de requete.
+/ V: Valeurs : tableau 3-D réel ou complexe.
+/ Xq, Yq, Zq: Points de requête.
 / method: 'linear', 'nearest', 'cubic', 'makima' ou 'spline'.
 
 == Argument de sortie
 
-/ Vq: Valeurs interpolees.
+/ Vq: Valeurs interpolées.
 
 == Description
 
-#strong[interp3]; interpole des donnees grillees 3-D avec les conventions meshgrid. La grille par defaut est X\=1:size(V,2), Y\=1:size(V,1), Z\=1:size(V,3).
+#strong[interp3]; interpole des données grillées 3-D avec les conventions meshgrid. La grille par défaut est X\=1:size(V,2), Y\=1:size(V,1), Z\=1:size(V,3).
 
- Les methodes cubiques utilisent un stencil natif tensoriel a quatre points, avec repli lineaire sur les dimensions qui ont moins de quatre echantillons.
+ Les méthodes cubiques utilisent un stencil natif tensoriel a quatre points, avec repli linéaire sur les dimensions qui ont moins de quatre échantillons.
 
- #strong[interp3(V)]; et #strong[interp3(V,k)]; raffinent la grille par defaut. Les vecteurs de grille doivent etre strictement monotones.
+ #strong[interp3(V)]; et #strong[interp3(V,k)]; raffinent la grille par défaut. Les vecteurs de grille doivent être strictement monotones.
 
 
 == Exemples

@@ -2,7 +2,7 @@
 
 = impzlength <signal_processing:4_digital_filters.impzlength>
 
-Longueur estimee d'une reponse impulsionnelle.
+Longueur estimée d'une réponse impulsionnelle.
 
 == Syntaxe
 
@@ -11,17 +11,17 @@ Longueur estimee d'une reponse impulsionnelle.
 
 == Argument d'entrée
 
-/ B: coefficients du numerateur.
-/ A: coefficients du denominateur.
-/ tolerance: tolerance de troncature de la reponse.
+/ B: coefficients du numérateur.
+/ A: coefficients du dénominateur.
+/ tolerance: tolérance de troncature de la réponse.
 
 == Argument de sortie
 
-/ N: longueur estimee.
+/ N: longueur estimée.
 
 == Description
 
-#strong[impzlength]; retourne une longueur pratique pour les calculs de reponse impulsionnelle.
+#strong[impzlength]; retourne une longueur pratique pour les calculs de réponse impulsionnelle.
 
 
 == Exemple

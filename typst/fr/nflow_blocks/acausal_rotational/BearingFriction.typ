@@ -5,7 +5,7 @@
 
 #block-icon(image("BearingFriction.svg"))
 
-Frottement de palier regularise (sans evenement) : tau \= -tau\_c tanh(w \/ w\_eps).
+Frottement de palier regularise (sans événement) : tau \= -tau\_c tanh(w \/ w\_eps).
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Frottement de palier regularise (sans evenement) : tau \= -tau\_c tanh(w \/ w\_e
 
 == Argument d'entrée
 
-/ broches physiques: 1 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 1 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Frottement de palier regularise (sans evenement) : tau \= -tau\_c tanh(w \/ w\_e
 
 == Description
 
-Composant acausal (Rotation (acausal)). Frottement de palier regularise (sans evenement) : tau \= -tau\_c tanh(w \/ w\_eps).
+Composant acausal (Rotation (acausal)). Frottement de palier regularise (sans événement) : tau \= -tau\_c tanh(w \/ w\_eps).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Rotation (acausal)], 
+  [Bibliothèque], [Rotation (acausal)], 
   [Type], [#raw("BearingFriction");], 
-  [Libelle], [BearingFriction], 
-  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [BearingFriction], 
+  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

@@ -2,7 +2,7 @@
 
 = timeseries.ldivide <time:8_timeseries.timeseries.ldivide>
 
-Division gauche element par element des donnees timeseries.
+Division gauche élément par élément des données timeseries.
 
 == Syntaxe
 
@@ -16,11 +16,11 @@ Division gauche element par element des donnees timeseries.
 
 == Argument de sortie
 
-/ tsOut: Objet timeseries resultant.
+/ tsOut: Objet timeseries résultant.
 
 == Description
 
-#strong[ldivide]; Applique la division gauche element par element et preserve l'axe temporel d'une entree timeseries.
+#strong[ldivide]; Applique la division gauche élément par élément et préserve l'axe temporel d'une entrée timeseries.
 
 
 == Exemple

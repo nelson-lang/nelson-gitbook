@@ -2,7 +2,7 @@
 
 = stop <time:7_timers.stop>
 
-Arreter un objet timer en cours d'execution.
+Arrêter un objet timer en cours d'exécution.
 
 == Syntaxe
 
@@ -14,14 +14,14 @@ Arreter un objet timer en cours d'execution.
 
 == Description
 
-#strong[stop]; arrete les timers en cours d'execution. Si un timer a une propriete #strong[StopFcn];, Nelson l'execute lorsque le timer passe de l'etat en cours a l'etat arrete.
+#strong[stop]; arrête les timers en cours d'exécution. Si un timer a une propriété #strong[StopFcn];, Nelson l'exécute lorsque le timer passe de l'état en cours a l'état arrête.
 
- L'appel de #strong[stop]; sur un timer deja arrete laisse le timer arrete.
+ L'appel de #strong[stop]; sur un timer déjà arrête laisse le timer arrête.
 
 
 == Exemple
 
-Arreter un timer repete avant qu'il atteigne sa limite de taches.
+Arrêter un timer répète avant qu'il atteigne sa limite de tâches.
 
 ``````matlab
 t = timer('ExecutionMode', 'fixedSpacing', ...

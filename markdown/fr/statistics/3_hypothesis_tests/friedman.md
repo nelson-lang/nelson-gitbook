@@ -1,6 +1,6 @@
 # friedman
 
-Test de Friedman pour donnees en blocs.
+Test de Friedman pour données en blocs.
 
 ## 📝 Syntaxe
 
@@ -12,9 +12,9 @@ Test de Friedman pour donnees en blocs.
 ## 📄 Description
 
 
-<b>friedman</b> effectue un test non parametrique des effets de traitements en colonnes pour des donnees en blocs. Les lignes sont les blocs et les colonnes sont les traitements. 
+<b>friedman</b> effectue un test non paramétrique des effets de traitements en colonnes pour des données en blocs. Les lignes sont les blocs et les colonnes sont les traitements. 
 
-Lorsque <b>reps</b> est superieur a un, chaque bloc occupe <b>reps</b> lignes consecutives. <b>displayopt</b> peut valoir <b>'on'</b> ou <b>'off'</b>.
+Lorsque <b>reps</b> est supérieur à un, chaque bloc occupé <b>reps</b> lignes consécutives. <b>displayopt</b> peut valoir <b>'on'</b> ou <b>'off'</b>.
 
 ## 💡 Exemple
 

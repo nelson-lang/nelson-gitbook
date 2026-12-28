@@ -1,5 +1,5 @@
 - [signal_processing](README.md)
-  - Generation et pretraitement des signaux
+  - Génération et prétraitement des signaux
     - [chirp](1_signal_generation_preprocessing/chirp.md)
     - [decimate](1_signal_generation_preprocessing/decimate.md)
     - [downsample](1_signal_generation_preprocessing/downsample.md)
@@ -17,7 +17,7 @@
     - [tripuls](1_signal_generation_preprocessing/tripuls.md)
     - [upfirdn](1_signal_generation_preprocessing/upfirdn.md)
     - [upsample](1_signal_generation_preprocessing/upsample.md)
-  - Mesures et extraction de caracteristiques
+  - Mesures et extraction de caractéristiques
     - [bandpower](2_measurements_feature_extraction/bandpower.md)
     - [findpeaks](2_measurements_feature_extraction/findpeaks.md)
     - [meanfreq](2_measurements_feature_extraction/meanfreq.md)
@@ -26,7 +26,7 @@
     - [rms](2_measurements_feature_extraction/rms.md)
     - [snr](2_measurements_feature_extraction/snr.md)
     - [thd](2_measurements_feature_extraction/thd.md)
-  - Transformees, correlation et modelisation
+  - Transformées, corrélation et modélisation
     - [cconv](3_transforms_correlation_modeling/cconv.md)
     - [cpsd](3_transforms_correlation_modeling/cpsd.md)
     - [dct](3_transforms_correlation_modeling/dct.md)
@@ -38,7 +38,7 @@
     - [xcorr](3_transforms_correlation_modeling/xcorr.md)
     - [xcorr2](3_transforms_correlation_modeling/xcorr2.md)
     - [xcov](3_transforms_correlation_modeling/xcov.md)
-  - Filtres numeriques
+  - Filtres numériques
     - [butter](4_digital_filters/butter.md)
     - [buttord](4_digital_filters/buttord.md)
     - [cheb1ord](4_digital_filters/cheb1ord.md)
@@ -53,6 +53,7 @@
     - [filtord](4_digital_filters/filtord.md)
     - [fir1](4_digital_filters/fir1.md)
     - [fir2](4_digital_filters/fir2.md)
+    - [freqspace](4_digital_filters/freqspace.md)
     - [freqz](4_digital_filters/freqz.md)
     - [grpdelay](4_digital_filters/grpdelay.md)
     - [impz](4_digital_filters/impz.md)
@@ -88,7 +89,7 @@
     - [rectwin](5_spectral_analysis/rectwin.md)
     - [triang](5_spectral_analysis/triang.md)
     - [tukeywin](5_spectral_analysis/tukeywin.md)
-  - Analyse temps-frequence
+  - Analyse temps-fréquence
     - [istft](6_time_frequency_analysis/istft.md)
     - [spectrogram](6_time_frequency_analysis/spectrogram.md)
     - [stft](6_time_frequency_analysis/stft.md)

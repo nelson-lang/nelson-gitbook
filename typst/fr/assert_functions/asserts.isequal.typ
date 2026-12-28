@@ -2,7 +2,7 @@
 
 = asserts.isequal <assert_functions:asserts.isequal>
 
-Verifie que les valeurs calculee et attendue sont egales.
+Vérifie que les valeurs calculée et attendue sont égales.
 
 == Syntaxe
 
@@ -12,20 +12,20 @@ Verifie que les valeurs calculee et attendue sont egales.
 
 == Argument d'entrée
 
-/ computed: Valeur calculee.
+/ computed: Valeur calculée.
 / expected: Valeur attendue.
-/ message: Message d'echec personnalise optionnel.
+/ message: Message d'échec personnalisé optionnel.
 
 == Argument de sortie
 
-/ res: true si l'assertion reussit, false sinon.
-/ msg: message d'echec de l'assertion, vide en cas de succes.
+/ res: true si l'assertion réussit, false sinon.
+/ msg: message d'échec de l'assertion, vide en cas de succès.
 
 == Description
 
-Forme methode de assert\_isequal.
+Forme méthode de assert\_isequal.
 
- Les diagnostics d'echec incluent classe, dimensions et, pour les tableaux denses numeriques ou logiques de meme taille, le premier index different.
+ Les diagnostics d'échec incluent classe, dimensions et, pour les tableaux denses numériques ou logiques de même taille, le premier index différent.
 
 
 == Exemples

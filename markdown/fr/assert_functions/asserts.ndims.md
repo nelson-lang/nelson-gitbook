@@ -1,6 +1,6 @@
 # asserts.ndims
 
-Verifie le nombre de dimensions.
+Vérifie le nombre de dimensions.
 
 ## 📝 Syntaxe
 
@@ -9,20 +9,20 @@ Verifie le nombre de dimensions.
 
 ## 📥 Argument d'entrée
 
-- value - Valeur a tester.
-- n - Nombre de dimensions attendu, scalaire entier fini non negatif.
+- value - Valeur à tester.
+- n - Nombre de dimensions attendu, scalaire entier fini non négatif.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsque ndims(value) est egal a n. 
+L'assertion réussit lorsque ndims(value) est égal à n. 
 
-Un n invalide leve immediatement une erreur d'argument.
+Un n invalide lève immédiatement une erreur d'argument.
 
 ## 💡 Exemples
 

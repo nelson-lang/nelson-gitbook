@@ -10,20 +10,20 @@ Compte les groupes.
 
 ## 📥 Argument d'entrée
 
-- A - Tableau d'entree.
-- T - Table d'entree.
+- A - Tableau d'entrée.
+- T - Table d'entrée.
 - groupVars - Variables de groupement.
 
 ## 📤 Argument de sortie
 
-- counts - Nombre d'elements dans chaque groupe.
+- counts - Nombre d'éléments dans chaque groupe.
 - groups - Valeurs de groupe uniques.
 - G - Table contenant les groupes, les comptes et les pourcentages.
 
 ## 📄 Description
 
 
-<b>groupcounts</b> compte le nombre d'elements ou de lignes de table dans chaque groupe.
+<b>groupcounts</b> compte le nombre d'éléments ou de lignes de table dans chaque groupe.
 
 ## 💡 Exemple
 

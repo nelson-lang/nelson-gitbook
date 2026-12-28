@@ -1,6 +1,6 @@
 # timeseries.gettsbeforeevent
 
-Renvoie les echantillons avant un evenement.
+Renvoie les échantillons avant un événement.
 
 ## 📝 Syntaxe
 
@@ -8,17 +8,17 @@ Renvoie les echantillons avant un evenement.
 
 ## 📥 Argument d'entrée
 
-- ts - Objet timeseries en entree.
-- eventName - Nom d'un evenement dans ts.Events.
+- ts - Objet timeseries en entrée.
+- eventName - Nom d'un événement dans ts.Events.
 
 ## 📤 Argument de sortie
 
-- tsOut - Objet timeseries en sortie contenant les echantillons selectionnes.
+- tsOut - Objet timeseries en sortie contenant les échantillons sélectionnés.
 
 ## 📄 Description
 
 
-<b>gettsbeforeevent</b> Recherche l'evenement nomme et conserve les echantillons dont le temps est inferieur au temps de l'evenement.
+<b>gettsbeforeevent</b> Recherche l'événement nommé et conserve les échantillons dont le temps est inférieur au temps de l'événement.
 
 ## 💡 Exemple
 

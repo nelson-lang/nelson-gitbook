@@ -1,0 +1,138 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
+<head>
+<meta charset="UTF-8">
+<title>nelson.os.Process</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">nelson.os.Process</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Run an external program and stream its standard input and output.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntax</div>
+<pre class="syntax-block"><code class="language-matlab">p = nelson.os.Process(command)
+p = nelson.os.Process(command, arg1, ..., argN)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Input Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">command</td>
+<td>string scalar or character vector: the program to start.</td>
+</tr>
+<tr>
+<td class="param-name">arg1, ..., argN</td>
+<td>string scalars or character vectors: command-line arguments passed to the program.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Output Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">p</td>
+<td>process object.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p><b>nelson.os.Process</b> starts an external program and returns an object that streams
+    its standard input and output without blocking the interpreter.</p>
+    <p>The program runs in the background. Its output is buffered as it arrives and is read on
+    demand; input is written to the program at any time.</p>
+    <p>A real program is launched directly on every platform, with no shell: on Windows the
+    command is resolved against the PATH and PATHEXT (a .bat or .cmd script is run through the
+    command shell automatically).</p>
+    <p>This feature is not available in the WebAssembly build.</p>
+    <p>Properties (read with dot notation, for example <b>p.Running</b>):</p>
+    <p><b>Command</b>: the program that was started.</p>
+    <p><b>Arguments</b>: the command-line arguments, as a cell array.</p>
+    <p><b>WorkingDirectory</b>: the working directory of the program.</p>
+    <p><b>ProcessId</b>: the operating-system process identifier.</p>
+    <p><b>Running</b>: true while the program is still running.</p>
+    <p><b>ExitCode</b>: the exit code once the program has finished, otherwise empty.</p>
+    <p><b>BytesAvailable</b>: the number of output bytes buffered and ready to read.</p>
+    <p>Methods (called with dot notation, for example <b>p.read()</b>):</p>
+    <p><b>write(data)</b>: send bytes to the program standard input, from a character vector,
+    string scalar, or uint8 vector.</p>
+    <p><b>read()</b>: read and return all buffered standard output as a character vector.</p>
+    <p><b>readline()</b>: read and return the next complete output line, or an empty character
+    vector when no line is ready.</p>
+    <p><b>stderr()</b>: read and return all buffered standard error as a character vector.</p>
+    <p><b>close()</b>: close the standard input, signalling end of input to the program.</p>
+    <p><b>wait(timeout)</b>: block until the program exits or the timeout in seconds elapses;
+    a negative or omitted timeout waits forever.</p>
+    <p><b>terminate()</b>: stop the program and its child processes.</p>
+    <p>Use <b>delete(p)</b> to terminate the program and release the object.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Examples</div>
+<div class="example">
+<div class="example-title">Start a program, read its output, then release the object.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">% a real program is launched directly on every platform
+p = nelson.os.Process('git', 'status');
+p.wait(10);
+disp(p.read());
+disp(p.ExitCode);
+delete(p);</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>See Also</div>
+<div><a class="see-also-link" href="../os_functions/system.html">system</a></div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Version History</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>initial version</td>
+</tr>
+</table>
+</div>
+<!--Author: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Edit this page on GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

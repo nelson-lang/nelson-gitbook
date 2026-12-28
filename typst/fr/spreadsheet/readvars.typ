@@ -11,24 +11,24 @@ Créer des variables en lisant les colonnes d'un fichier.
 
 == Argument d'entrée
 
-/ filename: une chaine de caracteres : un nom de fichier source existant.
+/ filename: une chaîne de caractères : un nom de fichier source existant.
 / opts: objet nelson.io.text.DelimitedTextImportOptions
 
 == Argument de sortie
 
-/ Var1, Var2, ..., VarN: les colonnes du fichier, chacune retournee comme une variable distincte.
+/ Var1, Var2, ..., VarN: les colonnes du fichier, chacune retournée comme une variable distincte.
 
 == Description
 
-#strong[\[Var1, Var2, ..., VarN\] \= readvars(filename)]; cree des variables en important les donnees orientees colonnes d'un fichier texte ou tableur.
+#strong[\[Var1, Var2, ..., VarN\] \= readvars(filename)]; crée des variables en important les données orientées colonnes d'un fichier texte ou tableur.
 
- Chaque colonne du fichier est retournee comme une variable de sortie distincte. Les colonnes de texte sont retournees sous forme de tableau de cellules de vecteurs de caracteres, et les colonnes numeriques sous forme de vecteur colonne de type #strong[double];, selon les memes conventions que #strong[readtable];. Utilisez l'option nom-valeur #strong['TextType']; avec la valeur #strong['string']; pour retourner les colonnes de texte sous forme de tableau #strong[string];.
+ Chaque colonne du fichier est retournée comme une variable de sortie distincte. Les colonnes de texte sont retournées sous forme de tableau de cellules de vecteurs de caractères, et les colonnes numériques sous forme de vecteur colonne de type #strong[double];, selon les mêmes conventions que #strong[readtable];. Utilisez l'option nom-valeur #strong['TextType']; avec la valeur #strong['string']; pour retourner les colonnes de texte sous forme de tableau #strong[string];.
 
- Les options nom-valeur acceptees par #strong[readtable];, comme #strong['Range'];, sont transmises. L'utilisation de #strong['Range']; restreint les colonnes et les lignes retournees comme variables.
+ Les options nom-valeur acceptées par #strong[readtable];, comme #strong['Range'];, sont transmises. L'utilisation de #strong['Range']; restreint les colonnes et les lignes retournées comme variables.
 
- Si moins de variables de sortie sont demandees que le nombre de colonnes du fichier, seules les premieres colonnes sont retournees. Demander plus de variables de sortie qu'il n'y a de colonnes provoque une erreur.
+ Si moins de variables de sortie sont demandées que le nombre de colonnes du fichier, seules les premières colonnes sont retournées. Demander plus de variables de sortie qu'il n'y a de colonnes provoque une erreur.
 
- #strong[\[Var1, Var2, ..., VarN\] \= readvars(filename, opts)]; utilise les parametres definis dans l'objet d'options d'import #strong[opts];. Tout argument supplementaire est transmis a #strong[readtable];.
+ #strong[\[Var1, Var2, ..., VarN\] \= readvars(filename, opts)]; utilise les paramètres définis dans l'objet d'options d'import #strong[opts];. Tout argument supplémentaire est transmis à #strong[readtable];.
 
 
 == Exemple

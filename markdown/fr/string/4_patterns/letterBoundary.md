@@ -1,6 +1,6 @@
 # letterBoundary
 
-Limite pour le texte alphabetique.
+Limite pour le texte alphabétique.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Limite pour le texte alphabetique.
 ## 📄 Description
 
 
-<b>letterBoundary</b> Limite pour le texte alphabetique.
+<b>letterBoundary</b> Limite pour le texte alphabétique.
 
 ## 💡 Exemple
 

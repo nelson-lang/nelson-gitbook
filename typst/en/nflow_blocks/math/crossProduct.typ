@@ -50,7 +50,7 @@ Cross product of two 3-element vectors.
 
 == See also
 
-#nlink(<nflow_blocks:math.sum>)[sum];.
+#nlink(<nflow_blocks:math.Sum>)[Sum];.
 
 == History
 

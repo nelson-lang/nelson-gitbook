@@ -2,7 +2,7 @@
 
 = camlight <graphics:3_labels_styling.3_interactions_camera_lighting.camlight>
 
-Cree ou positionne une lumiere par rapport a la camera.
+Crée ou positionne une lumière par rapport à la caméra.
 
 == Syntaxe
 
@@ -15,7 +15,7 @@ Cree ou positionne une lumiere par rapport a la camera.
 
 == Description
 
-#strong[camlight]; place une lumiere infinie depuis la camera courante ou une position angulaire.
+#strong[camlight]; place une lumière infinie depuis la caméra courante ou une position angulaire.
 
 
 == Exemple

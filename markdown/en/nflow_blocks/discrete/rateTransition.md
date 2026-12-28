@@ -1,10 +1,10 @@
-# rateTransition
+# RateTransition
 
 Resamples a signal at its own sample time (zero-order hold).
 
 ## 📝 Syntax
 
-- Block type: rateTransition
+- Block type: RateTransition
 
 ## 📥 Input argument
 
@@ -34,7 +34,7 @@ The block samples its input at multiples of <code>OutPortSampleTime</code> and h
 
 | Field | Value |
 | --- | --- |
-| Block type | rateTransition | 
+| Block type | RateTransition | 
 | Family | Discrete blocks | 
 | Phases | INIT, OUTPUT, UPDATE | 
 
@@ -49,13 +49,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/discrete/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/discrete/rateTransition.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/discrete/RateTransition.cpp`
 
 
 
 ## 🔗 See also
 
-[unitDelay](../../nflow_blocks/discrete/unitDelay.md), [zoh](../../nflow_blocks/discrete/zoh.md).
+[UnitDelay](../../nflow_blocks/discrete/UnitDelay.md), [ZeroOrderHold](../../nflow_blocks/discrete/ZeroOrderHold.md).
 
 ## 🕔 History
 

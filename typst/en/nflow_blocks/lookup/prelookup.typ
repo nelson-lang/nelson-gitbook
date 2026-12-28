@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= prelookup <nflow_blocks:lookup.prelookup>
+= PreLookup <nflow_blocks:lookup.PreLookup>
 
 
-#block-icon(image("prelookup.svg"))
+#block-icon(image("PreLookup.svg"))
 
 Computes the interval index k and fraction f for a shared breakpoint search.
 
 == Syntax
 
-- #raw("Block type: prelookup");
+- #raw("Block type: PreLookup");
 
 == Input argument
 
@@ -29,12 +29,12 @@ Computes the interval index k and fraction f for a shared breakpoint search.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Lookup Tables], 
-  [Type], [#raw("prelookup");], 
+  [Type], [#raw("PreLookup");], 
   [Label], [Prelookup], 
 )
   #strong[Description];
 
- Given a scalar input #raw("u"); and the strictly increasing #raw("BreakpointsForDimension1"); vector, computes the interval index k with bp\[k\] \<\= u \< bp\[k+1\] and the fraction f \= (u - bp\[k\]) \/ (bp\[k+1\] - bp\[k\]). The output is the 2-element vector #raw("[k, f]");, which one or more #raw("interpolationPrelookup"); blocks can reuse to interpolate several tables without repeating the interval search.
+ Given a scalar input #raw("u"); and the strictly increasing #raw("BreakpointsForDimension1"); vector, computes the interval index k with bp\[k\] \<\= u \< bp\[k+1\] and the fraction f \= (u - bp\[k\]) \/ (bp\[k+1\] - bp\[k\]). The output is the 2-element vector #raw("[k, f]");, which one or more #raw("Interpolation_n-D"); blocks can reuse to interpolate several tables without repeating the interval search.
 
  Out-of-range inputs are clipped: below the first breakpoint gives \[0, 0\]; at or above the last gives \[N-2, 1\]. Code generation is supported for C and Rust (the vector-expansion pass lowers the block into scalar helpers).
 
@@ -73,7 +73,7 @@ Computes the interval index k and fraction f for a shared breakpoint search.
 
 #table(
   columns: 2,
-  [Block type], [prelookup], 
+  [Block type], [PreLookup], 
   [Family], [Lookup Tables], 
   [Rendered size], [90 x 80], 
   [Phases], [ALGEBRAIC], 
@@ -98,7 +98,7 @@ Computes the interval index k and fraction f for a shared breakpoint search.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/lookup/prelookup.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/lookup/PreLookup.cpp", title: "Runtime")
 
 
 == Example
@@ -106,7 +106,7 @@ Computes the interval index k and fraction f for a shared breakpoint search.
 Prelookup u \= 2.5 over \[0 1 2 3 4\], then interpolate table \[0 1 4 9 16\] -\> 6.5.
 
 ``````matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',2.5)), struct('id','pl','type','prelookup','inputs',1,'outputs',1,'params',struct('BreakpointsForDimension1',[0 1 2 3 4])), struct('id','ip','type','interpolationPrelookup','inputs',1,'outputs',1,'params',struct('Table',[0 1 4 9 16])), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',2.5)), struct('id','pl','type','PreLookup','inputs',1,'outputs',1,'params',struct('BreakpointsForDimension1',[0 1 2 3 4])), struct('id','ip','type','Interpolation_n-D','inputs',1,'outputs',1,'params',struct('Table',[0 1 4 9 16])), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','pl','fromIndex',0,'toIndex',0), struct('from','pl','to','ip','fromIndex',0,'toIndex',0), struct('from','ip','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -115,7 +115,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == See also
 
-#nlink(<nflow_blocks:lookup.interpolationPrelookup>)[interpolationPrelookup];, #nlink(<nflow_blocks:lookup.lookup1D>)[lookup1D];.
+#nlink(<nflow_blocks:lookup.Interpolation_n-D>)[Interpolation\_n-D];, #nlink(<nflow_blocks:lookup.Lookup_n-D>)[Lookup\_n-D];.
 
 == History
 

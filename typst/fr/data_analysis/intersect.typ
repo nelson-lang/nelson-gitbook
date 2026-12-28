@@ -11,16 +11,16 @@ Intersection ensembliste de deux tableaux.
 
 == Argument d'entrée
 
-/ A, B: Tableaux d'entree.
+/ A, B: Tableaux d'entrée.
 
 == Argument de sortie
 
-/ C: Valeurs triees communes a #strong[A]; et #strong[B];.
+/ C: Valeurs triées communes a #strong[A]; et #strong[B];.
 / ia, ib: Indices dans #strong[A]; et #strong[B];.
 
 == Description
 
-#strong[intersect(A, B)]; retourne les valeurs triees presentes dans les deux tableaux.
+#strong[intersect(A, B)]; retourne les valeurs triées présentes dans les deux tableaux.
 
 
 == Exemple

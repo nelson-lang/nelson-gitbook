@@ -1,6 +1,6 @@
 # validateattributes
 
-Verifie les classes et attributs demandes pour un tableau.
+Vérifie les classes et attributs demandes pour un tableau.
 
 ## 📝 Syntaxe
 
@@ -12,19 +12,19 @@ Verifie les classes et attributs demandes pour un tableau.
 
 ## 📥 Argument d'entrée
 
-- A - tableau ou objet a verifier.
-- classes - noms de classes acceptes, sous forme de vecteur de caracteres, tableau de chaines ou cellule de vecteurs de caracteres.
-- attributes - attributs requis, sous forme de cellule ou tableau de chaines. Les attributs qui demandent une valeur doivent etre suivis immediatement par cette valeur.
-- argIndex - entier positif utilise dans les messages d'erreur pour indiquer la position de l'argument.
-- funcName - nom de fonction utilise dans les identifiants d'erreur generes.
-- varName - nom de variable utilise dans les messages d'erreur generes.
+- A - tableau ou objet à vérifier.
+- classes - noms de classes acceptés, sous forme de vecteur de caractères, tableau de chaînes ou cellule de vecteurs de caractères.
+- attributes - attributs requis, sous forme de cellule ou tableau de chaînes. Les attributs qui demandent une valeur doivent être suivis immédiatement par cette valeur.
+- argIndex - entier positif utilisé dans les messages d'erreur pour indiquer la position de l'argument.
+- funcName - nom de fonction utilisé dans les identifiants d'erreur générés.
+- varName - nom de variable utilisé dans les messages d'erreur générés.
 
 ## 📄 Description
 
 
-<b>validateattributes</b> emet une erreur si <b>A</b> n'appartient pas a au moins une classe demandee ou ne satisfait pas tous les attributs demandes. La fonction ne renvoie aucune sortie lorsque la verification reussit. 
+<b>validateattributes</b> émet une erreur si <b>A</b> n'appartient pas a au moins une classe demandée ou ne satisfait pas tous les attributs demandes. La fonction ne renvoie aucune sortie lorsque la vérification réussit. 
 
-<b>classes</b> accepte les noms de classes concretes et les noms de classes personnalisees testes avec <b>isa</b>. Les alias <b>numeric</b>, <b>integer</b> et <b>float</b> sont aussi pris en charge. 
+<b>classes</b> accepte les noms de classes concrètes et les noms de classes personnalisées testés avec <b>isa</b>. Les alias <b>numeric</b>, <b>integer</b> et <b>float</b> sont aussi pris en charge. 
 
 Les attributs de forme pris en charge sont <b>2d</b>, <b>3d</b>, <b>column</b>, <b>row</b>, <b>scalar</b>, <b>scalartext</b>, <b>vector</b>, <b>square</b>, <b>diag</b>, <b>nonempty</b> et <b>nonsparse</b>. 
 
@@ -34,28 +34,28 @@ Les attributs de valeur pris en charge sont <b>finite</b>, <b>nonnan</b>, <b>bin
 
 Les attributs de plage sont <b>></b>, <b>>=</b>, <b><</b> et <b><=</b>. La valeur de comparaison doit suivre le nom de l'attribut. 
 
-Les attributs de monotonie sont <b>decreasing</b>, <b>increasing</b>, <b>nondecreasing</b> et <b>nonincreasing</b>. La monotonie est verifiee colonne par colonne.
+Les attributs de monotonie sont <b>decreasing</b>, <b>increasing</b>, <b>nondecreasing</b> et <b>nonincreasing</b>. La monotonie est vérifiée colonne par colonne.
 
 ## 💡 Exemples
 
-Verifier une classe, une forme et des valeurs.
+Vérifier une classe, une forme et des valeurs.
 
 ```matlab
 validateattributes([1 2 3], {'numeric'}, {'row', 'vector', 'positive'})
 ```
-Verifier une taille partiellement specifiee.
+Vérifier une taille partiellement spécifiée.
 
 ```matlab
 A = ones(2, 3, 4);
 validateattributes(A, {'numeric'}, {'3d', 'size', [2 NaN 4], 'ndims', 3})
 ```
-Verifier la monotonie colonne par colonne.
+Vérifier la monotonie colonne par colonne.
 
 ```matlab
 A = [1 4; 2 4; 3 5];
 validateattributes(A, {'numeric'}, {'nondecreasing'})
 ```
-Utiliser la verification dans un analyseur d'entrees.
+Utiliser la vérification dans un analyseur d'entrées.
 
 ```matlab
 p = inputParser();

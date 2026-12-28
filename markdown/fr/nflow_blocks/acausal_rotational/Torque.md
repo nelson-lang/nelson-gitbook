@@ -4,7 +4,7 @@
 <p align="center">
 <img src="Torque.svg" width="192"/>
 </p>
-Couple externe sur une bride, pilote par le signal d entree.
+Couple externe sur une bride, piloté par le signal d entrée.
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Couple externe sur une bride, pilote par le signal d entree.
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 1 broche(s) physique(s) non orientee(s) ; 1 entree(s) de signal.
+- broches physiques - 1 broche(s) physique(s) non orientée(s) ; 1 entrée(s) de signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ Couple externe sur une bride, pilote par le signal d entree.
 ## 📄 Description
 
 
-Composant acausal (Rotation (acausal)). Couple externe sur une bride, pilote par le signal d entree. 
+Composant acausal (Rotation (acausal)). Couple externe sur une bride, piloté par le signal d entrée. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Rotation (acausal) | 
+| Bibliothèque | Rotation (acausal) | 
 | Type | <code>Torque</code> | 
-| Libelle | Torque | 
-| Solveur | Abaisse vers <code>mechanicalTranslationalIsland</code>. Solveur de reference <code>dae</code> (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | Torque | 
+| Solveur | Abaisse vers <code>mechanicalTranslationalIsland</code>. Solveur de référence <code>dae</code> (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_rotational/library.json`
  

@@ -20,6 +20,7 @@
       <keyword name="isunix" link="isunix.html" description="Checks if version is for GNU Linux or Unix platform."/>
       <keyword name="iswasm" link="iswasm.html" description="Checks if version is for WebAssembly platform."/>
       <keyword name="loadenv" link="loadenv.html" description="Load environment variables defined in .env or regular text files."/>
+      <keyword name="nelson.os.Process" link="nelson.os.Process.html" description="Run an external program and stream its standard input and output."/>
       <keyword name="searchenv" link="searchenv.html" description="Searches for a file using environment paths."/>
       <keyword name="setenv" link="setenv.html" description="Set or remove an environment variable."/>
       <keyword name="system" link="system.html" description="Shell command execution."/>

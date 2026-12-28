@@ -16,13 +16,13 @@ Trace de champ vectoriel 2-D.
 
 == Argument d'entrée
 
-/ X, Y: Coordonnees des bases des fleches, sous forme de scalaires, vecteurs ou matrices.
-/ U, V: Composantes vectorielles, sous forme de tableaux numeriques de meme taille.
-/ scale: Facteur d'echelle automatique. Utiliser 0 pour desactiver l'echelle automatique.
-/ LineSpec: Specification de style de ligne, marqueur et couleur.
+/ X, Y: Coordonnées des bases des flèches, sous forme de scalaires, vecteurs ou matrices.
+/ U, V: Composantes vectorielles, sous forme de tableaux numériques de même taille.
+/ scale: Facteur d'échelle automatique. Utiliser 0 pour désactiver l'échelle automatique.
+/ LineSpec: Spécification de style de ligne, marqueur et couleur.
 / parent: Parent axes ou hggroup.
-/ propertyName: Nom de propriete sous forme de chaine scalaire ou de vecteur de caracteres.
-/ propertyValue: Valeur de propriete.
+/ propertyName: Nom de propriété sous forme de chaîne scalaire ou de vecteur de caractères.
+/ propertyValue: Valeur de propriété.
 
 == Argument de sortie
 
@@ -30,18 +30,18 @@ Trace de champ vectoriel 2-D.
 
 == Description
 
-#strong[quiver(U,V)]; trace des fleches avec les composantes vectorielles #strong[U]; et #strong[V]; sur une grille reguliere.
+#strong[quiver(U,V)]; trace des flèches avec les composantes vectorielles #strong[U]; et #strong[V]; sur une grille régulière.
 
- #strong[quiver(X,Y,U,V)]; trace les fleches aux coordonnees donnees par #strong[X]; et #strong[Y];.
+ #strong[quiver(X,Y,U,V)]; trace les flèches aux coordonnées données par #strong[X]; et #strong[Y];.
 
- L'objet retourne a le type #strong[quiver];. Ses proprietes publiques incluent #strong[XData];, #strong[YData];, #strong[UData];, #strong[VData];, #strong[WData];, #strong[AutoScale];, #strong[AutoScaleFactor];, #strong[ScaleFactor];, #strong[Color];, #strong[LineStyle];, #strong[LineWidth];, #strong[Marker];, #strong[MarkerSize];, #strong[MaxHeadSize];, #strong[ShowArrowHead];, #strong[Alignment];, #strong[DisplayName]; et les proprietes graphiques communes.
+ L'objet retourne à le type #strong[quiver];. Ses propriétés publiques incluent #strong[XData];, #strong[YData];, #strong[UData];, #strong[VData];, #strong[WData];, #strong[AutoScale];, #strong[AutoScaleFactor];, #strong[ScaleFactor];, #strong[Color];, #strong[LineStyle];, #strong[LineWidth];, #strong[Marker];, #strong[MarkerSize];, #strong[MaxHeadSize];, #strong[ShowArrowHead];, #strong[Alignment];, #strong[DisplayName]; et les propriétés graphiques communes.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.quiver.properties>)[proprietes de quiver]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.quiver.properties>)[proprietes de quiver]; pour la liste complète des propriétés.
 
 
 == Exemples
 
-Tracer un champ vectoriel sur une grille reguliere.
+Tracer un champ vectoriel sur une grille régulière.
 
 ``````matlab
 [X, Y] = meshgrid(-2:0.5:2, -2:0.5:2);
@@ -53,7 +53,7 @@ axis equal
 
 
 #align(center)[#image("quiver_1.svg")]
-Styliser les fleches et desactiver l'echelle automatique.
+Styliser les flèches et désactiver l'échelle automatique.
 
 ``````matlab
 x = 1:5;

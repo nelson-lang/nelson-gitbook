@@ -5,7 +5,7 @@
 
 #block-icon(image("chirp.svg"))
 
-Generates a sine chirp from f0 to f1.
+Generates a sine chirp from f1 to f2.
 
 == Syntax
 
@@ -17,7 +17,7 @@ Generates a sine chirp from f0 to f1.
 
 == Description
 
-Generates a sine chirp from f0 to f1.
+Generates a sine chirp from f1 to f2.
 
  
 
@@ -30,7 +30,7 @@ Generates a sine chirp from f0 to f1.
 )
   #strong[Description];
 
- Frequency-swept sinusoidal signal (chirp) from f0 to f1 over a duration.
+ Frequency-swept sinusoidal signal (chirp) from f1 to f2 over a duration.
 
  #strong[Ports];
 
@@ -54,10 +54,10 @@ Generates a sine chirp from f0 to f1.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("f0");], [1], 
-  [#raw("f1");], [10], 
-  [#raw("k");], [1], 
-  [#raw("phase");], [0], 
+  [#raw("Amplitude");], [1], 
+  [#raw("f1");], [1], 
+  [#raw("f2");], [10], 
+  [#raw("T");], [10], 
 )
  #strong[Inspector Keys];
 
@@ -65,10 +65,10 @@ Generates a sine chirp from f0 to f1.
 
  
 
-- #raw("f0");
+- #raw("Amplitude");
 - #raw("f1");
-- #raw("k");
-- #raw("phase"); #strong[Block Characteristics];
+- #raw("f2");
+- #raw("T"); #strong[Block Characteristics];
 
  
 
@@ -87,10 +87,10 @@ Generates a sine chirp from f0 to f1.
  
 
 - OUTPUT block with no inputs.
-- The native runtime derives k from f0, f1, and max(t1, 0.001).
-- The manifest k parameter is visual\/configuration metadata; the native handler computes the sweep rate. #strong[Equation or Rule];
+- The native runtime derives k from f1, f2, and max(T, 0.001).
+- k is not a parameter: the native handler computes the sweep rate k \= (f2 - f1) \/ T. #strong[Equation or Rule];
 
- #latex("y = amp\\,\\sin\\left(2\\pi\\left(f_0 t + \\frac{1}{2} k t^2\\right)\\right)"); #strong[Extended Capabilities];
+ #latex("y = Amplitude\\,\\sin\\left(2\\pi\\left(f_1 t + \\frac{1}{2} k t^2\\right)\\right)"); #strong[Extended Capabilities];
 
  This page describes the native runtime behavior observed in the module C++ sources. Declared phases indicate when the simulation engine calls the block.
 
@@ -109,7 +109,7 @@ Generates a sine chirp from f0 to f1.
 
 == See also
 
-#nlink(<nflow_blocks:source.sine>)[sine];, #nlink(<nflow_blocks:source.noise>)[noise];.
+#nlink(<nflow_blocks:source.Sin>)[Sin];, #nlink(<nflow_blocks:source.UniformRandomNumber>)[UniformRandomNumber];.
 
 == History
 

@@ -1,6 +1,6 @@
 # find
 
-Trouver les elements non nuls
+Trouver les éléments non nuls
 
 ## 📝 Syntaxe
 
@@ -17,26 +17,26 @@ Trouver les elements non nuls
 ## 📥 Argument d'entrée
 
 - M - un scalaire, vecteur, matrice, tableau multidimensionnel ou matrice sparse.
-- N - entier positif, ou <b>Inf</b> : nombre de non-zeros a trouver.
-- D - direction : 'first' (par defaut) ou 'last'. La valeur est insensible a la casse.
+- N - entier positif, ou <b>Inf</b> : nombre de non-zéros à trouver.
+- D - direction : 'first' (par défaut) ou 'last'. La valeur est insensible à la casse.
 
 ## 📤 Argument de sortie
 
-- K - indices des elements non nuls (vecteur).
+- K - indices des éléments non nuls (vecteur).
 - R - indices de lignes (vecteur).
 - C - indices de colonnes (vecteur).
-- V - elements non nuls de M (vecteur).
+- V - éléments non nuls de M (vecteur).
 
 ## 📄 Description
 
 
-<b>K = find(M)</b> renvoie un vecteur contenant les indices lineaires de chaque element non nul de <b>M</b>. 
+<b>K = find(M)</b> renvoie un vecteur contenant les indices linéaires de chaque élément non nul de <b>M</b>. 
 
-<b>find(M, Inf)</b> renvoie tous les indices non nuls et peut etre combine avec l'argument de direction. 
+<b>find(M, Inf)</b> renvoie tous les indices non nuls et peut être combiné avec l'argument de direction. 
 
-Pour une entree sparse, <b>find</b> accepte les matrices sparse double, single, logiques, double complexes et single complexes. Les valeurs nulles stockees sont ignorees ; seules les entrees dont la valeur est reellement non nulle sont retournees. 
+Pour une entrée sparse, <b>find</b> accepte les matrices sparse double, single, logiques, double complexes et single complexes. Les valeurs nulles stockées sont ignorées ; seules les entrées dont la valeur est réellement non nulle sont retournées. 
 
-Avec trois sorties, <b>V</b> conserve la classe des valeurs de la matrice sparse d'entree, y compris les valeurs single et logiques.
+Avec trois sorties, <b>V</b> conserve la classe des valeurs de la matrice sparse d'entrée, y compris les valeurs single et logiques.
 
 ## 💡 Exemples
 
@@ -68,7 +68,7 @@ S = sparse([1 2 1 2], [1 1 2 2], single([0 -0 complex(0, 0) complex(0, 2)]), 2, 
 
 | Version | 📄 Description     |
 | ------- | --------------- |
-| 2.0.0   | support sparse single et single complexe etendu |
+| 2.0.0   | support sparse single et single complexe étendu |
 | 1.0.0   | version initiale |
 
 <!--

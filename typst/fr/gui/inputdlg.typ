@@ -2,7 +2,7 @@
 
 = inputdlg <gui:inputdlg>
 
-Ouvre une boite de dialogue de saisie.
+Ouvre une boîte de dialogue de saisie.
 
 == Syntaxe
 
@@ -27,7 +27,7 @@ inputdlg displays one input prompt after another and returns the entered text.
 
 == Exemples
 
-Apercu d une boite de saisie.
+Aperçu d une boîte de saisie.
 
 ``````matlab
 f = dialog('Name', 'Input', 'WindowStyle', 'normal', 'Position', [100 100 360 190]);
@@ -60,7 +60,7 @@ if ~isempty(answer), disp(answer{1}); end
 #table(
   columns: 2,
   table.header([Version], [Description]),
-  [2.0.0], [version aide API dialogue mise a jour.],
+  [2.0.0], [version aide API dialogue mise à jour.],
 )
 
 // Auteur: Allan CORNET

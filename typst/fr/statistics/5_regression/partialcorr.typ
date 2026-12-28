@@ -2,7 +2,7 @@
 
 = partialcorr <statistics:5_regression.partialcorr>
 
-Coefficients de correlation partielle lineaire ou de rang.
+Coefficients de corrélation partielle linéaire ou de rang.
 
 == Syntaxe
 
@@ -14,7 +14,7 @@ Coefficients de correlation partielle lineaire ou de rang.
 
 == Description
 
-#strong[partialcorr]; calcule des correlations partielles entre colonnes en controlant d'autres variables.
+#strong[partialcorr]; calcule des correlations partielles entre colonnes en contrôlant d'autres variables.
 
  Les options prises en charge sont #strong[Type]; avec #strong[pearson]; ou #strong[spearman];, #strong[Rows]; avec #strong[all];, #strong[complete]; ou #strong[pairwise];, et #strong[Tail]; avec #strong[both];, #strong[right]; ou #strong[left];.
 

@@ -2,7 +2,7 @@
 
 = betapdf <statistics:2_probability_distributions.betapdf>
 
-Densite de probabilite beta
+Densité de probabilité beta
 
 == Syntaxe
 
@@ -10,17 +10,17 @@ Densite de probabilite beta
 
 == Argument d'entrée
 
-/ x: tableau numerique reel.
-/ a: premier parametre de forme positif.
-/ b: second parametre de forme positif.
+/ x: tableau numérique réel.
+/ a: premier paramètre de forme positif.
+/ b: second paramètre de forme positif.
 
 == Argument de sortie
 
-/ y: valeurs de densite de probabilite.
+/ y: valeurs de densité de probabilité.
 
 == Description
 
-#strong[betapdf]; calcule les valeurs de densite de la distribution beta.
+#strong[betapdf]; calcule les valeurs de densité de la distribution beta.
 
 
 == Exemple

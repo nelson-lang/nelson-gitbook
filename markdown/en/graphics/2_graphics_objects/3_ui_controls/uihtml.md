@@ -22,7 +22,7 @@ Create an HTML UI component.
 
 <b>h = uihtml()</b> creates a component that displays an HTML page inside a UI figure and exchanges data with it. 
 
-<b>uihtml requires the WebView desktop.</b> Anywhere else it raises <b>Nelson:uihtml:webviewDesktopRequired</b>, because no page can be displayed there. Start the WebView desktop to use it. 
+<b>uihtml runs in the WebView and WebAssembly desktops.</b> Other modes raise <b>Nelson:uihtml:webviewDesktopRequired</b>. In WebAssembly, provide the page as inline HTML in <b>HTMLSource</b>. The WebView desktop also accepts HTML files. 
 
 <b>HTMLSource</b> accepts two forms: HTML markup, or the name of an HTML file (relative or absolute). It is stored exactly as given. A URL is not accepted. 
 

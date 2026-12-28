@@ -2,7 +2,7 @@
 
 = nelson.unittest.discover <tests_manager:nelson_unittest_discover>
 
-Decouvrir les fichiers de test et retourner une suite structuree.
+Découvrir les fichiers de test et retourner une suite structurée.
 
 == Syntaxe
 
@@ -12,17 +12,17 @@ Decouvrir les fichiers de test et retourner une suite structuree.
 == Argument d'entrée
 
 / targets: nom de module, dossier, nom de fichier ou tableau de cellules de cibles.
-/ Name, Value: option de selection #strong[Kind];.
+/ Name, Value: option de sélection #strong[Kind];.
 
 == Argument de sortie
 
-/ suite: structure TestSuite contenant les entrees TestCase decouvertes.
+/ suite: structure TestSuite contenant les entrées TestCase découvertes.
 
 == Description
 
 #strong[nelson.unittest.discover]; trouve les fichiers #strong[test\_\*.m];, #strong[bug\_\*.m]; et #strong[bench\_\*.m];.
 
- La decouverte relit les tags des fichiers a chaque appel et renseigne les champs TestCase stables comme id, module, file, name, kind, tags, mode, resources, timeout et weight.
+ La découverte relit les tags des fichiers à chaque appel et renseigne les champs TestCase stables comme id, module, file, name, kind, tags, mode, resources, timeout et weight.
 
  Pour un module externe, le champ module provient du manifeste module.json et la racine est repérée par le fichier etc\/startup.m englobant. Les installations versionnées, les dossiers temporaires de préparation des paquets et les tests imbriqués sont pris en charge. Les modules fournis avec Nelson et les anciens modules enregistrés sont identifiés par leur racine. Un nom de dossier seul ne suffit pas ; sans identité valide, le champ module est vide.
 

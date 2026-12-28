@@ -22,7 +22,7 @@ Diagramme de Bode d'un système LTI SISO avec options de tracé.
 
 == Argument de sortie
 
-/ magnitude: Amplitude : taille 1 x 1 x k (SISO).
+/ magnitude: Gain en valeur absolue : taille 1 x 1 x k (SISO). #strong[20 \* log10(magnitude)]; donne des décibels.
 / phase: Phase : taille 1 x 1 x k (SISO).
 / w: Fréquences : un vecteur 1 x k.
 
@@ -62,6 +62,7 @@ bodeplot(G, opt, '--');
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
+  [2.0.0], [magnitude est renvoyé en valeur absolue au lieu de décibels],
 )
 
 // Auteur: Allan CORNET

@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= dotProduct <nflow_blocks:math.dotProduct>
+= DotProduct <nflow_blocks:math.DotProduct>
 
 Dot product of two vector inputs.
 
 == Syntax
 
-- #raw("Block type: dotProduct");
+- #raw("Block type: DotProduct");
 
 == Input argument
 
@@ -26,7 +26,7 @@ Dot product of two vector inputs.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Math blocks], 
-  [Type], [#raw("dotProduct");], 
+  [Type], [#raw("DotProduct");], 
   [Label], [Dot Product], 
 )
  #strong[Description];
@@ -50,7 +50,7 @@ Dot product of two vector inputs.
 
 == See also
 
-#nlink(<nflow_blocks:math.sum>)[sum];.
+#nlink(<nflow_blocks:math.Sum>)[Sum];.
 
 == History
 

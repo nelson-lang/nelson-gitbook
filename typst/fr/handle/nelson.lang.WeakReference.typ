@@ -2,7 +2,7 @@
 
 = nelson.lang.WeakReference <handle:nelson.lang.WeakReference>
 
-Reference faible vers un objet handle.
+Référence faible vers un objet handle.
 
 == Syntaxe
 
@@ -18,39 +18,39 @@ Reference faible vers un objet handle.
 
 == Argument de sortie
 
-/ w: un handle scalaire de reference faible.
+/ w: un handle scalaire de référence faible.
 / h: le handle cible courant, ou un handle invalide type quand la cible n'est pas vivante.
 
 == Description
 
-#strong[nelson.lang.WeakReference]; stocke une reference faible vers un objet handle scalaire.
+#strong[nelson.lang.WeakReference]; stocke une référence faible vers un objet handle scalaire.
 
- La reference faible ne maintient pas la cible en vie. Si toutes les references fortes vers la cible sont effacees, #strong[w.Handle]; retourne un handle invalide avec le nom de classe de la cible.
+ La référence faible ne maintient pas la cible en vie. Si toutes les références fortes vers la cible sont effacées, #strong[w.Handle]; retourne un handle invalide avec le nom de classe de la cible.
 
- Si la cible a ete supprimee, #strong[w.Handle]; retourne aussi un handle invalide avec le nom de classe de la cible.
+ Si la cible a été supprimée, #strong[w.Handle]; retourne aussi un handle invalide avec le nom de classe de la cible.
 
- La propriete dependante #strong[Handle]; peut etre lue et affectee. L'affectation remplace la cible faible.
+ La propriété dépendante #strong[Handle]; peut être lue et affectée. L'affectation remplace la cible faible.
 
- La propriete dependante #strong[ValidHandle]; retourne la cible vivante. Si la cible est absente, expiree ou supprimee, la lecture de #strong[ValidHandle]; leve une erreur.
+ La propriété dépendante #strong[ValidHandle]; retourne la cible vivante. Si la cible est absente, expirée ou supprimée, la lecture de #strong[ValidHandle]; lève une erreur.
 
- Une reference faible creee sans entree retourne un handle invalide #strong[nelson.lang.HandlePlaceholder]; via #strong[Handle];.
+ Une référence faible créée sans entrée retourne un handle invalide #strong[nelson.lang.HandlePlaceholder]; via #strong[Handle];.
 
- Lire #strong[Handle]; depuis une reference faible vivante retourne une valeur handle forte normale. Conserver cette valeur dans une variable maintient la cible en vie jusqu'a ce que cette variable soit effacee ou remplacee.
+ Lire #strong[Handle]; depuis une référence faible vivante retourne une valeur handle forte normale. Conserver cette valeur dans une variable maintient la cible en vie jusqu'a ce que cette variable soit effacée ou remplacée.
 
- L'affectation d'un handle invalide est autorisee. La reference faible memorise alors la classe du handle et retourne un handle invalide de cette classe.
+ L'affectation d'un handle invalide est autorisée. La référence faible mémorise alors la classe du handle et retourne un handle invalide de cette classe.
 
- La cible affectee doit etre un handle scalaire. Les valeurs numeriques, strings, structs, cellules et tableaux de handles de plus d'un element sont refuses.
+ La cible affectée doit être un handle scalaire. Les valeurs numériques, strings, structs, cellules et tableaux de handles de plus d'un élément sont refusés.
 
- Utiliser #strong[isvalid(w.Handle)]; quand une cible absente est une condition ordinaire. Utiliser #strong[w.ValidHandle]; quand une cible absente doit etre traitee comme une erreur.
+ Utiliser #strong[isvalid(w.Handle)]; quand une cible absente est une condition ordinaire. Utiliser #strong[w.ValidHandle]; quand une cible absente doit être traitée comme une erreur.
 
- #strong[nelson.lang.WeakReference]; est elle-meme un objet handle. Supprimer ou effacer l'objet reference faible ne supprime pas l'objet cible.
+ #strong[nelson.lang.WeakReference]; est elle-même un objet handle. Supprimer ou effacer l'objet référence faible ne supprime pas l'objet cible.
 
- L'objet reference faible ne stocke que l'identite du handle cible et le nom de classe de repli. Il ne copie pas les proprietes ni les donnees de la cible.
+ L'objet référence faible ne stocke que l'identité du handle cible et le nom de classe de repli. Il ne copie pas les propriétés ni les données de la cible.
 
 
 == Exemples
 
-Creer une reference faible vide.
+Créer une référence faible vide.
 
 ``````matlab
 w = nelson.lang.WeakReference();
@@ -59,7 +59,7 @@ class(h)
 isvalid(h)
 ``````
 
-Observer que la reference faible ne maintient pas la cible en vie.
+Observer que la référence faible ne maintient pas la cible en vie.
 
 ``````matlab
 d = [tempdir(), 'nelson_help_weak_reference/'];
@@ -76,7 +76,7 @@ isvalid(h)
 class(h)
 ``````
 
-Maintenir la cible en vie avec un handle fort retourne par Handle.
+Maintenir la cible en vie avec un handle fort retourné par Handle.
 
 ``````matlab
 d = [tempdir(), 'nelson_help_weak_reference_strong/'];
@@ -93,7 +93,7 @@ clear strongTarget;
 isvalid(w.Handle)
 ``````
 
-Utiliser ValidHandle quand une cible invalide doit etre traitee comme une erreur.
+Utiliser ValidHandle quand une cible invalide doit être traitée comme une erreur.
 
 ``````matlab
 d = [tempdir(), 'nelson_help_weak_reference_valid/'];

@@ -2,7 +2,7 @@
 
 = x2mdate <time:6_text_and_external_time_systems.x2mdate>
 
-Convertit des numeros de date serie tableur en dates serie Nelson ou datetime.
+Convertit des numéros de date série tableur en dates série Nelson ou datetime.
 
 == Syntaxe
 
@@ -11,15 +11,15 @@ Convertit des numeros de date serie tableur en dates serie Nelson ou datetime.
 
 == Argument d'entrée
 
-/ inputs: Numeros de date serie tableur et type de sortie optionnel datetime.
+/ inputs: Numéros de date série tableur et type de sortie optionnel datetime.
 
 == Argument de sortie
 
-/ output: Numeros de date serie Nelson par defaut, ou tableau datetime si demande.
+/ output: Numéros de date série Nelson par défaut, ou tableau datetime si demande.
 
 == Description
 
-Convertit des numeros de date serie tableur en dates serie Nelson ou datetime.
+Convertit des numéros de date série tableur en dates série Nelson ou datetime.
 
  x2mdate ajoute l origine tableur 1899-12-30. Passez datetime en second argument pour construire directement une sortie datetime.
 

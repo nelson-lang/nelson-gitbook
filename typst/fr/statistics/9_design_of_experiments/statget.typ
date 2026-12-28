@@ -2,7 +2,7 @@
 
 = statget <statistics:9_design_of_experiments.statget>
 
-Acceder aux valeurs de champs dans les structures d'options statistiques.
+Accéder aux valeurs de champs dans les structures d'options statistiques.
 
 == Syntaxe
 
@@ -12,16 +12,16 @@ Acceder aux valeurs de champs dans les structures d'options statistiques.
 == Argument d'entrée
 
 / options: structure scalaire d'options.
-/ field: nom de champ ou debut unique d'un nom de champ.
-/ defaultData: valeur retournee lorsque le champ trouve est vide.
+/ field: nom de champ ou début unique d'un nom de champ.
+/ defaultData: valeur retournée lorsque le champ trouve est vide.
 
 == Argument de sortie
 
-/ val: valeur du champ, valeur par defaut ou tableau vide lorsque le champ n'est pas trouve de facon unique.
+/ val: valeur du champ, valeur par défaut ou tableau vide lorsque le champ n'est pas trouvé de façon unique.
 
 == Description
 
-#strong[statget]; retourne une valeur depuis une structure d'options. Les noms de champs sont compares sans tenir compte de la casse et peuvent etre abreges lorsque l'abreviation est unique.
+#strong[statget]; retourne une valeur depuis une structure d'options. Les noms de champs sont comparés sans tenir compte de la casse et peuvent être abrégés lorsque l'abréviation est unique.
 
 
 == Fonction(s) utilisée(s)
@@ -37,7 +37,7 @@ opts = statset('kmeans');
 statget(opts, 'MaxI')
 ``````
 
-Retourner une valeur par defaut lorsque le champ est vide.
+Retourner une valeur par défaut lorsque le champ est vide.
 
 ``````matlab
 opts = statset();

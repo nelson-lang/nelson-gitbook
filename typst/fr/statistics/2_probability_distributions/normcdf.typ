@@ -2,7 +2,7 @@
 
 = normcdf <statistics:2_probability_distributions.normcdf>
 
-Fonction de repartition normale
+Fonction de répartition normale
 
 == Syntaxe
 
@@ -14,23 +14,23 @@ Fonction de repartition normale
 
 == Argument d'entrée
 
-/ x: scalaire reel ou tableau : valeurs ou evaluer la distribution.
-/ mu: scalaire reel ou tableau, 0 par defaut : moyenne.
-/ sigma: scalaire reel positif ou tableau, 1 par defaut : ecart-type.
-/ pCov: matrice de covariance 2-par-2 pour les parametres estimes.
-/ alpha: scalaire dans (0,1), 0.05 par defaut : niveau de signification.
+/ x: scalaire réel ou tableau : valeurs ou évaluer la distribution.
+/ mu: scalaire réel ou tableau, 0 par défaut : moyenne.
+/ sigma: scalaire réel positif ou tableau, 1 par défaut : écart-type.
+/ pCov: matrice de covariance 2-par-2 pour les paramètres estimes.
+/ alpha: scalaire dans (0,1), 0.05 par défaut : niveau de signification.
 
 == Argument de sortie
 
-/ p: scalaire ou tableau : probabilites cumulees.
-/ pLo: borne inferieure de confiance.
-/ pUp: borne superieure de confiance.
+/ p: scalaire ou tableau : probabilités cumulées.
+/ pLo: borne inférieure de confiance.
+/ pUp: borne supérieure de confiance.
 
 == Description
 
-#strong[normcdf]; evalue la fonction de repartition de la loi normale.
+#strong[normcdf]; évalue la fonction de répartition de la loi normale.
 
- Les scalaires sont etendus pour correspondre aux tableaux. Une entree en simple precision donne une sortie en simple precision.
+ Les scalaires sont étendus pour correspondre aux tableaux. Une entrée en simple précision donne une sortie en simple précision.
 
 
 == Exemple

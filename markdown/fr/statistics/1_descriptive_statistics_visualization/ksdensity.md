@@ -13,7 +13,7 @@ Estimation par lissage a noyau.
 ## 📄 Description
 
 
-<b>ksdensity</b> estime une fonction de distribution lissee a partir de donnees univariees avec un noyau normal. 
+<b>ksdensity</b> estime une fonction de distribution lissée à partir de données univariées avec un noyau normal. 
 
 Les arguments nom-valeur incluent Bandwidth, Width, Function, NumPoints, Support, Weights, Frequency, Censoring, Kernel et BoundaryCorrection. Les types de fonction pris en charge sont pdf, cdf, survivor, cumhazard et icdf.
 

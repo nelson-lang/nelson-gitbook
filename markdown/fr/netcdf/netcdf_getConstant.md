@@ -1,6 +1,6 @@
 # netcdf.getConstant
 
-Retourne la valeur numerique d'une constante netCDF.
+Retourne la valeur numérique d'une constante netCDF.
 
 ## 📝 Syntaxe
 
@@ -12,14 +12,14 @@ Retourne la valeur numerique d'une constante netCDF.
 
 ## 📤 Argument de sortie
 
-- value - Valeur retournee par l'operation netCDF.
+- value - Valeur retournée par l'opération netCDF.
 
 ## 📄 Description
 
 
-netcdf.getConstant expose une operation bas niveau de la bibliotheque netCDF. 
+netcdf.getConstant expose une opération bas niveau de la bibliothèque netCDF. 
 
-Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 ## 💡 Exemple
 

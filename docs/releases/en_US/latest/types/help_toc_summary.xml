@@ -12,6 +12,7 @@
       <keyword name="class" link="class.html" description="Return a variable class name or create an old-style named object."/>
       <keyword name="cpp_api" link="cpp_api.html" description="C++ value API conventions for Nelson core types."/>
       <keyword name="inferiorto" link="inferiorto.html" description="Declare inferior class precedence."/>
+      <keyword name="isUnderlyingType" link="isUnderlyingType.html" description="Check the underlying data type."/>
       <keyword name="isa" link="isa.html" description="Return true if a variable has the requested class or type."/>
       <keyword name="iscell" link="iscell.html" description="Return true if variable var is a cell array."/>
       <keyword name="ischar" link="ischar.html" description="Return true if variable var is a char array."/>

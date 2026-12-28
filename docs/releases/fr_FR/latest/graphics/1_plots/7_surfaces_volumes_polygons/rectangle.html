@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">rectangle</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Cree un rectangle a coins droits, arrondis ou courbes</div></div>
+<div class="section syntax-section"><div class="subtitle">Crée un rectangle a coins droits, arrondis ou courbes</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -41,11 +41,11 @@ go = rectangle(...)
 </tr>
 <tr>
 <td class="param-name">pos</td>
-<td>position et taille, sous la forme d'un vecteur a quatre elements [x y w h]. x et y donnent la position du coin inferieur gauche, w et h la largeur et la hauteur en unites de donnees.</td>
+<td>position et taille, sous la forme d'un vecteur à quatre éléments [x y w h]. x et y donnent la position du coin inférieur gauche, w et h la largeur et la hauteur en unités de données.</td>
 </tr>
 <tr>
 <td class="param-name">cur</td>
-<td>courbure, sous la forme d'un scalaire ou d'un vecteur a deux elements [horizontale verticale], chaque valeur etant comprise dans l'intervalle [0, 1]. 0 donne des coins droits et 1 la courbure maximale. Utilisez [1 1] pour tracer une ellipse.</td>
+<td>courbure, sous la forme d'un scalaire ou d'un vecteur à deux éléments [horizontale verticale], chaque valeur étant comprise dans l'intervalle [0, 1]. 0 donne des coins droits et 1 la courbure maximale. Utilisez [1 1] pour tracer une ellipse.</td>
 </tr>
 <tr>
 <td class="param-name">ax</td>
@@ -53,7 +53,7 @@ go = rectangle(...)
 </tr>
 <tr>
 <td class="param-name">propertyName</td>
-<td>une chaine scalaire ou un vecteur ligne de caracteres.</td>
+<td>une chaîne scalaire ou un vecteur ligne de caractères.</td>
 </tr>
 <tr>
 <td class="param-name">propertyValue</td>
@@ -80,14 +80,14 @@ go = rectangle(...)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>rectangle('Position', pos)</b> trace un rectangle a la position et a la taille donnees par <b>pos</b> = [x y w h].</p>
+      <b>rectangle('Position', pos)</b> trace un rectangle a la position et a la taille données par <b>pos</b> = [x y w h].</p>
     <p>
-      <b>rectangle('Position', pos, 'Curvature', cur)</b> trace un rectangle a coins arrondis. La courbure horizontale est la fraction de la largeur courbee le long des bords superieur et inferieur ; la courbure verticale est la fraction de la hauteur courbee le long des bords gauche et droit. Une valeur scalaire applique la meme longueur de courbure dans les deux directions, en utilisant le cote le plus court, de sorte que les coins sont circulaires. Utilisez <b>[1 1]</b> pour tracer une ellipse.</p>
+      <b>rectangle('Position', pos, 'Curvature', cur)</b> trace un rectangle a coins arrondis. La courbure horizontale est la fraction de la largeur courbée le long des bords supérieur et inférieur ; la courbure verticale est la fraction de la hauteur courbée le long des bords gauche et droit. Une valeur scalaire applique la même longueur de courbure dans les deux directions, en utilisant le cote le plus court, de sorte que les coins sont circulaires. Utilisez <b>[1 1]</b> pour tracer une ellipse.</p>
     <p>
-      <b>rectangle(..., propertyName, propertyValue, ...)</b> definit des proprietes optionnelles sous forme de paires nom-valeur, telles que <b>FaceColor</b>, <b>EdgeColor</b>, <b>LineStyle</b> et <b>LineWidth</b>.</p>
-    <p>Par defaut un rectangle n'a pas de remplissage (<b>FaceColor</b> vaut <b>'none'</b>), un contour gris fonce (<b>EdgeColor</b>), un style de ligne continu et une epaisseur de ligne de 0.5 point.</p>
+      <b>rectangle(..., propertyName, propertyValue, ...)</b> définit des propriétés optionnelles sous forme de paires nom-valeur, telles que <b>FaceColor</b>, <b>EdgeColor</b>, <b>LineStyle</b> et <b>LineWidth</b>.</p>
+    <p>Par défaut un rectangle n'a pas de remplissage (<b>FaceColor</b> vaut <b>'none'</b>), un contour gris fonce (<b>EdgeColor</b>), un style de ligne continu et une épaisseur de ligne de 0.5 point.</p>
     <p>
-      <b>go = rectangle(...)</b> retourne le handle <b>go</b> de l'objet rectangle cree.</p>
+      <b>go = rectangle(...)</b> retourne le handle <b>go</b> de l'objet rectangle crée.</p>
 </div>
 </div>
 <div class="section">

@@ -13,7 +13,7 @@ Affiche un objet tscollection.
 ## 📄 Description
 
 
-<b>display</b> affiche les limites temporelles de la collection et les noms des series membres.
+<b>display</b> affiche les limites temporelles de la collection et les noms des séries membres.
 
 ## 💡 Exemple
 

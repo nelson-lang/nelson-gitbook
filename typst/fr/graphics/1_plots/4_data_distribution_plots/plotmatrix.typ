@@ -13,12 +13,12 @@ Affiche une matrice de graphiques deux a deux.
 
 == Description
 
-#strong[plotmatrix]; cree une grille de graphiques deux a deux pour les colonnes de matrices numeriques. Avec une seule matrice, la diagonale inclut des histogrammes retournes dans #strong[p];, tandis que #strong[h]; contient les objets line des nuages de points.
+#strong[plotmatrix]; crée une grille de graphiques deux a deux pour les colonnes de matrices numériques. Avec une seule matrice, la diagonale inclut des histogrammes retournés dans #strong[p];, tandis que #strong[h]; contient les objets line des nuages de points.
 
 
 == Exemples
 
-Creer une matrice de graphiques pour trois variables.
+Créer une matrice de graphiques pour trois variables.
 
 ``````matlab
 X = [1 2 3; 2 3 5; 3 5 8; 4 7 13; 5 11 21];

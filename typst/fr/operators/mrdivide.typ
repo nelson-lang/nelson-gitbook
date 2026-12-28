@@ -22,6 +22,10 @@ Division matricielle à droite, opérateur \/.
 
 #strong[C \= mrdivide(A, B)]; retourne la division matricielle à droite de A par B.
 
+ Pour des matrices denses, #strong[A \/ B]; résout #strong[X \* B \= A]; avec les mêmes factorisations que #strong[mldivide];, appliquées à la transposée de #strong[B]; : une matrice #strong[B]; carrée singulière retourne le résultat de la LU avec des valeurs Inf ou NaN et un avertissement, et une matrice #strong[B]; rectangulaire de rang déficient retourne la solution de base, où les coefficients associés aux lignes dépendantes de #strong[B]; valent 0.
+
+ Quand le résultat est complexe et que toutes ses parties imaginaires sont nulles, il est retourné sous forme de tableau réel.
+
  Lorsqu'un opérande est une table ou une timetable et que l'autre est un scalaire, #strong[A \/ B]; est une opération élément par élément appliquée à chaque variable, identique à #strong[A .\/ B]; : les noms de variables, les unités et les temps de ligne sont conservés. Toute autre combinaison avec une table ou une timetable (deux tables, ou une table et un tableau non scalaire) provoque une erreur : utilisez #strong[.\/]; à la place.
 
 
@@ -53,6 +57,7 @@ T / 2
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
   [2.0.0], [opérandes table et timetable combinés avec un scalaire (opération élément par élément).],
+  [2.0.0], [les systèmes denses singuliers retournent le résultat de la LU et les systèmes de rang déficient la solution de base.],
 )
 
 // Auteur: Allan CORNET

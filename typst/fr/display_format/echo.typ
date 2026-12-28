@@ -13,8 +13,8 @@ Contrôle l'écho lors de l'exécution des scripts.
 
 == Argument d'entrée
 
-/ 'on': activer le mode echo (par défaut)
-/ 'off': désactiver le mode echo
+/ 'on': activer le mode écho (par défaut)
+/ 'off': désactiver le mode écho
 
 == Argument de sortie
 
@@ -22,9 +22,9 @@ Contrôle l'écho lors de l'exécution des scripts.
 
 == Description
 
-#strong[echo('off')]; désactive le mode echo.
+#strong[echo('off')]; désactive le mode écho.
 
- Sans arguments d'entrée ou de sortie, la commande #strong[echo]; bascule l'état d'echo courant.
+ Sans arguments d'entrée ou de sortie, la commande #strong[echo]; bascule l'état d'écho courant.
 
 
 == Exemple

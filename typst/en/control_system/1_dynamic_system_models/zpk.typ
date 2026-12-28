@@ -34,7 +34,11 @@ Constructs a zero-pole-gain model.
 
  #strong[sys \= zpk(sysIn)]; converts the LTI model #strong[sysIn]; (#strong[tf]; or #strong[ss];) into a zero-pole-gain model.
 
- Complex zeros and poles of a real system must come in conjugate pairs. The model is displayed in factored form.
+ Complex zeros and poles of a real system must come in conjugate pairs. The model is displayed in factored form. The property #strong[DisplayFormat]; selects the factors: #strong['roots']; (default), #strong['frequency'];, or #strong['time constant'];.
+
+ For a model with several inputs or outputs, #strong[z]; and #strong[p]; are cell arrays and #strong[k]; is a matrix of the same size. #strong[\[sys1, sys2\]]; and #strong[\[sys1; sys2\]]; join models.
+
+ #strong[sys(:, j) \= \[\]]; removes the inputs #strong[j]; and #strong[sys(i, :) \= \[\]]; removes the outputs #strong[i];. An index is a number, a logical array, or a channel name. The right side must be written #strong[\[\]];: an empty variable raises an error.
 
 
 == Examples

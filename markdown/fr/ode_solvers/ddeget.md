@@ -1,6 +1,6 @@
 # ddeget
 
-Recupere une option DDE.
+Récupère une option DDE.
 
 ## 📝 Syntaxe
 
@@ -10,18 +10,18 @@ Recupere une option DDE.
 ## 📄 Description
 
 
-<b>ddeget</b> recupere une valeur d'une structure d'options DDE et retourne la valeur par defaut quand l'option est vide. 
+<b>ddeget</b> récupère une valeur d'une structure d'options DDE et retourne la valeur par défaut quand l'option est vide. 
 
-| Appel | Role | 
+| Appel | Rôle | 
 | --- | --- | 
-| **value = \*get(options,name)** | Retourne la valeur stockee pour **name**. | 
+| **value = \*get(options,name)** | Retourne la valeur stockée pour **name**. | 
 | **value = \*get(options,name,default)** | Retourne **default** si l option est absente ou vide. | 
 
 
 
 ## 💡 Exemple
 
-Exemple complet des fonctionnalites DDE et BVP ajoutees.
+Exemple complet des fonctionnalités DDE et BVP ajoutées.
 
 ```matlab
 rootPath = modulepath('ode_solvers', 'root');

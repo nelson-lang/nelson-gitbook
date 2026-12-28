@@ -1,6 +1,6 @@
 # odeSensitivity
 
-Objet de definition des sensibilites pour les workflows EDO.
+Objet de définition des sensibilités pour les workflows EDO.
 
 ## 📝 Syntaxe
 
@@ -10,20 +10,20 @@ Objet de definition des sensibilites pour les workflows EDO.
 ## 📄 Description
 
 
-<b>odeSensitivity</b> stocke les reglages de sensibilite pour le workflow objet <b>ode</b>. Nelson resout les sensibilites directes avant pour les problemes explicites et totalement implicites avec un vecteur numerique de parametres. 
+<b>odeSensitivity</b> stocke les réglages de sensibilité pour le workflow objet <b>ode</b>. Nelson résout les sensibilités directes avant pour les problèmes explicites et totalement implicites avec un vecteur numérique de paramètres. 
 
-| Objet | Role | Utilise par | 
+| Objet | Rôle | Utilisé par | 
 | --- | --- | --- | 
-| **odeSensitivity** | Stocke une definition reutilisable pour le workflow objet **ode**. | La propriete correspondante de **ode** et **solve**. | 
-| Validation | Verifie les noms et formes supportes au moment de la construction. | Les tests et erreurs restent explicites avant integration. | 
+| **odeSensitivity** | Stocke une définition reutilisable pour le workflow objet **ode**. | La propriété correspondante de **ode** et **solve**. | 
+| Validation | Vérifie les noms et formes supportés au moment de la construction. | Les tests et erreurs restent explicites avant intégration. | 
 
  
 
-Quand le backend SUNDIALS optionnel est disponible, <b>cvodesnonstiff</b>, <b>cvodesstiff</b> et <b>idas</b> utilisent le support natif des sensibilites directes avant pour les problemes sans callback d'evenement. <b>cvodesnonstiff</b>, <b>cvodesstiff</b> et <b>idas</b> prennent aussi en charge les gradients adjoints pour les objectifs finals scalaires et les objectifs integraux scalaires optionnels. 
+Quand le backend SUNDIALS optionnel est disponible, <b>cvodesnonstiff</b>, <b>cvodesstiff</b> et <b>idas</b> utilisent le support natif des sensibilités directes avant pour les problèmes sans callback d'événement. <b>cvodesnonstiff</b>, <b>cvodesstiff</b> et <b>idas</b> prennent aussi en charge les gradients adjoints pour les objectifs finals scalaires et les objectifs intégraux scalaires optionnels. 
 
-Le resultat direct <b>Sensitivity</b> est un tableau dimensions etat-par-parametre-par-temps. Les localisations d'evenements sans callback renseignent aussi <b>EventSensitivity</b>. Le resultat adjoint est <b>AdjointGradient</b>, un vecteur ligne ordonne comme <b>ParameterIndices</b>. Les fonctions de sortie recoivent seulement l'etat physique. Les matrices de masse, contraintes d'etat non negatif et equations a retard sont supportees pour les sensibilites directes explicites. Les callbacks d'evenement, parties complexes separees, fonctions de sortie retardees et adjoints retardes ne sont pas encore pris en charge. 
+Le résultat direct <b>Sensitivity</b> est un tableau dimensions état-par-paramètre-par-temps. Les localisations d'événements sans callback renseignent aussi <b>EventSensitivity</b>. Le résultat adjoint est <b>AdjointGradient</b>, un vecteur ligne ordonne comme <b>ParameterIndices</b>. Les fonctions de sortie reçoivent seulement l'état physique. Les matrices de masse, contraintes d'état non négatif et équations a retard sont supportées pour les sensibilités directes explicites. Les callbacks d'événement, parties complexes séparées, fonctions de sortie retardées et adjoints retardes ne sont pas encore pris en charge. 
 
-<b>Method</b> vaut <b>direct</b> par defaut. La valeur <b>forward</b> est acceptee comme alias de <b>direct</b>. Avec <b>Method</b> egal a <b>adjoint</b>, fournissez <b>ObjectiveFcn</b>, <b>QuadratureFcn</b>, ou les deux. Ces fonctions sont appelees comme <b>f(t,y,p)</b> et doivent retourner un scalaire reel. <b>ObjectiveTime</b> est reserve aux objectifs au temps final et doit correspondre au temps final de resolution quand il est fourni. <b>AdjointRelativeTolerance</b> et <b>AdjointAbsoluteTolerance</b> remplacent les tolerances du probleme backward.
+<b>Method</b> vaut <b>direct</b> par défaut. La valeur <b>forward</b> est acceptée comme alias de <b>direct</b>. Avec <b>Method</b> égal à <b>adjoint</b>, fournissez <b>ObjectiveFcn</b>, <b>QuadratureFcn</b>, ou les deux. Ces fonctions sont appelées comme <b>f(t,y,p)</b> et doivent retourner un scalaire réel. <b>ObjectiveTime</b> est réservé aux objectifs au temps final et doit correspondre au temps final de résolution quand il est fourni. <b>AdjointRelativeTolerance</b> et <b>AdjointAbsoluteTolerance</b> remplacent les tolérances du problème backward.
 
 ## 💡 Exemples
 

@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= busCreator <nflow_blocks:utility.busCreator>
+= BusCreator <nflow_blocks:utility.BusCreator>
 
 Regroupe des signaux hétérogènes (ou des bus imbriqués) en un bus.
 
 == Syntaxe
 
-- #raw("Block type: busCreator");
+- #raw("Block type: BusCreator");
 
 == Argument d'entrée
 
@@ -26,7 +26,7 @@ Regroupe des signaux hétérogènes (ou des bus imbriqués) en un bus.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Blocs utilitaires], 
-  [Type], [#raw("busCreator");], 
+  [Type], [#raw("BusCreator");], 
   [Label], [Bus Creator], 
 )
  #strong[Description];
@@ -35,13 +35,13 @@ Regroupe des signaux hétérogènes (ou des bus imbriqués) en un bus.
 
  Un #raw("BusType"); nommé (déclaré dans le tableau #raw("busTypes"); du modèle) valide la disposition des membres ; #raw("NonVirtual"); marque le bus pour l’émission d’une struct à l’interface du code généré. Les membres conservent leur descripteur complet : type numérique (y compris int64\/uint64 exacts), complexité et forme N-D.
 
- Les membres se lisent par chemin avec le bloc #raw("busSelector"); ; un bus câblé vers tout autre bloc est une erreur de compilation.
+ Les membres se lisent par chemin avec le bloc #raw("BusSelector"); ; un bus câblé vers tout autre bloc est une erreur de compilation.
 
  La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
  #strong[Sources d’implémentation];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -49,12 +49,12 @@ Regroupe des signaux hétérogènes (ou des bus imbriqués) en un bus.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/busCreator.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/BusCreator.cpp", title: "Runtime")
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:utility.busSelector>)[busSelector];, #nlink(<nflow_blocks:utility.mux>)[mux];, #nlink(<nflow_blocks:utility.subsystem>)[subsystem];.
+#nlink(<nflow_blocks:utility.BusSelector>)[BusSelector];, #nlink(<nflow_blocks:utility.Mux>)[Mux];, #nlink(<nflow_blocks:utility.SubSystem>)[SubSystem];.
 
 == Historique
 

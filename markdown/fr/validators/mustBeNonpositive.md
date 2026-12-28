@@ -16,7 +16,9 @@ Vérifie que la valeur est non positive ou renvoie une erreur.
 ## 📄 Description
 
 
-<b>mustBeNonpositive</b> vérifie que la valeur est non positive ou renvoie une erreur.
+<b>mustBeNonpositive</b> vérifie que la valeur est non positive ou renvoie une erreur. 
+
+La valeur est comparée à 0 par l'opérateur <b><=</b> (<b>le</b>) : tout type qui l'implémente est accepté (char, duration, ...), sans restriction numérique, logique ou réelle. Ajoutez <b>mustBeNumericOrLogical</b> et <b>mustBeReal</b> pour en garder une. Les valeurs vides sont acceptées.
 
 ## 💡 Exemple
 
@@ -37,6 +39,7 @@ mustBeNonpositive(1)
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
+| 2.0.0   | tout type qui implémente la comparaison est accepté. |
 
 <!--
 ## 👤 Auteur

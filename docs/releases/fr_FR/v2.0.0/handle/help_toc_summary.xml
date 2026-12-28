@@ -7,29 +7,29 @@
     <p>Le module Handle fournit des outils pour créer et manipuler des objets handle dans Nelson.</p>
     <p>Les objets handle sont des références légères vers des structures de données plus volumineuses, permettant une gestion efficace de la mémoire et le partage de données entre différentes parties d'un programme.</p>
     <p>Ce module inclut des fonctions pour créer, copier et détruire des objets handle, ainsi que pour gérer leur durée de vie et garantir un nettoyage approprié.</p>
-    <p>Il inclut aussi les fonctions de reflection classdef, d'evenements, d'ecouteurs, de proprietes dynamiques, de references faibles et de handles invalides types.</p>
+    <p>Il inclut aussi les fonctions de reflection classdef, d'événements, d'écouteurs, de propriétés dynamiques, de références faibles et de handles invalides types.</p>
   </chapter_description>
-      <keyword name="addlistener" link="addlistener.html" description="Ajoute un callback ecouteur a un evenement classdef."/>
+      <keyword name="addlistener" link="addlistener.html" description="Ajoute un callback écouteur a un événement classdef."/>
       <keyword name="cancel" link="cancel.html" description="Annuler un objet annulable."/>
       <keyword name="delete" link="delete.html" description="Supprime des objets handle ou des fichiers."/>
-      <keyword name="dynamicprops" link="dynamicprops.html" description="Classe de base pour objets handle avec proprietes dynamiques d'instance."/>
-      <keyword name="enumeration" link="enumeration.html" description="Renvoie les membres d'une classe d'enumeration classdef."/>
-      <keyword name="events" link="events.html" description="Renvoie les noms des evenements d'un objet ou d'une classe classdef."/>
+      <keyword name="dynamicprops" link="dynamicprops.html" description="Classe de base pour objets handle avec propriétés dynamiques d'instance."/>
+      <keyword name="enumeration" link="enumeration.html" description="Renvoie les membres d'une classe d'énumération classdef."/>
+      <keyword name="events" link="events.html" description="Renvoie les noms des événements d'un objet ou d'une classe classdef."/>
       <keyword name="get" link="get.html" description="Récupère la valeur d'une propriété d'un objet handle."/>
       <keyword name="handle" link="handle.html" description="Classe de base des objets à sémantique de référence."/>
-      <keyword name="insert" link="insert.html" description="Inserer des entrees dans un objet prenant en charge l'insertion par cle."/>
+      <keyword name="insert" link="insert.html" description="Insérer des entrées dans un objet prenant en charge l'insertion par clé."/>
       <keyword name="invoke" link="invoke.html" description="Invoque une méthode sur un objet handle."/>
-      <keyword name="isKey" link="isKey.html" description="Determiner si un objet contient une cle."/>
-      <keyword name="ismethod" link="ismethod.html" description="Renvoie true si une methode publique appartient a un objet ou une classe."/>
-      <keyword name="isprop" link="isprop.html" description="Renvoie true si une propriete appartient a un objet ou une classe."/>
+      <keyword name="isKey" link="isKey.html" description="Déterminer si un objet contient une clé."/>
+      <keyword name="ismethod" link="ismethod.html" description="Renvoie true si une méthode publique appartient a un objet ou une classe."/>
+      <keyword name="isprop" link="isprop.html" description="Renvoie true si une propriété appartient a un objet ou une classe."/>
       <keyword name="isvalid" link="isvalid.html" description="Retourne vrai pour les handles valides."/>
-      <keyword name="listener" link="listener.html" description="Cree un ecouteur d'evenement classdef."/>
+      <keyword name="listener" link="listener.html" description="Crée un écouteur d'événement classdef."/>
       <keyword name="lookup" link="lookup.html" description="Rechercher des valeurs dans un objet."/>
-      <keyword name="metaclass" link="metaclass.html" description="Renvoie les metadonnees classdef."/>
-      <keyword name="methods" link="methods.html" description="Renvoie les noms des methodes publiques d'un objet ou d'une classe."/>
+      <keyword name="metaclass" link="metaclass.html" description="Renvoie les métadonnées classdef."/>
+      <keyword name="methods" link="methods.html" description="Renvoie les noms des méthodes publiques d'un objet ou d'une classe."/>
       <keyword name="nelson.lang.HandlePlaceholder" link="nelson.lang.HandlePlaceholder.html" description="Classe handle de remplacement pour les cibles absentes."/>
-      <keyword name="nelson.lang.WeakReference" link="nelson.lang.WeakReference.html" description="Reference faible vers un objet handle."/>
-      <keyword name="nelson.lang.invalidHandle" link="nelson.lang.invalidHandle.html" description="Creer un handle invalide avec une classe handle donnee."/>
+      <keyword name="nelson.lang.WeakReference" link="nelson.lang.WeakReference.html" description="Référence faible vers un objet handle."/>
+      <keyword name="nelson.lang.invalidHandle" link="nelson.lang.invalidHandle.html" description="Créer un handle invalide avec une classe handle donnée."/>
       <keyword name="nelson.mixin.Copyable" link="nelson.mixin.Copyable.html" description="Ajouter une méthode copy à une classe handle."/>
       <keyword name="nelson.mixin.CustomCompactDisplayProvider" link="nelson.mixin.CustomCompactDisplayProvider.html" description="Fournir un affichage compact d'un objet dans les conteneurs."/>
       <keyword name="nelson.mixin.CustomDisplay" link="nelson.mixin.CustomDisplay.html" description="Personnaliser l'affichage d'un objet."/>
@@ -37,10 +37,11 @@
       <keyword name="nelson.mixin.Scalar" link="nelson.mixin.Scalar.html" description="Restreindre une classe à des instances scalaires."/>
       <keyword name="nelson.mixin.SetGet" link="nelson.mixin.SetGet.html" description="Ajouter l'accès aux propriétés par set et get à une classe handle."/>
       <keyword name="nelson.mixin.SetGetExactNames" link="nelson.mixin.SetGetExactNames.html" description="Accès set et get aux propriétés avec noms sensibles à la casse."/>
-      <keyword name="notify" link="notify.html" description="Notifie les ecouteurs d'un evenement classdef."/>
-      <keyword name="properties" link="properties.html" description="Renvoie les noms des proprietes publiques d'un objet ou d'une classe."/>
-      <keyword name="remove" link="remove.html" description="Supprimer des entrees d'un objet."/>
+      <keyword name="notify" link="notify.html" description="Notifie les écouteurs d'un événement classdef."/>
+      <keyword name="properties" link="properties.html" description="Renvoie les noms des propriétés publiques d'un objet ou d'une classe."/>
+      <keyword name="remove" link="remove.html" description="Supprimer des entrées d'un objet."/>
       <keyword name="set" link="set.html" description="Définit la valeur d'une propriété d'un objet handle."/>
+      <keyword name="setProperties" link="setProperties.html" description="Affecte des valeurs de propriétés à partir des arguments du constructeur."/>
       <keyword name="superclasses" link="superclasses.html" description="Noms des superclasses d'une classe."/>
     </section>
   </toc>

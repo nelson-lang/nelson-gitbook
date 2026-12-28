@@ -14,9 +14,9 @@ Ce module assure une validation d'entrée robuste, contribuant à prévenir les 
 
 ## Functions
 
-- [inputParser](inputParser.md) - Analyse et verifie les entrees de fonction.
+- [inputParser](inputParser.md) - Analyse et vérifie les entrées de fonction.
 - [mustBeA](mustBeA.md) - Vérifie que la valeur d'entrée appartient à l'une des classes spécifiées.
-- [mustBeBetween](mustBeBetween.md) - Valide que tous les elements sont compris dans une plage specifiee.
+- [mustBeBetween](mustBeBetween.md) - Valide que tous les éléments sont compris dans une plage spécifiée.
 - [mustBeColumn](mustBeColumn.md) - Vérifie que la valeur est un vecteur colonne ou renvoie une erreur.
 - [mustBeFile](mustBeFile.md) - Vérifie que le chemin d'entrée correspond à un fichier.
 - [mustBeFinite](mustBeFinite.md) - Vérifie que la valeur est finie ou renvoie une erreur.
@@ -46,7 +46,7 @@ Ce module assure une validation d'entrée robuste, contribuant à prévenir les 
 - [mustBePositive](mustBePositive.md) - Vérifie que la valeur est positive ou renvoie une erreur.
 - [mustBeReal](mustBeReal.md) - Vérifie que la valeur est réelle.
 - [mustBeRow](mustBeRow.md) - Vérifie que la valeur est un vecteur ligne ou renvoie une erreur.
-- [mustBeScalar](mustBeScalar.md) - Verifie que la valeur est un scalaire, sinon renvoie une erreur.
+- [mustBeScalar](mustBeScalar.md) - Vérifie que la valeur est un scalaire, sinon renvoie une erreur.
 - [mustBeScalarOrEmpty](mustBeScalarOrEmpty.md) - Vérifie que la valeur est scalaire ou vide, sinon renvoie une erreur.
 - [mustBeSorted](mustBeSorted.md) - Vérifie que les éléments d'un tableau sont triés ou signale une erreur.
 - [mustBeSparse](mustBeSparse.md) - Vérifie que la valeur est une matrice creuse (sparse) ou renvoie une erreur.
@@ -55,7 +55,7 @@ Ce module assure une validation d'entrée robuste, contribuant à prévenir les 
 - [mustBeUnderlyingType](mustBeUnderlyingType.md) - Valide que la valeur a un type sous-jacent spécifié
 - [mustBeValidVariableName](mustBeValidVariableName.md) - Vérifie que la valeur est un nom de variable valide sinon renvoie une erreur.
 - [mustBeVector](mustBeVector.md) - Vérifie que la valeur est un vecteur ou renvoie une erreur.
-- [mustBeVectorOrEmpty](mustBeVectorOrEmpty.md) - Verifie que la valeur est un vecteur ou vide, sinon renvoie une erreur.
-- [validateattributes](validateattributes.md) - Verifie les classes et attributs demandes pour un tableau.
-- [validatestring](validatestring.md) - Verifie qu'un texte correspond a une valeur autorisee.
+- [mustBeVectorOrEmpty](mustBeVectorOrEmpty.md) - Vérifie que la valeur est un vecteur ou vide, sinon renvoie une erreur.
+- [validateattributes](validateattributes.md) - Vérifie les classes et attributs demandes pour un tableau.
+- [validatestring](validatestring.md) - Vérifie qu'un texte correspond à une valeur autorisée.
 

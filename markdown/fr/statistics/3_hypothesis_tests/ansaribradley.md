@@ -1,6 +1,6 @@
 # ansaribradley
 
-Test d'Ansari-Bradley pour dispersion egale.
+Test d'Ansari-Bradley pour dispersion égale.
 
 ## 📝 Syntaxe
 
@@ -11,7 +11,7 @@ Test d'Ansari-Bradley pour dispersion egale.
 ## 📄 Description
 
 
-<b>ansaribradley</b> effectue un test non parametrique a deux echantillons pour une dispersion egale. Les vecteurs peuvent avoir des longueurs differentes. Les tableaux sont testes le long d'une dimension choisie et doivent correspondre hors de cette dimension. 
+<b>ansaribradley</b> effectue un test non paramétrique a deux échantillons pour une dispersion égale. Les vecteurs peuvent avoir des longueurs différentes. Les tableaux sont testés le long d'une dimension choisie et doivent correspondre hors de cette dimension. 
 
 Les arguments nom-valeur incluent <b>Alpha</b>, <b>Dim</b>, <b>Tail</b> et <b>Method</b>. La sortie <b>stats</b> contient <b>W</b> et <b>Wstar</b>.
 

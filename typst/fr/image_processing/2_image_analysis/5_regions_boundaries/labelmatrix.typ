@@ -2,7 +2,7 @@
 
 = labelmatrix <image_processing:2_image_analysis.5_regions_boundaries.labelmatrix>
 
-Cree une matrice d etiquettes depuis des composants connexes.
+Crée une matrice d étiquettes depuis des composants connexes.
 
 == Syntaxe
 
@@ -10,20 +10,20 @@ Cree une matrice d etiquettes depuis des composants connexes.
 
 == Argument d'entrée
 
-/ CC: Structure de composantes connexes renvoyee par bwconncomp.
+/ CC: Structure de composantes connexes renvoyée par bwconncomp.
 
 == Argument de sortie
 
-/ L: Matrice d'etiquettes avec une etiquette positive par composante.
+/ L: Matrice d'étiquettes avec une étiquette positive par composante.
 
 == Description
 
-Cree une matrice d etiquettes depuis des composants connexes.
+Crée une matrice d étiquettes depuis des composants connexes.
 
 
 == Exemple
 
-Afficher les etiquettes de composants
+Afficher les étiquettes de composants
 
 ``````matlab
 BW=false(64,64); BW(8:20,8:20)=true; BW(36:52,32:48)=true;

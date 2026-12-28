@@ -8,7 +8,7 @@ Use Nelson through MCP from an AI agent.
 
 #strong[mcpusage]; explains how to connect an MCP-capable AI agent to Nelson.
 
- Nelson runs the MCP server with #strong[mcpserver];. The AI agent is the MCP client. A local model provider such as Ollama can run the language model, but Ollama itself is not the MCP client.
+ Nelson runs the MCP server with #strong[nelson.ai.mcp.server];. The AI agent is the MCP client. A local model provider such as Ollama can run the language model, but Ollama itself is not the MCP client.
 
  The recommended executable is #strong[nelson-adv-cli];, because it can run graphical commands used by #strong[create\_nelson\_plot]; while keeping standard output reserved for MCP JSON-RPC messages.
 
@@ -23,7 +23,7 @@ Start the Nelson MCP server manually.
 
 ``````matlab
 
-nelson-adv-cli --quiet --no-ipc --no-user-startup --no-user-modules -e "mcpserver('--workspace-root=D:/work/nelson-project --nelson-display-mode=adv-cli')"
+nelson-adv-cli --quiet --no-ipc --no-user-startup --no-user-modules -e "nelson.ai.mcp.server('--workspace-root=D:/work/nelson-project --nelson-display-mode=adv-cli')"
 
 ``````
 
@@ -32,7 +32,7 @@ Register Nelson as an MCP server in Codex.
 ``````matlab
 
 # Run this once per Codex configuration. Run it again only to change the command or options.
-codex mcp add nelson -- nelson-adv-cli --quiet --no-ipc --no-user-startup --no-user-modules -e "mcpserver('--workspace-root=D:/work/nelson-project --nelson-display-mode=adv-cli')"
+codex mcp add nelson -- nelson-adv-cli --quiet --no-ipc --no-user-startup --no-user-modules -e "nelson.ai.mcp.server('--workspace-root=D:/work/nelson-project --nelson-display-mode=adv-cli')"
 
 ``````
 
@@ -55,7 +55,7 @@ Generic MCP client configuration using a local Ollama model.
         "--no-user-startup",
         "--no-user-modules",
         "-e",
-        "mcpserver('--workspace-root=D:/work/nelson-project --nelson-display-mode=adv-cli --max-output-characters=200000')"
+        "nelson.ai.mcp.server('--workspace-root=D:/work/nelson-project --nelson-display-mode=adv-cli --max-output-characters=200000')"
       ]
     }
   }
@@ -108,7 +108,7 @@ If the client cannot list tools:
 
 If the workspace or options changed:
   Update the MCP client registration.
-  In Codex, run codex mcp add again with the new mcpserver options.
+  In Codex, run codex mcp add again with the new nelson.ai.mcp.server options.
 
 If file tools are refused:
   Check --workspace-root and use paths inside that folder.
@@ -125,7 +125,7 @@ If responses are too large:
 
 == See also
 
-#nlink(<ai:mcpserver>)[mcpserver];, #nlink(<ai:mcpinfo>)[mcpinfo];.
+#nlink(<ai:nelson.ai.mcp.server>)[nelson.ai.mcp.server];, #nlink(<ai:nelson.ai.mcp.info>)[nelson.ai.mcp.info];.
 
 == History
 

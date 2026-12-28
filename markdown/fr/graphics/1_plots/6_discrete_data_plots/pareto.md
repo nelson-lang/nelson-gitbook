@@ -14,11 +14,11 @@ Afficher un diagramme de Pareto.
 ## 📄 Description
 
 
-<b>pareto</b> trie des valeurs positives ou nulles par ordre decroissant, affiche les barres et superpose une ligne cumulative. <b>threshold</b> est un scalaire entre 0 et 1 qui controle le nombre de labels tries affiches.
+<b>pareto</b> trie des valeurs positives ou nulles par ordre décroissant, affiche les barres et superpose une ligne cumulative. <b>threshold</b> est un scalaire entre 0 et 1 qui contrôle le nombre de labels triés affichés.
 
 ## 💡 Exemple
 
-Creer un diagramme de Pareto.
+Créer un diagramme de Pareto.
 
 ```matlab
 pareto([5 20 10], {'A', 'B', 'C'});

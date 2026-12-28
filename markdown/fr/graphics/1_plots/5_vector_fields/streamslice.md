@@ -14,9 +14,9 @@ Afficher la direction d'un champ vectoriel sur un plan.
 ## 📄 Description
 
 
-<b>streamslice</b> affiche la direction d'un champ vectoriel au moyen d'objets line pour les chemins de courant et les fleches de direction. 
+<b>streamslice</b> affiche la direction d'un champ vectoriel au moyen d'objets line pour les chemins de courant et les flèches de direction. 
 
-Avec deux sorties, <b>streamslice</b> retourne des tableaux de cellules de sommets de lignes de courant et de sommets de fleches au lieu de tracer.
+Avec deux sorties, <b>streamslice</b> retourne des tableaux de cellules de sommets de lignes de courant et de sommets de flèches au lieu de tracer.
 
 ## 💡 Exemple
 

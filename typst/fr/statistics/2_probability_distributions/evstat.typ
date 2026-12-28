@@ -2,7 +2,7 @@
 
 = evstat <statistics:2_probability_distributions.evstat>
 
-Moyenne et variance de la loi extreme value
+Moyenne et variance de la loi extrême value
 
 == Syntaxe
 
@@ -10,8 +10,8 @@ Moyenne et variance de la loi extreme value
 
 == Argument d'entrée
 
-/ mu: scalaire ou tableau reel : parametre de position.
-/ sigma: scalaire ou tableau positif : parametre d'echelle.
+/ mu: scalaire ou tableau réel : paramètre de position.
+/ sigma: scalaire ou tableau positif : paramètre d'échelle.
 
 == Argument de sortie
 
@@ -20,7 +20,7 @@ Moyenne et variance de la loi extreme value
 
 == Description
 
-#strong[evstat]; retourne la moyenne et la variance de la loi extreme value.
+#strong[evstat]; retourne la moyenne et la variance de la loi extrême value.
 
 
 == Exemple

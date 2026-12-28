@@ -12,6 +12,8 @@ Objet de motif de texte.
 
 #strong[pattern]; Objet de motif de texte.
 
+ Les motifs peuvent être rangés dans un tableau : #strong[p(i)]; lit des éléments, #strong[p(i) \= value]; les remplace par un motif ou un texte, et #strong[p(i) \= \[\]]; les supprime.
+
 
 == Exemple
 

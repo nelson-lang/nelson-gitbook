@@ -71,7 +71,7 @@ carries the continue predicate of a While Iterator subsystem
 
 == See also
 
-#nlink(<nflow_blocks:utility.iteratorNumber>)[iteratorNumber];, #nlink(<nflow_blocks:utility.subsystem>)[subsystem];.
+#nlink(<nflow_blocks:utility.iteratorNumber>)[iteratorNumber];, #nlink(<nflow_blocks:utility.SubSystem>)[SubSystem];.
 
 == History
 

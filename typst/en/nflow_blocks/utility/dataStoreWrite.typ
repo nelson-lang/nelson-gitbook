@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= dataStoreWrite <nflow_blocks:utility.dataStoreWrite>
+= DataStoreWrite <nflow_blocks:utility.DataStoreWrite>
 
 
-#block-icon(image("dataStoreWrite.svg"))
+#block-icon(image("DataStoreWrite.svg"))
 
 Writes its input to the named data store.
 
 == Syntax
 
-- #raw("Block type: dataStoreWrite");
+- #raw("Block type: DataStoreWrite");
 
 == Input argument
 
@@ -29,12 +29,14 @@ Writes its input to the named data store.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Utility], 
-  [Type], [#raw("dataStoreWrite");], 
+  [Type], [#raw("DataStoreWrite");], 
   [Label], [Data Store Write], 
 )
   #strong[Description];
 
- Writes the input value to the named memory #raw("DataStoreName"); declared by a #raw("dataStoreMemory"); block (a matching entry is created if none exists). The write happens in the UPDATE phase, so a #raw("dataStoreRead"); of the same name observes it on the next step. One input, no output. Native only; scalar.
+ Writes the input value to the memory #raw("DataStoreName");: the nearest #raw("DataStoreMemory"); of that name in the level of the block or in a level above it. No memory found is an error (#raw("dataStoreNotFound");). The input replaces the whole store and must have its width; another width is an error at initialization (#raw("dataStoreWidth");).
+
+ Every write of the store runs before every read of it in the same step, so a #raw("DataStoreRead"); returns the value written in that step. One input, no output.
 
  #strong[Ports];
 
@@ -64,10 +66,10 @@ Writes its input to the named data store.
 
 #table(
   columns: 2,
-  [Block type], [dataStoreWrite], 
+  [Block type], [DataStoreWrite], 
   [Family], [Utility], 
   [Rendered size], [70 x 60], 
-  [Phases], [INIT, UPDATE], 
+  [Phases], [INIT, ALGEBRAIC], 
   [Internal state or history], [yes], 
   [Signal data type], [double numeric values], 
 )
@@ -75,11 +77,10 @@ Writes its input to the named data store.
 
  
 
-- UPDATE: store\[DataStoreName\] \= u. #strong[Extended Capabilities];
+- INIT: checks the input width against the store.
+- ALGEBRAIC: store\[memory\] \= u, before every read of that store. #strong[Extended Capabilities];
 
- Native runtime only (this block is not code-generated).
-
- Code generation: supported for C and Rust.
+ Code generation: supported for C and Rust (writes the state field of its memory).
 
  #strong[Implementation Sources];
 
@@ -94,16 +95,16 @@ Writes its input to the named data store.
 
 == Example
 
-See the dataStoreMemory example, which wires a ramp through a Write.
+See the DataStoreMemory example, which wires a ramp through a Write.
 
 ``````matlab
-% See the dataStoreMemory example for a complete Memory/Write/Read wiring.
+% See the DataStoreMemory example for a complete Memory/Write/Read wiring.
 ``````
 
 
 == See also
 
-#nlink(<nflow_blocks:utility.dataStoreMemory>)[dataStoreMemory];, #nlink(<nflow_blocks:utility.dataStoreRead>)[dataStoreRead];.
+#nlink(<nflow_blocks:utility.DataStoreMemory>)[DataStoreMemory];, #nlink(<nflow_blocks:utility.DataStoreRead>)[DataStoreRead];.
 
 == History
 
@@ -111,6 +112,7 @@ See the dataStoreMemory example, which wires a ramp through a Write.
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [nearest memory up the hierarchy, no memory found and width mismatch are errors, vector stores],
 )
 
 // Author: Allan CORNET

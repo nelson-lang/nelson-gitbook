@@ -8,12 +8,15 @@ Positionne un bit à une position donnée.
 
 - #raw("r = bitset(A, pos)");
 - #raw("r = bitset(A, pos, val)");
+- #raw("r = bitset(A, pos, assumedtype)");
+- #raw("r = bitset(A, pos, val, assumedtype)");
 
 == Argument d'entrée
 
-/ A: un tableau d'entiers.
+/ A: un tableau d'entiers, ou un tableau double de valeurs entières positives ou nulles.
 / pos: la position du bit (1 est le bit de poids faible).
 / val: la valeur du bit, #strong[0]; ou #strong[1]; (par défaut #strong[1];).
+/ assumedtype: un nom de classe entière utilisé pour lire un double #strong[A]; (par défaut #strong['uint64'];).
 
 == Argument de sortie
 
@@ -24,6 +27,10 @@ Positionne un bit à une position donnée.
 #strong[r \= bitset(A, pos)]; met à #strong[1]; le bit en position #strong[pos]; de #strong[A];.
 
  #strong[r \= bitset(A, pos, val)]; met ce bit à #strong[val];.
+
+ Toutes les entrées non scalaires doivent avoir la même taille. Un #strong[val]; non nul met le bit à 1, zéro le met à 0.
+
+ Lorsque #strong[A]; est un double, le résultat est double ; les entrées single ne sont pas acceptées.
 
 
 == Exemple

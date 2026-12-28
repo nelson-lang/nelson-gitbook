@@ -9,8 +9,8 @@ Trouver les composantes connexes dans une image ou un volume binaire.
 
 ## 📥 Argument d'entrée
 
-- BW - Image ou volume binaire. Une entree numerique est au premier plan lorsque ses valeurs sont non nulles.
-- conn - Connectivite. Utiliser 4 ou 8 pour les images 2-D, et 6, 18 ou 26 pour les volumes 3-D. La valeur par defaut est la connectivite maximale.
+- BW - Image ou volume binaire. Une entrée numérique est au premier plan lorsque ses valeurs sont non nulles.
+- conn - Connectivité. Utiliser 4 ou 8 pour les images 2-D, et 6, 18 ou 26 pour les volumes 3-D. La valeur par défaut est la connectivité maximale.
 
 ## 📤 Argument de sortie
 
@@ -21,7 +21,7 @@ Trouver les composantes connexes dans une image ou un volume binaire.
 
 Trouver les composantes connexes de premier plan dans une image binaire 2-D ou un volume binaire 3-D. 
 
-La structure renvoyee contient les champs Connectivity, ImageSize, NumObjects et PixelIdxList.
+La structure renvoyée contient les champs Connectivity, ImageSize, NumObjects et PixelIdxList.
 
 ## 💡 Exemple
 

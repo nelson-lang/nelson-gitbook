@@ -1,72 +1,84 @@
 # isapprox
 
-Renvoie vrai si les arguments sont approximativement égaux, dans la précision donnée.
+Détermine l'égalité approchée, élément par élément.
 
 ## 📝 Syntaxe
 
-- res = isapprox(x1, x2)
-- res = isapprox(x1, x2, precision)
+- TF = isapprox(A, B)
+- TF = isapprox(A, B, tol)
+- TF = isapprox(A, B, 'AbsoluteTolerance', absTol)
+- TF = isapprox(A, B, 'RelativeTolerance', relTol)
+- TF = isapprox(A, B, 'AbsoluteTolerance', absTol, 'RelativeTolerance', relTol)
 
 ## 📥 Argument d'entrée
 
-- x1 - a matrix, a sparse matrix of doubles, or a multidimensional matrix.
-- x2 - a matrix, a sparse matrix of doubles, or a multidimensional matrix.
-- precision - une valeur double : 0 par défaut
+- A, B - tableaux numériques (double, single, entiers, réels ou complexes, pleins ou creux) de tailles compatibles.
+- tol - niveau de tolérance : 'verytight' (par défaut), 'tight', 'loose' ou 'veryloose'.
+- absTol - tolérance absolue : scalaire ou tableau réel fini positif ou nul, de type double ou single.
+- relTol - tolérance relative : scalaire ou tableau réel fini positif ou nul, de type double ou single, inférieur à 1.
 
 ## 📤 Argument de sortie
 
-- res - une valeur booléenne
+- TF - tableau logique : vrai là où les éléments de A et B sont approximativement égaux.
 
 ## 📄 Description
 
 
-Pour les matrices, la comparaison est effectuée en utilisant la norme de Hilbert-Schmidt (aussi appelée norme de Frobenius L2). 
+<b>TF = isapprox(A, B)</b> compare À et B élément par élément et retourne un tableau logique dont la taille est donnée par l'expansion implicite de A et B. 
 
-<b>isapprox</b> gère les nombres complexes. Dans ce cas, les parties réelles des arguments d'entrée sont comparées. Si cela échoue, la fonction renvoie false. Si cela réussit, les parties imaginaires sont comparées. 
+Deux valeurs finies a et b sont approximativement égales si abs(a - b) <= max(absTol, relTol \* max(abs(a), abs(b))). Pour des valeurs complexes, abs est le module. 
 
-Pour comparer les valeurs, NaN, Inf, -Inf et les autres valeurs sont traités séparément. Comme il est impossible de comparer des NaN entre eux, on compare les indices où NaN apparaît. Pour les valeurs infinies, on compare également les indices où Inf apparaît.
+NaN n'est jamais approximativement égal à quoi que ce soit. Inf et -Inf ne sont égaux qu'à eux-mêmes. Une valeur complexe avec une partie infinie doit être exactement égale. 
+
+Un niveau de tolérance donne la même valeur aux deux tolérances. Si A ou B est single, les valeurs simple précision sont utilisées, sinon les valeurs double précision : 
+
+- 'verytight' : 1e-15 (double), 5e-7 (single). 
+- 'tight' : 1e-12 (double), 1e-6 (single). 
+- 'loose' : 1e-8 (double), 1e-4 (single). 
+- 'veryloose' : 1e-3 (double), 1e-2 (single). 
+
+Quand les tolérances sont données par nom, une tolérance non donnée vaut 0. Un niveau de tolérance ne peut pas être combiné avec des tolérances nommées. Les noms et niveaux ne tiennent pas compte de la casse et peuvent être abrégés. 
+
+Les tableaux de tolérances s'étendent comme A et B. Le résultat est creux seulement si A et B sont tous deux creux. 
+
+Les valeurs sont comparées en double précision. Des valeurs int64 et uint64 plus grandes que flintmax en valeur absolue provoquent une erreur. 
+
+Pour vérifier que deux tableaux entiers sont approximativement égaux, utilisez all(isapprox(A, B), 'all'), ou isapproxnorm pour une comparaison fondée sur une norme.
 
 ## 💡 Exemples
 
-
+Comparaison élément par élément
 
 ```matlab
-A = pi
-B = single(pi)
-res = isapprox(A, B)
+TF = isapprox([1 2 NaN Inf], [1 2 + 1e-16 NaN Inf])
+TF = isapprox(1, [1 2; 1 1 + 1e-9])
 ```
-
+Niveaux de tolérance
 
 ```matlab
-A = pi
-B = single(pi)
-res = isapprox(A, B, 1e-4)
+isapprox(pi, pi + 1e-10)
+isapprox(pi, pi + 1e-10, 'loose')
+isapprox(pi, single(pi))
 ```
-
-
-```matlab
-A = [pi NaN]
-res = isapprox(A, A)
-```
-
+Tolérances nommées
 
 ```matlab
-A = [pi NaN]
-B = [pi + 2*eps, NaN]
-res = isapprox(A, B)
-res = isapprox(A, B, eps)
+isapprox(1, 1.5, 'AbsoluteTolerance', 0.6)
+isapprox(100, 101, 'RelativeTolerance', 0.02)
+all(isapprox(magic(3), magic(3) + 1e-6, 'AbsoluteTolerance', 1e-5), 'all')
 ```
 
 
 ## 🔗 Voir aussi
 
-[isequaln](../../elementary_functions/7_indexing_dimensions/isequaln.md), [isequal](../../elementary_functions/7_indexing_dimensions/isequal.md).
+[isequaln](../../elementary_functions/7_indexing_dimensions/isequaln.md), [isequal](../../elementary_functions/7_indexing_dimensions/isequal.md), [isapproxnorm](../../elementary_functions/7_indexing_dimensions/isapproxnorm.md), [assert_isapprox](../../assert_functions/assert_isapprox.md).
 
 ## 🕔 Historique
 
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
+| 2.0.0   | résultat élément par élément avec expansion implicite, niveaux de tolérance, AbsoluteTolerance et RelativeTolerance ; l'argument numérique de précision est supprimé. |
 
 <!--
 ## 👤 Auteur

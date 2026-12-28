@@ -11,20 +11,20 @@ Trier les lignes d'une table ou d'une timetable.
 
 == Argument d'entrée
 
-/ A: Table ou timetable d'entree.
-/ vars: Variables ou dimension des temps utilisees pour le tri.
-/ direction: Sens du tri : 'ascend' (par defaut) ou 'descend', ou un tableau de cellules ou de chaines avec un sens par variable de tri.
+/ A: Table ou timetable d'entrée.
+/ vars: Variables ou dimension des temps utilisées pour le tri.
+/ direction: Sens du tri : 'ascend' (par défaut) ou 'descend', ou un tableau de cellules ou de chaînes avec un sens par variable de tri.
 
 == Argument de sortie
 
-/ B: Table ou timetable triee.
+/ B: Table ou timetable triée.
 / I: Indices de tri.
 
 == Description
 
-#strong[sortrows]; trie les lignes d'une table selon les variables selectionnees, ou les lignes d'une timetable par temps de lignes ou variables selectionnees.
+#strong[sortrows]; trie les lignes d'une table selon les variables sélectionnées, ou les lignes d'une timetable par temps de lignes ou variables sélectionnées.
 
-Les lignes sont comparees variable apres variable. Chaque variable est triee dans l'ordre de son propre type (numerique, logique, texte, categorical, datetime, duration) ; une variable a plusieurs colonnes est comparee colonne par colonne. Les valeurs manquantes sont placees en dernier en ordre croissant comme decroissant. Les egalites conservent leur ordre d'origine.
+Les lignes sont comparées variable après variable. Chaque variable est triée dans l'ordre de son propre type (numérique, logique, texte, categorical, datetime, duration) ; une variable a plusieurs colonnes est comparée colonne par colonne. Les valeurs manquantes sont placées en dernier en ordre croissant comme décroissant. Les égalités conservent leur ordre d'origine.
 
 
 == Exemple

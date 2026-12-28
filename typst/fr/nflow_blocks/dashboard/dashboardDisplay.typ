@@ -1,64 +1,64 @@
 #import "../nelson_help.typ": *
 
-= dashboardDisplay <nflow_blocks:dashboard.dashboardDisplay>
+= DashboardDisplay <nflow_blocks:dashboard.DashboardDisplay>
 
 
-#block-icon(image("dashboardDisplay.svg"))
+#block-icon(image("DashboardDisplay.svg"))
 
-Affiche la valeur courante d un signal lie sous forme de texte.
+Affiche la valeur courante d un signal lié sous forme de texte.
 
 == Syntaxe
 
-- #raw("Block type: dashboardDisplay");
+- #raw("Block type: DashboardDisplay");
 
 == Description
 
-Affiche la valeur courante d un signal lie sous forme de texte.
+Affiche la valeur courante d un signal lié sous forme de texte.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs tableau de bord], 
-  [Type], [#raw("dashboardDisplay");], 
-  [Libelle], [Display], 
+  [Bibliothèque], [Blocs tableau de bord], 
+  [Type], [#raw("DashboardDisplay");], 
+  [Libellé], [Display], 
 )
   #strong[Description];
 
- Le bloc Display affiche la valeur instantanee du signal lie sous forme de texte, selon le format numerique choisi. Il se met a jour apres chaque pas de simulation.
+ Le bloc Display affiche la valeur instantanée du signal lié sous forme de texte, selon le format numérique choisi. Il se met à jour après chaque pas de simulation.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
- Ce bloc ne declare aucune entree.
+ Ce bloc ne déclare aucune entrée.
 
  #strong[Sortie(s)];
 
- Ce bloc ne declare aucune sortie.
+ Ce bloc ne déclare aucune sortie.
 
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
+  table.header([Paramètre], [Valeur par défaut], ),
   [#raw("LabelPosition");], [Hide], 
   [#raw("Binding");], [], 
   [#raw("ShowInitialText");], [on], 
   [#raw("Format");], [short], 
   [#raw("Alignment");], [Center], 
   [#raw("Opacity");], [1], 
-  [#raw("Layout");], [Preserve dimensions], 
+  [#raw("Layout");], [Préserve dimensions], 
   [#raw("FormatString");], [%d], 
   [#raw("GridColor");], [\[0.502, 0.502, 0.502\]], 
   [#raw("ShowGrid");], [on], 
 )
- #strong[Cles de l inspecteur];
+ #strong[Clés de l inspecteur];
 
- Ces cles serialisees sont exposees par l inspecteur du bloc.
+ Ces clés sérialisées sont exposées par l inspecteur du bloc.
 
  
 
@@ -71,33 +71,33 @@ Affiche la valeur courante d un signal lie sous forme de texte.
 - #raw("Layout");
 - #raw("FormatString");
 - #raw("GridColor");
-- #raw("ShowGrid"); #strong[Caracteristiques du bloc];
+- #raw("ShowGrid"); #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [dashboardDisplay], 
+  [Type de bloc], [DashboardDisplay], 
   [Famille], [Blocs tableau de bord], 
   [Taille graphique], [180 x 40], 
   [Phases], [INIT, AFTER\_STEP], 
-  [Traversee directe], [voir Algorithmes], 
-  [Etat ou historique interne], [oui], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [voir Algorithmes], 
+  [État ou historique interne], [oui], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- INIT reinitialise le widget a son affichage initial.
-- AFTER\_STEP echantillonne le signal lie et rafraichit l affichage.
-- Le bloc ne fait que visualiser le signal; il ne declare aucun port de signal en entree ou sortie. #strong[Capacites et limites];
+- INIT réinitialise le widget a son affichage initial.
+- AFTER\_STEP échantillonne le signal lié et rafraîchit l affichage.
+- Le bloc ne fait que visualiser le signal; il ne déclare aucun port de signal en entrée ou sortie. #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -110,7 +110,7 @@ Affiche la valeur courante d un signal lie sous forme de texte.
 
 == Voir aussi
 
-#nlink(<nflow_blocks:dashboard.dashboardEdit>)[dashboardEdit];, #nlink(<nflow_blocks:dashboard.dashboardGauge>)[dashboardGauge];, #nlink(<nflow_blocks:dashboard.dashboardHalfGauge>)[dashboardHalfGauge];, #nlink(<nflow_blocks:dashboard.dashboardKnob>)[dashboardKnob];.
+#nlink(<nflow_blocks:dashboard.Edit>)[Edit];, #nlink(<nflow_blocks:dashboard.Gauge>)[Gauge];, #nlink(<nflow_blocks:dashboard.HalfGauge>)[HalfGauge];, #nlink(<nflow_blocks:dashboard.Knob>)[Knob];.
 
 == Historique
 

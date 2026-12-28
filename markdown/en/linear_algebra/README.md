@@ -31,6 +31,8 @@ Functions for solving, analyzing, and measuring linear systems and vector or mat
 - [inv](1_linear_systems/inv.md) - Matrix inverse.
 - [kron](1_linear_systems/kron.md) - Kronecker tensor product.
 - [linsolve](1_linear_systems/linsolve.md) - Solve a linear system of equations.
+- [lscov](1_linear_systems/lscov.md) - Least-squares solution with known covariance.
+- [lsqminnorm](1_linear_systems/lsqminnorm.md) - Minimum norm least-squares solution of a linear system.
 - [null](1_linear_systems/null.md) - Null space of a matrix.
 - [orth](1_linear_systems/orth.md) - Range space of a matrix.
 - [rank](1_linear_systems/rank.md) - Rank of matrix.
@@ -52,6 +54,7 @@ Matrix factorization and plane rotation functions.
 ### Functions
 
 - [chol](2_decompositions/chol.md) - Cholesky factorization.
+- [decomposition](2_decompositions/decomposition.md) - Matrix decomposition to solve several linear systems.
 - [hess](2_decompositions/hess.md) - Hessenberg form of a square matrix.
 - [lu](2_decompositions/lu.md) - LU matrix factorization.
 - [planerot](2_decompositions/planerot.md) - Givens plane rotation.
@@ -68,8 +71,14 @@ Functions for eigenvalue, singular-value, and Schur computations.
 ### Functions
 
 - [balance](3_eigen_singular_values/balance.md) - Diagonal scaling to improve eigenvalue accuracy.
+- [cdf2rdf](3_eigen_singular_values/cdf2rdf.md) - Convert complex diagonal form to real block diagonal form.
 - [eig](3_eigen_singular_values/eig.md) - Eigenvalues and eigenvectors.
 - [eigs](3_eigen_singular_values/eigs.md) - Selected eigenvalues and eigenvectors of a sparse matrix.
+- [gsvd](3_eigen_singular_values/gsvd.md) - Generalized singular value decomposition.
+- [ordeig](3_eigen_singular_values/ordeig.md) - Eigenvalues of a matrix in Schur form.
+- [ordqz](3_eigen_singular_values/ordqz.md) - Reorder the eigenvalues of a generalized Schur decomposition.
+- [ordschur](3_eigen_singular_values/ordschur.md) - Reorder the eigenvalues of a Schur decomposition.
+- [qz](3_eigen_singular_values/qz.md) - Generalized Schur decomposition.
 - [rsf2csf](3_eigen_singular_values/rsf2csf.md) - Convert real Schur form to complex Schur form.
 - [schur](3_eigen_singular_values/schur.md) - Schur decomposition.
 - [svd](3_eigen_singular_values/svd.md) - Singular Value Decomposition.
@@ -89,8 +98,13 @@ Functions that evaluate elementary functions on matrices.
 - [logm](4_matrix_functions/logm.md) - Computes the matrix logarithm of a square matrix.
 - [pagectranspose](4_matrix_functions/pagectranspose.md) - Page-wise complex conjugate transpose.
 - [pageinv](4_matrix_functions/pageinv.md) - Page-wise matrix inverse.
+- [pagelsqminnorm](4_matrix_functions/pagelsqminnorm.md) - Page-wise minimum norm least-squares solution.
+- [pagemldivide](4_matrix_functions/pagemldivide.md) - Page-wise left matrix division.
+- [pagemrdivide](4_matrix_functions/pagemrdivide.md) - Page-wise right matrix division.
 - [pagemtimes](4_matrix_functions/pagemtimes.md) - Page-wise matrix multiplication.
 - [pagenorm](4_matrix_functions/pagenorm.md) - Page-wise matrix or vector norm.
+- [pagepinv](4_matrix_functions/pagepinv.md) - Page-wise pseudoinverse.
+- [pagesvd](4_matrix_functions/pagesvd.md) - Page-wise singular value decomposition.
 - [pagetranspose](4_matrix_functions/pagetranspose.md) - Page-wise transpose.
 - [sqrtm](4_matrix_functions/sqrtm.md) - Computes the matrix square root of a square matrix.
 
@@ -132,6 +146,7 @@ Iterative solvers for linear systems.
 - [minres](6_iterative_solvers/minres.md) - Minimum residual method for symmetric or Hermitian sparse systems.
 - [pcg](6_iterative_solvers/pcg.md) - Preconditioned conjugate gradients method.
 - [qmr](6_iterative_solvers/qmr.md) - Quasi-minimal residual method for sparse linear systems.
+- [tfqmr](6_iterative_solvers/tfqmr.md) - Transpose-free quasi-minimal residual method.
 
 ## Preconditioners
 

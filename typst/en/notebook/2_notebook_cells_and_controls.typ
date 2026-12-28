@@ -40,12 +40,12 @@ A Notebook is a sequence of #strong[blocks];. Some blocks are narrative, one run
 - #strong[Number field]; - a single number typed or stepped.
 - #strong[Drop-down]; - one value chosen from a list.
 - #strong[Check box]; and #strong[state button]; - a logical on or off.
-- #strong[Text field]; - a short text or number.
+- #strong[Text field]; - a short text, always assigned as a string.
 - #strong[Color picker]; - a colour, as an RGB triplet.
 - #strong[Date picker]; - a date, as text.
 - #strong[File browser]; - a file path.
-- #strong[Variable selector]; - an existing workspace variable, passed on under a new name.
-- #strong[Button]; - runs the cells on demand, without binding a variable. For example, a slider labelled #strong[Frequency]; bound to the variable #raw("frequency"); sets that variable each time you move it, and a cell that plots #raw("sin(frequency * x)"); redraws at once.
+- #strong[Variable selector]; - an existing workspace variable, passed on under a new name. It is applied just before the next code cell, so it can pick a variable created by a cell above it.
+- #strong[Button]; - runs the cells on demand, without binding a variable: the whole document or only its section. For example, a slider labelled #strong[Frequency]; bound to the variable #raw("frequency"); sets that variable each time you move it, and a cell that plots #raw("sin(frequency * x)"); redraws at once.
 
  #strong[A shareable view];
 

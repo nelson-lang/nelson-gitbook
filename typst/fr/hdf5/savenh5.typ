@@ -85,6 +85,7 @@ no_compression = dir([tempdir(), 'example_h5save_no_compression.nh5'])
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
+  [2.0.0], [Les variables compressées sont sauvegardées par blocs (chunks) d'au plus 512 Ko, nh5file en lit et écrit donc des parties.],
 )
 
 // Auteur: Allan CORNET

@@ -15,37 +15,37 @@ Utiliser l'API Nelson Engine pour Python.
 ## 📄 Description
 
 
-Le paquet Python <b>nelson.engine</b> demarre ou connecte un processus Nelson depuis Python et expose les fonctions Nelson comme des methodes Python. 
+Le paquet Python <b>nelson.engine</b> démarre ou connecte un processus Nelson depuis Python et expose les fonctions Nelson comme des méthodes Python. 
 
-Le paquet peut etre utilise depuis une installation Nelson ou depuis un arbre de compilation lorsque la bibliotheque engine de Nelson est disponible. Si la decouverte automatique echoue, definissez <b>NELSON\_ROOT</b> ou <b>NELSON\_ENGINE\_LIBRARY</b> avant d'importer le paquet. 
+Le paquet peut être utilisé depuis une installation Nelson ou depuis un arbre de compilation lorsque la bibliothèque engine de Nelson est disponible. Si la découverte automatique échoue, définissez <b>NELSON\_ROOT</b> ou <b>NELSON\_ENGINE\_LIBRARY</b> avant d'importer le paquet. 
 
-<b>start\_nelson</b> demarre une session Nelson possedee par Python. <b>quit</b> ou <b>close</b> ferme cette session. <b>connect\_nelson</b>s'attache a une session existante et se detache sans fermer le processus cible. 
+<b>start\_nelson</b> démarre une session Nelson possédée par Python. <b>quit</b> ou <b>close</b> ferme cette session. <b>connect\_nelson</b>s'attache à une session existante et se détache sans fermer le processus cible. 
 
-Definissez <b>background=True</b> pour demarrer ou connecter la session de maniere asynchrone. La valeur retournee est un objet <b>FutureResult</b>avec les methodes <b>result</b>, <b>done</b>, <b>cancel</b> et <b>cancelled</b>. 
+Définissez <b>background=True</b> pour démarrer ou connecter la session de manière asynchrone. La valeur retournée est un objet <b>FutureResult</b>avec les méthodes <b>result</b>, <b>done</b>, <b>cancel</b> et <b>cancelled</b>. 
 
-Utilisez <b>nargout</b> pour controler les valeurs retournees. Avec <b>nargout=0</b>, les appels retournent <b>None</b>. Avec <b>nargout=1</b>, ils retournent une valeur. Avec <b>nargout>1</b>, ils retournent un tuple. 
+Utilisez <b>nargout</b> pour contrôler les valeurs retournées. Avec <b>nargout=0</b>, les appels retournent <b>None</b>. Avec <b>nargout=1</b>, ils retournent une valeur. Avec <b>nargout>1</b>, ils retournent un tuple. 
 
-Les appels de fonctions sont synchrones par defaut. Passez <b>background=True</b> pour appeler une fonction Nelson de maniere asynchrone. L'appel retourne immediatement un <b>FutureResult</b>; utilisez <b>result(timeout=None)</b>, <b>done</b>, <b>cancel</b> et <b>cancelled</b> pour inspecter ou controler l'execution. 
+Les appels de fonctions sont synchrones par défaut. Passez <b>background=True</b> pour appeler une fonction Nelson de manière asynchrone. L'appel retourne immédiatement un <b>FutureResult</b>; utilisez <b>result(timeout=None)</b>, <b>done</b>, <b>cancel</b> et <b>cancelled</b> pour inspecter ou contrôler l'exécution. 
 
-<b>FutureResult.result(timeout)</b> leve <b>nelson.engine.TimeoutError</b> si le resultat n'est pas pret avant le timeout, <b>CancelledError</b> si l'appel a ete annule, et propage les erreurs d'execution Nelson de l'appel asynchrone. 
+<b>FutureResult.result(timeout)</b> lève <b>nelson.engine.TimeoutError</b> si le résultat n'est pas prêt avant le timeout, <b>CancelledError</b> si l'appel a été annulé, et propage les erreurs d'exécution Nelson de l'appel asynchrone. 
 
-Les echanges de donnees prennent en charge les scalaires, chaines, booleens, tableaux numeriques, classes de tableaux Nelson et tableaux NumPy lorsque NumPy est installe. Les types non pris en charge produisent des erreurs explicites au lieu d'etre convertis silencieusement. Nelson fournit un type timetable, mais sa conversion vers et depuis les objets Python n'est pas encore exposee. 
+Les échanges de données prennent en charge les scalaires, chaînes, booléens, tableaux numériques, classes de tableaux Nelson et tableaux NumPy lorsque NumPy est installé. Les types non pris en charge produisent des erreurs explicites au lieu d'être convertis silencieusement. Nelson fournit un type timetable, mais sa conversion vers et depuis les objets Python n'est pas encore exposée. 
 
-Conversions Python vers Nelson: <b>bool</b> devient logical, <b>int</b> et <b>float</b> deviennent des scalaires double, <b>complex</b> devient un double complexe, <b>str</b> devient char, les listes et tuples deviennent des tableaux double sauf s'ils contiennent des valeurs complexes, les <b>dict</b> Python avec des cles valides deviennent des structs scalaires, <b>nelson.cell</b> devient un tableau de cellules, <b>nelson.table</b> et les DataFrame pandas deviennent des tables Nelson, et <b>nelson.sparse</b>est cree avec la fonction Nelson <b>sparse</b>. Les index de DataFrame pandas qui ne sont pas le RangeIndex par defaut, y compris les valeurs DatetimeIndex, sont preserves comme noms de lignes de table Nelson et ne sont pas convertis en timetables. Les tableaux NumPy conservent les dtypes bool, entiers, flottants et complexes courants lorsque NumPy est installe. 
+Conversions Python vers Nelson: <b>bool</b> devient logical, <b>int</b> et <b>float</b> deviennent des scalaires double, <b>complex</b> devient un double complexe, <b>str</b> devient char, les listes et tuples deviennent des tableaux double sauf s'ils contiennent des valeurs complexes, les <b>dict</b> Python avec des clés valides deviennent des structs scalaires, <b>nelson.cell</b> devient un tableau de cellules, <b>nelson.table</b> et les DataFrame pandas deviennent des tables Nelson, et <b>nelson.sparse</b>est créé avec la fonction Nelson <b>sparse</b>. Les index de DataFrame pandas qui ne sont pas le RangeIndex par défaut, y compris les valeurs DatetimeIndex, sont préservés comme noms de lignes de table Nelson et ne sont pas convertis en timetables. Les tableaux NumPy conservent les dtypes bool, entiers, flottants et complexes courants lorsque NumPy est installé. 
 
-Conversions Nelson vers Python: les tableaux char deviennent <b>nelson.char</b>, les tableaux denses numeriques et logical deviennent des objets tableaux Python Nelson, les tableaux complexes conservent leurs parties reelle et imaginaire, et les matrices sparse deviennent <b>nelson.sparse</b>. Les structs scalaires deviennent <b>nelson.struct</b>, les tableaux de cellules deviennent <b>nelson.cell</b>, et les tables deviennent des DataFrame pandas si pandas est installe ou <b>nelson.table</b> sinon. Les lectures sparse utilisent un chemin de compatibilite base sur <b>full</b> lorsque la serialisation IPC sparse directe n'est pas disponible. Les tableaux de structs non scalaires, les graphiques et autres handles d'objets surs sont retournes comme des valeurs <b>nelson.engine.NelsonObject</b> qui peuvent etre repassees au meme moteur, par exemple pour selectionner ou fermer une figure. Les handles d'objets fournissent aussi des methodes pratiques <b>get</b> et <b>set</b> pour les proprietes Nelson lorsque l'objet Nelson sous-jacent les prend en charge. 
+Conversions Nelson vers Python: les tableaux char deviennent <b>nelson.char</b>, les tableaux denses numériques et logical deviennent des objets tableaux Python Nelson, les tableaux complexes conservent leurs parties réelle et imaginaire, et les matrices sparse deviennent <b>nelson.sparse</b>. Les structs scalaires deviennent <b>nelson.struct</b>, les tableaux de cellules deviennent <b>nelson.cell</b>, et les tables deviennent des DataFrame pandas si pandas est installé ou <b>nelson.table</b> sinon. Les lectures sparse utilisent un chemin de compatibilité base sur <b>full</b> lorsque la sérialisation IPC sparse directe n'est pas disponible. Les tableaux de structs non scalaires, les graphiques et autres handles d'objets sûrs sont retournés comme des valeurs <b>nelson.engine.NelsonObject</b> qui peuvent être repassées au même moteur, par exemple pour sélectionner ou fermer une figure. Les handles d'objets fournissent aussi des méthodes pratiques <b>get</b> et <b>set</b> pour les propriétés Nelson lorsque l'objet Nelson sous-jacent les prend en charge. 
 
-Pas encore completement pris en charge: conversion des tableaux de structs non scalaires en objets mapping Python natifs, imbrication profonde de tables, et dispatch direct arbitraire de methodes d'objets depuis Python. La conversion timetable vers et depuis les objets Python n'est pas encore exposee. Les dictionnaires Python dont les cles ne sont pas des noms de champs valides sont transferes via la construction de dictionnaires Nelson lors d'une affectation au workspace. Les conversions d'objets non prises en charge produisent des erreurs explicites ou retournent des handles d'objets Nelson lorsqu'une conversion sure n'est pas disponible. 
+Pas encore complètement pris en charge: conversion des tableaux de structs non scalaires en objets mapping Python natifs, imbrication profonde de tables, et dispatch direct arbitraire de méthodes d'objets depuis Python. La conversion timetable vers et depuis les objets Python n'est pas encore exposée. Les dictionnaires Python dont les clés ne sont pas des noms de champs valides sont transférés via la construction de dictionnaires Nelson lors d'une affectation au workspace. Les conversions d'objets non prises en charge produisent des erreurs explicites ou retournent des handles d'objets Nelson lorsqu'une conversion sure n'est pas disponible. 
 
-Les workflows de tables peuvent souvent etre adaptes en convertissant les donnees tabulaires en tableaux pris en charge avant de traverser la frontiere engine. Par exemple, triez ou filtrez les valeurs dans des listes Python, puis repassez les donnees numeriques selectionnees sous forme de tableaux <b>nelson.double</b> pour les calculs ou les graphiques Nelson. 
+Les workflows de tables peuvent souvent être adaptés en convertissant les données tabulaires en tableaux pris en charge avant de traverser la frontière engine. Par exemple, triez ou filtrez les valeurs dans des listes Python, puis repassez les données numériques sélectionnées sous forme de tableaux <b>nelson.double</b> pour les calculs ou les graphiques Nelson. 
 
-Les classes de tableaux Nelson incluent <b>nelson.double</b>, <b>nelson.single</b>, les tableaux entiers signes et non signes, <b>nelson.logical</b>, <b>nelson.sparse</b> et <b>nelson.char</b>. Les tableaux utilisent l'indexation Python a base zero et preservent le stockage column-major de Nelson pour les transferts vers le moteur. 
+Les classes de tableaux Nelson incluent <b>nelson.double</b>, <b>nelson.single</b>, les tableaux entiers signes et non signes, <b>nelson.logical</b>, <b>nelson.sparse</b> et <b>nelson.char</b>. Les tableaux utilisent l'indexation Python a base zéro et préservent le stockage column-major de Nelson pour les transferts vers le moteur. 
 
-Le paquet <b>nelson.engine</b> demarre ou se connecte a un processus Nelson separe. Pour le cas intra-processus, lorsque Python est execute depuis Nelson avec <b>pyrun</b> ou <b>pyrunfile</b>, un handle de fonction Nelson peut etre encapsule en appelable Python avec <b>pyfunction</b> puis rappele de maniere synchrone depuis le code Python (par exemple comme scoreur, noyau ou transformateur scikit-learn). Ce rappel est mono-thread et requiert <b>n\_jobs=1</b>.
+Le paquet <b>nelson.engine</b> démarre ou se connecte a un processus Nelson sépare. Pour le cas intra-processus, lorsque Python est exécuté depuis Nelson avec <b>pyrun</b> ou <b>pyrunfile</b>, un handle de fonction Nelson peut être encapsulé en appelable Python avec <b>pyfunction</b> puis rappele de manière synchrone depuis le code Python (par exemple comme scoreur, noyau ou transformateur scikit-learn). Ce rappel est mono-thread et requiert <b>n\_jobs=1</b>.
 
 ## 💡 Exemples
 
-Demarrer Nelson, appeler une fonction et fermer la session.
+Démarrer Nelson, appeler une fonction et fermer la session.
 
 ```matlab
 import nelson.engine
@@ -54,7 +54,7 @@ eng = nelson.engine.start_nelson()
 print(eng.sqrt(4.0))
 eng.quit()
 ```
-Appeler une fonction Nelson de maniere asynchrone.
+Appeler une fonction Nelson de manière asynchrone.
 
 ```matlab
 import nelson.engine
@@ -66,7 +66,7 @@ if not future.done():
 print(ret)
 eng.quit()
 ```
-Evaluer des commandes et echanger des variables du workspace.
+Évaluer des commandes et échanger des variables du workspace.
 
 ```matlab
 import nelson
@@ -122,7 +122,7 @@ paths = eng.genpath(r"C:\work\myproject")
 eng.addpath(paths, nargout=0)
 eng.quit()
 ```
-Appeler une fonction utilisateur apres avoir ajoute son dossier au path Nelson.
+Appeler une fonction utilisateur après avoir ajouté son dossier au path Nelson.
 
 ```matlab
 import nelson.engine
@@ -132,7 +132,7 @@ eng.addpath(r"C:\work\nelson_functions", nargout=0)
 result = eng.myfunction(10.0, nargout=1)
 eng.quit()
 ```
-Executer un script. Les scripts utilisent normalement nargout=0.
+Exécuter un script. Les scripts utilisent normalement nargout=0.
 
 ```matlab
 import nelson.engine
@@ -161,7 +161,7 @@ except ImportError:
 
 eng.quit()
 ```
-Trier des donnees dans Python et les tracer avec Nelson.
+Trier des données dans Python et les tracer avec Nelson.
 
 ```matlab
 import nelson

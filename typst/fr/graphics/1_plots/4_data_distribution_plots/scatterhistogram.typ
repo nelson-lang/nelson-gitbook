@@ -13,14 +13,14 @@ Affiche un nuage de points avec histogrammes marginaux.
 
 == Description
 
-#strong[scatterhistogram]; cree un nuage de points et affiche les histogrammes des distributions x et y.
+#strong[scatterhistogram]; crée un nuage de points et affiche les histogrammes des distributions x et y.
 
- L'objet retourne a le type #strong[scatterhistogram];. Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.scatterhistogram.properties>)[proprietes de scatterhistogram]; pour la liste complete des proprietes.
+ L'objet retourne à le type #strong[scatterhistogram];. Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.scatterhistogram.properties>)[proprietes de scatterhistogram]; pour la liste complète des propriétés.
 
 
 == Exemple
 
-Creer un nuage avec histogrammes marginaux.
+Créer un nuage avec histogrammes marginaux.
 
 ``````matlab
 rng(0);

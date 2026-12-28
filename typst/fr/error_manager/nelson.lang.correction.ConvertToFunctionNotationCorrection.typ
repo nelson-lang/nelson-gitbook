@@ -10,7 +10,7 @@ Corrige une erreur en convertissant vers la notation fonction.
 
 == Argument d'entrée
 
-/ method: nom de methode qui doit etre appelee avec la notation fonction.
+/ method: nom de méthode qui doit être appelée avec la notation fonction.
 
 == Argument de sortie
 
@@ -18,11 +18,11 @@ Corrige une erreur en convertissant vers la notation fonction.
 
 == Description
 
-Utilisez les objets #strong[nelson.lang.correction.ConvertToFunctionNotationCorrection]; dans les classes dont les methodes ne doivent pas etre appelees avec la notation point.
+Utilisez les objets #strong[nelson.lang.correction.ConvertToFunctionNotationCorrection]; dans les classes dont les méthodes ne doivent pas être appelées avec la notation point.
 
- #strong[correction \= nelson.lang.correction.ConvertToFunctionNotationCorrection(method)]; cree une correction qui suggere de convertir la notation point en notation fonction pour appeler #strong[method];.
+ #strong[correction \= nelson.lang.correction.ConvertToFunctionNotationCorrection(method)]; crée une correction qui suggere de convertir la notation point en notation fonction pour appeler #strong[method];.
 
- La propriete en lecture seule #strong[Method]; contient le nom de la methode.
+ La propriété en lecture seule #strong[Method]; contient le nom de la méthode.
 
 
 == Exemple

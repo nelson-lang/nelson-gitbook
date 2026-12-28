@@ -18,7 +18,7 @@ Calcule exp(x) - 1.
 
 == Description
 
-#strong[expm1]; calcule exp(X) - 1 element par element.
+#strong[expm1]; calcule exp(X) - 1 élément par élément.
 
 
 == Exemple

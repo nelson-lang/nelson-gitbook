@@ -2,7 +2,7 @@
 
 = tsdata.event <time:8_timeseries.tsdata.event>
 
-Fonction pour objets de serie temporelle.
+Fonction pour objets de série temporelle.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Fonction pour objets de serie temporelle.
 
 == Description
 
-#strong[event]; opere sur les objets timeseries, tscollection ou les metadonnees tsdata.
+#strong[event]; opère sur les objets timeseries, tscollection ou les métadonnées tsdata.
 
 
 == Exemple

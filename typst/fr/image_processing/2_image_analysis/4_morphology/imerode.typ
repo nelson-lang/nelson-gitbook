@@ -10,8 +10,8 @@ Erode une image ou un volume binaire ou en niveaux de gris.
 
 == Argument d'entrée
 
-/ I: Image binaire ou en niveaux de gris d'entree, ou volume 3-D.
-/ SE: Structure d'element structurant ou voisinage logique.
+/ I: Image binaire ou en niveaux de gris d'entrée, ou volume 3-D.
+/ SE: Structure d'élément structurant ou voisinage logique.
 
 == Argument de sortie
 
@@ -19,12 +19,12 @@ Erode une image ou un volume binaire ou en niveaux de gris.
 
 == Description
 
-Erode une image binaire ou en niveaux de gris. Avec un element structurant 3-D, imerode erode un volume 3-D.
+Erode une image binaire ou en niveaux de gris. Avec un élément structurant 3-D, imerode erode un volume 3-D.
 
 
 == Exemple
 
-Eroder une image binaire
+Éroder une image binaire
 
 ``````matlab
 BW=false(64,64); BW(20:44,20:44)=true;

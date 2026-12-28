@@ -2,7 +2,7 @@
 
 = fitrensemble <statistics:5_regression.fitrensemble>
 
-Ajuste un modele de regression d'ensemble.
+Ajuste un modèle de régression d'ensemble.
 
 == Syntaxe
 
@@ -12,9 +12,9 @@ Ajuste un modele de regression d'ensemble.
 
 == Description
 
-#strong[fitrensemble]; cree un objet #strong[RegressionEnsemble]; a partir de predicteurs numeriques #strong[X]; et de la reponse numerique #strong[Y];.
+#strong[fitrensemble]; crée un objet #strong[RegressionEnsemble]; à partir de prédicteurs numériques #strong[X]; et de la réponse numérique #strong[Y];.
 
- L'implementation actuelle prend en charge les ensembles #strong[Bag]; et #strong[LSBoost]; d'apprenants arbre. Les arguments nom-valeur incluent #strong[Method];, #strong[Learners];, #strong[NumLearningCycles];, #strong[LearnRate];, #strong[MaxNumSplits];, #strong[MinLeafSize];, #strong[MinParentSize];, #strong[PredictorNames]; et #strong[ResponseName];.
+ L'implémentation actuelle prend en charge les ensembles #strong[Bag]; et #strong[LSBoost]; d'apprenants arbre. Les arguments nom-valeur incluent #strong[Method];, #strong[Learners];, #strong[NumLearningCycles];, #strong[LearnRate];, #strong[MaxNumSplits];, #strong[MinLeafSize];, #strong[MinParentSize];, #strong[PredictorNames]; et #strong[ResponseName];.
 
 
 == Exemple

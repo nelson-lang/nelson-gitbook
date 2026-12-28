@@ -43,4 +43,5 @@ The module also supports session logging and workspace load/save operations for 
 - [stdin](stdin.md) - File identifier of the standard input stream.
 - [stdout](stdout.md) - File identifier of the standard output stream.
 - [textscan](textscan.md) - Read formatted data from a character vector, string or file.
+- [writelines](writelines.md) - Write lines of text to a file.
 

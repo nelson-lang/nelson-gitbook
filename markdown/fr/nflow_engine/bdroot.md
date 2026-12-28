@@ -27,7 +27,7 @@ Renvoie le modèle de plus haut niveau d'un chemin de bloc.
 
 ```matlab
 new_system('demo');
-add_block('nflow/math/gain', 'demo/Gain');
+add_block('nflow/math/Gain', 'demo/Gain');
 root = bdroot('demo/Gain')
 bdclose('demo');
 ```

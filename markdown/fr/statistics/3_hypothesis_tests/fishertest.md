@@ -11,7 +11,7 @@ Test exact de Fisher pour un tableau 2 par 2.
 ## 📄 Description
 
 
-<b>fishertest</b> effectue le test exact de Fisher pour un tableau de contingence 2 par 2. L'entree peut etre une matrice numerique ou une table contenant des effectifs entiers non negatifs. 
+<b>fishertest</b> effectue le test exact de Fisher pour un tableau de contingence 2 par 2. L'entrée peut être une matrice numérique ou une table contenant des effectifs entiers non négatifs. 
 
 Les arguments nom-valeur incluent <b>Alpha</b> et <b>Tail</b>. La sortie <b>stats</b> contient <b>OddsRatio</b> et <b>ConfidenceInterval</b>.
 

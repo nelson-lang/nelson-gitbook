@@ -2,7 +2,7 @@
 
 = asserts.notEqual <assert_functions:asserts.notEqual>
 
-Verifie que deux valeurs ne sont pas egales.
+Vérifie que deux valeurs ne sont pas égales.
 
 == Syntaxe
 
@@ -11,19 +11,19 @@ Verifie que deux valeurs ne sont pas egales.
 
 == Argument d'entrée
 
-/ computed: Valeur calculee.
-/ expected: Valeur qui ne doit pas etre egale a computed.
+/ computed: Valeur calculée.
+/ expected: Valeur qui ne doit pas être égale à computed.
 
 == Argument de sortie
 
-/ res: true si l'assertion reussit, false sinon.
-/ msg: message d'echec de l'assertion, vide en cas de succes.
+/ res: true si l'assertion réussit, false sinon.
+/ msg: message d'échec de l'assertion, vide en cas de succès.
 
 == Description
 
-L'assertion reussit lorsque asserts.isequal echouerait.
+L'assertion réussit lorsque asserts.isequal échouerait.
 
- Elle sert aux controles negatifs d'egalite dans les tests.
+ Elle sert aux contrôles négatifs d'égalité dans les tests.
 
 
 == Exemples

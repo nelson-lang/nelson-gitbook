@@ -2,7 +2,7 @@
 
 = odeEvent <ode_solvers:odeEvent>
 
-Description d'evenement pour le flux objet EDO.
+Description d'événement pour le flux objet EDO.
 
 == Syntaxe
 
@@ -11,24 +11,24 @@ Description d'evenement pour le flux objet EDO.
 
 == Description
 
-#strong[odeEvent]; stocke une fonction d'evenement et sa politique pour le flux objet #strong[ode];.
+#strong[odeEvent]; stocke une fonction d'événement et sa politique pour le flux objet #strong[ode];.
 
  
 
 #table(
   columns: 3,
-  [Objet], [Role], [Utilise par], 
-  [#strong[odeEvent];], [Stocke une definition reutilisable pour le workflow objet #strong[ode];.], [La propriete correspondante de #strong[ode]; et #strong[solve];.], 
-  [Validation], [Verifie les noms et formes supportes au moment de la construction.], [Les tests et erreurs restent explicites avant integration.], 
+  [Objet], [Rôle], [Utilisé par], 
+  [#strong[odeEvent];], [Stocke une définition reutilisable pour le workflow objet #strong[ode];.], [La propriété correspondante de #strong[ode]; et #strong[solve];.], 
+  [Validation], [Vérifie les noms et formes supportés au moment de la construction.], [Les tests et erreurs restent explicites avant intégration.], 
 )
- #strong[EventFcn]; peut retourner seulement les valeurs d'evenement. Dans ce cas #strong[Direction]; controle le sens de croisement et #strong[Response]; controle si le solveur continue ou s'arrete. Les fonctions d'evenement historiques qui retournent valeur, drapeaux terminaux et direction sont aussi acceptees. Ces trois sorties doivent contenir le meme nombre d'elements finis.
+ #strong[EventFcn]; peut retourner seulement les valeurs d'événement. Dans ce cas #strong[Direction]; contrôle le sens de croisement et #strong[Response]; contrôle si le solveur continue ou s'arrête. Les fonctions d'événement historiques qui retournent valeur, drapeaux terminaux et direction sont aussi acceptées. Ces trois sorties doivent contenir le même nombre d'éléments finis.
 
- #strong[Direction]; accepte #strong[both];, #strong[increasing]; ou #strong[decreasing];. #strong[Response]; accepte #strong[proceed];, #strong[stop]; ou #strong[callback];. Quand #strong[Response]; vaut #strong[callback];, #strong[CallbackFcn]; est appelee avec le temps d'evenement, la solution d'evenement, l'indice d'evenement et les parametres optionnels du probleme. Elle peut retourner un drapeau d'arret scalaire et une solution d'evenement mise a jour.
+ #strong[Direction]; accepte #strong[both];, #strong[increasing]; ou #strong[decreasing];. #strong[Response]; accepte #strong[proceed];, #strong[stop]; ou #strong[callback];. Quand #strong[Response]; vaut #strong[callback];, #strong[CallbackFcn]; est appelée avec le temps d'événement, la solution d'événement, l'indice d'événement et les paramètres optionnels du problème. Elle peut retourner un drapeau d'arrêt scalaire et une solution d'événement mise à jour.
 
 
 == Exemples
 
-Arreter quand la solution atteint un demi.
+Arrêter quand la solution atteint un demi.
 
 ``````matlab
 E = odeEvent('EventFcn', @(t,y) y - 0.5, ...
@@ -38,7 +38,7 @@ problem = ode('ODEFcn', @(t,y) 1, 'InitialValue', 0, 'EventDefinition', E);
 result = solve(problem, 0, 1)
 ``````
 
-Appeler un callback au point d'evenement.
+Appeler un callback au point d'événement.
 
 ``````matlab
 function [stop, y] = myEventCallback(t, y, index)

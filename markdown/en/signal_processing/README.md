@@ -105,12 +105,13 @@ Filter design, analysis, conversion, and implementation functions.
 - [filtord](4_digital_filters/filtord.md) - Digital filter order.
 - [fir1](4_digital_filters/fir1.md) - Window-based FIR filter design.
 - [fir2](4_digital_filters/fir2.md) - Frequency sampling FIR filter design.
+- [freqspace](4_digital_filters/freqspace.md) - Frequency spacing for frequency responses.
 - [freqz](4_digital_filters/freqz.md) - Frequency response of a digital filter.
 - [grpdelay](4_digital_filters/grpdelay.md) - Group delay of a digital filter.
 - [impz](4_digital_filters/impz.md) - Impulse response of a digital filter.
 - [impzlength](4_digital_filters/impzlength.md) - Length estimate for an impulse response.
 - [isfir](4_digital_filters/isfir.md) - Determine whether a digital filter is FIR.
-- [isstable](4_digital_filters/isstable.md) - Determine whether a digital filter is stable.
+- [isstable](4_digital_filters/isstable.md) - Determine whether a digital filter or a model is stable.
 - [phasez](4_digital_filters/phasez.md) - Phase response of a digital filter.
 - [sos2tf](4_digital_filters/sos2tf.md) - Convert second-order sections to transfer function coefficients.
 - [sos2zp](4_digital_filters/sos2zp.md) - Convert second-order sections to zero-pole-gain form.

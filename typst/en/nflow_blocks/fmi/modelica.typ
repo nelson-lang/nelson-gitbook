@@ -20,4 +20,4 @@ The #strong[Modelica]; block references inline #strong[source]; or a Modelica #s
  
 == See also
 
-#nlink(<nflow_fmi:modelicaToFmu>)[modelicaToFmu];.
+#nlink(<nflow_fmi:NFlow.modelica.toFmu>)[NFlow.modelica.toFmu];.

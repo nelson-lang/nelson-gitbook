@@ -30,6 +30,10 @@ Create elapsed time durations.
 
  #strong[duration.empty(m, n, ...)]; returns an empty duration array. A comparison with #strong[missing]; is false (#strong[\~\=]; is true), as with a #strong[NaN]; duration.
 
+ An empty or missing text gives #strong[NaN];: #strong[d(2) \= '']; replaces the element by #strong[NaN];, and #strong[d(2) \= \[\]]; deletes it. The texts #strong[NaN];, #strong[Inf]; and #strong[-Inf]; are accepted.
+
+ A text is converted by comparisons (#strong[d \=\= '00:00:02'];) and by #strong[isequal];, #strong[min];, #strong[max];, #strong[mod];, #strong[rem];, #strong[ismember];, and the set functions. In an array of texts, an invalid text gives #strong[NaN]; when at least one other text is valid. A #strong[double]; value is a number of days. The default step of #strong[d1:d2]; is one day.
+
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 
 

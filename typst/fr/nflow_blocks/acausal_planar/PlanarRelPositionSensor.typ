@@ -5,7 +5,7 @@
 
 #block-icon(image("PlanarRelPositionSensor.svg"))
 
-Position relative du point du repere a moins le point du repere b selon l axe choisi (x, y).
+Position relative du point du repère à moins le point du repère b selon l axe choisi (x, y).
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Position relative du point du repere a moins le point du repere b selon l axe ch
 
 == Argument d'entrée
 
-/ broches physiques: 2 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Position relative du point du repere a moins le point du repere b selon l axe ch
 
 == Description
 
-Composant acausal (Planaire (acausal)). Position relative du point du repere a moins le point du repere b selon l axe choisi (x, y).
+Composant acausal (Planaire (acausal)). Position relative du point du repère à moins le point du repère b selon l axe choisi (x, y).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Planaire (acausal)], 
+  [Bibliothèque], [Planaire (acausal)], 
   [Type], [#raw("PlanarRelPositionSensor");], 
-  [Libelle], [PlanarRelPositionSensor], 
-  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de reference #raw("dae"); (algebro-differentiel) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [PlanarRelPositionSensor], 
+  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de référence #raw("dae"); (algébro-différentiel) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

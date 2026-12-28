@@ -29,7 +29,7 @@ The handle is a reference-style value that can be passed to <b>get\_param</b> an
 
 ```matlab
 new_system('demo');
-add_block('nflow/math/gain', 'demo/Gain');
+add_block('nflow/math/Gain', 'demo/Gain');
 set_param('demo/Gain', 'Gain', '2');
 % In the editor, gcbh() returns the handle of the selected block.
 % The same handle is available by path with get_param(path, 'Handle'):

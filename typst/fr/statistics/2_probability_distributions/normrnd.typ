@@ -2,7 +2,7 @@
 
 = normrnd <statistics:2_probability_distributions.normrnd>
 
-Nombres aleatoires normaux
+Nombres aléatoires normaux
 
 == Syntaxe
 
@@ -12,19 +12,19 @@ Nombres aleatoires normaux
 
 == Argument d'entrée
 
-/ mu: scalaire reel ou tableau : moyenne.
-/ sigma: scalaire reel ou tableau : ecart-type.
+/ mu: scalaire réel ou tableau : moyenne.
+/ sigma: scalaire réel ou tableau : écart-type.
 / sz: vecteur de taille ou scalaires de taille pour la sortie.
 
 == Argument de sortie
 
-/ r: tableau : valeurs aleatoires.
+/ r: tableau : valeurs aléatoires.
 
 == Description
 
-#strong[normrnd]; genere des nombres aleatoires selon des lois normales avec le generateur global de Nelson.
+#strong[normrnd]; génère des nombres aléatoires selon des lois normales avec le générateur global de Nelson.
 
- Les parametres scalaires sont etendus a la taille demandee. Les ecarts-types negatifs produisent des valeurs NaN.
+ Les paramètres scalaires sont étendus a la taille demandée. Les écarts-types négatifs produisent des valeurs NaN.
 
 
 == Exemple

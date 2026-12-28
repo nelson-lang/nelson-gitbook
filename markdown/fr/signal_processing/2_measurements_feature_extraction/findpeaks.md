@@ -71,7 +71,7 @@ Retourner les largeurs et les prominences
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.15.0   | version initiale |
-| 2.0.0   | exemples de documentation executables en CLI |
+| 2.0.0   | exemples de documentation exécutables en CLI |
 
 <!--
 ## 👤 Auteur

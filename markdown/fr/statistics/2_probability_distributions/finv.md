@@ -1,6 +1,6 @@
 # finv
 
-Fonction de repartition inverse F
+Fonction de répartition inverse F
 
 ## 📝 Syntaxe
 
@@ -8,18 +8,18 @@ Fonction de repartition inverse F
 
 ## 📥 Argument d'entrée
 
-- p - tableau numerique reel : probabilites.
-- v1 - tableau numerique reel positif ou scalaire : degres de liberte du numerateur.
-- v2 - tableau numerique reel positif ou scalaire : degres de liberte du denominateur.
+- p - tableau numérique réel : probabilités.
+- v1 - tableau numérique réel positif ou scalaire : degrés de liberté du numérateur.
+- v2 - tableau numérique réel positif ou scalaire : degrés de liberté du dénominateur.
 
 ## 📤 Argument de sortie
 
-- x - valeurs inverses de queue inferieure de la distribution F.
+- x - valeurs inversés de queue inférieure de la distribution F.
 
 ## 📄 Description
 
 
-<b>finv</b> calcule les probabilites inverses de queue inferieure de la distribution F.
+<b>finv</b> calcule les probabilités inversés de queue inférieure de la distribution F.
 
 ## 💡 Exemple
 

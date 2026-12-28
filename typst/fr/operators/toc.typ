@@ -9,6 +9,7 @@
   - #nlink(<operators:bitget>)[bitget]
   - #nlink(<operators:bitor>)[bitor]
   - #nlink(<operators:bitset>)[bitset]
+  - #nlink(<operators:bitshift>)[bitshift]
   - #nlink(<operators:bitxor>)[bitxor]
   - #nlink(<operators:cat>)[cat]
   - #nlink(<operators:colon>)[colon]

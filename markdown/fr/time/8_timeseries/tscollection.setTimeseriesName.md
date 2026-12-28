@@ -1,6 +1,6 @@
 # tscollection.setTimeseriesName
 
-Fonction pour objets de serie temporelle.
+Fonction pour objets de série temporelle.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Fonction pour objets de serie temporelle.
 ## 📄 Description
 
 
-<b>setTimeseriesName</b> opere sur les objets timeseries ou tscollection.
+<b>setTimeseriesName</b> opère sur les objets timeseries ou tscollection.
 
 ## 💡 Exemple
 

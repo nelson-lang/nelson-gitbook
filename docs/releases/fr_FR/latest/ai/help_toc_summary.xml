@@ -4,12 +4,22 @@
     <module>ai</module>
     <section name="Intégration IA et MCP.">
       <chapter_description/>
-      <keyword name="aiask" link="aiask.html" description="Interroge un fournisseur IA externe depuis Nelson."/>
-      <keyword name="aimodels" link="aimodels.html" description="Liste les modeles disponibles chez un fournisseur IA."/>
-      <keyword name="aioptions" link="aioptions.html" description="Cree les options pour les requetes a un fournisseur IA."/>
-      <keyword name="mcpinfo" link="mcpinfo.html" description="Retourne les informations du serveur MCP Nelson."/>
-      <keyword name="mcpserver" link="mcpserver.html" description="Demarre le serveur MCP Nelson sur l'entree et la sortie standard."/>
       <keyword name="mcpusage" link="mcpusage.html" description="Utiliser Nelson via MCP depuis un agent IA."/>
+      <keyword name="nelson.ai.acp.permissionMode" link="nelson.ai.acp.permissionMode.html" description="Lit ou définit le mode de permission d'accès aux fichiers de l'assistant."/>
+      <keyword name="nelson.ai.agent" link="nelson.ai.agent.html" description="Execute une boucle d'assistant agentique capable d'appeler des outils Nelson."/>
+      <keyword name="nelson.ai.ask" link="nelson.ai.ask.html" description="Interroge un fournisseur IA externe depuis Nelson."/>
+      <keyword name="nelson.ai.attachImage" link="nelson.ai.attachImage.html" description="Attache une image aux options IA pour un modèle de vision."/>
+      <keyword name="nelson.ai.isAssistantEnabled" link="nelson.ai.isAssistantEnabled.html" description="Vrai lorsque l'interface de l'assistant IA est activee."/>
+      <keyword name="nelson.ai.marketplace.install" link="nelson.ai.marketplace.install.html" description="Installe un paquet de compétence de l'assistant."/>
+      <keyword name="nelson.ai.marketplace.installed" link="nelson.ai.marketplace.installed.html" description="Liste les paquets de compétence installés de l'assistant."/>
+      <keyword name="nelson.ai.marketplace.remove" link="nelson.ai.marketplace.remove.html" description="Supprime un paquet de compétence installé de l'assistant."/>
+      <keyword name="nelson.ai.marketplace.search" link="nelson.ai.marketplace.search.html" description="Recherche dans le catalogue de la marketplace de compétences."/>
+      <keyword name="nelson.ai.mcp.call" link="nelson.ai.mcp.call.html" description="Appelle un outil de l'assistant Nelson dans la session courante."/>
+      <keyword name="nelson.ai.mcp.info" link="nelson.ai.mcp.info.html" description="Retourne les informations du serveur MCP Nelson."/>
+      <keyword name="nelson.ai.mcp.server" link="nelson.ai.mcp.server.html" description="Démarre le serveur MCP Nelson sur l'entrée et la sortie standard."/>
+      <keyword name="nelson.ai.models" link="nelson.ai.models.html" description="Liste les modèles disponibles chez un fournisseur IA."/>
+      <keyword name="nelson.ai.options" link="nelson.ai.options.html" description="Crée les options pour les requêtes a un fournisseur IA."/>
+      <keyword name="nelson.ai.skills" link="nelson.ai.skills.html" description="Liste les compétences disponibles de l'assistant."/>
     </section>
   </toc>
 </help_summary>

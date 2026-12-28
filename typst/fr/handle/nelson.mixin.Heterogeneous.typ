@@ -10,11 +10,11 @@ Autoriser des tableaux mélangeant des classes apparentées.
 
 == Argument d'entrée
 
-/ obj: objet d'une classe derivee de nelson.mixin.Heterogeneous.
+/ obj: objet d'une classe dérivée de nelson.mixin.Heterogeneous.
 
 == Argument de sortie
 
-/ obj: objet pouvant participer a un tableau heterogene.
+/ obj: objet pouvant participer a un tableau hétérogène.
 
 == Description
 

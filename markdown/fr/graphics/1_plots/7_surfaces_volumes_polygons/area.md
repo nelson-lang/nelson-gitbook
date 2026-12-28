@@ -1,6 +1,6 @@
 # area
 
-Creer des graphes d'aires.
+Créer des graphes d'aires.
 
 ## 📝 Syntaxe
 
@@ -13,9 +13,9 @@ Creer des graphes d'aires.
 
 ## 📥 Argument d'entrée
 
-- X - Coordonnees x.
-- Y - Donnees d'aire. Les colonnes d'une matrice creent des objets area empiles.
-- basevalue - Valeur de base. Par defaut : 0.
+- X - Coordonnées x.
+- Y - Données d'aire. Les colonnes d'une matrice créent des objets area empiles.
+- basevalue - Valeur de base. Par défaut : 0.
 
 ## 📤 Argument de sortie
 
@@ -24,9 +24,9 @@ Creer des graphes d'aires.
 ## 📄 Description
 
 
-<b>area</b> cree un objet graphique area natif par colonne de donnees. Les objets area utilisent un rendu par polygones remplis et acceptent les proprietes de face, bord, ligne, alpha, valeur de base et interaction. 
+<b>area</b> crée un objet graphique area natif par colonne de données. Les objets area utilisent un rendu par polygones remplis et acceptent les propriétés de face, bord, ligne, alpha, valeur de base et interaction. 
 
-Voir [proprietes de area](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.area.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de area](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.area.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemple
 

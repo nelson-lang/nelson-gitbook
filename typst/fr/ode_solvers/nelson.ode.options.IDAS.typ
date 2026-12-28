@@ -11,26 +11,26 @@ Objet d'options pour le solveur IDAS BDF optionnel.
 
 == Description
 
-#strong[nelson.ode.options.IDAS]; cree un objet d'options pour la valeur de solveur #strong['idas']; utilisee par le workflow objet #strong[ode];.
+#strong[nelson.ode.options.IDAS]; crée un objet d'options pour la valeur de solveur #strong['idas']; utilisée par le workflow objet #strong[ode];.
 
  
 
 #table(
   columns: 3,
-  [Groupe d'options], [Noms], [Role], 
-  [Pas et tolerances], [#strong[InitialStep];, #strong[MaxStep];, #strong[MinStep];, #strong[RelTol];, #strong[AbsTol];, #strong[MaxOrder];], [Controle l'integration BDF adaptative pour equations residuelles.], 
-  [Conditions initiales], [#strong[ComputeConsistentInitialConditions];], [Demande des #strong[y0]; et #strong[yp0]; coherents pour les problemes totalement implicites.], 
-  [Algebre lineaire], [#strong[LinearSolver];, #strong[Preconditioner];, #strong[Jacobian];, #strong[JPattern];], [Donne la structure du systeme residuel et les indications de preconditionnement.], 
-  [Disponibilite], [#strong['idas'];], [Utilise le backend totalement implicite optionnel quand il est compile et active.], 
+  [Groupe d'options], [Noms], [Rôle], 
+  [Pas et tolérances], [#strong[InitialStep];, #strong[MaxStep];, #strong[MinStep];, #strong[RelTol];, #strong[AbsTol];, #strong[MaxOrder];], [Contrôle l'intégration BDF adaptative pour équations résiduelles.], 
+  [Conditions initiales], [#strong[ComputeConsistentInitialConditions];], [Demande des #strong[y0]; et #strong[yp0]; cohérents pour les problèmes totalement implicites.], 
+  [Algèbre linéaire], [#strong[LinearSolver];, #strong[Preconditioner];, #strong[Jacobian];, #strong[JPattern];], [Donne la structure du système résiduel et les indications de preconditionnement.], 
+  [Disponibilité], [#strong['idas'];], [Utilise le backend totalement implicite optionnel quand il est compilé et active.], 
 )
- Cette valeur de solveur est disponible uniquement quand Nelson est construit avec le backend optionnel SUNDIALS. Elle utilise IDAS avec la methode BDF pour les problemes residuels totalement implicites #strong[F(t,y,yp)\=0];.
+ Cette valeur de solveur est disponible uniquement quand Nelson est construit avec le backend optionnel SUNDIALS. Elle utilise IDAS avec la méthode BDF pour les problèmes résiduels totalement implicites #strong[F(t,y,yp)\=0];.
 
- Les options prises en charge incluent #strong[InitialStep];, #strong[MaxStep];, #strong[MinStep];, #strong[RelTol];, #strong[AbsTol];, #strong[Refine];, #strong[NormControl];, #strong[OutputFcn];, #strong[OutputSelection];, #strong[Vectorization];, #strong[MaxOrder];, #strong[ComputeConsistentInitialConditions];, #strong[LinearSolver]; et #strong[Preconditioner];. #strong[OutputFcn]; est appelee sur les points de sortie retournes par le backend. #strong[LinearSolver]; accepte les valeurs SUNDIALS denses, iteratives et directes creuses optionnelles quand la bibliotheque correspondante est disponible. #strong[Preconditioner]; accepte #strong['auto'];, #strong['none'];, #strong['jacobi'];, #strong['banded']; ou #strong['ilu0'];. Avec un #strong[JPattern]; creux, #strong['ilu0']; construit un preconditionneur LU incomplet creux compact sans workspace dense.
+ Les options prises en charge incluent #strong[InitialStep];, #strong[MaxStep];, #strong[MinStep];, #strong[RelTol];, #strong[AbsTol];, #strong[Refine];, #strong[NormControl];, #strong[OutputFcn];, #strong[OutputSelection];, #strong[Vectorization];, #strong[MaxOrder];, #strong[ComputeConsistentInitialConditions];, #strong[LinearSolver]; et #strong[Preconditioner];. #strong[OutputFcn]; est appelée sur les points de sortie retournés par le backend. #strong[LinearSolver]; accepte les valeurs SUNDIALS denses, iteratives et directes creuses optionnelles quand la bibliothèque correspondante est disponible. #strong[Preconditioner]; accepte #strong['auto'];, #strong['none'];, #strong['jacobi'];, #strong['banded']; ou #strong['ilu0'];. Avec un #strong[JPattern]; creux, #strong['ilu0']; construit un préconditionneur LU incomplet creux compact sans workspace dense.
 
 
 == Exemple
 
-Creer un probleme residuel IDAS.
+Créer un problème résiduel IDAS.
 
 ``````matlab
 options = nelson.ode.options.IDAS();

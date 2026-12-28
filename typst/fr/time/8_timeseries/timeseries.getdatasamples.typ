@@ -2,7 +2,7 @@
 
 = timeseries.getdatasamples <time:8_timeseries.timeseries.getdatasamples>
 
-Renvoie les echantillons de donnees par indice.
+Renvoie les échantillons de données par indice.
 
 == Syntaxe
 
@@ -10,16 +10,16 @@ Renvoie les echantillons de donnees par indice.
 
 == Argument d'entrée
 
-/ ts: Objet timeseries en entree.
-/ indices: Indices d'echantillons.
+/ ts: Objet timeseries en entrée.
+/ indices: Indices d'échantillons.
 
 == Argument de sortie
 
-/ data: Echantillons de donnees extraits.
+/ data: Échantillons de données extraits.
 
 == Description
 
-#strong[getdatasamples]; Extrait les valeurs de donnees pour les indices d'echantillons demandes sans renvoyer d'enveloppe timeseries.
+#strong[getdatasamples]; Extrait les valeurs de données pour les indices d'échantillons demandes sans renvoyer d'enveloppe timeseries.
 
 
 == Exemple

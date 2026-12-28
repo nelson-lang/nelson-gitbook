@@ -1,7 +1,7 @@
 #import "nelson_help.typ": *
 
 - Algèbre linéaire
-  - Systemes lineaires
+  - Systèmes linéaires
     - #nlink(<linear_algebra:1_linear_systems.cumtrapz>)[cumtrapz]
     - #nlink(<linear_algebra:1_linear_systems.curl>)[curl]
     - #nlink(<linear_algebra:1_linear_systems.del2>)[del2]
@@ -11,6 +11,8 @@
     - #nlink(<linear_algebra:1_linear_systems.inv>)[inv]
     - #nlink(<linear_algebra:1_linear_systems.kron>)[kron]
     - #nlink(<linear_algebra:1_linear_systems.linsolve>)[linsolve]
+    - #nlink(<linear_algebra:1_linear_systems.lscov>)[lscov]
+    - #nlink(<linear_algebra:1_linear_systems.lsqminnorm>)[lsqminnorm]
     - #nlink(<linear_algebra:1_linear_systems.null>)[null]
     - #nlink(<linear_algebra:1_linear_systems.orth>)[orth]
     - #nlink(<linear_algebra:1_linear_systems.rank>)[rank]
@@ -20,16 +22,23 @@
     - #nlink(<linear_algebra:1_linear_systems.trace>)[trace]
     - #nlink(<linear_algebra:1_linear_systems.trapz>)[trapz]
     - #nlink(<linear_algebra:1_linear_systems.vecnorm>)[vecnorm]
-  - Decompositions
+  - Décompositions
     - #nlink(<linear_algebra:2_decompositions.chol>)[chol]
+    - #nlink(<linear_algebra:2_decompositions.decomposition>)[decomposition]
     - #nlink(<linear_algebra:2_decompositions.hess>)[hess]
     - #nlink(<linear_algebra:2_decompositions.lu>)[lu]
     - #nlink(<linear_algebra:2_decompositions.planerot>)[planerot]
     - #nlink(<linear_algebra:2_decompositions.qr>)[qr]
-  - Valeurs propres et valeurs singulieres
+  - Valeurs propres et valeurs singulières
     - #nlink(<linear_algebra:3_eigen_singular_values.balance>)[balance]
+    - #nlink(<linear_algebra:3_eigen_singular_values.cdf2rdf>)[cdf2rdf]
     - #nlink(<linear_algebra:3_eigen_singular_values.eig>)[eig]
     - #nlink(<linear_algebra:3_eigen_singular_values.eigs>)[eigs]
+    - #nlink(<linear_algebra:3_eigen_singular_values.gsvd>)[gsvd]
+    - #nlink(<linear_algebra:3_eigen_singular_values.ordeig>)[ordeig]
+    - #nlink(<linear_algebra:3_eigen_singular_values.ordqz>)[ordqz]
+    - #nlink(<linear_algebra:3_eigen_singular_values.ordschur>)[ordschur]
+    - #nlink(<linear_algebra:3_eigen_singular_values.qz>)[qz]
     - #nlink(<linear_algebra:3_eigen_singular_values.rsf2csf>)[rsf2csf]
     - #nlink(<linear_algebra:3_eigen_singular_values.schur>)[schur]
     - #nlink(<linear_algebra:3_eigen_singular_values.svd>)[svd]
@@ -39,11 +48,16 @@
     - #nlink(<linear_algebra:4_matrix_functions.logm>)[logm]
     - #nlink(<linear_algebra:4_matrix_functions.pagectranspose>)[pagectranspose]
     - #nlink(<linear_algebra:4_matrix_functions.pageinv>)[pageinv]
+    - #nlink(<linear_algebra:4_matrix_functions.pagelsqminnorm>)[pagelsqminnorm]
+    - #nlink(<linear_algebra:4_matrix_functions.pagemldivide>)[pagemldivide]
+    - #nlink(<linear_algebra:4_matrix_functions.pagemrdivide>)[pagemrdivide]
     - #nlink(<linear_algebra:4_matrix_functions.pagemtimes>)[pagemtimes]
     - #nlink(<linear_algebra:4_matrix_functions.pagenorm>)[pagenorm]
+    - #nlink(<linear_algebra:4_matrix_functions.pagepinv>)[pagepinv]
+    - #nlink(<linear_algebra:4_matrix_functions.pagesvd>)[pagesvd]
     - #nlink(<linear_algebra:4_matrix_functions.pagetranspose>)[pagetranspose]
     - #nlink(<linear_algebra:4_matrix_functions.sqrtm>)[sqrtm]
-  - Proprietes matricielles
+  - Propriétés matricielles
     - #nlink(<linear_algebra:5_matrix_properties.bandwidth>)[bandwidth]
     - #nlink(<linear_algebra:5_matrix_properties.cond>)[cond]
     - #nlink(<linear_algebra:5_matrix_properties.condeig>)[condeig]
@@ -52,7 +66,7 @@
     - #nlink(<linear_algebra:5_matrix_properties.ishermitian>)[ishermitian]
     - #nlink(<linear_algebra:5_matrix_properties.issymmetric>)[issymmetric]
     - #nlink(<linear_algebra:5_matrix_properties.rcond>)[rcond]
-  - Solveurs iteratifs
+  - Solveurs itératifs
     - #nlink(<linear_algebra:6_iterative_solvers.bicg>)[bicg]
     - #nlink(<linear_algebra:6_iterative_solvers.bicgstab>)[bicgstab]
     - #nlink(<linear_algebra:6_iterative_solvers.cgs>)[cgs]
@@ -62,6 +76,7 @@
     - #nlink(<linear_algebra:6_iterative_solvers.minres>)[minres]
     - #nlink(<linear_algebra:6_iterative_solvers.pcg>)[pcg]
     - #nlink(<linear_algebra:6_iterative_solvers.qmr>)[qmr]
-  - Preconditionneurs
+    - #nlink(<linear_algebra:6_iterative_solvers.tfqmr>)[tfqmr]
+  - Préconditionneurs
     - #nlink(<linear_algebra:7_preconditioners.ichol>)[ichol]
     - #nlink(<linear_algebra:7_preconditioners.ilu>)[ilu]

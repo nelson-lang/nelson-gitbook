@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= multiportSwitch <nflow_blocks:utility.multiportSwitch>
+= MultiPortSwitch <nflow_blocks:utility.MultiPortSwitch>
 
-Route une des entrees de donnees vers la sortie, selon une entree de controle.
+Route une des entrées de données vers la sortie, selon une entrée de contrôle.
 
 == Syntaxe
 
-- #raw("Block type: multiportSwitch");
+- #raw("Block type: MultiPortSwitch");
 
 == Argument d'entrée
 
@@ -18,7 +18,7 @@ Route une des entrees de donnees vers la sortie, selon une entree de controle.
 
 == Description
 
-Route une des entrees de donnees vers la sortie, selon une entree de controle.
+Route une des entrées de données vers la sortie, selon une entrée de contrôle.
 
  
 
@@ -26,18 +26,18 @@ Route une des entrees de donnees vers la sortie, selon une entree de controle.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Utilitaires], 
-  [Type], [#raw("multiportSwitch");], 
+  [Type], [#raw("MultiPortSwitch");], 
   [Label], [Multiport Switch], 
 )
  #strong[Description];
 
- Le port d entree 1 est le controle ; les autres ports sont des entrees de donnees. Le controle est arrondi et borne au nombre de ports de donnees (base un), et l entree de donnees selectionnee est copiee sur la sortie element par element.
+ Le port d entrée 1 est le contrôle ; les autres ports sont des entrées de données. Le contrôle est arrondi et borne au nombre de ports de données (base un), et l entrée de données sélectionnée est copiée sur la sortie élément par élément.
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -45,12 +45,12 @@ Route une des entrees de donnees vers la sortie, selon une entree de controle.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/multiportSwitch.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/MultiPortSwitch.cpp", title: "Runtime")
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:utility.mux>)[mux];.
+#nlink(<nflow_blocks:utility.Mux>)[Mux];.
 
 == Historique
 

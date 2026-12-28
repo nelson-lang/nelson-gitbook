@@ -2,7 +2,7 @@
 
 = regexpi <string:5_regular_expressions.regexpi>
 
-Recherche par expression reguliere sans tenir compte de la casse.
+Recherche par expression régulière sans tenir compte de la casse.
 
 == Syntaxe
 
@@ -11,16 +11,16 @@ Recherche par expression reguliere sans tenir compte de la casse.
 
 == Argument d'entrée
 
-/ str: texte a analyser.
-/ expression: expression reguliere.
+/ str: texte à analyser.
+/ expression: expression régulière.
 
 == Argument de sortie
 
-/ out: resultat de la recherche.
+/ out: résultat de la recherche.
 
 == Description
 
-#strong[regexpi]; est equivalent a #strong[regexp]; avec la recherche insensible a la casse par defaut.
+#strong[regexpi]; est équivalent à #strong[regexp]; avec la recherche insensible à la casse par défaut.
 
 
 == Exemple

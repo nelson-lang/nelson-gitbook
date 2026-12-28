@@ -1,104 +1,104 @@
-# abs
+# Abs
 
 
 <p align="center">
-<img src="abs.svg" width="192"/>
+<img src="Abs.svg" width="192"/>
 </p>
-Produit la valeur absolue de son entree.
+Produit la valeur absolue de son entrée.
 
 ## 📝 Syntaxe
 
-- Block type: abs
+- Block type: Abs
 
 ## 📥 Argument d'entrée
 
-- input ports - 1 port(s) d entree declare(s).
+- input ports - 1 port(s) d entrée déclare(s).
 
 ## 📤 Argument de sortie
 
-- output ports - 1 port(s) de sortie declare(s).
+- output ports - 1 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
 
-Produit la valeur absolue de son entree. 
+Produit la valeur absolue de son entrée. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs mathematiques | 
-| Type | <code>abs</code> | 
-| Libelle | Abs | 
+| Bibliothèque | Blocs mathématiques | 
+| Type | <code>Abs</code> | 
+| Libellé | Abs | 
 
   
 
 <b>Description</b> 
 
-Produit la valeur absolue de son entree. 
+Produit la valeur absolue de son entrée. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique lu par le bloc. | left | x=0, y=40 | 
+| Port\_1 | Signal numérique lu par le bloc. | left | x=0, y=40 | 
 
  
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | right | x=80, y=40 | 
+| Port\_1 | Signal numérique produit par le bloc. | right | x=80, y=40 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-Aucun parametre de bloc n est declare dans le manifest. 
+Aucun paramètre de bloc n est déclaré dans le manifest. 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | abs | 
-| Famille | Blocs mathematiques | 
+| Type de bloc | Abs | 
+| Famille | Blocs mathématiques | 
 | Taille graphique | 80 x 80 | 
 | Phases | ALGEBRAIC | 
-| Traversee directe | oui | 
-| Etat ou historique interne | oui | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | oui | 
+| État ou historique interne | oui | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- Bloc algebrique. Le premier port d entree doit etre connecte. 
-- Calcule abs(u) et laisse la sortie precedente inchangee lorsque l entree requise est absente. 
+- Bloc algébrique. Le premier port d entrée doit être connecté. 
+- Calcule abs(u) et laisse la sortie précédente inchangée lorsque l entrée requise est absente. 
 
-<b>Equation ou regle</b> 
+<b>Équation ou règle</b> 
 $$y = |u|$$
  
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/math/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/math/abs.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/math/Abs.cpp`
 
 
 
 ## 🔗 Voir aussi
 
-[negate](../../nflow_blocks/math/negate.md), [min](../../nflow_blocks/math/min.md), [max](../../nflow_blocks/math/max.md).
+[UnaryMinus](../../nflow_blocks/math/UnaryMinus.md), [MinMax](../../nflow_blocks/math/MinMax.md).
 
 ## 🕔 Historique
 

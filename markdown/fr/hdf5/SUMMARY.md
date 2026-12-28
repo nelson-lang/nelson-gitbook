@@ -8,6 +8,7 @@
   - [h5writeatt](h5writeatt.md)
   - [isnh5file](isnh5file.md)
   - [loadnh5](loadnh5.md)
+  - [nh5file](nh5file.md)
   - [savenh5](savenh5.md)
   - [whonh5](whonh5.md)
   - [whosnh5](whosnh5.md)

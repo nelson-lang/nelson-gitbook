@@ -13,7 +13,7 @@ Le module Engine gère l'environnement d'exécution de Nelson lui-même.
 == Functions
 
 - #nlink(<engine:argv>)[argv]: Arguments de la ligne de commande de Nelson.
-- #nlink(<engine:executable>)[executable]: Executables pour demarrer le logiciel Nelson.
+- #nlink(<engine:executable>)[executable]: Exécutables pour démarrer le logiciel Nelson.
 - #nlink(<engine:finish>)[finish]: Script de terminaison défini par l'utilisateur pour Nelson.
 - #nlink(<engine:getnelsonmode>)[getnelsonmode]: Retourne le mode courant de Nelson.
 - #nlink(<engine:getwebmode>)[getwebmode]: Renvoie le mode de lancement effectif de Nelson WebView.

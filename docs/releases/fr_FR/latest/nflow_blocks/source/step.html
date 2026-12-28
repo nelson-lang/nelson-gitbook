@@ -2,7 +2,7 @@
 <html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
 <head>
 <meta charset="UTF-8">
-<title>step</title>
+<title>Step</title>
 <link rel="stylesheet" href="../highlight.css">
 <link rel="stylesheet" href="../nelson_common.css">
 <script src="../nelson_help.js"></script><style>
@@ -18,14 +18,22 @@
             </style>
 </head>
 <body>
-<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">step</span></div></div>
-<div class="section" style="text-align:center;"><img src="./step.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
-<div class="section syntax-section"><div class="subtitle">Genere un echelon unitaire a stepTime.</div></div>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">Step</span></div></div>
+<div class="section" style="text-align:center;"><img src="./Step.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<div class="section syntax-section"><div class="subtitle">Passe d’une valeur initiale à une valeur finale à un instant donné.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
-<pre class="syntax-block"><code class="language-matlab">Block type: step
+<pre class="syntax-block"><code class="language-matlab">Type de bloc: Step
 </code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table"><tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr></table>
 </div>
 <div class="section">
 <div class="section-title">
@@ -36,8 +44,8 @@
 <th>Description</th>
 </tr>
 <tr>
-<td class="param-name">output ports</td>
-<td>1 port(s) de sortie declare(s).</td>
+<td class="param-name">y</td>
+<td>Before pour t &lt; Time, After pour t &gt;= Time.</td>
 </tr>
 </table>
 </div>
@@ -45,7 +53,7 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Genere un echelon unitaire a stepTime.</p>
+    <p>Passe d’une valeur initiale à une valeur finale à un instant donné.</p>
     <table border="1">
       
         <tr>
@@ -55,17 +63,17 @@
           </td>
         </tr>
         <tr>
-          <td>Bibliotheque</td>
+          <td>Bibliothèque</td>
           <td>Blocs sources</td>
         </tr>
         <tr>
           <td>Type</td>
           <td>
-            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">step</code>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Step</code>
           </td>
         </tr>
         <tr>
-          <td>Libelle</td>
+          <td>Libellé</td>
           <td>Step</td>
         </tr>
       
@@ -74,95 +82,47 @@
     <p>
       <b>Description</b>
     </p>
-    <p>Genere un echelon unitaire a stepTime.</p>
+    <p>Le bloc produit Before jusqu’à l’instant de l’échelon Time, puis After. Avec les valeurs par défaut (Time 0, Before 0, After 1), c’est l’échelon unité.</p>
+    <p>SampleTime 0 (ou -1) donne une sortie continue qui bascule exactement à Time : les solveurs à pas variable s’arrêtent sur cet instant. Un SampleTime positif donne une sortie échantillonnée : la valeur change au premier instant d’échantillonnage égal ou postérieur à Time et elle est maintenue entre deux échantillons. SampleTime inf donne une sortie constante, la valeur à l’instant de départ.</p>
     <p>
-      <b>Ports</b>
-    </p>
-    <p>
-      <b>Entree(s)</b>
-    </p>
-    <p>Ce bloc ne declare aucune entree.</p>
-    <p>
-      <b>Sortie(s)</b>
+      <b>Paramètres</b>
     </p>
     <table border="1">
       
         <tr>
-          <th>Port</th>
-          <th>Role</th>
-          <th>Cote</th>
-          <th>Position</th>
-        </tr>
-      
-      
-        <tr>
-          <td>Port_1</td>
-          <td>Signal numerique produit par le bloc.</td>
-          <td>right</td>
-          <td>x=80, y=40</td>
-        </tr>
-      
-    </table>
-    <p>
-      <b>Parametres</b>
-    </p>
-    <table border="1">
-      
-        <tr>
-          <th>Parametre</th>
-          <th>Valeur par defaut</th>
+          <th>Paramètre</th>
+          <th>Valeur par défaut</th>
+          <th>Description</th>
         </tr>
       
       
         <tr>
           <td>
-            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">stepTime</code>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Time</code>
           </td>
           <td>0</td>
-        </tr>
-      
-    </table>
-    <p>
-      <b>Cles de l inspecteur</b>
-    </p>
-    <p>Ces cles serialisees sont exposees par l inspecteur du bloc.</p>
-    <ul>
-      <li>
-        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">stepTime</code>
-      </li>
-    </ul>
-    <p>
-      <b>Caracteristiques du bloc</b>
-    </p>
-    <table border="1">
-      
-        <tr>
-          <td>Type de bloc</td>
-          <td>step</td>
+          <td>Instant de l’échelon, en secondes.</td>
         </tr>
         <tr>
-          <td>Famille</td>
-          <td>Blocs sources</td>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Before</code>
+          </td>
+          <td>0</td>
+          <td>Valeur initiale : la sortie pour t &lt; Time.</td>
         </tr>
         <tr>
-          <td>Taille graphique</td>
-          <td>80 x 80</td>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">After</code>
+          </td>
+          <td>1</td>
+          <td>Valeur finale : la sortie pour t &gt;= Time.</td>
         </tr>
         <tr>
-          <td>Phases</td>
-          <td>OUTPUT</td>
-        </tr>
-        <tr>
-          <td>Traversee directe</td>
-          <td>voir Algorithmes</td>
-        </tr>
-        <tr>
-          <td>Etat ou historique interne</td>
-          <td>non observe dans le code documente</td>
-        </tr>
-        <tr>
-          <td>Type de donnees signaux</td>
-          <td>valeurs numeriques double</td>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">SampleTime</code>
+          </td>
+          <td>0</td>
+          <td>0 ou -1 : sortie continue ; positif : sortie échantillonnée ; inf : sortie constante.</td>
         </tr>
       
     </table>
@@ -170,26 +130,26 @@
       <b>Algorithmes</b>
     </p>
     <ul>
-      <li>Bloc OUTPUT sans entree.</li>
-      <li>Produit 0 avant stepTime et 1 a partir de stepTime.</li>
+      <li>OUTPUT écrit Before ou After ; ZERO_CROSSING signale l’instant de bascule aux solveurs à pas variable.</li>
+      <li>Avec un SampleTime Ts positif, le dernier instant d’échantillonnage vaut t0 + floor((t - t0)/Ts)*Ts (t0 l’instant de départ) et la sortie vaut After dès que cet instant a atteint Time.</li>
+      <li>Time, Before et After sont réglables depuis un tableau de bord dans le code généré.</li>
     </ul>
     <p>
-      <b>Equation ou regle</b>
+      <b>Équation ou règle</b>
     </p>
-    <span class="math display">$$y = \begin{cases} 1, &amp; t \ge stepTime \\ 0, &amp; t &lt; stepTime \end{cases}$$</span>
+    <span class="math display">$$y(t) = \begin{cases} Before, &amp; t &lt; Time \\ After, &amp; t \ge Time \end{cases}$$</span>
     <p>
-      <b>Capacites et limites</b>
+      <b>Capacités étendues</b>
     </p>
-    <p>La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.</p>
-    <p>Generation de code : prise en charge pour C et Rust.</p>
+    <p>Génération de code : prise en charge pour C et Rust.</p>
     <p>
-      <b>Sources d implementation</b>
+      <b>Sources de l’implémentation</b>
     </p>
     <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/source/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
   "id": "builtin.source",
   "title": "Source",
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-03-21",
@@ -200,9 +160,9 @@
   "builtin": true,
   "blocks": [
     {
-      "type": "constant",
+      "type": "Constant",
       "label": "Constant",
-      "icon": "constant.svg",
+      "icon": "Constant.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -220,6 +180,31 @@
         "Value": 1,
         "OutDataType": "double"
       },
+      "paramSpecs": {
+        "Value": {
+          "kind": "expression"
+        },
+        "OutDataType": {
+          "kind": "enum",
+          "values": [
+            "double",
+            "single",
+            "float",
+            "int8",
+            "uint8",
+            "int16",
+            "uint16",
+            "int32",
+            "uint32",
+            "int64",
+            "uint64",
+            "boolean",
+            "logical",
+            "bool",
+            ""
+          ]
+        }
+      },
       "render": {
         "type": "math",
         "bodyClass": "nf-block",
@@ -228,9 +213,9 @@
       }
     },
     {
-      "type": "step",
+      "type": "Step",
       "label": "Step",
-      "icon": "step.svg",
+      "icon": "Step.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -245,17 +230,34 @@
         }
       ],
       "defaultParams": {
-        "Time": 0
+        "Time": 0,
+        "Before": 0,
+        "After": 1,
+        "SampleTime": 0
+      },
+      "paramSpecs": {
+        "Time": {
+          "kind": "expression"
+        },
+        "Before": {
+          "kind": "expression"
+        },
+        "After": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "image",
-        "src": "step.svg"
+        "src": "Step.svg"
       }
     },
     {
-      "type": "ramp",
+      "type": "Ramp",
       "label": "Ramp",
-      "icon": "ramp.svg",
+      "icon": "Ramp.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -273,15 +275,23 @@
         "slope": 1,
         "start": 0
       },
+      "paramSpecs": {
+        "slope": {
+          "kind": "expression"
+        },
+        "start": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "ramp.svg"
+        "src": "Ramp.svg"
       }
     },
     {
-      "type": "counterFreeRunning",
+      "type": "CounterFree-Running",
       "label": "Counter Free-Running",
-      "icon": "counterFreeRunning.svg",
+      "icon": "CounterFree-Running.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -300,15 +310,20 @@
       "defaultParams": {
         "NumBits": 16
       },
+      "paramSpecs": {
+        "NumBits": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "counterFreeRunning.svg"
+        "src": "CounterFree-Running.svg"
       }
     },
     {
-      "type": "counterLimited",
+      "type": "CounterLimited",
       "label": "Counter Limited",
-      "icon": "counterLimited.svg",
+      "icon": "CounterLimited.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -327,15 +342,20 @@
       "defaultParams": {
         "UpperLimit": 7
       },
+      "paramSpecs": {
+        "UpperLimit": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "counterLimited.svg"
+        "src": "CounterLimited.svg"
       }
     },
     {
-      "type": "repeatingSequenceStair",
+      "type": "RepeatingSequenceStair",
       "label": "Repeating Sequence Stair",
-      "icon": "repeatingSequenceStair.svg",
+      "icon": "RepeatingSequenceStair.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -361,15 +381,20 @@
           1
         ]
       },
+      "paramSpecs": {
+        "OutValues": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "repeatingSequenceStair.svg"
+        "src": "RepeatingSequenceStair.svg"
       }
     },
     {
-      "type": "repeatingSequenceInterpolated",
+      "type": "RepeatingSequenceInterpolated",
       "label": "Repeating Sequence Interpolated",
-      "icon": "repeatingSequenceInterpolated.svg",
+      "icon": "RepeatingSequenceInterpolated.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -395,15 +420,23 @@
           0
         ]
       },
+      "paramSpecs": {
+        "TimeValues": {
+          "kind": "expression"
+        },
+        "OutValues": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "repeatingSequenceInterpolated.svg"
+        "src": "RepeatingSequenceInterpolated.svg"
       }
     },
     {
-      "type": "signalGenerator",
+      "type": "SignalGenerator",
       "label": "Signal Generator",
-      "icon": "signalGenerator.svg",
+      "icon": "SignalGenerator.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -420,17 +453,41 @@
       "defaultParams": {
         "Waveform": "sine",
         "Amplitude": 1,
-        "Frequency": 1
+        "Frequency": 1,
+        "Units": "rad/sec"
+      },
+      "paramSpecs": {
+        "Waveform": {
+          "kind": "enum",
+          "values": [
+            "sine",
+            "square",
+            "sawtooth"
+          ]
+        },
+        "Amplitude": {
+          "kind": "expression"
+        },
+        "Frequency": {
+          "kind": "expression"
+        },
+        "Units": {
+          "kind": "enum",
+          "values": [
+            "rad/sec",
+            "Hertz"
+          ]
+        }
       },
       "render": {
         "type": "image",
-        "src": "signalGenerator.svg"
+        "src": "SignalGenerator.svg"
       }
     },
     {
-      "type": "pulse",
+      "type": "DiscretePulseGenerator",
       "label": "Pulse Generator",
-      "icon": "pulse.svg",
+      "icon": "DiscretePulseGenerator.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -449,11 +506,44 @@
         "Period": 1,
         "Width": 50,
         "StartTime": 0,
-        "Offset": 0
+        "Offset": 0,
+        "PulseType": "Time based",
+        "PhaseDelay": 0,
+        "SampleTime": 0
+      },
+      "paramSpecs": {
+        "Amplitude": {
+          "kind": "expression"
+        },
+        "Period": {
+          "kind": "expression"
+        },
+        "Width": {
+          "kind": "expression"
+        },
+        "StartTime": {
+          "kind": "expression"
+        },
+        "Offset": {
+          "kind": "expression"
+        },
+        "PulseType": {
+          "kind": "enum",
+          "values": [
+            "Time based",
+            "Sample based"
+          ]
+        },
+        "PhaseDelay": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "image",
-        "src": "pulse.svg"
+        "src": "DiscretePulseGenerator.svg"
       }
     },
     {
@@ -477,15 +567,23 @@
         "Time": 0,
         "Amplitude": 1
       },
+      "paramSpecs": {
+        "Time": {
+          "kind": "expression"
+        },
+        "Amplitude": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
         "src": "impulse.svg"
       }
     },
     {
-      "type": "sine",
+      "type": "Sin",
       "label": "Sine",
-      "icon": "sine.svg",
+      "icon": "Sin.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -502,11 +600,46 @@
       "defaultParams": {
         "Amplitude": 1,
         "Frequency": 1,
-        "Phase": 0
+        "Phase": 0,
+        "Bias": 0,
+        "SineType": "Time based",
+        "Samples": 10,
+        "Offset": 0,
+        "SampleTime": 0
+      },
+      "paramSpecs": {
+        "Amplitude": {
+          "kind": "expression"
+        },
+        "Frequency": {
+          "kind": "expression"
+        },
+        "Phase": {
+          "kind": "expression"
+        },
+        "Bias": {
+          "kind": "expression"
+        },
+        "SineType": {
+          "kind": "enum",
+          "values": [
+            "Time based",
+            "Sample based"
+          ]
+        },
+        "Samples": {
+          "kind": "expression"
+        },
+        "Offset": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "image",
-        "src": "sine.svg"
+        "src": "Sin.svg"
       }
     },
     {
@@ -532,15 +665,29 @@
         "f2": 10,
         "T": 10
       },
+      "paramSpecs": {
+        "Amplitude": {
+          "kind": "expression"
+        },
+        "f1": {
+          "kind": "expression"
+        },
+        "f2": {
+          "kind": "expression"
+        },
+        "T": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
         "src": "chirp.svg"
       }
     },
     {
-      "type": "fileSource",
+      "type": "FromFile",
       "label": "File",
-      "icon": "fileSource.svg",
+      "icon": "FromFile.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -557,15 +704,20 @@
       "defaultParams": {
         "FileName": ""
       },
+      "paramSpecs": {
+        "FileName": {
+          "kind": "string"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "fileSource.svg"
+        "src": "FromFile.svg"
       }
     },
     {
-      "type": "fromWorkspace",
+      "type": "FromWorkspace",
       "label": "From Workspace",
-      "icon": "fromWorkspace.svg",
+      "icon": "FromWorkspace.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -585,6 +737,29 @@
         "Interpolate": "on",
         "OutputAfterFinalValue": "Extrapolation"
       },
+      "paramSpecs": {
+        "VariableName": {
+          "kind": "string"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        },
+        "Interpolate": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "OutputAfterFinalValue": {
+          "kind": "enum",
+          "values": [
+            "Extrapolation",
+            "Setting to zero",
+            "Holding final value"
+          ]
+        }
+      },
       "render": {
         "type": "math",
         "formula": "\\mathtt{{params.VariableName}}",
@@ -592,9 +767,9 @@
       }
     },
     {
-      "type": "labelSource",
-      "label": "Label",
-      "icon": "labelSource.svg",
+      "type": "From",
+      "label": "From",
+      "icon": "From.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -609,17 +784,70 @@
         }
       ],
       "defaultParams": {
-        "GotoTag": "x"
+        "GotoTag": "A"
+      },
+      "paramSpecs": {
+        "GotoTag": {
+          "kind": "string"
+        }
       },
       "render": {
         "type": "image",
-        "src": "labelSource.svg"
+        "src": "From.svg"
       }
     },
     {
-      "type": "noise",
+      "type": "Inport",
+      "label": "In",
+      "icon": "Inport.svg",
+      "phases": [
+        "OUTPUT"
+      ],
+      "width": 40,
+      "height": 24,
+      "inputs": [],
+      "outputs": [
+        {
+          "x": 40,
+          "y": 12,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Port": 1,
+        "PortDimensions": -1,
+        "OutDataTypeStr": "Inherit: auto",
+        "SampleTime": -1,
+        "Unit": "inherit"
+      },
+      "paramSpecs": {
+        "Port": {
+          "kind": "expression"
+        },
+        "PortDimensions": {
+          "kind": "expression"
+        },
+        "OutDataTypeStr": {
+          "kind": "string"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        },
+        "Unit": {
+          "kind": "string"
+        }
+      },
+      "render": {
+        "type": "math",
+        "bodyClass": "nf-block",
+        "mathGroupClass": "nf-port-formula",
+        "formula": "{params.Port}"
+      }
+    },
+    {
+      "type": "UniformRandomNumber",
       "label": "Noise",
-      "icon": "noise.svg",
+      "icon": "UniformRandomNumber.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -636,15 +864,20 @@
       "defaultParams": {
         "Amplitude": 1
       },
+      "paramSpecs": {
+        "Amplitude": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "noise.svg"
+        "src": "UniformRandomNumber.svg"
       }
     },
     {
-      "type": "clock",
+      "type": "Clock",
       "label": "Clock",
-      "icon": "clock.svg",
+      "icon": "Clock.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -662,9 +895,17 @@
         "DisplayTime": false,
         "Decimation": 10
       },
+      "paramSpecs": {
+        "DisplayTime": {
+          "kind": "boolean"
+        },
+        "Decimation": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "clock.svg",
+        "src": "Clock.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -674,9 +915,9 @@
       }
     },
     {
-      "type": "enumeratedConstant",
+      "type": "EnumeratedConstant",
       "label": "Enumerated Constant",
-      "icon": "enumeratedConstant.svg",
+      "icon": "EnumeratedConstant.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -693,12 +934,20 @@
       "defaultParams": {
         "EnumClass": "",
         "Value": 0
+      },
+      "paramSpecs": {
+        "EnumClass": {
+          "kind": "string"
+        },
+        "Value": {
+          "kind": "expression"
+        }
       }
     }
   ]
 }
 </code></pre></details>
-    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/source/step.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/source/Step.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
 // Copyright (c) 2016-present Allan CORNET (Nelson)
 //=============================================================================
 // This file is part of Nelson.
@@ -707,70 +956,167 @@
 // SPDX-License-Identifier: LGPL-3.0-or-later
 // LICENCE_BLOCK_END
 //=============================================================================
+// Step: Before for t &lt; Time, After for t &gt;= Time.
+//   SampleTime &lt;= 0 (0 continuous, -1 inherited): the step switches at Time.
+//   SampleTime &gt; 0: the output is held between the sample hits tStart + k*Ts,
+//   so the step switches at the first hit at or after Time.
+//   SampleTime inf: sampled once at the start time, then held.
+//=============================================================================
 #include "SimEngineTypes.hpp"
 #include "BlockRegistry.hpp"
 #include "FieldNames.hpp"
 #include "NFlowBlockDescriptor.hpp"
 #include &lt;cmath&gt;
 #include &lt;algorithm&gt;
+#include &lt;limits&gt;
 #include "source_blocks.hpp"
+//=============================================================================
+namespace {
+//=============================================================================
+// Tolerance of the sample-hit arithmetic (shared with the generated code).
+constexpr double kHitTol = 1e-9;
+//=============================================================================
+struct StepParams
+{
+    double time = 0.0;
+    double before = 0.0;
+    double after = 1.0;
+    double ts = 0.0;
+};
+//=============================================================================
+StepParams
+readStep(const nflow::BlockDescriptor&amp; bd)
+{
+    StepParams p;
+    p.time = bd.paramDouble(nflow::kStepTime, 0.0);
+    p.before = bd.paramDouble("Before", 0.0);
+    p.after = bd.paramDouble("After", 1.0);
+    p.ts = bd.paramDouble(nflow::kTs, 0.0);
+    return p;
+}
+//=============================================================================
+double
+stepValue(const StepParams&amp; p, double t, double tStart)
+{
+    if (!(p.ts &gt; 0.0)) {
+        return (t &gt;= p.time) ? p.after : p.before;
+    }
+    if (std::isinf(p.ts)) {
+        return (tStart &gt;= p.time - kHitTol) ? p.after : p.before;
+    }
+    const double lastHit = tStart + std::floor((t - tStart) / p.ts + kHitTol) * p.ts;
+    return (lastHit &gt;= p.time - kHitTol) ? p.after : p.before;
+}
+//=============================================================================
+} // namespace
+//=============================================================================
+double
+Nelson::NFlow::stepSwitchInstant(const nflow::BlockDescriptor&amp; bd, double tStart)
+{
+    const StepParams p = readStep(bd);
+    if (!(p.ts &gt; 0.0)) {
+        return p.time;
+    }
+    if (std::isinf(p.ts)) {
+        return std::numeric_limits&lt;double&gt;::infinity();
+    }
+    const double k = std::ceil((p.time - kHitTol - tStart) / p.ts - kHitTol);
+    return tStart + std::max(0.0, k) * p.ts;
+}
 //=============================================================================
 bool
 Nelson::NFlow::handleStep(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
 {
     nflow::BlockDescriptor bd(b, ctx.variables);
-    double stepTime = bd.paramDouble(nflow::kStepTime, 0.0);
     if (phase == Phase::OUTPUT) {
-        setOutput(ctx, b.nid, (ctx.t &gt;= stepTime) ? 1.0 : 0.0);
+        setOutput(ctx, b.nid, stepValue(readStep(bd), ctx.t, ctx.tStart));
         return false;
     }
     if (phase == Phase::ZERO_CROSSING) {
         // Surface for the step discontinuity: a variable-step solver locates
-        // t = stepTime exactly and cold-restarts there instead of stepping over
-        // the jump. Inactive on the fixed-step path (no g vector).
+        // the switching instant exactly and cold-restarts there instead of
+        // stepping over the jump. Inactive on the fixed-step path (no g vector).
         double* g = blockG(ctx, b.nid);
         if (g) {
-            g[0] = ctx.t - stepTime;
+            const double ts = stepSwitchInstant(bd, ctx.tStart);
+            g[0] = std::isinf(ts) ? 1.0 : ctx.t - ts;
         }
         return false;
     }
     return false;
 }
 //=============================================================================
-Nelson::NFlow::BlockCodegenTemplate
-Nelson::NFlow::getCodeGenCStep()
+namespace {
+//=============================================================================
+// The output expression of the generated code (generated code starts at
+// t = 0). The default step (Before 0, After 1, continuous) keeps its historical
+// text.
+std::string
+stepExpression(const Nelson::NFlow::BlockCodegenArgs&amp; a, bool rust)
 {
-    BlockCodegenTemplate t;
-    t.step = "out_{id} = (t &gt;= {param:Time:0.0} ? 1.0 : 0.0);";
-    // Zero-crossing seam: one surface (t - Time), as in the simulator, so the
-    // variable-step solvers stop exactly at the discontinuity.
-    t.emitRk4 = [](const BlockCodegenArgs&amp; a) {
-        if (a.rk4Op != Rk4Crossing) {
+    nflow::BlockDescriptor bd(*a.block, *a.variables);
+    const StepParams p = readStep(bd);
+    const std::string time = Nelson::NFlow::codegenParam(a, nflow::kStepTime, p.time, 0.0);
+    std::string before = Nelson::NFlow::codegenParam(a, "Before", p.before, 0.0);
+    std::string after = Nelson::NFlow::codegenParam(a, "After", p.after, 1.0);
+    if (p.before == 0.0 &amp;&amp; before == a.fmt(0.0)) {
+        before = rust ? "0.0_f64" : "0.0";
+    }
+    if (p.after == 1.0 &amp;&amp; after == a.fmt(1.0)) {
+        after = rust ? "1.0_f64" : "1.0";
+    }
+    std::string condition;
+    if (!(p.ts &gt; 0.0)) {
+        condition = "t &gt;= " + time;
+    } else if (std::isinf(p.ts)) {
+        condition = rust ? "0.0_f64 &gt;= " + time + " - 1e-9" : "0.0 &gt;= " + time + " - 1e-9";
+    } else {
+        const std::string ts = a.fmt(p.ts);
+        condition = std::string(rust ? "libm::floor" : "floor") + "(t / " + ts + " + 1e-9) * " + ts
+            + " &gt;= " + time + " - 1e-9";
+    }
+    if (rust) {
+        return "if " + condition + " { " + after + " } else { " + before + " }";
+    }
+    return "(" + condition + " ? " + after + " : " + before + ")";
+}
+//=============================================================================
+Nelson::NFlow::BlockCodegenTemplate
+stepTemplate(bool rust)
+{
+    Nelson::NFlow::BlockCodegenTemplate t;
+    t.emitStep = [rust](const Nelson::NFlow::BlockCodegenArgs&amp; a) {
+        a.line("out_" + a.id + " = " + stepExpression(a, rust) + ";");
+    };
+    // Time, Before and After are read at run time, so a dashboard may tune them.
+    t.tunableParams = { nflow::kStepTime, "Before", "After" };
+    // Zero-crossing seam: one surface (t - switching instant), as in the
+    // simulator, so the variable-step solvers stop exactly at the discontinuity.
+    t.emitRk4 = [](const Nelson::NFlow::BlockCodegenArgs&amp; a) {
+        if (a.rk4Op != Nelson::NFlow::Rk4Crossing) {
             return;
         }
         nflow::BlockDescriptor bd(*a.block, *a.variables);
-        a.line(a.rk4Arr + "[" + std::to_string(a.crossingOffset) + "] = t - "
-            + a.fmt(bd.paramDouble("Time", 0.0)) + ";");
+        const double ts = Nelson::NFlow::stepSwitchInstant(bd, 0.0);
+        a.line(a.rk4Arr + "[" + std::to_string(a.crossingOffset)
+            + "] = " + (std::isinf(ts) ? a.fmt(1.0) : "t - " + a.fmt(ts)) + ";");
     };
-    t.crossingCount = [](const BlockCodegenArgs&amp;) -&gt; int { return 1; };
+    t.crossingCount = [](const Nelson::NFlow::BlockCodegenArgs&amp;) -&gt; int { return 1; };
     return t;
+}
+//=============================================================================
+} // namespace
+//=============================================================================
+Nelson::NFlow::BlockCodegenTemplate
+Nelson::NFlow::getCodeGenCStep()
+{
+    return stepTemplate(false);
 }
 //=============================================================================
 Nelson::NFlow::BlockCodegenTemplate
 Nelson::NFlow::getCodeGenRustStep()
 {
-    BlockCodegenTemplate t;
-    t.step = "out_{id} = if t &gt;= {param:Time:0.0} { 1.0_f64 } else { 0.0_f64 };";
-    t.emitRk4 = [](const BlockCodegenArgs&amp; a) {
-        if (a.rk4Op != Rk4Crossing) {
-            return;
-        }
-        nflow::BlockDescriptor bd(*a.block, *a.variables);
-        a.line(a.rk4Arr + "[" + std::to_string(a.crossingOffset) + "] = t - "
-            + a.fmt(bd.paramDouble("Time", 0.0)) + ";");
-    };
-    t.crossingCount = [](const BlockCodegenArgs&amp;) -&gt; int { return 1; };
-    return t;
+    return stepTemplate(true);
 }
 //=============================================================================
 </code></pre></details>
@@ -780,7 +1126,7 @@ Nelson::NFlow::getCodeGenRustStep()
 <div class="section-title">
 <span class="syntax-icon">🔗</span>Voir aussi</div>
 <div>
-<a class="see-also-link" href="../../nflow_blocks/source/ramp.html">ramp</a><a class="see-also-link" href="../../nflow_blocks/source/impulse.html">impulse</a><a class="see-also-link" href="../../nflow_blocks/source/constant.html">constant</a>
+<a class="see-also-link" href="../../nflow_blocks/source/Ramp.html">Ramp</a><a class="see-also-link" href="../../nflow_blocks/source/impulse.html">impulse</a><a class="see-also-link" href="../../nflow_blocks/source/Constant.html">Constant</a>
 </div>
 </div>
 <div class="section">
@@ -793,7 +1139,11 @@ Nelson::NFlow::getCodeGenRustStep()
 </tr>
 <tr>
 <td class="version">1.0.0</td>
-<td>initial version</td>
+<td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>paramètres Before, After et SampleTime</td>
 </tr>
 </table>
 </div>

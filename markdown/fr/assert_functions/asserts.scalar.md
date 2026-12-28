@@ -1,6 +1,6 @@
 # asserts.scalar
 
-Verifie qu'une valeur est scalaire.
+Vérifie qu'une valeur est scalaire.
 
 ## 📝 Syntaxe
 
@@ -9,19 +9,19 @@ Verifie qu'une valeur est scalaire.
 
 ## 📥 Argument d'entrée
 
-- value - Valeur a tester.
+- value - Valeur à tester.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsque value est scalaire. 
+L'assertion réussit lorsque value est scalaire. 
 
-Les diagnostics incluent les dimensions calculees.
+Les diagnostics incluent les dimensions calculées.
 
 ## 💡 Exemples
 

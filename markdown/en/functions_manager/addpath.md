@@ -33,6 +33,8 @@ It is also possible to add lists of directory names separated by pathsep.
 
 Non-existent path will not be added and a warning will be issued. 
 
+Directories keep the order in which they are given. A directory already in the search path is moved to the beginning, or to the end with <b>-end</b>. 
+
 files watchers is disabled for internal modules.
 
 ## 💡 Example
@@ -50,7 +52,7 @@ path
 
 ## 🔗 See also
 
-[path](../functions_manager/path.md), [rmpath](../functions_manager/rmpath.md), [restoredefaultpath](../functions_manager/restoredefaultpath.md).
+[path](../functions_manager/path.md), [rmpath](../functions_manager/rmpath.md), [restoredefaultpath](../functions_manager/restoredefaultpath.md), [savepath](../functions_manager/savepath.md).
 
 ## 🕔 History
 

@@ -37,15 +37,15 @@ pp = spline(x, y)
 </tr>
 <tr>
 <td class="param-name">x</td>
-<td>Points d'echantillonnage.</td>
+<td>Points d'échantillonnage.</td>
 </tr>
 <tr>
 <td class="param-name">y</td>
-<td>Valeurs echantillonnees.</td>
+<td>Valeurs échantillonnées.</td>
 </tr>
 <tr>
 <td class="param-name">xq</td>
-<td>Points de requete.</td>
+<td>Points de requête.</td>
 </tr>
 </table>
 </div>
@@ -59,7 +59,7 @@ pp = spline(x, y)
 </tr>
 <tr>
 <td class="param-name">yq</td>
-<td>Valeurs interpolees.</td>
+<td>Valeurs interpolées.</td>
 </tr>
 <tr>
 <td class="param-name">pp</td>
@@ -70,7 +70,10 @@ pp = spline(x, y)
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
-<div><p><b>spline</b> evalue une spline cubique not-a-knot ou retourne sa forme polynomiale par morceaux.</p></div>
+<div>
+<p><b>spline</b> évalue une spline cubique not-a-knot ou retourne sa forme polynomiale par morceaux.</p>
+<p>Les points d'échantillonnage peuvent être donnés dans n'importe quel ordre ; ils sont triés avec leurs valeurs. Les points où <b>x</b> ou <b>y</b> vaut NaN sont ignorés avec un avertissement, et des points d'échantillonnage répétés provoquent une erreur.</p>
+</div>
 </div>
 <div class="section">
 <div class="section-title">

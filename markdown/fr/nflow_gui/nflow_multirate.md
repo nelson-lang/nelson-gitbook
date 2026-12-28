@@ -23,16 +23,16 @@ Un retard unitaire alimenté par une rampe de pente 1 suit la rampe à chaque pa
 
 <b>Blocs liés</b> 
 
-Le bloc <b>rateTransition</b> est une primitive d'échantillonnage-blocage dédiée au franchissement entre deux cadences à une frontière de signal ; un <b>SampleTime</b> par bloc fixe directement la cadence propre d'un bloc. 
+Le bloc <b>RateTransition</b> est une primitive d'échantillonnage-blocage dédiée au franchissement entre deux cadences à une frontière de signal ; un <b>SampleTime</b> par bloc fixe directement la cadence propre d'un bloc. 
 
 <b>Portée actuelle</b> 
 
-La cadence sous-échantillonnée s'applique aux blocs de premier niveau qui tiennent un état entre les mises à jour (leur sortie tenue découle de l'état). Un <b>SampleTime</b> qui ne peut pas être honoré est signalé par une erreur plutôt qu'appliqué silencieusement : celui qui n'est pas un multiple entier du pas de base, celui posé sur un bloc feedthrough sans état, et celui posé sur un bloc imbriqué dans un sous-système (le multi-rate ne couvre que les blocs de premier niveau). La génération de code honore un <b>SampleTime</b> par bloc sur <b>unitDelay</b> et <b>difference</b> (le C/Rust généré garde l'avance d'état sur l'index de pas majeur), et les blocs discrets à <b>Ts</b> propre (zoh, ddelay, dtf, dstateSpace, foh) s'auto-cadencent dans le code généré ; un <b>SampleTime</b> sur tout autre type de bloc est rejeté plutôt qu'ignoré silencieusement. Pas encore couvert : la propagation automatique du sample time dans le graphe, et l'échantillonnage-blocage de sortie pour les blocs sans état (feedthrough).
+La cadence sous-échantillonnée s'applique aux blocs de premier niveau qui tiennent un état entre les mises à jour (leur sortie tenue découle de l'état). Un <b>SampleTime</b> qui ne peut pas être honoré est signalé par une erreur plutôt qu'appliqué silencieusement : celui qui n'est pas un multiple entier du pas de base, celui posé sur un bloc feedthrough sans état, et celui posé sur un bloc imbriqué dans un sous-système (le multi-rate ne couvre que les blocs de premier niveau). La génération de code honore un <b>SampleTime</b> par bloc sur <b>UnitDelay</b> et <b>difference</b> (le C/Rust généré garde l'avance d'état sur l'index de pas majeur), et les blocs discrets à <b>Ts</b> propre (ZeroOrderHold, Delay, DiscreteTransferFcn, DiscreteStateSpace, foh) s'auto-cadencent dans le code généré ; un <b>SampleTime</b> sur tout autre type de bloc est rejeté plutôt qu'ignoré silencieusement. Pas encore couvert : la propagation automatique du sample time dans le graphe, et l'échantillonnage-blocage de sortie pour les blocs sans état (feedthrough).
 
 
 ## 🔗 Voir aussi
 
-[rateTransition](../nflow_blocks/discrete/rateTransition.md), [unitDelay](../nflow_blocks/discrete/unitDelay.md), [sim](../nflow_engine/sim.md).
+[RateTransition](../nflow_blocks/discrete/RateTransition.md), [UnitDelay](../nflow_blocks/discrete/UnitDelay.md), [sim](../nflow_engine/sim.md).
 
 ## 🕔 Historique
 

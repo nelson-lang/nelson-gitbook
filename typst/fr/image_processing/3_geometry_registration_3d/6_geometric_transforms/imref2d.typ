@@ -2,7 +2,7 @@
 
 = imref2d <image_processing:3_geometry_registration_3d.6_geometric_transforms.imref2d>
 
-Cree une structure de reference spatiale 2-D.
+Crée une structure de référence spatiale 2-D.
 
 == Syntaxe
 
@@ -13,23 +13,23 @@ Cree une structure de reference spatiale 2-D.
 
 == Argument d'entrée
 
-/ imageSize: Vecteur d'entiers positifs qui definit la taille de l'image en lignes et colonnes.
-/ pixelExtentInWorldX, pixelExtentInWorldY: Pas de pixel scalaires positifs et finis en coordonnees monde.
-/ xWorldLimits: Deux valeurs finies croissantes qui definissent les limites monde selon les colonnes.
-/ yWorldLimits: Deux valeurs finies croissantes qui definissent les limites monde selon les lignes.
+/ imageSize: Vecteur d'entiers positifs qui définit la taille de l'image en lignes et colonnes.
+/ pixelExtentInWorldX, pixelExtentInWorldY: Pas de pixel scalaires positifs et finis en coordonnées monde.
+/ xWorldLimits: Deux valeurs finies croissantes qui définissent les limites monde selon les colonnes.
+/ yWorldLimits: Deux valeurs finies croissantes qui définissent les limites monde selon les lignes.
 
 == Argument de sortie
 
-/ R: Structure de reference spatiale 2-D avec taille d'image, limites intrinseques, limites monde, etendues monde et pas de pixel.
+/ R: Structure de référence spatiale 2-D avec taille d'image, limites intrinseques, limites monde, étendues monde et pas de pixel.
 
 == Description
 
-Cree une structure de reference spatiale 2-D avec taille d image, limites monde, limites intrinseques, etendues monde et pas de pixel. La structure peut etre utilisee comme valeur OutputView pour imwarp ou comme reference source dans imwarp.
+Crée une structure de référence spatiale 2-D avec taille d image, limites monde, limites intrinseques, étendues monde et pas de pixel. La structure peut être utilisée comme valeur OutputView pour imwarp ou comme référence source dans imwarp.
 
 
 == Exemples
 
-Transformer une image dans une vue referencee plus grande
+Transformer une image dans une vue référencée plus grande
 
 ``````matlab
 I=zeros(48,48); I(16:32,16:32)=1;
@@ -41,7 +41,7 @@ subplot(1,2,2); imagesc(J); title('Referenced');
 
 
 #align(center)[#image("imref2d_1.png")]
-Creer une reference depuis les pas de pixel
+Créer une référence depuis les pas de pixel
 
 ``````matlab
 R = imref2d([2 3], 2, 3);

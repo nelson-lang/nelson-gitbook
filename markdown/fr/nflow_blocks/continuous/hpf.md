@@ -12,11 +12,11 @@ Applique un filtre passe-haut du premier ordre.
 
 ## 📥 Argument d'entrée
 
-- input ports - 1 port(s) d entree declare(s).
+- input ports - 1 port(s) d entrée déclare(s).
 
 ## 📤 Argument de sortie
 
-- output ports - 1 port(s) de sortie declare(s).
+- output ports - 1 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
@@ -26,9 +26,9 @@ Applique un filtre passe-haut du premier ordre.
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs continus | 
+| Bibliothèque | Blocs continus | 
 | Type | <code>hpf</code> | 
-| Libelle | HPF | 
+| Libellé | HPF | 
 
   
 
@@ -38,37 +38,37 @@ Applique un filtre passe-haut du premier ordre.
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique lu par le bloc. | left | x=0, y=40 | 
+| Port\_1 | Signal numérique lu par le bloc. | left | x=0, y=40 | 
 
  
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | right | x=80, y=40 | 
+| Port\_1 | Signal numérique produit par le bloc. | right | x=80, y=40 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
-| <code>cutoff</code> | 1 | 
+| <code>Cutoff</code> | 1 | 
 
  
 
-<b>Cles de l inspecteur</b> 
+<b>Clés de l inspecteur</b> 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
-- <code>cutoff</code> 
+- <code>Cutoff</code> 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
@@ -76,29 +76,29 @@ Ces cles serialisees sont exposees par l inspecteur du bloc.
 | Famille | Blocs continus | 
 | Taille graphique | 80 x 80 | 
 | Phases | INIT, OUTPUT, UPDATE | 
-| Traversee directe | voir Algorithmes | 
-| Etat ou historique interne | oui | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | voir Algorithmes | 
+| État ou historique interne | oui | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- INIT efface la sortie memorisee et l entree brute precedente. 
-- OUTPUT emet la sortie memorisee. UPDATE applique la mise a jour passe-haut discrete. 
-- Si cutoff n est pas positif, la sortie est forcee a 0. 
+- INIT efface la sortie mémorisée et l entrée brute précédente. 
+- OUTPUT émet la sortie mémorisée. UPDATE applique la mise à jour passe-haut discrète. 
+- Si Cutoff n est pas positif, la sortie est forcée a 0. 
 
-<b>Equation ou regle</b> 
+<b>Équation ou règle</b> 
 $$y_k = \alpha\,(y_{k-1} + u_k - u_{k-1})$$
  
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/continuous/library.json`
  
@@ -109,7 +109,7 @@ Generation de code : prise en charge pour C et Rust.
 
 ## 🔗 Voir aussi
 
-[lpf](../../nflow_blocks/continuous/lpf.md), [derivative](../../nflow_blocks/continuous/derivative.md).
+[lpf](../../nflow_blocks/continuous/lpf.md), [Derivative](../../nflow_blocks/continuous/Derivative.md).
 
 ## 🕔 Historique
 

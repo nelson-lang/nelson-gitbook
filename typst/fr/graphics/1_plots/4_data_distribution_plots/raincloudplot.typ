@@ -2,7 +2,7 @@
 
 = raincloudplot <graphics:1_plots.4_data_distribution_plots.raincloudplot>
 
-Visualiser des donnees numeriques groupees avec des graphiques en nuage de pluie.
+Visualiser des données numériques groupées avec des graphiques en nuage de pluie.
 
 == Syntaxe
 
@@ -16,14 +16,14 @@ Visualiser des donnees numeriques groupees avec des graphiques en nuage de pluie
 
 == Argument d'entrée
 
-/ ydata: donnees de l'echantillon: vecteur ou matrice numerique. Une matrice cree un nuage de pluie par colonne.
-/ xgroupdata: donnees de groupement positionnel: vecteur numerique ou categorical ayant le meme nombre d'elements que ydata, ou matrice de meme taille que ydata. Un nuage de pluie est dessine pour chaque valeur unique.
-/ tbl: table ou timetable contenant les donnees.
-/ yvar: variables de table contenant l'echantillon numerique: noms, indices numeriques ou selecteur logique.
-/ xvar: variables de table contenant les donnees de groupement numeriques ou categorical.
-/ ax: axes cibles (par defaut: axes courants).
-/ DensityWidth: scalaire positif: largeur maximale d'un nuage de pluie en unites des donnees de groupement (par defaut: 0.9).
-/ Orientation: 'horizontal' (par defaut) ou 'vertical'. Avec 'horizontal', les valeurs de l'echantillon sont le long de l'axe x et les groupes le long de l'axe y.
+/ ydata: données de l'échantillon: vecteur ou matrice numérique. Une matrice crée un nuage de pluie par colonne.
+/ xgroupdata: données de groupement positionnel: vecteur numérique ou categorical ayant le même nombre d'éléments que ydata, ou matrice de même taille que ydata. Un nuage de pluie est dessine pour chaque valeur unique.
+/ tbl: table ou timetable contenant les données.
+/ yvar: variables de table contenant l'échantillon numérique: noms, indices numériques ou sélecteur logique.
+/ xvar: variables de table contenant les données de groupement numériques ou categorical.
+/ ax: axes cibles (par défaut: axes courants).
+/ DensityWidth: scalaire positif: largeur maximale d'un nuage de pluie en unités des données de groupement (par défaut: 0.9).
+/ Orientation: 'horizontal' (par défaut) ou 'vertical'. Avec 'horizontal', les valeurs de l'échantillon sont le long de l'axe x et les groupes le long de l'axe y.
 
 == Argument de sortie
 
@@ -31,22 +31,22 @@ Visualiser des donnees numeriques groupees avec des graphiques en nuage de pluie
 
 == Description
 
-#strong[raincloudplot]; visualise la distribution empirique d'un echantillon ainsi que les valeurs elles-memes. Une moitie du graphique est un demi-violon (le nuage) qui montre une estimation par noyau de la densite; l'autre moitie est un essaim de marqueurs (la pluie), un marqueur par valeur, eloignes de la ligne de base du nuage pour eviter qu'ils se superposent.
+#strong[raincloudplot]; visualise la distribution empirique d'un échantillon ainsi que les valeurs elles-mêmes. Une moitié du graphique est un demi-violon (le nuage) qui montre une estimation par noyau de la densité; l'autre moitié est un essaim de marqueurs (la pluie), un marqueur par valeur, éloignés de la ligne de base du nuage pour éviter qu'ils se superposent.
 
- Avec l'orientation horizontale par defaut, le nuage est dessine au-dessus de la position du groupe et la pluie en dessous. Avec l'orientation verticale, le nuage est dessine a droite de la position du groupe et la pluie a gauche.
+ Avec l'orientation horizontale par défaut, le nuage est dessine au-dessus de la position du groupe et la pluie en dessous. Avec l'orientation verticale, le nuage est dessine à droite de la position du groupe et la pluie à gauche.
 
- L'estimation de densite par noyau est celle utilisee par #strong[violinplot];. Les largeurs des nuages de tous les groupes d'un objet sont mises a l'echelle ensemble de sorte que le nuage le plus large atteigne la moitie de #strong[DensityWidth];. L'etalement de la pluie suit la densite locale.
+ L'estimation de densité par noyau est celle utilisée par #strong[violinplot];. Les largeurs des nuages de tous les groupes d'un objet sont mises à l'échelle ensemble de sorte que le nuage le plus large atteigne la moitié de #strong[DensityWidth];. L'étalement de la pluie suit la densité locale.
 
- Chaque objet a sa propre couleur: #strong[FaceColor]; est pris dans #strong[ColorOrder]; des axes selon #strong[SeriesIndex];, qui suit l'ordre de creation dans les axes. #strong[EdgeColor];, #strong[MarkerFaceColor]; et #strong[MarkerEdgeColor]; suivent #strong[FaceColor]; tant que leur mode vaut 'auto'.
+ Chaque objet a sa propre couleur: #strong[FaceColor]; est pris dans #strong[ColorOrder]; des axes selon #strong[SeriesIndex];, qui suit l'ordre de création dans les axes. #strong[EdgeColor];, #strong[MarkerFaceColor]; et #strong[MarkerEdgeColor]; suivent #strong[FaceColor]; tant que leur mode vaut 'auto'.
 
- Les donnees de groupement categorical sont placees a des positions entieres consecutives etiquetees par le nom des categories. Quand plusieurs variables de table servent de donnees de groupement, les categories de meme nom partagent la meme position.
+ Les données de groupement categorical sont placées a des positions entières consécutives étiquetées par le nom des catégories. Quand plusieurs variables de table servent de données de groupement, les catégories de même nom partagent la même position.
 
- La page #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.raincloudplot.properties>)[proprietes raincloudplot]; liste les proprietes d'objet prises en charge.
+ La page #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.raincloudplot.properties>)[proprietes raincloudplot]; liste les propriétés d'objet prises en charge.
 
 
 == Exemples
 
-Nuages de pluie de donnees groupees.
+Nuages de pluie de données groupées.
 
 ``````matlab
 rng(0);
@@ -57,7 +57,7 @@ raincloudplot(xgroupdata, ydata)
 
 
 #align(center)[#image("raincloudplot_1.svg")]
-Nuages de pluie superposes avec des couleurs choisies.
+Nuages de pluie superposés avec des couleurs choisies.
 
 ``````matlab
 figure
@@ -69,7 +69,7 @@ r2.FaceColor = "m";
 legend("Smoker", "Nonsmoker")
 ``````
 
-Nuages de pluie a partir de variables de table.
+Nuages de pluie à partir de variables de table.
 
 ``````matlab
 X1 = categorical(repelem(["group1"; "group2"], [90, 10]));

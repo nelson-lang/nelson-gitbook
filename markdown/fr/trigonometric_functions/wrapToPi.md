@@ -1,6 +1,6 @@
 # wrapToPi
 
-Ramene un angle en radians dans [-pi, pi].
+Ramène un angle en radians dans [-pi, pi].
 
 ## 📝 Syntaxe
 
@@ -12,12 +12,12 @@ Ramene un angle en radians dans [-pi, pi].
 
 ## 📤 Argument de sortie
 
-- beta - angle ramene en radians, dans [-pi, pi].
+- beta - angle ramène en radians, dans [-pi, pi].
 
 ## 📄 Description
 
 
-<b>wrapToPi(alpha)</b> ramene les angles en radians dans l'intervalle <b>[-pi, pi]</b>. Les multiples positifs de pi donnent pi, les multiples negatifs donnent -pi.
+<b>wrapToPi(alpha)</b> ramène les angles en radians dans l'intervalle <b>[-pi, pi]</b>. Les multiples positifs de pi donnent pi, les multiples négatifs donnent -pi.
 
 ## 💡 Exemple
 

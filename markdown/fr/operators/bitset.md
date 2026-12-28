@@ -6,12 +6,15 @@ Positionne un bit à une position donnée.
 
 - r = bitset(A, pos)
 - r = bitset(A, pos, val)
+- r = bitset(A, pos, assumedtype)
+- r = bitset(A, pos, val, assumedtype)
 
 ## 📥 Argument d'entrée
 
-- A - un tableau d'entiers.
+- A - un tableau d'entiers, ou un tableau double de valeurs entières positives ou nulles.
 - pos - la position du bit (1 est le bit de poids faible).
 - val - la valeur du bit, <b>0</b> ou <b>1</b> (par défaut <b>1</b>).
+- assumedtype - un nom de classe entière utilisé pour lire un double <b>A</b> (par défaut <b>'uint64'</b>).
 
 ## 📤 Argument de sortie
 
@@ -22,7 +25,11 @@ Positionne un bit à une position donnée.
 
 <b>r = bitset(A, pos)</b> met à <b>1</b> le bit en position <b>pos</b> de <b>A</b>. 
 
-<b>r = bitset(A, pos, val)</b> met ce bit à <b>val</b>.
+<b>r = bitset(A, pos, val)</b> met ce bit à <b>val</b>. 
+
+Toutes les entrées non scalaires doivent avoir la même taille. Un <b>val</b> non nul met le bit à 1, zéro le met à 0. 
+
+Lorsque <b>A</b> est un double, le résultat est double ; les entrées single ne sont pas acceptées.
 
 ## 💡 Exemple
 

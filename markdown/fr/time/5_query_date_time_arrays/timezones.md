@@ -1,6 +1,6 @@
 # timezones
 
-Liste les noms de fuseaux horaires disponibles dans la base embarquee.
+Liste les noms de fuseaux horaires disponibles dans la base embarquée.
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Liste les noms de fuseaux horaires disponibles dans la base embarquee.
 
 ## 📥 Argument d'entrée
 
-- inputs - Aucun argument d entree.
+- inputs - Aucun argument d entrée.
 
 ## 📤 Argument de sortie
 
-- output - Un tableau string de noms de zones et, optionnellement, une chaine de version des donnees.
+- output - Un tableau string de noms de zones et, optionnellement, une chaîne de version des données.
 
 ## 📄 Description
 
 
-Liste les noms de fuseaux horaires disponibles dans la base embarquee. 
+Liste les noms de fuseaux horaires disponibles dans la base embarquée. 
 
-La liste inclut les zones fournies par la petite base timezone embarquee et la pseudo-zone local. 
+La liste inclut les zones fournies par la petite base timezone embarquée et la pseudo-zone local. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

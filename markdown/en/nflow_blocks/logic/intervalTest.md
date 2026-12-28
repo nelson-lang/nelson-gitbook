@@ -1,14 +1,14 @@
-# intervalTest
+# IntervalTest
 
 
 <p align="center">
-<img src="intervalTest.svg" width="72"/>
+<img src="IntervalTest.svg" width="72"/>
 </p>
 Outputs 1 when the input lies within [LowerLimit, UpperLimit], else 0.
 
 ## 📝 Syntax
 
-- Block type: intervalTest
+- Block type: IntervalTest
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Outputs 1 when the input lies within [LowerLimit, UpperLimit], else 0.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Logic / Bit Operations | 
-| Type | <code>intervalTest</code> | 
+| Type | <code>IntervalTest</code> | 
 | Label | Interval Test | 
 
   
@@ -71,7 +71,7 @@ Pure algebraic feedthrough (no state): the output at each step depends only on t
 
 | Field | Value |
 | --- | --- |
-| Block type | intervalTest | 
+| Block type | IntervalTest | 
 | Family | Logic / Bit Operations | 
 | Rendered size | 100 x 80 | 
 | Phases | ALGEBRAIC | 
@@ -97,7 +97,7 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/logic/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/logic/intervalTest.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/logic/IntervalTest.cpp`
 
 
 ## 💡 Example
@@ -105,7 +105,7 @@ Code generation: supported for C and Rust.
 Test a constant against [0, 1] and display the result.
 
 ```matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',0.5)), struct('id','it','type','intervalTest','inputs',1,'outputs',1,'params',struct('LowerLimit',0,'UpperLimit',1)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',0.5)), struct('id','it','type','IntervalTest','inputs',1,'outputs',1,'params',struct('LowerLimit',0,'UpperLimit',1)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','it','fromIndex',0,'toIndex',0), struct('from','it','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -114,7 +114,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 See also
 
-[intervalTestDynamic](../../nflow_blocks/logic/intervalTestDynamic.md), [compareToConstant](../../nflow_blocks/logic/compareToConstant.md).
+[IntervalTestDynamic](../../nflow_blocks/logic/IntervalTestDynamic.md), [CompareToConstant](../../nflow_blocks/logic/CompareToConstant.md).
 
 ## 🕔 History
 

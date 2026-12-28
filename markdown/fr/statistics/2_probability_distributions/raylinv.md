@@ -1,6 +1,6 @@
 # raylinv
 
-Inverse de repartition Rayleigh
+Inverse de répartition Rayleigh
 
 ## 📝 Syntaxe
 
@@ -8,17 +8,17 @@ Inverse de repartition Rayleigh
 
 ## 📥 Argument d'entrée
 
-- p - probabilites dans [0, 1].
-- b - scalaire positif ou tableau : parametre d'echelle.
+- p - probabilités dans [0, 1].
+- b - scalaire positif ou tableau : paramètre d'échelle.
 
 ## 📤 Argument de sortie
 
-- x - tableau : valeurs inverses cumulees.
+- x - tableau : valeurs inversés cumulées.
 
 ## 📄 Description
 
 
-<b>raylinv</b> evalue les inverses Rayleigh element par element.
+<b>raylinv</b> évalue les inversés Rayleigh élément par élément.
 
 ## 💡 Exemple
 

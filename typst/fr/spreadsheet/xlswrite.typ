@@ -2,7 +2,7 @@
 
 = xlswrite <spreadsheet:xlswrite>
 
-Ecrire des donnees dans un fichier tableur Open XML.
+Écrire des données dans un fichier tableur Open XML.
 
 == Syntaxe
 
@@ -13,24 +13,24 @@ Ecrire des donnees dans un fichier tableur Open XML.
 
 == Argument d'entrée
 
-/ filename: une chaine : nom de fichier .xlsx.
-/ A: tableau, cellule, table ou timetable a ecrire.
+/ filename: une chaîne : nom de fichier .xlsx.
+/ A: tableau, cellule, table ou timetable à écrire.
 / sheet: nom de feuille ou indice de feuille positif.
-/ range: cellule de depart ou plage en notation A1.
+/ range: cellule de départ ou plage en notation A1.
 
 == Argument de sortie
 
-/ status: valeur logique indiquant si l'ecriture a reussi.
-/ message: chaine vide en cas de succes, sinon message d'erreur.
+/ status: valeur logique indiquant si l'écriture a réussi.
+/ message: chaîne vide en cas de succès, sinon message d'erreur.
 
 == Description
 
-#strong[xlswrite]; ecrit les valeurs Nelson prises en charge dans un fichier .xlsx avec le backend Open XML.
+#strong[xlswrite]; écrit les valeurs Nelson prises en charge dans un fichier .xlsx avec le backend Open XML.
 
 
 == Exemple
 
-Ecrire puis relire une matrice.
+Écrire puis relire une matrice.
 
 ``````matlab
 filename = [tempdir(), 'xlswrite_example.xlsx']; [status, message] = xlswrite(filename, magic(3), 'Data', 'A1'); values = xlsread(filename, 'Data', 'A1:C3')
@@ -46,7 +46,7 @@ filename = [tempdir(), 'xlswrite_example.xlsx']; [status, message] = xlswrite(fi
 #table(
   columns: 2,
   table.header([Version], [Description]),
-  [2.0.0], [support .xlsx Open XML ajoute.],
+  [2.0.0], [support .xlsx Open XML ajouté.],
 )
 
 // Auteur: Allan CORNET

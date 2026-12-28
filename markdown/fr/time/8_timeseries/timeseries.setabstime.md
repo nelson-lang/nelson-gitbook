@@ -1,6 +1,6 @@
 # timeseries.setabstime
 
-Definit la date de debut absolue des temps d'echantillon.
+Définit la date de début absolue des temps d'échantillon.
 
 ## 📝 Syntaxe
 
@@ -8,17 +8,17 @@ Definit la date de debut absolue des temps d'echantillon.
 
 ## 📥 Argument d'entrée
 
-- ts - Objet timeseries en entree.
-- startDate - Chaine de date utilisee comme origine temporelle absolue.
+- ts - Objet timeseries en entrée.
+- startDate - Chaîne de date utilisée comme origine temporelle absolue.
 
 ## 📤 Argument de sortie
 
-- tsOut - Objet timeseries en sortie avec la date de debut absolue definie.
+- tsOut - Objet timeseries en sortie avec la date de début absolue définie.
 
 ## 📄 Description
 
 
-<b>setabstime</b> Stocke une date de debut absolue dans TimeInfo. Les temps d'echantillon numeriques restent relatifs a cette date de debut.
+<b>setabstime</b> Stocke une date de début absolue dans TimeInfo. Les temps d'échantillon numériques restent relatifs à cette date de début.
 
 ## 💡 Exemple
 

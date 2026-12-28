@@ -2,7 +2,7 @@
 
 = timeseries2timetable <table:1_create_convert_tables.timeseries2timetable>
 
-Convertir des donnees de serie temporelle en timetable.
+Convertir des données de série temporelle en timetable.
 
 == Syntaxe
 
@@ -12,9 +12,9 @@ Convertir des donnees de serie temporelle en timetable.
 
 == Argument d'entrée
 
-/ ts: Donnees de serie temporelle.
-/ ts1, ..., tsN: Series temporelles partageant le meme vecteur de temps, les memes TimeInfo Units et TimeInfo StartDate.
-/ tsArray: Tableau non vide de series temporelles, converti dans l'ordre des colonnes. Il doit etre la seule entree.
+/ ts: Données de série temporelle.
+/ ts1, ..., tsN: Séries temporelles partageant le même vecteur de temps, les mêmes TimeInfo Units et TimeInfo StartDate.
+/ tsArray: Tableau non vide de séries temporelles, converti dans l'ordre des colonnes. Il doit être la seule entrée.
 
 == Argument de sortie
 
@@ -24,9 +24,9 @@ Convertir des donnees de serie temporelle en timetable.
 
 #strong[timeseries2timetable]; convertit un objet timeseries en timetable.
 
- Les temps numeriques relatifs deviennent des durees. Les metadonnees de temps absolu deviennent des temps datetime.
+ Les temps numériques relatifs deviennent des durées. Les métadonnées de temps absolu deviennent des temps datetime.
 
- Chaque serie temporelle devient une variable, nommee d'apres la propriete #strong[Name]; de la serie, ou #strong[Data]; si elle est vide. Les noms en double sont rendus uniques. Pour combiner des series ayant des vecteurs de temps differents, convertissez-les separement puis utilisez #strong[synchronize];.
+ Chaque série temporelle devient une variable, nommée d'après la propriété #strong[Name]; de la série, ou #strong[Data]; si elle est vide. Les noms en double sont rendus uniques. Pour combiner des séries ayant des vecteurs de temps différents, convertissez-les séparément puis utilisez #strong[synchronize];.
 
 
 == Exemple

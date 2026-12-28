@@ -1,6 +1,6 @@
 # timeseries.plot
 
-Trace les donnees timeseries en fonction du temps.
+Trace les données timeseries en fonction du temps.
 
 ## 📝 Syntaxe
 
@@ -10,7 +10,7 @@ Trace les donnees timeseries en fonction du temps.
 
 ## 📥 Argument d'entrée
 
-- ts - Objet timeseries en entree.
+- ts - Objet timeseries en entrée.
 - ax - Axes cibles optionnels.
 - lineSpec - Style de ligne ou arguments graphiques optionnels.
 
@@ -21,7 +21,7 @@ Trace les donnees timeseries en fonction du temps.
 ## 📄 Description
 
 
-<b>plot</b> Trace le temps des echantillons sur l'axe x et les donnees timeseries sur l'axe y. L'interpolation par maintien d'ordre zero utilise un trace en escalier.
+<b>plot</b> Trace le temps des échantillons sur l'axe x et les données timeseries sur l'axe y. L'interpolation par maintien d'ordre zéro utilise un trace en escalier.
 
 ## 💡 Exemple
 

@@ -2,7 +2,7 @@
 
 = robustfit <statistics:5_regression.robustfit>
 
-Regression lineaire robuste.
+Régression linéaire robuste.
 
 == Syntaxe
 
@@ -12,9 +12,9 @@ Regression lineaire robuste.
 
 == Description
 
-#strong[robustfit]; ajuste un modele de regression lineaire par moindres carres iterativement reponderes.
+#strong[robustfit]; ajuste un modèle de régression linéaire par moindres carrés itérativement reponderes.
 
- Par defaut, une colonne constante est ajoutee avant l'ajustement. Les fonctions de poids prises en charge incluent #strong[bisquare];, #strong[huber];, #strong[fair];, #strong[cauchy];, #strong[welsch];, #strong[talwar];, #strong[andrews];, #strong[logistic];, #strong[ols]; et les handles de fonction.
+ Par défaut, une colonne constante est ajoutée avant l'ajustement. Les fonctions de poids prises en charge incluent #strong[bisquare];, #strong[huber];, #strong[fair];, #strong[cauchy];, #strong[welsch];, #strong[talwar];, #strong[andrews];, #strong[logistic];, #strong[ols]; et les handles de fonction.
 
 
 == Exemple

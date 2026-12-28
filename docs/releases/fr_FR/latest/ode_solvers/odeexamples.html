@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">odeexamples</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Point d'entree des exemples EDO.</div></div>
+<div class="section syntax-section"><div class="subtitle">Point d'entrée des exemples EDO.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -31,7 +31,7 @@
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>odeexamples</b> ouvre la page d'aide des workflows EDO, qui contient des exemples executables et des tutoriels.</p>
+      <b>odeexamples</b> ouvre la page d'aide des workflows EDO, qui contient des exemples exécutables et des tutoriels.</p>
     <table style="width:100%">
   <tr>
 <th>Exemple</th>
@@ -40,35 +40,35 @@
 </tr>
   <tr>
 <td>ODE de base</td>
-<td>Resolution de valeur initiale et sortie dense.</td>
-<td>Courbes de solution et valeurs echantillonnees.</td>
+<td>Résolution de valeur initiale et sortie dense.</td>
+<td>Courbes de solution et valeurs échantillonnées.</td>
 </tr>
   <tr>
-<td>Evenements et matrice de masse</td>
-<td>Localisation d'evenements, matrices de masse et options solveur.</td>
-<td>Points d'evenement et traces diagnostiques.</td>
+<td>Événements et matrice de masse</td>
+<td>Localisation d'événements, matrices de masse et options solveur.</td>
+<td>Points d'événement et traces diagnostiques.</td>
 </tr>
   <tr>
-<td>Fonctionnalites DDE/BVP ajoutees</td>
-<td>Equations a retard et problemes aux limites.</td>
+<td>Fonctionnalités DDE/BVP ajoutées</td>
+<td>Équations a retard et problèmes aux limites.</td>
 <td>Traces et structures de solution.</td>
 </tr>
 </table>
-    <p>Le repertoire <b>ode_solvers/examples</b> contient aussi des scripts complets pour les evenements et l'interpolation, les equations totalement implicites, les sensibilites avec retard, les workflows DDE/BVP et le preconditionnement creux SUNDIALS optionnel.</p>
+    <p>Le répertoire <b>ode_solvers/examples</b> contient aussi des scripts complets pour les événements et l'interpolation, les équations totalement implicites, les sensibilités avec retard, les workflows DDE/BVP et le preconditionnement creux SUNDIALS optionnel.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Ouvrir le point d'entree des exemples.</div>
+<div class="example-title">Ouvrir le point d'entrée des exemples.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">odeexamples()</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Executer l'exemple evenements et interpolation.</div>
+<div class="example-title">Exécuter l'exemple événements et interpolation.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">rootPath = modulepath('ode_solvers', 'root');
 run([rootPath, '/examples/ode_object_event_interpolation_example.m'])</code></pre>
@@ -76,7 +76,7 @@ run([rootPath, '/examples/ode_object_event_interpolation_example.m'])</code></pr
 </div>
 </div>
 <div class="example">
-<div class="example-title">Executer l'exemple DDE et BVP.</div>
+<div class="example-title">Exécuter l'exemple DDE et BVP.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">rootPath = modulepath('ode_solvers', 'root');
 run([rootPath, '/examples/dde_bvp_added_features_example.m'])</code></pre>
@@ -84,7 +84,7 @@ run([rootPath, '/examples/dde_bvp_added_features_example.m'])</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Executer l'exemple SUNDIALS optionnel avec preconditionnement creux.</div>
+<div class="example-title">Exécuter l'exemple SUNDIALS optionnel avec preconditionnement creux.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">rootPath = modulepath('ode_solvers', 'root');
 run([rootPath, '/examples/ode_sundials_sparse_preconditioner_example.m'])</code></pre>

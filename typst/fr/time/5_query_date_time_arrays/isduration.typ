@@ -2,7 +2,7 @@
 
 = isduration <time:5_query_date_time_arrays.isduration>
 
-Teste si une entree est un tableau duration.
+Teste si une entrée est un tableau duration.
 
 == Syntaxe
 
@@ -18,9 +18,9 @@ Teste si une entree est un tableau duration.
 
 == Description
 
-Teste si une entree est un tableau duration.
+Teste si une entrée est un tableau duration.
 
- Utilisez isduration avant de convertir un temps ecoule avec seconds, minutes, hours, days ou years.
+ Utilisez isduration avant de convertir un temps écoule avec seconds, minutes, hours, days ou years.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

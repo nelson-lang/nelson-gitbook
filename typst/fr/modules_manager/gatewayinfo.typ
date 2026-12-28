@@ -11,25 +11,25 @@ Retourne des informations sur une gateway.
 
 == Argument d'entrée
 
-/ dyn\_lib\_path: chaine : chemin d'une bibliotheque dynamique preparee pour Nelson.
+/ dyn\_lib\_path: chaîne : chemin d'une bibliothèque dynamique préparée pour Nelson.
 
 == Argument de sortie
 
-/ gateway\_name: chaine : nom de la gateway
-/ builtin\_list: cellule de chaines : liste des builtin presents dans cette gateway
-/ state: chaine : etat courant de la gateway, #strong[loaded];, #strong[lazy]; ou #strong[not\_loaded];
+/ gateway\_name: chaîne : nom de la gateway
+/ builtin\_list: cellule de chaînes : liste des builtin présents dans cette gateway
+/ state: chaîne : état courant de la gateway, #strong[loaded];, #strong[lazy]; ou #strong[not\_loaded];
 
 == Description
 
-#strong[\[gateway\_name, builtin\_list\] \= gatewayinfo(dyn\_lib\_path)]; recupere des informations sur une gateway.
+#strong[\[gateway\_name, builtin\_list\] \= gatewayinfo(dyn\_lib\_path)]; récupère des informations sur une gateway.
 
- La bibliotheque dynamique doit fournir un point d'entree C nomme #strong[GetGatewayDescriptor];.
+ La bibliothèque dynamique doit fournir un point d'entrée C nomme #strong[GetGatewayDescriptor];.
 
- La troisieme sortie optionnelle indique si la gateway est chargee, enregistree en lazy-loading ou non enregistree.
+ La troisième sortie optionnelle indique si la gateway est chargée, enregistrée en lazy-loading ou non enregistrée.
 
- Les metadonnees de descriptor peuvent etre reutilisees depuis le cache unique #strong[prefdir()\/gateway\_cache.json];; l'entree du cache est reconstruite automatiquement quand la bibliotheque dynamique est modifiee.
+ Les métadonnées de descriptor peuvent être réutilisées depuis le cache unique #strong[prefdir()\/gateway\_cache.json];; l'entrée du cache est reconstruite automatiquement quand la bibliothèque dynamique est modifiée.
 
- Si le fichier n'existe pas, une erreur est levee.
+ Si le fichier n'existe pas, une erreur est levée.
 
 
 == Exemple

@@ -25,6 +25,12 @@
 <span class="syntax-icon">📝</span>Syntax</div>
 <pre class="syntax-block"><code class="language-matlab">[L, U] = lu(A)
 [L, U, P] = lu(A)
+Y = lu(A)
+[L, U, p] = lu(A, outputForm)
+[L, U, P, Q] = lu(S)
+[L, U, P, Q, D] = lu(S)
+[L, U, P] = lu(S, thresh)
+[L, U, P, Q] = lu(S, thresh, outputForm)
 </code></pre>
 </div>
 <div class="section">
@@ -37,7 +43,19 @@
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>a matrix: square, finite single or double, real or complex, dense or sparse.</td>
+<td>a matrix (square or rectangular): single or double, real or complex, dense or sparse.</td>
+</tr>
+<tr>
+<td class="param-name">outputForm</td>
+<td>a character vector or string: 'matrix' (default) or 'vector'. Any leading part of either word is accepted, in any case.</td>
+</tr>
+<tr>
+<td class="param-name">S</td>
+<td>a sparse matrix: single or double, real or complex.</td>
+</tr>
+<tr>
+<td class="param-name">thresh</td>
+<td>pivot threshold between 0 and 1: a scalar with three outputs or fewer (default 1), a scalar or a vector of two elements with four or five outputs (default [0.1, 0.001]).</td>
 </tr>
 </table>
 </div>
@@ -59,7 +77,15 @@
 </tr>
 <tr>
 <td class="param-name">P</td>
-<td>Row permutation: matrix (same type A).</td>
+<td>Row permutation: real matrix (same precision as A), or row vector of double when outputForm is 'vector'.</td>
+</tr>
+<tr>
+<td class="param-name">Q</td>
+<td>Column permutation: real sparse matrix (same precision as S), or row vector of double when outputForm is 'vector'.</td>
+</tr>
+<tr>
+<td class="param-name">D</td>
+<td>Row scaling: real sparse diagonal matrix (same precision as S).</td>
 </tr>
 </table>
 </div>
@@ -74,6 +100,15 @@
       <b>[L, U, P] = lu(A)</b> function, when used with three output arguments, provides a permutation matrix<b>P</b> in addition to the unit lower triangular matrix<b>L</b> and the upper triangular matrix <b>U</b>.</p>
     <p>This factorization is expressed as <b>A = P'LU</b>, where <b>L</b> is unit lower triangular, and <b>U</b> is upper triangular.</p>
     <p>Sparse double, single, complex double, and complex single matrices are supported. Sparse factors keep sparse storage and keep the input numeric class where applicable.</p>
+    <p>With <b>outputForm</b> set to <b>'vector'</b>, <b>P</b> is returned as a row vector <b>p</b> of row indices such that <b>A(p, :) = L * U</b>.</p>
+    <p><b>[L, U, P, Q] = lu(S)</b> for a sparse matrix <b>S</b> also returns a column permutation <b>Q</b> chosen to keep <b>L</b> and <b>U</b> sparse, with <b>P * S * Q = L * U</b>.</p>
+    <p><b>[L, U, P, Q, D] = lu(S)</b> also returns a diagonal scaling matrix <b>D</b> with <b>P * (D \ S) * Q = L * U</b>. Each diagonal entry of <b>D</b> is the sum of the absolute values (|real part| + |imaginary part|) of a row of <b>S</b>, or 1 for an empty row.</p>
+    <p><b>thresh</b> controls pivoting for sparse matrices. With three outputs or fewer, the current row stays as pivot when its magnitude is at least <b>thresh</b> times the largest candidate; 1 gives partial pivoting. With four or five outputs, <b>thresh(1)</b> is the pivot tolerance among rows and <b>thresh(2)</b> the tolerance used to keep a diagonal pivot. Lower values favour sparsity over numerical stability.</p>
+    <p>With <b>outputForm</b> set to <b>'vector'</b>, <b>Q</b> is also returned as a row vector <b>q</b> such that <b>S(p, q) = L * U</b>.</p>
+    <p>For a sparse matrix, a column without a usable pivot gives a zero on the diagonal of <b>U</b>; no error is raised.</p>
+    <p><b>NaN</b> and <b>Inf</b> values are accepted and spread through the factors. The pivot is the first entry of largest magnitude in its column, so a <b>NaN</b> becomes a pivot only when it is the first candidate.</p>
+    <p>For a sparse <b>A</b> with three outputs or fewer, a <b>NaN</b> candidate is always the pivot, the one with the lowest row index first. With four or five outputs, a <b>NaN</b> in the column makes the pivot threshold test fail for every row, and the pivot is the diagonal entry or the row with the fewest entries.</p>
+    <p>Dense matrices with at most 16 rows and columns (8 for complex data) are factored by an unblocked algorithm that rounds every operation in a fixed order, without fused multiply-add, so the factors are the same on every platform. Larger matrices use LAPACK.</p>
   </div>
 </div>
 <div class="section">
@@ -107,6 +142,26 @@ title('U factor')</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div>
 </div>
+<div class="example">
+<div class="example-title">Row permutation as a vector.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = [2 1 0; 4 3 1; 1 5 9];
+[L, U, p] = lu(A, 'vector')
+A(p, :) - L * U</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Sparse factorization with a column permutation and a row scaling.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">S = sparse([4 1 0 0; 1 5 2 0; 0 2 6 3; 1 0 3 7]);
+[L, U, P, Q, D] = lu(S);
+norm(full(P * (D \ S) * Q - L * U), 1)
+[L, U, p, q] = lu(S, 'vector');
+norm(full(S(p, q) - L * U), 1)</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
 </div>
 <div class="section">
 <div class="section-title">
@@ -132,6 +187,14 @@ title('U factor')</code></pre>
 <tr>
 <td class="version">2.0.0</td>
 <td>added sparse single and complex single factorization support</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>added outputForm 'matrix' or 'vector'</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>added four and five outputs and the pivot threshold for sparse matrices</td>
 </tr>
 </table>
 </div>

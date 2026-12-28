@@ -5,7 +5,7 @@
 
 #block-icon(image("Freewheel.svg"))
 
-Embrayage unidirectionnel : accouple la bride a a b uniquement tant que a depasse b (roue libre sinon).
+Embrayage unidirectionnel : accouple la bride a a b uniquement tant que a dépasse b (roue libre sinon).
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Embrayage unidirectionnel : accouple la bride a a b uniquement tant que a depass
 
 == Argument d'entrée
 
-/ broches physiques: 2 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Embrayage unidirectionnel : accouple la bride a a b uniquement tant que a depass
 
 == Description
 
-Composant acausal (Rotation (acausal)). Embrayage unidirectionnel : accouple la bride a a b uniquement tant que a depasse b (roue libre sinon).
+Composant acausal (Rotation (acausal)). Embrayage unidirectionnel : accouple la bride a a b uniquement tant que a dépasse b (roue libre sinon).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Rotation (acausal)], 
+  [Bibliothèque], [Rotation (acausal)], 
   [Type], [#raw("Freewheel");], 
-  [Libelle], [Freewheel], 
-  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [Freewheel], 
+  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

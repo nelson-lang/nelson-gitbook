@@ -2,7 +2,7 @@
 
 = hmmdecode <statistics:7_clustering_anomaly_detection.hmmdecode>
 
-Probabilites posterieures des etats d'un modele de Markov cache discret.
+Probabilités posterieures des états d'un modèle de Markov cache discret.
 
 == Syntaxe
 
@@ -11,7 +11,7 @@ Probabilites posterieures des etats d'un modele de Markov cache discret.
 
 == Description
 
-#strong[hmmdecode]; utilise un passage forward-backward mis a l'echelle pour calculer les probabilites posterieures des etats et la log-vraisemblance de la sequence.
+#strong[hmmdecode]; utilise un passage forward-backward mis à l'échelle pour calculer les probabilités posterieures des états et la log-vraisemblance de la séquence.
 
 
 == Exemple

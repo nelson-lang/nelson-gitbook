@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">grayconnected</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Selectionne une region en niveaux de gris connectee depuis un pixel germe.</div></div>
+<div class="section syntax-section"><div class="subtitle">Sélectionne une région en niveaux de gris connectée depuis un pixel germe.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -38,7 +38,7 @@ BW = grayconnected(I, row, col, tolerance, conn)
 </tr>
 <tr>
 <td class="param-name">I</td>
-<td>Image 2-D numerique ou logique, reelle et finie.</td>
+<td>Image 2-D numérique ou logique, réelle et finie.</td>
 </tr>
 <tr>
 <td class="param-name">row</td>
@@ -50,11 +50,11 @@ BW = grayconnected(I, row, col, tolerance, conn)
 </tr>
 <tr>
 <td class="param-name">tolerance</td>
-<td>Tolerance non negative en unites d'intensite normalisee. La valeur par defaut est 0.32.</td>
+<td>Tolérance non négative en unités d'intensité normalisée. La valeur par défaut est 0.32.</td>
 </tr>
 <tr>
 <td class="param-name">conn</td>
-<td>Connectivite, soit 4, 8, ou une matrice 3-by-3 equivalente. La valeur par defaut est 8.</td>
+<td>Connectivité, soit 4, 8, ou une matrice 3-by-3 équivalente. La valeur par défaut est 8.</td>
 </tr>
 </table>
 </div>
@@ -68,7 +68,7 @@ BW = grayconnected(I, row, col, tolerance, conn)
 </tr>
 <tr>
 <td class="param-name">BW</td>
-<td>Masque logique contenant les pixels connectes dont l'intensite reste dans la tolerance autour du germe.</td>
+<td>Masque logique contenant les pixels connectés dont l'intensité reste dans la tolérance autour du germe.</td>
 </tr>
 </table>
 </div>
@@ -76,15 +76,15 @@ BW = grayconnected(I, row, col, tolerance, conn)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>grayconnected fait croitre une region connectee depuis un pixel germe. Un pixel est inclus lorsque son intensite normalisee differe de celle du germe d'au plus la tolerance et qu'il est connecte au germe par des pixels inclus.</p>
-    <p>Les entrees entieres et logiques sont converties en valeurs double precision normalisees pour la comparaison de tolerance. La sortie est toujours logique.</p>
+    <p>grayconnected fait croître une région connectée depuis un pixel germe. Un pixel est inclus lorsque son intensité normalisée diffère de celle du germe d'au plus la tolérance et qu'il est connecté au germe par des pixels inclus.</p>
+    <p>Les entrées entières et logiques sont converties en valeurs double précision normalisées pour la comparaison de tolérance. La sortie est toujours logique.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Faire croitre une region en niveaux de gris depuis un pixel germe</div>
+<div class="example-title">Faire croître une région en niveaux de gris depuis un pixel germe</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">[X,Y]=meshgrid(linspace(-1,1,96),linspace(-1,1,64));
 I=0.2+0.6*exp(-6*((X+0.25).^2+Y.^2))+0.15*exp(-24*((X-0.45).^2+Y.^2));

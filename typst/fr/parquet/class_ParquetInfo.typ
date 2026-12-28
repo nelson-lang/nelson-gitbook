@@ -2,7 +2,7 @@
 
 = nelson.io.parquet.ParquetInfo <parquet:class_ParquetInfo>
 
-Objet de metadonnees retourne par parquetinfo.
+Objet de métadonnées retourné par parquetinfo.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Objet de metadonnees retourne par parquetinfo.
 
 == Argument d'entrée
 
-/ filename: une chaine : fichier Parquet a inspecter.
+/ filename: une chaîne : fichier Parquet à inspecter.
 
 == Argument de sortie
 
@@ -18,11 +18,11 @@ Objet de metadonnees retourne par parquetinfo.
 
 == Description
 
-#strong[nelson.io.parquet.ParquetInfo]; stocke les metadonnees retournees par #strong[parquetinfo];.
+#strong[nelson.io.parquet.ParquetInfo]; stocke les métadonnées retournées par #strong[parquetinfo];.
 
- Les proprietes sont #strong[Filename];, #strong[FileSize];, #strong[NumRows];, #strong[NumVariables];, #strong[NumRowGroups];, #strong[RowGroups];, #strong[Variables];, #strong[CreatedBy]; et la propriete dependante #strong[VariableNames];.
+ Les propriétés sont #strong[Filename];, #strong[FileSize];, #strong[NumRows];, #strong[NumVariables];, #strong[NumRowGroups];, #strong[RowGroups];, #strong[Variables];, #strong[CreatedBy]; et la propriété dépendante #strong[VariableNames];.
 
- #strong[RowGroups]; est une table contenant les metadonnees des groupes de lignes. #strong[Variables]; est une structure contenant les noms de variables, les types Parquet et les informations de compression.
+ #strong[RowGroups]; est une table contenant les métadonnées des groupes de lignes. #strong[Variables]; est une structure contenant les noms de variables, les types Parquet et les informations de compression.
 
 
 == Exemple

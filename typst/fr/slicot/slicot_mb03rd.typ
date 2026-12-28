@@ -20,9 +20,9 @@ Réduction d'une matrice en forme de Schur réelle vers une forme bloc-diagonale
 == Argument de sortie
 
 / A\_OUT: La partie principale N-by-N de ce tableau contient la matrice bloc-diagonale calculée, en forme canonique de Schur réelle. Les blocs non diagonaux sont mis à zéro.
-/ X\_OUT: Si JOBX \= 'U', la partie principale N-by-N de ce tableau contient le produit de la matrice X donnée et de la matrice de transformation qui a réduit A en forme bloc-diagonale. La matrice de transformation est elle-même un produit de transformations de similarité non orthogonales ayant des éléments de magnitude ≤ PMAX. Si JOBX \= 'N', ce tableau n'est pas référencé.
+/ X\_OUT: Si JOBX \= 'U', la partie principale N-by-N de ce tableau contient le produit de la matrice X donnée et de la matrice de transformation qui a réduit À en forme bloc-diagonale. La matrice de transformation est elle-même un produit de transformations de similarité non orthogonales ayant des éléments de magnitude ≤ PMAX. Si JOBX \= 'N', ce tableau n'est pas référencé.
 / NBLCKS: Le nombre de blocs diagonaux de la matrice A.
-/ BLSIZE: Les NBLCKS premiers éléments de ce tableau contiennent les ordres des blocs diagonaux résultants de la matrice A.
+/ BLSIZE: vecteur ligne int32 : les NBLCKS premiers éléments contiennent les ordres des blocs diagonaux résultants de la matrice A.
 / WR: Parties réelles des valeurs propres de la matrice A.
 / WI: Parties imaginaires des valeurs propres de la matrice A.
 / INFO: \= 0 : sortie réussie ;
@@ -71,6 +71,7 @@ X_IN = zeros(N, N);
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
+  [2.0.0], [BLSIZE est retourné en ordres de blocs int32.],
 )
 
 // Auteur: SLICOT Documentation

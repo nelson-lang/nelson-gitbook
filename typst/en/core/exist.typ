@@ -38,6 +38,8 @@ Check for the existence.
 
  #strong[8]; is a class
 
+ A file name with its extension, such as 'cos.m', is also searched on the path. With 'file', a directory returns #strong[7];.
+
 
 == Example
 

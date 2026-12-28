@@ -8,6 +8,9 @@ The XML module provides functions to create, convert, and manage XML documents f
 
 - #nlink(<xml:readstruct>)[readstruct]: Read XML data as a structure
 - #nlink(<xml:writestruct>)[writestruct]: Write a structure as XML
+- #nlink(<xml:xmlDocument>)[xmlDocument]: XML document object returned by xmlread.
+- #nlink(<xml:xmlElement>)[xmlElement]: XML element object of an xmlDocument.
+- #nlink(<xml:xmlNodeList>)[xmlNodeList]: List of XML elements returned by getElementsByTagName.
 - #nlink(<xml:xmlchecker>)[xmlchecker]: Checks a xmlfile against xsd.
 - #nlink(<xml:xmlprettyprint>)[xmlprettyprint]: format an XML file.
 - #nlink(<xml:xmlread>)[xmlread]: Read an XML file as a document object
@@ -21,6 +24,12 @@ The XML module provides functions to create, convert, and manage XML documents f
 #include "readstruct.typ"
 #pagebreak(weak: true)
 #include "writestruct.typ"
+#pagebreak(weak: true)
+#include "xmlDocument.typ"
+#pagebreak(weak: true)
+#include "xmlElement.typ"
+#pagebreak(weak: true)
+#include "xmlNodeList.typ"
 #pagebreak(weak: true)
 #include "xmlchecker.typ"
 #pagebreak(weak: true)

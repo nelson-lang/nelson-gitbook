@@ -1,0 +1,46 @@
+# fnorm
+
+Norm of a frequency response at each frequency.
+
+## 📝 Syntax
+
+- g = fnorm(f)
+
+## 📥 Input argument
+
+- f - frd model.
+
+## 📤 Output argument
+
+- g - frd model with one input and one output.
+
+## 📄 Description
+
+
+<b>fnorm</b> returns the largest singular value of the response at each frequency.
+
+## 💡 Example
+
+
+
+```matlab
+f = frd(cat(3, [3 0; 0 4], [1 0; 0 2]), [1 2]);
+g = fnorm(f)
+```
+
+
+## 🔗 See also
+
+[frd](../../control_system/1_dynamic_system_models/frd.md), [sigma](../../control_system/3_linear_analysis/sigma.md).
+
+## 🕔 History
+
+| Version | 📄 Description     |
+| ------- | --------------- |
+| 2.0.0   | initial version |
+
+<!--
+## 👤 Author
+
+Allan CORNET
+-->

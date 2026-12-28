@@ -19,6 +19,7 @@ The Debugger module in Nelson provides functions to inspect and analyze program 
 - #nlink(<debugger:dbstep>)[dbstep]: Execute next executable line during debugging.
 - #nlink(<debugger:dbstop>)[dbstop]: Set breakpoints for debugging.
 - #nlink(<debugger:dbup>)[dbup]: Move up the call stack in debug mode.
+- #nlink(<debugger:debug_adapter>)[debug adapter]: Debug Nelson files from an editor over the Debug Adapter Protocol.
 
 
 #nested[
@@ -40,4 +41,6 @@ The Debugger module in Nelson provides functions to inspect and analyze program 
 #include "dbstop.typ"
 #pagebreak(weak: true)
 #include "dbup.typ"
+#pagebreak(weak: true)
+#include "debug_adapter.typ"
 ]

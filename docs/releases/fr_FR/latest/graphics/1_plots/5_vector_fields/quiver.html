@@ -42,19 +42,19 @@ h = quiver(...)
 </tr>
 <tr>
 <td class="param-name">X, Y</td>
-<td>Coordonnees des bases des fleches, sous forme de scalaires, vecteurs ou matrices.</td>
+<td>Coordonnées des bases des flèches, sous forme de scalaires, vecteurs ou matrices.</td>
 </tr>
 <tr>
 <td class="param-name">U, V</td>
-<td>Composantes vectorielles, sous forme de tableaux numeriques de meme taille.</td>
+<td>Composantes vectorielles, sous forme de tableaux numériques de même taille.</td>
 </tr>
 <tr>
 <td class="param-name">scale</td>
-<td>Facteur d'echelle automatique. Utiliser 0 pour desactiver l'echelle automatique.</td>
+<td>Facteur d'échelle automatique. Utiliser 0 pour désactiver l'échelle automatique.</td>
 </tr>
 <tr>
 <td class="param-name">LineSpec</td>
-<td>Specification de style de ligne, marqueur et couleur.</td>
+<td>Spécification de style de ligne, marqueur et couleur.</td>
 </tr>
 <tr>
 <td class="param-name">parent</td>
@@ -62,11 +62,11 @@ h = quiver(...)
 </tr>
 <tr>
 <td class="param-name">propertyName</td>
-<td>Nom de propriete sous forme de chaine scalaire ou de vecteur de caracteres.</td>
+<td>Nom de propriété sous forme de chaîne scalaire ou de vecteur de caractères.</td>
 </tr>
 <tr>
 <td class="param-name">propertyValue</td>
-<td>Valeur de propriete.</td>
+<td>Valeur de propriété.</td>
 </tr>
 </table>
 </div>
@@ -88,17 +88,17 @@ h = quiver(...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>quiver(U,V)</b> trace des fleches avec les composantes vectorielles <b>U</b> et <b>V</b> sur une grille reguliere.</p>
-    <p><b>quiver(X,Y,U,V)</b> trace les fleches aux coordonnees donnees par <b>X</b> et <b>Y</b>.</p>
-    <p>L'objet retourne a le type <b>quiver</b>. Ses proprietes publiques incluent <b>XData</b>, <b>YData</b>, <b>UData</b>, <b>VData</b>, <b>WData</b>, <b>AutoScale</b>, <b>AutoScaleFactor</b>, <b>ScaleFactor</b>, <b>Color</b>, <b>LineStyle</b>, <b>LineWidth</b>, <b>Marker</b>, <b>MarkerSize</b>, <b>MaxHeadSize</b>, <b>ShowArrowHead</b>, <b>Alignment</b>, <b>DisplayName</b> et les proprietes graphiques communes.</p>
-    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.quiver.properties.html">proprietes de quiver</a> pour la liste complete des proprietes.</p>
+    <p><b>quiver(U,V)</b> trace des flèches avec les composantes vectorielles <b>U</b> et <b>V</b> sur une grille régulière.</p>
+    <p><b>quiver(X,Y,U,V)</b> trace les flèches aux coordonnées données par <b>X</b> et <b>Y</b>.</p>
+    <p>L'objet retourne à le type <b>quiver</b>. Ses propriétés publiques incluent <b>XData</b>, <b>YData</b>, <b>UData</b>, <b>VData</b>, <b>WData</b>, <b>AutoScale</b>, <b>AutoScaleFactor</b>, <b>ScaleFactor</b>, <b>Color</b>, <b>LineStyle</b>, <b>LineWidth</b>, <b>Marker</b>, <b>MarkerSize</b>, <b>MaxHeadSize</b>, <b>ShowArrowHead</b>, <b>Alignment</b>, <b>DisplayName</b> et les propriétés graphiques communes.</p>
+    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.quiver.properties.html">proprietes de quiver</a> pour la liste complète des propriétés.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Tracer un champ vectoriel sur une grille reguliere.</div>
+<div class="example-title">Tracer un champ vectoriel sur une grille régulière.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">[X, Y] = meshgrid(-2:0.5:2, -2:0.5:2);
 U = -Y;
@@ -110,7 +110,7 @@ axis equal</code></pre>
 <img src="./quiver_1.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Styliser les fleches et desactiver l'echelle automatique.</div>
+<div class="example-title">Styliser les flèches et désactiver l'échelle automatique.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">x = 1:5;
 y = [1 2 1 2 1];

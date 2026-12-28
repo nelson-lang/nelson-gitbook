@@ -24,7 +24,23 @@
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntax</div>
 <pre class="syntax-block"><code class="language-matlab">rehash
+rehash path
+rehash(option)
 </code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Input Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">option</td>
+<td>a character vector or string scalar: 'path', 'toolbox', 'pathreset', 'toolboxreset' or 'toolboxcache'. Every option rescans the path and reloads the changed files.</td>
+</tr>
+</table>
 </div>
 <div class="section">
 <div class="section-title">
@@ -32,8 +48,9 @@
 <div>
     <p>
       <b>rehash()</b> reinitializes Nelson’s search path directory cache.</p>
-    <p>This happens each time Nelson displays the prompt.</p>
-    <p>You should use <b>rehash()</b> only when you run a .m file that updates another .m file</p>
+    <p>Function, script, private and class files changed on disk (write time or size) since they were loaded are reloaded on their next call.</p>
+    <p>This happens each time a command is run from the prompt, for the files of the folders added with <b>addpath</b>, the current folder and the user path.</p>
+    <p>You should use <b>rehash()</b> only when you run a .m file that updates another .m file and calls it before returning to the prompt.</p>
   </div>
 </div>
 <div class="section">
@@ -62,6 +79,10 @@
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>changed files are reloaded from the prompt and by rehash; option argument added.</td>
 </tr>
 </table>
 </div>

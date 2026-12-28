@@ -1,6 +1,6 @@
 # issortedrows
 
-Determiner si les lignes d'une timetable sont triees.
+Déterminer si les lignes d'une timetable sont triées.
 
 ## 📝 Syntaxe
 
@@ -8,7 +8,7 @@ Determiner si les lignes d'une timetable sont triees.
 
 ## 📥 Argument d'entrée
 
-- A - Timetable d'entree.
+- A - Timetable d'entrée.
 
 ## 📤 Argument de sortie
 
@@ -17,7 +17,7 @@ Determiner si les lignes d'une timetable sont triees.
 ## 📄 Description
 
 
-<b>issortedrows</b> renvoie vrai quand les lignes d'une timetable sont triees par temps de lignes.
+<b>issortedrows</b> renvoie vrai quand les lignes d'une timetable sont triées par temps de lignes.
 
 ## 💡 Exemple
 

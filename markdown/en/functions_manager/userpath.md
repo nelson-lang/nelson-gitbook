@@ -45,7 +45,7 @@ userpath
 
 ## 🔗 See also
 
-[path](../functions_manager/path.md), [addpath](../functions_manager/addpath.md), [rehash](../functions_manager/rehash.md).
+[path](../functions_manager/path.md), [addpath](../functions_manager/addpath.md), [rehash](../functions_manager/rehash.md), [savepath](../functions_manager/savepath.md).
 
 ## 🕔 History
 

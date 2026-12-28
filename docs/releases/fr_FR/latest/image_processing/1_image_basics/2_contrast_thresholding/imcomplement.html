@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">imcomplement</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Calcule le complement des valeurs d une image.</div></div>
+<div class="section syntax-section"><div class="subtitle">Calcule le complément des valeurs d une image.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -36,7 +36,7 @@
 </tr>
 <tr>
 <td class="param-name">I</td>
-<td>Image d'entree.</td>
+<td>Image d'entrée.</td>
 </tr>
 </table>
 </div>
@@ -50,7 +50,7 @@
 </tr>
 <tr>
 <td class="param-name">J</td>
-<td>Image complementee avec la meme classe que I.</td>
+<td>Image complémentée avec la même classe que I.</td>
 </tr>
 </table>
 </div>
@@ -58,14 +58,14 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Calcule le complement des valeurs d une image. Les valeurs logiques sont inversees. Les images entieres non signees sont complementees sur toute la plage de leur classe. Les images entieres signees conservent leur classe et sont complementees sur la plage signee.</p>
+    <p>Calcule le complément des valeurs d une image. Les valeurs logiques sont inversées. Les images entières non signées sont complémentées sur toute la plage de leur classe. Les images entières signées conservent leur classe et sont complémentées sur la plage signée.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Calculer le complement d une image</div>
+<div class="example-title">Calculer le complément d une image</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">I=repmat(linspace(0,1,96),64,1);
 J=imcomplement(I);
@@ -76,7 +76,7 @@ subplot(1,2,2); imagesc(J); g=linspace(0,1,64)'; colormap([g g g]); title('Compl
 <img src="./imcomplement_1.png" align="middle" alt="Example illustration" style="max-width:960px;max-height:580px;display:block;margin:12px 0;background:#f9fafb;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Complementer des valeurs entieres signees</div>
+<div class="example-title">Complementer des valeurs entières signées</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">J = imcomplement(int16([-32768 0 32767]))</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>

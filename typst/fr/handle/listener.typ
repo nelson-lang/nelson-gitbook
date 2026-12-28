@@ -2,7 +2,7 @@
 
 = listener <handle:listener>
 
-Cree un ecouteur d'evenement classdef.
+Crée un écouteur d'événement classdef.
 
 == Syntaxe
 
@@ -12,8 +12,8 @@ Cree un ecouteur d'evenement classdef.
 == Argument d'entrée
 
 / obj: un objet handle classdef
-/ eventName: un nom d'evenement sous forme de chaine
-/ callback: un handle de fonction appele avec les arguments source et donnees d'evenement
+/ eventName: un nom d'événement sous forme de chaîne
+/ callback: un handle de fonction appelé avec les arguments source et données d'événement
 
 == Argument de sortie
 
@@ -21,12 +21,12 @@ Cree un ecouteur d'evenement classdef.
 
 == Description
 
-#strong[listener]; est un alias de #strong[addlistener]; pour les objets handle classdef et les proprietes observables.
+#strong[listener]; est un alias de #strong[addlistener]; pour les objets handle classdef et les propriétés observables.
 
 
 == Exemple
 
-Creer un ecouteur pour un evenement.
+Créer un écouteur pour un événement.
 
 ``````matlab
 d = [tempdir(), 'nelson_help_listener/'];
@@ -50,7 +50,7 @@ delete(counter)
 #table(
   columns: 2,
   table.header([Version], [Description]),
-  [2.0.0], [support des ecouteurs classdef ajoute],
+  [2.0.0], [support des écouteurs classdef ajouté],
 )
 
 // Auteur: Allan CORNET

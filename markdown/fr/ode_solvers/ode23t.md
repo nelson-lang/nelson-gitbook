@@ -1,6 +1,6 @@
 # ode23t
 
-Entree de solveur EDO moderement raide.
+Entrée de solveur EDO moderement raide.
 
 ## 📝 Syntaxe
 
@@ -11,12 +11,12 @@ Entree de solveur EDO moderement raide.
 
 <b>ode23t</b> fournit une interface de solveur moderement raide. 
 
-| Element | Details | 
+| Élément | Détails | 
 | --- | --- | 
-| Forme du probleme | **y' = f(t,y)**, avec valeur initiale **y0**. | 
-| Entrees | **odefun**, **tspan**, **y0**, et options creees avec **odeset**. | 
+| Forme du problème | **y' = f(t,y)**, avec valeur initiale **y0**. | 
+| Entrées | **odefun**, **tspan**, **y0**, et options créées avec **odeset**. | 
 | Sorties | **[t,y]** pour les tableaux ou **sol** pour une structure compatible avec **deval** et **odextend**. | 
-| Evenements | Les options **Events** renseignent **te**, **ye** et **ie** ou les champs **xe**, **ye** et **ie** de la structure. | 
+| Événements | Les options **Events** renseignent **te**, **ye** et **ie** ou les champs **xe**, **ye** et **ie** de la structure. | 
 
 
 

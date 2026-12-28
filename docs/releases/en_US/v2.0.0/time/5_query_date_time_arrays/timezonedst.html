@@ -1,0 +1,131 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
+<head>
+<meta charset="UTF-8">
+<title>timezonedst</title>
+<link rel="stylesheet" href="../highlight.css">
+<link rel="stylesheet" href="../nelson_common.css">
+<script src="../nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">timezonedst</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Tells if daylight saving time is in effect in a time zone at given serial date numbers.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntax</div>
+<pre class="syntax-block"><code class="language-matlab">tf = timezonedst(dn, tz)
+[tf, shift] = timezonedst(dn, tz)
+tf = timezonedst(dn, tz, dataPath)
+[tf, shift] = timezonedst(dn, tz, dataPath)
+[tf, shift] = timezonedst(dn, tz, dataPath, reference)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Input Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">dn</td>
+<td>a numeric array: serial date numbers (see datenum), read as wall-clock times of tz.</td>
+</tr>
+<tr>
+<td class="param-name">tz</td>
+<td>a string: time zone name (for example 'Europe/Paris', 'UTC', 'local', '+05:30' or a POSIX TZ rule).</td>
+</tr>
+<tr>
+<td class="param-name">dataPath</td>
+<td>a string: folder of the time zone database to use. An empty value keeps the current setting.</td>
+</tr>
+<tr>
+<td class="param-name">reference</td>
+<td>a string: 'local' (default) or 'first', the occurrence read for an ambiguous wall-clock time (end of daylight saving time).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Output Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">tf</td>
+<td>a logical array of the same size as dn: true where daylight saving time applies.</td>
+</tr>
+<tr>
+<td class="param-name">shift</td>
+<td>a double array of the same size as dn: daylight saving shift in seconds included in the UTC offset (0 in standard time).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>
+      <b>timezonedst</b> returns true for each serial date number of <b>dn</b> at which the time zone <b>tz</b> observes daylight saving time.</p>
+    <p>It is a low-level function used by <b>isdst</b>. Most scripts should call <b>isdst</b> on a datetime instead.</p>
+    <p>Time zone names are read as in <b>timezoneoffset</b>. UTC and fixed offsets such as '+05:30' never observe daylight saving time. Non-finite values of <b>dn</b> give false.</p>
+    <p>When <b>dataPath</b> is given, it becomes the database folder of all the time zone functions for the rest of the session. An unknown time zone raises an error.</p>
+    <p>The second output <b>shift</b> gives the real shift, for example 1800 for a 30 minute rule. Non-finite values of <b>dn</b> give 0.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Examples</div>
+<div class="example">
+<div class="example-title">Daylight saving time in New York in winter and in summer.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">dataPath = [modulepath('time'), '/resources/tzdata'];
+dn = datenum(2024, [1 7], 15, 12, 0, 0);
+tf = timezonedst(dn, 'America/New_York', dataPath)
+timezonedst(dn, 'UTC')</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>See Also</div>
+<div>
+<a class="see-also-link" href="../../time/5_query_date_time_arrays/isdst.html">isdst</a><a class="see-also-link" href="../../time/5_query_date_time_arrays/timezoneoffset.html">timezoneoffset</a><a class="see-also-link" href="../../time/5_query_date_time_arrays/timezonename.html">timezonename</a><a class="see-also-link" href="../../time/1_create_date_time_arrays/datenum.html">datenum</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Version History</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>initial version</td>
+</tr>
+</table>
+</div>
+<!--Author: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Edit this page on GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

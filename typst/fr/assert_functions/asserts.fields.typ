@@ -2,7 +2,7 @@
 
 = asserts.fields <assert_functions:asserts.fields>
 
-Verifie l'ensemble exact des champs d'une structure.
+Vérifie l'ensemble exact des champs d'une structure.
 
 == Syntaxe
 
@@ -12,18 +12,18 @@ Verifie l'ensemble exact des champs d'une structure.
 == Argument d'entrée
 
 / s: Valeur structure.
-/ expectedFields: Liste exacte des noms de champs. L'ordre des champs est ignore.
+/ expectedFields: Liste exacte des noms de champs. L'ordre des champs est ignoré.
 
 == Argument de sortie
 
-/ res: true si l'assertion reussit, false sinon.
-/ msg: message d'echec de l'assertion, vide en cas de succes.
+/ res: true si l'assertion réussit, false sinon.
+/ msg: message d'échec de l'assertion, vide en cas de succès.
 
 == Description
 
-L'assertion reussit lorsque s n'a aucun champ manquant et aucun champ supplementaire.
+L'assertion réussit lorsque s n'a aucun champ manquant et aucun champ supplémentaire.
 
- Utiliser asserts.hasFields lorsque les champs supplementaires sont autorises.
+ Utiliser asserts.hasFields lorsque les champs supplémentaires sont autorisés.
 
 
 == Exemples

@@ -1,6 +1,6 @@
 # insert
 
-Inserer des entrees dans un objet prenant en charge l'insertion par cle.
+Insérer des entrées dans un objet prenant en charge l'insertion par clé.
 
 ## 📝 Syntaxe
 
@@ -9,20 +9,20 @@ Inserer des entrees dans un objet prenant en charge l'insertion par cle.
 
 ## 📥 Argument d'entrée
 
-- obj - objet qui implemente l'insertion par cle.
-- key - cle ou tableau de cles a inserer.
-- value - valeur ou tableau de valeurs associees aux cles.
+- obj - objet qui implémente l'insertion par clé.
+- key - clé ou tableau de clés a insérer.
+- value - valeur ou tableau de valeurs associées aux clés.
 
 ## 📤 Argument de sortie
 
-- obj - objet mis a jour lorsque l'implementation concrete en renvoie un.
+- obj - objet mis à jour lorsque l'implémentation concrete en renvoie un.
 
 ## 📄 Description
 
 
 insert delegue l'insertion au type de l'objet passe en premier argument. 
 
-Si le premier argument n'implemente pas l'insertion, Nelson signale que la fonction n'est pas implementee pour ce type.
+Si le premier argument n'implémente pas l'insertion, Nelson signale que la fonction n'est pas implémentée pour ce type.
 
 ## Fonction(s) utilisée(s)
 
@@ -32,7 +32,7 @@ Si le premier argument n'implemente pas l'insertion, Nelson signale que la fonct
 
 ## 💡 Exemple
 
-Inserer une valeur dans un dictionnaire via la fonction generique.
+Insérer une valeur dans un dictionnaire via la fonction générique.
 
 ```matlab
 d = dictionary(["one" "two"], [1 2]);

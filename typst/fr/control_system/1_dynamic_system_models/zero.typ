@@ -16,7 +16,7 @@ Zéros et gain d'un système SISO.
 == Argument de sortie
 
 / Z: Zéros du système dynamique.
-/ gain: Zero-pole-gain du système dynamique.
+/ gain: Zéro-pôle-gain du système dynamique.
 
 == Description
 

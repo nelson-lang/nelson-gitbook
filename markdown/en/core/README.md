@@ -44,7 +44,7 @@ Together, these features form the foundation upon which all other modules and us
 - [exit](exit.md) - Terminate Nelson program (same as quit)
 - [feature](feature.md) - undocumented features.
 - [inputname](inputname.md) - Get variable name of function input.
-- [isMATLABReleaseOlderThan](isMATLABReleaseOlderThan.md) - Compare current release to a MATLAB release.
+- [isMATLABReleaseOlderThan](isMATLABReleaseOlderThan.md) - Compare the current release with a given release.
 - [isstr](isstr.md) - Determine whether input is a character array (deprecated).
 - [isunicodesupported](isunicodesupported.md) - Detect whether the current terminal supports Unicode.
 - [license](license.md) - Get license information for Nelson.

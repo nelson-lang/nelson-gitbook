@@ -48,7 +48,7 @@ De plus, en utilisant <b>stem(..., LineSpec)</b>, vous pouvez définir le style 
 
 Consultez <b>LineSpec</b> pour plus de détails sur la personnalisation de l'apparence du graphique stem. 
 
-Voir [nelson.graphics.stem.properties](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.stem.properties.md) pour les proprietes prises en charge de l'objet stem.
+Voir [nelson.graphics.stem.properties](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.stem.properties.md) pour les propriétés prises en charge de l'objet stem.
 
 ## 💡 Exemples
 

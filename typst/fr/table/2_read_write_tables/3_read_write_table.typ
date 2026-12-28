@@ -24,7 +24,7 @@ Nelson fournit des capacités étendues pour la lecture et l'écriture de tables
 - Conserve toutes les métadonnées et les types de données de la table
 - Utilisez les commandes save -nh5 et load Le format binaire est recommandé pour préserver la précision numérique exacte et travailler avec de grands ensembles de données.
 
- Les tables sauvegardees conservent les metadonnees publiques #strong[T.Properties];. La representation interne des tables ne fait pas partie du contrat du format de fichier.
+ Les tables sauvegardées conservent les métadonnées publiques #strong[T.Properties];. La représentation interne des tables ne fait pas partie du contrat du format de fichier.
 
 
 == Exemples

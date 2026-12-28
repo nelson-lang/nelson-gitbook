@@ -1,0 +1,120 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>writelines</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">writelines</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Écrire des lignes de texte dans un fichier.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">writelines(lines, filename)
+writelines(lines, filename, Name, Value)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">lines</td>
+<td>un vecteur de caractères, un tableau de chaînes ou un tableau de cellules de vecteurs de caractères : lignes à écrire. Les tableaux sont écrits par colonne. Une chaîne manquante est écrite comme une ligne vide.</td>
+</tr>
+<tr>
+<td class="param-name">filename</td>
+<td>un vecteur de caractères ou une chaîne scalaire : nom du fichier à écrire.</td>
+</tr>
+<tr>
+<td class="param-name">LineEnding</td>
+<td>un vecteur de caractères ou une chaîne scalaire non vide : texte écrit entre les lignes. Défaut : '\r\n' sous Windows, '\n' sur les autres plateformes. Les séquences d'échappement \n, \r, \t, \b, \f, \v et \\ sont interprétées.</td>
+</tr>
+<tr>
+<td class="param-name">Encoding</td>
+<td>un vecteur de caractères ou une chaîne scalaire : encodage du fichier. Défaut : 'UTF-8', écrit sans marque d'ordre des octets. Un caractère que l'encodage ne peut pas représenter est écrit avec le caractère de substitution (0x1A).</td>
+</tr>
+<tr>
+<td class="param-name">WriteMode</td>
+<td>'overwrite' (défaut) ou 'append' : remplacer le contenu du fichier ou ajouter les lignes à la fin du fichier.</td>
+</tr>
+<tr>
+<td class="param-name">TrailingLineEndingRule</td>
+<td>'auto' (défaut), 'always' ou 'never' : écriture ou non d'une fin de ligne après la dernière ligne.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>
+      <b>writelines(lines, filename)</b> écrit les éléments de <b>lines</b> dans le fichier <b>filename</b>, un par ligne. Le texte est écrit tel quel : les fins de ligne contenues dans un élément ne sont pas converties et les séquences d'échappement ne sont pas interprétées.</p>
+    <p>Avec 'auto', une fin de ligne est ajoutée après la dernière ligne si celle-ci n'est pas vide et ne se termine pas déjà par <b>LineEnding</b>. Un dernier élément vide termine déjà le texte : aucune fin de ligne n'est ajoutée après lui, sauf s'il est le seul élément. Sans aucune ligne, 'auto' et 'always' écrivent une seule fin de ligne et 'never' n'écrit rien.</p>
+    <p>Avec <b>WriteMode</b> à 'append', un fichier absent est créé. Si le fichier n'est pas vide et ne se termine pas par <b>LineEnding</b>, une fin de ligne est d'abord écrite pour que les nouvelles lignes commencent sur une nouvelle ligne.</p>
+    <p>Les noms et les valeurs des options ne tiennent pas compte de la casse et peuvent être abrégés si le préfixe est unique.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Exemples</div>
+<div class="example">
+<div class="example-title">Écrire des lignes puis les relire.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">filename = [tempdir(), 'example_writelines.txt'];
+writelines(["Paris"; "Berlin"; "Rome"], filename);
+S = readlines(filename)
+writelines("Madrid", filename, 'WriteMode', 'append');
+S = readlines(filename, 'EmptyLineRule', 'skip')
+writelines({'a', 'b', 'c'}, filename, 'LineEnding', ';', 'TrailingLineEndingRule', 'never');
+txt = fileread(filename)</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../stream_manager/readlines.html">readlines</a><a class="see-also-link" href="../stream_manager/filewrite.html">filewrite</a><a class="see-also-link" href="../stream_manager/fprintf.html">fprintf</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>version initiale</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

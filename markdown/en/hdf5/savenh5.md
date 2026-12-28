@@ -82,6 +82,7 @@ no_compression = dir([tempdir(), 'example_h5save_no_compression.nh5'])
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | Compressed variables are saved in chunks of at most 512 KB, so nh5file reads and writes parts of them. |
 
 <!--
 ## 👤 Author

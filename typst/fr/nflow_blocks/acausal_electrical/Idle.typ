@@ -5,7 +5,7 @@
 
 #block-icon(image("Idle.svg"))
 
-Branche ouverte ideale : i \= 0 (tension de branche libre).
+Branche ouverte idéale : i \= 0 (tension de branche libre).
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Branche ouverte ideale : i \= 0 (tension de branche libre).
 
 == Argument d'entrée
 
-/ broches physiques: 2 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Branche ouverte ideale : i \= 0 (tension de branche libre).
 
 == Description
 
-Composant acausal (Electrique (acausal)). Branche ouverte ideale : i \= 0 (tension de branche libre).
+Composant acausal (Électrique (acausal)). Branche ouverte idéale : i \= 0 (tension de branche libre).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Electrique (acausal)], 
+  [Bibliothèque], [Électrique (acausal)], 
   [Type], [#raw("Idle");], 
-  [Libelle], [Idle], 
-  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [Idle], 
+  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

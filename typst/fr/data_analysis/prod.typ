@@ -27,6 +27,8 @@ Produit des éléments d'un tableau.
 
 #strong[R \= prod(M)]; renvoie le produit des éléments du tableau M.
 
+ Avec #strong['native'];, les entiers sont multipliés dans leur propre classe, dans l'ordre des indices, et chaque produit partiel est saturé à l'intervalle de cette classe : #strong[prod(int8(\[100 2 -1\]), 'native')]; renvoie -127.
+
 
 == Exemple
 

@@ -1,0 +1,163 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
+<head>
+<meta charset="UTF-8">
+<title>xmlElement</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">xmlElement</span></div></div>
+<div class="section syntax-section"><div class="subtitle">XML element object of an xmlDocument.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntax</div>
+<pre class="syntax-block"><code class="language-matlab">element = xmlElement(text, name)
+name = element.getTagName()
+name = element.getNodeName()
+value = element.getAttribute(attributeName)
+tf = element.hasAttribute(attributeName)
+txt = element.getTextContent()
+nodes = element.getElementsByTagName(tagName)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Input Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">text</td>
+<td>a character vector: the XML content of the element, its own tags included.</td>
+</tr>
+<tr>
+<td class="param-name">name</td>
+<td>a string: the element name.</td>
+</tr>
+<tr>
+<td class="param-name">attributeName</td>
+<td>a string: an attribute name.</td>
+</tr>
+<tr>
+<td class="param-name">tagName</td>
+<td>a string: element name to search, or '*' for all elements.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Output Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">element</td>
+<td>an xmlElement object.</td>
+</tr>
+<tr>
+<td class="param-name">name</td>
+<td>a string: the element name.</td>
+</tr>
+<tr>
+<td class="param-name">value</td>
+<td>a character vector: the attribute value, or an empty char when the attribute does not exist.</td>
+</tr>
+<tr>
+<td class="param-name">tf</td>
+<td>a logical: true when the element has the attribute.</td>
+</tr>
+<tr>
+<td class="param-name">txt</td>
+<td>a character vector: all the text of the element and its descendants, joined.</td>
+</tr>
+<tr>
+<td class="param-name">nodes</td>
+<td>an xmlNodeList object: matching descendant elements in document order.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>
+      <b>xmlElement</b> is the class of the elements returned by <b>getDocumentElement</b>, <b>getElementsByTagName</b> and the <b>item</b> method of an <b>xmlNodeList</b>.</p>
+    <p>An element is a read-only copy of a part of the document: its XML text is stored in the hidden property <b>Text</b> and its name in the hidden property <b>Name</b>. The constructor stores both values without checking them.</p>
+    <p>Methods:</p>
+    <ul>
+      <li>
+        <b>getTagName</b> and <b>getNodeName</b> return the element name.</li>
+      <li>
+        <b>getAttribute</b> returns the value of an attribute of the element.</li>
+      <li>
+        <b>hasAttribute</b> tells if the element has an attribute.</li>
+      <li>
+        <b>getTextContent</b> returns the text of the element, without tags.</li>
+      <li>
+        <b>getElementsByTagName</b> searches the descendants of the element; the element itself is not part of the result.</li>
+      <li>
+        <b>disp</b> and <b>display</b> print '[name: null]'.</li>
+    </ul>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Examples</div>
+<div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">xml_filename = [tempdir(), 'xmlElement_example.xml'];
+filewrite(xml_filename, '&lt;catalog&gt;&lt;book id="b1"&gt;&lt;title&gt;Algebra&lt;/title&gt;&lt;/book&gt;&lt;/catalog&gt;');
+doc = xmlread(xml_filename);
+book = doc.getElementsByTagName('book').item(0)
+name = book.getTagName()
+id = book.getAttribute('id')
+has_year = book.hasAttribute('year')
+title = book.getElementsByTagName('title').item(0).getTextContent()
+delete(xml_filename);</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div></div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>See Also</div>
+<div>
+<a class="see-also-link" href="../xml/xmlDocument.html">xmlDocument</a><a class="see-also-link" href="../xml/xmlNodeList.html">xmlNodeList</a><a class="see-also-link" href="../xml/xmlread.html">xmlread</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Version History</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>initial version</td>
+</tr>
+</table>
+</div>
+<!--Author: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Edit this page on GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

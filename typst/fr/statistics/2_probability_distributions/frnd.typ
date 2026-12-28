@@ -2,7 +2,7 @@
 
 = frnd <statistics:2_probability_distributions.frnd>
 
-Nombres aleatoires F
+Nombres aléatoires F
 
 == Syntaxe
 
@@ -12,17 +12,17 @@ Nombres aleatoires F
 
 == Argument d'entrée
 
-/ v1: scalaire positif ou tableau : degres de liberte du numerateur.
-/ v2: scalaire positif ou tableau : degres de liberte du denominateur.
-/ sz: scalaire, vecteur ou dimensions separees par des virgules : taille de la sortie.
+/ v1: scalaire positif ou tableau : degrés de liberté du numérateur.
+/ v2: scalaire positif ou tableau : degrés de liberté du dénominateur.
+/ sz: scalaire, vecteur ou dimensions séparées par des virgules : taille de la sortie.
 
 == Argument de sortie
 
-/ r: tableau : valeurs aleatoires.
+/ r: tableau : valeurs aléatoires.
 
 == Description
 
-#strong[frnd]; genere des valeurs aleatoires de loi F.
+#strong[frnd]; génère des valeurs aléatoires de loi F.
 
 
 == Exemple

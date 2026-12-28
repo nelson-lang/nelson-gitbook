@@ -5,7 +5,7 @@
 
 #block-icon(image("ThermalResistor.svg"))
 
-Resistance thermique : Q\_flow \= (T\_a - T\_b) \/ R.
+Résistance thermique : Q\_flow \= (T\_a - T\_b) \/ R.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Resistance thermique : Q\_flow \= (T\_a - T\_b) \/ R.
 
 == Argument d'entrée
 
-/ broches physiques: 2 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Resistance thermique : Q\_flow \= (T\_a - T\_b) \/ R.
 
 == Description
 
-Composant acausal (Thermique (acausal)). Resistance thermique : Q\_flow \= (T\_a - T\_b) \/ R.
+Composant acausal (Thermique (acausal)). Résistance thermique : Q\_flow \= (T\_a - T\_b) \/ R.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Thermique (acausal)], 
+  [Bibliothèque], [Thermique (acausal)], 
   [Type], [#raw("ThermalResistor");], 
-  [Libelle], [ThermalResistor], 
-  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [ThermalResistor], 
+  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

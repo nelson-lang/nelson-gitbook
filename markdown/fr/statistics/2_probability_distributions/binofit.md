@@ -1,6 +1,6 @@
 # binofit
 
-Estimation de probabilite binomiale
+Estimation de probabilité binomiale
 
 ## 📝 Syntaxe
 
@@ -9,19 +9,19 @@ Estimation de probabilite binomiale
 
 ## 📥 Argument d'entrée
 
-- x - tableau reel non vide d'entiers finis positifs ou nuls : succes observes.
-- n - tableau ou scalaire reel non vide d'entiers finis positifs ou nuls : nombres d'essais. Chaque valeur doit etre superieure ou egale a la valeur correspondante dans x.
-- alpha - scalaire dans l'intervalle [0, 1] : niveau de signification. La valeur par defaut est 0.05.
+- x - tableau réel non vide d'entiers finis positifs ou nuls : succès observes.
+- n - tableau ou scalaire réel non vide d'entiers finis positifs ou nuls : nombres d'essais. Chaque valeur doit être supérieure ou égale à la valeur correspondante dans x.
+- alpha - scalaire dans l'intervalle [0, 1] : niveau de signification. La valeur par défaut est 0.05.
 
 ## 📤 Argument de sortie
 
-- pHat - tableau : probabilites binomiales estimees.
-- pCI - tableau : intervalles de confiance des estimations. La premiere colonne contient les bornes inferieures et la seconde les bornes superieures.
+- pHat - tableau : probabilités binomiales estimées.
+- pCI - tableau : intervalles de confiance des estimations. La première colonne contient les bornes inférieures et la seconde les bornes supérieures.
 
 ## 📄 Description
 
 
-<b>binofit</b> estime les probabilites binomiales a partir des succes observes et des nombres d'essais.
+<b>binofit</b> estime les probabilités binomiales à partir des succès observes et des nombres d'essais.
 
 ## 💡 Exemple
 

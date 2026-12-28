@@ -1,10 +1,10 @@
-# multiportSwitch
+# MultiPortSwitch
 
-Route une des entrees de donnees vers la sortie, selon une entree de controle.
+Route une des entrées de données vers la sortie, selon une entrée de contrôle.
 
 ## 📝 Syntaxe
 
-- Block type: multiportSwitch
+- Block type: MultiPortSwitch
 
 ## 📥 Argument d'entrée
 
@@ -17,37 +17,37 @@ Route une des entrees de donnees vers la sortie, selon une entree de controle.
 ## 📄 Description
 
 
-Route une des entrees de donnees vers la sortie, selon une entree de controle. 
+Route une des entrées de données vers la sortie, selon une entrée de contrôle. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Utilitaires | 
-| Type | <code>multiportSwitch</code> | 
+| Type | <code>MultiPortSwitch</code> | 
 | Label | Multiport Switch | 
 
  
 
 <b>Description</b> 
 
-Le port d entree 1 est le controle ; les autres ports sont des entrees de donnees. Le controle est arrondi et borne au nombre de ports de donnees (base un), et l entree de donnees selectionnee est copiee sur la sortie element par element. 
+Le port d entrée 1 est le contrôle ; les autres ports sont des entrées de données. Le contrôle est arrondi et borne au nombre de ports de données (base un), et l entrée de données sélectionnée est copiée sur la sortie élément par élément. 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/routing/multiportSwitch.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/routing/MultiPortSwitch.cpp`
 
 
 
 ## 🔗 Voir aussi
 
-[mux](../../nflow_blocks/utility/mux.md).
+[Mux](../../nflow_blocks/utility/Mux.md).
 
 ## 🕔 Historique
 

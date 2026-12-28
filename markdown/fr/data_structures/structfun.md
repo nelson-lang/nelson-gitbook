@@ -1,6 +1,6 @@
 # structfun
 
-Applique une fonction a chaque champ d'une structure scalaire.
+Applique une fonction à chaque champ d'une structure scalaire.
 
 ## 📝 Syntaxe
 
@@ -9,9 +9,9 @@ Applique une fonction a chaque champ d'une structure scalaire.
 
 ## 📥 Argument d'entrée
 
-- fun - handle de fonction applique a chaque valeur de champ.
+- fun - handle de fonction applique à chaque valeur de champ.
 - S - structure scalaire.
-- tf - option 'UniformOutput' : true (defaut) ou false.
+- tf - option 'UniformOutput' : true (défaut) ou false.
 
 ## 📤 Argument de sortie
 
@@ -20,9 +20,9 @@ Applique une fonction a chaque champ d'une structure scalaire.
 ## 📄 Description
 
 
-<b>structfun(fun, S)</b> applique <b>fun</b> a chaque champ de la structure scalaire <b>S</b> et retourne les resultats sous forme de vecteur colonne. 
+<b>structfun(fun, S)</b> applique <b>fun</b> à chaque champ de la structure scalaire <b>S</b> et retourne les résultats sous forme de vecteur colonne. 
 
-Avec <b>'UniformOutput'</b> a <b>false</b>, les resultats sont retournes dans une structure ayant les memes champs que <b>S</b>.
+Avec <b>'UniformOutput'</b> a <b>false</b>, les résultats sont retournés dans une structure ayant les mêmes champs que <b>S</b>.
 
 ## 💡 Exemple
 

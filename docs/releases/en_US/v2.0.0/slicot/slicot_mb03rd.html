@@ -82,7 +82,7 @@
 </tr>
 <tr>
 <td class="param-name">BLSIZE</td>
-<td>The first NBLCKS elements of this array contain the orders of the resulting diagonal blocks of the matrix A.</td>
+<td>int32 row vector: the first NBLCKS elements contain the orders of the resulting diagonal blocks of the matrix A.</td>
 </tr>
 <tr>
 <td class="param-name">WR</td>
@@ -154,6 +154,10 @@ X_IN = zeros(N, N);
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>BLSIZE is returned as int32 block orders.</td>
 </tr>
 </table>
 </div>

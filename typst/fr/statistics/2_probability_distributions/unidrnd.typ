@@ -2,7 +2,7 @@
 
 = unidrnd <statistics:2_probability_distributions.unidrnd>
 
-Nombres aleatoires uniformes discrets
+Nombres aléatoires uniformes discrets
 
 == Syntaxe
 
@@ -13,15 +13,15 @@ Nombres aleatoires uniformes discrets
 == Argument d'entrée
 
 / n: scalaire entier positif ou tableau : valeur maximale.
-/ sz: scalaire, vecteur ou dimensions separees par des virgules : taille de la sortie.
+/ sz: scalaire, vecteur ou dimensions séparées par des virgules : taille de la sortie.
 
 == Argument de sortie
 
-/ r: tableau : entiers aleatoires.
+/ r: tableau : entiers aléatoires.
 
 == Description
 
-#strong[unidrnd]; genere des entiers aleatoires uniformes entre 1 et #strong[n];.
+#strong[unidrnd]; génère des entiers aléatoires uniformes entre 1 et #strong[n];.
 
 
 == Exemple

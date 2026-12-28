@@ -2,7 +2,7 @@
 
 = relieff <statistics:8_dimension_reduction_feature_selection.relieff>
 
-Classement d'importance des predicteurs avec ReliefF.
+Classement d'importance des prédicteurs avec ReliefF.
 
 == Syntaxe
 
@@ -11,9 +11,9 @@ Classement d'importance des predicteurs avec ReliefF.
 
 == Description
 
-#strong[relieff]; classe les predicteurs avec ReliefF par plus proches voisins pour la classification ou avec un score de type RReliefF pour la regression.
+#strong[relieff]; classe les prédicteurs avec ReliefF par plus proches voisins pour la classification ou avec un score de type RReliefF pour la régression.
 
- Les options nom-valeur supportees sont Method, Prior, Updates, CategoricalX et Sigma. idx contient les indices des predicteurs par importance decroissante. weights contient un score par predicteur.
+ Les options nom-valeur supportées sont Method, Prior, Updates, CategoricalX et Sigma. idx contient les indices des prédicteurs par importance décroissante. weights contient un score par prédicteur.
 
 
 == Exemple

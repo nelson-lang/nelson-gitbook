@@ -22,7 +22,9 @@ Bitwise complement.
 
 #strong[r \= bitcmp(A)]; returns the bitwise complement of #strong[A];, where the width is given by the integer class of #strong[A];.
 
- When #strong[A]; is a double, pass #strong[assumedtype]; (for example #strong['uint8'];) to set the bit width; the result stays double.
+ When #strong[A]; is a double, its values are read as #strong[uint64]; unless #strong[assumedtype]; (for example #strong['uint8'];) sets another integer class; the result stays double.
+
+ Single and logical inputs are not supported.
 
 
 == Example

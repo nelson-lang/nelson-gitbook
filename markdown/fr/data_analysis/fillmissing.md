@@ -31,7 +31,7 @@ Remplit les valeurs manquantes.
 
 ## 📤 Argument de sortie
 
-- B - Donnees avec valeurs manquantes remplies.
+- B - Données avec valeurs manquantes remplies.
 - TF - Tableau logique, vrai pour les éléments remplis.
 
 ## 📄 Description

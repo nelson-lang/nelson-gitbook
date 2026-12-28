@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">iscategory</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Determiner si des noms sont des categories.</div></div>
+<div class="section syntax-section"><div class="subtitle">Déterminer si des noms sont des catégories.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -36,11 +36,11 @@
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>Tableau categoriel d'entree.</td>
+<td>Tableau catégoriel d'entrée.</td>
 </tr>
 <tr>
 <td class="param-name">names</td>
-<td>Nom de categorie, tableau de strings, tableau de cellules de chaines de caracteres ou pattern a tester.</td>
+<td>Nom de catégorie, tableau de strings, tableau de cellules de chaînes de caractères ou pattern à tester.</td>
 </tr>
 </table>
 </div>
@@ -54,7 +54,7 @@
 </tr>
 <tr>
 <td class="param-name">tf</td>
-<td>Resultat logique de meme taille que <b>names</b>, sauf pour un pattern ou le resultat est scalaire.</td>
+<td>Résultat logique de même taille que <b>names</b>, sauf pour un pattern ou le résultat est scalaire.</td>
 </tr>
 </table>
 </div>
@@ -62,15 +62,15 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>iscategory</b> teste si les noms demandes sont presents dans la liste des categories de <b>A</b>.</p>
-    <p>Les elements non definis ne creent pas de categorie.</p>
+    <p><b>iscategory</b> teste si les noms demandes sont présents dans la liste des catégories de <b>A</b>.</p>
+    <p>Les éléments non définis ne créent pas de catégorie.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Tester plusieurs noms de categories.</div>
+<div class="example-title">Tester plusieurs noms de catégories.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = categorical({'red','blue'}); tf = iscategory(A, {'red','green'})</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>

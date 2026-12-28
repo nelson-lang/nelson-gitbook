@@ -1,6 +1,6 @@
 # sequentialfs
 
-Selection sequentielle de variables avec un critere utilisateur.
+Sélection séquentielle de variables avec un critère utilisateur.
 
 ## 📝 Syntaxe
 
@@ -11,11 +11,11 @@ Selection sequentielle de variables avec un critere utilisateur.
 ## 📄 Description
 
 
-<b>sequentialfs</b> selectionne des variables parmi les colonnes de la premiere entree de donnees avec une fonction critere fournie par l'utilisateur. 
+<b>sequentialfs</b> sélectionne des variables parmi les colonnes de la première entrée de données avec une fonction critère fournie par l'utilisateur. 
 
-Les options supportees incluent CV, Direction, KeepIn, KeepOut, NFeatures, NullModel et Options. CV peut etre un entier positif, none ou resubstitution. 
+Les options supportées incluent CV, Direction, KeepIn, KeepOut, NFeatures, NullModel et Options. CV peut être un entier positif, none ou resubstitution. 
 
-La structure history contient les champs In et Crit qui decrivent le masque de variables selectionnees et la valeur du critere a chaque etape.
+La structure history contient les champs In et Crit qui décrivent le masque de variables sélectionnées et la valeur du critère à chaque étape.
 
 ## 💡 Exemple
 

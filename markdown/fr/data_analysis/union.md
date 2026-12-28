@@ -13,13 +13,13 @@ Union ensembliste de deux tableaux.
 
 ## 📤 Argument de sortie
 
-- C - Valeurs triees presentes dans <b>A</b> ou <b>B</b>.
+- C - Valeurs triées présentes dans <b>A</b> ou <b>B</b>.
 - ia, ib - Indices dans <b>A</b> et <b>B</b>.
 
 ## 📄 Description
 
 
-<b>union(A, B)</b> retourne l'ensemble trie des valeurs presentes dans au moins un des tableaux.
+<b>union(A, B)</b> retourne l'ensemble trie des valeurs présentes dans au moins un des tableaux.
 
 ## 💡 Exemple
 

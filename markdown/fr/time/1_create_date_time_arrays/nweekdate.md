@@ -1,6 +1,6 @@
 # nweekdate
 
-Renvoie le n-ieme jour de semaine selectionne dans un mois.
+Renvoie le n-ieme jour de semaine sélectionne dans un mois.
 
 ## 📝 Syntaxe
 
@@ -8,18 +8,18 @@ Renvoie le n-ieme jour de semaine selectionne dans un mois.
 
 ## 📥 Argument d'entrée
 
-- inputs - Numero d occurrence, numero de jour de semaine, annee et mois.
+- inputs - Numéro d occurrence, numéro de jour de semaine, année et mois.
 
 ## 📤 Argument de sortie
 
-- output - Un numero de date serie, ou NaN lorsque l occurrence demandee n existe pas.
+- output - Un numéro de date série, ou NaN lorsque l occurrence demandée n existe pas.
 
 ## 📄 Description
 
 
-Renvoie le n-ieme jour de semaine selectionne dans un mois. 
+Renvoie le n-ieme jour de semaine sélectionne dans un mois. 
 
-Les numeros de jours suivent weekday: dimanche vaut 1 et samedi vaut 7. 
+Les numéros de jours suivent weekday: dimanche vaut 1 et samedi vaut 7. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

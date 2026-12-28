@@ -23,7 +23,7 @@ Remarques :
 
 -<b>num2bin</b> renvoie toujours les représentations binaires en colonne. 
 
-- <b>bin2num</b> et<b>num2bin</b> sont mutuellement inverses.
+- <b>bin2num</b> et<b>num2bin</b> sont mutuellement inversés.
 
 ## Fonction(s) utilisée(s)
 

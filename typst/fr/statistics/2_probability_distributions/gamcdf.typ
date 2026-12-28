@@ -2,7 +2,7 @@
 
 = gamcdf <statistics:2_probability_distributions.gamcdf>
 
-Fonction de repartition gamma
+Fonction de répartition gamma
 
 == Syntaxe
 
@@ -12,17 +12,17 @@ Fonction de repartition gamma
 
 == Argument d'entrée
 
-/ x: tableau numerique reel.
-/ a: parametre de forme positif.
-/ b: parametre d'echelle positif, 1 par defaut.
+/ x: tableau numérique réel.
+/ a: paramètre de forme positif.
+/ b: paramètre d'échelle positif, 1 par défaut.
 
 == Argument de sortie
 
-/ p: probabilites cumulees ou de queue superieure.
+/ p: probabilités cumulées ou de queue supérieure.
 
 == Description
 
-#strong[gamcdf]; calcule par defaut les probabilites de queue inferieure gamma et les probabilites de queue superieure avec #strong['upper'];.
+#strong[gamcdf]; calculé par défaut les probabilités de queue inférieure gamma et les probabilités de queue supérieure avec #strong['upper'];.
 
 
 == Exemple

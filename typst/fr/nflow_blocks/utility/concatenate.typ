@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= concatenate <nflow_blocks:utility.concatenate>
+= Concatenate <nflow_blocks:utility.Concatenate>
 
 
-#block-icon(image("concatenate.svg"))
+#block-icon(image("Concatenate.svg"))
 
 Concatène les signaux d'entrée selon une dimension sélectionnée.
 
 == Syntaxe
 
-- #raw("Type de bloc : concatenate");
+- #raw("Type de bloc : Concatenate");
 
 == Description
 
@@ -19,9 +19,9 @@ Le bloc #strong[Concatenate]; assemble tous les signaux d'entrée selon #strong[
 
   #strong[Extended Capabilities];
 
- #strong[Implementation Sources];
+ #strong[Implémentation Sources];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -29,5 +29,5 @@ Le bloc #strong[Concatenate]; assemble tous les signaux d'entrée selon #strong[
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/concatenate.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/Concatenate.cpp", title: "Runtime")
 

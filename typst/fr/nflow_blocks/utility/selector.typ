@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= selector <nflow_blocks:utility.selector>
+= Selector <nflow_blocks:utility.Selector>
 
 
-#block-icon(image("selector.svg"))
+#block-icon(image("Selector.svg"))
 
 Sélectionne des éléments du signal d'entrée avec des indices commençant à un.
 
 == Syntaxe
 
-- #raw("Type de bloc : selector");
+- #raw("Type de bloc : Selector");
 
 == Description
 
@@ -19,9 +19,9 @@ Le bloc #strong[Selector]; copie dans sa sortie les éléments indiqués par #st
 
   #strong[Extended Capabilities];
 
- #strong[Implementation Sources];
+ #strong[Implémentation Sources];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -29,5 +29,5 @@ Le bloc #strong[Selector]; copie dans sa sortie les éléments indiqués par #st
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/selector.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/Selector.cpp", title: "Runtime")
 

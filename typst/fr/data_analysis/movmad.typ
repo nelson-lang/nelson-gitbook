@@ -2,7 +2,7 @@
 
 = movmad <data_analysis:movmad>
 
-Ecart absolu median mobile.
+Écart absolu median mobile.
 
 == Syntaxe
 
@@ -21,7 +21,7 @@ Ecart absolu median mobile.
 
 == Description
 
-#strong[movmad]; calcule l'ecart absolu median sur une fenetre mobile centree.
+#strong[movmad]; calcule l'écart absolu median sur une fenêtre mobile centrée.
 
 
 == Exemple

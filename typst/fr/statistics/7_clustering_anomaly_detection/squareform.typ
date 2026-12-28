@@ -2,7 +2,7 @@
 
 = squareform <statistics:7_clustering_anomaly_detection.squareform>
 
-Convertir entre vecteur de distances condense et matrice carree de distances.
+Convertir entre vecteur de distances condense et matrice carrée de distances.
 
 == Syntaxe
 
@@ -12,13 +12,13 @@ Convertir entre vecteur de distances condense et matrice carree de distances.
 
 == Argument d'entrée
 
-/ D: vecteur de distances avec n\*(n-1)\/2 elements.
-/ Z: matrice de distances carree et symetrique.
+/ D: vecteur de distances avec n\*(n-1)\/2 éléments.
+/ Z: matrice de distances carrée et symétrique.
 / direction: 'tomatrix' ou 'tovector'.
 
 == Description
 
-#strong[squareform]; convertit un vecteur de distances condense en matrice symetrique carree, ou l'inverse.
+#strong[squareform]; convertit un vecteur de distances condense en matrice symétrique carrée, ou l'inverse.
 
 
 == Exemple

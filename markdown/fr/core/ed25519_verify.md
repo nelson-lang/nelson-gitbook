@@ -17,7 +17,7 @@ Vérifie une signature Ed25519.
 
 ## 📤 Argument de sortie
 
-- tf - logique : vrai si la signature est valide pour le message et la clé publique.
+- tf - logique : vrai si la signature est validé pour le message et la clé publique.
 
 ## 📄 Description
 

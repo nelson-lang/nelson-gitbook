@@ -1,6 +1,6 @@
 # evstat
 
-Moyenne et variance de la loi extreme value
+Moyenne et variance de la loi extrême value
 
 ## 📝 Syntaxe
 
@@ -8,8 +8,8 @@ Moyenne et variance de la loi extreme value
 
 ## 📥 Argument d'entrée
 
-- mu - scalaire ou tableau reel : parametre de position.
-- sigma - scalaire ou tableau positif : parametre d'echelle.
+- mu - scalaire ou tableau réel : paramètre de position.
+- sigma - scalaire ou tableau positif : paramètre d'échelle.
 
 ## 📤 Argument de sortie
 
@@ -19,7 +19,7 @@ Moyenne et variance de la loi extreme value
 ## 📄 Description
 
 
-<b>evstat</b> retourne la moyenne et la variance de la loi extreme value.
+<b>evstat</b> retourne la moyenne et la variance de la loi extrême value.
 
 ## 💡 Exemple
 

@@ -1,14 +1,14 @@
-# dataStoreRead
+# DataStoreRead
 
 
 <p align="center">
-<img src="dataStoreRead.svg" width="72"/>
+<img src="DataStoreRead.svg" width="72"/>
 </p>
 Outputs the value of the named data store.
 
 ## 📝 Syntax
 
-- Block type: dataStoreRead
+- Block type: DataStoreRead
 
 ## 📥 Input argument
 
@@ -27,14 +27,16 @@ Outputs the value of the named data store.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Utility | 
-| Type | <code>dataStoreRead</code> | 
+| Type | <code>DataStoreRead</code> | 
 | Label | Data Store Read | 
 
   
 
 <b>Description</b> 
 
-Outputs the current value of the named memory <code>DataStoreName</code> (0 if the store was never declared or written). The read happens in the OUTPUT phase, so it returns the value written on the previous step. No input, one output. Native only; scalar. 
+Outputs the current value of the memory <code>DataStoreName</code>: the nearest <code>DataStoreMemory</code> of that name in the level of the block or in a level above it. No memory found is an error (<code>dataStoreNotFound</code>). The output has the width of the memory (scalar or vector). 
+
+Every write of the store runs before every read of it in the same step, so the read returns the value written in that step. No input, one output. 
 
 <b>Ports</b> 
 
@@ -60,10 +62,10 @@ This block has no input ports.
 
 | Field | Value |
 | --- | --- |
-| Block type | dataStoreRead | 
+| Block type | DataStoreRead | 
 | Family | Utility | 
 | Rendered size | 70 x 60 | 
-| Phases | OUTPUT | 
+| Phases | ALGEBRAIC | 
 | Internal state or history | no | 
 | Signal data type | double numeric values | 
 
@@ -71,13 +73,11 @@ This block has no input ports.
 
 <b>Algorithms</b> 
 
-- OUTPUT: out = store[DataStoreName] (0 if absent). 
+- ALGEBRAIC: out = store[memory], after every write of that store. 
 
 <b>Extended Capabilities</b> 
 
-Native runtime only (this block is not code-generated). 
-
-Code generation: supported for C and Rust. 
+Code generation: supported for C and Rust (reads the state field of its memory). 
 
 <b>Implementation Sources</b> 
 
@@ -89,22 +89,23 @@ Code generation: supported for C and Rust.
 
 ## 💡 Example
 
-See the dataStoreMemory example, which reads 'M' back to a scope.
+See the DataStoreMemory example, which reads 'M' back to a scope.
 
 ```matlab
-% See the dataStoreMemory example for a complete Memory/Write/Read wiring.
+% See the DataStoreMemory example for a complete Memory/Write/Read wiring.
 ```
 
 
 ## 🔗 See also
 
-[dataStoreMemory](../../nflow_blocks/utility/dataStoreMemory.md), [dataStoreWrite](../../nflow_blocks/utility/dataStoreWrite.md).
+[DataStoreMemory](../../nflow_blocks/utility/DataStoreMemory.md), [DataStoreWrite](../../nflow_blocks/utility/DataStoreWrite.md).
 
 ## 🕔 History
 
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | nearest memory up the hierarchy, no memory found is an error, vector stores |
 
 <!--
 ## 👤 Author

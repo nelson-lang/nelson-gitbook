@@ -15,13 +15,13 @@ Lire des données en format binaire depuis le fichier spécifié par le descript
 
 - fid - un descripteur de fichier
 - sz - Dimensions du tableau de sortie : scalaire, [m,n] ou [m, Inf]
-- precision - classe des valeurs à lire
+- precision - classe lue et classe renvoyée : 'source=>sortie', '\*source' (même classe) ou 'source' (renvoie des double). Par défaut : 'uint8' (valeurs double).
 - skip - nombre d'octets à ignorer
 - arch - une chaîne spécifiant le format des données du fichier.
 
 ## 📤 Argument de sortie
 
-- res - un vecteur de nombres en virgule flottante ou entiers
+- res - valeurs dans la classe de sortie : un vecteur colonne, ou un tableau m par n quand sz vaut [m,n] ou [m, Inf].
 - count - nombre d'éléments lus dans res
 
 ## 📄 Description
@@ -37,7 +37,9 @@ Architectures supportées :
 
 <b>ieee-le</b>, <b>l</b> : IEEE little endian. 
 
-L'encodage des caractères utilise le paramètre <b>fopen</b>.
+L'encodage des caractères utilise le paramètre <b>fopen</b>. 
+
+Sans '=>' ni '\*', les valeurs sont renvoyées en double : fread(fid, 'int16') lit des entiers de 2 octets et renvoie des double, fread(fid, 'char') renvoie les codes des caractères. Utilisez '\*char', 'char=>char' ou 'uint8=>char' pour obtenir des caractères.
 
 ## 💡 Exemples
 
@@ -79,6 +81,7 @@ fclose(fileID);
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
+| 2.0.0   | 'source=>sortie' lit la classe source, 'source' seule renvoie des double, les résultats sont des colonnes. |
 
 <!--
 ## 👤 Auteur

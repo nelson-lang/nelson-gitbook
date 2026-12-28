@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= relationalOperator <nflow_blocks:logic.relationalOperator>
+= RelationalOperator <nflow_blocks:logic.RelationalOperator>
 
 
-#block-icon(image("relationalOperator.svg"))
+#block-icon(image("RelationalOperator.svg"))
 
 Compares two input signals.
 
 == Syntax
 
-- #raw("Block type: relationalOperator");
+- #raw("Block type: RelationalOperator");
 
 == Input argument
 
@@ -29,12 +29,12 @@ Compares two input signals.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Logic blocks], 
-  [Type], [#raw("relationalOperator");], 
+  [Type], [#raw("RelationalOperator");], 
   [Label], [Relational], 
 )
   #strong[Description];
 
- Compares two input signals and outputs 1 when the comparison is true, otherwise 0.
+ Compares two input signals and outputs 1 when #raw("u1 Operator u2"); is true, otherwise 0.
 
  #strong[Ports];
 
@@ -64,7 +64,7 @@ Compares two input signals.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("operator");], [ge], 
+  [#raw("Operator");], [\>\=], 
 )
  #strong[Inspector Keys];
 
@@ -72,13 +72,13 @@ Compares two input signals.
 
  
 
-- #raw("operator"); #strong[Block Characteristics];
+- #raw("Operator"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [relationalOperator], 
+  [Block type], [RelationalOperator], 
   [Family], [Logic blocks], 
   [Rendered size], [100 x 80], 
   [Phases], [ALGEBRAIC], 
@@ -91,10 +91,11 @@ Compares two input signals.
  
 
 - Algebraic block. Requires input 1.
-- Supported operators are ge, gt, and ne; unknown values fall back to ge.
+- #raw("Operator"); is one of #raw("==");, #raw("~=");, #raw("<");, #raw("<=");, #raw(">="); and #raw(">");; #raw("~="); is the inequality.
+- Any other value is refused before a simulation, before a code generation and by NFlow.validate, with an error that names the expected value (see block\_names).
 - Input 2 defaults to 0 when unconnected. #strong[Equation or Rule];
 
- #latex("y = \\operatorname{compare}(u_1,\\,u_2,\\,operator)"); #strong[Extended Capabilities];
+ #latex("y = \\begin{cases} 1, & u_1 \\;\\mathrm{Operator}\\; u_2 \\\\ 0, & \\mathrm{otherwise} \\end{cases} \\qquad \\mathrm{Operator} \\in \\{=\\!=,\\; \\neq,\\; <,\\; \\le,\\; \\ge,\\; >\\}"); #strong[Extended Capabilities];
 
  This page describes the native runtime behavior observed in the module C++ sources. Declared phases indicate when the simulation engine calls the block.
 
@@ -108,12 +109,12 @@ Compares two input signals.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/logic/relationalOperator.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/logic/RelationalOperator.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:logic.compareToConstant>)[compareToConstant];, #nlink(<nflow_blocks:logic.compareToZero>)[compareToZero];, #nlink(<nflow_blocks:utility.switch>)[switch];.
+#nlink(<nflow_blocks:logic.CompareToConstant>)[CompareToConstant];, #nlink(<nflow_blocks:logic.CompareToZero>)[CompareToZero];, #nlink(<nflow_blocks:utility.Switch>)[Switch];.
 
 == History
 
@@ -121,6 +122,7 @@ Compares two input signals.
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [parameter values of the de facto standard: \=\=, \~\=, \<, \<\=, \>\=, \>],
 )
 
 // Author: Allan CORNET

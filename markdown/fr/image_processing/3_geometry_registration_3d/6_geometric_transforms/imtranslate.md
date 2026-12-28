@@ -10,21 +10,21 @@ Translate une image en 2D.
 
 ## 📥 Argument d'entrée
 
-- I - Image d'entree en niveaux de gris ou RGB.
-- translation - Vecteur de translation a deux elements [x y].
-- method - Methode d'interpolation : 'nearest', 'linear', 'bilinear' ou 'cubic'.
-- 'FillValues' - Valeur de remplissage utilisee hors de l'image d'entree.
-- 'Interpolation' - Remplacement nomme de la methode d'interpolation.
+- I - Image d'entrée en niveaux de gris ou RGB.
+- translation - Vecteur de translation a deux éléments [x y].
+- method - Méthode d'interpolation : 'nearest', 'linear', 'bilinear' ou 'cubic'.
+- 'FillValues' - Valeur de remplissage utilisée hors de l'image d'entrée.
+- 'Interpolation' - Remplacement nomme de la méthode d'interpolation.
 - 'OutputView' - Vue de sortie : 'same' ou 'full'.
 
 ## 📤 Argument de sortie
 
-- J - Image translatee.
+- J - Image translatée.
 
 ## 📄 Description
 
 
-Translate une image en 2D. Les methodes d interpolation prises en charge sont nearest, linear, bilinear et cubic. Les noms d options sont insensibles a la casse. OutputView peut valoir same ou full.
+Translate une image en 2D. Les méthodes d interpolation prises en charge sont nearest, linear, bilinear et cubic. Les noms d options sont insensibles à la casse. OutputView peut valoir same ou full.
 
 ## 💡 Exemple
 

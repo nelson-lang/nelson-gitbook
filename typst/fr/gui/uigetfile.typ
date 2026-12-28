@@ -2,7 +2,7 @@
 
 = uigetfile <gui:uigetfile>
 
-Ouvre une boite de dialogue de selection de fichier.
+Ouvre une boîte de dialogue de sélection de fichier.
 
 == Syntaxe
 
@@ -26,7 +26,7 @@ uigetfile lets the user choose an existing file.
 
 == Exemples
 
-Apercu d une boite d ouverture de fichier.
+Aperçu d une boîte d ouverture de fichier.
 
 ``````matlab
 f = dialog('Name', 'Select a script', 'WindowStyle', 'normal', 'Position', [100 100 420 250]);
@@ -56,7 +56,7 @@ if ~isequal(file, 0), disp({file, path, index}); end
 #table(
   columns: 2,
   table.header([Version], [Description]),
-  [2.0.0], [version aide API dialogue mise a jour.],
+  [2.0.0], [version aide API dialogue mise à jour.],
 )
 
 // Auteur: Allan CORNET

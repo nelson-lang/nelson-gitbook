@@ -1,6 +1,6 @@
 # logninv
 
-Inverse de repartition lognormale
+Inverse de répartition lognormale
 
 ## 📝 Syntaxe
 
@@ -10,21 +10,21 @@ Inverse de repartition lognormale
 
 ## 📥 Argument d'entrée
 
-- p - probabilites dans [0, 1].
-- mu - scalaire reel ou tableau : moyenne des valeurs logarithmiques.
-- sigma - scalaire positif ou tableau : ecart-type des valeurs logarithmiques.
+- p - probabilités dans [0, 1].
+- mu - scalaire réel ou tableau : moyenne des valeurs logarithmiques.
+- sigma - scalaire positif ou tableau : écart-type des valeurs logarithmiques.
 - pCov - matrice de covariance 2 par 2 pour les bornes de confiance.
 
 ## 📤 Argument de sortie
 
-- x - tableau : valeurs inverses cumulees.
-- xLo - tableau : bornes de confiance inferieures.
-- xUp - tableau : bornes de confiance superieures.
+- x - tableau : valeurs inversés cumulées.
+- xLo - tableau : bornes de confiance inférieures.
+- xUp - tableau : bornes de confiance supérieures.
 
 ## 📄 Description
 
 
-<b>logninv</b> evalue les inverses lognormales element par element.
+<b>logninv</b> évalue les inversés lognormales élément par élément.
 
 ## 💡 Exemple
 

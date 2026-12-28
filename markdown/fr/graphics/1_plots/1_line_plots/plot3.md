@@ -17,7 +17,7 @@ Tracé de courbe 3D.
 - Z1 - Coordonnées z : vecteur ou matrice.
 - LineSpec - Style de ligne, marqueur et/ou couleur : vecteur de caractères ou chaîne scalaire.
 - ax - Valeur scalaire d'objet graphique : conteneur parent, spécifié comme axes.
-- propertyName - Chaine scalaire ou vecteur ligne de caracteres. Voir [proprietes de line](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.line.properties.md) pour la liste des proprietes.
+- propertyName - Chaîne scalaire ou vecteur ligne de caractères. Voir [proprietes de line](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.line.properties.md) pour la liste des propriétés.
 - propertyValue - Une valeur.
 
 ## 📤 Argument de sortie

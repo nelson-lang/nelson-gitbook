@@ -1,14 +1,14 @@
-# wrapToZero
+# WrapToZero
 
 
 <p align="center">
-<img src="wrapToZero.svg" width="72"/>
+<img src="WrapToZero.svg" width="72"/>
 </p>
 Outputs 0 when the input reaches Threshold, else passes it through.
 
 ## 📝 Syntax
 
-- Block type: wrapToZero
+- Block type: WrapToZero
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Outputs 0 when the input reaches Threshold, else passes it through.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Math | 
-| Type | <code>wrapToZero</code> | 
+| Type | <code>WrapToZero</code> | 
 | Label | Wrap To Zero | 
 
   
@@ -66,7 +66,7 @@ Outputs 0 when the input is at or above <code>Threshold</code>, else passes the 
 
 | Field | Value |
 | --- | --- |
-| Block type | wrapToZero | 
+| Block type | WrapToZero | 
 | Family | Math | 
 | Rendered size | 80 x 80 | 
 | Phases | ALGEBRAIC | 
@@ -92,7 +92,7 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/math/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/math/wrapToZero.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/math/WrapToZero.cpp`
 
 
 ## 💡 Example
@@ -100,7 +100,7 @@ Code generation: supported for C and Rust.
 With Threshold = 5: input 7 wraps to 0, input 3 passes through.
 
 ```matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',7)), struct('id','g','type','wrapToZero','inputs',1,'outputs',1,'params',struct('Threshold',5)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',7)), struct('id','g','type','WrapToZero','inputs',1,'outputs',1,'params',struct('Threshold',5)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','g','fromIndex',0,'toIndex',0), struct('from','g','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -109,7 +109,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 See also
 
-[saturation](../../nflow_blocks/nonlinear/saturation.md), [deadZone](../../nflow_blocks/nonlinear/deadZone.md).
+[Saturate](../../nflow_blocks/nonlinear/Saturate.md), [DeadZone](../../nflow_blocks/nonlinear/DeadZone.md).
 
 ## 🕔 History
 

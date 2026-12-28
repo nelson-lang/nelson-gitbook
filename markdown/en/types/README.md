@@ -20,6 +20,7 @@ For C++ extension and embedding code, see [C++ value API](../types/cpp_api.md).
 - [class](class.md) - Return a variable class name or create an old-style named object.
 - [cpp_api](cpp_api.md) - C++ value API conventions for Nelson core types.
 - [inferiorto](inferiorto.md) - Declare inferior class precedence.
+- [isUnderlyingType](isUnderlyingType.md) - Check the underlying data type.
 - [isa](isa.md) - Return true if a variable has the requested class or type.
 - [iscell](iscell.md) - Return true if variable var is a cell array.
 - [ischar](ischar.md) - Return true if variable var is a char array.

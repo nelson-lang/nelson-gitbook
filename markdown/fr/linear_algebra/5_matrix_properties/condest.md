@@ -10,22 +10,22 @@ Estimation du nombre de condition en norme 1.
 
 ## 📥 Argument d'entrée
 
-- A - une matrice numerique carree.
-- t - nombre entier positif de vecteurs de test. La valeur par defaut est min(size(A, 1), 2).
+- A - une matrice numérique carrée.
+- t - nombre entier positif de vecteurs de test. La valeur par défaut est min(size(A, 1), 2).
 
 ## 📤 Argument de sortie
 
-- c - borne inferieure estimee du nombre de condition en norme 1.
-- v - vecteur noyau approche associe a l'estimation.
+- c - borne inférieure estimée du nombre de condition en norme 1.
+- v - vecteur noyau approche associé à l'estimation.
 
 ## 📄 Description
 
 
 <b>condest</b> estime <b>norm(A, 1) \* norm(inv(A), 1)</b> sans former explicitement <b>inv(A)</b>. 
 
-L'implementation utilise des resolutions repetees avec <b>A</b> et <b>A'</b>, ce qui convient aux matrices sparse. 
+L'implémentation utilise des resolutions répétées avec <b>A</b> et <b>A'</b>, ce qui convient aux matrices sparse. 
 
-Les matrices sparse double, sparse single, sparse double complexes et sparse single complexes sont prises en charge. Les entrees zero stockees dans une matrice sparse ne contribuent pas au test de singularite structurelle.
+Les matrices sparse double, sparse single, sparse double complexes et sparse single complexes sont prises en charge. Les entrées zéro stockées dans une matrice sparse ne contribuent pas au test de singularité structurelle.
 
 ## 💡 Exemple
 

@@ -11,6 +11,7 @@
       <keyword name="clc" link="clc.html" description="Clear Command Window."/>
       <keyword name="consolebox" link="consolebox.html" description="Displays or hides the Windows terminal associated with the Nelson session."/>
       <keyword name="input" link="input.html" description="Display prompt and wait for user input."/>
+      <keyword name="more" link="more.html" description="Display long output one page at a time."/>
       <keyword name="terminal_size" link="terminal_size.html" description="Query the size of the terminal window."/>
     </section>
   </toc>

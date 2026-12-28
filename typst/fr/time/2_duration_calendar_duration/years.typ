@@ -2,7 +2,7 @@
 
 = years <time:2_duration_calendar_duration.years>
 
-Cree des durees depuis des annees ou convertit des durees en annees.
+Crée des durées depuis des années ou convertit des durées en années.
 
 == Syntaxe
 
@@ -11,17 +11,17 @@ Cree des durees depuis des annees ou convertit des durees en annees.
 
 == Argument d'entrée
 
-/ inputs: Nombres d annees numeriques ou tableaux duration.
+/ inputs: Nombres d années numériques ou tableaux duration.
 
 == Argument de sortie
 
-/ output: Un tableau duration pour une entree numerique, ou des nombres d annees double pour une entree duration.
+/ output: Un tableau duration pour une entrée numérique, ou des nombres d années double pour une entrée duration.
 
 == Description
 
-Cree des durees depuis des annees ou convertit des durees en annees.
+Crée des durées depuis des années ou convertit des durées en années.
 
- Une annee vaut 365.2425 jours pour la conversion en temps ecoule. Pour l arithmetique calendaire par annees, utilisez calyears.
+ Une année vaut 365.2425 jours pour la conversion en temps écoule. Pour l arithmétique calendaire par années, utilisez calyears.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

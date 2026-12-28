@@ -18,7 +18,7 @@ Recompute the wire routes of an nflow (sub)system.
 
 == Description
 
-#strong[nflow\_reroute]; computes a new route for every connection of a (sub)system and stores it on the connection as a list of waypoints. Routes are orthogonal and go around the blocks, from the output port to the input port.
+#strong[nflow\_reroute]; computes a new route for every connection of a (sub)system and stores it on the connection as its #strong[points];, the #strong[\[x, y\]]; pairs of the file format (see #strong[nflow\_model\_format];). Routes are orthogonal and go around the blocks, from the output port to the input port.
 
  Blocks do not move: call #strong[nflow\_layout]; first to arrange them, then #strong[nflow\_reroute]; to draw the wires for the new positions. Port positions are estimated from the number of ports declared by each block type.
 
@@ -33,16 +33,15 @@ Arrange a model, route its wires, and read the stored route.
 
 ``````matlab
 new_system('demo');
-add_block('nflow/source/sine', 'demo/S');
-add_block('nflow/math/gain', 'demo/G', 'Gain', 2);
+add_block('nflow/source/Sin', 'demo/S');
+add_block('nflow/math/Gain', 'demo/G', 'Gain', 2);
 add_line('demo', 'S/1', 'G/1');
 nflow_layout('demo');
 nflow_reroute('demo');
 f = [tempname(), '.nflow'];
 save_system('demo', f);
 m = jsondecode(fileread(f));
-w = m.connections(1).waypoints;
-[[w.x]', [w.y]']
+w = m.connections(1).points
 bdclose('demo');
 rmfile(f);
 ``````

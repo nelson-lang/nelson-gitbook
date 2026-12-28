@@ -1,6 +1,6 @@
 # raylrnd
 
-Nombres aleatoires Rayleigh
+Nombres aléatoires Rayleigh
 
 ## 📝 Syntaxe
 
@@ -10,17 +10,17 @@ Nombres aleatoires Rayleigh
 
 ## 📥 Argument d'entrée
 
-- b - scalaire positif ou tableau : parametre d'echelle.
+- b - scalaire positif ou tableau : paramètre d'échelle.
 - sz - vecteur de taille ou scalaires de taille pour la sortie.
 
 ## 📤 Argument de sortie
 
-- r - tableau : valeurs aleatoires.
+- r - tableau : valeurs aléatoires.
 
 ## 📄 Description
 
 
-<b>raylrnd</b> genere des nombres aleatoires Rayleigh avec le generateur global de Nelson.
+<b>raylrnd</b> génère des nombres aléatoires Rayleigh avec le générateur global de Nelson.
 
 ## 💡 Exemple
 

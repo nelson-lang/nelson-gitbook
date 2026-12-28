@@ -35,7 +35,7 @@ NFlow.plotScopes(out);
 
 ## 🔗 See also
 
-[sim](../nflow_engine/sim.md), [scope](../nflow_blocks/sink/scope.md).
+[sim](../nflow_engine/sim.md), [Scope](../nflow_blocks/sink/Scope.md).
 
 ## 🕔 History
 

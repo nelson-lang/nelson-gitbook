@@ -1,6 +1,6 @@
 # nelson.io.parquet.ParquetInfo
 
-Objet de metadonnees retourne par parquetinfo.
+Objet de métadonnées retourné par parquetinfo.
 
 ## 📝 Syntaxe
 
@@ -8,7 +8,7 @@ Objet de metadonnees retourne par parquetinfo.
 
 ## 📥 Argument d'entrée
 
-- filename - une chaine : fichier Parquet a inspecter.
+- filename - une chaîne : fichier Parquet à inspecter.
 
 ## 📤 Argument de sortie
 
@@ -17,11 +17,11 @@ Objet de metadonnees retourne par parquetinfo.
 ## 📄 Description
 
 
-<b>nelson.io.parquet.ParquetInfo</b> stocke les metadonnees retournees par <b>parquetinfo</b>. 
+<b>nelson.io.parquet.ParquetInfo</b> stocke les métadonnées retournées par <b>parquetinfo</b>. 
 
-Les proprietes sont <b>Filename</b>, <b>FileSize</b>, <b>NumRows</b>, <b>NumVariables</b>, <b>NumRowGroups</b>, <b>RowGroups</b>, <b>Variables</b>, <b>CreatedBy</b> et la propriete dependante <b>VariableNames</b>. 
+Les propriétés sont <b>Filename</b>, <b>FileSize</b>, <b>NumRows</b>, <b>NumVariables</b>, <b>NumRowGroups</b>, <b>RowGroups</b>, <b>Variables</b>, <b>CreatedBy</b> et la propriété dépendante <b>VariableNames</b>. 
 
-<b>RowGroups</b> est une table contenant les metadonnees des groupes de lignes. <b>Variables</b> est une structure contenant les noms de variables, les types Parquet et les informations de compression.
+<b>RowGroups</b> est une table contenant les métadonnées des groupes de lignes. <b>Variables</b> est une structure contenant les noms de variables, les types Parquet et les informations de compression.
 
 ## 💡 Exemple
 

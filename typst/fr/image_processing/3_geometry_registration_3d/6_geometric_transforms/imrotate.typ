@@ -12,9 +12,9 @@ Fait pivoter une image d'un angle spécifié
 
 == Argument d'entrée
 
-/ I: Image d'entree : image 2D en niveaux de gris, RGB ou RGBA, numerique ou logique
+/ I: Image d'entrée : image 2D en niveaux de gris, RGB ou RGBA, numérique ou logique
 / angle: Angle de rotation en degrés (scalaire). Les valeurs positives tournent dans le sens anti-horaire, les valeurs négatives dans le sens horaire
-/ method: Methode d'interpolation (optionnelle, par defaut : 'nearest') : - 'nearest' : interpolation au plus proche voisin - 'bilinear' : interpolation bilineaire - 'bicubic' : interpolation bicubique
+/ method: Méthode d'interpolation (optionnelle, par défaut : 'nearest') : - 'nearest' : interpolation au plus proche voisin - 'bilinear' : interpolation bilinéaire - 'bicubic' : interpolation bicubique
 / bbox: Option de boîte englobante (optionnelle, par défaut : 'loose') : - 'loose' : dimensionne la sortie pour contenir l'image tournée en entier - 'crop' : recadre la sortie à la même taille que l'image d'entrée
 
 == Argument de sortie
@@ -25,7 +25,7 @@ Fait pivoter une image d'un angle spécifié
 
 La fonction#strong[imrotate]; fait pivoter une image de l'angle spécifié autour de son centre. La rotation utilise la méthode d'interpolation spécifiée.
 
- La fonction prend en charge les images en niveaux de gris, RGB et RGBA. L'image de sortie conserve le meme type de donnees que l'image d'entree.
+ La fonction prend en charge les images en niveaux de gris, RGB et RGBA. L'image de sortie conserve le même type de données que l'image d'entrée.
 
  Pour les angles multiples de 90°, la rotation est effectuée exactement sans interpolation afin de préserver la qualité. Pour les autres angles, l'interpolation est utilisée pour estimer les valeurs de pixels aux coordonnées non entières.
 
@@ -52,7 +52,7 @@ La fonction#strong[imrotate]; fait pivoter une image de l'angle spécifié autou
 
  Limitations:
 
- L'image d'entree doit etre 2D en niveaux de gris, RGB ou RGBA. Les autres espaces colorimetriques ne sont pas directement supportes.
+ L'image d'entrée doit être 2D en niveaux de gris, RGB ou RGBA. Les autres espaces colorimétriques ne sont pas directement supportés.
 
  La rotation est toujours effectuée autour du centre de l'image. Les rotations hors-centre requièrent un prétraitement supplémentaire.
 

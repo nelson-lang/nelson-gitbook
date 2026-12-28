@@ -9,6 +9,7 @@ Return calendar differences between adjacent datetime values.
 - #raw("c = caldiff(t)");
 - #raw("c = caldiff(t, components)");
 - #raw("c = caldiff(t, components, dim)");
+- #raw("c = caldiff(t, components, 'ArithmeticMethod', method)");
 
 == Input argument
 
@@ -25,6 +26,8 @@ Return calendar differences between adjacent datetime values.
  caldiff computes pairwise adjacent differences by delegating each interval to between.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
+
+ #strong[ArithmeticMethod]; ('default', 'endofmonth' with the 'months' component only, 'endofquarter' with the 'quarters' component only) counts months or quarters with month or quarter ends kept, and is the arithmetic method of the result (see #strong[calendarDuration];).
 
 
 == Example

@@ -10,7 +10,7 @@ Norme matricielle ou vectorielle page par page.
 ## 📥 Argument d'entrée
 
 - X - Tableau N-D. Chaque page est X(:,:,i,...).
-- p - ordre de la norme : 2 (par defaut, plus grande valeur singuliere), 1, Inf ou 'fro'.
+- p - ordre de la norme : 2 (par défaut, plus grande valeur singulière), 1, Inf ou 'fro'.
 
 ## 📤 Argument de sortie
 
@@ -19,9 +19,9 @@ Norme matricielle ou vectorielle page par page.
 ## 📄 Description
 
 
-<b>pagenorm(X)</b> calcule la norme 2 de chaque page X(:,:,i,...) du tableau N-D X et les retourne dans un tableau dont les deux premieres dimensions sont singleton. 
+<b>pagenorm(X)</b> calcule la norme 2 de chaque page X(:,:,i,...) du tableau N-D X et les retourne dans un tableau dont les deux premières dimensions sont singleton. 
 
-<b>pagenorm(X, p)</b> utilise la norme d'ordre p : 1, 2, Inf ou 'fro'. Lorsqu'une page est un vecteur, la norme vectorielle correspondante est utilisee.
+<b>pagenorm(X, p)</b> utilise la norme d'ordre p : 1, 2, Inf ou 'fro'. Lorsqu'une page est un vecteur, la norme vectorielle correspondante est utilisée.
 
 ## 💡 Exemple
 

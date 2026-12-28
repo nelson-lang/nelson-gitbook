@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= concatenate <nflow_blocks:utility.concatenate>
+= Concatenate <nflow_blocks:utility.Concatenate>
 
 
-#block-icon(image("concatenate.svg"))
+#block-icon(image("Concatenate.svg"))
 
 Concatenates input signals along a selected dimension.
 
 == Syntax
 
-- #raw("Block type: concatenate");
+- #raw("Block type: Concatenate");
 
 == Description
 
@@ -29,5 +29,5 @@ The #strong[Concatenate]; block joins all input signals along #strong[Concatenat
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/concatenate.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/Concatenate.cpp", title: "Runtime")
 

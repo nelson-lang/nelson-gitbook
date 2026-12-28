@@ -33,7 +33,11 @@ Contour 3D plot of matrix
 
 The x and y coordinates in the plane correspond to the column and row indices of Z, respectively. 
 
-To specify the x and y coordinates for Z values, use <b>contour3(X,Y,Z)</b>.
+To specify the x and y coordinates for Z values, use <b>contour3(X,Y,Z)</b>. 
+
+The axes keep their limits tight to the data: <b>XLimitMethod</b>, <b>YLimitMethod</b> and <b>ZLimitMethod</b> are set to <b>tight</b>, and the limits span the grid of the data, not only the lines drawn. 
+
+With <b>ShowText</b> set to <b>'on'</b>, the labels take their places from the lines seen from above and float at the height of their level: a view changes where they show, not how many there are.
 
 ## 💡 Example
 

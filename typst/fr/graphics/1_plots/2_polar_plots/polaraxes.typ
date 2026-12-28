@@ -2,7 +2,7 @@
 
 = polaraxes <graphics:1_plots.2_polar_plots.polaraxes>
 
-Cree des axes configures pour les traces polaires.
+Crée des axes configurés pour les traces polaires.
 
 == Syntaxe
 
@@ -12,27 +12,27 @@ Cree des axes configures pour les traces polaires.
 
 == Argument d'entrée
 
-/ propertyName: Nom de propriete d'axes : chaine scalaire ou vecteur ligne de caracteres.
-/ propertyValue: Valeur affectee a la propriete d'axes precedente.
+/ propertyName: Nom de propriété d'axes : chaîne scalaire ou vecteur ligne de caractères.
+/ propertyValue: Valeur affectée à la propriété d'axes précédente.
 
 == Argument de sortie
 
-/ ax: Objet graphique axes initialise pour les traces polaires.
+/ ax: Objet graphique axes initialisé pour les traces polaires.
 
 == Description
 
-#strong[polaraxes]; cree un objet axes et l'initialise pour le rendu en coordonnees polaires.
+#strong[polaraxes]; crée un objet axes et l'initialise pour le rendu en coordonnées polaires.
 
- L'etat polaire est stocke sur l'axes et contient les limites radiales, les limites angulaires, les graduations, les etiquettes, les handles de grille et les handles de donnees tracees.
+ L'état polaire est stocké sur l'axes et contient les limites radiales, les limites angulaires, les graduations, les étiquettes, les handles de grille et les handles de données tracées.
 
- L'objet reste un objet graphique axes. Utiliser #strong[polarplot]; pour ajouter des donnees polaires, puis #strong[rlim];, #strong[rticks];, #strong[rticklabels];, #strong[thetalim];, #strong[thetaticks]; et #strong[thetaticklabels]; pour personnaliser les decorations polaires.
+ L'objet reste un objet graphique axes. Utiliser #strong[polarplot]; pour ajouter des données polaires, puis #strong[rlim];, #strong[rticks];, #strong[rticklabels];, #strong[thetalim];, #strong[thetaticks]; et #strong[thetaticklabels]; pour personnaliser les decorations polaires.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.polaraxes.properties>)[proprietes de polaraxes]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.polaraxes.properties>)[proprietes de polaraxes]; pour la liste complète des propriétés.
 
 
 == Exemple
 
-Creer un axes polaire et tracer dedans.
+Créer un axes polaire et tracer dedans.
 
 ``````matlab
 

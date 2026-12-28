@@ -21,8 +21,8 @@ définir ou obtenir les limites de l'axe des y.
 - 'auto' - activer la sélection automatique des limites.
 - 'manual' - figer les limites de l'axe des y à leur valeur actuelle.
 - 'mode' - retourne le mode actuel des limites de l'axe des y.
-- 'method' - retourne la methode de selection automatique des limites de l'axe des y.
-- 'tight', 'padded' ou 'tickaligned' - definit la methode de selection automatique des limites de l'axe des y.
+- 'method' - retourne la méthode de sélection automatique des limites de l'axe des y.
+- 'tight', 'padded' ou 'tickaligned' - définit la méthode de sélection automatique des limites de l'axe des y.
 - ax - une valeur scalaire d'objet graphique : conteneur parent, spécifié comme un axes.
 
 ## 📤 Argument de sortie

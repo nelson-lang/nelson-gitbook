@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= mux <nflow_blocks:utility.mux>
+= Mux <nflow_blocks:utility.Mux>
 
 
-#block-icon(image("mux.svg"))
+#block-icon(image("Mux.svg"))
 
 Groups multiple input routes into one output route.
 
 == Syntax
 
-- #raw("Block type: mux");
+- #raw("Block type: Mux");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Groups multiple input routes into one output route.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Utility blocks], 
-  [Type], [#raw("mux");], 
+  [Type], [#raw("Mux");], 
   [Label], [Mux], 
 )
   #strong[Description];
@@ -64,7 +64,7 @@ Groups multiple input routes into one output route.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("inputs");], [2], 
+  [#raw("Inputs");], [2], 
 )
  #strong[Inspector Keys];
 
@@ -72,13 +72,13 @@ Groups multiple input routes into one output route.
 
  
 
-- #raw("inputs"); #strong[Block Characteristics];
+- #raw("Inputs"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [mux], 
+  [Block type], [Mux], 
   [Family], [Utility blocks], 
   [Rendered size], [8 x 40], 
   [Phases], [OUTPUT], 
@@ -90,7 +90,7 @@ Groups multiple input routes into one output route.
 
  
 
-- The inputs parameter controls the exposed input count.
+- The Inputs parameter controls the exposed input count.
 - Used as a graph routing utility rather than a stateful numeric transform. #strong[Equation or Rule];
 
  output route carries configured inputs
@@ -112,7 +112,7 @@ Groups multiple input routes into one output route.
 
 == See also
 
-#nlink(<nflow_blocks:utility.demux>)[demux];, #nlink(<nflow_blocks:utility.subsystem>)[subsystem];.
+#nlink(<nflow_blocks:utility.Demux>)[Demux];, #nlink(<nflow_blocks:utility.SubSystem>)[SubSystem];.
 
 == History
 

@@ -33,7 +33,11 @@ Lorsque vous incluez le paramètre <b>Ts</b>, il permet de créer un modèle zé
 
 <b>sys = zpk(sysIn)</b> convertit le modèle LTI <b>sysIn</b> (<b>tf</b> ou <b>ss</b>) en un modèle zéros-pôles-gain. 
 
-Les zéros et pôles complexes d'un système réel doivent être fournis par paires conjuguées. Le modèle est affiché sous forme factorisée.
+Les zéros et pôles complexes d'un système réel doivent être fournis par paires conjuguées. Le modèle est affiché sous forme factorisée. La propriété <b>DisplayFormat</b> choisit les facteurs : <b>'roots'</b> (par défaut), <b>'frequency'</b> ou <b>'time constant'</b>. 
+
+Pour un modèle à plusieurs entrées ou sorties, <b>z</b> et <b>p</b> sont des tableaux de cellules et <b>k</b> une matrice de même taille. <b>[sys1, sys2]</b> et <b>[sys1; sys2]</b> assemblent des modèles. 
+
+<b>sys(:, j) = []</b> retire les entrées <b>j</b> et <b>sys(i, :) = []</b> retire les sorties <b>i</b>. Un indice est un nombre, un tableau logique ou un nom de voie. Le membre de droite doit être écrit <b>[]</b> : une variable vide provoque une erreur.
 
 ## 💡 Exemples
 

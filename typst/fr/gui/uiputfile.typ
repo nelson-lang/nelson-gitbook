@@ -2,7 +2,7 @@
 
 = uiputfile <gui:uiputfile>
 
-Ouvre une boite de dialogue d'enregistrement de fichier.
+Ouvre une boîte de dialogue d'enregistrement de fichier.
 
 == Syntaxe
 
@@ -26,7 +26,7 @@ uiputfile lets the user choose a destination file.
 
 == Exemples
 
-Apercu d une boite d enregistrement de fichier.
+Aperçu d une boîte d enregistrement de fichier.
 
 ``````matlab
 f = dialog('Name', 'Save data as', 'WindowStyle', 'normal', 'Position', [100 100 420 250]);
@@ -56,7 +56,7 @@ if ~isequal(file, 0), disp([path file]); end
 #table(
   columns: 2,
   table.header([Version], [Description]),
-  [2.0.0], [version aide API dialogue mise a jour.],
+  [2.0.0], [version aide API dialogue mise à jour.],
 )
 
 // Auteur: Allan CORNET

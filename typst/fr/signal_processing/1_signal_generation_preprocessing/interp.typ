@@ -12,10 +12,10 @@ Interpole un vecteur par un facteur entier.
 
 == Argument d'entrée
 
-/ X: vecteur d'entree non vide. Sa longueur doit etre au moins 2\*N+1.
+/ X: vecteur d'entrée non vide. Sa longueur doit être au moins 2\*N+1.
 / R: facteur entier positif d'interpolation.
-/ N: parametre entier positif de longueur du filtre. La valeur par defaut vaut 4.
-/ alpha: facteur de bande limitee dans l'intervalle (0, 1\]. La valeur par defaut vaut 0.5.
+/ N: paramètre entier positif de longueur du filtre. La valeur par défaut vaut 4.
+/ alpha: facteur de bande limitée dans l'intervalle (0, 1\]. La valeur par défaut vaut 0.5.
 
 == Argument de sortie
 
@@ -23,7 +23,7 @@ Interpole un vecteur par un facteur entier.
 
 == Description
 
-#strong[interp]; insere R-1 echantillons entre les echantillons d'entree puis applique un filtre FIR d'interpolation aux moindres carres. Une extrapolation lineaire aux bords est appliquee avant le filtrage pour retourner un vecteur avec la phase et la longueur attendues.
+#strong[interp]; insère R-1 échantillons entre les échantillons d'entrée puis applique un filtre FIR d'interpolation aux moindres carrés. Une extrapolation linéaire aux bords est appliquée avant le filtrage pour retourner un vecteur avec la phase et la longueur attendues.
 
 
 == Exemple

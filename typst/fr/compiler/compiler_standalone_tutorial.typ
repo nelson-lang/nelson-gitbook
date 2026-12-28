@@ -2,7 +2,7 @@
 
 = compiler\_standalone\_tutorial <compiler:compiler_standalone_tutorial>
 
-Tutoriel : distribuer une application avec plusieurs sources et des donnees.
+Tutoriel : distribuer une application avec plusieurs sources et des données.
 
 == Syntaxe
 
@@ -11,28 +11,28 @@ Tutoriel : distribuer une application avec plusieurs sources et des donnees.
 
 == Description
 
-Ce tutoriel utilise les interfaces disponibles ncc et nelson.compiler. Le module optionnel compiler et ses lanceurs precompiles doivent etre installes. Aucun compilateur C++ n'est requis. Executer les quatre exemples suivants dans l'ordre, dans la meme session Nelson.
+Ce tutoriel utilise les interfaces disponibles ncc et nelson.compiler. Le module optionnel compiler et ses lanceurs précompilés doivent être installés. Aucun compilateur C++ n'est requis. Exécuter les quatre exemples suivants dans l'ordre, dans la même session Nelson.
 
- L'exemple fourni contient trois fichiers dans #strong[modules\/compiler\/examples\/standalone]; : #strong[app\_entry.m]; accepte un argument de ligne de commande, le convertit explicitement avec str2double, lit factor.txt et appelle #strong[helper\_value.m];. La fonction auxiliaire multiplie par deux et factor.txt contient trois. L'entree 5 produit donc #strong[TUTORIAL\_RESULT\=30];.
+ L'exemple fourni contient trois fichiers dans #strong[modules\/compiler\/examples\/standalone]; : #strong[app\_entry.m]; accepte un argument de ligne de commande, le convertit explicitement avec str2double, lit factor.txt et appelle #strong[helper\_value.m];. La fonction auxiliaire multiplié par deux et factor.txt contient trois. L'entrée 5 produit donc #strong[TUTORIAL\_RESULT\=30];.
 
- Le premier exemple prepare une copie de travail privee. Le second inclut explicitement factor.txt car son chemin est calcule relativement a mfilename('fullpath'). L'analyse statique selectionne la fonction auxiliaire. L'executable contient le bytecode applicatif (.nbc) et la ressource ; les fichiers .m d'origine ne sont plus necessaires a l'execution.
+ Le premier exemple prépare une copie de travail privée. Le second inclut explicitement factor.txt car son chemin est calculé relativement a mfilename('fullpath'). L'analyse statique sélectionne la fonction auxiliaire. L'exécutable contient le bytecode applicatif (.nbc) et la ressource ; les fichiers .m d'origine ne sont plus nécessaires à l'exécution.
 
- La construction installed produit un executable sans dossier runtime. Le troisieme exemple selectionne l'installation Nelson courante compatible avec NELSONC\_RUNTIME\_ROOT, execute l'application puis restaure la variable d'environnement. L'architecture et l'empreinte du moteur doivent correspondre ; le numero de version seul ne suffit pas.
+ La construction installed produit un exécutable sans dossier runtime. Le troisième exemple sélectionne l'installation Nelson courante compatible avec NELSONC\_RUNTIME\_ROOT, exécute l'application puis restaure la variable d'environnement. L'architecture et l'empreinte du moteur doivent correspondre ; le numéro de version seul ne suffit pas.
 
- Le quatrieme exemple modifie une copie des options pour utiliser bundled. Distribuer les deux chemins de bundledResult.Files : l'executable et le dossier .runtime voisin, en conservant leurs noms. C'est une distribution applicative portable, pas un installateur. Conserver les notices de licence du runtime.
+ Le quatrième exemple modifie une copie des options pour utiliser bundled. Distribuer les deux chemins de bundledResult.Files : l'exécutable et le dossier .runtime voisin, en conservant leurs noms. C'est une distribution applicative portable, pas un installateur. Conserver les notices de licence du runtime.
 
- Examiner plan.runtime.modules et result.RuntimePlan pour comprendre la taille. Le mode bundled copie les dependances selectionnees. Les graphiques et les appels dynamiques insuffisamment resolus peuvent necessiter davantage de modules. Retirer des dependances sans analyse peut casser l'application deployee.
+ Examiner plan.runtime.modules et result.RuntimePlan pour comprendre la taille. Le mode bundled copie les dépendances sélectionnées. Les graphiques et les appels dynamiques insuffisamment résolus peuvent nécessiter davantage de modules. Retirer des dépendances sans analyse peut casser l'application déployée.
 
- Pour une application Windows sans console, definir #strong[NoConsole\=true]; et choisir un nouveau OutputDir ou ExecutableName. Utiliser #strong[Mode\='gui']; pour les graphiques ; NoConsole et le support graphique sont independants. Les callbacks des figures et uicontrol restent pris en charge par la boucle d'evenements tant que les fenetres applicatives existent.
+ Pour une application Windows sans console, définir #strong[NoConsole\=true]; et choisir un nouveau OutputDir ou ExecutableName. Utiliser #strong[Mode\='gui']; pour les graphiques ; NoConsole et le support graphique sont indépendants. Les callbacks des figures et uicontrol restent pris en charge par la boucle d'événements tant que les fenêtres applicatives existent.
 
- Construire sur chaque plateforme cible : Windows produit un .exe ; les autres plateformes prises en charge utilisent leur format executable natif. Le packaging utilise le moteur habituel et ne garantit ni acceleration des calculs ni temps de premier lancement particulier.
+ Construire sur chaque plateforme cible : Windows produit un .exe ; les autres plateformes prises en charge utilisent leur format exécutable natif. Le packaging utilise le moteur habituel et ne garantit ni accélération des calculs ni temps de premier lancement particulier.
 
- Utiliser isdeployed pour distinguer l'execution deployee. ctfroot est un dossier d'extraction temporaire, supprime apres l'arret normal. Conserver les resultats persistants ailleurs. Le tutoriel garde le dossier work disponible pour inspection ; ne pas supprimer ni deplacer de fichiers d'installation sans rapport avec cet exemple.
+ Utiliser isdeployed pour distinguer l'exécution déployée. ctfroot est un dossier d'extraction temporaire, supprime après l'arrêt normal. Conserver les résultats persistants ailleurs. Le tutoriel garde le dossier work disponible pour inspection ; ne pas supprimer ni déplacer de fichiers d'installation sans rapport avec cet exemple.
 
 
 == Exemples
 
-1. Preparer l'exemple
+1. Préparer l'exemple
 
 ``````matlab
 ncc('--help');
@@ -46,7 +46,7 @@ for file = {'app_entry.m', 'helper_value.m', 'factor.txt'}
 end
 ``````
 
-2. Analyser et construire avec un runtime installe
+2. Analyser et construire avec un runtime installé
 
 ``````matlab
 options = ncc('options', fullfile(source, 'app_entry.m'), ...
@@ -59,7 +59,7 @@ result = ncc(options);
 disp(result.Files);
 ``````
 
-3. Executer l'application avec le runtime installe
+3. Exécuter l'application avec le runtime installé
 
 ``````matlab
 previousRuntime = getenv('NELSONC_RUNTIME_ROOT');
@@ -73,7 +73,7 @@ end
 disp(output);
 ``````
 
-4. Construire et executer avec un runtime distribue
+4. Construire et exécuter avec un runtime distribué
 
 ``````matlab
 bundledOptions = options;

@@ -1,6 +1,6 @@
 # geopdf
 
-Probabilite de la loi geometrique
+Probabilité de la loi géométrique
 
 ## 📝 Syntaxe
 
@@ -8,17 +8,17 @@ Probabilite de la loi geometrique
 
 ## 📥 Argument d'entrée
 
-- x - scalaire reel ou tableau : nombre d'echecs avant le premier succes.
-- p - scalaire ou tableau dans l'intervalle [0, 1] : probabilite de succes.
+- x - scalaire réel ou tableau : nombre d'échecs avant le premier succès.
+- p - scalaire ou tableau dans l'intervalle [0, 1] : probabilité de succès.
 
 ## 📤 Argument de sortie
 
-- y - tableau : valeurs de probabilite.
+- y - tableau : valeurs de probabilité.
 
 ## 📄 Description
 
 
-<b>geopdf</b> evalue les probabilites geometriques element par element.
+<b>geopdf</b> évalue les probabilités géométriques élément par élément.
 
 ## 💡 Exemple
 

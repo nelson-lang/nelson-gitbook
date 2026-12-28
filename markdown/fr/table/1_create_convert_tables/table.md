@@ -1,6 +1,6 @@
 # table
 
-Un tableau de type table avec variables nommees, capable de contenir differents types de donnees
+Un tableau de type table avec variables nommées, capable de contenir différents types de données
 
 ## 📝 Syntaxe
 
@@ -12,12 +12,12 @@ Un tableau de type table avec variables nommees, capable de contenir differents 
 
 ## 📥 Argument d'entrée
 
-- var1, ... , varN - Variables d'entree : les variables sont specifiees comme des tableaux ayant tous le meme nombre de lignes. Ces variables peuvent differer en taille et en type de donnees.
-- Name, Value - Les arguments optionnels sont specifies sous forme de paires Name1, Value1, ... , NameN, ValueN, ou Name est le nom de l'argument et Value sa valeur correspondante. Ces paires nom-valeur doivent etre placees apres les autres arguments, mais l'ordre des paires entre elles est flexible.
-- sz - Vecteur a deux elements qui specifie le nombre de lignes et de variables pour une table preallouee.
-- types - Types de variables utilises avec <b>Size</b>. Les valeurs prises en charge incluent les types entiers, les types flottants, logical, string, cell, cellstr et char.
-- names - Noms de variables specifies comme tableau de chaines ou cellule de vecteurs de caracteres.
-- rowNames - Noms de lignes specifies comme tableau de chaines ou cellule de vecteurs de caracteres.
+- var1, ... , varN - Variables d'entrée : les variables sont spécifiées comme des tableaux ayant tous le même nombre de lignes. Ces variables peuvent differer en taille et en type de données.
+- Name, Value - Les arguments optionnels sont spécifiés sous forme de paires Name1, Value1, ... , NameN, ValueN, ou Name est le nom de l'argument et Value sa valeur correspondante. Ces paires nom-valeur doivent être placées après les autres arguments, mais l'ordre des paires entre elles est flexible.
+- sz - Vecteur à deux éléments qui spécifie le nombre de lignes et de variables pour une table préallouée.
+- types - Types de variables utilisés avec <b>Size</b>. Les valeurs prises en charge incluent les types entiers, les types flottants, logical, string, cell, cellstr et char.
+- names - Noms de variables spécifiés comme tableau de chaînes ou cellule de vecteurs de caractères.
+- rowNames - Noms de lignes spécifiés comme tableau de chaînes ou cellule de vecteurs de caractères.
 
 ## 📤 Argument de sortie
 
@@ -26,47 +26,49 @@ Un tableau de type table avec variables nommees, capable de contenir differents 
 ## 📄 Description
 
 
-Les tableaux de type table sont concus pour stocker des donnees orientees colonne, comme des colonnes provenant de fichiers texte ou de feuilles de calcul. 
+Les tableaux de type table sont conçus pour stocker des données orientées colonne, comme des colonnes provenant de fichiers texte ou de feuilles de calcul. 
 
-Chaque colonne de donnees est stockee dans une variable au sein de la table, et ces variables peuvent avoir des types et tailles differents, a condition qu'elles partagent toutes le meme nombre de lignes. 
+Chaque colonne de données est stockée dans une variable au sein de la table, et ces variables peuvent avoir des types et tailles différents, à condition qu'elles partagent toutes le même nombre de lignes. 
 
 Les variables de table ont des noms, similaires aux champs d'une structure. 
 
  
 
-Pour acceder aux donnees d'une table, utilisez les methodes suivantes : 
+Pour accéder aux données d'une table, utilisez les méthodes suivantes : 
 
  
 
 - Notation par point (T.varname) pour extraire une seule variable. 
 
-- Accolades (T{rows, vars}) pour extraire un tableau a partir de lignes et de variables specifiques. 
+- Accolades (T{rows, vars}) pour extraire un tableau à partir de lignes et de variables spécifiques. 
 
-- Parentheses (T(rows, vars)) pour retourner un sous-ensemble de la table. 
+- Parenthèses (T(rows, vars)) pour retourner un sous-ensemble de la table. 
 
- 
-
-<b>T = table(var1, ..., varN)</b> cree une table a partir des variables d'entree specifiees <b>var1,...,varN</b>. 
-
-Les variables peuvent varier en taille et en type de donnees, mais elles doivent toutes avoir le meme nombre de lignes. 
-
-Si les entrees sont des variables d'espace de travail, leurs noms sont utilises comme noms de variables dans la table resultante. 
-
-Sinon, la table assigne des noms par defaut au format 'Var1', 'Var2', etc. 
+<b>T.varname = value</b> remplace ou crée une variable : <b>value</b> doit avoir une ligne par ligne de la table, et un nombre quelconque de colonnes. <b>T.varname = []</b> supprime la variable ; une autre valeur vide, comme <b>''</b>, ne la supprime pas. 
 
  
 
-<b>T = table(..., Name, Value)</b> permet de specifier des options supplementaires en utilisant une ou plusieurs paires nom-valeur. 
+<b>T = table(var1, ..., varN)</b> crée une table à partir des variables d'entrée spécifiées <b>var1,...,varN</b>. 
 
-Par exemple, vous pouvez definir des noms de variables personnalises avec 'VariableNames'. 
+Les variables peuvent varier en taille et en type de données, mais elles doivent toutes avoir le même nombre de lignes. 
 
-Les metadonnees publiques sont exposees par <b>T.Properties</b>. Cette structure contient <b>VariableNames</b>, <b>VariableTypes</b>, <b>RowNames</b>, <b>DimensionNames</b>, <b>Description</b>, <b>UserData</b>, les metadonnees de variables et <b>CustomProperties</b>. 
+Si les entrées sont des variables d'espace de travail, leurs noms sont utilisés comme noms de variables dans la table résultante. 
 
-Une table peut etre preallouee avec <b>Size</b> et <b>VariableTypes</b>. Le constructeur cree les variables avec les types demandes et des noms par defaut ou fournis par l'utilisateur. 
+Sinon, la table assigne des noms par défaut au format 'Var1', 'Var2', etc. 
 
  
 
-<b>T = table()</b> cree une table vide avec 0 lignes et 0 colonnes.
+<b>T = table(..., Name, Value)</b> permet de spécifier des options supplémentaires en utilisant une ou plusieurs paires nom-valeur. 
+
+Par exemple, vous pouvez définir des noms de variables personnalisés avec 'VariableNames'. 
+
+Les métadonnées publiques sont exposées par <b>T.Properties</b>. Cette structure contient <b>VariableNames</b>, <b>VariableTypes</b>, <b>RowNames</b>, <b>DimensionNames</b>, <b>Description</b>, <b>UserData</b>, les métadonnées de variables et <b>CustomProperties</b>. 
+
+Une table peut être préallouée avec <b>Size</b> et <b>VariableTypes</b>. Le constructeur crée les variables avec les types demandes et des noms par défaut ou fournis par l'utilisateur. 
+
+ 
+
+<b>T = table()</b> crée une table vide avec 0 lignes et 0 colonnes.
 
 ## 💡 Exemples
 
@@ -94,7 +96,7 @@ H = [175; 160; 180; 165];
 W = [70; 55; 80; 60];
 T = table(N, A, H, W, 'VariableNames', {'Name', 'Age', 'Height', 'Weight'})
 ```
-Preallouer une table avec des types de variables
+Préallouer une table avec des types de variables
 
 ```matlab
 T = table('Size', [3 2], 'VariableTypes', {'double', 'string'}, ...
@@ -104,7 +106,7 @@ T.Label = ["low"; "medium"; "high"];
 T.Properties.Description = 'Example table';
 T
 ```
-Utiliser les proprietes de table
+Utiliser les propriétés de table
 
 ```matlab
 T = table([1; 2], [3; 4], 'VariableNames', {'A', 'B'}, ...
@@ -125,7 +127,7 @@ T.Properties.DimensionNames
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.8.0   | version initiale |
-| 2.0.0   | table classdef, proprietes de table, preallocation et metadonnees |
+| 2.0.0   | table classdef, propriétés de table, preallocation et métadonnées |
 
 <!--
 ## 👤 Auteur

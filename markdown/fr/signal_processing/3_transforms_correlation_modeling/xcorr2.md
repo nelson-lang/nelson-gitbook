@@ -1,6 +1,6 @@
 # xcorr2
 
-CorrÃƒÂ©lation croisÃƒÂ©e 2-D.
+Corrélation croisée 2-D.
 
 ## 📝 Syntaxe
 
@@ -14,12 +14,12 @@ CorrÃƒÂ©lation croisÃƒÂ©e 2-D.
 
 ## 📤 Argument de sortie
 
-- C - matrice de corrÃƒÂ©lation croisÃƒÂ©e 2-D ou d'autocorrÃƒÂ©lation
+- C - matrice de corrélation croisée 2-D ou d'autocorrélation
 
 ## 📄 Description
 
 
-<b>xcorr2(A, B)</b> calcule la corrÃƒÂ©lation croisÃƒÂ©e entre deux matrices, <b>A</b> et <b>B</b>, en deux dimensions, sans mise ÃƒÂ  l'ÃƒÂ©chelle.
+<b>xcorr2(A, B)</b> calcule la corrélation croisée entre deux matrices, <b>A</b> et <b>B</b>, en deux dimensions, sans mise à l'échelle.
 
 ## 💡 Exemple
 

@@ -1,6 +1,6 @@
 # fitgeotrans
 
-Ajuste une transformation geometrique 2-D depuis des points de controle.
+Ajuste une transformation géométrique 2-D depuis des points de contrôle.
 
 ## 📝 Syntaxe
 
@@ -8,22 +8,22 @@ Ajuste une transformation geometrique 2-D depuis des points de controle.
 
 ## 📥 Argument d'entrée
 
-- movingPoints - Tableau numerique N-by-2 de points de controle dans l'image mobile.
-- fixedPoints - Tableau numerique N-by-2 de points de controle correspondants dans l'image fixe.
+- movingPoints - Tableau numérique N-by-2 de points de contrôle dans l'image mobile.
+- fixedPoints - Tableau numérique N-by-2 de points de contrôle correspondants dans l'image fixe.
 - transformType - Type de transformation : 'affine' ou 'projective'.
 
 ## 📤 Argument de sortie
 
-- tform - Structure de transformation affine2d ou projective2d ajustee.
+- tform - Structure de transformation affine2d ou projective2d ajustée.
 
 ## 📄 Description
 
 
-Ajuste des transformations 2-D affine ou projective depuis deux tableaux de points de controle N-by-2 correspondants. Les types pris en charge sont affine et projective.
+Ajuste des transformations 2-D affine ou projective depuis deux tableaux de points de contrôle N-by-2 correspondants. Les types pris en charge sont affine et projective.
 
 ## 💡 Exemple
 
-Ajuster une translation depuis trois points de controle
+Ajuster une translation depuis trois points de contrôle
 
 ```matlab
 moving=[0 0;1 0;0 1];

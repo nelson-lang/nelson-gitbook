@@ -11,9 +11,9 @@ Test de somme des rangs de Wilcoxon.
 ## 📄 Description
 
 
-<b>ranksum</b> effectue un test de somme des rangs a deux echantillons. Les observations <b>NaN</b> sont omises dans chaque vecteur d'entree. 
+<b>ranksum</b> effectue un test de somme des rangs a deux échantillons. Les observations <b>NaN</b> sont omises dans chaque vecteur d'entrée. 
 
-Les arguments nom-valeur incluent <b>Alpha</b>, <b>Tail</b> et <b>Method</b>. Les queues prises en charge sont both, right et left. Les methodes prises en charge sont auto, exact et approximate.
+Les arguments nom-valeur incluent <b>Alpha</b>, <b>Tail</b> et <b>Method</b>. Les queues prises en charge sont both, right et left. Les méthodes prises en charge sont auto, exact et approximate.
 
 ## 💡 Exemple
 

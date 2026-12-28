@@ -1,14 +1,14 @@
-# dataStoreMemory
+# DataStoreMemory
 
 
 <p align="center">
-<img src="dataStoreMemory.svg" width="72"/>
+<img src="DataStoreMemory.svg" width="72"/>
 </p>
-Declares a named scalar memory shared across the model (initial value).
+Declares a named memory shared without wires in its level and the levels below (initial value).
 
 ## 📝 Syntax
 
-- Block type: dataStoreMemory
+- Block type: DataStoreMemory
 
 ## 📥 Input argument
 
@@ -21,22 +21,26 @@ Declares a named scalar memory shared across the model (initial value).
 ## 📄 Description
 
 
-Declares a named scalar memory shared across the model (initial value). 
+Declares a named memory shared without wires in its level and the levels below (initial value). 
 
 | Field | Value |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Utility | 
-| Type | <code>dataStoreMemory</code> | 
+| Type | <code>DataStoreMemory</code> | 
 | Label | Data Store Memory | 
 
   
 
 <b>Description</b> 
 
-Declares a named scalar memory (<code>DataStoreName</code>) with an <code>InitialValue</code>, without any wire. The memory is written by <code>dataStoreWrite</code> and read by <code>dataStoreRead</code> blocks referencing the same name, allowing model-wide communication without routing lines. The store is a per-thread map re-seeded at each run by this block's INIT. 
+Declares a named memory (<code>DataStoreName</code>) with an <code>InitialValue</code>, without any wire. The memory is written by <code>DataStoreWrite</code> and read by <code>DataStoreRead</code> blocks referencing the same name. 
 
-Native only; scalar. Reads observe the previous step's write (one-step latency, like a unit delay). 
+Scope: a memory is visible in the level (model or subsystem) where it is placed and in all the levels below it. A <code>DataStoreRead</code> or <code>DataStoreWrite</code> uses the nearest memory of its name up its hierarchy, so a memory declared in a subsystem hides a memory of the same name declared above it. Two memories of the same name in the same level are an error (<code>dataStoreDuplicate</code>). 
+
+<code>InitialValue</code> is a number or a vector: its number of elements sets the width of the store, and of every read and write of it. A value that is not a number or a list of numbers is an error. 
+
+Every write of a store runs before every read of it in the same step, so a read returns the value written in that step. 
 
 <b>Ports</b> 
 
@@ -57,7 +61,7 @@ This block has no output ports.
 
 | Field | Value |
 | --- | --- |
-| Block type | dataStoreMemory | 
+| Block type | DataStoreMemory | 
 | Family | Utility | 
 | Rendered size | 70 x 60 | 
 | Phases | INIT | 
@@ -68,13 +72,11 @@ This block has no output ports.
 
 <b>Algorithms</b> 
 
-- INIT: store[DataStoreName] = InitialValue. The block has no ports. 
+- INIT: store[memory] = InitialValue (scalar or vector). The block has no ports. 
 
 <b>Extended Capabilities</b> 
 
-Native runtime only (this block is not code-generated). 
-
-Code generation: supported for C and Rust. 
+Code generation: supported for C and Rust. Each memory becomes a state field <code>ds_<name></code>; a memory declared in a subsystem gets the path of its subsystem in the field name (for example <code>ds_M_sub</code>), and a vector memory gets one field per element (<code>ds_V__e0</code>, <code>ds_V__e1</code>, ...). 
 
 <b>Implementation Sources</b> 
 
@@ -86,10 +88,10 @@ Code generation: supported for C and Rust.
 
 ## 💡 Example
 
-Declare memory 'M', write a ramp into it and read it back with one-step latency.
+Declare memory 'M', write a ramp into it and read it back in the same step.
 
 ```matlab
-d.blocks={ struct('id','mem','type','dataStoreMemory','inputs',0,'outputs',0,'params',struct('DataStoreName','M','InitialValue',0)), struct('id','r','type','ramp','inputs',0,'outputs',1,'params',struct('slope',1)), struct('id','wr','type','dataStoreWrite','inputs',1,'outputs',0,'params',struct('DataStoreName','M')), struct('id','rd','type','dataStoreRead','inputs',0,'outputs',1,'params',struct('DataStoreName','M')), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','mem','type','DataStoreMemory','inputs',0,'outputs',0,'params',struct('DataStoreName','M','InitialValue',0)), struct('id','r','type','Ramp','inputs',0,'outputs',1,'params',struct('slope',1)), struct('id','wr','type','DataStoreWrite','inputs',1,'outputs',0,'params',struct('DataStoreName','M')), struct('id','rd','type','DataStoreRead','inputs',0,'outputs',1,'params',struct('DataStoreName','M')), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','r','to','wr','fromIndex',0,'toIndex',0), struct('from','rd','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=1.0; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -98,13 +100,14 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 See also
 
-[dataStoreWrite](../../nflow_blocks/utility/dataStoreWrite.md), [dataStoreRead](../../nflow_blocks/utility/dataStoreRead.md).
+[DataStoreWrite](../../nflow_blocks/utility/DataStoreWrite.md), [DataStoreRead](../../nflow_blocks/utility/DataStoreRead.md).
 
 ## 🕔 History
 
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | scope per level (nearest memory up the hierarchy), duplicate name error, vector stores |
 
 <!--
 ## 👤 Author

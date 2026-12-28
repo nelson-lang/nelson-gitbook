@@ -9,18 +9,18 @@ Filtre une image avec un noyau 2D.
 
 ## 📥 Argument d'entrée
 
-- A - Image 2-D numerique/logique ou image RGB a filtrer.
-- H - Noyau de filtre numerique reel 2-D non vide.
-- option - Option de forme, de padding ou d'operation : same, full, valid, replicate, symmetric, circular, corr ou conv. Un scalaire fini peut etre utilise comme padding constant.
+- A - Image 2-D numérique/logique ou image RGB à filtrer.
+- H - Noyau de filtre numérique réel 2-D non vide.
+- option - Option de forme, de padding ou d'opération : same, full, valid, replicate, symmetric, circular, corr ou conv. Un scalaire fini peut être utilisé comme padding constant.
 
 ## 📤 Argument de sortie
 
-- B - Image filtree.
+- B - Image filtrée.
 
 ## 📄 Description
 
 
-Filtre une image avec un noyau 2D. Par defaut, le filtre est applique par correlation. Les options incluent same, full, valid, replicate, symmetric, circular, corr et conv. Les options textuelles sont insensibles a la casse.
+Filtre une image avec un noyau 2D. Par défaut, le filtre est appliqué par corrélation. Les options incluent same, full, valid, replicate, symmetric, circular, corr et conv. Les options textuelles sont insensibles à la casse.
 
 ## 💡 Exemple
 

@@ -2,7 +2,7 @@
 
 = ind2gray <image_processing:1_image_basics.1_image_types_color.ind2gray>
 
-Convertit une image indexee en niveaux de gris avec une palette.
+Convertit une image indexée en niveaux de gris avec une palette.
 
 == Syntaxe
 
@@ -10,21 +10,21 @@ Convertit une image indexee en niveaux de gris avec une palette.
 
 == Argument d'entrée
 
-/ X: Image indexee.
+/ X: Image indexée.
 / map: Colormap avec au moins trois colonnes.
 
 == Argument de sortie
 
-/ I: Image en niveaux de gris double obtenue depuis l'image RGB indexee.
+/ I: Image en niveaux de gris double obtenue depuis l'image RGB indexée.
 
 == Description
 
-Convertit une image indexee en niveaux de gris avec une palette.
+Convertit une image indexée en niveaux de gris avec une palette.
 
 
 == Exemple
 
-Convertir une image indexee en niveaux de gris
+Convertir une image indexée en niveaux de gris
 
 ``````matlab
 X=repmat(uint8(0:63),64,1);

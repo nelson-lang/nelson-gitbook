@@ -8,11 +8,11 @@ Personnaliser l'indexation par point d'une classe.
 
 ## 📥 Argument d'entrée
 
-- obj - objet d'une classe derivee de nelson.mixin.indexing.RedefinesDot.
+- obj - objet d'une classe dérivée de nelson.mixin.indexing.RedefinesDot.
 
 ## 📤 Argument de sortie
 
-- obj - objet prenant en charge une indexation par point personnalisee.
+- obj - objet prenant en charge une indexation par point personnalisée.
 
 ## 📄 Description
 

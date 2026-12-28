@@ -2,7 +2,7 @@
 
 = thetalim <graphics:3_labels_styling.1_axes_appearance.thetalim>
 
-Definit ou retourne les limites angulaires des axes polaires.
+Définit ou retourne les limites angulaires des axes polaires.
 
 == Syntaxe
 
@@ -15,7 +15,7 @@ Definit ou retourne les limites angulaires des axes polaires.
 
 == Argument d'entrée
 
-/ \[thetamin, thetamax\]: Vecteur a deux elements de limites angulaires en degres. La seconde valeur doit etre superieure a la premiere.
+/ \[thetamin, thetamax\]: Vecteur à deux éléments de limites angulaires en degrés. La seconde valeur doit être supérieure à la première.
 / 'auto': Utilise les limites angulaires automatiques, actuellement \[0 360\].
 / 'manual': Conserve les limites angulaires courantes.
 / 'mode': Retourne le mode des limites angulaires.
@@ -23,19 +23,19 @@ Definit ou retourne les limites angulaires des axes polaires.
 
 == Argument de sortie
 
-/ lims: Vecteur a deux elements de limites angulaires en degres.
+/ lims: Vecteur à deux éléments de limites angulaires en degrés.
 / m: 'auto' ou 'manual'.
 
 == Description
 
-#strong[thetalim]; retourne ou definit les limites angulaires de l'axes polaire courant. Contrairement aux angles de donnees de #strong[polarplot];, les limites angulaires sont exprimees en degres.
+#strong[thetalim]; retourne ou définit les limites angulaires de l'axes polaire courant. Contrairement aux angles de données de #strong[polarplot];, les limites angulaires sont exprimées en degrés.
 
- La definition de limites numeriques passe le mode des limites angulaires a #strong[manual];.
+ La définition de limites numériques passe le mode des limites angulaires a #strong[manual];.
 
 
 == Exemple
 
-Afficher seulement la moitie superieure d'un trace polaire.
+Afficher seulement la moitié supérieure d'un trace polaire.
 
 ``````matlab
 

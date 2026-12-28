@@ -1,6 +1,6 @@
 # inputParser
 
-Analyse et verifie les entrees de fonction.
+Analyse et vérifie les entrées de fonction.
 
 ## 📝 Syntaxe
 
@@ -17,53 +17,53 @@ Analyse et verifie les entrees de fonction.
 
 ## 📥 Argument d'entrée
 
-- name - identifiant valide utilise comme nom de champ dans les resultats de l'analyseur.
-- defaultValue - valeur utilisee lorsqu'une entree optionnelle ou un parametre est absent.
-- validator - fonction appelee avec la valeur candidate. Elle peut renvoyer un scalaire logique ou emettre une erreur.
-- varargin - entrees a analyser. Les entrees positionnelles sont associees d'abord, puis les entrees nom-valeur.
+- name - identifiant valide utilisé comme nom de champ dans les résultats de l'analyseur.
+- defaultValue - valeur utilisée lorsqu'une entrée optionnelle ou un paramètre est absent.
+- validator - fonction appelée avec la valeur candidate. Elle peut renvoyer un scalaire logique ou émettre une erreur.
+- varargin - entrées à analyser. Les entrées positionnelles sont associées d'abord, puis les entrées nom-valeur.
 
 ## 📤 Argument de sortie
 
-- p - objet handle qui stocke le schema d'entrees et le resultat de l'analyse.
+- p - objet handle qui stocke le schéma d'entrées et le résultat de l'analyse.
 
 ## 📄 Description
 
 
-<b>inputParser</b> definit des entrees requises, optionnelles et nom-valeur, puis stocke les valeurs analysees dans <b>Results</b>. 
+<b>inputParser</b> définit des entrées requises, optionnelles et nom-valeur, puis stocke les valeurs analysées dans <b>Results</b>. 
 
-Le schema est defini avec <b>addRequired</b>, <b>addOptional</b>, <b>addParameter</b> et <b>addParamValue</b>. <b>addParamValue</b> est accepte comme alias de compatibilite pour <b>addParameter</b>. 
+Le schéma est défini avec <b>addRequired</b>, <b>addOptional</b>, <b>addParameter</b> et <b>addParamValue</b>. <b>addParamValue</b> est accepté comme alias de compatibilité pour <b>addParameter</b>. 
 
-Le schema peut etre construit dans n'importe quel ordre, mais <b>parse</b> consomme d'abord les entrees positionnelles requises, ensuite les entrees positionnelles optionnelles, puis les entrees nom-valeur. 
+Le schéma peut être construit dans n'importe quel ordre, mais <b>parse</b> consomme d'abord les entrées positionnelles requises, ensuite les entrées positionnelles optionnelles, puis les entrées nom-valeur. 
 
-Une entree requise doit etre presente. Une entree optionnelle est consommee lorsque la prochaine valeur positionnelle satisfait son validateur et n'est pas reconnue comme nom de parametre. Les parametres sont fournis sous forme de paires nom-valeur. 
+Une entrée requise doit être présenté. Une entrée optionnelle est consommée lorsque la prochaine valeur positionnelle satisfait son validateur et n'est pas reconnue comme nom de paramètre. Les paramètres sont fournis sous forme de paires nom-valeur. 
 
-Si un parametre nom-valeur est fourni plusieurs fois, la derniere valeur fournie est conservee dans <b>Results</b>. 
+Si un paramètre nom-valeur est fourni plusieurs fois, la dernière valeur fournie est conservée dans <b>Results</b>. 
 
-Les proprietes modifiables sont : 
+Les propriétés modifiables sont : 
 
-<b>FunctionName</b> : texte ajoute au debut des messages d'erreur de l'analyseur. 
+<b>FunctionName</b> : texte ajoute au début des messages d'erreur de l'analyseur. 
 
-<b>CaseSensitive</b> : si cette propriete vaut false, les noms de parametres sont compares sans tenir compte de la casse. La valeur par defaut est false. 
+<b>CaseSensitive</b> : si cette propriété vaut false, les noms de paramètres sont comparés sans tenir compte de la casse. La valeur par défaut est false. 
 
-<b>KeepUnmatched</b> : si cette propriete vaut true, les paires nom-valeur non reconnues sont stockees dans <b>Unmatched</b>. La valeur par defaut est false. 
+<b>KeepUnmatched</b> : si cette propriété vaut true, les paires nom-valeur non reconnues sont stockées dans <b>Unmatched</b>. La valeur par défaut est false. 
 
-<b>PartialMatching</b> : si cette propriete vaut true, un prefixe unique de nom de parametre est accepte. La valeur par defaut est true. 
+<b>PartialMatching</b> : si cette propriété vaut true, un préfixe unique de nom de paramètre est accepté. La valeur par défaut est true. 
 
-<b>StructExpand</b> : si cette propriete vaut true et que <b>parse</b> recoit une seule structure scalaire, les champs de la structure sont traites comme des paires nom-valeur. La valeur par defaut est true. 
+<b>StructExpand</b> : si cette propriété vaut true et que <b>parse</b> reçoit une seule structure scalaire, les champs de la structure sont traités comme des paires nom-valeur. La valeur par défaut est true. 
 
-Les proprietes en lecture seule sont : 
+Les propriétés en lecture seule sont : 
 
-<b>Parameters</b> : noms ajoutes a l'analyseur dans l'ordre de declaration. 
+<b>Parameters</b> : noms ajoutés à l'analyseur dans l'ordre de déclaration. 
 
-<b>Results</b> : structure scalaire contenant les valeurs analysees et les valeurs par defaut. 
+<b>Results</b> : structure scalaire contenant les valeurs analysées et les valeurs par défaut. 
 
 <b>Unmatched</b> : structure scalaire contenant les paires nom-valeur non reconnues lorsque <b>KeepUnmatched</b> vaut true. 
 
-<b>UsingDefaults</b> : cellule de noms d'entrees optionnelles et de parametres pour lesquels la valeur par defaut a ete utilisee.
+<b>UsingDefaults</b> : cellule de noms d'entrées optionnelles et de paramètres pour lesquels la valeur par défaut a été utilisée.
 
 ## 💡 Exemples
 
-Entree requise et parametre nom-valeur.
+Entrée requise et paramètre nom-valeur.
 
 ```matlab
 p = inputParser();
@@ -72,7 +72,7 @@ addParameter(p, 'units', 'm', @(x) ischar(x) || isstring(x));
 parse(p, 10, 'units', 'cm');
 p.Results
 ```
-Entree optionnelle, valeurs par defaut et derniere valeur nom-valeur prioritaire.
+Entrée optionnelle, valeurs par défaut et dernière valeur nom-valeur prioritaire.
 
 ```matlab
 p = inputParser();
@@ -83,7 +83,7 @@ parse(p, 'job', 'mode', 'slow', 'mode', 'fast');
 p.Results
 p.UsingDefaults
 ```
-Expansion de structure avec champs non reconnus conserves.
+Expansion de structure avec champs non reconnus conservés.
 
 ```matlab
 p = inputParser();

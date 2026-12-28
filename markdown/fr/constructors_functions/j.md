@@ -1,6 +1,6 @@
 # j
 
-Unite imaginaire.
+Unité imaginaire.
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Unite imaginaire.
 
 ## 📤 Argument de sortie
 
-- j - valeur complexe scalaire egale a sqrt(-1).
+- j - valeur complexe scalaire égale à sqrt(-1).
 
 ## 📄 Description
 
 
-j renvoie l'unite imaginaire sqrt(-1), comme i. 
+j renvoie l'unité imaginaire sqrt(-1), comme i. 
 
-j peut etre redefini comme une variable ordinaire. Utilisez clear pour restaurer le comportement par defaut.
+j peut être redéfini comme une variable ordinaire. Utilisez clear pour restaurer le comportement par défaut.
 
 ## 💡 Exemple
 
-Construire un nombre complexe avec l'unite imaginaire.
+Construire un nombre complexe avec l'unité imaginaire.
 
 ```matlab
 z = 2 + 3*j

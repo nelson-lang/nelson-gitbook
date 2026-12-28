@@ -63,7 +63,7 @@ First-order hold for sampled input values.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("ts");], [0.1], 
+  [#raw("SampleTime");], [0.1], 
 )
  #strong[Inspector Keys];
 
@@ -71,7 +71,7 @@ First-order hold for sampled input values.
 
  
 
-- #raw("ts"); #strong[Block Characteristics];
+- #raw("SampleTime"); #strong[Block Characteristics];
 
  
 
@@ -90,8 +90,8 @@ First-order hold for sampled input values.
  
 
 - INIT clears previous\/current samples and schedules sampling.
-- OUTPUT emits the interpolated held output. UPDATE samples input at ts.
-- ts is clamped to at least 0.001. #strong[Equation or Rule];
+- OUTPUT emits the interpolated held output. UPDATE samples input at SampleTime.
+- SampleTime : -1 (inherited) and 0 (continuous) sample at the base step, inf (constant) samples once then holds; there is no lower bound. #strong[Equation or Rule];
 
  linear interpolation between sampled values
 
@@ -114,7 +114,7 @@ First-order hold for sampled input values.
 
 == See also
 
-#nlink(<nflow_blocks:discrete.zoh>)[zoh];, #nlink(<nflow_blocks:discrete.unitDelay>)[unitDelay];.
+#nlink(<nflow_blocks:discrete.ZeroOrderHold>)[ZeroOrderHold];, #nlink(<nflow_blocks:discrete.UnitDelay>)[UnitDelay];.
 
 == History
 

@@ -53,6 +53,7 @@
     - [extractevents](8_timetables_events/extractevents.md)
     - [isregular](8_timetables_events/isregular.md)
     - [issortedrows](8_timetables_events/issortedrows.md)
+    - [labels](8_timetables_events/labels.md)
     - [lag](8_timetables_events/lag.md)
     - [overlapsrange](8_timetables_events/overlapsrange.md)
     - [retime](8_timetables_events/retime.md)

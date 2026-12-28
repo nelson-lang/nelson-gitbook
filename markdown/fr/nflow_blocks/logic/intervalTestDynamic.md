@@ -1,109 +1,109 @@
-# intervalTestDynamic
+# IntervalTestDynamic
 
 
 <p align="center">
-<img src="intervalTestDynamic.svg" width="72"/>
+<img src="IntervalTestDynamic.svg" width="72"/>
 </p>
-Comme intervalTest mais les bornes proviennent des ports d entree (lo, u, up).
+Comme IntervalTest mais les bornes proviennent des ports d entrée (lo, u, up).
 
 ## 📝 Syntaxe
 
-- Type de bloc : intervalTestDynamic
+- Type de bloc : IntervalTestDynamic
 
 ## 📥 Argument d'entrée
 
-- ports d entree - 3 port(s) d entree declare(s).
+- ports d'entrée - 3 port(s) d entrée déclare(s).
 
 ## 📤 Argument de sortie
 
-- ports de sortie - 1 port(s) de sortie declare(s).
+- ports de sortie - 1 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
 
-Comme intervalTest mais les bornes proviennent des ports d entree (lo, u, up). 
+Comme IntervalTest mais les bornes proviennent des ports d entrée (lo, u, up). 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Logique / Operations sur les bits | 
-| Type | <code>intervalTestDynamic</code> | 
-| Libelle | Interval Test Dynamic | 
+| Bibliothèque | Logique / Opérations sur les bits | 
+| Type | <code>IntervalTestDynamic</code> | 
+| Libellé | Interval Test Dynamic | 
 
   
 
 <b>Description</b> 
 
-Variante pilotee par signaux de <code>intervalTest</code> : au lieu de parametres, la borne basse, la valeur et la borne haute proviennent des ports d'entree 1, 2 et 3, de sorte que la fenetre d'acceptation peut bouger a l'execution. Sortie 1 quand <code>lo <= u <= up</code>. <code>IntervalClosedLeft</code>/<code>IntervalClosedRight</code> controlent l'inclusion des bornes. Element par element sur la largeur de la valeur ; les bornes scalaires sont diffusees. 
+Variante pilotée par signaux de <code>IntervalTest</code> : au lieu de paramètres, la borne basse, la valeur et la borne haute proviennent des ports d'entrée 1, 2 et 3, de sorte que la fenêtre d'acceptation peut bouger à l'exécution. Sortie 1 quand <code>lo <= u <= up</code>. <code>IntervalClosedLeft</code>/<code>IntervalClosedRight</code> contrôlent l'inclusion des bornes. Élément par élément sur la largeur de la valeur ; les bornes scalaires sont diffusées. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique lu par le bloc. | gauche | x=0, y=20 | 
-| Port\_2 | Signal numerique lu par le bloc. | gauche | x=0, y=40 | 
-| Port\_3 | Signal numerique lu par le bloc. | gauche | x=0, y=60 | 
+| Port\_1 | Signal numérique lu par le bloc. | gauche | x=0, y=20 | 
+| Port\_2 | Signal numérique lu par le bloc. | gauche | x=0, y=40 | 
+| Port\_3 | Signal numérique lu par le bloc. | gauche | x=0, y=60 | 
 
  
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | droite | x=100, y=40 | 
+| Port\_1 | Signal numérique produit par le bloc. | droite | x=100, y=40 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
 | <code>IntervalClosedLeft</code> | 1 | 
 | <code>IntervalClosedRight</code> | 1 | 
 
  
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | intervalTestDynamic | 
-| Famille | Logique / Operations sur les bits | 
+| Type de bloc | IntervalTestDynamic | 
+| Famille | Logique / Opérations sur les bits | 
 | Taille rendue | 100 x 80 | 
 | Phases | ALGEBRAIC | 
-| Etat interne ou historique | non | 
-| Type de donnees du signal | valeurs numeriques double | 
+| État interne ou historique | non | 
+| Type de données du signal | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- ALGEBRAIC : lit port 0 = borne basse, port 1 = valeur, port 2 = borne haute ; out = 1 si la valeur est dans l'intervalle (eventuellement ouvert). 
+- ALGEBRAIC : lit port 0 = borne basse, port 1 = valeur, port 2 = borne haute ; out = 1 si la valeur est dans l'intervalle (éventuellement ouvert). 
 
-<b>Equation ou regle</b> 
+<b>Équation ou règle</b> 
 $$y = \begin{cases} 1 & \text{lo} \le u \le \text{up} \\ 0 & \text{otherwise} \end{cases}$$
  
 
-<b>Capacites etendues</b> 
+<b>Capacités étendues</b> 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
 **Manifest:** `modules/nflow_blocks/libraries/logic/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/logic/intervalTestDynamic.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/logic/IntervalTestDynamic.cpp`
 
 
 ## 💡 Exemple
 
-Fournir lo=1, u=rampe, up=3 et enregistrer quand la rampe entre dans la fenetre.
+Fournir lo=1, u=rampe, up=3 et enregistrer quand la rampe entre dans la fenêtre.
 
 ```matlab
-d.blocks={ struct('id','lo','type','constant','inputs',0,'outputs',1,'params',struct('Value',1)), struct('id','u','type','ramp','inputs',0,'outputs',1,'params',struct('slope',1)), struct('id','up','type','constant','inputs',0,'outputs',1,'params',struct('Value',3)), struct('id','it','type','intervalTestDynamic','inputs',3,'outputs',1,'params',struct()), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','lo','type','Constant','inputs',0,'outputs',1,'params',struct('Value',1)), struct('id','u','type','Ramp','inputs',0,'outputs',1,'params',struct('slope',1)), struct('id','up','type','Constant','inputs',0,'outputs',1,'params',struct('Value',3)), struct('id','it','type','IntervalTestDynamic','inputs',3,'outputs',1,'params',struct()), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','lo','to','it','fromIndex',0,'toIndex',0), struct('from','u','to','it','fromIndex',0,'toIndex',1), struct('from','up','to','it','fromIndex',0,'toIndex',2), struct('from','it','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=1.0; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -112,7 +112,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 Voir aussi
 
-[intervalTest](../../nflow_blocks/logic/intervalTest.md).
+[IntervalTest](../../nflow_blocks/logic/IntervalTest.md).
 
 ## 🕔 Historique
 

@@ -24,7 +24,9 @@ Produit des éléments d'un tableau.
 ## 📄 Description
 
 
-<b>R = prod(M)</b> renvoie le produit des éléments du tableau M.
+<b>R = prod(M)</b> renvoie le produit des éléments du tableau M. 
+
+Avec <b>'native'</b>, les entiers sont multipliés dans leur propre classe, dans l'ordre des indices, et chaque produit partiel est saturé à l'intervalle de cette classe : <b>prod(int8([100 2 -1]), 'native')</b> renvoie -127.
 
 ## 💡 Exemple
 

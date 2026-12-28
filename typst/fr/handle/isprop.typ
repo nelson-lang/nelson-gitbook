@@ -2,7 +2,7 @@
 
 = isprop <handle:isprop>
 
-Renvoie true si une propriete appartient a un objet ou une classe.
+Renvoie true si une propriété appartient a un objet ou une classe.
 
 == Syntaxe
 
@@ -15,25 +15,25 @@ Renvoie true si une propriete appartient a un objet ou une classe.
 
 / h: un objet handle
 / obj: un objet classdef
-/ className: un nom de classe sous forme de chaine
-/ propertyname: une chaine
+/ className: un nom de classe sous forme de chaîne
+/ propertyname: une chaîne
 
 == Argument de sortie
 
-/ res: un scalaire logique, ou un tableau logique de meme taille que le tableau d'objets
+/ res: un scalaire logique, ou un tableau logique de même taille que le tableau d'objets
 
 == Description
 
-#strong[isprop]; renvoie un logique 1 si la propriete est definie pour l'objet ou la classe, et 0 sinon.
+#strong[isprop]; renvoie un logique 1 si la propriété est définie pour l'objet ou la classe, et 0 sinon.
 
- Pour les tableaux d'objets classdef, le resultat a la meme taille que le tableau d'objets.
+ Pour les tableaux d'objets classdef, le résultat a la même taille que le tableau d'objets.
 
- Pour les classes classdef, #strong[isprop]; peut indiquer que des proprietes privees ou protegees existent. Utilisez #strong[properties]; pour lister les proprietes publiques.
+ Pour les classes classdef, #strong[isprop]; peut indiquer que des propriétés privées ou protégées existent. Utilisez #strong[properties]; pour lister les propriétés publiques.
 
 
 == Exemple
 
-Tester les proprietes sur un tableau de handles classdef.
+Tester les propriétés sur un tableau de handles classdef.
 
 ``````matlab
 clear classes
@@ -60,8 +60,8 @@ delete([a, b])
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
-  [2.0.0], [support des noms de classe classdef ajoute],
-  [2.0.0], [support des tableaux d'objets classdef ajoute],
+  [2.0.0], [support des noms de classe classdef ajouté],
+  [2.0.0], [support des tableaux d'objets classdef ajouté],
 )
 
 // Auteur: Allan CORNET

@@ -52,6 +52,7 @@ C++: void mustBeInteger(const ArrayOfVector&amp; args, int argPosition)
 <div>
     <p>
       <b>mustBeInteger</b> checks that value is integer or raise an error.</p>
+    <p>The check uses <b>isfinite</b>, <b>floor</b> and <b>==</b>, so any type that implements them is accepted (char, duration, ...): there is no numeric, logical or real restriction. Empty values are accepted.</p>
   </div>
 </div>
 <div class="section">
@@ -79,6 +80,10 @@ mustBeInteger(Inf)</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>any type that implements isfinite, floor and == is accepted.</td>
 </tr>
 </table>
 </div>

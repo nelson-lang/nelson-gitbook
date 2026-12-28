@@ -1,6 +1,6 @@
 # timeseries.getabstime
 
-Renvoie les temps d'echantillon absolus.
+Renvoie les temps d'échantillon absolus.
 
 ## 📝 Syntaxe
 
@@ -8,16 +8,16 @@ Renvoie les temps d'echantillon absolus.
 
 ## 📥 Argument d'entrée
 
-- ts - Objet timeseries en entree.
+- ts - Objet timeseries en entrée.
 
 ## 📤 Argument de sortie
 
-- times - Temps d'echantillon absolus sous forme de chaines de date.
+- times - Temps d'échantillon absolus sous forme de chaînes de date.
 
 ## 📄 Description
 
 
-<b>getabstime</b> Convertit les temps d'echantillon numeriques en chaines de date absolue avec TimeInfo.StartDate et TimeInfo.Units.
+<b>getabstime</b> Convertit les temps d'échantillon numériques en chaînes de date absolue avec TimeInfo.StartDate et TimeInfo.Units.
 
 ## 💡 Exemple
 

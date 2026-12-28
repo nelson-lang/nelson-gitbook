@@ -2,7 +2,7 @@
 
 = strvcat <string:6_join_split_extract.strvcat>
 
-Concatene verticalement le texte.
+Concatène verticalement le texte.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Concatene verticalement le texte.
 
 == Description
 
-#strong[strvcat]; Concatene verticalement le texte.
+#strong[strvcat]; Concatène verticalement le texte.
 
 
 == Exemple

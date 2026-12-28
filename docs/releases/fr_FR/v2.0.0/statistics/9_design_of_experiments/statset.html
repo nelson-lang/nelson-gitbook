@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">statset</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Creer ou modifier des structures d'options statistiques.</div></div>
+<div class="section syntax-section"><div class="subtitle">Créer ou modifier des structures d'options statistiques.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -39,15 +39,15 @@ options = statset(oldOptions, Name, Value, ...)
 </tr>
 <tr>
 <td class="param-name">statfun</td>
-<td>nom de fonction statistique utilise pour initialiser les valeurs par defaut, par exemple 'kmeans'.</td>
+<td>nom de fonction statistique utilisé pour initialiser les valeurs par défaut, par exemple 'kmeans'.</td>
 </tr>
 <tr>
 <td class="param-name">Name, Value</td>
-<td>noms d'options et valeurs. Les noms peuvent etre abreges lorsque l'abreviation est unique.</td>
+<td>noms d'options et valeurs. Les noms peuvent être abrégés lorsque l'abréviation est unique.</td>
 </tr>
 <tr>
 <td class="param-name">oldOptions</td>
-<td>structure scalaire d'options existante a modifier ou fusionner.</td>
+<td>structure scalaire d'options existante à modifier ou fusionner.</td>
 </tr>
 </table>
 </div>
@@ -69,15 +69,15 @@ options = statset(oldOptions, Name, Value, ...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>statset</b> cree une structure scalaire avec des options statistiques communes. La structure peut etre transmise aux fonctions qui acceptent un argument nom-valeur <b>Options</b>.</p>
-    <p>Les champs d'options paralleles et de flux sont acceptes par les fonctions statistiques qui les prennent en charge. L'execution peut rester sequentielle lorsqu'une fonction n'utilise pas d'evaluation parallele. <b>Streams</b> peut contenir un objet <b>RandStream</b> ou un tableau de cellules de flux.</p>
+    <p><b>statset</b> crée une structure scalaire avec des options statistiques communes. La structure peut être transmise aux fonctions qui acceptent un argument nom-valeur <b>Options</b>.</p>
+    <p>Les champs d'options parallèles et de flux sont acceptés par les fonctions statistiques qui les prennent en charge. L'exécution peut rester séquentielle lorsqu'une fonction n'utilise pas d'évaluation parallèle. <b>Streams</b> peut contenir un objet <b>RandStream</b> ou un tableau de cellules de flux.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Creer les options par defaut pour kmeans.</div>
+<div class="example-title">Créer les options par défaut pour kmeans.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">opts = statset('kmeans');
 opts.Display
@@ -95,7 +95,7 @@ opts = statset('kmeans', 'Display', 'final', 'MaxIter', 20);
 </div>
 </div>
 <div class="example">
-<div class="example-title">Definir les champs d'options paralleles.</div>
+<div class="example-title">Définir les champs d'options parallèles.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">opts = statset('UseParallel', true, 'UseSubstreams', true, 'Streams', {});
 statget(opts, 'UseParallel')</code></pre>

@@ -1,10 +1,10 @@
-# switchCase
+# SwitchCase
 
 Routes an integer control to one of several action outputs.
 
 ## 📝 Syntax
 
-- Block type: switchCase
+- Block type: SwitchCase
 
 ## 📥 Input argument
 
@@ -34,7 +34,7 @@ The scalar input is truncated toward zero to an integer and matched against <cod
 
 | Field | Value |
 | --- | --- |
-| Block type | switchCase | 
+| Block type | SwitchCase | 
 | Family | Logic blocks | 
 | Phases | ALGEBRAIC | 
 
@@ -47,7 +47,7 @@ Code generation: supported for C and Rust.
 
 ## 🔗 See also
 
-[if](../../nflow_blocks/logic/if.md), [merge](../../nflow_blocks/utility/merge.md).
+[If](../../nflow_blocks/logic/If.md), [Merge](../../nflow_blocks/utility/Merge.md).
 
 ## 🕔 History
 

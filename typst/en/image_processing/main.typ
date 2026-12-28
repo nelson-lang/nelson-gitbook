@@ -16,6 +16,7 @@ Functions for image type conversion, color space conversion, and indexed image c
 
 ==== Functions
 
+- #nlink(<image_processing:1_image_basics.1_image_types_color.getrangefromclass>)[getrangefromclass]: Default display range of an image class.
 - #nlink(<image_processing:1_image_basics.1_image_types_color.hsv2rgb>)[hsv2rgb]: Convert HSV color values to RGB color values.
 - #nlink(<image_processing:1_image_basics.1_image_types_color.im2double>)[im2double]: Convert image to double precision.
 - #nlink(<image_processing:1_image_basics.1_image_types_color.im2gray>)[im2gray]: Convert RGB image to grayscale and pass grayscale images through.
@@ -177,6 +178,8 @@ Guides and entry points for aligning images, estimating registration transforms,
 
 
 #nested[
+#pagebreak(weak: true)
+#include "1_image_basics/1_image_types_color/getrangefromclass.typ"
 #pagebreak(weak: true)
 #include "1_image_basics/1_image_types_color/hsv2rgb.typ"
 #pagebreak(weak: true)

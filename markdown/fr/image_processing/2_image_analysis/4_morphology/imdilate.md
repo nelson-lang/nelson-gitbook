@@ -8,8 +8,8 @@ Dilate une image ou un volume binaire ou en niveaux de gris.
 
 ## 📥 Argument d'entrée
 
-- I - Image binaire ou en niveaux de gris d'entree, ou volume 3-D.
-- SE - Structure d'element structurant ou voisinage logique.
+- I - Image binaire ou en niveaux de gris d'entrée, ou volume 3-D.
+- SE - Structure d'élément structurant ou voisinage logique.
 
 ## 📤 Argument de sortie
 
@@ -18,7 +18,7 @@ Dilate une image ou un volume binaire ou en niveaux de gris.
 ## 📄 Description
 
 
-Dilate une image binaire ou en niveaux de gris. Avec un element structurant 3-D, imdilate dilate un volume 3-D.
+Dilate une image binaire ou en niveaux de gris. Avec un élément structurant 3-D, imdilate dilate un volume 3-D.
 
 ## 💡 Exemple
 

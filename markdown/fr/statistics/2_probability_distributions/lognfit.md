@@ -1,6 +1,6 @@
 # lognfit
 
-Estimations des parametres lognormaux
+Estimations des paramètres lognormaux
 
 ## 📝 Syntaxe
 
@@ -11,21 +11,21 @@ Estimations des parametres lognormaux
 
 ## 📥 Argument d'entrée
 
-- x - vecteur ou matrice reel positif fini non vide : donnees d'echantillon.
-- alpha - scalaire dans l'intervalle [0, 1] : niveau de signification. La valeur par defaut est 0.05.
-- censoring - tableau contenant les valeurs 0 ou 1 : indicateurs de censure a droite.
-- freq - tableau de valeurs finies non negatives : frequences des observations.
-- options - structure scalaire : options d'ajustement. MaxIter et TolX sont utilises s'ils sont fournis.
+- x - vecteur ou matrice réel positif fini non vide : données d'échantillon.
+- alpha - scalaire dans l'intervalle [0, 1] : niveau de signification. La valeur par défaut est 0.05.
+- censoring - tableau contenant les valeurs 0 ou 1 : indicateurs de censure à droite.
+- freq - tableau de valeurs finies non négatives : fréquences des observations.
+- options - structure scalaire : options d'ajustement. MaxIter et TolX sont utilisés s'ils sont fournis.
 
 ## 📤 Argument de sortie
 
-- phat - tableau : estimations des parametres mu et sigma.
+- phat - tableau : estimations des paramètres mu et sigma.
 - pci - tableau : intervalles de confiance des estimations.
 
 ## 📄 Description
 
 
-<b>lognfit</b> estime les parametres de la distribution lognormale.
+<b>lognfit</b> estime les paramètres de la distribution lognormale.
 
 ## 💡 Exemple
 

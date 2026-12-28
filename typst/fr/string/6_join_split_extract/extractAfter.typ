@@ -2,7 +2,7 @@
 
 = extractAfter <string:6_join_split_extract.extractAfter>
 
-Extrait le texte apres une limite.
+Extrait le texte après une limite.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Extrait le texte apres une limite.
 
 == Description
 
-#strong[extractAfter]; Extrait le texte apres une limite.
+#strong[extractAfter]; Extrait le texte après une limite.
 
 
 == Exemple

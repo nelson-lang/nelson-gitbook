@@ -8,100 +8,104 @@
     <p>Il permet d'interroger l'heure courante, de mesurer le temps écoulé, d'effectuer des calculs sur les dates et heures, de convertir entre différentes représentations temporelles et de gérer des opérations liées au calendrier telles que les années bissextiles et la fin de mois.</p>
     <p>Ce module permet une gestion précise du temps, la planification et la mesure de performance dans les scripts et applications.</p>
   </chapter_description>
-      <section name="Creation de tableaux de date et heure">
+      <section name="Création de tableaux de date et heure">
         <chapter_description>
-    <p>Fonctions pour creer des valeurs date et heure et des representations de date alternatives.</p>
+    <p>Fonctions pour créer des valeurs date et heure et des représentations de date alternatives.</p>
   </chapter_description>
-        <keyword name="NaT" link="1_create_date_time_arrays/NaT.html" description="Cree des valeurs datetime not-a-time."/>
+        <keyword name="NaT" link="1_create_date_time_arrays/NaT.html" description="Crée des valeurs datetime not-a-time."/>
         <keyword name="calendar" link="1_create_date_time_arrays/calendar.html" description="Calendar."/>
         <keyword name="clock" link="1_create_date_time_arrays/clock.html" description="Renvoie la date et l'heure locales actuelles sous forme d'un vecteur date."/>
         <keyword name="date" link="1_create_date_time_arrays/date.html" description="Retourne la date courante sous forme de vecteur de caractères."/>
         <keyword name="datenum" link="1_create_date_time_arrays/datenum.html" description="d = datenum(...) Convertit différents formats de date en numéro de date série."/>
-        <keyword name="datetime" link="1_create_date_time_arrays/datetime.html" description="Cree des tableaux datetime depuis des composants calendaires, du texte ou des representations numeriques."/>
+        <keyword name="datetime" link="1_create_date_time_arrays/datetime.html" description="Crée des tableaux datetime depuis des composants calendaires, du texte ou des représentations numériques."/>
         <keyword name="datevec" link="1_create_date_time_arrays/datevec.html" description="Convertit un numéro de date série en vecteur date."/>
-        <keyword name="eomdate" link="1_create_date_time_arrays/eomdate.html" description="Renvoie le numero de date serie du dernier jour d un mois."/>
+        <keyword name="eomdate" link="1_create_date_time_arrays/eomdate.html" description="Renvoie le numéro de date série du dernier jour d un mois."/>
         <keyword name="eomday" link="1_create_date_time_arrays/eomday.html" description="Retourne le dernier jour du mois."/>
-        <keyword name="lweekdate" link="1_create_date_time_arrays/lweekdate.html" description="Renvoie le dernier jour de semaine selectionne dans un mois."/>
+        <keyword name="lweekdate" link="1_create_date_time_arrays/lweekdate.html" description="Renvoie le dernier jour de semaine sélectionne dans un mois."/>
         <keyword name="now" link="1_create_date_time_arrays/now.html" description="Renvoie la date et l'heure courantes sous forme de numéro de date série."/>
-        <keyword name="nweekdate" link="1_create_date_time_arrays/nweekdate.html" description="Renvoie le n-ieme jour de semaine selectionne dans un mois."/>
-        <keyword name="today" link="1_create_date_time_arrays/today.html" description="Renvoie le numero de date serie du jour courant."/>
+        <keyword name="nweekdate" link="1_create_date_time_arrays/nweekdate.html" description="Renvoie le n-ieme jour de semaine sélectionne dans un mois."/>
+        <keyword name="today" link="1_create_date_time_arrays/today.html" description="Renvoie le numéro de date série du jour courant."/>
       </section>
-      <section name="Durees et durees calendaires">
+      <section name="Durées et durées calendaires">
         <chapter_description>
-    <p>Fonctions pour durees de longueur fixe et durees calendaires.</p>
+    <p>Fonctions pour durées de longueur fixe et durées calendaires.</p>
   </chapter_description>
-        <keyword name="caldays" link="2_duration_calendar_duration/caldays.html" description="Cree des durees calendaires contenant des jours entiers."/>
-        <keyword name="calendarDuration" link="2_duration_calendar_duration/calendarDuration.html" description="Cree des durees calendaires avec composants mois, jours et temps."/>
-        <keyword name="calmonths" link="2_duration_calendar_duration/calmonths.html" description="Cree des durees calendaires contenant des mois calendaires."/>
-        <keyword name="calquarters" link="2_duration_calendar_duration/calquarters.html" description="Cree des durees calendaires contenant des trimestres calendaires."/>
-        <keyword name="calweeks" link="2_duration_calendar_duration/calweeks.html" description="Cree des durees calendaires contenant des semaines entieres."/>
-        <keyword name="calyears" link="2_duration_calendar_duration/calyears.html" description="Cree des durees calendaires contenant des annees calendaires."/>
-        <keyword name="days" link="2_duration_calendar_duration/days.html" description="Cree des durees depuis des jours ou convertit des durees en jours."/>
-        <keyword name="duration" link="2_duration_calendar_duration/duration.html" description="Cree des durees de temps ecoule."/>
-        <keyword name="hours" link="2_duration_calendar_duration/hours.html" description="Cree des durees depuis des heures ou convertit des durees en heures."/>
-        <keyword name="milliseconds" link="2_duration_calendar_duration/milliseconds.html" description="Cree des durees depuis des millisecondes ou convertit des durees en millisecondes."/>
-        <keyword name="minutes" link="2_duration_calendar_duration/minutes.html" description="Cree des durees depuis des minutes ou convertit des durees en minutes."/>
-        <keyword name="seconds" link="2_duration_calendar_duration/seconds.html" description="Cree des durees depuis des secondes ou extrait les secondes de durees."/>
-        <keyword name="years" link="2_duration_calendar_duration/years.html" description="Cree des durees depuis des annees ou convertit des durees en annees."/>
+        <keyword name="caldays" link="2_duration_calendar_duration/caldays.html" description="Crée des durées calendaires contenant des jours entiers."/>
+        <keyword name="calendarDuration" link="2_duration_calendar_duration/calendarDuration.html" description="Crée des durées calendaires avec composants mois, jours et temps."/>
+        <keyword name="calmonths" link="2_duration_calendar_duration/calmonths.html" description="Crée des durées calendaires contenant des mois calendaires."/>
+        <keyword name="calquarters" link="2_duration_calendar_duration/calquarters.html" description="Crée des durées calendaires contenant des trimestres calendaires."/>
+        <keyword name="calweeks" link="2_duration_calendar_duration/calweeks.html" description="Crée des durées calendaires contenant des semaines entières."/>
+        <keyword name="calyears" link="2_duration_calendar_duration/calyears.html" description="Crée des durées calendaires contenant des années calendaires."/>
+        <keyword name="days" link="2_duration_calendar_duration/days.html" description="Crée des durées depuis des jours ou convertit des durées en jours."/>
+        <keyword name="duration" link="2_duration_calendar_duration/duration.html" description="Crée des durées de temps écoule."/>
+        <keyword name="hours" link="2_duration_calendar_duration/hours.html" description="Crée des durées depuis des heures ou convertit des durées en heures."/>
+        <keyword name="milliseconds" link="2_duration_calendar_duration/milliseconds.html" description="Crée des durées depuis des millisecondes ou convertit des durées en millisecondes."/>
+        <keyword name="minutes" link="2_duration_calendar_duration/minutes.html" description="Crée des durées depuis des minutes ou convertit des durées en minutes."/>
+        <keyword name="seconds" link="2_duration_calendar_duration/seconds.html" description="Crée des durées depuis des secondes ou extrait les secondes de durées."/>
+        <keyword name="years" link="2_duration_calendar_duration/years.html" description="Crée des durées depuis des années ou convertit des durées en années."/>
       </section>
       <section name="Composants de date et heure">
         <chapter_description>
-    <p>Fonctions pour extraire et separer les composants de date et heure.</p>
+    <p>Fonctions pour extraire et séparer les composants de date et heure.</p>
   </chapter_description>
         <keyword name="day" link="3_date_time_components/day.html" description="Extrait les informations de jour de valeurs de date et heure."/>
-        <keyword name="hms" link="3_date_time_components/hms.html" description="Separe les valeurs datetime ou duration en heures, minutes et secondes."/>
+        <keyword name="hms" link="3_date_time_components/hms.html" description="Sépare les valeurs datetime ou duration en heures, minutes et secondes."/>
         <keyword name="hour" link="3_date_time_components/hour.html" description="Composante heures de la date et de l'heure d'entrée."/>
         <keyword name="minute" link="3_date_time_components/minute.html" description="Composante minutes de la date et de l'heure d'entrée."/>
-        <keyword name="month" link="3_date_time_components/month.html" description="Extrait les numeros ou noms de mois de valeurs de date et heure."/>
-        <keyword name="quarter" link="3_date_time_components/quarter.html" description="Extrait les numeros de trimestre de valeurs de date et heure."/>
+        <keyword name="month" link="3_date_time_components/month.html" description="Extrait les numéros ou noms de mois de valeurs de date et heure."/>
+        <keyword name="quarter" link="3_date_time_components/quarter.html" description="Extrait les numéros de trimestre de valeurs de date et heure."/>
         <keyword name="second" link="3_date_time_components/second.html" description="Composante secondes de la date et de l'heure d'entrée."/>
-        <keyword name="timeofday" link="3_date_time_components/timeofday.html" description="Renvoie le temps ecoule depuis minuit pour des valeurs datetime."/>
-        <keyword name="week" link="3_date_time_components/week.html" description="Calcule les numeros de semaine dans l annee calendaire."/>
+        <keyword name="timeofday" link="3_date_time_components/timeofday.html" description="Renvoie le temps écoule depuis minuit pour des valeurs datetime."/>
+        <keyword name="week" link="3_date_time_components/week.html" description="Calcule les numéros de semaine dans l année calendaire."/>
         <keyword name="weekday" link="3_date_time_components/weekday.html" description="Renvoie le jour de la semaine."/>
-        <keyword name="weeknum" link="3_date_time_components/weeknum.html" description="Renvoie les numeros de semaine dans l annee calendaire."/>
-        <keyword name="year" link="3_date_time_components/year.html" description="Extrait les annees de valeurs de date et heure."/>
-        <keyword name="ymd" link="3_date_time_components/ymd.html" description="Separe les valeurs datetime en composants annee, mois et jour."/>
+        <keyword name="weeknum" link="3_date_time_components/weeknum.html" description="Renvoie les numéros de semaine dans l année calendaire."/>
+        <keyword name="year" link="3_date_time_components/year.html" description="Extrait les années de valeurs de date et heure."/>
+        <keyword name="ymd" link="3_date_time_components/ymd.html" description="Sépare les valeurs datetime en composants année, mois et jour."/>
       </section>
       <section name="Calculs et intervalles de dates">
         <chapter_description>
-    <p>Fonctions pour decalages, differences, intervalles de dates et temps ecoule.</p>
+    <p>Fonctions pour décalages, différences, intervalles de dates et temps écoule.</p>
   </chapter_description>
         <keyword name="addtodate" link="4_date_arithmetic_ranges/addtodate.html" description="Modifier un numéro de date par champ."/>
-        <keyword name="between" link="4_date_arithmetic_ranges/between.html" description="Renvoie des durees calendaires entre deux valeurs datetime."/>
-        <keyword name="caldiff" link="4_date_arithmetic_ranges/caldiff.html" description="Renvoie les differences calendaires entre valeurs datetime adjacentes."/>
-        <keyword name="dateshift" link="4_date_arithmetic_ranges/dateshift.html" description="Decale des valeurs datetime vers des bornes calendaires ou jours de semaine choisis."/>
+        <keyword name="between" link="4_date_arithmetic_ranges/between.html" description="Renvoie des durées calendaires entre deux valeurs datetime."/>
+        <keyword name="caldiff" link="4_date_arithmetic_ranges/caldiff.html" description="Renvoie les différences calendaires entre valeurs datetime adjacentes."/>
+        <keyword name="dateshift" link="4_date_arithmetic_ranges/dateshift.html" description="Décale des valeurs datetime vers des bornes calendaires ou jours de semaine choisis."/>
         <keyword name="etime" link="4_date_arithmetic_ranges/etime.html" description="Temps écoulé entre des vecteurs de date."/>
-        <keyword name="isbetween" link="4_date_arithmetic_ranges/isbetween.html" description="Teste si des valeurs datetime appartiennent a un intervalle."/>
+        <keyword name="isbetween" link="4_date_arithmetic_ranges/isbetween.html" description="Teste si des valeurs datetime appartiennent à un intervalle."/>
         <keyword name="months" link="4_date_arithmetic_ranges/months.html" description="Renvoie les mois calendaires entiers entre deux dates."/>
       </section>
-      <section name="Requetes sur les tableaux de date et heure">
+      <section name="Requêtes sur les tableaux de date et heure">
         <chapter_description>
-    <p>Predicats et fonctions de requete pour dates, heures, durees et fuseaux horaires.</p>
+    <p>Prédicats et fonctions de requête pour dates, heures, durées et fuseaux horaires.</p>
   </chapter_description>
-        <keyword name="iscalendarduration" link="5_query_date_time_arrays/iscalendarduration.html" description="Teste si une entree est un tableau calendarDuration."/>
-        <keyword name="isdatetime" link="5_query_date_time_arrays/isdatetime.html" description="Teste si une entree est un tableau datetime."/>
-        <keyword name="isdst" link="5_query_date_time_arrays/isdst.html" description="Teste si des valeurs datetime avec fuseau sont en heure d ete."/>
-        <keyword name="isduration" link="5_query_date_time_arrays/isduration.html" description="Teste si une entree est un tableau duration."/>
-        <keyword name="isnat" link="5_query_date_time_arrays/isnat.html" description="Teste les elements datetime not-a-time."/>
-        <keyword name="isregular" link="5_query_date_time_arrays/isregular.html" description="Teste si des valeurs datetime sont regulierement espacees."/>
-        <keyword name="istimeseries" link="5_query_date_time_arrays/istimeseries.html" description="Determine si l entree est un objet timeseries."/>
+        <keyword name="iscalendarduration" link="5_query_date_time_arrays/iscalendarduration.html" description="Teste si une entrée est un tableau calendarDuration."/>
+        <keyword name="isdatetime" link="5_query_date_time_arrays/isdatetime.html" description="Teste si une entrée est un tableau datetime."/>
+        <keyword name="isdst" link="5_query_date_time_arrays/isdst.html" description="Teste si des valeurs datetime avec fuseau sont en heure d été."/>
+        <keyword name="isduration" link="5_query_date_time_arrays/isduration.html" description="Teste si une entrée est un tableau duration."/>
+        <keyword name="isnat" link="5_query_date_time_arrays/isnat.html" description="Teste les éléments datetime not-a-time."/>
+        <keyword name="isregular" link="5_query_date_time_arrays/isregular.html" description="Teste si des valeurs datetime sont régulièrement espacées."/>
+        <keyword name="istimeseries" link="5_query_date_time_arrays/istimeseries.html" description="Détermine si l entrée est un objet timeseries."/>
         <keyword name="isweekend" link="5_query_date_time_arrays/isweekend.html" description="Teste si des dates tombent un samedi ou un dimanche."/>
-        <keyword name="leapseconds" link="5_query_date_time_arrays/leapseconds.html" description="Renvoie les donnees de secondes intercalaires disponibles pour le module time."/>
+        <keyword name="leapseconds" link="5_query_date_time_arrays/leapseconds.html" description="Renvoie les données de secondes intercalaires disponibles pour le module time."/>
         <keyword name="leapyear" link="5_query_date_time_arrays/leapyear.html" description="Déterminer les années bissextiles."/>
-        <keyword name="timezones" link="5_query_date_time_arrays/timezones.html" description="Liste les noms de fuseaux horaires disponibles dans la base embarquee."/>
-        <keyword name="tzoffset" link="5_query_date_time_arrays/tzoffset.html" description="Renvoie les decalages UTC pour des valeurs datetime avec fuseau horaire."/>
+        <keyword name="timezonedst" link="5_query_date_time_arrays/timezonedst.html" description="Indique si l'heure d'été est en vigueur dans un fuseau horaire à des dates numériques données."/>
+        <keyword name="timezonename" link="5_query_date_time_arrays/timezonename.html" description="Forme canonique d'un nom de fuseau horaire."/>
+        <keyword name="timezoneoffset" link="5_query_date_time_arrays/timezoneoffset.html" description="Décalage par rapport à UTC, en secondes, d'un fuseau horaire à des dates numériques données."/>
+        <keyword name="timezones" link="5_query_date_time_arrays/timezones.html" description="Liste les noms de fuseaux horaires disponibles dans la base embarquée."/>
+        <keyword name="timezoneslist" link="5_query_date_time_arrays/timezoneslist.html" description="Liste les noms de fuseaux horaires d'une base de fuseaux horaires."/>
+        <keyword name="tzoffset" link="5_query_date_time_arrays/tzoffset.html" description="Renvoie les décalages UTC pour des valeurs datetime avec fuseau horaire."/>
       </section>
-      <section name="Texte et systemes de temps externes">
+      <section name="Texte et systèmes de temps externes">
         <chapter_description>
-    <p>Conversions entre valeurs de date et heure, texte et systemes numeriques de temps externes.</p>
+    <p>Conversions entre valeurs de date et heure, texte et systèmes numériques de temps externes.</p>
   </chapter_description>
-        <keyword name="convertTo" link="6_text_and_external_time_systems/convertTo.html" description="Convertit des valeurs datetime vers des representations numeriques choisies."/>
+        <keyword name="convertTo" link="6_text_and_external_time_systems/convertTo.html" description="Convertit des valeurs datetime vers des représentations numériques choisies."/>
         <keyword name="datestr" link="6_text_and_external_time_systems/datestr.html" description="Convertit une date/heure en représentation textuelle."/>
-        <keyword name="exceltime" link="6_text_and_external_time_systems/exceltime.html" description="Convertit des valeurs datetime en numeros de date serie tableur."/>
+        <keyword name="exceltime" link="6_text_and_external_time_systems/exceltime.html" description="Convertit des valeurs datetime en numéros de date série tableur."/>
         <keyword name="juliandate" link="6_text_and_external_time_systems/juliandate.html" description="Convertit des valeurs datetime en dates juliennes."/>
-        <keyword name="m2xdate" link="6_text_and_external_time_systems/m2xdate.html" description="Convertit des dates serie Nelson en numeros de date serie tableur."/>
-        <keyword name="posixtime" link="6_text_and_external_time_systems/posixtime.html" description="Convertit des valeurs datetime en secondes ecoulees depuis l epoque POSIX."/>
-        <keyword name="x2mdate" link="6_text_and_external_time_systems/x2mdate.html" description="Convertit des numeros de date serie tableur en dates serie Nelson ou datetime."/>
+        <keyword name="m2xdate" link="6_text_and_external_time_systems/m2xdate.html" description="Convertit des dates série Nelson en numéros de date série tableur."/>
+        <keyword name="posixtime" link="6_text_and_external_time_systems/posixtime.html" description="Convertit des valeurs datetime en secondes écoulées depuis l époque POSIX."/>
+        <keyword name="x2mdate" link="6_text_and_external_time_systems/x2mdate.html" description="Convertit des numéros de date série tableur en dates série Nelson ou datetime."/>
         <keyword name="yyyymmdd" link="6_text_and_external_time_systems/yyyymmdd.html" description="Convertit des dates en nombres calendaires yyyymmdd."/>
       </section>
       <section name="Timers et mesure du temps">
@@ -110,118 +114,118 @@
   </chapter_description>
         <keyword name="cputime" link="7_timers/cputime.html" description="Renvoie le temps CPU utilisé par votre session Nelson."/>
         <keyword name="sleep" link="7_timers/sleep.html" description="Met en pause l'exécution du code."/>
-        <keyword name="start" link="7_timers/start.html" description="Demarrer un objet timer."/>
-        <keyword name="timer.start" link="7_timers/start.html" description="Demarrer un objet timer." alias="true"/>
-        <keyword name="startat" link="7_timers/startat.html" description="Demarrer un timer a une date et une heure specifiees."/>
-        <keyword name="timer.startat" link="7_timers/startat.html" description="Demarrer un timer a une date et une heure specifiees." alias="true"/>
-        <keyword name="stop" link="7_timers/stop.html" description="Arreter un objet timer en cours d'execution."/>
-        <keyword name="timer.stop" link="7_timers/stop.html" description="Arreter un objet timer en cours d'execution." alias="true"/>
+        <keyword name="start" link="7_timers/start.html" description="Démarrer un objet timer."/>
+        <keyword name="timer.start" link="7_timers/start.html" description="Démarrer un objet timer." alias="true"/>
+        <keyword name="startat" link="7_timers/startat.html" description="Démarrer un timer a une date et une heure spécifiées."/>
+        <keyword name="timer.startat" link="7_timers/startat.html" description="Démarrer un timer a une date et une heure spécifiées." alias="true"/>
+        <keyword name="stop" link="7_timers/stop.html" description="Arrêter un objet timer en cours d'exécution."/>
+        <keyword name="timer.stop" link="7_timers/stop.html" description="Arrêter un objet timer en cours d'exécution." alias="true"/>
         <keyword name="tic" link="7_timers/tic.html" description="Démarre un chronomètre."/>
         <keyword name="time" link="7_timers/time.html" description="Renvoie l'heure actuelle en secondes ou en nanosecondes depuis l'époque (epoch)."/>
         <keyword name="timeit" link="7_timers/timeit.html" description="Mesure le temps nécessaire à l'exécution d'une fonction."/>
-        <keyword name="timer.delete" link="7_timers/timer.delete.html" description="Arreter et invalider des objets timer."/>
-        <keyword name="delete timer" link="7_timers/timer.delete.html" description="Arreter et invalider des objets timer." alias="true"/>
-        <keyword name="timer.get" link="7_timers/timer.get.html" description="Obtenir les valeurs des proprietes de timer."/>
-        <keyword name="get timer" link="7_timers/timer.get.html" description="Obtenir les valeurs des proprietes de timer." alias="true"/>
-        <keyword name="timer.isvalid" link="7_timers/timer.isvalid.html" description="Determiner quels handles de timer sont valides."/>
-        <keyword name="isvalid timer" link="7_timers/timer.isvalid.html" description="Determiner quels handles de timer sont valides." alias="true"/>
-        <keyword name="timer.set" link="7_timers/timer.set.html" description="Definir les valeurs des proprietes de timer."/>
-        <keyword name="set timer" link="7_timers/timer.set.html" description="Definir les valeurs des proprietes de timer." alias="true"/>
-        <keyword name="timer" link="7_timers/timer.html" description="Creer un objet timer qui execute des commandes apres un delai ou a intervalles repetes."/>
-        <keyword name="objet timer" link="7_timers/timer.html" description="Creer un objet timer qui execute des commandes apres un delai ou a intervalles repetes." alias="true"/>
-        <keyword name="Fonctions de callback de timer" link="7_timers/timer_callback_functions.html" description="Definir les commandes executees lors des evenements de timer."/>
-        <keyword name="callbacks de timer" link="7_timers/timer_callback_functions.html" description="Definir les commandes executees lors des evenements de timer." alias="true"/>
-        <keyword name="fonctions de rappel de timer" link="7_timers/timer_callback_functions.html" description="Definir les commandes executees lors des evenements de timer." alias="true"/>
-        <keyword name="Conflits de file de timers" link="7_timers/timer_queuing_conflicts.html" description="Controler le comportement lorsque des callbacks de timer sont encore en file quand un timer a cadence fixe se declenche a nouveau."/>
-        <keyword name="gestion des conflits de file de timer" link="7_timers/timer_queuing_conflicts.html" description="Controler le comportement lorsque des callbacks de timer sont encore en file quand un timer a cadence fixe se declenche a nouveau." alias="true"/>
-        <keyword name="busy mode timer" link="7_timers/timer_queuing_conflicts.html" description="Controler le comportement lorsque des callbacks de timer sont encore en file quand un timer a cadence fixe se declenche a nouveau." alias="true"/>
-        <keyword name="timerfind" link="7_timers/timerfind.html" description="Trouver les objets timer visibles qui correspondent a des criteres de proprietes."/>
-        <keyword name="timerfindall" link="7_timers/timerfindall.html" description="Trouver tous les objets timer qui correspondent a des criteres de proprietes, y compris les timers caches."/>
+        <keyword name="timer.delete" link="7_timers/timer.delete.html" description="Arrêter et invalider des objets timer."/>
+        <keyword name="delete timer" link="7_timers/timer.delete.html" description="Arrêter et invalider des objets timer." alias="true"/>
+        <keyword name="timer.get" link="7_timers/timer.get.html" description="Obtenir les valeurs des propriétés de timer."/>
+        <keyword name="get timer" link="7_timers/timer.get.html" description="Obtenir les valeurs des propriétés de timer." alias="true"/>
+        <keyword name="timer.isvalid" link="7_timers/timer.isvalid.html" description="Déterminer quels handles de timer sont validés."/>
+        <keyword name="isvalid timer" link="7_timers/timer.isvalid.html" description="Déterminer quels handles de timer sont validés." alias="true"/>
+        <keyword name="timer.set" link="7_timers/timer.set.html" description="Définir les valeurs des propriétés de timer."/>
+        <keyword name="set timer" link="7_timers/timer.set.html" description="Définir les valeurs des propriétés de timer." alias="true"/>
+        <keyword name="timer" link="7_timers/timer.html" description="Créer un objet timer qui exécute des commandes après un délai ou a intervalles répétés."/>
+        <keyword name="objet timer" link="7_timers/timer.html" description="Créer un objet timer qui exécute des commandes après un délai ou a intervalles répétés." alias="true"/>
+        <keyword name="Fonctions de callback de timer" link="7_timers/timer_callback_functions.html" description="Définir les commandes exécutées lors des événements de timer."/>
+        <keyword name="callbacks de timer" link="7_timers/timer_callback_functions.html" description="Définir les commandes exécutées lors des événements de timer." alias="true"/>
+        <keyword name="fonctions de rappel de timer" link="7_timers/timer_callback_functions.html" description="Définir les commandes exécutées lors des événements de timer." alias="true"/>
+        <keyword name="Conflits de file de timers" link="7_timers/timer_queuing_conflicts.html" description="Contrôler le comportement lorsque des callbacks de timer sont encore en file quand un timer a cadence fixe se déclenche à nouveau."/>
+        <keyword name="gestion des conflits de file de timer" link="7_timers/timer_queuing_conflicts.html" description="Contrôler le comportement lorsque des callbacks de timer sont encore en file quand un timer a cadence fixe se déclenche à nouveau." alias="true"/>
+        <keyword name="busy mode timer" link="7_timers/timer_queuing_conflicts.html" description="Contrôler le comportement lorsque des callbacks de timer sont encore en file quand un timer a cadence fixe se déclenche à nouveau." alias="true"/>
+        <keyword name="timerfind" link="7_timers/timerfind.html" description="Trouver les objets timer visibles qui correspondent à des critères de propriétés."/>
+        <keyword name="timerfindall" link="7_timers/timerfindall.html" description="Trouver tous les objets timer qui correspondent à des critères de propriétés, y compris les timers caches."/>
         <keyword name="toc" link="7_timers/toc.html" description="Lire le chronomètre (stopwatch)."/>
-        <keyword name="wait" link="7_timers/wait.html" description="Attendre l'arret d'objets timer."/>
-        <keyword name="timer.wait" link="7_timers/wait.html" description="Attendre l'arret d'objets timer." alias="true"/>
+        <keyword name="wait" link="7_timers/wait.html" description="Attendre l'arrêt d'objets timer."/>
+        <keyword name="timer.wait" link="7_timers/wait.html" description="Attendre l'arrêt d'objets timer." alias="true"/>
       </section>
-      <section name="Series temporelles">
+      <section name="Séries temporelles">
         <chapter_description>
-    <p>Series temporelles, collections, evenements, metadonnees et operations associees.</p>
+    <p>Séries temporelles, collections, événements, métadonnées et opérations associées.</p>
   </chapter_description>
-        <keyword name="timeseries.addevent" link="8_timeseries/timeseries.addevent.html" description="Ajoute un evenement a un objet timeseries."/>
-        <keyword name="timeseries.addsample" link="8_timeseries/timeseries.addsample.html" description="Ajoute un echantillon a un objet timeseries."/>
-        <keyword name="timeseries.append" link="8_timeseries/timeseries.append.html" description="Ajoute des echantillons timeseries."/>
-        <keyword name="timeseries.delevent" link="8_timeseries/timeseries.delevent.html" description="Supprime un evenement d'un objet timeseries."/>
-        <keyword name="timeseries.delsample" link="8_timeseries/timeseries.delsample.html" description="Supprime des echantillons d'un objet timeseries."/>
-        <keyword name="timeseries.detrend" link="8_timeseries/timeseries.detrend.html" description="Supprime une tendance des donnees timeseries."/>
+        <keyword name="timeseries.addevent" link="8_timeseries/timeseries.addevent.html" description="Ajoute un événement a un objet timeseries."/>
+        <keyword name="timeseries.addsample" link="8_timeseries/timeseries.addsample.html" description="Ajoute un échantillon a un objet timeseries."/>
+        <keyword name="timeseries.append" link="8_timeseries/timeseries.append.html" description="Ajoute des échantillons timeseries."/>
+        <keyword name="timeseries.delevent" link="8_timeseries/timeseries.delevent.html" description="Supprime un événement d'un objet timeseries."/>
+        <keyword name="timeseries.delsample" link="8_timeseries/timeseries.delsample.html" description="Supprime des échantillons d'un objet timeseries."/>
+        <keyword name="timeseries.detrend" link="8_timeseries/timeseries.detrend.html" description="Supprime une tendance des données timeseries."/>
         <keyword name="timeseries.display" link="8_timeseries/timeseries.display.html" description="Affiche un objet timeseries."/>
-        <keyword name="timeseries.eq" link="8_timeseries/timeseries.eq.html" description="Compare deux objets timeseries echantillon par echantillon."/>
-        <keyword name="timeseries.filter" link="8_timeseries/timeseries.filter.html" description="Filtre les donnees timeseries."/>
+        <keyword name="timeseries.eq" link="8_timeseries/timeseries.eq.html" description="Compare deux objets timeseries échantillon par échantillon."/>
+        <keyword name="timeseries.filter" link="8_timeseries/timeseries.filter.html" description="Filtre les données timeseries."/>
         <keyword name="timeseries.get" link="8_timeseries/timeseries.get.html" description="Obtient la valeur d'une propriété d'un timeseries."/>
-        <keyword name="timeseries.getabstime" link="8_timeseries/timeseries.getabstime.html" description="Renvoie les temps d'echantillon absolus."/>
-        <keyword name="timeseries.getdatasamples" link="8_timeseries/timeseries.getdatasamples.html" description="Renvoie les echantillons de donnees par indice."/>
-        <keyword name="timeseries.getdatasamplesize" link="8_timeseries/timeseries.getdatasamplesize.html" description="Renvoie la taille d'un echantillon de donnees."/>
-        <keyword name="timeseries.getinterpmethod" link="8_timeseries/timeseries.getinterpmethod.html" description="Renvoie le nom de la methode d'interpolation."/>
-        <keyword name="timeseries.getqualitydesc" link="8_timeseries/timeseries.getqualitydesc.html" description="Renvoie les descriptions de qualite pour les codes de qualite."/>
+        <keyword name="timeseries.getabstime" link="8_timeseries/timeseries.getabstime.html" description="Renvoie les temps d'échantillon absolus."/>
+        <keyword name="timeseries.getdatasamples" link="8_timeseries/timeseries.getdatasamples.html" description="Renvoie les échantillons de données par indice."/>
+        <keyword name="timeseries.getdatasamplesize" link="8_timeseries/timeseries.getdatasamplesize.html" description="Renvoie la taille d'un échantillon de données."/>
+        <keyword name="timeseries.getinterpmethod" link="8_timeseries/timeseries.getinterpmethod.html" description="Renvoie le nom de la méthode d'interpolation."/>
+        <keyword name="timeseries.getqualitydesc" link="8_timeseries/timeseries.getqualitydesc.html" description="Renvoie les descriptions de qualité pour les codes de qualité."/>
         <keyword name="timeseries.getsamples" link="8_timeseries/timeseries.getsamples.html" description="Renvoie un sous-ensemble timeseries par indice."/>
-        <keyword name="timeseries.getsampleusingtime" link="8_timeseries/timeseries.getsampleusingtime.html" description="Renvoie les echantillons selectionnes par temps."/>
-        <keyword name="timeseries.gettsafteratevent" link="8_timeseries/timeseries.gettsafteratevent.html" description="Renvoie les echantillons au temps d'un evenement ou apres."/>
-        <keyword name="timeseries.gettsafterevent" link="8_timeseries/timeseries.gettsafterevent.html" description="Renvoie les echantillons apres un evenement."/>
-        <keyword name="timeseries.gettsatevent" link="8_timeseries/timeseries.gettsatevent.html" description="Renvoie les echantillons au temps d'un evenement."/>
-        <keyword name="timeseries.gettsbeforeatevent" link="8_timeseries/timeseries.gettsbeforeatevent.html" description="Renvoie les echantillons au temps d'un evenement ou avant."/>
-        <keyword name="timeseries.gettsbeforeevent" link="8_timeseries/timeseries.gettsbeforeevent.html" description="Renvoie les echantillons avant un evenement."/>
-        <keyword name="timeseries.gettsbetweenevents" link="8_timeseries/timeseries.gettsbetweenevents.html" description="Renvoie les echantillons entre deux evenements."/>
-        <keyword name="timeseries.idealfilter" link="8_timeseries/timeseries.idealfilter.html" description="Applique un filtre ideal dans le domaine frequentiel aux donnees timeseries."/>
+        <keyword name="timeseries.getsampleusingtime" link="8_timeseries/timeseries.getsampleusingtime.html" description="Renvoie les échantillons sélectionnés par temps."/>
+        <keyword name="timeseries.gettsafteratevent" link="8_timeseries/timeseries.gettsafteratevent.html" description="Renvoie les échantillons au temps d'un événement ou après."/>
+        <keyword name="timeseries.gettsafterevent" link="8_timeseries/timeseries.gettsafterevent.html" description="Renvoie les échantillons après un événement."/>
+        <keyword name="timeseries.gettsatevent" link="8_timeseries/timeseries.gettsatevent.html" description="Renvoie les échantillons au temps d'un événement."/>
+        <keyword name="timeseries.gettsbeforeatevent" link="8_timeseries/timeseries.gettsbeforeatevent.html" description="Renvoie les échantillons au temps d'un événement ou avant."/>
+        <keyword name="timeseries.gettsbeforeevent" link="8_timeseries/timeseries.gettsbeforeevent.html" description="Renvoie les échantillons avant un événement."/>
+        <keyword name="timeseries.gettsbetweenevents" link="8_timeseries/timeseries.gettsbetweenevents.html" description="Renvoie les échantillons entre deux événements."/>
+        <keyword name="timeseries.idealfilter" link="8_timeseries/timeseries.idealfilter.html" description="Applique un filtre idéal dans le domaine fréquentiel aux données timeseries."/>
         <keyword name="timeseries.iqr" link="8_timeseries/timeseries.iqr.html" description="Écart interquartile des données d'un timeseries."/>
-        <keyword name="timeseries.isequalwithequalnans" link="8_timeseries/timeseries.isequalwithequalnans.html" description="Compare des objets timeseries en considerant comme egales les valeurs numeriques manquantes."/>
-        <keyword name="timeseries.ldivide" link="8_timeseries/timeseries.ldivide.html" description="Division gauche element par element des donnees timeseries."/>
-        <keyword name="timeseries.loadobj" link="8_timeseries/timeseries.loadobj.html" description="Restaure un objet timeseries depuis des donnees sauvegardees."/>
+        <keyword name="timeseries.isequalwithequalnans" link="8_timeseries/timeseries.isequalwithequalnans.html" description="Compare des objets timeseries en considérant comme égales les valeurs numériques manquantes."/>
+        <keyword name="timeseries.ldivide" link="8_timeseries/timeseries.ldivide.html" description="Division gauche élément par élément des données timeseries."/>
+        <keyword name="timeseries.loadobj" link="8_timeseries/timeseries.loadobj.html" description="Restaure un objet timeseries depuis des données sauvegardées."/>
         <keyword name="timeseries.max" link="8_timeseries/timeseries.max.html" description="Maximum des données d'un timeseries."/>
         <keyword name="timeseries.mean" link="8_timeseries/timeseries.mean.html" description="Moyenne des données d'un timeseries."/>
         <keyword name="timeseries.median" link="8_timeseries/timeseries.median.html" description="Médiane des données d'un timeseries."/>
         <keyword name="timeseries.min" link="8_timeseries/timeseries.min.html" description="Minimum des données d'un timeseries."/>
-        <keyword name="timeseries.minus" link="8_timeseries/timeseries.minus.html" description="Soustrait des donnees timeseries."/>
-        <keyword name="timeseries.mldivide" link="8_timeseries/timeseries.mldivide.html" description="Division matricielle gauche pour les donnees timeseries."/>
+        <keyword name="timeseries.minus" link="8_timeseries/timeseries.minus.html" description="Soustrait des données timeseries."/>
+        <keyword name="timeseries.mldivide" link="8_timeseries/timeseries.mldivide.html" description="Division matricielle gauche pour les données timeseries."/>
         <keyword name="timeseries.mode" link="8_timeseries/timeseries.mode.html" description="Mode des données d'un timeseries."/>
-        <keyword name="timeseries.mrdivide" link="8_timeseries/timeseries.mrdivide.html" description="Division matricielle droite pour les donnees timeseries."/>
-        <keyword name="timeseries.mtimes" link="8_timeseries/timeseries.mtimes.html" description="Multiplication matricielle pour les donnees timeseries."/>
-        <keyword name="timeseries.plot" link="8_timeseries/timeseries.plot.html" description="Trace les donnees timeseries en fonction du temps."/>
-        <keyword name="timeseries.plus" link="8_timeseries/timeseries.plus.html" description="Ajoute des donnees timeseries."/>
-        <keyword name="timeseries.rdivide" link="8_timeseries/timeseries.rdivide.html" description="Division droite element par element des donnees timeseries."/>
-        <keyword name="timeseries.resample" link="8_timeseries/timeseries.resample.html" description="Reechantillonne un objet timeseries a de nouveaux temps."/>
+        <keyword name="timeseries.mrdivide" link="8_timeseries/timeseries.mrdivide.html" description="Division matricielle droite pour les données timeseries."/>
+        <keyword name="timeseries.mtimes" link="8_timeseries/timeseries.mtimes.html" description="Multiplication matricielle pour les données timeseries."/>
+        <keyword name="timeseries.plot" link="8_timeseries/timeseries.plot.html" description="Trace les données timeseries en fonction du temps."/>
+        <keyword name="timeseries.plus" link="8_timeseries/timeseries.plus.html" description="Ajoute des données timeseries."/>
+        <keyword name="timeseries.rdivide" link="8_timeseries/timeseries.rdivide.html" description="Division droite élément par élément des données timeseries."/>
+        <keyword name="timeseries.resample" link="8_timeseries/timeseries.resample.html" description="Rééchantillonne un objet timeseries a de nouveaux temps."/>
         <keyword name="timeseries.set" link="8_timeseries/timeseries.set.html" description="Définit les valeurs des propriétés d'un timeseries."/>
-        <keyword name="timeseries.setabstime" link="8_timeseries/timeseries.setabstime.html" description="Definit la date de debut absolue des temps d'echantillon."/>
-        <keyword name="timeseries.setinterpmethod" link="8_timeseries/timeseries.setinterpmethod.html" description="Definit la methode d'interpolation."/>
-        <keyword name="timeseries.setuniformtime" link="8_timeseries/timeseries.setuniformtime.html" description="Definit un vecteur de temps a pas uniforme."/>
+        <keyword name="timeseries.setabstime" link="8_timeseries/timeseries.setabstime.html" description="Définit la date de début absolue des temps d'échantillon."/>
+        <keyword name="timeseries.setinterpmethod" link="8_timeseries/timeseries.setinterpmethod.html" description="Définit la méthode d'interpolation."/>
+        <keyword name="timeseries.setuniformtime" link="8_timeseries/timeseries.setuniformtime.html" description="Définit un vecteur de temps a pas uniforme."/>
         <keyword name="timeseries.std" link="8_timeseries/timeseries.std.html" description="Écart-type des données d'un timeseries."/>
         <keyword name="timeseries.sum" link="8_timeseries/timeseries.sum.html" description="Somme des données d'un timeseries."/>
         <keyword name="timeseries.synchronize" link="8_timeseries/timeseries.synchronize.html" description="Synchronise deux objets timeseries ou plus."/>
-        <keyword name="timeseries.times" link="8_timeseries/timeseries.times.html" description="Multiplication element par element des donnees timeseries."/>
-        <keyword name="timeseries.uminus" link="8_timeseries/timeseries.uminus.html" description="Change le signe des donnees timeseries."/>
+        <keyword name="timeseries.times" link="8_timeseries/timeseries.times.html" description="Multiplication élément par élément des données timeseries."/>
+        <keyword name="timeseries.uminus" link="8_timeseries/timeseries.uminus.html" description="Change le signe des données timeseries."/>
         <keyword name="timeseries.uplus" link="8_timeseries/timeseries.uplus.html" description="Plus unaire pour les données d'un timeseries."/>
         <keyword name="timeseries.var" link="8_timeseries/timeseries.var.html" description="Variance des données d'un timeseries."/>
-        <keyword name="timeseries" link="8_timeseries/timeseries.html" description="Cree des donnees de serie temporelle."/>
+        <keyword name="timeseries" link="8_timeseries/timeseries.html" description="Crée des données de série temporelle."/>
         <keyword name="tscollection.addsampletocollection" link="8_timeseries/tscollection.addsampletocollection.html" description="Fonction utilitaire pour les séries temporelles."/>
         <keyword name="tscollection.addts" link="8_timeseries/tscollection.addts.html" description="Fonction utilitaire pour les séries temporelles."/>
         <keyword name="tscollection.delsamplefromcollection" link="8_timeseries/tscollection.delsamplefromcollection.html" description="Fonction utilitaire pour les séries temporelles."/>
         <keyword name="tscollection.display" link="8_timeseries/tscollection.display.html" description="Affiche un objet tscollection."/>
-        <keyword name="tscollection.get" link="8_timeseries/tscollection.get.html" description="Fonction pour objets de serie temporelle."/>
+        <keyword name="tscollection.get" link="8_timeseries/tscollection.get.html" description="Fonction pour objets de série temporelle."/>
         <keyword name="tscollection.getabstime" link="8_timeseries/tscollection.getabstime.html" description="Fonction utilitaire pour les séries temporelles."/>
         <keyword name="tscollection.getsampleusingtime" link="8_timeseries/tscollection.getsampleusingtime.html" description="Fonction utilitaire pour les séries temporelles."/>
         <keyword name="tscollection.gettimeseriesnames" link="8_timeseries/tscollection.gettimeseriesnames.html" description="Fonction utilitaire pour les séries temporelles."/>
-        <keyword name="tscollection.horzcat" link="8_timeseries/tscollection.horzcat.html" description="Fonction pour objets de serie temporelle."/>
-        <keyword name="tscollection.loadobj" link="8_timeseries/tscollection.loadobj.html" description="Restaure un objet tscollection depuis des donnees sauvegardees."/>
-        <keyword name="tscollection.properties" link="8_timeseries/tscollection.properties.html" description="Fonction pour objets de serie temporelle."/>
+        <keyword name="tscollection.horzcat" link="8_timeseries/tscollection.horzcat.html" description="Fonction pour objets de série temporelle."/>
+        <keyword name="tscollection.loadobj" link="8_timeseries/tscollection.loadobj.html" description="Restaure un objet tscollection depuis des données sauvegardées."/>
+        <keyword name="tscollection.properties" link="8_timeseries/tscollection.properties.html" description="Fonction pour objets de série temporelle."/>
         <keyword name="tscollection.removets" link="8_timeseries/tscollection.removets.html" description="Fonction utilitaire pour les séries temporelles."/>
         <keyword name="tscollection.resample" link="8_timeseries/tscollection.resample.html" description="Fonction utilitaire pour les séries temporelles."/>
-        <keyword name="tscollection.set" link="8_timeseries/tscollection.set.html" description="Fonction pour objets de serie temporelle."/>
-        <keyword name="tscollection.setTimeseriesName" link="8_timeseries/tscollection.setTimeseriesName.html" description="Fonction pour objets de serie temporelle."/>
+        <keyword name="tscollection.set" link="8_timeseries/tscollection.set.html" description="Fonction pour objets de série temporelle."/>
+        <keyword name="tscollection.setTimeseriesName" link="8_timeseries/tscollection.setTimeseriesName.html" description="Fonction pour objets de série temporelle."/>
         <keyword name="tscollection.setabstime" link="8_timeseries/tscollection.setabstime.html" description="Fonction utilitaire pour les séries temporelles."/>
-        <keyword name="tscollection.settimeseriesnames" link="8_timeseries/tscollection.settimeseriesnames.html" description="Fonction pour objets de serie temporelle."/>
-        <keyword name="tscollection.vertcat" link="8_timeseries/tscollection.vertcat.html" description="Fonction pour objets de serie temporelle."/>
-        <keyword name="tscollection" link="8_timeseries/tscollection.html" description="Cree une collection de series temporelles alignees."/>
-        <keyword name="tsdata.datametadata" link="8_timeseries/tsdata.datametadata.html" description="Fonction pour objets de serie temporelle."/>
-        <keyword name="tsdata.event" link="8_timeseries/tsdata.event.html" description="Fonction pour objets de serie temporelle."/>
-        <keyword name="tsdata.interpolation" link="8_timeseries/tsdata.interpolation.html" description="Fonction pour objets de serie temporelle."/>
-        <keyword name="tsdata.qualmetadata" link="8_timeseries/tsdata.qualmetadata.html" description="Fonction pour objets de serie temporelle."/>
-        <keyword name="tsdata.timemetadata" link="8_timeseries/tsdata.timemetadata.html" description="Fonction pour objets de serie temporelle."/>
+        <keyword name="tscollection.settimeseriesnames" link="8_timeseries/tscollection.settimeseriesnames.html" description="Fonction pour objets de série temporelle."/>
+        <keyword name="tscollection.vertcat" link="8_timeseries/tscollection.vertcat.html" description="Fonction pour objets de série temporelle."/>
+        <keyword name="tscollection" link="8_timeseries/tscollection.html" description="Crée une collection de séries temporelles alignées."/>
+        <keyword name="tsdata.datametadata" link="8_timeseries/tsdata.datametadata.html" description="Fonction pour objets de série temporelle."/>
+        <keyword name="tsdata.event" link="8_timeseries/tsdata.event.html" description="Fonction pour objets de série temporelle."/>
+        <keyword name="tsdata.interpolation" link="8_timeseries/tsdata.interpolation.html" description="Fonction pour objets de série temporelle."/>
+        <keyword name="tsdata.qualmetadata" link="8_timeseries/tsdata.qualmetadata.html" description="Fonction pour objets de série temporelle."/>
+        <keyword name="tsdata.timemetadata" link="8_timeseries/tsdata.timemetadata.html" description="Fonction pour objets de série temporelle."/>
       </section>
     </section>
   </toc>

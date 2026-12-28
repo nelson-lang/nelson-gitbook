@@ -19,12 +19,13 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">between</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Renvoie des durees calendaires entre deux valeurs datetime.</div></div>
+<div class="section syntax-section"><div class="subtitle">Renvoie des durées calendaires entre deux valeurs datetime.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
 <pre class="syntax-block"><code class="language-matlab">c = between(t1, t2)
 c = between(t1, t2, components)
+c = between(t1, t2, components, 'ArithmeticMethod', method)
 </code></pre>
 </div>
 <div class="section">
@@ -37,7 +38,7 @@ c = between(t1, t2, components)
 </tr>
 <tr>
 <td class="param-name">inputs</td>
-<td>Deux entrees datetime ou compatibles date et un selecteur optionnel comme years, quarters, months ou days.</td>
+<td>Deux entrées datetime ou compatibles date et un sélecteur optionnel comme years, quarters, months ou days.</td>
 </tr>
 </table>
 </div>
@@ -59,9 +60,11 @@ c = between(t1, t2, components)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Renvoie des durees calendaires entre deux valeurs datetime.</p>
-    <p>between exprime l intervalle avec des composants calendaires entiers et des restes jours/temps. La fonction supporte l expansion scalaire entre les bornes.</p>
+    <p>Renvoie des durées calendaires entre deux valeurs datetime.</p>
+    <p>components est un nom ou une cellule de noms parmi 'years', 'quarters', 'months', 'weeks', 'days' et 'time' (par défaut : years, months, days et time). Seuls ces composants sont utilisés, du plus grand au plus petit : chacun prend le plus grand nombre d'unités entières qui ne dépasse pas <b>t2</b>, le reste passe au suivant. Ainsi <b>t1 + c</b> vaut <b>t2</b> lorsque 'time' est demandé, sauf avec 'quarters' quand il reste des mois entiers : ces mois sont ajoutés puis retirés, ce qui peut déplacer un jour de fin de mois (le 31 janvier devient le 29 janvier en 2024), et les composants suivants partent de ce jour. Lorsque l'heure de <b>t2</b> est antérieure à celle de <b>t1</b>, le dernier jour n'est pas compté et la partie horaire contient les heures restantes.</p>
+    <p>Le Format du résultat suit les composants : 'ymdt' par défaut, 'mdt' sans les années, avec 'q' pour les trimestres et 'w' pour les semaines. La partie horaire de datetimes avec fuseau est le temps écoulé. Un NaT donne NaN.</p>
     <p>Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.</p>
+    <p><b>ArithmeticMethod</b> ('default', 'endofmonth' avec le seul composant 'months', 'endofquarter' avec le seul composant 'quarters') compte les mois ou trimestres en gardant les fins de mois ou de trimestre, et devient la méthode arithmétique du résultat (voir <b>calendarDuration</b>).</p>
   </div>
 </div>
 <div class="section">
@@ -72,7 +75,20 @@ c = between(t1, t2, components)
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">c = between(datetime(2024, 1, 15), datetime(2024, 3, 20))
 split(c, 'months')
-split(c, 'days')</code></pre>
+split(c, 'days')
+between(datetime(2024, 1, 31, 12, 0, 0), datetime(2024, 4, 1, 6, 0, 0))
+between(datetime(2024, 1, 31, 12, 0, 0), datetime(2024, 4, 1, 6, 0, 0), {'weeks', 'days'})</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Trimestres : les mois restants sont retirés, donc un jour de départ en fin de mois peut changer.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">t1 = datetime(2024, 1, 31);
+t2 = datetime(2024, 2, 29);
+between(t1, t2, 'time')
+between(t1, t2, {'quarters', 'time'})
+between(t1, datetime(2024, 5, 30), {'quarters', 'months', 'time'})</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div>
 </div>

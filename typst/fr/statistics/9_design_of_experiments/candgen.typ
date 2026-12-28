@@ -2,7 +2,7 @@
 
 = candgen <statistics:9_design_of_experiments.candgen>
 
-Generer un ensemble candidat pour les plans.
+Générer un ensemble candidat pour les plans.
 
 == Syntaxe
 
@@ -11,7 +11,7 @@ Generer un ensemble candidat pour les plans.
 
 == Description
 
-#strong[candgen]; genere un ensemble candidat factoriel complet a partir des bornes des facteurs et sa matrice de modele.
+#strong[candgen]; génère un ensemble candidat factoriel complet à partir des bornes des facteurs et sa matrice de modèle.
 
 
 == Fonction(s) utilisée(s)
@@ -20,7 +20,7 @@ x2fx candexch rowexch cordexch
 
 == Exemples
 
-Generer un ensemble candidat factoriel complet et sa matrice de modele lineaire.
+Générer un ensemble candidat factoriel complet et sa matrice de modèle linéaire.
 
 ``````matlab
 F = candgen(2)

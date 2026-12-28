@@ -1,6 +1,6 @@
 # insertBefore
 
-Insere du texte avant une limite.
+Insère du texte avant une limite.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Insere du texte avant une limite.
 ## 📄 Description
 
 
-<b>insertBefore</b> Insere du texte avant une limite.
+<b>insertBefore</b> Insère du texte avant une limite.
 
 ## 💡 Exemple
 

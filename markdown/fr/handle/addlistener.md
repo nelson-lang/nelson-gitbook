@@ -1,6 +1,6 @@
 # addlistener
 
-Ajoute un callback ecouteur a un evenement classdef.
+Ajoute un callback écouteur a un événement classdef.
 
 ## 📝 Syntaxe
 
@@ -10,10 +10,10 @@ Ajoute un callback ecouteur a un evenement classdef.
 ## 📥 Argument d'entrée
 
 - obj - un objet handle classdef
-- eventName - un nom d'evenement sous forme de chaine
-- propertyName - un nom de propriete GetObservable ou SetObservable sous forme de chaine
+- eventName - un nom d'événement sous forme de chaîne
+- propertyName - un nom de propriété GetObservable ou SetObservable sous forme de chaîne
 - propertyEvent - PreGet, PostGet, PreSet ou PostSet
-- callback - un handle de fonction appele avec les arguments source et donnees d'evenement
+- callback - un handle de fonction appelé avec les arguments source et données d'événement
 
 ## 📤 Argument de sortie
 
@@ -22,15 +22,15 @@ Ajoute un callback ecouteur a un evenement classdef.
 ## 📄 Description
 
 
-<b>addlistener</b> enregistre un callback pour un evenement d'objet handle classdef. 
+<b>addlistener</b> enregistre un callback pour un événement d'objet handle classdef. 
 
-Pour les proprietes observables, utilisez <b>PreGet</b>, <b>PostGet</b>, <b>PreSet</b> ou <b>PostSet</b>. Les donnees d'evenement de propriete contiennent <b>EventName</b>, <b>PropertyName</b> et <b>AffectedObject</b>. 
+Pour les propriétés observables, utilisez <b>PreGet</b>, <b>PostGet</b>, <b>PreSet</b> ou <b>PostSet</b>. Les données d'événement de propriété contiennent <b>EventName</b>, <b>PropertyName</b> et <b>AffectedObject</b>. 
 
-Supprimez le handle ecouteur retourne pour le detacher de l'objet source.
+Supprimez le handle écouteur retourné pour le détacher de l'objet source.
 
 ## 💡 Exemples
 
-Attacher un callback a un evenement.
+Attacher un callback a un événement.
 
 ```matlab
 d = [tempdir(), 'nelson_help_addlistener/'];
@@ -43,7 +43,7 @@ counter.trigger();
 delete(lh);
 delete(counter)
 ```
-Attacher un callback a une propriete observable.
+Attacher un callback a une propriété observable.
 
 ```matlab
 d = [tempdir(), 'nelson_help_addlistener_property/'];
@@ -69,7 +69,7 @@ delete(counter)
 
 | Version | 📄 Description     |
 | ------- | --------------- |
-| 2.0.0   | support des ecouteurs classdef ajoute |
+| 2.0.0   | support des écouteurs classdef ajouté |
 
 <!--
 ## 👤 Auteur

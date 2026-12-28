@@ -2,7 +2,7 @@
 
 = gevcdf <statistics:2_probability_distributions.gevcdf>
 
-Fonction de repartition de loi extreme generalisee
+Fonction de répartition de loi extrême généralisée
 
 == Syntaxe
 
@@ -11,18 +11,18 @@ Fonction de repartition de loi extreme generalisee
 
 == Argument d'entrée
 
-/ x: tableau reel : valeurs.
-/ k: tableau reel : parametre de forme.
-/ sigma: tableau reel positif : parametre d'echelle.
-/ mu: tableau reel : parametre de position.
+/ x: tableau réel : valeurs.
+/ k: tableau réel : paramètre de forme.
+/ sigma: tableau réel positif : paramètre d'échelle.
+/ mu: tableau réel : paramètre de position.
 
 == Argument de sortie
 
-/ p: tableau : probabilites cumulees.
+/ p: tableau : probabilités cumulées.
 
 == Description
 
-#strong[gevcdf]; calcule les probabilites de queue inferieure par defaut et de queue superieure avec #strong['upper'];.
+#strong[gevcdf]; calcule les probabilités de queue inférieure par défaut et de queue supérieure avec #strong['upper'];.
 
 
 == Exemple

@@ -5,7 +5,7 @@
 
 #block-icon(image("PlanarPrismatic.svg"))
 
-Liaison prismatique : le repere b glisse selon l axe monde (dx, dy) passant par le repere a, rotation relative bloquee.
+Liaison prismatique : le repère b glisse selon l axe monde (dx, dy) passant par le repère a, rotation relative bloquée.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Liaison prismatique : le repere b glisse selon l axe monde (dx, dy) passant par 
 
 == Argument d'entrée
 
-/ broches physiques: 2 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Liaison prismatique : le repere b glisse selon l axe monde (dx, dy) passant par 
 
 == Description
 
-Composant acausal (Planaire (acausal)). Liaison prismatique : le repere b glisse selon l axe monde (dx, dy) passant par le repere a, rotation relative bloquee.
+Composant acausal (Planaire (acausal)). Liaison prismatique : le repère b glisse selon l axe monde (dx, dy) passant par le repère a, rotation relative bloquée.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Planaire (acausal)], 
+  [Bibliothèque], [Planaire (acausal)], 
   [Type], [#raw("PlanarPrismatic");], 
-  [Libelle], [PlanarPrismatic], 
-  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de reference #raw("dae"); (algebro-differentiel) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [PlanarPrismatic], 
+  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de référence #raw("dae"); (algébro-différentiel) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

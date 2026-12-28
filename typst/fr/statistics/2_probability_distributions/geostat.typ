@@ -2,7 +2,7 @@
 
 = geostat <statistics:2_probability_distributions.geostat>
 
-Moyenne et variance geometriques
+Moyenne et variance géométriques
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Moyenne et variance geometriques
 
 == Argument d'entrée
 
-/ p: scalaire ou tableau dans l'intervalle \[0, 1\] : probabilite de succes.
+/ p: scalaire ou tableau dans l'intervalle \[0, 1\] : probabilité de succès.
 
 == Argument de sortie
 
@@ -19,7 +19,7 @@ Moyenne et variance geometriques
 
 == Description
 
-#strong[geostat]; retourne la moyenne et la variance de la loi geometrique.
+#strong[geostat]; retourne la moyenne et la variance de la loi géométrique.
 
 
 == Exemple

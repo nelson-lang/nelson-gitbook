@@ -1,6 +1,6 @@
 # frnd
 
-Nombres aleatoires F
+Nombres aléatoires F
 
 ## 📝 Syntaxe
 
@@ -10,18 +10,18 @@ Nombres aleatoires F
 
 ## 📥 Argument d'entrée
 
-- v1 - scalaire positif ou tableau : degres de liberte du numerateur.
-- v2 - scalaire positif ou tableau : degres de liberte du denominateur.
-- sz - scalaire, vecteur ou dimensions separees par des virgules : taille de la sortie.
+- v1 - scalaire positif ou tableau : degrés de liberté du numérateur.
+- v2 - scalaire positif ou tableau : degrés de liberté du dénominateur.
+- sz - scalaire, vecteur ou dimensions séparées par des virgules : taille de la sortie.
 
 ## 📤 Argument de sortie
 
-- r - tableau : valeurs aleatoires.
+- r - tableau : valeurs aléatoires.
 
 ## 📄 Description
 
 
-<b>frnd</b> genere des valeurs aleatoires de loi F.
+<b>frnd</b> génère des valeurs aléatoires de loi F.
 
 ## 💡 Exemple
 

@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= magnitudeAngleToComplex <nflow_blocks:math.magnitudeAngleToComplex>
+= MagnitudeAngleToComplex <nflow_blocks:math.MagnitudeAngleToComplex>
 
 Builds a complex signal from magnitude and angle inputs.
 
 == Syntax
 
-- #raw("Block type: magnitudeAngleToComplex");
+- #raw("Block type: MagnitudeAngleToComplex");
 
 == Input argument
 
@@ -26,7 +26,7 @@ Builds a complex signal from magnitude and angle inputs.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Math blocks], 
-  [Type], [#raw("magnitudeAngleToComplex");], 
+  [Type], [#raw("MagnitudeAngleToComplex");], 
   [Label], [Mag-Angle to Complex], 
 )
  #strong[Description];
@@ -50,7 +50,7 @@ Builds a complex signal from magnitude and angle inputs.
 
 == See also
 
-#nlink(<nflow_blocks:math.complexToMagnitudeAngle>)[complexToMagnitudeAngle];, #nlink(<nflow_blocks:math.realImagToComplex>)[realImagToComplex];.
+#nlink(<nflow_blocks:math.ComplexToMagnitudeAngle>)[ComplexToMagnitudeAngle];, #nlink(<nflow_blocks:math.RealImagToComplex>)[RealImagToComplex];.
 
 == History
 

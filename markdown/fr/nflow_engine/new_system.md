@@ -28,9 +28,9 @@ Les blocs s'ajoutent avec <b>add\_block</b>, se connectent avec <b>add\_line</b>
 
 ```matlab
 new_system('demo');
-add_block('nflow/source/sine', 'demo/Sine');
-add_block('nflow/math/gain', 'demo/Gain', 'Gain', 2);
-add_block('nflow/sink/scope', 'demo/Scope');
+add_block('nflow/source/Sin', 'demo/Sine');
+add_block('nflow/math/Gain', 'demo/Gain', 'Gain', 2);
+add_block('nflow/sink/Scope', 'demo/Scope');
 add_line('demo', 'Sine/1', 'Gain/1');
 add_line('demo', 'Gain/1', 'Scope/1');
 set_param('demo', 'StopTime', 10);

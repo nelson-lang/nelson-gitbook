@@ -2,7 +2,7 @@
 
 = month <time:3_date_time_components.month>
 
-Extrait les numeros ou noms de mois de valeurs de date et heure.
+Extrait les numéros ou noms de mois de valeurs de date et heure.
 
 == Syntaxe
 
@@ -12,17 +12,17 @@ Extrait les numeros ou noms de mois de valeurs de date et heure.
 
 == Argument d'entrée
 
-/ inputs: Valeurs datetime, numeros de date serie ou entrees compatibles date, avec selecteur optionnel de nom.
+/ inputs: Valeurs datetime, numéros de date série ou entrées compatibles date, avec sélecteur optionnel de nom.
 
 == Argument de sortie
 
-/ output: Un tableau double de numeros de mois, ou un tableau string de noms de mois.
+/ output: Un tableau double de numéros de mois, ou un tableau string de noms de mois.
 
 == Description
 
-Extrait les numeros ou noms de mois de valeurs de date et heure.
+Extrait les numéros ou noms de mois de valeurs de date et heure.
 
- Utilisez name pour les noms anglais complets et shortname pour les noms abreges.
+ Utilisez name pour les noms anglais complets et shortname pour les noms abrégés.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

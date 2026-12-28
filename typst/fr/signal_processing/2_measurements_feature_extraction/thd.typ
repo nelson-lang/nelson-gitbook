@@ -11,16 +11,16 @@ Estimation de distorsion harmonique totale.
 
 == Argument d'entrée
 
-/ X: signal d'entree.
-/ Fs: frequence d'echantillonnage.
+/ X: signal d'entrée.
+/ Fs: fréquence d'échantillonnage.
 
 == Argument de sortie
 
-/ D: distorsion estimee en decibels.
+/ D: distorsion estimée en décibels.
 
 == Description
 
-#strong[thd]; estime la distorsion harmonique totale a partir des amplitudes de FFT.
+#strong[thd]; estime la distorsion harmonique totale à partir des amplitudes de FFT.
 
 
 == Exemple

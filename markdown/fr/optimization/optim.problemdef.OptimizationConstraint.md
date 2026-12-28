@@ -9,8 +9,8 @@ Contraintes d'optimisation.
 
 ## 📥 Argument d'entrée
 
-- left, relation, right - expression gauche, operateur de relation et expression droite utilises pour construire une contrainte.
-- prob.Constraints.name - emplacement de contrainte nommee dans un probleme d'optimisation.
+- left, relation, right - expression gauche, opérateur de relation et expression droite utilisés pour construire une contrainte.
+- prob.Constraints.name - emplacement de contrainte nommée dans un problème d'optimisation.
 
 ## 📤 Argument de sortie
 
@@ -19,9 +19,11 @@ Contraintes d'optimisation.
 ## 📄 Description
 
 
-optim.problemdef.OptimizationConstraint represente des contraintes construites a partir de variables et d'expressions d'optimisation. 
+optim.problemdef.OptimizationConstraint représente des contraintes construites à partir de variables et d'expressions d'optimisation. 
 
-Les contraintes sont attachees a un OptimizationProblem via sa propriete Constraints.
+Les contraintes sont attachées à un OptimizationProblem via sa propriété Constraints. 
+
+<b>constr(i) = []</b> supprime des éléments d'une contrainte. Le membre de droite doit être écrit <b>[]</b> : une variable vide provoque une erreur.
 
 ## Fonction(s) utilisée(s)
 
@@ -32,7 +34,7 @@ Les contraintes sont attachees a un OptimizationProblem via sa propriete Constra
 
 ## 💡 Exemple
 
-Construire une contrainte a partir de variables d'optimisation.
+Construire une contrainte à partir de variables d'optimisation.
 
 ```matlab
 x = optimvar('x', 2, 1, 'LowerBound', 0);

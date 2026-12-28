@@ -2,7 +2,7 @@
 
 = ddeget <ode_solvers:ddeget>
 
-Recupere une option DDE.
+Récupère une option DDE.
 
 == Syntaxe
 
@@ -11,20 +11,20 @@ Recupere une option DDE.
 
 == Description
 
-#strong[ddeget]; recupere une valeur d'une structure d'options DDE et retourne la valeur par defaut quand l'option est vide.
+#strong[ddeget]; récupère une valeur d'une structure d'options DDE et retourne la valeur par défaut quand l'option est vide.
 
  
 
 #table(
   columns: 2,
-  [Appel], [Role], 
-  [#strong[value \= \*get(options,name)];], [Retourne la valeur stockee pour #strong[name];.], 
+  [Appel], [Rôle], 
+  [#strong[value \= \*get(options,name)];], [Retourne la valeur stockée pour #strong[name];.], 
   [#strong[value \= \*get(options,name,default)];], [Retourne #strong[default]; si l option est absente ou vide.], 
 )
 
 == Exemple
 
-Exemple complet des fonctionnalites DDE et BVP ajoutees.
+Exemple complet des fonctionnalités DDE et BVP ajoutées.
 
 ``````matlab
 rootPath = modulepath('ode_solvers', 'root');

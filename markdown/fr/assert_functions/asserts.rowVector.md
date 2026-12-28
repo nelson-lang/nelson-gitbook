@@ -1,6 +1,6 @@
 # asserts.rowVector
 
-Verifie qu'une valeur est un vecteur ligne.
+Vérifie qu'une valeur est un vecteur ligne.
 
 ## 📝 Syntaxe
 
@@ -9,19 +9,19 @@ Verifie qu'une valeur est un vecteur ligne.
 
 ## 📥 Argument d'entrée
 
-- value - Valeur a tester.
+- value - Valeur à tester.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsque value a la forme d'un vecteur ligne. 
+L'assertion réussit lorsque value a la forme d'un vecteur ligne. 
 
-Les diagnostics indiquent la classe et les dimensions calculees.
+Les diagnostics indiquent la classe et les dimensions calculées.
 
 ## 💡 Exemples
 

@@ -1,6 +1,6 @@
 # chirp
 
-Signal cosinus a frequence balayee.
+Signal cosinus a fréquence balayée.
 
 ## 📝 Syntaxe
 
@@ -12,20 +12,20 @@ Signal cosinus a frequence balayee.
 ## 📥 Argument d'entrée
 
 - T - valeurs de temps.
-- F0 - frequence initiale.
-- T1 - temps de reference.
-- F1 - frequence a T1.
+- F0 - fréquence initiale.
+- T1 - temps de référence.
+- F1 - fréquence a T1.
 - method - 'linear', 'quadratic' ou 'logarithmic'.
-- phi - phase initiale en degres.
+- phi - phase initiale en degrés.
 
 ## 📤 Argument de sortie
 
-- Y - signal genere.
+- Y - signal génère.
 
 ## 📄 Description
 
 
-<b>chirp</b> genere un cosinus dont la frequence varie dans le temps.
+<b>chirp</b> génère un cosinus dont la fréquence varie dans le temps.
 
 ## 💡 Exemple
 

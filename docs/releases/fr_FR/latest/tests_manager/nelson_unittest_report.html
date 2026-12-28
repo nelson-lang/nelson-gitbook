@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">nelson.unittest.report</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Ecrire les rapports du runner de tests et de benches.</div></div>
+<div class="section syntax-section"><div class="subtitle">Écrire les rapports du runner de tests et de benches.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -36,7 +36,7 @@
 </tr>
 <tr>
 <td class="param-name">results</td>
-<td>TestRunResult retourne par nelson.unittest.run.</td>
+<td>TestRunResult retourné par nelson.unittest.run.</td>
 </tr>
 <tr>
 <td class="param-name">Name, Value</td>
@@ -55,7 +55,7 @@
 </tr>
 <tr>
 <td class="param-name">status</td>
-<td>true si le rapport a ete ecrit correctement.</td>
+<td>true si le rapport à été écrit correctement.</td>
 </tr>
 </table>
 </div>
@@ -63,19 +63,19 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>nelson.unittest.report</b> ecrit des rapports console, JSON, JUnit XML, TAP13 ou HTML autonome.</p>
+    <p><b>nelson.unittest.report</b> écrit des rapports console, JSON, JUnit XML, TAP13 ou HTML autonome.</p>
     <p>Les rapports JUnit placent skipped, failure, error, stdout et stderr sous chaque testcase.</p>
-    <p>Les rapports HTML sont des fichiers uniques avec style et script integres, metriques de synthese,
-      configuration du runner, informations d'environnement, filtres, details par cas, stdout, stderr,
-      diagnostics et donnees JSON embarquees.</p>
-    <p>Le rapport HTML contient une section des dix tests et benches les plus lents, un resume compact par
-      module, des separateurs visuels de modules, des colonnes triables et des filtres rapides pour les cas
-      echoues, ignores, bench et lents.</p>
-    <p>Les cas failed, timeout et error sont ouverts par defaut. Chaque detail de cas contient une commande de
+    <p>Les rapports HTML sont des fichiers uniques avec style et script intégrés, métriques de synthèse,
+      configuration du runner, informations d'environnement, filtres, détails par cas, stdout, stderr,
+      diagnostics et données JSON embarquées.</p>
+    <p>Le rapport HTML contient une section des dix tests et benches les plus lents, un résume compact par
+      module, des séparateurs visuels de modules, des colonnes triables et des filtres rapides pour les cas
+      échoués, ignorés, bench et lents.</p>
+    <p>Les cas failed, timeout et error sont ouverts par défaut. Chaque détail de cas contient une commande de
       reproduction quand le nom de fichier du test est disponible.</p>
-    <p>Les lignes de bench utilisent le statut bench et affichent directement la duree mesuree dans le badge.</p>
-    <p>Quand un rapport HTML est ecrit dans <b>report.html</b>, un sidecar JSON <b>report.json</b> est ecrit a
-      cote. Le fichier HTML reste autonome car il embarque aussi les donnees JSON.</p>
+    <p>Les lignes de bench utilisent le statut bench et affichent directement la durée mesurée dans le badge.</p>
+    <p>Quand un rapport HTML est écrit dans <b>report.html</b>, un sidecar JSON <b>report.json</b> est écrit à
+      cote. Le fichier HTML reste autonome car il embarque aussi les données JSON.</p>
   </div>
 </div>
 <div class="section">

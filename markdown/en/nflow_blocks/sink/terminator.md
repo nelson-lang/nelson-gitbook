@@ -1,14 +1,14 @@
-# terminator
+# Terminator
 
 
 <p align="center">
-<img src="terminator.svg" width="72"/>
+<img src="Terminator.svg" width="72"/>
 </p>
 Consumes an intentionally unused signal.
 
 ## 📝 Syntax
 
-- Block type: terminator
+- Block type: Terminator
 
 ## 📥 Input argument
 
@@ -23,7 +23,7 @@ Consumes an intentionally unused signal.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Sink blocks | 
-| Type | <code>terminator</code> | 
+| Type | <code>Terminator</code> | 
 | Label | Terminator | 
 
   
@@ -54,7 +54,7 @@ No block parameters are declared in the manifest.
 
 | Field | Value |
 | --- | --- |
-| Block type | terminator | 
+| Block type | Terminator | 
 | Family | Sink blocks | 
 | Rendered size | 40 x 40 | 
 | Phases | none | 
@@ -80,13 +80,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/sink/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/sink/terminator.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/sink/Terminator.cpp`
 
 
 
 ## 🔗 See also
 
-[display](../../nflow_blocks/sink/display.md), [scope](../../nflow_blocks/sink/scope.md).
+[Display](../../nflow_blocks/sink/Display.md), [Scope](../../nflow_blocks/sink/Scope.md).
 
 ## 🕔 History
 

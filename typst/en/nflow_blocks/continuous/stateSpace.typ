@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= stateSpace <nflow_blocks:continuous.stateSpace>
+= StateSpace <nflow_blocks:continuous.StateSpace>
 
 
-#block-icon(image("stateSpace.svg"))
+#block-icon(image("StateSpace.svg"))
 
 Implements a scalar continuous state-space model.
 
 == Syntax
 
-- #raw("Block type: stateSpace");
+- #raw("Block type: StateSpace");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Implements a scalar continuous state-space model.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Continuous blocks], 
-  [Type], [#raw("stateSpace");], 
+  [Type], [#raw("StateSpace");], 
   [Label], [State-Space], 
 )
   #strong[Description];
@@ -67,6 +67,7 @@ Implements a scalar continuous state-space model.
   [#raw("B");], [1], 
   [#raw("C");], [1], 
   [#raw("D");], [1], 
+  [#raw("InitialCondition");], [0], 
 )
  #strong[Inspector Keys];
 
@@ -77,13 +78,14 @@ Implements a scalar continuous state-space model.
 - #raw("A");
 - #raw("B");
 - #raw("C");
-- #raw("D"); #strong[Block Characteristics];
+- #raw("D");
+- #raw("InitialCondition"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [stateSpace], 
+  [Block type], [StateSpace], 
   [Family], [Continuous blocks], 
   [Rendered size], [160 x 80], 
   [Phases], [INIT, OUTPUT, UPDATE], 
@@ -112,12 +114,12 @@ Implements a scalar continuous state-space model.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/continuous/stateSpace.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/continuous/StateSpace.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:continuous.tf>)[tf];, #nlink(<nflow_blocks:discrete.dstateSpace>)[dstateSpace];, #nlink(<nflow_blocks:continuous.integrator>)[integrator];.
+#nlink(<nflow_blocks:continuous.TransferFcn>)[TransferFcn];, #nlink(<nflow_blocks:discrete.DiscreteStateSpace>)[DiscreteStateSpace];, #nlink(<nflow_blocks:continuous.Integrator>)[Integrator];.
 
 == History
 

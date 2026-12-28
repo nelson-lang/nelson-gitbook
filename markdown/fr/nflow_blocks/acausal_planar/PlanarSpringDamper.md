@@ -4,7 +4,7 @@
 <p align="center">
 <img src="PlanarSpringDamper.svg" width="72"/>
 </p>
-Ressort-amortisseur lineaire 2D entre les points aux reperes a et b : F = -(c dr + d dv).
+Ressort-amortisseur linéaire 2D entre les points aux reperes a et b : F = -(c dr + d dv).
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Ressort-amortisseur lineaire 2D entre les points aux reperes a et b : F = -(c dr
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 2 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+- broches physiques - 2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ Ressort-amortisseur lineaire 2D entre les points aux reperes a et b : F = -(c dr
 ## 📄 Description
 
 
-Composant acausal (Planaire (acausal)). Ressort-amortisseur lineaire 2D entre les points aux reperes a et b : F = -(c dr + d dv). 
+Composant acausal (Planaire (acausal)). Ressort-amortisseur linéaire 2D entre les points aux reperes a et b : F = -(c dr + d dv). 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Planaire (acausal) | 
+| Bibliothèque | Planaire (acausal) | 
 | Type | <code>PlanarSpringDamper</code> | 
-| Libelle | PlanarSpringDamper | 
-| Solveur | Abaisse vers <code>planarMechanicalIsland</code>. Solveur de reference <code>dae</code> (algebro-differentiel) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | PlanarSpringDamper | 
+| Solveur | Abaisse vers <code>planarMechanicalIsland</code>. Solveur de référence <code>dae</code> (algébro-différentiel) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_planar/library.json`
  

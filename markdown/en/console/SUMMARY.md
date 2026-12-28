@@ -2,4 +2,5 @@
   - [clc](clc.md)
   - [consolebox](consolebox.md)
   - [input](input.md)
+  - [more](more.md)
   - [terminal_size](terminal_size.md)

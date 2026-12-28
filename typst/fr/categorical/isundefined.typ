@@ -2,7 +2,7 @@
 
 = isundefined <categorical:isundefined>
 
-Trouver les elements categoriels non definis.
+Trouver les éléments catégoriels non définis.
 
 == Syntaxe
 
@@ -10,22 +10,22 @@ Trouver les elements categoriels non definis.
 
 == Argument d'entrée
 
-/ A: Tableau d'entree.
+/ A: Tableau d'entrée.
 
 == Argument de sortie
 
-/ tf: Tableau logique de meme taille que #strong[A];.
+/ tf: Tableau logique de même taille que #strong[A];.
 
 == Description
 
-#strong[isundefined]; retourne #strong[true]; pour les elements categoriels qui n'appartiennent a aucune categorie.
+#strong[isundefined]; retourne #strong[true]; pour les éléments catégoriels qui n'appartiennent à aucune catégorie.
 
- Pour une entree non categorielle, le resultat est un tableau logique de valeurs #strong[false];.
+ Pour une entrée non catégorielle, le résultat est un tableau logique de valeurs #strong[false];.
 
 
 == Exemple
 
-Localiser les valeurs categorielles non definies.
+Localiser les valeurs catégorielles non définies.
 
 ``````matlab
 A = categorical({'red','','blue'}); tf = isundefined(A)

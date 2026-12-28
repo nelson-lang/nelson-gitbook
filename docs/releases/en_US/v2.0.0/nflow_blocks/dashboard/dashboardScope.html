@@ -2,7 +2,7 @@
 <html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
 <head>
 <meta charset="UTF-8">
-<title>dashboardScope</title>
+<title>DashboardScope</title>
 <link rel="stylesheet" href="../highlight.css">
 <link rel="stylesheet" href="../nelson_common.css">
 <script src="../nelson_help.js"></script><style>
@@ -18,13 +18,13 @@
             </style>
 </head>
 <body>
-<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">dashboardScope</span></div></div>
-<div class="section" style="text-align:center;"><img src="./dashboardScope.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">DashboardScope</span></div></div>
+<div class="section" style="text-align:center;"><img src="./DashboardScope.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
 <div class="section syntax-section"><div class="subtitle">Plots bound signals against simulation time on a multi-channel scope.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntax</div>
-<pre class="syntax-block"><code class="language-matlab">Block type: dashboardScope
+<pre class="syntax-block"><code class="language-matlab">Block type: DashboardScope
 </code></pre>
 </div>
 <div class="section">
@@ -47,7 +47,7 @@
         <tr>
           <td>Type</td>
           <td>
-            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardScope</code>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">DashboardScope</code>
           </td>
         </tr>
         <tr>
@@ -242,7 +242,7 @@
       
         <tr>
           <td>Block type</td>
-          <td>dashboardScope</td>
+          <td>DashboardScope</td>
         </tr>
         <tr>
           <td>Family</td>
@@ -290,7 +290,7 @@
   "id": "builtin.dashboard",
   "title": "Dashboard",
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-08-07",
@@ -301,9 +301,9 @@
   "builtin": true,
   "blocks": [
     {
-      "type": "dashboardScope",
+      "type": "DashboardScope",
       "label": "Dashboard Scope",
-      "icon": "dashboardScope.svg",
+      "icon": "DashboardScope.svg",
       "phases": [
         "INIT",
         "AFTER_STEP"
@@ -337,15 +337,112 @@
         ],
         "Colors": []
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "TimeSpan": {
+          "kind": "string"
+        },
+        "LegendPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Right",
+            "Hide",
+            "InsideTop",
+            "InsideRight"
+          ]
+        },
+        "ScaleAtStop": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "UpdateMode": {
+          "kind": "enum",
+          "values": [
+            "Wrap",
+            "Scroll"
+          ]
+        },
+        "NormalizeYAxis": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "TicksPosition": {
+          "kind": "enum",
+          "values": [
+            "Outside",
+            "Inside",
+            "None"
+          ]
+        },
+        "TickLabels": {
+          "kind": "enum",
+          "values": [
+            "All",
+            "T-Axis",
+            "Y-Axis",
+            "None"
+          ]
+        },
+        "Grid": {
+          "kind": "enum",
+          "values": [
+            "All",
+            "Horizontal",
+            "Vertical",
+            "None"
+          ]
+        },
+        "Border": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "Markers": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "FontColor": {
+          "kind": "expression"
+        },
+        "YLimits": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Dashboard Scope"
       }
     },
     {
-      "type": "dashboardDisplay",
+      "type": "DashboardDisplay",
       "label": "Display",
-      "icon": "dashboardDisplay.svg",
+      "icon": "DashboardDisplay.svg",
       "phases": [
         "INIT",
         "AFTER_STEP"
@@ -370,15 +467,84 @@
         ],
         "ShowGrid": "on"
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "Format": {
+          "kind": "enum",
+          "values": [
+            "long",
+            "long_e",
+            "short",
+            "shortE",
+            "longE",
+            "shortG",
+            "longG",
+            "shortEng",
+            "longEng",
+            "bank",
+            "+",
+            "hex",
+            "rat",
+            "Custom",
+            "Integer",
+            "short_e"
+          ]
+        },
+        "Alignment": {
+          "kind": "enum",
+          "values": [
+            "Left",
+            "Center",
+            "Right"
+          ]
+        },
+        "Opacity": {
+          "kind": "expression"
+        },
+        "Layout": {
+          "kind": "enum",
+          "values": [
+            "Preserve dimensions",
+            "Fill available space"
+          ]
+        },
+        "FormatString": {
+          "kind": "string"
+        },
+        "GridColor": {
+          "kind": "expression"
+        },
+        "ShowGrid": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Display"
       }
     },
     {
-      "type": "dashboardEdit",
+      "type": "Edit",
       "label": "Edit",
-      "icon": "dashboardEdit.svg",
+      "icon": "Edit.svg",
       "phases": [],
       "width": 150,
       "height": 30,
@@ -391,15 +557,43 @@
         "Alignment": "Center",
         "Opacity": "1"
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "Alignment": {
+          "kind": "enum",
+          "values": [
+            "Left",
+            "Center",
+            "Right"
+          ]
+        },
+        "Opacity": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Edit"
       }
     },
     {
-      "type": "dashboardGauge",
+      "type": "Gauge",
       "label": "Gauge",
-      "icon": "dashboardGauge.svg",
+      "icon": "Gauge.svg",
       "phases": [
         "INIT",
         "AFTER_STEP"
@@ -426,15 +620,48 @@
         "Opacity": "1",
         "ScaleDirection": "Clockwise"
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "Limits": {
+          "kind": "expression"
+        },
+        "FontColor": {
+          "kind": "expression"
+        },
+        "Opacity": {
+          "kind": "expression"
+        },
+        "ScaleDirection": {
+          "kind": "enum",
+          "values": [
+            "Clockwise",
+            "Counterclockwise"
+          ]
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Gauge"
       }
     },
     {
-      "type": "dashboardHalfGauge",
+      "type": "HalfGauge",
       "label": "Half Gauge",
-      "icon": "dashboardHalfGauge.svg",
+      "icon": "HalfGauge.svg",
       "phases": [
         "INIT",
         "AFTER_STEP"
@@ -461,15 +688,48 @@
         "Opacity": "1",
         "ScaleDirection": "Clockwise"
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "Limits": {
+          "kind": "expression"
+        },
+        "FontColor": {
+          "kind": "expression"
+        },
+        "Opacity": {
+          "kind": "expression"
+        },
+        "ScaleDirection": {
+          "kind": "enum",
+          "values": [
+            "Clockwise",
+            "Counterclockwise"
+          ]
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Half Gauge"
       }
     },
     {
-      "type": "dashboardKnob",
+      "type": "Knob",
       "label": "Knob",
-      "icon": "dashboardKnob.svg",
+      "icon": "Knob.svg",
       "phases": [],
       "width": 110,
       "height": 115,
@@ -486,15 +746,42 @@
           100
         ]
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "ScaleType": {
+          "kind": "enum",
+          "values": [
+            "Linear",
+            "Log"
+          ]
+        },
+        "Limits": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Knob"
       }
     },
     {
-      "type": "dashboardLamp",
+      "type": "Lamp",
       "label": "Lamp",
-      "icon": "dashboardLamp.svg",
+      "icon": "Lamp.svg",
       "phases": [
         "INIT",
         "AFTER_STEP"
@@ -524,15 +811,38 @@
         ],
         "Opacity": "1"
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "ColorDefault": {
+          "kind": "expression"
+        },
+        "Opacity": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Lamp"
       }
     },
     {
-      "type": "dashboardLinearGauge",
+      "type": "LinearGauge",
       "label": "Linear Gauge",
-      "icon": "dashboardLinearGauge.svg",
+      "icon": "LinearGauge.svg",
       "phases": [
         "INIT",
         "AFTER_STEP"
@@ -559,15 +869,48 @@
         "Opacity": "1",
         "ScaleDirection": "Clockwise"
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "Limits": {
+          "kind": "expression"
+        },
+        "FontColor": {
+          "kind": "expression"
+        },
+        "Opacity": {
+          "kind": "expression"
+        },
+        "ScaleDirection": {
+          "kind": "enum",
+          "values": [
+            "Clockwise",
+            "Counterclockwise"
+          ]
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Linear Gauge"
       }
     },
     {
-      "type": "dashboardMultiStateImage",
+      "type": "MultiStateImage",
       "label": "MultiStateImage",
-      "icon": "dashboardMultiStateImage.svg",
+      "icon": "MultiStateImage.svg",
       "phases": [
         "INIT",
         "AFTER_STEP"
@@ -601,15 +944,40 @@
         },
         "ScaleMode": "Fill with fixed aspect ratio"
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "ScaleMode": {
+          "kind": "enum",
+          "values": [
+            "Fixed",
+            "Fill",
+            "Fill with fixed aspect ratio"
+          ]
+        }
+      },
       "render": {
         "type": "math",
         "formula": "MultiStateImage"
       }
     },
     {
-      "type": "dashboardPushButton",
+      "type": "PushButton",
       "label": "Push Button",
-      "icon": "dashboardPushButton.svg",
+      "icon": "PushButton.svg",
       "phases": [],
       "width": 91,
       "height": 44,
@@ -638,15 +1006,145 @@
         ],
         "IconColor": "Off"
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "ButtonText": {
+          "kind": "string"
+        },
+        "OnValue": {
+          "kind": "expression"
+        },
+        "Opacity": {
+          "kind": "expression"
+        },
+        "ButtonType": {
+          "kind": "enum",
+          "values": [
+            "Momentary",
+            "Latch"
+          ]
+        },
+        "Icon": {
+          "kind": "enum",
+          "values": [
+            "None",
+            "AdaptiveCruiseControl",
+            "AdaptiveCruiseControlFailure",
+            "AntilockBrakeSystem",
+            "Battery",
+            "CheckEngine",
+            "CheckEngine2",
+            "CruiseControl",
+            "EcoMode",
+            "ElectronicStability",
+            "Engine",
+            "EngineCoolantTemp",
+            "EngineFailure",
+            "EngineHeating",
+            "EngineOil",
+            "ExteriorBulbFailure",
+            "FrontFogLight",
+            "Fuel",
+            "Hazards",
+            "HeadlampLeveling",
+            "HighBeams",
+            "HillDescentControl",
+            "LightingSwitch",
+            "LowBeams",
+            "ParkingAssistance",
+            "RearFogLight",
+            "SideLights",
+            "StabilityControl",
+            "StabilityControlOff",
+            "TireMonitor",
+            "TractionControl",
+            "TractionControlOff",
+            "TractionControlFailure",
+            "TurnSignalLeft",
+            "TurnSignalRight",
+            "SolidFrown1",
+            "SolidFrown2",
+            "SolidFace",
+            "SolidSmile1",
+            "SolidSmile2",
+            "Frown1",
+            "Frown2",
+            "Face",
+            "Smile1",
+            "Smile2",
+            "Check1",
+            "Check2",
+            "Check3",
+            "Check4",
+            "Ex1",
+            "Ex2",
+            "Ex3",
+            "Ex4",
+            "Square",
+            "Rectangle",
+            "Triangle",
+            "Circle",
+            "Pentagon",
+            "Hexagon",
+            "Network3G",
+            "Network4G",
+            "Network5G",
+            "NetworkNoSignal",
+            "Network",
+            "NetworkTransmission",
+            "Custom"
+          ]
+        },
+        "CustomIcon": {
+          "kind": "string"
+        },
+        "IconAlignment": {
+          "kind": "enum",
+          "values": [
+            "Left",
+            "Right",
+            "Top",
+            "Bottom",
+            "Center"
+          ]
+        },
+        "IconOnColor": {
+          "kind": "expression"
+        },
+        "IconOffColor": {
+          "kind": "expression"
+        },
+        "IconColor": {
+          "kind": "enum",
+          "values": [
+            "Off",
+            "On"
+          ]
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Push Button"
       }
     },
     {
-      "type": "dashboardQuarterGauge",
+      "type": "QuarterGauge",
       "label": "Quarter Gauge",
-      "icon": "dashboardQuarterGauge.svg",
+      "icon": "QuarterGauge.svg",
       "phases": [
         "INIT",
         "AFTER_STEP"
@@ -673,15 +1171,48 @@
         "Opacity": "1",
         "ScaleDirection": "Clockwise"
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "Limits": {
+          "kind": "expression"
+        },
+        "FontColor": {
+          "kind": "expression"
+        },
+        "Opacity": {
+          "kind": "expression"
+        },
+        "ScaleDirection": {
+          "kind": "enum",
+          "values": [
+            "Clockwise",
+            "Counterclockwise"
+          ]
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Quarter Gauge"
       }
     },
     {
-      "type": "dashboardRadioButton",
+      "type": "RadioButton",
       "label": "Radio Button",
-      "icon": "dashboardRadioButton.svg",
+      "icon": "RadioButton.svg",
       "phases": [],
       "width": 135,
       "height": 115,
@@ -710,15 +1241,48 @@
         "EnumeratedDataType": "",
         "Opacity": "1"
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "ButtonGroupName": {
+          "kind": "string"
+        },
+        "UseEnumeratedDataType": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "EnumeratedDataType": {
+          "kind": "string"
+        },
+        "Opacity": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Radio Button"
       }
     },
     {
-      "type": "dashboardRockerSwitch",
+      "type": "RockerSwitch",
       "label": "Rocker Switch",
-      "icon": "dashboardRockerSwitch.svg",
+      "icon": "RockerSwitch.svg",
       "phases": [],
       "width": 55,
       "height": 100,
@@ -739,15 +1303,32 @@
           }
         ]
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Rocker Switch"
       }
     },
     {
-      "type": "dashboardRotarySwitch",
+      "type": "RotarySwitch",
       "label": "Rotary Switch",
-      "icon": "dashboardRotarySwitch.svg",
+      "icon": "RotarySwitch.svg",
       "phases": [],
       "width": 125,
       "height": 100,
@@ -778,15 +1359,42 @@
         "UseEnumeratedDataType": "off",
         "EnumeratedDataType": ""
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "UseEnumeratedDataType": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "EnumeratedDataType": {
+          "kind": "string"
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Rotary Switch"
       }
     },
     {
-      "type": "dashboardSlider",
+      "type": "Slider",
       "label": "Slider",
-      "icon": "dashboardSlider.svg",
+      "icon": "Slider.svg",
       "phases": [],
       "width": 200,
       "height": 90,
@@ -803,15 +1411,42 @@
           100
         ]
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "ScaleType": {
+          "kind": "enum",
+          "values": [
+            "Linear",
+            "Log"
+          ]
+        },
+        "Limits": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Slider"
       }
     },
     {
-      "type": "dashboardSliderSwitch",
+      "type": "SliderSwitch",
       "label": "Slider Switch",
-      "icon": "dashboardSliderSwitch.svg",
+      "icon": "SliderSwitch.svg",
       "phases": [],
       "width": 120,
       "height": 45,
@@ -832,15 +1467,32 @@
           }
         ]
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Slider Switch"
       }
     },
     {
-      "type": "dashboardToggleSwitch",
+      "type": "ToggleSwitch",
       "label": "Toggle Switch",
-      "icon": "dashboardToggleSwitch.svg",
+      "icon": "ToggleSwitch.svg",
       "phases": [],
       "width": 55,
       "height": 100,
@@ -861,15 +1513,32 @@
           }
         ]
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Toggle Switch"
       }
     },
     {
-      "type": "dashboardCallbackButton",
+      "type": "CallbackButton",
       "label": "Callback Button",
-      "icon": "dashboardCallbackButton.svg",
+      "icon": "CallbackButton.svg",
       "phases": [],
       "width": 110,
       "height": 35,
@@ -889,15 +1558,67 @@
         "AutoActivate": true,
         "fixedAspectRatio": "off"
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "ButtonText": {
+          "kind": "string"
+        },
+        "ButtonType": {
+          "kind": "enum",
+          "values": [
+            "Momentary",
+            "Latch"
+          ]
+        },
+        "ClickFcn": {
+          "kind": "string"
+        },
+        "OnValue": {
+          "kind": "expression"
+        },
+        "PressDelay": {
+          "kind": "expression"
+        },
+        "PressFcn": {
+          "kind": "string"
+        },
+        "RepeatInterval": {
+          "kind": "expression"
+        },
+        "AutoActivate": {
+          "kind": "boolean"
+        },
+        "fixedAspectRatio": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Callback Button"
       }
     },
     {
-      "type": "dashboardCheckBox",
+      "type": "CheckBox",
       "label": "Check Box",
-      "icon": "dashboardCheckBox.svg",
+      "icon": "CheckBox.svg",
       "phases": [],
       "width": 135,
       "height": 30,
@@ -914,15 +1635,41 @@
         ],
         "Opacity": "1"
       },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "Label": {
+          "kind": "string"
+        },
+        "Values": {
+          "kind": "expression"
+        },
+        "Opacity": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "formula": "Check Box"
       }
     },
     {
-      "type": "dashboardComboBox",
+      "type": "ComboBox",
       "label": "Combo Box",
-      "icon": "dashboardComboBox.svg",
+      "icon": "ComboBox.svg",
       "phases": [],
       "width": 160,
       "height": 25,
@@ -949,6 +1696,36 @@
         "UseEnumeratedDataType": "off",
         "EnumeratedDataType": "",
         "Opacity": "1"
+      },
+      "paramSpecs": {
+        "LabelPosition": {
+          "kind": "enum",
+          "values": [
+            "Top",
+            "Bottom",
+            "Hide"
+          ]
+        },
+        "ShowInitialText": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "UseEnumeratedDataType": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "EnumeratedDataType": {
+          "kind": "string"
+        },
+        "Opacity": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "math",
@@ -1143,7 +1920,7 @@ handleDashboardObserver(SimCtx&amp; ctx, const Block&amp; block, Phase phase)
     state.displayValuesImag = valuesImag;
     state.displayValuesI64 = valuesI64;
     state.dashboardTouched = true;
-    if (block.type == "dashboardScope") {
+    if (block.type == "DashboardScope") {
         if (state.scopeSeries.size() != values.size()) {
             state.scopeSeries.assign(values.size(), std::vector&lt;double&gt; {});
         }
@@ -1176,18 +1953,16 @@ handleDashboardControl(SimCtx&amp;, const Block&amp;, Phase)
 void
 registerDashboardHandlers(BlockRegistry&amp; registry)
 {
-    const char* observers[] = { "dashboardScope", "dashboardDisplay", "dashboardGauge",
-        "dashboardHalfGauge", "dashboardQuarterGauge", "dashboardLinearGauge", "dashboardLamp",
-        "dashboardMultiStateImage" };
+    const char* observers[] = { "DashboardScope", "DashboardDisplay", "Gauge", "HalfGauge",
+        "QuarterGauge", "LinearGauge", "Lamp", "MultiStateImage" };
     for (const char* type : observers) {
         registry.registerHandler(
             type, handleDashboardObserver, { Phase::INIT, Phase::AFTER_STEP }, "builtin.dashboard");
     }
 
-    const char* controls[] = { "dashboardEdit", "dashboardKnob", "dashboardSlider",
-        "dashboardPushButton", "dashboardRotarySwitch", "dashboardRadioButton", "dashboardComboBox",
-        "dashboardCheckBox", "dashboardRockerSwitch", "dashboardSliderSwitch",
-        "dashboardToggleSwitch", "dashboardCallbackButton" };
+    const char* controls[]
+        = { "Edit", "Knob", "Slider", "PushButton", "RotarySwitch", "RadioButton", "ComboBox",
+              "CheckBox", "RockerSwitch", "SliderSwitch", "ToggleSwitch", "CallbackButton" };
     BlockMetadata metadata;
     metadata.interactive = true;
     for (const char* type : controls) {
@@ -1204,7 +1979,7 @@ registerDashboardHandlers(BlockRegistry&amp; registry)
 <div class="section-title">
 <span class="syntax-icon">🔗</span>See Also</div>
 <div>
-<a class="see-also-link" href="../../nflow_blocks/dashboard/dashboardDisplay.html">dashboardDisplay</a><a class="see-also-link" href="../../nflow_blocks/dashboard/dashboardEdit.html">dashboardEdit</a><a class="see-also-link" href="../../nflow_blocks/dashboard/dashboardGauge.html">dashboardGauge</a><a class="see-also-link" href="../../nflow_blocks/dashboard/dashboardHalfGauge.html">dashboardHalfGauge</a>
+<a class="see-also-link" href="../../nflow_blocks/dashboard/DashboardDisplay.html">DashboardDisplay</a><a class="see-also-link" href="../../nflow_blocks/dashboard/Edit.html">Edit</a><a class="see-also-link" href="../../nflow_blocks/dashboard/Gauge.html">Gauge</a><a class="see-also-link" href="../../nflow_blocks/dashboard/HalfGauge.html">HalfGauge</a>
 </div>
 </div>
 <div class="section">

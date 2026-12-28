@@ -1,6 +1,6 @@
 # robustfit
 
-Regression lineaire robuste.
+Régression linéaire robuste.
 
 ## 📝 Syntaxe
 
@@ -11,9 +11,9 @@ Regression lineaire robuste.
 ## 📄 Description
 
 
-<b>robustfit</b> ajuste un modele de regression lineaire par moindres carres iterativement reponderes. 
+<b>robustfit</b> ajuste un modèle de régression linéaire par moindres carrés itérativement reponderes. 
 
-Par defaut, une colonne constante est ajoutee avant l'ajustement. Les fonctions de poids prises en charge incluent <b>bisquare</b>, <b>huber</b>, <b>fair</b>, <b>cauchy</b>, <b>welsch</b>, <b>talwar</b>, <b>andrews</b>, <b>logistic</b>, <b>ols</b> et les handles de fonction.
+Par défaut, une colonne constante est ajoutée avant l'ajustement. Les fonctions de poids prises en charge incluent <b>bisquare</b>, <b>huber</b>, <b>fair</b>, <b>cauchy</b>, <b>welsch</b>, <b>talwar</b>, <b>andrews</b>, <b>logistic</b>, <b>ols</b> et les handles de fonction.
 
 ## 💡 Exemple
 

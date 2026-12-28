@@ -10,9 +10,9 @@ Convertit des variables de table.
 
 == Argument d'entrée
 
-/ T: Table d'entree.
-/ vars: Variables a convertir.
-/ fun: Fonction appliquee aux variables selectionnees.
+/ T: Table d'entrée.
+/ vars: Variables à convertir.
+/ fun: Fonction appliquée aux variables sélectionnées.
 
 == Argument de sortie
 
@@ -20,7 +20,7 @@ Convertit des variables de table.
 
 == Description
 
-#strong[convertvars]; applique une fonction de conversion aux variables selectionnees.
+#strong[convertvars]; applique une fonction de conversion aux variables sélectionnées.
 
 
 == Exemple

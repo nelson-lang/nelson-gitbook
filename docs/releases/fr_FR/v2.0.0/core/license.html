@@ -26,6 +26,8 @@
 <pre class="syntax-block"><code class="language-matlab">license
 r = license
 [r, txt] = license
+tf = license('test', feature)
+[tf, msg] = license('checkout', feature)
 </code></pre>
 </div>
 <div class="section">
@@ -42,7 +44,11 @@ r = license
 </tr>
 <tr>
 <td class="param-name">txt</td>
-<td>a string: complete license text.</td>
+<td>a string: complète license text.</td>
+</tr>
+<tr>
+<td class="param-name">tf</td>
+<td>1 si <b>feature</b> est Nelson ou un module chargé dans cette session, 0 sinon.</td>
 </tr>
 </table>
 </div>
@@ -51,6 +57,7 @@ r = license
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>Affiche ou retourne les informations de licence associées à l'installation de Nelson.</p>
+    <p><b>license('test', feature)</b> indique si une fonctionnalité est disponible : <b>feature</b> vaut <b>'nelson'</b> ou le nom d'un module. <b>[tf, msg] = license('checkout', feature)</b> fait de même et renvoie aussi un message si elle est absente.</p>
   </div>
 </div>
 <div class="section">

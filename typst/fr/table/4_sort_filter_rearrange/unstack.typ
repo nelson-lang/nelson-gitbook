@@ -2,7 +2,7 @@
 
 = unstack <table:4_sort_filter_rearrange.unstack>
 
-Deplie des lignes en variables de table.
+Déplie des lignes en variables de table.
 
 == Syntaxe
 
@@ -10,17 +10,17 @@ Deplie des lignes en variables de table.
 
 == Argument d'entrée
 
-/ S: Table empilee.
-/ dataVar: Nom de la variable de donnees.
+/ S: Table empilée.
+/ dataVar: Nom de la variable de données.
 / indicatorVar: Nom de la variable indicatrice.
 
 == Argument de sortie
 
-/ U: Table depliee.
+/ U: Table dépliée.
 
 == Description
 
-#strong[unstack]; cree des variables a partir des valeurs d'une variable indicatrice.
+#strong[unstack]; crée des variables à partir des valeurs d'une variable indicatrice.
 
 
 == Exemple

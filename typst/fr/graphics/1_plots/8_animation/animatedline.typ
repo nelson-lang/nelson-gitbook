@@ -2,7 +2,7 @@
 
 = animatedline <graphics:1_plots.8_animation.animatedline>
 
-Creer une ligne animee.
+Créer une ligne animée.
 
 == Syntaxe
 
@@ -14,10 +14,10 @@ Creer une ligne animee.
 
 == Argument d'entrée
 
-/ x, y, z: coordonnees numeriques: scalaires ou tableaux avec le meme nombre d'elements.
+/ x, y, z: coordonnées numériques: scalaires ou tableaux avec le même nombre d'éléments.
 / ax: axes cible ou objet groupe.
-/ propertyName: chaine scalaire ou vecteur de caracteres.
-/ propertyValue: valeur de propriete.
+/ propertyName: chaîne scalaire ou vecteur de caractères.
+/ propertyValue: valeur de propriété.
 
 == Argument de sortie
 
@@ -25,17 +25,17 @@ Creer une ligne animee.
 
 == Description
 
-#strong[animatedline]; cree une ligne animee sans point stocke.
+#strong[animatedline]; crée une ligne animée sans point stocké.
 
- #strong[animatedline(x, y)]; cree une ligne animee initialisee avec des coordonnees deux dimensions.
+ #strong[animatedline(x, y)]; crée une ligne animée initialisée avec des coordonnées deux dimensions.
 
- #strong[animatedline(x, y, z)]; cree une ligne animee initialisee avec des coordonnees trois dimensions.
+ #strong[animatedline(x, y, z)]; crée une ligne animée initialisée avec des coordonnées trois dimensions.
 
- Utilisez #strong[addpoints];, #strong[clearpoints]; et #strong[getpoints]; pour modifier ou lire les coordonnees stockees.
+ Utilisez #strong[addpoints];, #strong[clearpoints]; et #strong[getpoints]; pour modifier ou lire les coordonnées stockées.
 
- #strong[MaximumNumPoints]; limite le nombre de points stockes et conserve les points les plus recents.
+ #strong[MaximumNumPoints]; limite le nombre de points stockés et conserve les points les plus récents.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.animatedline.properties>)[proprietes de animatedline]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.animatedline.properties>)[proprietes de animatedline]; pour la liste complète des propriétés.
 
 
 == Exemple

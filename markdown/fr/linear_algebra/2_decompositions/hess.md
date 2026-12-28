@@ -1,6 +1,6 @@
 # hess
 
-Forme de Hessenberg d'une matrice carree.
+Forme de Hessenberg d'une matrice carrée.
 
 ## 📝 Syntaxe
 
@@ -9,19 +9,19 @@ Forme de Hessenberg d'une matrice carree.
 
 ## 📥 Argument d'entrée
 
-- A - matrice numerique carree.
+- A - matrice numérique carrée.
 
 ## 📤 Argument de sortie
 
-- H - matrice de Hessenberg superieure semblable a A.
+- H - matrice de Hessenberg supérieure semblable a A.
 - P - matrice de transformation unitaire verifiant A = P \* H \* P'.
 
 ## 📄 Description
 
 
-hess reduit une matrice numerique carree en forme de Hessenberg superieure par transformations unitaires de similarite. 
+hess réduit une matrice numérique carrée en forme de Hessenberg supérieure par transformations unitaires de similarité. 
 
-Avec deux sorties, hess renvoie aussi la matrice de transformation accumulee P telle que A = P \* H \* P'.
+Avec deux sorties, hess renvoie aussi la matrice de transformation accumulée P telle que A = P \* H \* P'.
 
 ## Fonction(s) utilisée(s)
 
@@ -31,7 +31,7 @@ Avec deux sorties, hess renvoie aussi la matrice de transformation accumulee P t
 
 ## 💡 Exemple
 
-Calculer une forme de Hessenberg et verifier le residu de similarite.
+Calculer une forme de Hessenberg et vérifier le résidu de similarité.
 
 ```matlab
 A = [1 2 3; 4 5 6; 7 8 10];

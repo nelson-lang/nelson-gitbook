@@ -29,7 +29,7 @@ Hachage de mot de passe et dérivation de clé Argon2.
 
 #strong[crypto.argon2]; calcule un hachage Argon2 (RFC 9106), la fonction à coût mémoire recommandée pour stocker des mots de passe et dériver des clés de chiffrement à partir de phrases secrètes. Conservez le sel et les paramètres à côté du hachage : vérifier un mot de passe consiste à recalculer le hachage avec les mêmes entrées et à comparer.
 
- Les valeurs par défaut (argon2id, 64 MiB, 3 passes, 1 voie) prennent une fraction de seconde sur une machine de bureau ; augmentez #strong[Memory]; ou #strong[Passes]; pour une protection plus forte, ne les réduisez que pour les tests. La zone de travail est allouée à chaque appel puis effacée.
+ Les valeurs par défaut (argon2id, 64 MiB, 3 passés, 1 voie) prennent une fraction de seconde sur une machine de bureau ; augmentez #strong[Memory]; ou #strong[Passes]; pour une protection plus forte, ne les réduisez que pour les tests. La zone de travail est allouée à chaque appel puis effacée.
 
 
 == Fonction(s) utilisée(s)

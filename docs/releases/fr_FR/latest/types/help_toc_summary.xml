@@ -9,10 +9,11 @@
     <p>Le module prend également en charge la création d'objets et la validation des noms de variables, contribuant à garantir la sécurité des types et la cohérence des scripts et fonctions.</p>
     <p>Pour le code C++ d'extension et d'intégration, voir <link linkend="${types}cpp_api">API C++ des valeurs</link>.</p>
   </chapter_description>
-      <keyword name="class" link="class.html" description="Renvoie le nom de classe d'une variable ou cree un objet nomme ancien style."/>
+      <keyword name="class" link="class.html" description="Renvoie le nom de classe d'une variable ou crée un objet nomme ancien style."/>
       <keyword name="cpp_api" link="cpp_api.html" description="Conventions de l'API C++ des valeurs pour les types noyau de Nelson."/>
       <keyword name="inferiorto" link="inferiorto.html" description="Déclare une précédence de classe inférieure."/>
-      <keyword name="isa" link="isa.html" description="Renvoie true si une variable a la classe ou le type demande."/>
+      <keyword name="isUnderlyingType" link="isUnderlyingType.html" description="Teste le type de données sous-jacent."/>
+      <keyword name="isa" link="isa.html" description="Renvoie true si une variable a la classe ou le type demandé."/>
       <keyword name="iscell" link="iscell.html" description="Renvoie vrai si la variable var est un tableau de cellules."/>
       <keyword name="ischar" link="ischar.html" description="Renvoie vrai si la variable var est un tableau de caractères (char)."/>
       <keyword name="isclass" link="isclass.html" description="Renvoie vrai si la variable var est un objet de classe."/>

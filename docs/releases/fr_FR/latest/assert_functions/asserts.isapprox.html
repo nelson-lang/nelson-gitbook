@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">asserts.isapprox</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Verifie que les valeurs numeriques calculee et attendue sont approximativement egales.</div></div>
+<div class="section syntax-section"><div class="subtitle">Vérifie que les valeurs numériques calculée et attendue sont approximativement égales.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -40,23 +40,23 @@ asserts.isapprox(computed, expected, message)
 </tr>
 <tr>
 <td class="param-name">computed</td>
-<td>Valeur numerique calculee.</td>
+<td>Valeur numérique calculée.</td>
 </tr>
 <tr>
 <td class="param-name">expected</td>
-<td>Valeur numerique attendue.</td>
+<td>Valeur numérique attendue.</td>
 </tr>
 <tr>
 <td class="param-name">relTol</td>
-<td>Scalaire numerique fini non negatif utilise comme tolerance relative optionnelle.</td>
+<td>Scalaire numérique fini non négatif utilisé comme tolérance relative optionnelle.</td>
 </tr>
 <tr>
 <td class="param-name">absTol</td>
-<td>Scalaire numerique fini non negatif utilise comme tolerance absolue optionnelle.</td>
+<td>Scalaire numérique fini non négatif utilisé comme tolérance absolue optionnelle.</td>
 </tr>
 <tr>
 <td class="param-name">message</td>
-<td>Message d'echec personnalise optionnel.</td>
+<td>Message d'échec personnalisé optionnel.</td>
 </tr>
 </table>
 </div>
@@ -70,11 +70,11 @@ asserts.isapprox(computed, expected, message)
 </tr>
 <tr>
 <td class="param-name">res</td>
-<td>true si l'assertion reussit, false sinon.</td>
+<td>true si l'assertion réussit, false sinon.</td>
 </tr>
 <tr>
 <td class="param-name">msg</td>
-<td>message d'echec de l'assertion, vide en cas de succes.</td>
+<td>message d'échec de l'assertion, vide en cas de succès.</td>
 </tr>
 </table>
 </div>
@@ -82,8 +82,8 @@ asserts.isapprox(computed, expected, message)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Forme methode de assert_isapprox.</p>
-    <p>La comparaison relative initiale suit isapprox. Quand absTol est positive, une comparaison supplémentaire accepte les tableaux numériques de mêmes dimensions si chaque différence est au plus max(absTol, relTol * max(abs(expected), abs(computed))). Les parties réelles et imaginaires sont contrôlées séparément. Les NaN correspondants et les infinis de même signe sont acceptés.</p>
+    <p>Forme méthode de assert_isapprox.</p>
+    <p>La comparaison relative initiale suit isapproxnorm. Quand absTol est positive, une comparaison supplémentaire accepte les tableaux numériques de mêmes dimensions si chaque différence est au plus max(absTol, relTol * max(abs(expected), abs(computed))). Les parties réelles et imaginaires sont contrôlées séparément. Les NaN correspondants et les infinis de même signe sont acceptés.</p>
     <p>La comparaison absolue accepte les entrées creuses/creuses et creuses/pleines, y compris les zéros implicites et des motifs de stockage différents. Deux tableaux creux sont comparés sur l'union de leurs coordonnées stockées, sans conversion en tableaux pleins. Un cas mixte parcourt le tableau plein et les coefficients creux stockés. Le diagnostic indique la première coordonnée différente.</p>
   </div>
 </div>
@@ -98,7 +98,7 @@ asserts.isapprox(computed, expected, message)
 </div>
 </div>
 <div class="example">
-<div class="example-title">Absolute tolerance</div>
+<div class="example-title">Absolute tolérance</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">asserts.isapprox(1, 1 + 1e-8, 0, 1e-7);</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>

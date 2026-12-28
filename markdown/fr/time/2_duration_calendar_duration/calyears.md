@@ -1,6 +1,6 @@
 # calyears
 
-Cree des durees calendaires contenant des annees calendaires.
+Crée des durées calendaires contenant des années calendaires.
 
 ## 📝 Syntaxe
 
@@ -8,18 +8,18 @@ Cree des durees calendaires contenant des annees calendaires.
 
 ## 📥 Argument d'entrée
 
-- inputs - Nombres numeriques d annees calendaires.
+- inputs - Nombres numériques d années calendaires.
 
 ## 📤 Argument de sortie
 
-- output - Un tableau calendarDuration dont les annees sont stockees en mois.
+- output - Un tableau calendarDuration dont les années sont stockées en mois.
 
 ## 📄 Description
 
 
-Cree des durees calendaires contenant des annees calendaires. 
+Crée des durées calendaires contenant des années calendaires. 
 
-calyears sert a l arithmetique calendaire, pas a une conversion fixe de temps ecoule. Ajouter calyears a datetime preserve le comportement de fin de mois. 
+calyears sert à l arithmétique calendaire, pas a une conversion fixe de temps écoule. Ajouter calyears a datetime préserve le comportement de fin de mois. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

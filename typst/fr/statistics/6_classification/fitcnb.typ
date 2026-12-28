@@ -13,9 +13,9 @@ Ajuste un classifieur naive Bayes.
 
 == Description
 
-#strong[fitcnb]; cree un objet #strong[ClassificationNaiveBayes]; a partir des predicteurs numeriques #strong[X]; et des etiquettes de classe #strong[Y];.
+#strong[fitcnb]; crée un objet #strong[ClassificationNaiveBayes]; à partir des prédicteurs numériques #strong[X]; et des étiquettes de classe #strong[Y];.
 
- L'implementation courante ajuste des distributions normales pour les predicteurs. Les arguments nom-valeur incluent #strong[ClassNames];, #strong[Prior];, #strong[DistributionNames]; et #strong[Weights];. La prediction retourne des scores de classe posterieurs.
+ L'implémentation courante ajuste des distributions normales pour les prédicteurs. Les arguments nom-valeur incluent #strong[ClassNames];, #strong[Prior];, #strong[DistributionNames]; et #strong[Weights];. La prédiction retourne des scores de classe posterieurs.
 
 
 == Exemple

@@ -27,6 +27,7 @@ Functions for image type conversion, color space conversion, and indexed image c
 
 #### Functions
 
+- [getrangefromclass](1_image_basics/1_image_types_color/getrangefromclass.md) - Default display range of an image class.
 - [hsv2rgb](1_image_basics/1_image_types_color/hsv2rgb.md) - Convert HSV color values to RGB color values.
 - [im2double](1_image_basics/1_image_types_color/im2double.md) - Convert image to double precision.
 - [im2gray](1_image_basics/1_image_types_color/im2gray.md) - Convert RGB image to grayscale and pass grayscale images through.

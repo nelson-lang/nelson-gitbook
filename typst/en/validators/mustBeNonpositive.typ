@@ -19,6 +19,8 @@ Checks that value is non positive or raise an error.
 
 #strong[mustBeNonpositive]; checks that value is non positive or raise an error.
 
+ The value is compared with 0 by the #strong[\<\=]; operator (#strong[le];), so any type that implements it is accepted (char, duration, ...): there is no numeric, logical or real restriction. Add #strong[mustBeNumericOrLogical]; and #strong[mustBeReal]; to keep one. Empty values are accepted.
+
 
 == Example
 
@@ -38,6 +40,7 @@ mustBeNonpositive(1)
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [any type that implements the comparison is accepted.],
 )
 
 // Author: Allan CORNET

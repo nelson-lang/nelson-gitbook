@@ -1,6 +1,6 @@
 # medfreq
 
-Frequence mediane du spectre d'un signal.
+Fréquence médiane du spectre d'un signal.
 
 ## 📝 Syntaxe
 
@@ -11,19 +11,19 @@ Frequence mediane du spectre d'un signal.
 
 ## 📥 Argument d'entrée
 
-- X - signal temporel d'entree.
-- Fs - frequence d'echantillonnage.
-- Pxx, F - estimation de densite spectrale de puissance et vecteur de frequences associe.
+- X - signal temporel d'entrée.
+- Fs - fréquence d'échantillonnage.
+- Pxx, F - estimation de densité spectrale de puissance et vecteur de fréquences associé.
 
 ## 📤 Argument de sortie
 
-- Fmed - frequence qui divise la puissance spectrale en deux parties egales.
-- P - puissance utilisee pour la mesure.
+- Fmed - fréquence qui divise la puissance spectrale en deux parties égales.
+- P - puissance utilisée pour la mesure.
 
 ## 📄 Description
 
 
-<b>medfreq</b> calcule la frequence mediane avec integration spectrale rectangulaire et interpolation lineaire entre les bordures de bins.
+<b>medfreq</b> calcule la fréquence médiane avec intégration spectrale rectangulaire et interpolation linéaire entre les bordures de bins.
 
 ## 💡 Exemple
 

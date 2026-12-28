@@ -1,6 +1,6 @@
 # namedPattern
 
-Motif nomme.
+Motif nommé.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Motif nomme.
 ## 📄 Description
 
 
-<b>namedPattern</b> Motif nomme.
+<b>namedPattern</b> Motif nommé.
 
 ## 💡 Exemple
 

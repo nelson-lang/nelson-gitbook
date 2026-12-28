@@ -13,7 +13,7 @@ A Notebook document is more than an editor view. The same file runs from the com
 
 <b>Run without the editor</b> 
 
-<b>notebook(filename)</b> runs a document without opening it: it reads the code of each code cell, in order, and evaluates it against the base workspace, exactly as the editor would. <b>run(filename)</b> on a <b>.nlx</b> file does the same. This is how a document runs from nelson-cli or in a batch job, where no editor is available. The text blocks, headings, equations and controls are skipped; only the code cells run. 
+<b>notebook(filename)</b> runs a document without opening it: it reads the code of each code cell, in order, and evaluates it against the base workspace, exactly as the editor would. <b>run(filename)</b> on a <b>.nlx</b> file does the same. This is how a document runs from nelson-cli or in a batch job, where no editor is available. Each control first assigns its variable with its saved value, except a variable selector, which is applied just before the next code cell; the text blocks, headings and equations are skipped. 
 
 <b>The .nlx container</b> 
 
@@ -26,6 +26,8 @@ A Notebook can also be saved as a plain-text <b>.m</b> script, where each block 
 <b>Export and import</b> 
 
 From the <b>Export</b> menu a document is written as <b>HTML</b>, <b>Markdown</b>, <b>Word (.docx)</b> or a <b>Jupyter notebook (.ipynb)</b>, and <b>Save as Script</b> writes the plain-text <b>.m</b> form. <b>Open</b> reads a <b>.nlx</b> document, a plain <b>.m</b> script or a <b>.ipynb</b> notebook back into the editor. 
+
+The exports look like the editor: each control keeps its label, its variable and its current value (slider position, ticked box, chosen item, color swatch), equations are typeset, and formatted text, tables and check lists are kept. <b>PDF / Print</b> opens the print dialog, where <b>Save as PDF</b> writes the file. When <b>Hide code</b> is on, the HTML, PDF, Markdown and Word exports show only the results, which makes a report. Files are named after the document, errors are exported with the results, and a Jupyter notebook written by Nelson opens back with its controls. 
 
 <b>Check that a document runs top to bottom</b> 
 

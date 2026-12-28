@@ -22,6 +22,7 @@ The OS Functions module provides tools for interacting with the operating system
 - #nlink(<os_functions:isunix>)[isunix]: Checks if version is for GNU Linux or Unix platform.
 - #nlink(<os_functions:iswasm>)[iswasm]: Checks if version is for WebAssembly platform.
 - #nlink(<os_functions:loadenv>)[loadenv]: Load environment variables defined in .env or regular text files.
+- #nlink(<os_functions:nelson.os.Process>)[nelson.os.Process]: Run an external program and stream its standard input and output.
 - #nlink(<os_functions:searchenv>)[searchenv]: Searches for a file using environment paths.
 - #nlink(<os_functions:setenv>)[setenv]: Set or remove an environment variable.
 - #nlink(<os_functions:system>)[system]: Shell command execution.
@@ -59,6 +60,8 @@ The OS Functions module provides tools for interacting with the operating system
 #include "iswasm.typ"
 #pagebreak(weak: true)
 #include "loadenv.typ"
+#pagebreak(weak: true)
+#include "nelson.os.Process.typ"
 #pagebreak(weak: true)
 #include "searchenv.typ"
 #pagebreak(weak: true)

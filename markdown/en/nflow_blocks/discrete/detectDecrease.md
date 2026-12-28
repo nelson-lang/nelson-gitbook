@@ -1,14 +1,14 @@
-# detectDecrease
+# DetectDecrease
 
 
 <p align="center">
-<img src="detectDecrease.svg" width="72"/>
+<img src="DetectDecrease.svg" width="72"/>
 </p>
 Outputs 1 when the input strictly decreases from the previous step.
 
 ## 📝 Syntax
 
-- Block type: detectDecrease
+- Block type: DetectDecrease
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Outputs 1 when the input strictly decreases from the previous step.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Discrete | 
-| Type | <code>detectDecrease</code> | 
+| Type | <code>DetectDecrease</code> | 
 | Label | Detect Decrease | 
 
   
@@ -66,7 +66,7 @@ Outputs 1 on any step where the input is strictly less than its value at the pre
 
 | Field | Value |
 | --- | --- |
-| Block type | detectDecrease | 
+| Block type | DetectDecrease | 
 | Family | Discrete | 
 | Rendered size | 80 x 80 | 
 | Phases | INIT, OUTPUT, UPDATE | 
@@ -92,7 +92,7 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/discrete/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/discrete/detectDecrease.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/discrete/DetectDecrease.cpp`
 
 
 ## 💡 Example
@@ -100,7 +100,7 @@ Code generation: supported for C and Rust.
 A falling ramp (slope -1) yields 1 at every step after the first.
 
 ```matlab
-d.blocks={ struct('id','r','type','ramp','inputs',0,'outputs',1,'params',struct('slope',-1)), struct('id','dd','type','detectDecrease','inputs',1,'outputs',1,'params',struct('InitialCondition',0)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','r','type','Ramp','inputs',0,'outputs',1,'params',struct('slope',-1)), struct('id','dd','type','DetectDecrease','inputs',1,'outputs',1,'params',struct('InitialCondition',0)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','r','to','dd','fromIndex',0,'toIndex',0), struct('from','dd','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=1.0; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -109,7 +109,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 See also
 
-[detectIncrease](../../nflow_blocks/discrete/detectIncrease.md), [detectChange](../../nflow_blocks/discrete/detectChange.md).
+[DetectIncrease](../../nflow_blocks/discrete/DetectIncrease.md), [DetectChange](../../nflow_blocks/discrete/DetectChange.md).
 
 ## 🕔 History
 

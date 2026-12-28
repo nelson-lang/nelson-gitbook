@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">dbscan</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Regroupement spatial fonde sur la densite.</div></div>
+<div class="section syntax-section"><div class="subtitle">Regroupement spatial fonde sur la densité.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -43,39 +43,39 @@ idx = dbscan(B, [], minpts, 'Distance', 'precomputed')
 </tr>
 <tr>
 <td class="param-name">X</td>
-<td>matrice numerique reelle pleine. Chaque ligne est une observation et chaque colonne est une variable. Une entree vide avec zero ligne est acceptee et renvoie des sorties vides.</td>
+<td>matrice numérique réelle pleine. Chaque ligne est une observation et chaque colonne est une variable. Une entrée vide avec zéro ligne est acceptée et renvoie des sorties vides.</td>
 </tr>
 <tr>
 <td class="param-name">D</td>
-<td>donnees de distances pre-calculees, reelles et pleines. D peut etre une matrice carree n-par-n ou un vecteur contenant les distances du triangle inferieur dans l'ordre des colonnes : d(2,1), d(3,1), ..., d(n,1), d(3,2), ..., d(n,n-1).</td>
+<td>données de distances pre-calculées, réelles et pleines. D peut être une matrice carrée n-par-n ou un vecteur contenant les distances du triangle inférieur dans l'ordre des colonnes : d(2,1), d(3,1), ..., d(n,1), d(3,2), ..., d(n,n-1).</td>
 </tr>
 <tr>
 <td class="param-name">B</td>
-<td>donnees logiques de voisinage pre-calculees. Les valeurs true indiquent les observations voisines. B peut etre une matrice carree ou le meme format vectoriel compact que D. La diagonale est toujours consideree comme true, car chaque observation est voisine d'elle-meme.</td>
+<td>données logiques de voisinage pre-calculées. Les valeurs true indiquent les observations voisines. B peut être une matrice carrée ou le même format vectoriel compact que D. La diagonale est toujours considérée comme true, car chaque observation est voisine d'elle-même.</td>
 </tr>
 <tr>
 <td class="param-name">epsilon</td>
-<td>scalaire positif, rayon du voisinage. Une distance exactement egale a epsilon appartient au voisinage. Utiliser [] seulement lorsque l'entree pre-calculee est logique.</td>
+<td>scalaire positif, rayon du voisinage. Une distance exactement égale à epsilon appartient au voisinage. Utiliser [] seulement lorsque l'entrée pre-calculée est logique.</td>
 </tr>
 <tr>
 <td class="param-name">minpts</td>
-<td>entier positif, nombre minimal d'observations dans un epsilon-voisinage pour obtenir un point coeur. L'observation elle-meme est incluse dans ce compte.</td>
+<td>entier positif, nombre minimal d'observations dans un epsilon-voisinage pour obtenir un point coeur. L'observation elle-même est incluse dans ce compte.</td>
 </tr>
 <tr>
 <td class="param-name">distance</td>
-<td>nom de distance ou handle de fonction. Les noms peuvent etre abreges lorsque l'abreviation n'est pas ambigue.</td>
+<td>nom de distance ou handle de fonction. Les noms peuvent être abrégés lorsque l'abréviation n'est pas ambiguë.</td>
 </tr>
 <tr>
 <td class="param-name">p</td>
-<td>scalaire positif utilise seulement avec 'minkowski'. L'exposant par defaut vaut 2.</td>
+<td>scalaire positif utilise seulement avec 'minkowski'. L'exposant par défaut vaut 2.</td>
 </tr>
 <tr>
 <td class="param-name">scale</td>
-<td>vecteur positif fini utilise seulement avec 'seuclidean'. Sa longueur doit correspondre au nombre de colonnes de X. Si ce parametre est omis, l'echelle est calculee depuis X.</td>
+<td>vecteur positif fini utilise seulement avec 'seuclidean'. Sa longueur doit correspondre au nombre de colonnes de X. Si ce paramètre est omis, l'échelle est calculée depuis X.</td>
 </tr>
 <tr>
 <td class="param-name">cov</td>
-<td>matrice symetrique definie positive utilisee seulement avec 'mahalanobis'. Sa taille doit correspondre au nombre de colonnes de X. Si ce parametre est omis, la matrice de covariance est calculee depuis X.</td>
+<td>matrice symétrique définie positive utilisée seulement avec 'mahalanobis'. Sa taille doit correspondre au nombre de colonnes de X. Si ce paramètre est omis, la matrice de covariance est calculée depuis X.</td>
 </tr>
 </table>
 </div>
@@ -89,7 +89,7 @@ idx = dbscan(B, [], minpts, 'Distance', 'precomputed')
 </tr>
 <tr>
 <td class="param-name">idx</td>
-<td>vecteur colonne double contenant les etiquettes de groupes. Les etiquettes commencent a 1 dans l'ordre de decouverte. Les observations de bruit valent -1.</td>
+<td>vecteur colonne double contenant les étiquettes de groupes. Les étiquettes commencent a 1 dans l'ordre de découverte. Les observations de bruit valent -1.</td>
 </tr>
 <tr>
 <td class="param-name">corepts</td>
@@ -101,12 +101,12 @@ idx = dbscan(B, [], minpts, 'Distance', 'precomputed')
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>dbscan</b> regroupe les observations par connectivite de densite. L'algorithme recherche d'abord les observations situees a une distance inferieure ou egale a epsilon d'une observation candidate. Une candidate devient un point coeur lorsque ce voisinage contient au moins minpts observations. Les groupes sont ensuite etendus depuis les points coeur et incluent les points coeur et les points de bord atteignables par densite.</p>
-    <p>La comparaison des distances est inclusive : distance &lt;= epsilon. Ce detail est important pour les points situes exactement sur la limite du rayon. Les points qui ne sont atteignables depuis aucun point coeur sont renvoyes comme bruit avec l'etiquette -1.</p>
-    <p>Les distances integrees prises en charge sont 'euclidean', 'squaredeuclidean', 'seuclidean', 'cityblock', 'chebychev', 'minkowski', 'mahalanobis', 'cosine', 'correlation', 'spearman', 'hamming', 'jaccard' et 'precomputed'. Les distances integrees sont en general plus rapides qu'un handle de fonction.</p>
-    <p>Un handle de fonction de distance doit accepter deux entrees : une observation ligne et la matrice complete des donnees. Il doit renvoyer une distance numerique reelle pour chaque ligne de X. Le resultat peut etre un vecteur ligne ou colonne.</p>
-    <p>Pour 'squaredeuclidean', epsilon est compare a la distance euclidienne au carre. Pour une entree numerique 'precomputed', epsilon est requis et compare aux valeurs stockees dans D. Pour une entree logique 'precomputed', epsilon doit etre [], car B encode deja la relation de voisinage.</p>
-    <p>L'ordre des etiquettes suit l'ordre de decouverte des groupes a partir des lignes d'entree. Les observations de bord atteignables depuis plusieurs groupes sont affectees au premier groupe decouvert qui les atteint.</p>
+    <p><b>dbscan</b> regroupe les observations par connectivité de densité. L'algorithme recherche d'abord les observations situées a une distance inférieure ou égale à epsilon d'une observation candidate. Une candidate devient un point coeur lorsque ce voisinage contient au moins minpts observations. Les groupes sont ensuite étendus depuis les points coeur et incluent les points coeur et les points de bord atteignables par densité.</p>
+    <p>La comparaison des distances est inclusive : distance &lt;= epsilon. Ce détail est important pour les points situés exactement sur la limite du rayon. Les points qui ne sont atteignables depuis aucun point coeur sont renvoyés comme bruit avec l'étiquette -1.</p>
+    <p>Les distances intégrées prises en charge sont 'euclidean', 'squaredeuclidean', 'seuclidean', 'cityblock', 'chebychev', 'minkowski', 'mahalanobis', 'cosine', 'corrélation', 'spearman', 'hamming', 'jaccard' et 'precomputed'. Les distances intégrées sont en général plus rapides qu'un handle de fonction.</p>
+    <p>Un handle de fonction de distance doit accepter deux entrées : une observation ligne et la matrice complète des données. Il doit renvoyer une distance numérique réelle pour chaque ligne de X. Le résultat peut être un vecteur ligne ou colonne.</p>
+    <p>Pour 'squaredeuclidean', epsilon est comparé à la distance euclidienne au carré. Pour une entrée numérique 'precomputed', epsilon est requis et compare aux valeurs stockées dans D. Pour une entrée logique 'precomputed', epsilon doit être [], car B encode déjà la relation de voisinage.</p>
+    <p>L'ordre des étiquettes suit l'ordre de découverte des groupes à partir des lignes d'entrée. Les observations de bord atteignables depuis plusieurs groupes sont affectées au premier groupe découvert qui les atteint.</p>
   </div>
 </div>
 <div class="section">
@@ -121,7 +121,7 @@ idx = dbscan(B, [], minpts, 'Distance', 'precomputed')
 </div>
 </div>
 <div class="example">
-<div class="example-title">Renvoyer seulement les etiquettes de groupes.</div>
+<div class="example-title">Renvoyer seulement les étiquettes de groupes.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">X = [0 0; 0 0.1; 5 5; 5 5.1];
 idx = dbscan(X, 0.2, 2)</code></pre>
@@ -145,7 +145,7 @@ idx = dbscan(X, 1, 2)</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Regrouper des lignes dupliquees avec un tres petit rayon.</div>
+<div class="example-title">Regrouper des lignes dupliquées avec un très petit rayon.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">X = [1 1; 1 1; 1 1; 5 5];
 [idx, corepts] = dbscan(X, 1e-12, 3)</code></pre>
@@ -153,7 +153,7 @@ idx = dbscan(X, 1, 2)</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser la distance euclidienne au carre.</div>
+<div class="example-title">Utiliser la distance euclidienne au carré.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">X = [0 0; 0.1 0.05; 5 5; 5.05 5.05];
 idx = dbscan(X, 1, 2, 'Distance', 'squaredeuclidean')</code></pre>
@@ -185,7 +185,7 @@ idx = dbscan(X, 0.2, 2, 'Distance', 'minkowski', 'P', 1)</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser la distance euclidienne standardisee avec une echelle explicite.</div>
+<div class="example-title">Utiliser la distance euclidienne standardisée avec une échelle explicite.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">X = [0 0; 0.1 0.05; 5 5; 5.05 5.05];
 idx = dbscan(X, 0.2, 2, 'Distance', 'seuclidean', 'Scale', [1 1])</code></pre>
@@ -201,7 +201,7 @@ idx = dbscan(X, 0.2, 2, 'Distance', 'mahalanobis', 'Cov', eye(2))</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser la distance cosinus pour regrouper les observations de meme direction.</div>
+<div class="example-title">Utiliser la distance cosinus pour regrouper les observations de même direction.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">X = [1 0; 2 0; 0 1; 0 2];
 idx = dbscan(X, 0.01, 2, 'Distance', 'cosine')</code></pre>
@@ -209,7 +209,7 @@ idx = dbscan(X, 0.01, 2, 'Distance', 'cosine')</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser la distance de correlation.</div>
+<div class="example-title">Utiliser la distance de corrélation.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">X = [1 2; 2 3; 10 9; 11 10];
 idx = dbscan(X, 0.01, 2, 'Distance', 'correlation')</code></pre>
@@ -241,7 +241,7 @@ idx = dbscan(X, 0.01, 2, 'Distance', 'jaccard')</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser un handle de fonction de distance personnalise.</div>
+<div class="example-title">Utiliser un handle de fonction de distance personnalisé.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">X = [0 0; 0 0.1; 5 5; 5 5.1; 10 10];
 f = @(row, A) sqrt((A(:, 1) - row(1)).^2 + (A(:, 2) - row(2)).^2);
@@ -250,7 +250,7 @@ idx = dbscan(X, 0.2, 2, 'Distance', f)</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser une matrice carree de distances pre-calculees.</div>
+<div class="example-title">Utiliser une matrice carrée de distances pre-calculées.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">X = [0; 0.1; 5; 5.1; 10];
 D = abs(X - X');
@@ -259,7 +259,7 @@ idx = dbscan(D, 0.2, 2, 'Distance', 'precomputed')</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser un vecteur compact de distances pre-calculees.</div>
+<div class="example-title">Utiliser un vecteur compact de distances pre-calculées.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">Dv = [0.1 5 5.1 10 4.9 5 9.9 0.1 5 4.9];
 idx = dbscan(Dv, 0.2, 2, 'Distance', 'precomputed')</code></pre>
@@ -267,7 +267,7 @@ idx = dbscan(Dv, 0.2, 2, 'Distance', 'precomputed')</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser une matrice logique de voisinage pre-calculee.</div>
+<div class="example-title">Utiliser une matrice logique de voisinage pre-calculée.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">B = [true true false; true true true; false true true];
 idx = dbscan(B, [], 2, 'Distance', 'precomputed')</code></pre>
@@ -275,7 +275,7 @@ idx = dbscan(B, [], 2, 'Distance', 'precomputed')</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser un vecteur logique compact de voisinages pre-calcules.</div>
+<div class="example-title">Utiliser un vecteur logique compact de voisinages pre-calculés.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">Bv = [true false false true false true];
 idx = dbscan(Bv, [], 2, 'Distance', 'precomputed')</code></pre>
@@ -307,7 +307,7 @@ ylabel('x2');</code></pre>
 <img src="./dbscan_1.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Tracer des groupes de formes et tailles differentes.</div>
+<div class="example-title">Tracer des groupes de formes et tailles différentes.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 rng(12);
@@ -355,7 +355,7 @@ ylabel('x2');</code></pre>
 <img src="./dbscan_3.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Tracer des groupes en arcs separes.</div>
+<div class="example-title">Tracer des groupes en arcs séparés.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 rng(14);
@@ -380,7 +380,7 @@ ylabel('x2');</code></pre>
 <img src="./dbscan_4.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Tracer un ruban ondule et un ilot dense.</div>
+<div class="example-title">Tracer un ruban ondule et un îlot dense.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 rng(15);
@@ -425,7 +425,7 @@ ylabel('x2');</code></pre>
 <img src="./dbscan_6.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Regrouper deux anneaux avec la distance par defaut.</div>
+<div class="example-title">Regrouper deux anneaux avec la distance par défaut.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">N = 90;
 theta = linspace(0, 2 * pi, N)';
@@ -435,7 +435,7 @@ idx = dbscan(X, 1, 5)</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Traiter une matrice de donnees vide.</div>
+<div class="example-title">Traiter une matrice de données vide.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">idx = dbscan(zeros(0, 2), 1, 2)</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>

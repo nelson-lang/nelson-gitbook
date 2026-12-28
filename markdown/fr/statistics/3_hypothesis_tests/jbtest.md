@@ -1,6 +1,6 @@
 # jbtest
 
-Test de normalite de Jarque-Bera.
+Test de normalité de Jarque-Bera.
 
 ## 📝 Syntaxe
 
@@ -12,9 +12,9 @@ Test de normalite de Jarque-Bera.
 ## 📄 Description
 
 
-<b>jbtest</b> effectue un test de normalite de Jarque-Bera avec moyenne et variance inconnues. Les observations <b>NaN</b> sont omises. 
+<b>jbtest</b> effectue un test de normalité de Jarque-Bera avec moyenne et variance inconnues. Les observations <b>NaN</b> sont omises. 
 
-L'argument optionnel <b>alpha</b> definit le niveau de signification. L'argument optionnel <b>mctol</b> est accepte pour la compatibilite de syntaxe; cette implementation utilise l'approximation deterministe du chi-carre.
+L'argument optionnel <b>alpha</b> définit le niveau de signification. L'argument optionnel <b>mctol</b> est accepté pour la compatibilité de syntaxe; cette implémentation utilise l'approximation déterministe du chi-carré.
 
 ## 💡 Exemple
 

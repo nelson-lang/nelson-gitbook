@@ -12,10 +12,10 @@ Filtre de lissage Savitzky-Golay.
 
 == Argument d'entrée
 
-/ X: signal d'entree.
+/ X: signal d'entrée.
 / K: ordre polynomial.
 / F: longueur de trame.
-/ W: vecteur de poids positifs. Utiliser \[\] pour les poids par defaut.
+/ W: vecteur de poids positifs. Utiliser \[\] pour les poids par défaut.
 / DIM: dimension sur laquelle appliquer le filtre.
 
 == Argument de sortie
@@ -24,7 +24,7 @@ Filtre de lissage Savitzky-Golay.
 
 == Description
 
-#strong[sgolayfilt]; lisse les donnees avec des coefficients FIR Savitzky-Golay.
+#strong[sgolayfilt]; lisse les données avec des coefficients FIR Savitzky-Golay.
 
 
 == Exemple

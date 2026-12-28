@@ -2,7 +2,7 @@
 
 = evalclusters <statistics:7_clustering_anomaly_detection.evalclusters>
 
-Evaluer des solutions de clustering.
+Évaluer des solutions de clustering.
 
 == Syntaxe
 
@@ -11,9 +11,9 @@ Evaluer des solutions de clustering.
 
 == Description
 
-#strong[evalclusters]; evalue des solutions de clustering pour les lignes de #strong[X];.
+#strong[evalclusters]; évalue des solutions de clustering pour les lignes de #strong[X];.
 
- Les criteres pris en charge sont silhouette, CalinskiHarabasz et DaviesBouldin. L'entree de clustering peut etre une matrice d'etiquettes, kmeans, linkage ou un handle de fonction. Le resultat est une structure avec les proprietes d'evaluation.
+ Les critères pris en charge sont silhouette, CalinskiHarabasz et DaviesBouldin. L'entrée de clustering peut être une matrice d'étiquettes, kmeans, linkage ou un handle de fonction. Le résultat est une structure avec les propriétés d'évaluation.
 
 
 == Exemples

@@ -1,6 +1,6 @@
 # griddata
 
-Interpolation de donnees dispersees
+Interpolation de données dispersées
 
 ## 📝 Syntaxe
 
@@ -13,11 +13,11 @@ Interpolation de donnees dispersees
 ## 📄 Description
 
 
-<b>griddata</b> interpole des echantillons disperses aux coordonnees de requete.
+<b>griddata</b> interpole des échantillons dispersés aux coordonnées de requête.
 
 ## 💡 Exemple
 
-Interpolation lineaire de donnees dispersees planes.
+Interpolation linéaire de données dispersées planes.
 
 ```matlab
 x = [0; 1; 1; 0];

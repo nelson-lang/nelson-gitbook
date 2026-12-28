@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">candexch</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Selection D-optimale de lignes depuis un ensemble candidat.</div></div>
+<div class="section syntax-section"><div class="subtitle">Sélection D-optimale de lignes depuis un ensemble candidat.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -37,11 +37,11 @@ rlist = candexch(C, nrows, 'Name', value)
 </tr>
 <tr>
 <td class="param-name">C</td>
-<td>matrice candidate. Chaque ligne represente un essai candidat.</td>
+<td>matrice candidate. Chaque ligne représente un essai candidat.</td>
 </tr>
 <tr>
 <td class="param-name">nrows</td>
-<td>entier positif indiquant le nombre de lignes a selectionner.</td>
+<td>entier positif indiquant le nombre de lignes à sélectionner.</td>
 </tr>
 </table>
 </div>
@@ -55,7 +55,7 @@ rlist = candexch(C, nrows, 'Name', value)
 </tr>
 <tr>
 <td class="param-name">rlist</td>
-<td>indices des lignes selectionnees dans C.</td>
+<td>indices des lignes sélectionnées dans C.</td>
 </tr>
 </table>
 </div>
@@ -63,15 +63,15 @@ rlist = candexch(C, nrows, 'Name', value)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>candexch</b> selectionne des lignes dans une matrice candidate avec une recherche par echange de lignes qui ameliore le determinant de X' * X.</p>
-    <p>Les options nom-valeur prises en charge sont 'AvoidDuplicates', 'Display', 'InitialDesign', 'MaxIterations', 'Options', 'FixedRows' et 'NumTries'. Les champs d'options paralleles sont acceptes et l'execution reste serie.</p>
+    <p><b>candexch</b> sélectionne des lignes dans une matrice candidate avec une recherche par échange de lignes qui améliore le déterminant de X' * X.</p>
+    <p>Les options nom-valeur prises en charge sont 'AvoidDuplicates', 'Display', 'InitialDesign', 'MaxIterations', 'Options', 'FixedRows' et 'NumTries'. Les champs d'options parallèles sont acceptés et l'exécution reste série.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Selectionner deux lignes dans un ensemble candidat.</div>
+<div class="example-title">Sélectionner deux lignes dans un ensemble candidat.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">C = [ones(4, 1) (0:3)'];
 rlist = candexch(C, 2, 'Display', 'off', 'AvoidDuplicates', true)</code></pre>

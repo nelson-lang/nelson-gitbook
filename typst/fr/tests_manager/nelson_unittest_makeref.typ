@@ -2,7 +2,7 @@
 
 = nelson.unittest.makeref <tests_manager:nelson_unittest_makeref>
 
-Creer un fichier de reference pour un test.
+Créer un fichier de référence pour un test.
 
 == Syntaxe
 
@@ -10,15 +10,15 @@ Creer un fichier de reference pour un test.
 
 == Argument d'entrée
 
-/ filename: fichier de test utilise pour creer la sortie de reference.
+/ filename: fichier de test utilisé pour créer la sortie de référence.
 
 == Argument de sortie
 
-/ status: true si le fichier de reference a ete cree correctement.
+/ status: true si le fichier de référence a été créé correctement.
 
 == Description
 
-#strong[nelson.unittest.makeref]; cree le fichier de reference utilise par les tests a reference. #strong[test\_makeref]; est l'alias de compatibilite.
+#strong[nelson.unittest.makeref]; crée le fichier de référence utilisé par les tests a référence. #strong[test\_makeref]; est l'alias de compatibilité.
 
 
 == Voir aussi

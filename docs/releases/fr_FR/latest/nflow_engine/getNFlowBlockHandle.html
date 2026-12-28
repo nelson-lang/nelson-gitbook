@@ -82,7 +82,7 @@ h = getNFlowBlockHandle(path, load)
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">new_system('demo');
-add_block('nflow/math/gain', 'demo/Gain');
+add_block('nflow/math/Gain', 'demo/Gain');
 h = getNFlowBlockHandle('demo/Gain')
 missing = getNFlowBlockHandle('demo/None')
 get_param(h, 'BlockType')

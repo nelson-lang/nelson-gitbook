@@ -1,6 +1,6 @@
 # bwselect
 
-Selectionne des objets binaires connexes.
+Sélectionne des objets binaires connexes.
 
 ## 📝 Syntaxe
 
@@ -10,24 +10,24 @@ Selectionne des objets binaires connexes.
 
 ## 📥 Argument d'entrée
 
-- BW - Image binaire d'entree. Les valeurs non nulles sont traitees comme true.
-- c - Coordonnees de colonnes des points de requete.
-- r - Coordonnees de lignes des points de requete.
-- conn - Connectivite, 4 ou 8.
+- BW - Image binaire d'entrée. Les valeurs non nulles sont traitées comme true.
+- c - Coordonnées de colonnes des points de requête.
+- r - Coordonnées de lignes des points de requête.
+- conn - Connectivité, 4 ou 8.
 
 ## 📤 Argument de sortie
 
-- BW2 - Image logique contenant les composantes connexes selectionnees.
-- idx - Indices lineaires des pixels true dans BW2.
+- BW2 - Image logique contenant les composantes connexes sélectionnées.
+- idx - Indices linéaires des pixels true dans BW2.
 
 ## 📄 Description
 
 
-Selectionne les composantes connexes d une image binaire 2-D qui contiennent au moins un point de requete. Les coordonnees sont passees sous forme de colonnes c et lignes r. Les connectivites prises en charge sont 4 et 8.
+Sélectionne les composantes connexes d une image binaire 2-D qui contiennent au moins un point de requête. Les coordonnées sont passées sous forme de colonnes c et lignes r. Les connectivités prises en charge sont 4 et 8.
 
 ## 💡 Exemple
 
-Selectionner un objet dans une image binaire
+Sélectionner un objet dans une image binaire
 
 ```matlab
 BW=false(64,64); BW(10:26,8:24)=true; BW(36:56,38:58)=true;

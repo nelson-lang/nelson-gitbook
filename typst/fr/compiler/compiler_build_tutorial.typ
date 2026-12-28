@@ -11,24 +11,24 @@ Tutoriel : construire des applications avec et sans console.
 
 == Description
 
-Executer les trois blocs dans l'ordre, dans la meme session. Cet exemple construit une application a plusieurs fonctions et embarque son fichier factor.txt. Chaque executable affiche TUTORIAL\_RESULT\=30 pour l'entree 5.
+Exécuter les trois blocs dans l'ordre, dans la même session. Cet exemple construit une application a plusieurs fonctions et embarque son fichier factor.txt. Chaque exécutable affiche TUTORIAL\_RESULT\=30 pour l'entrée 5.
 
- L'application avec console est native a la plateforme courante. Sous Windows, la seconde construction cree un executable distinct du sous-systeme Windows, sans demander de services graphiques pour cet exemple numerique.
+ L'application avec console est native a la plateforme courante. Sous Windows, la seconde construction crée un exécutable distinct du sous-système Windows, sans demander de services graphiques pour cet exemple numérique.
 
- Chaque dossier de sortie contient un executable, readme.txt et le rapport de construction buildresult.json, pas de runtime ni d'installateur. Results.Files contient l'executable et readme.txt, ainsi que le .nca pour la variante externe. Distribuer ce dernier a cote de son executable, avec le meme nom de base. Le dernier bloc choisit l'installation Nelson courante comme runtime compatible. Sur une autre machine, installer un runtime compatible et definir NELSONC\_RUNTIME\_ROOT vers sa racine.
+ Chaque dossier de sortie contient un exécutable, readme.txt et le rapport de construction buildresult.json, pas de runtime ni d'installateur. Results.Files contient l'exécutable et readme.txt, ainsi que le .nca pour la variante externe. Distribuer ce dernier à cote de son exécutable, avec le même nom de base. Le dernier bloc choisit l'installation Nelson courante comme runtime compatible. Sur une autre machine, installer un runtime compatible et définir NELSONC\_RUNTIME\_ROOT vers sa racine.
 
- RuntimeDependencies.Required est l'inventaire capture des fichiers runtime ; le consulter ne les copie pas. Le code applicatif retenu et factor.txt sont deja dans l'executable ou son archive externe : le dossier source copie n'est pas requis a l'execution.
+ RuntimeDependencies.Required est l'inventaire capture des fichiers runtime ; le consulter ne les copie pas. Le code applicatif retenu et factor.txt sont déjà dans l'exécutable ou son archive externe : le dossier source copie n'est pas requis à l'exécution.
 
- Les effets des options restantes restent a implementer. Les installateurs Windows d'applications et de runtime minimal partage sont decrits dans compiler\_installer\_tutorial et compiler\_runtime\_tutorial. Le mode ncc avec runtime adjacent est decrit dans compiler\_standalone\_tutorial.
+ Les effets des options restantes restent à implémenter. Les installateurs Windows d'applications et de runtime minimal partage sont décrits dans compiler\_installer\_tutorial et compiler\_runtime\_tutorial. Le mode ncc avec runtime adjacent est décrit dans compiler\_standalone\_tutorial.
 
- TreatInputsAsNumeric transmet l'entree 5 comme un double a app\_entry. L'exemple fourni accepte aussi le texte lorsque l'option est false. Une entree numerique invalide donne NaN ; les applications doivent valider leurs entrees avant le calcul.
+ TreatInputsAsNumeric transmet l'entrée 5 comme un double a app\_entry. L'exemple fourni accepte aussi le texte lorsque l'option est false. Une entrée numérique invalide donne NaN ; les applications doivent valider leurs entrées avant le calcul.
 
- SupportPackages filtre les dependances nmm installees ; cet exemple utilise none car ses sources ne requierent aucun paquet externe.
+ SupportPackages filtre les dépendances nmm installées ; cet exemple utilise none car ses sources ne requièrent aucun paquet externe.
 
 
 == Exemples
 
-1. Preparer les fichiers source
+1. Préparer les fichiers source
 
 ``````matlab
 ncc('--help');
@@ -42,7 +42,7 @@ for name = {'app_entry.m', 'helper_value.m', 'factor.txt', 'app_icon.png'}
 end
 ``````
 
-2. Construire et inspecter les resultats
+2. Construire et inspecter les résultats
 
 ``````matlab
 options = compiler.build.StandaloneApplicationOptions(fullfile(source, 'app_entry.m'), ...
@@ -72,7 +72,7 @@ if ispc()
 end
 ``````
 
-3. Executer avec un runtime installe
+3. Exécuter avec un runtime installé
 
 ``````matlab
 previousRuntime = getenv('NELSONC_RUNTIME_ROOT');

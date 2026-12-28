@@ -2,7 +2,7 @@
 
 = isbetween <time:4_date_arithmetic_ranges.isbetween>
 
-Teste si des valeurs datetime appartiennent a un intervalle.
+Teste si des valeurs datetime appartiennent à un intervalle.
 
 == Syntaxe
 
@@ -11,7 +11,7 @@ Teste si des valeurs datetime appartiennent a un intervalle.
 
 == Argument d'entrée
 
-/ inputs: Valeurs date et bornes inferieure\/superieure, avec type d intervalle optionnel: closed, open, openleft, openright, \[\], (), (\] ou \[).
+/ inputs: Valeurs date et bornes inférieure\/supérieure, avec type d intervalle optionnel: closed, open, openleft, openright, \[\], (), (\] ou \[).
 
 == Argument de sortie
 
@@ -19,9 +19,9 @@ Teste si des valeurs datetime appartiennent a un intervalle.
 
 == Description
 
-Teste si des valeurs datetime appartiennent a un intervalle.
+Teste si des valeurs datetime appartiennent à un intervalle.
 
- L intervalle par defaut est ferme. Les entrees compatibles date sont converties avec datenum avant comparaison.
+ L intervalle par défaut est fermé. Les entrées compatibles date sont converties avec datenum avant comparaison.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

@@ -1,6 +1,6 @@
 # bootstrp
 
-Echantillonnage bootstrap.
+Échantillonnage bootstrap.
 
 ## 📝 Syntaxe
 
@@ -11,19 +11,19 @@ Echantillonnage bootstrap.
 
 ## 📥 Argument d'entrée
 
-- nboot - entier positif indiquant le nombre d'echantillons bootstrap.
-- bootfun - fonction appliquee a chaque echantillon bootstrap. Utilisez une valeur vide pour retourner seulement les indices.
-- d - vecteur ou matrice numerique ou logique. Les lignes sont tirees avec remise.
+- nboot - entier positif indiquant le nombre d'échantillons bootstrap.
+- bootfun - fonction appliquée à chaque échantillon bootstrap. Utilisez une valeur vide pour retourner seulement les indices.
+- d - vecteur ou matrice numérique ou logique. Les lignes sont tirées avec remise.
 
 ## 📤 Argument de sortie
 
-- bootstat - statistiques bootstrap, une ligne par echantillon.
-- bootsam - indices tires, une colonne par echantillon bootstrap.
+- bootstat - statistiques bootstrap, une ligne par échantillon.
+- bootsam - indices tires, une colonne par échantillon bootstrap.
 
 ## 📄 Description
 
 
-<b>bootstrp</b> tire des echantillons bootstrap avec le generateur aleatoire de Nelson et applique une fonction statistique a chaque echantillon.
+<b>bootstrp</b> tire des échantillons bootstrap avec le générateur aléatoire de Nelson et applique une fonction statistique à chaque échantillon.
 
 ## Fonction(s) utilisée(s)
 

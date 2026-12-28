@@ -1,6 +1,6 @@
 # thetaticks
 
-Definit ou retourne les graduations angulaires des axes polaires.
+Définit ou retourne les graduations angulaires des axes polaires.
 
 ## 📝 Syntaxe
 
@@ -13,27 +13,27 @@ Definit ou retourne les graduations angulaires des axes polaires.
 
 ## 📥 Argument d'entrée
 
-- values - Vecteur numerique de valeurs de graduation angulaire en degres.
-- 'auto' - Active la selection automatique des graduations et etiquettes angulaires.
+- values - Vecteur numérique de valeurs de graduation angulaire en degrés.
+- 'auto' - Active la sélection automatique des graduations et étiquettes angulaires.
 - 'manual' - Conserve les valeurs courantes de graduations angulaires.
 - 'mode' - Retourne le mode des graduations angulaires.
 - ax - Axes polaire cible.
 
 ## 📤 Argument de sortie
 
-- ticks - Vecteur ligne numerique de valeurs de graduation angulaire en degres.
+- ticks - Vecteur ligne numérique de valeurs de graduation angulaire en degrés.
 - m - 'auto' ou 'manual'.
 
 ## 📄 Description
 
 
-<b>thetaticks</b> retourne ou definit les valeurs des graduations angulaires de l'axes polaire courant. Les valeurs sont exprimees en degres. 
+<b>thetaticks</b> retourne ou définit les valeurs des graduations angulaires de l'axes polaire courant. Les valeurs sont exprimées en degrés. 
 
-La definition de valeurs numeriques passe le mode a <b>manual</b>. Si les etiquettes angulaires sont en mode automatique, elles sont regenerees depuis les nouvelles valeurs.
+La définition de valeurs numériques passe le mode a <b>manual</b>. Si les étiquettes angulaires sont en mode automatique, elles sont régénérées depuis les nouvelles valeurs.
 
 ## 💡 Exemple
 
-Definir les graduations angulaires.
+Définir les graduations angulaires.
 
 ```matlab
 

@@ -35,7 +35,9 @@ Check for the existence.
 
 <b>7</b> is a directory 
 
-<b>8</b> is a class
+<b>8</b> is a class 
+
+A file name with its extension, such as 'cos.m', is also searched on the path. With 'file', a directory returns <b>7</b>.
 
 ## 💡 Example
 

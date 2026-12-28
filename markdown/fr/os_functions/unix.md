@@ -1,6 +1,6 @@
 # unix
 
-Executer des commandes avec l'interpreteur du systeme d'exploitation.
+Exécuter des commandes avec l'interpréteur du système d'exploitation.
 
 ## 📝 Syntaxe
 
@@ -10,22 +10,22 @@ Executer des commandes avec l'interpreteur du systeme d'exploitation.
 
 ## 📥 Argument d'entrée
 
-- command - chaine scalaire ou vecteur de caracteres : commande a executer dans l'interpreteur du systeme d'exploitation.
-- commands - tableau de chaines ou cellule de vecteurs de caracteres executes comme plusieurs commandes.
-- timeouts - scalaire ou vecteur de durees maximales en secondes.
+- command - chaîne scalaire ou vecteur de caractères : commande à exécuter dans l'interpréteur du système d'exploitation.
+- commands - tableau de chaînes ou cellule de vecteurs de caractères exécutés comme plusieurs commandes.
+- timeouts - scalaire ou vecteur de durées maximales en secondes.
 
 ## 📤 Argument de sortie
 
-- status - code de sortie entier renvoye par la commande.
+- status - code de sortie entier renvoyé par la commande.
 - output - texte capture depuis la sortie de la commande.
-- duration - duree d'execution en millisecondes.
+- duration - durée d'exécution en millisecondes.
 
 ## 📄 Description
 
 
-unix execute une commande ou une collection de commandes via l'interpreteur du systeme d'exploitation et renvoie les codes de sortie. 
+unix exécute une commande ou une collection de commandes via l'interpréteur du système d'exploitation et renvoie les codes de sortie. 
 
-Avec des sorties, Nelson peut aussi renvoyer les textes produits et les durees d'execution. unix suit le meme modele d'execution que system.
+Avec des sorties, Nelson peut aussi renvoyer les textes produits et les durées d'exécution. unix suit le même modèle d'exécution que system.
 
 ## Fonction(s) utilisée(s)
 
@@ -35,7 +35,7 @@ Avec des sorties, Nelson peut aussi renvoyer les textes produits et les durees d
 
 ## 💡 Exemple
 
-Executer une commande shell et capturer sa sortie.
+Exécuter une commande shell et capturer sa sortie.
 
 ```matlab
 [status, output] = unix('echo Nelson')

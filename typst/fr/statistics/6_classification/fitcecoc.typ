@@ -13,9 +13,9 @@ Ajuste un classifieur multiclasses par codes correcteurs d'erreurs.
 
 == Description
 
-#strong[fitcecoc]; cree un objet #strong[ClassificationECOC]; a partir de predicteurs numeriques #strong[X]; et d'etiquettes de classes #strong[Y];.
+#strong[fitcecoc]; crée un objet #strong[ClassificationECOC]; à partir de prédicteurs numériques #strong[X]; et d'étiquettes de classes #strong[Y];.
 
- Le classifieur actuel utilise des apprenants binaires #strong[fitcsvm]; un-contre-un. Les arguments nom-valeur incluent #strong[ClassNames];, #strong[KernelFunction];, #strong[KernelScale];, #strong[PolynomialOrder];, #strong[BoxConstraint];, #strong[Standardize];, #strong[IterationLimit]; et #strong[Tolerance];.
+ Le classifieur actuel utilise des apprenants binaires #strong[fitcsvm]; un-contre-un. Les arguments nom-valeur incluent #strong[ClassNames];, #strong[KernelFunction];, #strong[KernelScale];, #strong[PolynomialOrder];, #strong[BoxConstraint];, #strong[Standardize];, #strong[IterationLimit]; et #strong[Tolérance];.
 
 
 == Exemple

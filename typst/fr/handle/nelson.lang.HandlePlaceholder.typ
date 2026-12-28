@@ -14,26 +14,26 @@ Classe handle de remplacement pour les cibles absentes.
 
 == Description
 
-#strong[nelson.lang.HandlePlaceholder]; est une classe handle concrete utilisee quand une API doit retourner un handle mais qu'aucune cible vivante n'est disponible.
+#strong[nelson.lang.HandlePlaceholder]; est une classe handle concrete utilisée quand une API doit retourner un handle mais qu'aucune cible vivante n'est disponible.
 
- Un objet placeholder cree par le constructeur est un handle valide normal jusqu'a sa suppression.
+ Un objet placeholder créé par le constructeur est un handle valide normal jusqu'a sa suppression.
 
- Une reference faible sans cible affectee retourne un handle invalide dont la classe est #strong[nelson.lang.HandlePlaceholder];.
+ Une référence faible sans cible affectée retourne un handle invalide dont la classe est #strong[nelson.lang.HandlePlaceholder];.
 
- La classe ne definit pas de proprietes ni de methodes utilisateur au-dela des operations communes aux handles.
+ La classe ne définit pas de propriétés ni de méthodes utilisateur au-dela des opérations communes aux handles.
 
  Utiliser cette classe comme classe handle neutre quand la classe de la cible originale est inconnue ou sans importance.
 
- Un objet placeholder construit et un handle placeholder invalide sont deux valeurs differentes. L'objet construit est valide jusqu'a sa suppression; un handle placeholder invalide n'est jamais valide.
+ Un objet placeholder construit et un handle placeholder invalide sont deux valeurs différentes. L'objet construit est validé jusqu'a sa suppression; un handle placeholder invalide n'est jamais validé.
 
- Les handles placeholder peuvent etre verifies avec #strong[isvalid];, compares par nom de classe avec #strong[class];, et utilises partout ou un placeholder handle generique est approprie.
+ Les handles placeholder peuvent être vérifiés avec #strong[isvalid];, comparés par nom de classe avec #strong[class];, et utilisés partout où un placeholder handle générique est approprié.
 
- La classe est volontairement vide. Ce n'est pas un conteneur de donnees utilisateur.
+ La classe est volontairement vide. Ce n'est pas un conteneur de données utilisateur.
 
 
 == Exemples
 
-Creer et supprimer un handle placeholder.
+Créer et supprimer un handle placeholder.
 
 ``````matlab
 p = nelson.lang.HandlePlaceholder();
@@ -43,7 +43,7 @@ delete(p)
 isvalid(p)
 ``````
 
-Examiner le handle retourne par defaut par une reference faible vide.
+Examiner le handle retourné par défaut par une référence faible vide.
 
 ``````matlab
 w = nelson.lang.WeakReference();

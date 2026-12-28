@@ -1,6 +1,6 @@
 # ymd
 
-Separe les valeurs datetime en composants annee, mois et jour.
+Sépare les valeurs datetime en composants année, mois et jour.
 
 ## 📝 Syntaxe
 
@@ -8,16 +8,16 @@ Separe les valeurs datetime en composants annee, mois et jour.
 
 ## 📥 Argument d'entrée
 
-- inputs - Valeurs datetime, numeros de date serie ou entrees compatibles date.
+- inputs - Valeurs datetime, numéros de date série ou entrées compatibles date.
 
 ## 📤 Argument de sortie
 
-- output - Trois tableaux double contenant annee, mois et jour.
+- output - Trois tableaux double contenant année, mois et jour.
 
 ## 📄 Description
 
 
-Separe les valeurs datetime en composants annee, mois et jour. 
+Sépare les valeurs datetime en composants année, mois et jour. 
 
 ymd est un raccourci autour de l extraction de vecteur date pour les composants calendaires. 
 

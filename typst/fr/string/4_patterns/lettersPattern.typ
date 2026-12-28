@@ -2,7 +2,7 @@
 
 = lettersPattern <string:4_patterns.lettersPattern>
 
-Motif pour les caracteres alphabetiques.
+Motif pour les caractères alphabétiques.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Motif pour les caracteres alphabetiques.
 
 == Description
 
-#strong[lettersPattern]; Motif pour les caracteres alphabetiques.
+#strong[lettersPattern]; Motif pour les caractères alphabétiques.
 
 
 == Exemple

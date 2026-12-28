@@ -1,6 +1,6 @@
 # events
 
-Renvoie les noms des evenements d'un objet ou d'une classe classdef.
+Renvoie les noms des événements d'un objet ou d'une classe classdef.
 
 ## 📝 Syntaxe
 
@@ -12,26 +12,26 @@ Renvoie les noms des evenements d'un objet ou d'une classe classdef.
 
 - obj - un objet classdef ou handle
 - objArray - un tableau d'objets classdef ou de handles
-- className - un nom de classe sous forme de chaine, y compris les noms qualifies par paquet
+- className - un nom de classe sous forme de chaîne, y compris les noms qualifiés par paquet
 
 ## 📤 Argument de sortie
 
-- c - un tableau (cell) de chaines
+- c - un tableau (cell) de chaînes
 
 ## 📄 Description
 
 
-<b>events</b> renvoie les noms des evenements publics declares par une classe classdef. 
+<b>events</b> renvoie les noms des événements publics déclarés par une classe classdef. 
 
-Les evenements caches et les evenements avec un acces d'ecoute non public sont omis de la liste retournee. 
+Les événements caches et les événements avec un accès d'écoute non public sont omis de la liste retournée. 
 
-Pour les tableaux d'objets classdef, <b>events</b> renvoie les evenements de la classe des elements. 
+Pour les tableaux d'objets classdef, <b>events</b> renvoie les événements de la classe des éléments. 
 
-Les classes handle exposent aussi l'evenement <b>ObjectBeingDestroyed</b>.
+Les classes handle exposent aussi l'événement <b>ObjectBeingDestroyed</b>.
 
 ## 💡 Exemple
 
-Lister les evenements declares par un tableau de handles classdef.
+Lister les événements déclarés par un tableau de handles classdef.
 
 ```matlab
 clear classes
@@ -54,7 +54,7 @@ delete([a, b])
 
 | Version | 📄 Description     |
 | ------- | --------------- |
-| 2.0.0   | support classdef ajoute |
+| 2.0.0   | support classdef ajouté |
 | 2.0.0   | support des tableaux d'objets classdef documente |
 
 <!--

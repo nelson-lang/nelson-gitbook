@@ -13,9 +13,9 @@ Ajuste un classifieur par k plus proches voisins.
 
 == Description
 
-#strong[fitcknn]; cree un objet #strong[ClassificationKNN]; a partir des predicteurs numeriques #strong[X]; et des etiquettes de classe #strong[Y];.
+#strong[fitcknn]; crée un objet #strong[ClassificationKNN]; à partir des prédicteurs numériques #strong[X]; et des étiquettes de classe #strong[Y];.
 
- Les arguments nom-valeur incluent #strong[NumNeighbors];, #strong[Distance];, #strong[DistanceWeight];, #strong[Standardize];, #strong[P];, #strong[Scale]; et #strong[ClassNames];. La prediction utilise la recherche native des plus proches voisins et retourne des scores de classe normalises.
+ Les arguments nom-valeur incluent #strong[NumNeighbors];, #strong[Distance];, #strong[DistanceWeight];, #strong[Standardize];, #strong[P];, #strong[Scale]; et #strong[ClassNames];. La prédiction utilise la recherche native des plus proches voisins et retourne des scores de classe normalises.
 
 
 == Exemple

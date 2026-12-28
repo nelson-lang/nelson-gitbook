@@ -8,17 +8,17 @@ Fonction de masse de Poisson
 
 ## 📥 Argument d'entrée
 
-- x - tableau numerique reel.
-- lambda - parametre de taux non negatif.
+- x - tableau numérique réel.
+- lambda - paramètre de taux non négatif.
 
 ## 📤 Argument de sortie
 
-- y - valeurs de masse de probabilite.
+- y - valeurs de masse de probabilité.
 
 ## 📄 Description
 
 
-<b>poisspdf</b> calcule les valeurs de masse de probabilite de Poisson.
+<b>poisspdf</b> calcule les valeurs de masse de probabilité de Poisson.
 
 ## 💡 Exemple
 

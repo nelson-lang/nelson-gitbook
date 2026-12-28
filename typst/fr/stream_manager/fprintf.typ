@@ -18,7 +18,7 @@
 
 == Argument de sortie
 
-/ R: un entier : nombre d'octets ecrits dans un fichier, ou nombre de caracteres visibles affiches a l'ecran.
+/ R: un entier : nombre d'octets écrits dans un fichier, ou nombre de caractères visibles affichés a l'écran.
 
 == Description
 
@@ -30,7 +30,7 @@
 
  Si fid vaut 2, la sortie est redirigée vers stderr.
 
- Lorsque la sortie est envoyee a l'ecran, les sequences d'echappement ANSI SGR peuvent styliser le texte : gras, italique, souligne, barre, couleurs de premier plan et couleurs d'arriere-plan. Ces sequences sont interpretees pour l'affichage stdout et stderr, mais elles sont ecrites telles quelles lorsque la sortie est envoyee dans un fichier.
+ Lorsque la sortie est envoyée a l'écran, les séquences d'échappement ANSI SGR peuvent styliser le texte : gras, italique, souligne, barre, couleurs de premier plan et couleurs d'arrière-plan. Ces séquences sont interprétées pour l'affichage stdout et stderr, mais elles sont écrites telles quelles lorsque la sortie est envoyée dans un fichier.
 
  Le paramètre #strong[format]; suit la syntaxe C de #strong[fprintf];.
 
@@ -43,8 +43,8 @@
   [Integer signed], [%d], [base 10], 
   [Integer unsigned], [%u], [base 10], 
   [Integer], [%o], [Octal (base 8)], 
-  [Integer], [%x], [Hexadecimal (lowercase)], 
-  [Integer], [%X], [Hexadecimal (uppercase)], 
+  [Integer], [%x], [Hexadécimal (lowercase)], 
+  [Integer], [%X], [Hexadécimal (uppercase)], 
   [Floating-point number], [%f], [Fixed-point notation], 
   [Floating-point number], [%e], [Exponential notation (lowercase)], 
   [Floating-point number], [%E], [Exponential notation (uppercase)], 
@@ -74,14 +74,14 @@ fprintf(1, 'an value %g.', pi);
 fprintf(2, "an value %g.", pi);
 ``````
 
-Afficher du texte stylise avec des sequences d'echappement ANSI SGR
+Afficher du texte stylise avec des séquences d'échappement ANSI SGR
 
 ``````matlab
 esc = char(27);
 fprintf([esc, '[1;34mTexte bleu gras', esc, '[0m\n']);
 ``````
 
-Afficher du texte truecolor avec des sequences d'echappement ANSI SGR
+Afficher du texte truecolor avec des séquences d'échappement ANSI SGR
 
 ``````matlab
 esc = char(27);
@@ -125,7 +125,7 @@ fprintf(1, ' %d %%', 10)
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
-  [2.0.0], [Les sequences d'echappement ANSI SGR sont rendues pour la sortie ecran.],
+  [2.0.0], [Les séquences d'échappement ANSI SGR sont rendues pour la sortie écran.],
 )
 
 // Auteur: Allan CORNET

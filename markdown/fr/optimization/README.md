@@ -22,13 +22,13 @@ Les algorithmes fournis sont des méthodes numériques denses déterministes pou
 - [fzero](fzero.md) - Zéro d'une fonction scalaire.
 - [intlinprog](intlinprog.md) - Programmation linéaire mixte en nombres entiers.
 - [linprog](linprog.md) - Programmation linéaire.
-- [lsqcurvefit](lsqcurvefit.md) - Ajustement de courbe par moindres carres.
+- [lsqcurvefit](lsqcurvefit.md) - Ajustement de courbe par moindres carrés.
 - [lsqnonlin](lsqnonlin.md) - Moindres carrés non linéaires.
 - [lsqnonneg](lsqnonneg.md) - Moindres carrés linéaires non négatifs.
 - [optim.options.SolverOptions](optim.options.SolverOptions.md) - Objet d'options de solveur.
 - [optim.problemdef.OptimizationConstraint](optim.problemdef.OptimizationConstraint.md) - Contraintes d'optimisation.
 - [optim.problemdef.OptimizationExpression](optim.problemdef.OptimizationExpression.md) - Expression d'optimisation.
-- [optim.problemdef.OptimizationProblem](optim.problemdef.OptimizationProblem.md) - Objet probleme d'optimisation.
+- [optim.problemdef.OptimizationProblem](optim.problemdef.OptimizationProblem.md) - Objet problème d'optimisation.
 - [optim.problemdef.OptimizationVariable](optim.problemdef.OptimizationVariable.md) - Variable pour expressions d'optimisation.
 - [optimconstr](optimconstr.md) - Créer une contrainte d'optimization.
 - [optimexpr](optimexpr.md) - Créer une expression d'optimization.

@@ -2,7 +2,7 @@
 
 = makima <special_functions:makima>
 
-Interpolation cubique d'Akima modifiee.
+Interpolation cubique d'Akima modifiée.
 
 == Syntaxe
 
@@ -11,20 +11,20 @@ Interpolation cubique d'Akima modifiee.
 
 == Argument d'entrée
 
-/ x: Points d'echantillonnage.
-/ y: Valeurs d'echantillonnage.
-/ xq: Points de requete.
+/ x: Points d'échantillonnage.
+/ y: Valeurs d'échantillonnage.
+/ xq: Points de requête.
 
 == Argument de sortie
 
-/ yq: Valeurs interpolees.
+/ yq: Valeurs interpolées.
 / pp: Structure polynomiale par morceaux.
 
 == Description
 
-#strong[makima]; est une fonction de commodite pour l'interpolation d'Akima modifiee en une dimension.
+#strong[makima]; est une fonction de commodité pour l'interpolation d'Akima modifiée en une dimension.
 
- Avec deux entrees, elle retourne une structure polynomiale par morceaux evaluable avec #strong[ppval];.
+ Avec deux entrées, elle retourne une structure polynomiale par morceaux evaluable avec #strong[ppval];.
 
 
 == Exemple

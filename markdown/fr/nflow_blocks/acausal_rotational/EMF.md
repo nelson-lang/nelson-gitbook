@@ -4,7 +4,7 @@
 <p align="center">
 <img src="EMF.svg" width="192"/>
 </p>
-Convertisseur electromecanique (moteur/generateur) : force contre-electromotrice v = k w, couple tau = k i.
+Convertisseur électromécanique (moteur/générateur) : force contre-électromotrice v = k w, couple tau = k i.
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Convertisseur electromecanique (moteur/generateur) : force contre-electromotrice
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 3 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+- broches physiques - 3 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ Convertisseur electromecanique (moteur/generateur) : force contre-electromotrice
 ## 📄 Description
 
 
-Composant acausal (Rotation (acausal)). Convertisseur electromecanique (moteur/generateur) : force contre-electromotrice v = k w, couple tau = k i. 
+Composant acausal (Rotation (acausal)). Convertisseur électromécanique (moteur/générateur) : force contre-électromotrice v = k w, couple tau = k i. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Rotation (acausal) | 
+| Bibliothèque | Rotation (acausal) | 
 | Type | <code>EMF</code> | 
-| Libelle | EMF | 
-| Solveur | Abaisse vers <code>mechanicalTranslationalIsland</code>. Solveur de reference <code>dae</code> (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | EMF | 
+| Solveur | Abaisse vers <code>mechanicalTranslationalIsland</code>. Solveur de référence <code>dae</code> (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_rotational/library.json`
  

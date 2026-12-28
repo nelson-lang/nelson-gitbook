@@ -25,6 +25,7 @@
 <span class="syntax-icon">📝</span>Syntax</div>
 <pre class="syntax-block"><code class="language-matlab">imin = intmin()
 imin = intmin(classname)
+imin = intmin('like', p)
 </code></pre>
 </div>
 <div class="section">
@@ -38,6 +39,10 @@ imin = intmin(classname)
 <tr>
 <td class="param-name">classname</td>
 <td>a string: by default: int32</td>
+</tr>
+<tr>
+<td class="param-name">p</td>
+<td>an integer array whose class is given to the result.</td>
 </tr>
 </table>
 </div>
@@ -86,6 +91,7 @@ imin = intmin(classname)
     <p>
       'uint64'
     </p>
+    <p><b>intmin('like', p)</b> returns the value for the integer class of <b>p</b>.</p>
   </div>
 </div>
 <div class="section">
@@ -120,6 +126,10 @@ res = class(C)</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>'like' form added.</td>
 </tr>
 </table>
 </div>

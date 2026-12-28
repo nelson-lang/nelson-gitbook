@@ -30,6 +30,7 @@ R = mean(M, d, t)
 R = mean(M, 'all', t)
 R = mean(M, d, t, f)
 R = mean(M, 'all', t, f)
+R = mean(M, vecdim, t, f)
 </code></pre>
 </div>
 <div class="section">
@@ -47,6 +48,10 @@ R = mean(M, 'all', t, f)
 <tr>
 <td class="param-name">d</td>
 <td>dimension le long de laquelle opérer : scalaire entier positif.</td>
+</tr>
+<tr>
+<td class="param-name">vecdim</td>
+<td>vecteur d'entiers positifs : dimensions selon lesquelles opérer.</td>
 </tr>
 <tr>
 <td class="param-name">t</td>
@@ -85,6 +90,9 @@ R = mean(M, 'all', t, f)
     <p>où</p>
     <span class="math display">$$n$$</span>
     <p>est le nombre d'éléments.</p>
+    <p>
+      <b>R = mean(M, vecdim)</b> calcule la moyenne sur toutes les dimensions listées dans vecdim : chaque résultat est la somme des éléments sélectionnés divisée par leur nombre. Avec <b>'omitnan'</b>, les NaN sont exclus des deux. Avec <b>'native'</b>, la moyenne d'entiers est calculée en double puis arrondie une seule fois dans la classe de M.</p>
+    <p>Pour un M logique, <b>'native'</b> utilise la somme logique, qui sature à true : le résultat est double, 1/n si au moins un élément sélectionné est vrai et 0 sinon (par exemple, <b>mean(logical([1 0 1 1]), 'native')</b> vaut 0.25). <b>'default'</b> et <b>'double'</b> renvoient la vraie moyenne.</p>
   </div>
 </div>
 <div class="section">

@@ -51,7 +51,7 @@ This page documents the visible properties returned by #strong[properties]; for 
   [#strong[FontAngle];], [updates rendered output on the next graphics refresh.], [Type: text scalar or character row vector. Supported values: 'normal', 'italic'.], 
   [#strong[FontName];], [updates rendered output on the next graphics refresh.], [Type: text scalar or character row vector. Supported values: a system font name or 'FixedWidth'.], 
   [#strong[FontSize];], [recomputes geometry, limits, or layout.], [Type: finite numeric scalar. Supported values: finite scalar value.], 
-  [#strong[FontSizeMode];], ['auto' lets Nelson recompute the paired property; 'manual' preserves the assigned value.], [Type: text scalar or character row vector. Supported values: 'auto', 'manual'.], 
+  [#strong[FontSizeMode];], ['auto' (default): FontSize is the default size, reduced on a small plot box (down to 80%, by half points, from the box width under 300 pixels or its height under 240 pixels); title and labels follow. 'manual' (set by assigning FontSize) keeps the assigned value.], [Type: text scalar or character row vector. Supported values: 'auto', 'manual'.], 
   [#strong[FontSmoothing];], [updates rendered output on the next graphics refresh.], [Type: on\/off value. Supported values: 'on', 'off', true, or false.], 
   [#strong[FontUnits];], [recomputes geometry, limits, or layout.], [Type: text scalar or character row vector. Supported values: 'pixels', 'normalized', 'inches', 'centimeters', 'points', 'characters', 'data'.], 
   [#strong[FontWeight];], [updates rendered output on the next graphics refresh.], [Type: text scalar or character row vector. Supported values: 'normal', 'bold'.], 

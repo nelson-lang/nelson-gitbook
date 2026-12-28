@@ -10,6 +10,7 @@
   </chapter_description>
       <keyword name="ismatfile" link="ismatfile.html" description="Vérifie si le nom de fichier est un fichier .mat valide"/>
       <keyword name="loadmat" link="loadmat.html" description="charge des données depuis un fichier .mat dans l'espace de travail de Nelson."/>
+      <keyword name="matfile" link="matfile.html" description="Charge et sauvegarde des parties de variables d'un fichier MAT."/>
       <keyword name="savemat" link="savemat.html" description="enregistre les variables de l'espace de travail dans un fichier .mat"/>
       <keyword name="whomat" link="whomat.html" description="Liste les variables d'un fichier .mat valide."/>
       <keyword name="whosmat" link="whosmat.html" description="Liste les variables d'un fichier .mat valide avec tailles et types."/>

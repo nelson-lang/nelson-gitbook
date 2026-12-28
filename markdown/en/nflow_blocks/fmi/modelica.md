@@ -20,4 +20,4 @@ A working OpenModelica installation is required. Compilation and model errors ar
 
 ## 🔗 See also
 
-[modelicaToFmu](../../nflow_fmi/modelicaToFmu.md).
+[NFlow.modelica.toFmu](../../nflow_fmi/NFlow.modelica.toFmu.md).

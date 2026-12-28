@@ -2,7 +2,7 @@
 
 = nelson.compiler.build <compiler:nelson.compiler.build>
 
-Construire un executable natif avec des options structurees.
+Construire un exécutable natif avec des options structurées.
 
 == Syntaxe
 
@@ -11,32 +11,32 @@ Construire un executable natif avec des options structurees.
 
 == Argument d'entrée
 
-/ options: Un objet scalaire nelson.compiler.BuildOptions. Aucun remplacement supplementaire d'option n'est accepte.
+/ options: Un objet scalaire nelson.compiler.BuildOptions. Aucun remplacement supplémentaire d'option n'est accepté.
 
 == Argument de sortie
 
-/ result: nelson.compiler.BuildResult contenant chemins produits, rapports de dependances et empreinte de l'executable.
+/ result: nelson.compiler.BuildResult contenant chemins produits, rapports de dépendances et empreinte de l'exécutable.
 
 == Description
 
-C'est le point d'entree structure du module optionnel compiler. #strong[ncc(options)]; est equivalent. Utiliser ncc('options', ...) pour charger le module et construire la configuration.
+C'est le point d'entrée structure du module optionnel compiler. #strong[ncc(options)]; est équivalent. Utiliser ncc('options', ...) pour charger le module et construire la configuration.
 
- La construction analyse les dependances, compile les fichiers .m applicatifs en bytecode .nbc, embarque code et donnees dans l'executable et selectionne les dependances du runtime. Un lanceur precompile est requis ; aucun compilateur C++ n'est necessaire sur la machine de construction.
+ La construction analyse les dépendances, compile les fichiers .m applicatifs en bytecode .nbc, embarque code et données dans l'exécutable et sélectionne les dépendances du runtime. Un lanceur précompile est requis ; aucun compilateur C++ n'est nécessaire sur la machine de construction.
 
- Le fichier produit utilise le format natif de la plateforme hote : .exe sous Windows et fichier executable sur les plateformes Unix prises en charge. Ce n'est pas une compilation croisee. NoConsole selectionne le lanceur Windows sans console ; Mode selectionne independamment les capacites graphiques.
+ Le fichier produit utilise le format natif de la plateforme hôte : .exe sous Windows et fichier exécutable sur les plateformes Unix prises en charge. Ce n'est pas une compilation croisée. NoConsole sélectionne le lanceur Windows sans console ; Mode sélectionne indépendamment les capacités graphiques.
 
- Avec #strong[RuntimeMode\='bundled'];, distribuer ensemble l'executable et le dossier .runtime voisin listes dans result.Files. Le runtime est selectionne d'apres les dependances, sans copier sans restriction l'installation de developpement. Les appels dynamiques et les graphiques peuvent necessiter davantage de modules.
+ Avec #strong[RuntimeMode\='bundled'];, distribuer ensemble l'exécutable et le dossier .runtime voisin listes dans result.Files. Le runtime est sélectionné d'après les dépendances, sans copier sans restriction l'installation de développement. Les appels dynamiques et les graphiques peuvent nécessiter davantage de modules.
 
- Avec #strong[RuntimeMode\='installed'];, seul l'executable est produit. La machine destinataire doit disposer d'une installation correspondant a l'architecture et a l'empreinte du moteur requises. Le numero de version seul ne suffit pas. La selection accepte #strong[NELSONC\_RUNTIME\_ROOT]; et #strong[NELSON\_RUNTIME\_PATH]; ; consulter ncc pour les regles de recherche.
+ Avec #strong[RuntimeMode\='installed'];, seul l'exécutable est produit. La machine destinataire doit disposer d'une installation correspondant a l'architecture et a l'empreinte du moteur requises. Le numéro de version seul ne suffit pas. La sélection accepté #strong[NELSONC\_RUNTIME\_ROOT]; et #strong[NELSON\_RUNTIME\_PATH]; ; consulter ncc pour les règles de recherche.
 
- Le dossier destination est cree si necessaire. Un executable ou un dossier runtime cible existant est rejete, sans ecrasement. L'application deployee n'a plus besoin des fichiers sources d'entree apres assemblage.
+ Le dossier destination est créé si nécessaire. Un exécutable ou un dossier runtime cible existant est rejeté, sans écrasement. L'application déployée n'a plus besoin des fichiers sources d'entrée après assemblage.
 
- L'appel sans sortie construit aussi l'application. Verbose controle l'affichage des diagnostics. Le resultat n'est pas un installateur. Le packaging ne promet pas d'acceleration des calculs ; le bytecode utilise le moteur d'execution habituel.
+ L'appel sans sortie construit aussi l'application. Verbose contrôle l'affichage des diagnostics. Le résultat n'est pas un installateur. Le packaging ne promet pas d'accélération des calculs ; le bytecode utilise le moteur d'exécution habituel.
 
 
 == Exemple
 
-Construire avec un runtime installe
+Construire avec un runtime installé
 
 ``````matlab
 options = ncc('options', 'app_entry.m', ...

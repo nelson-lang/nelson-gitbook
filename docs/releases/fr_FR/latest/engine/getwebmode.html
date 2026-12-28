@@ -37,7 +37,7 @@
 <tr>
 <td class="param-name">mode</td>
 <td>
-<b>'webview'</b>, <b>'server'</b> ou <b>'none'</b>.</td>
+<b>'webview'</b>, <b>'server'</b>, <b>'browser'</b> ou <b>'none'</b>.</td>
 </tr>
 </table>
 </div>
@@ -45,7 +45,8 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>getwebmode()</b> indique comment le bureau Nelson WebView courant a effectivement ete lance. La fonction renvoie <b>'none'</b> en dehors d'un lancement web actif.</p>
+    <p><b>getwebmode()</b> indique comment le bureau Nelson WebView courant a effectivement été lancé. La fonction renvoie <b>'none'</b> en dehors d'un lancement web actif.</p>
+    <p>En WebAssembly, la fonction renvoie <b>'browser'</b> dans un navigateur web et <b>'none'</b> lors d'un lancement en ligne de commande sous Node.js.</p>
   </div>
 </div>
 <div class="section">

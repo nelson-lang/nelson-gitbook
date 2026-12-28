@@ -28,7 +28,7 @@ A #strong[.nlx]; file is the native Nelson Notebook document. It is a #strong[zi
 
  the interactive controls (slider, drop-down, check box, ...) and live tasks - stored with their bound variable and value in #strong[props];.
 
- Only the #strong[codecell]; blocks are executable. #strong[notebook]; and #strong[run]; evaluate their #strong[props.code]; in order against the base workspace; #strong[edit]; opens the document in the Notebook editor.
+ Only the #strong[codecell]; blocks are executable. #strong[notebook]; and #strong[run]; first assign the variable of each control (#strong[props.varName];) from its saved value (a #strong[varselect]; block just before the next code cell), then evaluate the #strong[props.code]; of the code cells in order against the base workspace; #strong[edit]; opens the document in the Notebook editor.
 
  A Notebook can also be saved as a plain-text #strong[.m]; file, where each block is written under a #strong[%% \[kind\]]; marker, so it opens in any editor and runs as an ordinary script.
 

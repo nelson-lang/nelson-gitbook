@@ -20,7 +20,7 @@ Sauter la suite de tests selon une condition
 
 La fonction#strong[skip\_testsuite]; permet de sauter une suite de tests en fonction d'une condition spécifiée.
 
- #strong[skip\_testsuite]; est un wrapper de compatibilite au dessus de #strong[nelson.unittest.skip];.
+ #strong[skip\_testsuite]; est un wrapper de compatibilité au dessus de #strong[nelson.unittest.skip];.
 
  #strong[condition]; : Une expression booléenne qui détermine si la suite de tests doit être sautée. Si #strong[condition]; évalue à #strong[true];, la suite de tests sera sautée.
 

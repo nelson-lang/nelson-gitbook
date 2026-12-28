@@ -9,7 +9,7 @@ Create an execution plan for a test suite.
 
 ## 📥 Input argument
 
-- suite - TestSuite returned by nelson.unittest.discover or nelson.unittest.select.
+- suite - TestSuite returned by nelson.unittest.discover or nelson.unittest.select, or targets accepted by nelson.unittest.discover (module name, file, folder or cell array of them).
 - Name, Value - planning options: Workers, ShardIndex, ShardCount, Shuffle, Seed, and resource policy options.
 
 ## 📤 Output argument

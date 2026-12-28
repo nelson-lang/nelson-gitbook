@@ -2,7 +2,7 @@
 
 = pad <string:7_edit_text.pad>
 
-Complete le texte jusqu'a la largeur demandee.
+Complète le texte jusqu'a la largeur demandée.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Complete le texte jusqu'a la largeur demandee.
 
 == Description
 
-#strong[pad]; Complete le texte jusqu'a la largeur demandee.
+#strong[pad]; Complète le texte jusqu'a la largeur demandée.
 
 
 == Exemple

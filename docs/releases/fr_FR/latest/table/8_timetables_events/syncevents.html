@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">syncevents</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Ajouter et synchroniser les variables de la table d'evenements attachee a une timetable.</div></div>
+<div class="section syntax-section"><div class="subtitle">Ajouter et synchroniser les variables de la table d'événements attachée à une timetable.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -38,15 +38,15 @@ TT2 = syncevents(..., 'EventDataVariables', vars)
 </tr>
 <tr>
 <td class="param-name">TT</td>
-<td>Timetable d'entree avec une table d'evenements dans <b>TT.Properties.Events</b>.</td>
+<td>Timetable d'entrée avec une table d'événements dans <b>TT.Properties.Events</b>.</td>
 </tr>
 <tr>
 <td class="param-name">defaultLabel</td>
-<td>Scalaire : libelle des lignes sans evenement, converti dans le type des libelles d'evenements.</td>
+<td>Scalaire : libellé des lignes sans événement, converti dans le type des libellés d'événements.</td>
 </tr>
 <tr>
 <td class="param-name">vars</td>
-<td>Variables de la table d'evenements a copier : noms (tableau de string, vecteur de caracteres, cellule de vecteurs de caracteres), indices ou masque logique.</td>
+<td>Variables de la table d'événements a copier : noms (tableau de string, vecteur de caractères, cellule de vecteurs de caractères), indices ou masque logique.</td>
 </tr>
 </table>
 </div>
@@ -60,7 +60,7 @@ TT2 = syncevents(..., 'EventDataVariables', vars)
 </tr>
 <tr>
 <td class="param-name">TT2</td>
-<td>Timetable avec les variables d'evenements ajoutees.</td>
+<td>Timetable avec les variables d'événements ajoutées.</td>
 </tr>
 </table>
 </div>
@@ -68,10 +68,10 @@ TT2 = syncevents(..., 'EventDataVariables', vars)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>syncevents</b> copie les variables de la table d'evenements attachee a <b>TT</b> dans la timetable. Chaque ligne de <b>TT</b> recoit les valeurs des evenements qui ont lieu a son instant : un evenement sans duree ni fin correspond aux lignes a son instant, un evenement avec une duree ou une fin correspond aux lignes dans [instant, fin). Une ligne correspondant a plusieurs evenements est repetee, une fois par evenement, dans l'ordre de la table d'evenements. Les autres lignes recoivent des valeurs manquantes (NaN, NaT, &lt;missing&gt;, &lt;undefined&gt;, un vecteur de caracteres vide dans une cellule, 0 ou false).</p>
-    <p>Par defaut, toutes les variables de la table d'evenements sont copiees sauf la variable des durees ou des fins d'evenements. Avec <b>EventDataVariables</b>, seules les variables listees sont copiees, dans cet ordre.</p>
-    <p>Une variable copiee dont le nom est deja une variable de <b>TT</b> est ajoutee avec le suffixe <b>_et</b>, la variable de <b>TT</b> etant renommee avec le suffixe <b>_tt</b>. Les unites et descriptions des variables d'evenements sont copiees. La table d'evenements reste attachee au resultat.</p>
-    <p>Une erreur est levee quand aucune table d'evenements n'est attachee a <b>TT</b>. Pour attacher des evenements, affecter <b>TT.Properties.Events</b>.</p>
+    <p><b>syncevents</b> copie les variables de la table d'événements attachée à <b>TT</b> dans la timetable. Chaque ligne de <b>TT</b> reçoit les valeurs des événements qui ont lieu a son instant : un événement sans durée ni fin correspond aux lignes a son instant, un événement avec une durée ou une fin correspond aux lignes dans [instant, fin). Une ligne correspondant a plusieurs événements est répétée, une fois par événement, dans l'ordre de la table d'événements. Les autres lignes reçoivent des valeurs manquantes (NaN, NaT, &lt;missing&gt;, &lt;undefined&gt;, un vecteur de caractères vide dans une cellule, 0 ou false).</p>
+    <p>Par défaut, toutes les variables de la table d'événements sont copiées sauf la variable des durées ou des fins d'événements. Avec <b>EventDataVariables</b>, seules les variables listées sont copiées, dans cet ordre.</p>
+    <p>Une variable copiée dont le nom est déjà une variable de <b>TT</b> est ajoutée avec le suffixe <b>_et</b>, la variable de <b>TT</b> étant renommée avec le suffixe <b>_tt</b>. Les unités et descriptions des variables d'événements sont copiées. La table d'événements reste attachée au résultat.</p>
+    <p>Une erreur est levée quand aucune table d'événements n'est attachée à <b>TT</b>. Pour attacher des événements, affecter <b>TT.Properties.Events</b>.</p>
   </div>
 </div>
 <div class="section">

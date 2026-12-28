@@ -2,7 +2,7 @@
 
 = sizesMatch <image_processing:3_geometry_registration_3d.6_geometric_transforms.sizesMatch>
 
-Determine si une reference spatiale correspond a une taille d'image.
+Détermine si une référence spatiale correspond à une taille d'image.
 
 == Syntaxe
 
@@ -10,21 +10,21 @@ Determine si une reference spatiale correspond a une taille d'image.
 
 == Argument d'entrée
 
-/ R: Structure de reference spatiale 2-D ou 3-D creee par imref2d ou imref3d.
-/ image: Image ou volume a comparer avec la taille stockee dans la reference spatiale.
+/ R: Structure de référence spatiale 2-D ou 3-D créée par imref2d ou imref3d.
+/ image: Image ou volume à comparer avec la taille stockée dans la référence spatiale.
 
 == Argument de sortie
 
-/ tf: Scalaire logique vrai si la taille du tableau correspond aux dimensions de la reference spatiale.
+/ tf: Scalaire logique vrai si la taille du tableau correspond aux dimensions de la référence spatiale.
 
 == Description
 
-Compare les dimensions principales de l'image avec le champ ImageSize d'une reference spatiale 2-D ou 3-D.
+Compare les dimensions principales de l'image avec le champ ImageSize d'une référence spatiale 2-D ou 3-D.
 
 
 == Exemple
 
-Verifier une image RGB avec une reference 2-D
+Vérifier une image RGB avec une référence 2-D
 
 ``````matlab
 R = imref2d([2 3], 2, 3);

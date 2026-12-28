@@ -1,6 +1,6 @@
 # median
 
-Valeur mediane des elements d'un tableau.
+Valeur médiane des éléments d'un tableau.
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Valeur mediane des elements d'un tableau.
 ## 📄 Description
 
 
-<b>median</b> renvoie la valeur centrale des donnees triees selon la dimension choisie.
+<b>median</b> renvoie la valeur centrale des données triées selon la dimension choisie.
 
 ## 💡 Exemple
 

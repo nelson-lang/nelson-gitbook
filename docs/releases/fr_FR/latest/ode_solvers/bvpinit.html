@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">bvpinit</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Cree une estimation initiale BVP.</div></div>
+<div class="section syntax-section"><div class="subtitle">Crée une estimation initiale BVP.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -32,32 +32,32 @@ solinit = bvpinit(xinit, yinit, parameters)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>bvpinit</b> cree le maillage initial, l'estimation d'etat et les parametres inconnus optionnels utilises par les solveurs BVP.</p>
+      <b>bvpinit</b> crée le maillage initial, l'estimation d'état et les paramètres inconnus optionnels utilisés par les solveurs BVP.</p>
     <table style="width:100%">
   <tr>
-<th>Entree</th>
-<th>Forme acceptee</th>
-<th>Role</th>
+<th>Entrée</th>
+<th>Forme acceptée</th>
+<th>Rôle</th>
 </tr>
   <tr>
 <td><b>xinit</b></td>
 <td>Vecteur de maillage croissant.</td>
-<td>Definit le premier maillage BVP.</td>
+<td>Définit le premier maillage BVP.</td>
 </tr>
   <tr>
 <td><b>yinit</b></td>
 <td>Vecteur constant, tableau sur le maillage ou handle de fonction.</td>
-<td>Definit l'estimation initiale de la solution.</td>
+<td>Définit l'estimation initiale de la solution.</td>
 </tr>
   <tr>
 <td><b>parameters</b></td>
 <td>Vecteur optionnel.</td>
-<td>Estimation initiale des parametres inconnus.</td>
+<td>Estimation initiale des paramètres inconnus.</td>
 </tr>
   <tr>
 <td><b>solinit</b></td>
 <td>Structure.</td>
-<td>Entree pour <b>bvp4c</b> et <b>bvp5c</b>.</td>
+<td>Entrée pour <b>bvp4c</b> et <b>bvp5c</b>.</td>
 </tr>
 </table>
   </div>
@@ -66,7 +66,7 @@ solinit = bvpinit(xinit, yinit, parameters)
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Exemple complet des fonctionnalites DDE et BVP ajoutees.</div>
+<div class="example-title">Exemple complet des fonctionnalités DDE et BVP ajoutées.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">rootPath = modulepath('ode_solvers', 'root');
 run([rootPath, '/examples/dde_bvp_added_features_example.m'])</code></pre>

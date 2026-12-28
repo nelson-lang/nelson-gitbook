@@ -1,6 +1,6 @@
 # isValidGraphicsProperty
 
-Vérifie si le nom de propriété est valide.
+Vérifie si le nom de propriété est validé.
 
 ## 📝 Syntaxe
 

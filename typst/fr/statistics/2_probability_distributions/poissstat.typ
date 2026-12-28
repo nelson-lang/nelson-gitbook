@@ -10,7 +10,7 @@ Moyenne et variance Poisson
 
 == Argument d'entrée
 
-/ lambda: scalaire non negatif ou tableau : parametre de taux.
+/ lambda: scalaire non négatif ou tableau : paramètre de taux.
 
 == Argument de sortie
 

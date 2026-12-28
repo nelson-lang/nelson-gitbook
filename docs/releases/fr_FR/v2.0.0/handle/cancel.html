@@ -36,7 +36,7 @@
 </tr>
 <tr>
 <td class="param-name">obj</td>
-<td>objet prenant en charge l'annulation, par exemple un objet d'evaluation asynchrone.</td>
+<td>objet prenant en charge l'annulation, par exemple un objet d'évaluation asynchrone.</td>
 </tr>
 </table>
 </div>
@@ -45,14 +45,14 @@
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>cancel demande l'annulation d'un objet qui prend en charge un travail asynchrone. Le type de l'objet fournit le comportement concret.</p>
-    <p>Si le premier argument n'implemente pas l'annulation, Nelson signale que la fonction n'est pas implementee pour ce type.</p>
+    <p>Si le premier argument n'implémente pas l'annulation, Nelson signale que la fonction n'est pas implémentée pour ce type.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Annuler une evaluation asynchrone.</div>
+<div class="example-title">Annuler une évaluation asynchrone.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = parfeval(@pause, 0, 10);
 cancel(f)</code></pre>

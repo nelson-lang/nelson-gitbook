@@ -1,6 +1,6 @@
 # ridge
 
-Regression ridge.
+Régression ridge.
 
 ## 📝 Syntaxe
 
@@ -10,9 +10,9 @@ Regression ridge.
 ## 📄 Description
 
 
-<b>ridge</b> retourne les coefficients de modeles de regression ridge du vecteur reponse <b>y</b> sur la matrice de predicteurs <b>X</b>. 
+<b>ridge</b> retourne les coefficients de modèles de régression ridge du vecteur réponse <b>y</b> sur la matrice de prédicteurs <b>X</b>. 
 
-Les predicteurs sont centres et reduits avant l'ajustement. Si <b>scaled</b> vaut <b>0</b>, les coefficients sont ramenes a l'echelle d'origine des predicteurs et une ligne d'interception est incluse.
+Les prédicteurs sont centrés et réduits avant l'ajustement. Si <b>scaled</b> vaut <b>0</b>, les coefficients sont ramenés à l'échelle d'origine des prédicteurs et une ligne d'interception est incluse.
 
 ## 💡 Exemple
 

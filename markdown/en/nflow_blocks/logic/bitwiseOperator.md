@@ -1,14 +1,14 @@
-# bitwiseOperator
+# BitwiseOperator
 
 
 <p align="center">
-<img src="bitwiseOperator.svg" width="72"/>
+<img src="BitwiseOperator.svg" width="72"/>
 </p>
 Bit-wise AND/OR/XOR/NAND/NOR/NOT of the input against a constant BitMask.
 
 ## 📝 Syntax
 
-- Block type: bitwiseOperator
+- Block type: BitwiseOperator
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Bit-wise AND/OR/XOR/NAND/NOR/NOT of the input against a constant BitMask.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Logic / Bit Operations | 
-| Type | <code>bitwiseOperator</code> | 
+| Type | <code>BitwiseOperator</code> | 
 | Label | Bitwise Operator | 
 
   
@@ -68,7 +68,7 @@ Reinterprets the (integer-valued) input as an <code>NumBits</code>-wide unsigned
 
 | Field | Value |
 | --- | --- |
-| Block type | bitwiseOperator | 
+| Block type | BitwiseOperator | 
 | Family | Logic / Bit Operations | 
 | Rendered size | 90 x 80 | 
 | Phases | ALGEBRAIC | 
@@ -94,7 +94,7 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/logic/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/logic/bitwiseOperator.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/logic/BitwiseOperator.cpp`
 
 
 ## 💡 Example
@@ -102,7 +102,7 @@ Code generation: supported for C and Rust.
 AND of 12 (1100) with mask 10 (1010) over 8 bits gives 8 (1000).
 
 ```matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',12)), struct('id','b','type','bitwiseOperator','inputs',1,'outputs',1,'params',struct('Operation','AND','BitMask',10,'NumBits',8)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',12)), struct('id','b','type','BitwiseOperator','inputs',1,'outputs',1,'params',struct('Operation','AND','BitMask',10,'NumBits',8)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','b','fromIndex',0,'toIndex',0), struct('from','b','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -111,7 +111,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 See also
 
-[bitSet](../../nflow_blocks/logic/bitSet.md), [bitClear](../../nflow_blocks/logic/bitClear.md), [extractBits](../../nflow_blocks/logic/extractBits.md), [shiftArithmetic](../../nflow_blocks/logic/shiftArithmetic.md).
+[BitSet](../../nflow_blocks/logic/BitSet.md), [BitClear](../../nflow_blocks/logic/BitClear.md), [ExtractBits](../../nflow_blocks/logic/ExtractBits.md), [ArithShift](../../nflow_blocks/logic/ArithShift.md).
 
 ## 🕔 History
 

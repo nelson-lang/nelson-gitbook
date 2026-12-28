@@ -5,38 +5,36 @@ Liste les fonctions prenant en charge gpuArray.
 ## 📝 Syntaxe
 
 - c = gpuArrayFunctions()
+- [c, onHost] = gpuArrayFunctions()
 - gpuArrayFunctions()
 
 ## 📤 Argument de sortie
 
-- c - un cellule colonne de vecteurs de caractères : les noms triés des fonctions surchargées pour <b>gpuArray</b>.
+- c - une cellule colonne de vecteurs de caractères : les noms triés des fonctions qui acceptent un <b>gpuArray</b>.
+- onHost - une colonne logique de la taille de <b>c</b> : vrai pour les fonctions qui rapatrient leurs arguments <b>gpuArray</b> et s'exécutent sur l'hôte.
 
 ## 📄 Description
 
 
-<b>c = gpuArrayFunctions()</b> renvoie la liste des fonctions et opérateurs qui s'exécutent sur un <b>gpuArray</b>. Appeler <b>gpuArrayFunctions()</b> sans argument de sortie affiche la liste. 
+<b>c = gpuArrayFunctions()</b> renvoie la liste des fonctions et opérateurs qui acceptent un <b>gpuArray</b>. Appeler <b>gpuArrayFunctions()</b> sans argument de sortie affiche la liste. 
 
-La liste est dérivée des opérations réellement enregistrées par le module <b>gpu\_engine</b> (à la fois les builtins du périphérique et les surcharges de méthode), elle reflète donc toujours la version courante. Elle regroupe, entre autres : 
+La liste réunit les opérations enregistrées par le module <b>gpu\_engine</b> (builtins du périphérique et méthodes <b>@gpuArray</b>) et les fonctions génériques dont le code s'exécute sans changement sur des <b>gpuArray</b> ; elle suit donc la version courante. La plupart des fonctions calculent sur le périphérique ; quelques-unes, comme les tracés, les sorties texte, les valeurs propres complexes ou les résultats creux, rapatrient les données et s'exécutent sur l'hôte : la seconde sortie <b>onHost</b> les indique. Quand un tel appel déplace au moins 1 Mio entre l'hôte et le périphérique, un avertissement (<b>Nelson:gpuArray:hostFallback</b>) le signale, une fois par fonction et par session. Elle regroupe, entre autres : 
 
-<b>Opérateurs</b> : plus, minus, times, rdivide, ldivide, power, mtimes, uminus, transpose, ctranspose, eq, ne, lt, le, gt, ge, and, or, xor, not. 
+<b>Opérateurs</b> : plus, minus, times, rdivide, ldivide, power, mtimes, mldivide, mrdivide, mpower, uminus, transpose, ctranspose, eq, ne, lt, le, gt, ge, and, or, xor, not. 
 
-<b>Mathématiques élément par élément</b> : abs, sqrt, exp, expm1, log, log1p, log2, log10, pow2, sin, cos, tan, sec, csc, cot, asin, acos, atan, asec, acsc, acot, atan2, hypot, sinh, cosh, tanh, sech, csch, coth, asinh, acosh, atanh, deg2rad, rad2deg, floor, ceil, round, fix, sign, mod, rem. 
+<b>Mathématiques élément par élément</b> : abs, sqrt, exp, log, les fonctions trigonométriques et hyperboliques et leurs inversés, floor, ceil, round, fix, sign, mod, rem, gamma, gammaln, gammainc, gammaincinv, betainc, betaincinv, erf, erfinv, psi, expint, legendre, besselj, bessely, besseli, besselk. 
 
-<b>Bit à bit</b> (entier) : bitand, bitor, bitxor, bitshift. 
+<b>Bit à bit</b> (entier) : bitand, bitor, bitxor, bitshift, bitcmp, bitget, bitset. 
 
-<b>Réductions et balayages</b> : sum, prod, mean, var, std, any, all, cumsum, cumprod, cummax, cummin, sort, find, dot, norm. 
+<b>Réductions, balayages et statistiques</b> : sum, prod, mean, var, std, rms, median, mode, quantile, prctile, iqr, bounds, cov, corrcoef, cumsum, cumprod, cummax, cummin, les statistiques glissantes, normalize, rescale, rmse, mape. 
 
-<b>Algèbre linéaire</b> : mtimes et, sur le périphérique lorsque c'est possible, dot et les normes vectorielles ; les factorisations (mldivide, inv, lu, qr, eig, svd), les fonctions matricielles (expm, logm, sqrtm) et fft/ifft retombent sur l'hôte. 
+<b>Algèbre linéaire</b> : lu, chol, qr, svd, eig (symétrique), det, inv, pinv, rank, null, orth, linsolve, lsqminnorm, lscov, gsvd, expm, logm, sqrtm, les fonctions page par page (pagemtimes, pagemldivide, pagemrdivide, pagesvd, pagepinv, pageinv), et les solveurs itératifs pcg, gmres, bicg, bicgstab, cgs, qmr, lsqr, tfqmr. 
 
-<b>Complexe</b> : real, imag, conj, angle, isreal (floor/ceil/round/fix/sign et les prédicats NaN/Inf acceptent aussi le complexe). 
+<b>Signal et interpolation</b> : fft, ifft, conv, conv2, convn, filter, filter2, xcorr, interp1, interp2, interp3, interpn, spline, pchip, makima, polyfit, polyval, trapz, cumtrapz. 
 
-<b>Forme</b> : reshape, transpose, ctranspose, flip, fliplr, flipud, rot90, circshift, repmat, squeeze, diff, triu, tril, diag, kron, trace, cross, horzcat, vertcat, cat. 
+<b>Forme, ensembles et outils de données</b> : reshape, permute, flip, circshift, repmat, cat, sort, sortrows, unique, ismember, union, intersect, setdiff, find, trimdata, paddata, fillmissing, rmmissing, ismissing, anynan, numunique, isuniform. 
 
-<b>Statistiques d'ordre et fonctions ensemblistes</b> : median, mode, prctile, histcounts, unique, ismember, sortrows, issorted, nonzeros, gradient (évaluées sur l'hôte, ré-encapsulées en gpuArray). 
-
-<b>Prédicats et dimensions</b> : isnan, isinf, isfinite, isreal, isempty, isscalar, isvector, ismatrix, isrow, iscolumn, isnumeric, isfloat, isinteger, islogical, length, nnz, underlyingType, isUnderlyingType. 
-
-<b>Constructeurs</b> : zeros, ones, eye, nan, inf, true, false, rand, randn (via les formes <b>'gpuArray'</b> / <b>'like'</b>), et linspace / colon à partir d'une borne gpuArray. 
+<b>Constructeurs</b> : zéros, ones, eye, nan, inf, true, false, rand, randn, createArray (via les formes <b>'gpuArray'</b> / <b>'like'</b>), et linspace / colon à partir d'une borne gpuArray. 
 
 Les données sont transférées avec <b>gpuArray</b> et <b>gather</b> ; utilisez <b>arrayfun</b> pour exécuter une expression élément par élément fusionnée sur le périphérique.
 
@@ -60,6 +58,7 @@ gpuArrayFunctions()
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 2.0.0   | version initiale |
+| 2.0.0   | la liste inclut aussi les fonctions génériques qui acceptent des gpuArray |
 
 <!--
 ## 👤 Auteur

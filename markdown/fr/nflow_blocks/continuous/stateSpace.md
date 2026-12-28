@@ -1,120 +1,122 @@
-# stateSpace
+# StateSpace
 
 
 <p align="center">
-<img src="stateSpace.svg" width="192"/>
+<img src="StateSpace.svg" width="192"/>
 </p>
-Implemente un modele d etat continu scalaire.
+Implémente un modèle d état continu scalaire.
 
 ## 📝 Syntaxe
 
-- Block type: stateSpace
+- Block type: StateSpace
 
 ## 📥 Argument d'entrée
 
-- input ports - 1 port(s) d entree declare(s).
+- input ports - 1 port(s) d entrée déclare(s).
 
 ## 📤 Argument de sortie
 
-- output ports - 1 port(s) de sortie declare(s).
+- output ports - 1 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
 
-Implemente un modele d etat continu scalaire. 
+Implémente un modèle d état continu scalaire. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs continus | 
-| Type | <code>stateSpace</code> | 
-| Libelle | State-Space | 
+| Bibliothèque | Blocs continus | 
+| Type | <code>StateSpace</code> | 
+| Libellé | State-Space | 
 
   
 
 <b>Description</b> 
 
-Implemente un modele d etat continu scalaire. 
+Implémente un modèle d état continu scalaire. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique lu par le bloc. | left | x=0, y=40 | 
+| Port\_1 | Signal numérique lu par le bloc. | left | x=0, y=40 | 
 
  
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | right | x=160, y=40 | 
+| Port\_1 | Signal numérique produit par le bloc. | right | x=160, y=40 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
 | <code>A</code> | 1 | 
 | <code>B</code> | 1 | 
 | <code>C</code> | 1 | 
 | <code>D</code> | 1 | 
+| <code>InitialCondition</code> | 0 | 
 
  
 
-<b>Cles de l inspecteur</b> 
+<b>Clés de l inspecteur</b> 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
 - <code>A</code> 
 - <code>B</code> 
 - <code>C</code> 
 - <code>D</code> 
+- <code>InitialCondition</code> 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | stateSpace | 
+| Type de bloc | StateSpace | 
 | Famille | Blocs continus | 
 | Taille graphique | 160 x 80 | 
 | Phases | INIT, OUTPUT, UPDATE | 
-| Traversee directe | voir Algorithmes | 
-| Etat ou historique interne | non observe dans le code documente | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | voir Algorithmes | 
+| État ou historique interne | non observé dans le code documente | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- INIT efface l etat et la sortie. 
-- OUTPUT emet C\*x + D\*u. UPDATE avance x par integration d Euler x += dt\*(A\*x + B\*u). 
+- INIT efface l état et la sortie. 
+- OUTPUT émet C\*x + D\*u. UPDATE avance x par intégration d Euler x += dt\*(A\*x + B\*u). 
 
-<b>Equation ou regle</b> 
+<b>Équation ou règle</b> 
 $$\frac{dx}{dt} = A x + B u,\quad y = C x + D u$$
  
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/continuous/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/continuous/stateSpace.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/continuous/StateSpace.cpp`
 
 
 
 ## 🔗 Voir aussi
 
-[tf](../../nflow_blocks/continuous/tf.md), [dstateSpace](../../nflow_blocks/discrete/dstateSpace.md), [integrator](../../nflow_blocks/continuous/integrator.md).
+[TransferFcn](../../nflow_blocks/continuous/TransferFcn.md), [DiscreteStateSpace](../../nflow_blocks/discrete/DiscreteStateSpace.md), [Integrator](../../nflow_blocks/continuous/Integrator.md).
 
 ## 🕔 Historique
 

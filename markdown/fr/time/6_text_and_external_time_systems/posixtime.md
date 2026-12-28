@@ -1,6 +1,6 @@
 # posixtime
 
-Convertit des valeurs datetime en secondes ecoulees depuis l epoque POSIX.
+Convertit des valeurs datetime en secondes écoulées depuis l époque POSIX.
 
 ## 📝 Syntaxe
 
@@ -12,14 +12,14 @@ Convertit des valeurs datetime en secondes ecoulees depuis l epoque POSIX.
 
 ## 📤 Argument de sortie
 
-- output - Un tableau double de secondes ecoulees depuis 1970-01-01 00:00:00.
+- output - Un tableau double de secondes écoulées depuis 1970-01-01 00:00:00.
 
 ## 📄 Description
 
 
-Convertit des valeurs datetime en secondes ecoulees depuis l epoque POSIX. 
+Convertit des valeurs datetime en secondes écoulées depuis l époque POSIX. 
 
-posixtime est utile pour echanger avec des systemes qui representent les temps comme secondes depuis l epoque Unix. 
+posixtime est utile pour échanger avec des systèmes qui représentent les temps comme secondes depuis l époque Unix. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

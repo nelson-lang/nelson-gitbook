@@ -19,12 +19,14 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">isstable</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Determine whether a digital filter is stable.</div></div>
+<div class="section syntax-section"><div class="subtitle">Determine whether a digital filter or a model is stable.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntax</div>
 <pre class="syntax-block"><code class="language-matlab">tf = isstable(B, A)
 tf = isstable(SOS)
+tf = isstable(sys)
+tf = isstable(sys, 'elem')
 </code></pre>
 </div>
 <div class="section">
@@ -37,11 +39,19 @@ tf = isstable(SOS)
 </tr>
 <tr>
 <td class="param-name">B, A</td>
-<td>transfer function coefficients.</td>
+<td>numerator and denominator coefficients of a digital filter: numeric vectors.</td>
 </tr>
 <tr>
 <td class="param-name">SOS</td>
-<td>second-order-section matrix.</td>
+<td>second-order sections of a digital filter: matrix with six columns.</td>
+</tr>
+<tr>
+<td class="param-name">sys</td>
+<td>tf, ss, or zpk model, or an array of models.</td>
+</tr>
+<tr>
+<td class="param-name">'elem'</td>
+<td>returns one value for each model of an array.</td>
 </tr>
 </table>
 </div>
@@ -55,27 +65,56 @@ tf = isstable(SOS)
 </tr>
 <tr>
 <td class="param-name">tf</td>
-<td>true if all poles are inside the unit circle.</td>
+<td>logical value: true when the filter or the model is stable. With 'elem', a logical array with the size of the model array.</td>
 </tr>
 </table>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
-<div><p><b>isstable</b> checks the pole radii of a digital filter.</p></div>
+<div>
+    <p><b>tf = isstable(B, A)</b> and <b>tf = isstable(SOS)</b> return true when all the poles of the digital filter are strictly inside the unit circle. A filter without poles is stable.</p>
+    <p><b>tf = isstable(sys)</b> returns true when all the poles of a continuous-time model have a negative real part, or when all the poles of a discrete-time model have a modulus lower than 1.</p>
+    <p>For an array of models, <b>isstable(sys)</b> is true when all the models are stable, and <b>isstable(sys, 'elem')</b> tests each model.</p>
+    <p>A model with internal delays raises an error.</p>
+  </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Examples</div>
-<div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
-<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">tf = isstable([1], [1 -0.5]);</code></pre>
+<div class="example">
+<div class="example-title">Digital filters</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">% pole at 0.5
+isstable(1, [1, -0.5])
+% pole at 1.5
+isstable(1, [1, -1.5])</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
-</div></div>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Second-order sections</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">isstable([1, 2, 1, 1, -0.5, 0.2; 1, 0, 0, 1, 0.3, 0])</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Array of models</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">sys = stack(1, zpk([], -2, 1), zpk([], 2, 1));
+isstable(sys)
+isstable(sys, 'elem')</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">🔗</span>See Also</div>
-<div><a class="see-also-link" href="../../signal_processing/4_digital_filters/tf2zp.html">tf2zp</a></div>
+<div>
+<a class="see-also-link" href="../../control_system/1_dynamic_system_models/pole.html">pole</a><a class="see-also-link" href="../../control_system/1_dynamic_system_models/tf.html">tf</a><a class="see-also-link" href="../../control_system/1_dynamic_system_models/ss.html">ss</a><a class="see-also-link" href="../../control_system/1_dynamic_system_models/zpk.html">zpk</a><a class="see-also-link" href="../../signal_processing/4_digital_filters/tf2zp.html">tf2zp</a><a class="see-also-link" href="../../signal_processing/4_digital_filters/isfir.html">isfir</a>
+</div>
 </div>
 <div class="section">
 <div class="section-title">

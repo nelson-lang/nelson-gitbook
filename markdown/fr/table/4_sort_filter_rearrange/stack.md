@@ -9,17 +9,17 @@ Empile des variables de table en lignes.
 
 ## 📥 Argument d'entrée
 
-- T - Table d'entree.
+- T - Table d'entrée.
 - vars - Variables a empiler.
 
 ## 📤 Argument de sortie
 
-- S - Table empilee.
+- S - Table empilée.
 
 ## 📄 Description
 
 
-<b>stack</b> transforme des variables selectionnees en une variable de donnees et une variable indicatrice.
+<b>stack</b> transforme des variables sélectionnées en une variable de données et une variable indicatrice.
 
 ## 💡 Exemple
 

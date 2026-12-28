@@ -25,6 +25,8 @@
 <span class="syntax-icon">📝</span>Syntaxe</div>
 <pre class="syntax-block"><code class="language-matlab">mustBeNonSparse(var)
 mustBeNonSparse(var, argPosition)
+mustBeNonsparse(var)
+mustBeNonsparse(var, argPosition)
 C++: void mustBeNonSparse(const ArrayOfVector&amp; args, int argPosition)
 </code></pre>
 </div>
@@ -52,6 +54,8 @@ C++: void mustBeNonSparse(const ArrayOfVector&amp; args, int argPosition)
 <div>
     <p>
       <b>mustBeNonSparse</b> vérifie que la valeur n'est pas creuse (sparse) ou renvoie une erreur.</p>
+    <p>
+      <b>mustBeNonsparse</b> est une autre écriture de <b>mustBeNonSparse</b> : les deux noms appellent la même fonction et provoquent la même erreur.</p>
   </div>
 </div>
 <div class="section">
@@ -80,6 +84,10 @@ mustBeNonSparse(sparse(3))</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>ajout de l'écriture mustBeNonsparse en minuscules</td>
 </tr>
 </table>
 </div>

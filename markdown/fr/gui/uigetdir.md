@@ -1,6 +1,6 @@
 # uigetdir
 
-Ouvre une boite de dialogue de selection de dossier.
+Ouvre une boîte de dialogue de sélection de dossier.
 
 ## 📝 Syntaxe
 
@@ -23,7 +23,7 @@ uigetdir lets the user choose a directory.
 
 ## 💡 Exemples
 
-Apercu d une boite de selection de dossier.
+Aperçu d une boîte de sélection de dossier.
 
 ```matlab
 f = dialog('Name', 'Select a folder', 'WindowStyle', 'normal', 'Position', [100 100 420 250]);
@@ -49,7 +49,7 @@ if ~isequal(path, 0), disp(path); end
 
 | Version | 📄 Description     |
 | ------- | --------------- |
-| 2.0.0   | version aide API dialogue mise a jour. |
+| 2.0.0   | version aide API dialogue mise à jour. |
 
 <!--
 ## 👤 Auteur

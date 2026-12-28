@@ -2,7 +2,7 @@
 
 = lineBoundary <string:4_patterns.lineBoundary>
 
-Motif de debut ou de fin de ligne.
+Motif de début ou de fin de ligne.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Motif de debut ou de fin de ligne.
 
 == Description
 
-#strong[lineBoundary]; Motif de debut ou de fin de ligne.
+#strong[lineBoundary]; Motif de début ou de fin de ligne.
 
 
 == Exemple

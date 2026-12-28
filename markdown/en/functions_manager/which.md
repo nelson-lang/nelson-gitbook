@@ -6,6 +6,7 @@ Locates functions and built-in.
 
 - which(function\_name)
 - p = which(function\_name)
+- p = which('file>local\_function')
 - c = which(function\_name, '-all')
 - m = which(function\_name, '-module')
 
@@ -22,7 +23,9 @@ Locates functions and built-in.
 ## 📄 Description
 
 
-<b>which</b> returns the path of a function or a built-in.
+<b>which</b> returns the path of a function or a built-in. 
+
+<b>which('file>local\_function')</b> returns the path of the file that defines this local function, or an empty string when the file has no local function of that name. It is the form used by <b>dbstop</b>, <b>dbstatus</b> and the call stack displays.
 
 ## 💡 Example
 
@@ -46,6 +49,7 @@ m = which('cos', '-module')
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | file>local_function form. |
 
 <!--
 ## 👤 Author

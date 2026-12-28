@@ -1,6 +1,6 @@
 # cumtrapz
 
-Integration numerique cumulative par la methode des trapezes.
+Intégration numérique cumulative par la méthode des trapezes.
 
 ## 📝 Syntaxe
 
@@ -11,22 +11,22 @@ Integration numerique cumulative par la methode des trapezes.
 
 ## 📥 Argument d'entrée
 
-- Y - vecteur ou matrice (reel ou single)
+- Y - vecteur ou matrice (réel ou single)
 - X - espacement des points : vecteur
 - dim - dimension : entier positif scalaire
 
 ## 📤 Argument de sortie
 
-- Z - integrale cumulative : meme taille que Y.
+- Z - intégrale cumulative : même taille que Y.
 
 ## 📄 Description
 
 
-<b>cumtrapz(Y)</b> calcule l'integrale cumulative de <b>Y</b> par la methode des trapezes avec un espacement unitaire, selon la premiere dimension non singuliere. 
+<b>cumtrapz(Y)</b> calcule l'intégrale cumulative de <b>Y</b> par la méthode des trapezes avec un espacement unitaire, selon la première dimension non singulière. 
 
-<b>cumtrapz(X, Y)</b> integre <b>Y</b> par rapport aux coordonnees donnees par <b>X</b>. 
+<b>cumtrapz(X, Y)</b> intègre <b>Y</b> par rapport aux coordonnées données par <b>X</b>. 
 
-Le resultat a la meme taille que <b>Y</b>, et sa premiere valeur selon la dimension de travail vaut <b>0</b>.
+Le résultat a la même taille que <b>Y</b>, et sa première valeur selon la dimension de travail vaut <b>0</b>.
 
 ## 💡 Exemple
 

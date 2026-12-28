@@ -1,5 +1,5 @@
 - [table](README.md)
-  - Creation et conversion de tableaux
+  - Création et conversion de tableaux
     - [array2table](1_create_convert_tables/array2table.md)
     - [array2timetable](1_create_convert_tables/array2timetable.md)
     - [cell2table](1_create_convert_tables/cell2table.md)
@@ -14,9 +14,9 @@
     - [timetable](1_create_convert_tables/timetable.md)
     - [timetable2table](1_create_convert_tables/timetable2table.md)
     - [vartype](1_create_convert_tables/vartype.md)
-  - Lecture et ecriture de tableaux
+  - Lecture et écriture de tableaux
     - [Lecture/Écriture de tables vers des fichiers](2_read_write_tables/3_read_write_table.md)
-  - Informations de synthese
+  - Informations de synthèse
     - [head](3_summary_information/head.md)
     - [height](3_summary_information/height.md)
     - [istable](3_summary_information/istable.md)
@@ -25,7 +25,7 @@
     - [tail](3_summary_information/tail.md)
     - [width](3_summary_information/width.md)
   - Tri, filtrage et reorganisation
-    - [AccÃ¨s et manipulation des tables dans Nelson](4_sort_filter_rearrange/1_accessing_manipulating_table.md)
+    - [Accès et manipulation des tables dans Nelson](4_sort_filter_rearrange/1_accessing_manipulating_table.md)
     - [addprop](4_sort_filter_rearrange/addprop.md)
     - [addvars](4_sort_filter_rearrange/addvars.md)
     - [mergevars](4_sort_filter_rearrange/mergevars.md)
@@ -39,7 +39,7 @@
     - [stack](4_sort_filter_rearrange/stack.md)
     - [topkrows](4_sort_filter_rearrange/topkrows.md)
     - [unstack](4_sort_filter_rearrange/unstack.md)
-  - Jointures et operations ensemblistes
+  - Jointures et opérations ensemblistes
     - [innerjoin](5_join_set_operations/innerjoin.md)
     - [join](5_join_set_operations/join.md)
     - [outerjoin](5_join_set_operations/outerjoin.md)
@@ -47,12 +47,13 @@
     - [Calcul direct avec Table](7_apply_functions/2_direct_computation_with_table.md)
     - [rowfun](7_apply_functions/rowfun.md)
     - [varfun](7_apply_functions/varfun.md)
-  - Timetables et evenements
+  - Timetables et événements
     - [containsrange](8_timetables_events/containsrange.md)
     - [eventtable](8_timetables_events/eventtable.md)
     - [extractevents](8_timetables_events/extractevents.md)
     - [isregular](8_timetables_events/isregular.md)
     - [issortedrows](8_timetables_events/issortedrows.md)
+    - [labels](8_timetables_events/labels.md)
     - [lag](8_timetables_events/lag.md)
     - [overlapsrange](8_timetables_events/overlapsrange.md)
     - [retime](8_timetables_events/retime.md)

@@ -10,8 +10,8 @@ Moyenne et variance binomiales
 
 == Argument d'entrée
 
-/ n: entier non negatif scalaire ou tableau : nombre d'essais.
-/ p: scalaire ou tableau dans l'intervalle \[0, 1\] : probabilite de succes.
+/ n: entier non négatif scalaire ou tableau : nombre d'essais.
+/ p: scalaire ou tableau dans l'intervalle \[0, 1\] : probabilité de succès.
 
 == Argument de sortie
 

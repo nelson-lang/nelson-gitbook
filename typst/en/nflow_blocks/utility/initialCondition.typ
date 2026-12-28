@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= initialCondition <nflow_blocks:utility.initialCondition>
+= InitialCondition <nflow_blocks:utility.InitialCondition>
 
 
-#block-icon(image("initialCondition.svg"))
+#block-icon(image("InitialCondition.svg"))
 
 Forces the output to InitialValue at the first step, then passes the input.
 
 == Syntax
 
-- #raw("Block type: initialCondition");
+- #raw("Block type: InitialCondition");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Forces the output to InitialValue at the first step, then passes the input.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Utility], 
-  [Type], [#raw("initialCondition");], 
+  [Type], [#raw("InitialCondition");], 
   [Label], [IC], 
 )
   #strong[Description];
@@ -71,7 +71,7 @@ Forces the output to InitialValue at the first step, then passes the input.
 
 #table(
   columns: 2,
-  [Block type], [initialCondition], 
+  [Block type], [InitialCondition], 
   [Family], [Utility], 
   [Rendered size], [90 x 50], 
   [Phases], [ALGEBRAIC], 
@@ -96,7 +96,7 @@ Forces the output to InitialValue at the first step, then passes the input.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/initialCondition.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/InitialCondition.cpp", title: "Runtime")
 
 
 == Example
@@ -104,7 +104,7 @@ Forces the output to InitialValue at the first step, then passes the input.
 Break an algebraic loop by seeding the first sample to 5.
 
 ``````matlab
-d.blocks={ struct('id','r','type','ramp','inputs',0,'outputs',1,'params',struct('slope',1)), struct('id','ic','type','initialCondition','inputs',1,'outputs',1,'params',struct('InitialValue',5)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','r','type','Ramp','inputs',0,'outputs',1,'params',struct('slope',1)), struct('id','ic','type','InitialCondition','inputs',1,'outputs',1,'params',struct('InitialValue',5)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','r','to','ic','fromIndex',0,'toIndex',0), struct('from','ic','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.5; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -113,7 +113,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == See also
 
-#nlink(<nflow_blocks:discrete.unitDelay>)[unitDelay];, #nlink(<nflow_blocks:utility.dataStoreMemory>)[dataStoreMemory];.
+#nlink(<nflow_blocks:discrete.UnitDelay>)[UnitDelay];, #nlink(<nflow_blocks:utility.DataStoreMemory>)[DataStoreMemory];.
 
 == History
 

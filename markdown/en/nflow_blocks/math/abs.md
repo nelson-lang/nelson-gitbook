@@ -1,14 +1,14 @@
-# abs
+# Abs
 
 
 <p align="center">
-<img src="abs.svg" width="192"/>
+<img src="Abs.svg" width="192"/>
 </p>
 Outputs the absolute value of its input.
 
 ## 📝 Syntax
 
-- Block type: abs
+- Block type: Abs
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Outputs the absolute value of its input.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Math blocks | 
-| Type | <code>abs</code> | 
+| Type | <code>Abs</code> | 
 | Label | Abs | 
 
   
@@ -62,7 +62,7 @@ No block parameters are declared in the manifest.
 
 | Field | Value |
 | --- | --- |
-| Block type | abs | 
+| Block type | Abs | 
 | Family | Math blocks | 
 | Rendered size | 80 x 80 | 
 | Phases | ALGEBRAIC | 
@@ -92,13 +92,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/math/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/math/abs.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/math/Abs.cpp`
 
 
 
 ## 🔗 See also
 
-[negate](../../nflow_blocks/math/negate.md), [min](../../nflow_blocks/math/min.md), [max](../../nflow_blocks/math/max.md).
+[UnaryMinus](../../nflow_blocks/math/UnaryMinus.md), [MinMax](../../nflow_blocks/math/MinMax.md).
 
 ## 🕔 History
 

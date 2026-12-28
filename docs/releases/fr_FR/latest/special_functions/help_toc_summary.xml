@@ -8,8 +8,15 @@
     <p>Il inclut des fonctions pour les distributions statistiques, les calculs combinatoires, et d'autres calculs mathématiques spécialisés qui sont essentiels dans diverses applications scientifiques et d'ingénierie.</p>
     <p>Ce module améliore les capacités de Nelson en offrant une gamme de fonctions qui supportent des analyses complexes et des tâches de modélisation.</p>
   </chapter_description>
+      <keyword name="airy" link="airy.html" description="Fonctions d'Airy."/>
+      <keyword name="besselh" link="besselh.html" description="Fonction de Bessel de troisième espèce (fonction de Hankel)."/>
+      <keyword name="besseli" link="besseli.html" description="Fonction de Bessel modifiée de première espèce."/>
+      <keyword name="besselj" link="besselj.html" description="Fonction de Bessel de première espèce."/>
+      <keyword name="besselk" link="besselk.html" description="Fonction de Bessel modifiée de seconde espèce."/>
+      <keyword name="bessely" link="bessely.html" description="Fonction de Bessel de seconde espèce."/>
       <keyword name="beta" link="beta.html" description="Fonction bêta"/>
       <keyword name="betainc" link="betainc.html" description="Fonction bêta incomplète"/>
+      <keyword name="betaincinv" link="betaincinv.html" description="Inverse de la fonction bêta incomplète régularisée."/>
       <keyword name="betaln" link="betaln.html" description="Logarithme de la fonction bêta"/>
       <keyword name="cross" link="cross.html" description="Produit vectoriel."/>
       <keyword name="dot" link="dot.html" description="Produit scalaire."/>
@@ -18,29 +25,33 @@
       <keyword name="erfcinv" link="erfcinv.html" description="Fonction d'erreur complémentaire inverse"/>
       <keyword name="erfcx" link="erfcx.html" description="Fonction d'erreur complémentaire mise à l'échelle"/>
       <keyword name="erfinv" link="erfinv.html" description="Fonction d'erreur inverse"/>
+      <keyword name="expint" link="expint.html" description="Intégrale exponentielle."/>
       <keyword name="factor" link="factor.html" description="Facteurs premiers"/>
       <keyword name="gamma" link="gamma.html" description="Fonction spéciale gamma"/>
       <keyword name="gammainc" link="gammainc.html" description="Fonction gamma incomplète"/>
+      <keyword name="gammaincinv" link="gammaincinv.html" description="Inverse de la fonction gamma incomplète régularisée."/>
       <keyword name="gammaln" link="gammaln.html" description="Logarithme de la fonction gamma"/>
       <keyword name="gcd" link="gcd.html" description="Plus grand commun diviseur"/>
-      <keyword name="griddedInterpolant" link="griddedInterpolant.html" description="Objet d'interpolation de donnees sur grille"/>
+      <keyword name="griddedInterpolant" link="griddedInterpolant.html" description="Objet d'interpolation de données sur grille"/>
       <keyword name="integral" link="integral.html" description="Évalue numériquement une intégrale (quadrature adaptative)"/>
       <keyword name="integral2" link="integral2.html" description="Évalue numériquement une intégrale double"/>
       <keyword name="integral3" link="integral3.html" description="Évalue numériquement une intégrale triple."/>
       <keyword name="integralInterpolant" link="integralInterpolant.html" description="Intégrale définie à borne supérieure variable (objet interpolant d'intégrale)"/>
-      <keyword name="interp1" link="interp1.html" description="Interpolation de donnees 1-D"/>
-      <keyword name="interp2" link="interp2.html" description="Interpolation de donnees grillees 2-D au format meshgrid"/>
-      <keyword name="interp3" link="interp3.html" description="Interpolation de donnees grillees 3-D au format meshgrid"/>
+      <keyword name="interp1" link="interp1.html" description="Interpolation de données 1-D"/>
+      <keyword name="interp2" link="interp2.html" description="Interpolation de données grillées 2-D au format meshgrid"/>
+      <keyword name="interp3" link="interp3.html" description="Interpolation de données grillées 3-D au format meshgrid"/>
       <keyword name="interpft" link="interpft.html" description="Interpolation 1-D par la méthode FFT."/>
-      <keyword name="interpn" link="interpn.html" description="Interpolation de donnees grillees N-D au format ndgrid"/>
+      <keyword name="interpn" link="interpn.html" description="Interpolation de données grillées N-D au format ndgrid"/>
       <keyword name="isprime" link="isprime.html" description="Détermine quels éléments d'un tableau sont premiers"/>
       <keyword name="lcm" link="lcm.html" description="Plus petit commun multiple"/>
-      <keyword name="makima" link="makima.html" description="Interpolation cubique d'Akima modifiee."/>
+      <keyword name="legendre" link="legendre.html" description="Fonctions de Legendre associées."/>
+      <keyword name="makima" link="makima.html" description="Interpolation cubique d'Akima modifiée."/>
       <keyword name="membrane" link="membrane.html" description="Fonctions propres de la membrane en L."/>
       <keyword name="pchip" link="pchip.html" description="Interpolation polynomiale cubique de Hermite par morceaux (PCHIP)."/>
       <keyword name="peaks" link="peaks.html" description="Fonction peaks"/>
       <keyword name="primes" link="primes.html" description="Nombres premiers inférieurs ou égaux à la valeur d'entrée"/>
-      <keyword name="quadgk" link="quadgk.html" description="Evalue numeriquement une integrale par quadrature Gauss-Kronrod."/>
+      <keyword name="psi" link="psi.html" description="Fonctions digamma et polygamma."/>
+      <keyword name="quadgk" link="quadgk.html" description="Évalue numériquement une intégrale par quadrature Gauss-Kronrod."/>
       <keyword name="spline" link="spline.html" description="Interpolation par spline cubique."/>
     </section>
   </toc>

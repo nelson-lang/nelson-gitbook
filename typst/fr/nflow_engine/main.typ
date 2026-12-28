@@ -9,12 +9,17 @@ Création et édition programmatiques de modèles de blocs-diagrammes nflow.
 == Functions
 
 - #nlink(<nflow_engine:NFlow.addlibrarypath>)[NFlow.addlibrarypath]: Ajoute un répertoire de recherche de bibliothèques de blocs nflow.
-- #nlink(<nflow_engine:NFlow.exportfmu>)[NFlow.exportfmu]: Exporte un modele nflow en FMU source FMI 3.0 Co-Simulation.
+- #nlink(<nflow_engine:NFlow.exportfmu>)[NFlow.exportfmu]: Exporte un modèle nflow en FMU source FMI 3.0 Co-Simulation.
+- #nlink(<nflow_engine:NFlow.importers>)[NFlow.importers]: Les importeurs de modèles enregistrés.
 - #nlink(<nflow_engine:NFlow.librarypaths>)[NFlow.librarypaths]: Renvoie les répertoires de recherche de bibliothèques de blocs nflow.
 - #nlink(<nflow_engine:NFlow.plotScopes>)[NFlow.plotScopes]: Ouvre une figure par scope d'un résultat de simulation nflow.
+- #nlink(<nflow_engine:NFlow.registerImporter>)[NFlow.registerImporter]: Enregistre un importeur de modèles pour une extension de fichier.
 - #nlink(<nflow_engine:NFlow.rmlibrarypath>)[NFlow.rmlibrarypath]: Retire un répertoire de recherche de bibliothèques de blocs nflow.
+- #nlink(<nflow_engine:NFlow.unregisterImporter>)[NFlow.unregisterImporter]: Retire l'importeur de modèles d'une extension de fichier.
+- #nlink(<nflow_engine:NFlow.validate>)[NFlow.validate]: Vérifie un modèle par rapport au format nflow-3.
+- #nlink(<nflow_engine:NFlow.validateLibrary>)[NFlow.validateLibrary]: Vérifie un manifeste de bibliothèque de blocs par rapport au format nflow-3.
 - #nlink(<nflow_engine:add_block>)[add\_block]: Ajoute un bloc à un modèle nflow depuis une source de bibliothèque.
-- #nlink(<nflow_engine:add_line>)[add\_line]: Connecte deux ports de blocs dans un modèle nflow.
+- #nlink(<nflow_engine:add_line>)[add\_line]: Connecte deux ports de blocs ou deux broches physiques dans un modèle nflow.
 - #nlink(<nflow_engine:bdIsDirty>)[bdIsDirty]: Retourne vrai lorsqu'un modèle nflow a des modifications non sauvegardées.
 - #nlink(<nflow_engine:bdIsLoaded>)[bdIsLoaded]: Retourne vrai lorsqu'un modèle nflow est chargé.
 - #nlink(<nflow_engine:bdclose>)[bdclose]: Décharge un ou tous les modèles nflow en abandonnant les modifications non sauvegardées.
@@ -30,13 +35,15 @@ Création et édition programmatiques de modèles de blocs-diagrammes nflow.
 - #nlink(<nflow_engine:linmod>)[linmod]: Linéarisation numérique d'un modèle nflow.
 - #nlink(<nflow_engine:load_system>)[load\_system]: Charge un modèle nflow depuis un fichier .nflow sans ouvrir l'éditeur.
 - #nlink(<nflow_engine:new_system>)[new\_system]: Crée et charge un modèle nflow vide.
-- #nlink(<nflow_engine:nflow_codegenerate>)[nflow\_codegenerate]: Genere du code C ou Rust autonome depuis un modele nflow.
+- #nlink(<nflow_engine:nflow_build_model>)[nflow\_build\_model]: Construire un modèle nflow avec l'API scriptée, pas à pas.
+- #nlink(<nflow_engine:nflow_codegenerate>)[nflow\_codegenerate]: Génère du code C ou Rust autonome depuis un modèle nflow.
 - #nlink(<nflow_engine:nflow_layout>)[nflow\_layout]: Dispose automatiquement les blocs d'un (sous-)système nflow.
+- #nlink(<nflow_engine:nflow_library_format>)[nflow\_library\_format]: Le format du manifeste de bibliothèque de blocs library.json, expliqué (référence du schéma JSON).
+- #nlink(<nflow_engine:nflow_model_format>)[nflow\_model\_format]: Le format de fichier modèle .nflow, expliqué (référence du schéma JSON).
 - #nlink(<nflow_engine:nflow_reroute>)[nflow\_reroute]: Recalcule le tracé des fils d'un (sous-)système nflow.
 - #nlink(<nflow_engine:save_system>)[save\_system]: Sauvegarde un modèle nflow dans un fichier .nflow.
 - #nlink(<nflow_engine:set_param>)[set\_param]: Définit atomiquement des paramètres de modèle ou de bloc.
 - #nlink(<nflow_engine:sim>)[sim]: Simule un modèle nflow et retourne ses résultats.
-- #nlink(<nflow_engine:ssp>)[NFlow.sspInfo]: Inspecte, importe et exporte des archives SSP (System Structure and Parameterization).
 - #nlink(<nflow_engine:trim>)[trim]: Trouver un point de fonctionnement d'équilibre d'un modèle nflow.
 
 
@@ -46,11 +53,21 @@ Création et édition programmatiques de modèles de blocs-diagrammes nflow.
 #pagebreak(weak: true)
 #include "NFlow.exportfmu.typ"
 #pagebreak(weak: true)
+#include "NFlow.importers.typ"
+#pagebreak(weak: true)
 #include "NFlow.librarypaths.typ"
 #pagebreak(weak: true)
 #include "NFlow.plotScopes.typ"
 #pagebreak(weak: true)
+#include "NFlow.registerImporter.typ"
+#pagebreak(weak: true)
 #include "NFlow.rmlibrarypath.typ"
+#pagebreak(weak: true)
+#include "NFlow.unregisterImporter.typ"
+#pagebreak(weak: true)
+#include "NFlow.validate.typ"
+#pagebreak(weak: true)
+#include "NFlow.validateLibrary.typ"
 #pagebreak(weak: true)
 #include "add_block.typ"
 #pagebreak(weak: true)
@@ -86,9 +103,15 @@ Création et édition programmatiques de modèles de blocs-diagrammes nflow.
 #pagebreak(weak: true)
 #include "new_system.typ"
 #pagebreak(weak: true)
+#include "nflow_build_model.typ"
+#pagebreak(weak: true)
 #include "nflow_codegenerate.typ"
 #pagebreak(weak: true)
 #include "nflow_layout.typ"
+#pagebreak(weak: true)
+#include "nflow_library_format.typ"
+#pagebreak(weak: true)
+#include "nflow_model_format.typ"
 #pagebreak(weak: true)
 #include "nflow_reroute.typ"
 #pagebreak(weak: true)
@@ -97,8 +120,6 @@ Création et édition programmatiques de modèles de blocs-diagrammes nflow.
 #include "set_param.typ"
 #pagebreak(weak: true)
 #include "sim.typ"
-#pagebreak(weak: true)
-#include "ssp.typ"
 #pagebreak(weak: true)
 #include "trim.typ"
 ]

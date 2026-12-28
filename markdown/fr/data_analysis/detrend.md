@@ -11,23 +11,23 @@ Retire une tendance polynomiale.
 
 ## 📥 Argument d'entrée
 
-- x - un vecteur ou une matrice reelle. Pour une matrice, chaque colonne est traitee independamment.
-- n - ordre de la tendance : 0 retire la moyenne, 1 (defaut) retire la droite de meilleur ajustement.
-- method - 'constant' (equivalent a 0) ou 'linear' (equivalent a 1).
-- bp - points de rupture donnes comme indices de lignes, produisant une tendance lineaire par morceaux continue.
+- x - un vecteur ou une matrice réelle. Pour une matrice, chaque colonne est traitée indépendamment.
+- n - ordre de la tendance : 0 retire la moyenne, 1 (défaut) retire la droite de meilleur ajustement.
+- method - 'constant' (équivalent à 0) ou 'linear' (équivalent à 1).
+- bp - points de rupture donnés comme indices de lignes, produisant une tendance linéaire par morceaux continue.
 
 ## 📤 Argument de sortie
 
-- y - les donnees privees de la tendance, de meme taille et classe que <b>x</b>.
+- y - les données privées de la tendance, de même taille et classe que <b>x</b>.
 
 ## 📄 Description
 
 
-<b>detrend</b> retire une tendance polynomiale de faible degre par un ajustement aux moindres carres et retourne le residu. 
+<b>detrend</b> retire une tendance polynomiale de faible degré par un ajustement aux moindres carrés et retourne le résidu. 
 
-Par defaut la fonction retire une tendance lineaire. Avec <b>n</b> egal a 0 (ou la methode <b>'constant'</b>) elle retire seulement la moyenne. Les points de rupture produisent une tendance lineaire par morceaux continue aux indices de lignes donnes. 
+Par défaut la fonction retire une tendance linéaire. Avec <b>n</b> égal à 0 (ou la méthode <b>'constant'</b>) elle retire seulement la moyenne. Les points de rupture produisent une tendance linéaire par morceaux continue aux indices de lignes donnés. 
 
-Une entree vecteur ligne retourne un vecteur ligne ; une entree vecteur colonne retourne un vecteur colonne.
+Une entrée vecteur ligne retourne un vecteur ligne ; une entrée vecteur colonne retourne un vecteur colonne.
 
 ## 💡 Exemples
 

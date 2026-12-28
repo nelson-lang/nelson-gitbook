@@ -2,7 +2,7 @@
 
 = uisetcolor <gui:uisetcolor>
 
-Ouvre une boite de dialogue de selection de couleur.
+Ouvre une boîte de dialogue de sélection de couleur.
 
 == Syntaxe
 
@@ -25,7 +25,7 @@ uisetcolor returns a color selected by the user.
 
 == Exemples
 
-Apercu d une boite de selection de couleur.
+Aperçu d une boîte de sélection de couleur.
 
 ``````matlab
 f = dialog('Name', 'Choose color', 'WindowStyle', 'normal', 'Position', [100 100 380 210]);
@@ -54,7 +54,7 @@ if ~isequal(c, 0), disp(c); end
 #table(
   columns: 2,
   table.header([Version], [Description]),
-  [2.0.0], [version aide API dialogue mise a jour.],
+  [2.0.0], [version aide API dialogue mise à jour.],
 )
 
 // Auteur: Allan CORNET

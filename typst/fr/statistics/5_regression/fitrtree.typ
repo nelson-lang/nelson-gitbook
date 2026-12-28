@@ -2,7 +2,7 @@
 
 = fitrtree <statistics:5_regression.fitrtree>
 
-Ajuste un arbre de regression.
+Ajuste un arbre de régression.
 
 == Syntaxe
 
@@ -13,9 +13,9 @@ Ajuste un arbre de regression.
 
 == Description
 
-#strong[fitrtree]; cree un objet #strong[RegressionTree]; a partir des predicteurs numeriques #strong[X]; et de la reponse numerique #strong[Y];.
+#strong[fitrtree]; crée un objet #strong[RegressionTree]; à partir des prédicteurs numériques #strong[X]; et de la réponse numérique #strong[Y];.
 
- Les arguments nom-valeur incluent #strong[MaxNumSplits];, #strong[MinLeafSize];, #strong[MinParentSize];, #strong[PredictorNames]; et #strong[ResponseName];. Les predicteurs numeriques sont separes par des tests binaires de seuil qui reduisent l'erreur quadratique.
+ Les arguments nom-valeur incluent #strong[MaxNumSplits];, #strong[MinLeafSize];, #strong[MinParentSize];, #strong[PredictorNames]; et #strong[ResponseName];. Les prédicteurs numériques sont séparés par des tests binaires de seuil qui reduisent l'erreur quadratique.
 
 
 == Exemple

@@ -1,6 +1,6 @@
 # bubblelim
 
-Definit ou retourne les limites des donnees de taille des bulles.
+Définit ou retourne les limites des données de taille des bulles.
 
 ## 📝 Syntaxe
 
@@ -13,21 +13,21 @@ Definit ou retourne les limites des donnees de taille des bulles.
 
 ## 📥 Argument d'entrée
 
-- limits - Vecteur numerique a deux elements [min max].
-- ax - Axes cible. Si omis, les axes courants sont utilises.
+- limits - Vecteur numérique à deux éléments [min max].
+- ax - Axes cible. Si omis, les axes courants sont utilisés.
 
 ## 📤 Argument de sortie
 
-- limits - Limites courantes des donnees de taille des bulles.
+- limits - Limites courantes des données de taille des bulles.
 
 ## 📄 Description
 
 
-<b>bubblelim</b> controle les limites de donnees utilisees pour convertir <b>SizeData</b> en diametres de bulles.
+<b>bubblelim</b> contrôle les limites de données utilisées pour convertir <b>SizeData</b> en diamètres de bulles.
 
 ## 💡 Exemple
 
-Definir les limites de bulles.
+Définir les limites de bulles.
 
 ```matlab
 figure();

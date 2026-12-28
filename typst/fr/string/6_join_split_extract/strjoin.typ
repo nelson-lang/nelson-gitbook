@@ -2,7 +2,7 @@
 
 = strjoin <string:6_join_split_extract.strjoin>
 
-Joint le texte avec un delimiteur.
+Joint le texte avec un délimiteur.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Joint le texte avec un delimiteur.
 
 == Description
 
-#strong[strjoin]; Joint le texte avec un delimiteur.
+#strong[strjoin]; Joint le texte avec un délimiteur.
 
 
 == Exemple

@@ -2,18 +2,18 @@
 
 = Gestion des flux
 
-Le module Stream Manager fournit des outils pour gerer les flux d'entree et de sortie dans Nelson.
+Le module Stream Manager fournit des outils pour gérer les flux d'entrée et de sortie dans Nelson.
 
- Il prend en charge la lecture et l'ecriture de donnees texte et binaires dans des fichiers, la gestion des positions dans les fichiers, la detection de la fin de fichier et la gestion des erreurs de fichier.
+ Il prend en charge la lecture et l'écriture de données texte et binaires dans des fichiers, la gestion des positions dans les fichiers, la détection de la fin de fichier et la gestion des erreurs de fichier.
 
- Le module gere aussi la journalisation de session ainsi que le chargement et la sauvegarde des donnees de l'espace de travail.
+ Le module gère aussi la journalisation de session ainsi que le chargement et la sauvegarde des données de l'espace de travail.
 
 == Functions
 
 - #nlink(<stream_manager:SEEK_CUR>)[SEEK\_CUR]: Valeur d'origine pour fseek : à la position courante.
 - #nlink(<stream_manager:SEEK_END>)[SEEK\_END]: Valeur d'origine pour fseek : à la fin du fichier.
 - #nlink(<stream_manager:SEEK_SET>)[SEEK\_SET]: Valeur d'origine pour fseek : au début du fichier.
-- #nlink(<stream_manager:cprintf>)[cprintf]: Ecrit du texte formatte et style vers stdout.
+- #nlink(<stream_manager:cprintf>)[cprintf]: Écrit du texte formatte et style vers stdout.
 - #nlink(<stream_manager:diary>)[diary]: Journal d'une session.
 - #nlink(<stream_manager:fclose>)[fclose]: Ferme un fichier ouvert.
 - #nlink(<stream_manager:feof>)[feof]: Teste la fin de fichier.
@@ -31,7 +31,7 @@ Le module Stream Manager fournit des outils pour gerer les flux d'entree et de s
 - #nlink(<stream_manager:fsize>)[fsize]: Retourne la taille d'un fichier ouvert.
 - #nlink(<stream_manager:ftell>)[ftell]: Retourne le décalage de l'octet courant par rapport au début d'un fichier.
 - #nlink(<stream_manager:fwrite>)[fwrite]: Écrire des données en binaire dans le fichier spécifié par le descripteur fid.
-- #nlink(<stream_manager:load>)[load]: Charge des donnees depuis un fichier .nh5 ou .mat dans l'espace de travail de Nelson.
+- #nlink(<stream_manager:load>)[load]: Charge des données depuis un fichier .nh5 ou .mat dans l'espace de travail de Nelson.
 - #nlink(<stream_manager:readlines>)[readlines]: Lire les lignes d'un fichier texte en tableau de chaînes.
 - #nlink(<stream_manager:save>)[save]: enregistrer des variables de l'espace de travail dans un fichier .nh5 ou .mat
 - #nlink(<stream_manager:sscanf>)[sscanf]: Lire des données formatées depuis des chaînes.
@@ -39,6 +39,7 @@ Le module Stream Manager fournit des outils pour gerer les flux d'entree et de s
 - #nlink(<stream_manager:stdin>)[stdin]: Identifiant du flux d'entrée standard.
 - #nlink(<stream_manager:stdout>)[stdout]: Identifiant du flux de sortie standard.
 - #nlink(<stream_manager:textscan>)[textscan]: Lit des données formatées depuis une chaîne ou un fichier.
+- #nlink(<stream_manager:writelines>)[writelines]: Écrire des lignes de texte dans un fichier.
 
 
 #nested[
@@ -100,4 +101,6 @@ Le module Stream Manager fournit des outils pour gerer les flux d'entree et de s
 #include "stdout.typ"
 #pagebreak(weak: true)
 #include "textscan.typ"
+#pagebreak(weak: true)
+#include "writelines.typ"
 ]

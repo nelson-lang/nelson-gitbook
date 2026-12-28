@@ -30,7 +30,7 @@
 
  Par défaut (#strong[Vectorized]; à #strong[true];), #strong[fun]; doit accepter des tableaux et opérer élément par élément. Mettez #strong[Vectorized]; à #strong[false]; lorsque #strong[fun]; n'accepte que des arguments scalaires : elle est alors évaluée point par point, ce qui est plus lent.
 
- #strong[Waypoints]; indique des points d'intérêt du domaine d'intégration, comme des extrema locaux ou des discontinuités, que l'intégrateur utilise dans son maillage initial : un tableau à deux colonnes #strong[\[x y\]]; de points, ou un tableau de cellules #strong[{x y}]; de vecteurs de grille. L'intervalle en x est découpé aux abscisses x des points de passage, et chaque intervalle en y à leurs ordonnées y. Les points de passage doivent être réels et finis. N'utilisez pas de points de passage pour indiquer des singularités ; découpez plutôt le domaine.
+ #strong[Waypoints]; indique des points d'intérêt du domaine d'intégration, comme des extrema locaux ou des discontinuités, que l'intégrateur utilisé dans son maillage initial : un tableau à deux colonnes #strong[\[x y\]]; de points, ou un tableau de cellules #strong[{x y}]; de vecteurs de grille. L'intervalle en x est découpé aux abscisses x des points de passage, et chaque intervalle en y à leurs ordonnées y. Les points de passage doivent être réels et finis. N'utilisez pas de points de passage pour indiquer des singularités ; découpez plutôt le domaine.
 
 
 == Exemples

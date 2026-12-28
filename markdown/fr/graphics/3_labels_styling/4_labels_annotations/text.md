@@ -30,9 +30,9 @@ crée des descriptions textuelles pour les points de données.
 
 <b>text</b> crée du texte. 
 
-Voir [proprietes de text](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.text.properties.md) pour la liste complete des proprietes. 
+Voir [proprietes de text](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.text.properties.md) pour la liste complète des propriétés. 
 
-La propriété <b>Interpreter</b> choisit comment la chaîne <b>String</b> est analysée : <b>'tex'</b> (par défaut) affiche un sous-ensemble du balisage TeX (les caractères spéciaux ci-dessous, ainsi que les exposants <b>^{ }</b> et les indices <b>\_{ }</b>) ; <b>'none'</b> affiche le texte tel quel. 
+La propriété <b>Interpréter</b> choisit comment la chaîne <b>String</b> est analysée : <b>'tex'</b> (par défaut) affiche un sous-ensemble du balisage TeX (les caractères spéciaux ci-dessous, ainsi que les exposants <b>^{ }</b> et les indices <b>\_{ }</b>) ; <b>'none'</b> affiche le texte tel quel. 
 
 La valeur <b>'latex'</b> est acceptée, mais un moteur de mise en page LaTeX complet (<b>\\frac</b>, <b>\\sqrt</b>, <b>\\int</b> avec bornes, matrices, etc.) n'est pas encore implémenté. Elle se rabat sur le pipeline <b>'tex'</b> après suppression d'une paire de délimiteurs mathématiques <b>$...$</b> entourants, de sorte que les symboles connus et les exposants/indices sont rendus tandis que les constructions non prises en charge apparaissent sous forme de texte source. Un interpréteur LaTeX complet est prévu pour une version future. 
 

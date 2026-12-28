@@ -8,20 +8,20 @@ Lit un attribut depuis une source netCDF.
 
 ## 📥 Argument d'entrée
 
-- filename - Chemin du fichier netCDF a creer, ouvrir ou modifier.
+- filename - Chemin du fichier netCDF à créer, ouvrir ou modifier.
 - location - Chemin de groupe, de variable ou d'attribut dans la source netCDF.
 - attname - Nom de l'attribut netCDF.
 
 ## 📤 Argument de sortie
 
-- attvalue - Valeur retournee par la syntaxe indiquee ci-dessus.
+- attvalue - Valeur retournée par la syntaxe indiquée ci-dessus.
 
 ## 📄 Description
 
 
-ncreadatt lit un attribut global ou associe a une variable netCDF. 
+ncreadatt lit un attribut global ou associe à une variable netCDF. 
 
-Indiquez la source, l'emplacement et le nom de l'attribut a lire.
+Indiquez la source, l'emplacement et le nom de l'attribut à lire.
 
 ## 💡 Exemple
 

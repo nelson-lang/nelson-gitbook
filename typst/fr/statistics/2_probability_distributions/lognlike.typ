@@ -2,7 +2,7 @@
 
 = lognlike <statistics:2_probability_distributions.lognlike>
 
-Log-vraisemblance negative lognormale
+Log-vraisemblance négative lognormale
 
 == Syntaxe
 
@@ -11,19 +11,19 @@ Log-vraisemblance negative lognormale
 
 == Argument d'entrée
 
-/ params: vecteur a deux elements : parametres mu et sigma.
-/ x: tableau reel positif fini non vide : donnees d'echantillon.
-/ censoring: tableau contenant les valeurs 0 ou 1 : indicateurs de censure a droite.
-/ freq: tableau de valeurs finies non negatives : frequences des observations.
+/ params: vecteur à deux éléments : paramètres mu et sigma.
+/ x: tableau réel positif fini non vide : données d'échantillon.
+/ censoring: tableau contenant les valeurs 0 ou 1 : indicateurs de censure à droite.
+/ freq: tableau de valeurs finies non négatives : fréquences des observations.
 
 == Argument de sortie
 
-/ nlogL: scalaire : log-vraisemblance negative.
-/ avar: tableau 2 par 2 : matrice de covariance approchee.
+/ nlogL: scalaire : log-vraisemblance négative.
+/ avar: tableau 2 par 2 : matrice de covariance approchée.
 
 == Description
 
-#strong[lognlike]; evalue la log-vraisemblance negative de la distribution lognormale.
+#strong[lognlike]; évalue la log-vraisemblance négative de la distribution lognormale.
 
 
 == Exemple

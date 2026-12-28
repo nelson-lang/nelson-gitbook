@@ -1,14 +1,14 @@
-# compareToConstant
+# CompareToConstant
 
 
 <p align="center">
-<img src="compareToConstant.svg" width="192"/>
+<img src="CompareToConstant.svg" width="192"/>
 </p>
-Compares one input to a constant threshold.
+Compares one input to a constant.
 
 ## 📝 Syntax
 
-- Block type: compareToConstant
+- Block type: CompareToConstant
 
 ## 📥 Input argument
 
@@ -21,20 +21,20 @@ Compares one input to a constant threshold.
 ## 📄 Description
 
 
-Compares one input to a constant threshold. 
+Compares one input to a constant. 
 
 | Field | Value |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Logic blocks | 
-| Type | <code>compareToConstant</code> | 
+| Type | <code>CompareToConstant</code> | 
 | Label | Compare Const | 
 
   
 
 <b>Description</b> 
 
-Compares the input signal with a configured constant threshold and outputs 1 when the comparison is true, otherwise 0. 
+Compares the input signal with the constant <code>const</code> and outputs 1 when <code>u relop const</code> is true, otherwise 0. 
 
 <b>Ports</b> 
 
@@ -58,8 +58,8 @@ Compares the input signal with a configured constant threshold and outputs 1 whe
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>operator</code> | ge | 
-| <code>threshold</code> | 0 | 
+| <code>relop</code> | >= | 
+| <code>const</code> | 0 | 
 
  
 
@@ -67,14 +67,14 @@ Compares the input signal with a configured constant threshold and outputs 1 whe
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>operator</code> 
-- <code>threshold</code> 
+- <code>relop</code> 
+- <code>const</code> 
 
 <b>Block Characteristics</b> 
 
 | Field | Value |
 | --- | --- |
-| Block type | compareToConstant | 
+| Block type | CompareToConstant | 
 | Family | Logic blocks | 
 | Rendered size | 100 x 80 | 
 | Phases | ALGEBRAIC | 
@@ -87,11 +87,12 @@ These serialized keys are exposed by the block inspector.
 <b>Algorithms</b> 
 
 - Algebraic block. Requires the first input port. 
-- Supported operators are ge, gt, and ne; unknown values fall back to ge. 
-- threshold is resolved numerically. 
+- <code>relop</code> is one of <code>==</code>, <code>~=</code>, <code><</code>, <code><=</code>, <code>>=</code> and <code>></code>; <code>~=</code> is the inequality. 
+- Any other value is refused before a simulation, before a code generation and by NFlow.validate, with an error that names the expected value (see block\_names). 
+- <code>const</code> is resolved numerically. 
 
 <b>Equation or Rule</b> 
-$$y = \operatorname{compare}(u,\,threshold,\,operator)$$
+$$y = \begin{cases} 1, & u \;\mathrm{relop}\; \mathrm{const} \\ 0, & \mathrm{otherwise} \end{cases} \qquad \mathrm{relop} \in \{=\!=,\; \neq,\; <,\; \le,\; \ge,\; >\}$$
  
 
 <b>Extended Capabilities</b> 
@@ -105,19 +106,20 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/logic/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/logic/compareToConstant.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/logic/CompareToConstant.cpp`
 
 
 
 ## 🔗 See also
 
-[compareToZero](../../nflow_blocks/logic/compareToZero.md), [relationalOperator](../../nflow_blocks/logic/relationalOperator.md).
+[CompareToZero](../../nflow_blocks/logic/CompareToZero.md), [RelationalOperator](../../nflow_blocks/logic/RelationalOperator.md).
 
 ## 🕔 History
 
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | parameter values of the de facto standard: ==, ~=, <, <=, >=, > |
 
 <!--
 ## 👤 Author

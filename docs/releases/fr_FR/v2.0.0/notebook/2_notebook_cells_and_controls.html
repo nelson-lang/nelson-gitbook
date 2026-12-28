@@ -36,7 +36,7 @@
     <p>Un bloc <b>équation</b> contient une formule LaTeX et l'affiche en ligne, à côté de votre texte. Par exemple <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">f(x) = \sin(x)\,e^{-\lambda x}</code> est composé comme une expression mathématique. Les équations servent uniquement à l'affichage ; elles ne sont pas évaluées.</p>
 
     <p><b>Cellules de code</b></p>
-    <p>Une <b>cellule de code</b> contient du code Nelson. Sa marge de gauche a trois boutons d'exécution : exécuter cette cellule, exécuter jusqu'à cette cellule, et exécuter la section (une cellule de code avec le texte et les contrôles au-dessus, jusqu'au titre précédent). La barre d'outils ajoute <b>Run all</b> pour tout le document.</p>
+    <p>Une <b>cellule de code</b> contient du code Nelson. Sa marge de gauche a trois boutons d'exécution : exécuter cette cellule, exécuter jusqu'à cette cellule, et exécuter la section (une cellule de code avec le texte et les contrôles au-dessus, jusqu'au titre précédent). La barre d'outils ajouté <b>Run all</b> pour tout le document.</p>
     <p>Quand vous modifiez une cellule, les cellules dont le résultat peut être périmé sont marquées. <b>Exécuter les périmées</b> ré-exécute seulement celles-ci et les cellules qui en dépendent, au lieu de tout le document. <b>Effacer</b> supprime toutes les sorties enregistrées.</p>
 
     <p><b>Tâche interactive</b></p>
@@ -54,7 +54,7 @@
       <li>
 <b>Case à cocher</b> et <b>bouton d'état</b> - un logique vrai ou faux.</li>
       <li>
-<b>Champ texte</b> - un court texte ou nombre.</li>
+<b>Champ texte</b> - un court texte, toujours affecté comme une chaîne.</li>
       <li>
 <b>Sélecteur de couleur</b> - une couleur, sous forme de triplet RVB.</li>
       <li>
@@ -62,9 +62,9 @@
       <li>
 <b>Sélecteur de fichier</b> - un chemin de fichier.</li>
       <li>
-<b>Sélecteur de variable</b> - une variable existante du workspace, transmise sous un nouveau nom.</li>
+<b>Sélecteur de variable</b> - une variable existante du workspace, transmise sous un nouveau nom. Il est appliqué juste avant la cellule de code suivante, et peut donc choisir une variable créée par une cellule placée au-dessus.</li>
       <li>
-<b>Bouton</b> - exécute les cellules à la demande, sans lier de variable.</li>
+<b>Bouton</b> - exécute les cellules à la demande, sans lier de variable : tout le document ou seulement sa section.</li>
     </ul>
     <p>Par exemple, un curseur nommé <b>Frequency</b> lié à la variable <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">frequency</code> fixe cette variable à chaque déplacement, et une cellule qui trace <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">sin(frequency * x)</code> se redessine aussitôt.</p>
 

@@ -2,7 +2,7 @@
 
 = iscalendarduration <time:5_query_date_time_arrays.iscalendarduration>
 
-Teste si une entree est un tableau calendarDuration.
+Teste si une entrée est un tableau calendarDuration.
 
 == Syntaxe
 
@@ -18,9 +18,9 @@ Teste si une entree est un tableau calendarDuration.
 
 == Description
 
-Teste si une entree est un tableau calendarDuration.
+Teste si une entrée est un tableau calendarDuration.
 
- Les durees calendaires representent des mois calendaires, jours et secondes. Ce predicat les distingue des tableaux duration de temps ecoule.
+ Les durées calendaires représentent des mois calendaires, jours et secondes. Ce prédicat les distingue des tableaux duration de temps écoule.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

@@ -14,23 +14,23 @@ Collecte les diagnostics de l'analyseur de code Nelson sous forme de tables.
 
 == Argument d'entrée
 
-/ names: une chaine, un tableau de chaines ou un tableau de cellules de chaines : fichiers ou dossiers a analyser.
-/ CodeAnalyzerConfiguration: une chaine : fichier de configuration JSON.
-/ IncludeSubfolders: un scalaire logique : true pour analyser les dossiers recursivement.
+/ names: une chaîne, un tableau de chaînes ou un tableau de cellules de chaînes : fichiers ou dossiers à analyser.
+/ CodeAnalyzerConfiguration: une chaîne : fichier de configuration JSON.
+/ IncludeSubfolders: un scalaire logique : true pour analyser les dossiers récursivement.
 
 == Argument de sortie
 
-/ ci: un objet codeIssues. Ses proprietes Issues et SuppressedIssues sont des tables Nelson.
+/ ci: un objet codeIssues. Ses propriétés Issues et SuppressedIssues sont des tables Nelson.
 
 == Description
 
-#strong[codeIssues]; execute l'analyseur de code Nelson et stocke les diagnostics actifs et supprimes dans des proprietes de type table.
+#strong[codeIssues]; exécute l'analyseur de code Nelson et stocke les diagnostics actifs et supprimés dans des propriétés de type table.
 
- Le fichier de configuration JSON utilise le meme format version 2 que #strong[checkcode]; : #strong[extends];, #strong[files.include];, #strong[files.exclude];, #strong[rules]; et #strong[ci.failOn];.
+ Le fichier de configuration JSON utilise le même format version 2 que #strong[checkcode]; : #strong[extends];, #strong[files.include];, #strong[files.exclude];, #strong[rules]; et #strong[ci.failOn];.
 
- La methode #strong[export]; ecrit du JSON, du CSV ou du texte selon l'extension du fichier de sortie.
+ La méthode #strong[export]; écrit du JSON, du CSV ou du texte selon l'extension du fichier de sortie.
 
- La methode #strong[fix]; applique uniquement les corrections automatiques triviales dans cette version : espaces de fin de ligne et fin de fichier manquante.
+ La méthode #strong[fix]; applique uniquement les corrections automatiques triviales dans cette version : espaces de fin de ligne et fin de fichier manquante.
 
 
 == Fonction(s) utilisée(s)
@@ -39,7 +39,7 @@ codeAnalyzerRules
 
 == Exemples
 
-Analyser un dossier recursivement avec une configuration JSON.
+Analyser un dossier récursivement avec une configuration JSON.
 
 ``````matlab
 ci = codeIssues([nelsonroot(), '/modules/interpreter/functions'], ...

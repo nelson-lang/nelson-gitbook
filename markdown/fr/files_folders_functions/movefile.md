@@ -1,6 +1,6 @@
 # movefile
 
-Deplace un fichier ou un dossier.
+Déplace un fichier ou un dossier.
 
 ## 📝 Syntaxe
 
@@ -15,13 +15,13 @@ Deplace un fichier ou un dossier.
 
 ## 📤 Argument de sortie
 
-- status - Indicateur logique de succes.
-- msg - Message d'erreur lorsque l'operation echoue.
+- status - Indicateur logique de succès.
+- msg - Message d'erreur lorsque l'opération échoue.
 
 ## 📄 Description
 
 
-<b>movefile</b> copie la source vers la destination puis supprime la source lorsque la copie reussit.
+<b>movefile</b> copie la source vers la destination puis supprime la source lorsque la copie réussit.
 
 ## 💡 Exemple
 

@@ -1,119 +1,123 @@
-# integrator
+# Integrator
 
 
 <p align="center">
-<img src="integrator.svg" width="192"/>
+<img src="Integrator.svg" width="192"/>
 </p>
-Integre l entree dans le temps avec bornes optionnelles.
+Intègre l entrée dans le temps avec bornes optionnelles.
 
 ## 📝 Syntaxe
 
-- Block type: integrator
+- Block type: Integrator
 
 ## 📥 Argument d'entrée
 
-- input ports - 1 port(s) d entree declare(s).
+- input ports - 1 port(s) d entrée déclare(s).
 
 ## 📤 Argument de sortie
 
-- output ports - 1 port(s) de sortie declare(s).
+- output ports - 1 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
 
-Integre l entree dans le temps avec bornes optionnelles. 
+Intègre l entrée dans le temps avec bornes optionnelles. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs continus | 
-| Type | <code>integrator</code> | 
-| Libelle | Integrator | 
+| Bibliothèque | Blocs continus | 
+| Type | <code>Integrator</code> | 
+| Libellé | Integrator | 
 
   
 
 <b>Description</b> 
 
-Integre l entree dans le temps avec bornes optionnelles. 
+Intègre l entrée dans le temps avec bornes optionnelles. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique lu par le bloc. | left | x=0, y=40 | 
+| Port\_1 | Signal numérique lu par le bloc. | left | x=0, y=40 | 
 
  
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | right | x=80, y=40 | 
+| Port\_1 | Signal numérique produit par le bloc. | right | x=80, y=40 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
-| <code>initial</code> | 0 | 
-| <code>min</code> | -inf | 
-| <code>max</code> | inf | 
+| <code>InitialCondition</code> | 0 | 
+| <code>ExternalReset</code> | none | 
+| <code>InitialConditionSource</code> | internal | 
+| <code>LowerSaturationLimit</code> | -inf | 
+| <code>UpperSaturationLimit</code> | inf | 
 
  
 
-<b>Cles de l inspecteur</b> 
+<b>Clés de l inspecteur</b> 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
-- <code>initial</code> 
-- <code>min</code> 
-- <code>max</code> 
+- <code>InitialCondition</code> 
+- <code>ExternalReset</code> 
+- <code>InitialConditionSource</code> 
+- <code>LowerSaturationLimit</code> 
+- <code>UpperSaturationLimit</code> 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | integrator | 
+| Type de bloc | Integrator | 
 | Famille | Blocs continus | 
 | Taille graphique | 80 x 80 | 
 | Phases | INIT, OUTPUT, UPDATE | 
-| Traversee directe | voir Algorithmes | 
-| Etat ou historique interne | non observe dans le code documente | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | voir Algorithmes | 
+| État ou historique interne | non observé dans le code documente | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- INIT borne initial entre min et max. 
-- OUTPUT emet l etat courant. UPDATE ajoute dt \* entree et borne le resultat. 
-- Les valeurs natives par defaut pour min et max sont moins et plus l infini. 
+- INIT borne InitialCondition entre LowerSaturationLimit et UpperSaturationLimit. 
+- OUTPUT émet l état courant. UPDATE ajoute dt \* entrée et borne le résultat. 
+- Les valeurs natives par défaut pour LowerSaturationLimit et UpperSaturationLimit sont moins et plus l infini. 
 
-<b>Equation ou regle</b> 
-$$x_{k+1} = \operatorname{clamp}(x_k + dt\,u_k,\,min,\,max),\quad y = x$$
+<b>Équation ou règle</b> 
+$$x_{k+1} = \operatorname{clamp}(x_k + dt\,u_k,\,LowerSaturationLimit,\,UpperSaturationLimit),\quad y = x$$
  
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/continuous/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/continuous/integrator.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/continuous/Integrator.cpp`
 
 
 
 ## 🔗 Voir aussi
 
-[derivative](../../nflow_blocks/continuous/derivative.md), [stateSpace](../../nflow_blocks/continuous/stateSpace.md), [tf](../../nflow_blocks/continuous/tf.md), [pid](../../nflow_blocks/continuous/pid.md).
+[Derivative](../../nflow_blocks/continuous/Derivative.md), [StateSpace](../../nflow_blocks/continuous/StateSpace.md), [TransferFcn](../../nflow_blocks/continuous/TransferFcn.md), [PID1dof](../../nflow_blocks/continuous/PID1dof.md).
 
 ## 🕔 Historique
 

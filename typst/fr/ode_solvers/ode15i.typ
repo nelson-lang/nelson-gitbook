@@ -2,7 +2,7 @@
 
 = ode15i <ode_solvers:ode15i>
 
-Entree de solveur EDO implicite.
+Entrée de solveur EDO implicite.
 
 == Syntaxe
 
@@ -10,17 +10,17 @@ Entree de solveur EDO implicite.
 
 == Description
 
-#strong[ode15i]; resout les problemes residuels de la forme #strong[F(t,y,yp)\=0];.
+#strong[ode15i]; résout les problèmes résiduels de la forme #strong[F(t,y,yp)\=0];.
 
  
 
 #table(
   columns: 2,
-  [Element], [Details], 
-  [Forme du probleme], [Residu implicite #strong[F(t,y,yp)\=0];.], 
-  [Entrees], [#strong[odefun];, #strong[tspan];, #strong[y0];, #strong[yp0];, et options creees avec #strong[odeset];.], 
+  [Élément], [Détails], 
+  [Forme du problème], [Résidu implicite #strong[F(t,y,yp)\=0];.], 
+  [Entrées], [#strong[odefun];, #strong[tspan];, #strong[y0];, #strong[yp0];, et options créées avec #strong[odeset];.], 
   [Sorties], [Tableaux #strong[\[t,y\]]; ou structure #strong[sol]; avec pentes disponibles pour #strong[deval];.], 
-  [Initialisation], [Utilisez #strong[decic]; pour ajuster des conditions initiales coherentes.], 
+  [Initialisation], [Utilisez #strong[decic]; pour ajuster des conditions initiales cohérentes.], 
 )
 
 == Exemple

@@ -1,6 +1,6 @@
 # exceltime
 
-Convertit des valeurs datetime en numeros de date serie tableur.
+Convertit des valeurs datetime en numéros de date série tableur.
 
 ## 📝 Syntaxe
 
@@ -12,14 +12,14 @@ Convertit des valeurs datetime en numeros de date serie tableur.
 
 ## 📤 Argument de sortie
 
-- output - Un tableau double de numeros de date serie tableur.
+- output - Un tableau double de numéros de date série tableur.
 
 ## 📄 Description
 
 
-Convertit des valeurs datetime en numeros de date serie tableur. 
+Convertit des valeurs datetime en numéros de date série tableur. 
 
-exceltime utilise l origine 1899-12-30 employee par les calculs courants de dates serie de tableur. 
+exceltime utilise l origine 1899-12-30 employée par les calculs courants de dates série de tableur. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

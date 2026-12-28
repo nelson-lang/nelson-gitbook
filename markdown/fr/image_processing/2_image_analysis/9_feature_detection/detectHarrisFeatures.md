@@ -1,6 +1,6 @@
 # detectHarrisFeatures
 
-Detecte les coins de Harris.
+Détecte les coins de Harris.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Detecte les coins de Harris.
 
 ## 📥 Argument d'entrée
 
-- I - Image d'entree en niveaux de gris ou RGB.
+- I - Image d'entrée en niveaux de gris ou RGB.
 
 ## 📤 Argument de sortie
 
@@ -18,11 +18,11 @@ Detecte les coins de Harris.
 ## 📄 Description
 
 
-detectHarrisFeatures calcule une metrique de coins Harris, conserve les maxima locaux, les trie par force de metrique et retourne leurs coordonnees image. Les options prises en charge sont MinQuality, FilterSize, SensitivityFactor et ROI.
+detectHarrisFeatures calcule une métrique de coins Harris, conserve les maxima locaux, les trié par force de métrique et retourne leurs coordonnées image. Les options prises en charge sont MinQuality, FilterSize, SensitivityFactor et ROI.
 
 ## 💡 Exemple
 
-Detecter les coins dans une image carree
+Détecter les coins dans une image carrée
 
 ```matlab
 I=zeros(64,64); I(18:46,18:46)=1;

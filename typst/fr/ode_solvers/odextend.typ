@@ -17,13 +17,13 @@ Prolonger une solution EDO.
 
 #table(
   columns: 2,
-  [Element], [Details], 
-  [Solution en entree], [Structure #strong[sol]; existante retournee par un solveur ODE.], 
-  [Continuation], [Etend la solution vers un nouveau temps final avec la meme definition du probleme.], 
-  [Options], [Les options peuvent ajuster tolerances, evenements, callbacks de sortie et limites de pas.], 
-  [Resultat], [Nouvelle structure #strong[sol]; compatible avec #strong[deval];.], 
+  [Élément], [Détails], 
+  [Solution en entrée], [Structure #strong[sol]; existante retournée par un solveur ODE.], 
+  [Continuation], [Étend la solution vers un nouveau temps final avec la même définition du problème.], 
+  [Options], [Les options peuvent ajuster tolérances, événements, callbacks de sortie et limites de pas.], 
+  [Résultat], [Nouvelle structure #strong[sol]; compatible avec #strong[deval];.], 
 )
- Quand #strong[odefun]; est vide, la fonction stockee dans la solution d'entree est reutilisee. Si le temps final demande est deja couvert par l'intervalle de solution, la solution d'entree est retournee. Prolonger dans la direction opposee est une erreur. Les champs d'evenements sont conserves et prolonges quand des donnees d'evenements existent. Les solutions sans donnees d'evenements ne recoivent pas de champs #strong[xe];, #strong[ye]; ou #strong[ie]; vides.
+ Quand #strong[odefun]; est vide, la fonction stockée dans la solution d'entrée est réutilisée. Si le temps final demande est déjà couvert par l'intervalle de solution, la solution d'entrée est retournée. Prolonger dans la direction opposée est une erreur. Les champs d'événements sont conservés et prolonges quand des données d'événements existent. Les solutions sans données d'événements ne reçoivent pas de champs #strong[xe];, #strong[ye]; ou #strong[ie]; vides.
 
 
 == Exemple

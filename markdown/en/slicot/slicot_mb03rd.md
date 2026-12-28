@@ -20,7 +20,7 @@ Reduction of a real Schur form matrix to a block-diagonal form.
 - A\_OUT - the leading N-by-N part of this array contains the computed block-diagonal matrix, in real Schur canonical form. The non-diagonal blocks are set to zero.
 - X\_OUT - if JOBX = 'U', the leading N-by-N part of this array contains the product of the given matrix X and the transformation matrix that reduced A to block-diagonal form. The transformation matrix is itself a product of non-orthogonal similarity transformations having elements with magnitude less than or equal to PMAX. If JOBX = 'N', this array is not referenced
 - NBLCKS - The number of diagonal blocks of the matrix A.
-- BLSIZE - The first NBLCKS elements of this array contain the orders of the resulting diagonal blocks of the matrix A.
+- BLSIZE - int32 row vector: the first NBLCKS elements contain the orders of the resulting diagonal blocks of the matrix A.
 - WR - real parts of the eigenvalues of the matrix A.
 - WI - imaginary parts of the eigenvalues of the matrix A.
 - INFO - = 0: successful exit;
@@ -70,6 +70,7 @@ X_IN = zeros(N, N);
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | BLSIZE is returned as int32 block orders. |
 
 <!--
 ## 👤 Author

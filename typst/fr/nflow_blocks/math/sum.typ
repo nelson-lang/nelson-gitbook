@@ -1,53 +1,55 @@
 #import "../nelson_help.typ": *
 
-= sum <nflow_blocks:math.sum>
+= Sum <nflow_blocks:math.Sum>
 
 
-#block-icon(image("sum.svg"))
+#block-icon(image("Sum.svg"))
 
-Additionne les entrees connectees avec des signes configurables.
+Additionne les entrées connectées avec des signes configurables.
 
 == Syntaxe
 
-- #raw("Block type: sum");
+- #raw("Block type: Sum");
 
 == Argument d'entrée
 
-/ input ports: 3 port(s) d entree declare(s).
+/ input ports: 3 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ output ports: 1 port(s) de sortie declare(s).
+/ output ports: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Additionne les entrees connectees avec des signes configurables.
+Additionne les entrées connectées avec des signes configurables. Le séparateur #raw("|"); ne fait que placer les ports sur l'icône : #raw("\"|+-\""); équivaut à #raw("\"+-\"");.
+
+ Avec une seule entrée (#raw("Inputs"); #raw("\"+\""); ou 1), le bloc additionne les éléments de cette entrée : la sortie est un scalaire.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs mathematiques], 
-  [Type], [#raw("sum");], 
-  [Libelle], [Sum], 
+  [Bibliothèque], [Blocs mathématiques], 
+  [Type], [#raw("Sum");], 
+  [Libellé], [Sum], 
 )
   #strong[Description];
 
- Additionne les entrees connectees avec des signes configurables.
+ Additionne les entrées connectées avec des signes configurables. Le séparateur #raw("|"); ne fait que placer les ports sur l'icône : #raw("\"|+-\""); équivaut à #raw("\"+-\"");.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [left], [x\=-30, y\=10], 
-  [Port\_2], [Signal numerique lu par le bloc.], [top], [x\=10, y\=-30], 
-  [Port\_3], [Signal numerique lu par le bloc.], [bottom], [x\=10, y\=50], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [left], [x\=-30, y\=10], 
+  [Port\_2], [Signal numérique lu par le bloc.], [top], [x\=10, y\=-30], 
+  [Port\_3], [Signal numérique lu par le bloc.], [bottom], [x\=10, y\=50], 
 )
  #strong[Sortie(s)];
 
@@ -55,52 +57,52 @@ Additionne les entrees connectees avec des signes configurables.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [right], [x\=50, y\=10], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [right], [x\=50, y\=10], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
-  [#raw("signs");], [\[1, 1, 1\]], 
+  table.header([Paramètre], [Valeur par défaut], ),
+  [#raw("Inputs");], [+++], 
 )
- #strong[Cles de l inspecteur];
+ #strong[Clés de l inspecteur];
 
- Ces cles serialisees sont exposees par l inspecteur du bloc.
+ Ces clés sérialisées sont exposées par l inspecteur du bloc.
 
  
 
-- #raw("signs"); #strong[Caracteristiques du bloc];
+- #raw("Inputs"); #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [sum], 
-  [Famille], [Blocs mathematiques], 
+  [Type de bloc], [Sum], 
+  [Famille], [Blocs mathématiques], 
   [Taille graphique], [20 x 20], 
   [Phases], [ALGEBRAIC], 
-  [Traversee directe], [oui], 
-  [Etat ou historique interne], [non observe dans le code documente], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [oui], 
+  [État ou historique interne], [non observé dans le code documente], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- Bloc algebrique.
-- signs fournit un signe par entree; les signes manquants valent +1 et les ports deconnectes sont ignores. #strong[Equation ou regle];
+- Bloc algébrique.
+- Inputs fournit un signe par entrée; les signes manquants valent +1 et les ports déconnectés sont ignorés. #strong[Équation ou règle];
 
- #latex("y = \\sum_i sign_i\\,u_i"); #strong[Capacites et limites];
+ #latex("y = \\sum_i sign_i\\,u_i"); #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -108,12 +110,12 @@ Additionne les entrees connectees avec des signes configurables.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/math/sum.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/math/Sum.cpp", title: "Runtime")
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:math.gain>)[gain];, #nlink(<nflow_blocks:math.bias>)[bias];, #nlink(<nflow_blocks:math.negate>)[negate];.
+#nlink(<nflow_blocks:math.Gain>)[Gain];, #nlink(<nflow_blocks:math.Bias>)[Bias];, #nlink(<nflow_blocks:math.UnaryMinus>)[UnaryMinus];.
 
 == Historique
 
@@ -121,6 +123,7 @@ Additionne les entrees connectees avec des signes configurables.
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [remplace l'ancien bloc de somme des éléments (voir block\_names) : une entrée avec Inputs "+"],
 )
 
 // Auteur: Allan CORNET

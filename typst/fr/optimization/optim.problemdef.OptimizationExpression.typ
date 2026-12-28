@@ -11,8 +11,8 @@ Expression d'optimisation.
 
 == Argument d'entrée
 
-/ value: valeur numerique, variable d'optimisation ou expression utilisee pour creer une expression.
-/ dimensions: dimensions utilisees pour creer un tableau d'expressions nulles.
+/ value: valeur numérique, variable d'optimisation ou expression utilisée pour créer une expression.
+/ dimensions: dimensions utilisées pour créer un tableau d'expressions nulles.
 
 == Argument de sortie
 
@@ -20,9 +20,11 @@ Expression d'optimisation.
 
 == Description
 
-optim.problemdef.OptimizationExpression represente des expressions arithmetiques construites a partir de variables d'optimisation.
+optim.problemdef.OptimizationExpression représente des expressions arithmétiques construites à partir de variables d'optimisation.
 
- Les expressions peuvent servir d'objectifs ou de parties de contraintes dans un modele problem-based.
+ Les expressions peuvent servir d'objectifs ou de parties de contraintes dans un modèle problem-based.
+
+ #strong[expr(i) \= \[\]]; supprime des éléments d'une expression. Le membre de droite doit être écrit #strong[\[\]]; : une variable vide provoque une erreur.
 
 
 == Fonction(s) utilisée(s)
@@ -31,7 +33,7 @@ optimexpr optimvar
 
 == Exemple
 
-Creer une expression scalaire a partir de variables d'optimisation.
+Créer une expression scalaire à partir de variables d'optimisation.
 
 ``````matlab
 x = optimvar('x', 2, 1);

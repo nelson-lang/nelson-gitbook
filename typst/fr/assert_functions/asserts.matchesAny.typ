@@ -2,7 +2,7 @@
 
 = asserts.matchesAny <assert_functions:asserts.matchesAny>
 
-Verifie qu'un texte correspond a au moins une expression reguliere.
+Vérifie qu'un texte correspond à au moins une expression régulière.
 
 == Syntaxe
 
@@ -11,19 +11,19 @@ Verifie qu'un texte correspond a au moins une expression reguliere.
 
 == Argument d'entrée
 
-/ text: Vecteur de caracteres ou scalaire string a tester.
-/ patterns: Motifs d'expressions regulieres. Au moins un motif doit correspondre.
+/ text: Vecteur de caractères ou scalaire string à tester.
+/ patterns: Motifs d'expressions régulières. Au moins un motif doit correspondre.
 
 == Argument de sortie
 
-/ res: true si l'assertion reussit, false sinon.
-/ msg: message d'echec de l'assertion, vide en cas de succes.
+/ res: true si l'assertion réussit, false sinon.
+/ msg: message d'échec de l'assertion, vide en cas de succès.
 
 == Description
 
-L'assertion reussit lorsqu'au moins une expression reguliere correspond a text.
+L'assertion réussit lorsqu'au moins une expression régulière correspond à text.
 
- Les expressions regulieres invalides levent immediatement une erreur d'argument.
+ Les expressions régulières invalides levent immédiatement une erreur d'argument.
 
 
 == Exemples

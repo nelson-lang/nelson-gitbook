@@ -19,7 +19,7 @@ Ajoute une correction a MException.
 ## 📄 Description
 
 
-<b>addCorrection</b> renvoie un nouvel objet MException avec la propriete <b>Correction</b> definie a <b>correction</b>. 
+<b>addCorrection</b> renvoie un nouvel objet MException avec la propriété <b>Correction</b> définie a <b>correction</b>. 
 
 Les objets de correction Nelson sont <b>nelson.lang.correction.AppendArgumentsCorrection</b>, <b>nelson.lang.correction.ConvertToFunctionNotationCorrection</b> et <b>nelson.lang.correction.ReplaceIdentifierCorrection</b>.
 

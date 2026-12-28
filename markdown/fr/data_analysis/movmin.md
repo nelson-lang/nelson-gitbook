@@ -20,7 +20,7 @@ Minimum mobile.
 ## 📄 Description
 
 
-<b>movmin</b> calcule les valeurs minimales sur une fenetre mobile centree.
+<b>movmin</b> calcule les valeurs minimales sur une fenêtre mobile centrée.
 
 ## 💡 Exemple
 

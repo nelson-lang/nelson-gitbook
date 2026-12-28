@@ -31,7 +31,7 @@ Valeurs uniques.
 
  Notez que l'option 'rows' ne prend pas en charge les cellules de tableaux.
 
- #strong[C \= unique(A, 'stable')]; renvoie les valeurs uniques dans l'ordre de premiere apparition.
+ #strong[C \= unique(A, 'stable')]; renvoie les valeurs uniques dans l'ordre de première apparition.
 
  #strong[C \= unique(..., 'TreatMissingAsDistinct', false)]; considère chaque valeur manquante répétée comme un doublon : au plus une valeur manquante figure dans #strong[C];. Par défaut (true), chaque valeur manquante de #strong[A]; figure dans #strong[C];. Avec 'rows', deux lignes sont des doublons si elles ont des valeurs manquantes dans les mêmes colonnes et des valeurs non manquantes égales dans les autres colonnes. Cette option s'applique aux données numériques, string, categorical et table, et ne peut pas être combinée avec 'legacy'.
 

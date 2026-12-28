@@ -3,6 +3,7 @@
 - Fonctions de traitement d'image
   - Bases de l'image
     - Types d'image et couleur
+      - #nlink(<image_processing:1_image_basics.1_image_types_color.getrangefromclass>)[getrangefromclass]
       - #nlink(<image_processing:1_image_basics.1_image_types_color.hsv2rgb>)[hsv2rgb]
       - #nlink(<image_processing:1_image_basics.1_image_types_color.im2double>)[im2double]
       - #nlink(<image_processing:1_image_basics.1_image_types_color.im2gray>)[im2gray]
@@ -47,7 +48,7 @@
       - #nlink(<image_processing:2_image_analysis.4_morphology.imopen>)[imopen]
       - #nlink(<image_processing:2_image_analysis.4_morphology.imtophat>)[imtophat]
       - #nlink(<image_processing:2_image_analysis.4_morphology.strel>)[strel]
-    - Regions et frontieres
+    - Regions et frontières
       - #nlink(<image_processing:2_image_analysis.5_regions_boundaries.bwboundaries>)[bwboundaries]
       - #nlink(<image_processing:2_image_analysis.5_regions_boundaries.bwconncomp>)[bwconncomp]
       - #nlink(<image_processing:2_image_analysis.5_regions_boundaries.bwlabel>)[bwlabel]
@@ -67,12 +68,12 @@
       - #nlink(<image_processing:2_image_analysis.7_segmentation.imregionalmax>)[imregionalmax]
       - #nlink(<image_processing:2_image_analysis.7_segmentation.imregionalmin>)[imregionalmin]
       - #nlink(<image_processing:2_image_analysis.7_segmentation.watershed>)[watershed]
-    - Detection de points caracteristiques
+    - Détection de points caractéristiques
       - #nlink(<image_processing:2_image_analysis.9_feature_detection.cornermetric>)[cornermetric]
       - #nlink(<image_processing:2_image_analysis.9_feature_detection.detectFASTFeatures>)[detectFASTFeatures]
       - #nlink(<image_processing:2_image_analysis.9_feature_detection.detectHarrisFeatures>)[detectHarrisFeatures]
-  - Geometrie, recalage et 3-D
-    - Transformations geometriques
+  - Géométrie, recalage et 3-D
+    - Transformations géométriques
       - #nlink(<image_processing:3_geometry_registration_3d.6_geometric_transforms.affine2d>)[affine2d]
       - #nlink(<image_processing:3_geometry_registration_3d.6_geometric_transforms.affine3d>)[affine3d]
       - #nlink(<image_processing:3_geometry_registration_3d.6_geometric_transforms.fitgeotrans>)[fitgeotrans]

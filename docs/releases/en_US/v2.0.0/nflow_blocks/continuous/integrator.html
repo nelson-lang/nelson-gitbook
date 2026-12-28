@@ -2,7 +2,7 @@
 <html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
 <head>
 <meta charset="UTF-8">
-<title>integrator</title>
+<title>Integrator</title>
 <link rel="stylesheet" href="../highlight.css">
 <link rel="stylesheet" href="../nelson_common.css">
 <script src="../nelson_help.js"></script><style>
@@ -18,13 +18,13 @@
             </style>
 </head>
 <body>
-<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">integrator</span></div></div>
-<div class="section" style="text-align:center;"><img src="./integrator.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">Integrator</span></div></div>
+<div class="section" style="text-align:center;"><img src="./Integrator.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
 <div class="section syntax-section"><div class="subtitle">Integrates the input over time with optional clamps.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntax</div>
-<pre class="syntax-block"><code class="language-matlab">Block type: integrator
+<pre class="syntax-block"><code class="language-matlab">Block type: Integrator
 </code></pre>
 </div>
 <div class="section">
@@ -75,7 +75,7 @@
         <tr>
           <td>Type</td>
           <td>
-            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">integrator</code>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Integrator</code>
           </td>
         </tr>
         <tr>
@@ -147,19 +147,31 @@
       
         <tr>
           <td>
-            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">initial</code>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">InitialCondition</code>
           </td>
           <td>0</td>
         </tr>
         <tr>
           <td>
-            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">min</code>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ExternalReset</code>
+          </td>
+          <td>none</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">InitialConditionSource</code>
+          </td>
+          <td>internal</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">LowerSaturationLimit</code>
           </td>
           <td>-inf</td>
         </tr>
         <tr>
           <td>
-            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">max</code>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">UpperSaturationLimit</code>
           </td>
           <td>inf</td>
         </tr>
@@ -171,13 +183,19 @@
     <p>These serialized keys are exposed by the block inspector.</p>
     <ul>
       <li>
-        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">initial</code>
+        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">InitialCondition</code>
       </li>
       <li>
-        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">min</code>
+        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ExternalReset</code>
       </li>
       <li>
-        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">max</code>
+        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">InitialConditionSource</code>
+      </li>
+      <li>
+        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">LowerSaturationLimit</code>
+      </li>
+      <li>
+        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">UpperSaturationLimit</code>
       </li>
     </ul>
     <p>
@@ -187,7 +205,7 @@
       
         <tr>
           <td>Block type</td>
-          <td>integrator</td>
+          <td>Integrator</td>
         </tr>
         <tr>
           <td>Family</td>
@@ -219,14 +237,14 @@
       <b>Algorithms</b>
     </p>
     <ul>
-      <li>INIT clamps initial between min and max.</li>
+      <li>INIT clamps InitialCondition between LowerSaturationLimit and UpperSaturationLimit.</li>
       <li>OUTPUT emits the current state. UPDATE adds dt * input and clamps the result.</li>
-      <li>Native defaults for min and max are negative and positive infinity.</li>
+      <li>Native defaults for LowerSaturationLimit and UpperSaturationLimit are negative and positive infinity.</li>
     </ul>
     <p>
       <b>Equation or Rule</b>
     </p>
-    <span class="math display">$$x_{k+1} = \operatorname{clamp}(x_k + dt\,u_k,\,min,\,max),\quad y = x$$</span>
+    <span class="math display">$$x_{k+1} = \operatorname{clamp}(x_k + dt\,u_k,\,LowerSaturationLimit,\,UpperSaturationLimit),\quad y = x$$</span>
     <p>
       <b>Extended Capabilities</b>
     </p>
@@ -239,7 +257,7 @@
   "id": "builtin.continuous",
   "title": "Continuous",
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-03-21",
@@ -250,9 +268,9 @@
   "builtin": true,
   "blocks": [
     {
-      "type": "integrator",
+      "type": "Integrator",
       "label": "Integrator",
-      "icon": "integrator.svg",
+      "icon": "Integrator.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -281,6 +299,34 @@
         "LowerSaturationLimit": "-inf",
         "UpperSaturationLimit": "inf"
       },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        },
+        "ExternalReset": {
+          "kind": "enum",
+          "values": [
+            "none",
+            "rising",
+            "falling",
+            "either",
+            "level"
+          ]
+        },
+        "InitialConditionSource": {
+          "kind": "enum",
+          "values": [
+            "internal",
+            "external"
+          ]
+        },
+        "LowerSaturationLimit": {
+          "kind": "expression"
+        },
+        "UpperSaturationLimit": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "useRectElement": true,
@@ -290,9 +336,9 @@
       }
     },
     {
-      "type": "tf",
+      "type": "TransferFcn",
       "label": "Transfer Fn",
-      "icon": "tf.svg",
+      "icon": "TransferFcn.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -324,6 +370,14 @@
           1
         ]
       },
+      "paramSpecs": {
+        "Numerator": {
+          "kind": "expression"
+        },
+        "Denominator": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "bodyClass": "nf-block",
@@ -332,9 +386,9 @@
       }
     },
     {
-      "type": "delay",
+      "type": "TransportDelay",
       "label": "Delay",
-      "icon": "delay.svg",
+      "icon": "TransportDelay.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -359,6 +413,11 @@
       "defaultParams": {
         "DelayTime": 1
       },
+      "paramSpecs": {
+        "DelayTime": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "bodyClass": "nf-block",
@@ -367,9 +426,9 @@
       }
     },
     {
-      "type": "stateSpace",
+      "type": "StateSpace",
       "label": "State-Space",
-      "icon": "stateSpace.svg",
+      "icon": "StateSpace.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -397,6 +456,23 @@
         "C": 1,
         "D": 1,
         "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "A": {
+          "kind": "expression"
+        },
+        "B": {
+          "kind": "expression"
+        },
+        "C": {
+          "kind": "expression"
+        },
+        "D": {
+          "kind": "expression"
+        },
+        "InitialCondition": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "math",
@@ -434,6 +510,11 @@
       "defaultParams": {
         "Cutoff": 1
       },
+      "paramSpecs": {
+        "Cutoff": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "src": "lpf.svg",
         "type": "image"
@@ -467,15 +548,20 @@
       "defaultParams": {
         "Cutoff": 1
       },
+      "paramSpecs": {
+        "Cutoff": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "src": "hpf.svg",
         "type": "image"
       }
     },
     {
-      "type": "derivative",
+      "type": "Derivative",
       "label": "Derivative",
-      "icon": "derivative.svg",
+      "icon": "Derivative.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -498,6 +584,7 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "render": {
         "type": "math",
         "useRectElement": true,
@@ -507,13 +594,15 @@
       }
     },
     {
-      "type": "pid",
+      "type": "PID1dof",
       "label": "PID",
-      "icon": "pid.svg",
+      "icon": "PID1dof.svg",
       "phases": [
         "INIT",
         "OUTPUT",
-        "UPDATE"
+        "ALGEBRAIC",
+        "UPDATE",
+        "DERIVATIVE"
       ],
       "width": 80,
       "height": 80,
@@ -532,12 +621,106 @@
         }
       ],
       "defaultParams": {
+        "Controller": "PID",
+        "Form": "Parallel",
+        "TimeDomain": "Continuous-time",
+        "SampleTime": -1,
+        "IntegratorMethod": "Forward Euler",
+        "FilterMethod": "Forward Euler",
         "P": 1,
         "I": 1,
         "D": 0,
-        "N": 0,
+        "N": 100,
+        "InitialConditionForIntegrator": 0,
+        "InitialConditionForFilter": 0,
+        "LimitOutput": false,
+        "UpperSaturationLimit": "inf",
         "LowerSaturationLimit": "-inf",
-        "UpperSaturationLimit": "inf"
+        "AntiWindupMode": "none",
+        "Kb": 1
+      },
+      "paramSpecs": {
+        "Controller": {
+          "kind": "enum",
+          "values": [
+            "PID",
+            "PI",
+            "PD",
+            "P",
+            "I"
+          ]
+        },
+        "Form": {
+          "kind": "enum",
+          "values": [
+            "Parallel",
+            "Ideal"
+          ]
+        },
+        "TimeDomain": {
+          "kind": "enum",
+          "values": [
+            "Continuous-time",
+            "Discrete-time"
+          ]
+        },
+        "SampleTime": {
+          "kind": "expression"
+        },
+        "IntegratorMethod": {
+          "kind": "enum",
+          "values": [
+            "Forward Euler",
+            "Backward Euler",
+            "Trapezoidal"
+          ]
+        },
+        "FilterMethod": {
+          "kind": "enum",
+          "values": [
+            "Forward Euler",
+            "Backward Euler",
+            "Trapezoidal"
+          ]
+        },
+        "P": {
+          "kind": "expression"
+        },
+        "I": {
+          "kind": "expression"
+        },
+        "D": {
+          "kind": "expression"
+        },
+        "N": {
+          "kind": "expression"
+        },
+        "InitialConditionForIntegrator": {
+          "kind": "expression"
+        },
+        "InitialConditionForFilter": {
+          "kind": "expression"
+        },
+        "LimitOutput": {
+          "kind": "boolean"
+        },
+        "UpperSaturationLimit": {
+          "kind": "expression"
+        },
+        "LowerSaturationLimit": {
+          "kind": "expression"
+        },
+        "AntiWindupMode": {
+          "kind": "enum",
+          "values": [
+            "none",
+            "back-calculation",
+            "clamping"
+          ]
+        },
+        "Kb": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "math",
@@ -574,17 +757,80 @@
       "defaultParams": {
         "InitialCondition": 0
       },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "bodyClass": "nf-block",
         "mathGroupClass": "nf-constraint-formula",
         "formula": "g=0"
       }
+    },
+    {
+      "type": "ZeroPole",
+      "label": "Zero-Pole",
+      "icon": "ZeroPole.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Zeros": [
+          1
+        ],
+        "Poles": [
+          0,
+          -1
+        ],
+        "Gain": 1
+      },
+      "paramSpecs": {
+        "Zeros": {
+          "kind": "expression"
+        },
+        "Poles": {
+          "kind": "expression"
+        },
+        "Gain": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/ZeroPole.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
     }
   ]
 }
 </code></pre></details>
-    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/continuous/integrator.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/continuous/Integrator.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
 // Copyright (c) 2016-present Allan CORNET (Nelson)
 //=============================================================================
 // This file is part of Nelson.
@@ -1011,7 +1257,7 @@ Nelson::NFlow::getCodeGenRustIntegrator()
 <div class="section-title">
 <span class="syntax-icon">🔗</span>See Also</div>
 <div>
-<a class="see-also-link" href="../../nflow_blocks/continuous/derivative.html">derivative</a><a class="see-also-link" href="../../nflow_blocks/continuous/stateSpace.html">stateSpace</a><a class="see-also-link" href="../../nflow_blocks/continuous/tf.html">tf</a><a class="see-also-link" href="../../nflow_blocks/continuous/pid.html">pid</a>
+<a class="see-also-link" href="../../nflow_blocks/continuous/Derivative.html">Derivative</a><a class="see-also-link" href="../../nflow_blocks/continuous/StateSpace.html">StateSpace</a><a class="see-also-link" href="../../nflow_blocks/continuous/TransferFcn.html">TransferFcn</a><a class="see-also-link" href="../../nflow_blocks/continuous/PID1dof.html">PID1dof</a>
 </div>
 </div>
 <div class="section">

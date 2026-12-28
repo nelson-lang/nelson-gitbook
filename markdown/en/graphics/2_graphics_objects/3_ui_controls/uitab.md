@@ -10,7 +10,7 @@ Create tab container.
 
 ## 📥 Input argument
 
-- parent - parent container (uifigure, figure, uipanel, uitab, uibuttongroup, uigridlayout).
+- parent - parent TabGroup object (uitabgroup).
 - propertyName, propertyValue - name-value pairs.
 
 ## 📤 Output argument
@@ -20,7 +20,7 @@ Create tab container.
 ## 📄 Description
 
 
-<b>t = uitab</b> creates a tab inside a tab group and returns the Tab object. If the given parent is not a TabGroup, an implicit uitabgroup is created. Main properties: <b>Title</b>, <b>BackgroundColor</b>, <b>ForegroundColor</b>, <b>Scrollable</b>. The tab geometry is managed by the parent TabGroup (read-only <b>Position</b>).
+<b>t = uitab</b> creates a tab inside a tab group and returns the Tab object. The parent must be a TabGroup: any other parent raises an error. Without parent, the tab goes into a tab group of the current figure (a figure and a tab group are created when needed). Main properties: <b>Title</b>, <b>BackgroundColor</b>, <b>ForegroundColor</b>, <b>Scrollable</b>. The tab geometry is managed by the parent TabGroup (read-only <b>Position</b>).
 
 ## 💡 Examples
 

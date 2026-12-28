@@ -5,7 +5,7 @@
 
 #block-icon(image("RotBrake.svg"))
 
-Frein rotatif actionne par signal par rapport au bati : l entree fixe le couple de freinage maximal.
+Frein rotatif actionne par signal par rapport au bâti : l entrée fixe le couple de freinage maximal.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Frein rotatif actionne par signal par rapport au bati : l entree fixe le couple 
 
 == Argument d'entrée
 
-/ broches physiques: 1 broche(s) physique(s) non orientee(s) ; 1 entree(s) de signal.
+/ broches physiques: 1 broche(s) physique(s) non orientée(s) ; 1 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Frein rotatif actionne par signal par rapport au bati : l entree fixe le couple 
 
 == Description
 
-Composant acausal (Rotation (acausal)). Frein rotatif actionne par signal par rapport au bati : l entree fixe le couple de freinage maximal.
+Composant acausal (Rotation (acausal)). Frein rotatif actionne par signal par rapport au bâti : l entrée fixe le couple de freinage maximal.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Rotation (acausal)], 
+  [Bibliothèque], [Rotation (acausal)], 
   [Type], [#raw("RotBrake");], 
-  [Libelle], [RotBrake], 
-  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [RotBrake], 
+  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

@@ -15,6 +15,7 @@ The Types module provides tools for managing and inspecting data types in Nelson
 - #nlink(<types:class>)[class]: Return a variable class name or create an old-style named object.
 - #nlink(<types:cpp_api>)[cpp\_api]: C++ value API conventions for Nelson core types.
 - #nlink(<types:inferiorto>)[inferiorto]: Declare inferior class precedence.
+- #nlink(<types:isUnderlyingType>)[isUnderlyingType]: Check the underlying data type.
 - #nlink(<types:isa>)[isa]: Return true if a variable has the requested class or type.
 - #nlink(<types:iscell>)[iscell]: Return true if variable var is a cell array.
 - #nlink(<types:ischar>)[ischar]: Return true if variable var is a char array.
@@ -63,6 +64,8 @@ The Types module provides tools for managing and inspecting data types in Nelson
 #include "cpp_api.typ"
 #pagebreak(weak: true)
 #include "inferiorto.typ"
+#pagebreak(weak: true)
+#include "isUnderlyingType.typ"
 #pagebreak(weak: true)
 #include "isa.typ"
 #pagebreak(weak: true)

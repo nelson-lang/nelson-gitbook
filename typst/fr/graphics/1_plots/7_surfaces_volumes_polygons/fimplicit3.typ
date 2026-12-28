@@ -16,14 +16,14 @@ Tracer une approximation de surface implicite 3-D.
 
 == Description
 
-#strong[fimplicit3]; echantillonne #strong[fun(x,y,z)]; sur une grille reguliere et affiche une surface de niveau zero approchee comme objet graphique #strong[implicitfunctionsurface];.
+#strong[fimplicit3]; échantillonne #strong[fun(x,y,z)]; sur une grille régulière et affiche une surface de niveau zéro approchée comme objet graphique #strong[implicitfunctionsurface];.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.implicitfunctionsurface.properties>)[proprietes de implicitfunctionsurface]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.implicitfunctionsurface.properties>)[proprietes de implicitfunctionsurface]; pour la liste complète des propriétés.
 
 
 == Exemples
 
-Tracer une approximation de sphere.
+Tracer une approximation de sphère.
 
 ``````matlab
 fimplicit3(@(x, y, z) x.^2 + y.^2 + z.^2 - 1, [-1.5 1.5]);
@@ -31,7 +31,7 @@ fimplicit3(@(x, y, z) x.^2 + y.^2 + z.^2 - 1, [-1.5 1.5]);
 
 
 #align(center)[#image("fimplicit3_1.svg")]
-Utiliser un style de ligne et des proprietes de surface.
+Utiliser un style de ligne et des propriétés de surface.
 
 ``````matlab
 h = fimplicit3(@(x, y, z) x.^2 + y.^2 + z.^2 - 1, [-1.5 1.5], 'r', 'FaceAlpha', 0.5);

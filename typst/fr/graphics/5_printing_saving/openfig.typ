@@ -15,31 +15,31 @@ Ouvre un fichier FIG Nelson.
 
 == Argument d'entrée
 
-/ filename: Vecteur de caracteres ou chaine scalaire designant un fichier Nelson #strong[.fig];. Si le nom n'a pas d'extension, #strong[openfig]; ajoute #strong[.fig];. La valeur par defaut est #strong[Untitled.fig];.
-/ copies: #strong['new']; ou #strong['reuse'];. La valeur par defaut est #strong['new'];. Utilisez #strong['reuse']; pour retourner une figure deja ouverte dont la propriete #strong[FileName]; correspond au fichier demande.
-/ visibility: #strong['visible']; ou #strong['invisible'];. Cette option remplace l'etat visible enregistre apres restauration ou reutilisation de la figure.
+/ filename: Vecteur de caractères ou chaîne scalaire désignant un fichier Nelson #strong[.fig];. Si le nom n'a pas d'extension, #strong[openfig]; ajoute #strong[.fig];. La valeur par défaut est #strong[Untitled.fig];.
+/ copies: #strong['new']; ou #strong['reuse'];. La valeur par défaut est #strong['new'];. Utilisez #strong['reuse']; pour retourner une figure déjà ouverte dont la propriété #strong[FileName]; correspond au fichier demandé.
+/ visibility: #strong['visible']; ou #strong['invisible'];. Cette option remplace l'état visible enregistre après restauration ou réutilisation de la figure.
 
 == Argument de sortie
 
-/ fig: Objet graphique figure ouvert ou tableau d'objets graphiques figure. Si le fichier contient plusieurs figures enregistrees, toutes les figures restaurees sont retournees.
+/ fig: Objet graphique figure ouvert ou tableau d'objets graphiques figure. Si le fichier contient plusieurs figures enregistrées, toutes les figures restaurées sont retournées.
 
 == Description
 
 #strong[openfig()]; ouvre #strong[Untitled.fig];.
 
- #strong[openfig(filename)]; ouvre la ou les figures stockees dans #strong[filename]; et cree de nouveaux objets figure.
+ #strong[openfig(filename)]; ouvre la ou les figures stockées dans #strong[filename]; et crée de nouveaux objets figure.
 
- #strong[openfig(filename, 'new')]; cree toujours de nouveaux objets figure. C'est le comportement par defaut.
+ #strong[openfig(filename, 'new')]; crée toujours de nouveaux objets figure. C'est le comportement par défaut.
 
- #strong[openfig(filename, 'reuse')]; cherche d'abord les figures ouvertes dont la propriete #strong[FileName]; correspond au chemin resolu. Si elles existent, elles sont retournees au lieu de charger une nouvelle copie.
+ #strong[openfig(filename, 'reuse')]; cherche d'abord les figures ouvertes dont la propriété #strong[FileName]; correspond au chemin résolu. Si elles existent, elles sont retournées au lieu de charger une nouvelle copie.
 
- #strong[openfig(filename, visibility)]; ou #strong[openfig(filename, copies, visibility)]; controle si les figures restaurees ou reutilisees sont visibles.
+ #strong[openfig(filename, visibility)]; ou #strong[openfig(filename, copies, visibility)]; contrôle si les figures restaurées ou réutilisées sont visibles.
 
- Chaque figure restauree recoit une propriete #strong[FileName]; egale au chemin #strong[.fig]; resolu. Cela permet aux appels suivants avec #strong['reuse']; de la retrouver.
+ Chaque figure restaurée reçoit une propriété #strong[FileName]; égale au chemin #strong[.fig]; résolu. Cela permet aux appels suivants avec #strong['reuse']; de la retrouver.
 
- #strong[Avertissement :]; les fichiers #strong[.fig]; Nelson sont specifiques a Nelson. Les fichiers qui n'ont pas ete generes par Nelson ne sont pas pris en charge.
+ #strong[Avertissement :]; les fichiers #strong[.fig]; Nelson sont spécifiques a Nelson. Les fichiers qui n'ont pas été générés par Nelson ne sont pas pris en charge.
 
- Les objets restaures sont de nouveaux objets graphiques. La plupart des proprietes persistantes enregistrees par #strong[savefig]; sont restaurees, tandis que les valeurs par defaut courantes et l'etat d'execution peuvent encore influencer les figures creees.
+ Les objets restaurés sont de nouveaux objets graphiques. La plupart des propriétés persistantes enregistrées par #strong[savefig]; sont restaurées, tandis que les valeurs par défaut courantes et l'état d'exécution peuvent encore influencer les figures créées.
 
 
 == Exemples
@@ -64,7 +64,7 @@ close(restored);
 
 ``````
 
-Ouvrir une figure enregistree invisible en etat visible.
+Ouvrir une figure enregistrée invisible en état visible.
 
 ``````matlab
 
@@ -79,7 +79,7 @@ close(restored);
 
 ``````
 
-Reutiliser une figure deja ouverte.
+Réutiliser une figure déjà ouverte.
 
 ``````matlab
 

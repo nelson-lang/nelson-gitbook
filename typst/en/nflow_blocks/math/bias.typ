@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= bias <nflow_blocks:math.bias>
+= Bias <nflow_blocks:math.Bias>
 
 
-#block-icon(image("bias.svg"))
+#block-icon(image("Bias.svg"))
 
 Adds a constant bias to the input.
 
 == Syntax
 
-- #raw("Block type: bias");
+- #raw("Block type: Bias");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Adds a constant bias to the input.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Math blocks], 
-  [Type], [#raw("bias");], 
+  [Type], [#raw("Bias");], 
   [Label], [Bias], 
 )
   #strong[Description];
@@ -63,7 +63,7 @@ Adds a constant bias to the input.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("bias");], [1], 
+  [#raw("Bias");], [1], 
 )
  #strong[Inspector Keys];
 
@@ -71,13 +71,13 @@ Adds a constant bias to the input.
 
  
 
-- #raw("bias"); #strong[Block Characteristics];
+- #raw("Bias"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [bias], 
+  [Block type], [Bias], 
   [Family], [Math blocks], 
   [Rendered size], [80 x 80], 
   [Phases], [ALGEBRAIC], 
@@ -90,9 +90,9 @@ Adds a constant bias to the input.
  
 
 - Algebraic block. Requires the first input port.
-- The bias parameter is resolved through the NFlow numeric parameter resolver. #strong[Equation or Rule];
+- The Bias parameter is resolved through the NFlow numeric parameter resolver. #strong[Equation or Rule];
 
- #latex("y = u + bias"); #strong[Extended Capabilities];
+ #latex("y = u + Bias"); #strong[Extended Capabilities];
 
  This page describes the native runtime behavior observed in the module C++ sources. Declared phases indicate when the simulation engine calls the block.
 
@@ -106,12 +106,12 @@ Adds a constant bias to the input.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/math/bias.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/math/Bias.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:math.gain>)[gain];, #nlink(<nflow_blocks:math.sum>)[sum];.
+#nlink(<nflow_blocks:math.Gain>)[Gain];, #nlink(<nflow_blocks:math.Sum>)[Sum];.
 
 == History
 

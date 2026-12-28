@@ -5,7 +5,7 @@
 
 #block-icon(image("TemperatureSensor.svg"))
 
-Mesure la temperature absolue d un port.
+Mesure la température absolue d un port.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Mesure la temperature absolue d un port.
 
 == Argument d'entrée
 
-/ broches physiques: 1 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 1 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Mesure la temperature absolue d un port.
 
 == Description
 
-Composant acausal (Thermique (acausal)). Mesure la temperature absolue d un port.
+Composant acausal (Thermique (acausal)). Mesure la température absolue d un port.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Thermique (acausal)], 
+  [Bibliothèque], [Thermique (acausal)], 
   [Type], [#raw("TemperatureSensor");], 
-  [Libelle], [TemperatureSensor], 
-  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [TemperatureSensor], 
+  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

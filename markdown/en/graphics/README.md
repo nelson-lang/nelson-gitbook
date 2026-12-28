@@ -242,12 +242,19 @@ Functions for creating, finding, querying, clearing, and closing graphics object
 - [cla](2_graphics_objects/1_object_management/cla.md) - Clear axes.
 - [clf](2_graphics_objects/1_object_management/clf.md) - Clear figure.
 - [close](2_graphics_objects/1_object_management/close.md) - Close one or more figures
+- [copyobj](2_graphics_objects/1_object_management/copyobj.md) - Copy graphics objects and their children.
 - [figure](2_graphics_objects/1_object_management/figure.md) - Creates an figure window.
 - [findall](2_graphics_objects/1_object_management/findall.md) - Find graphics objects, including hidden handles.
+- [findfigs](2_graphics_objects/1_object_management/findfigs.md) - Find visible figures placed off screen.
 - [findobj](2_graphics_objects/1_object_management/findobj.md) - Find graphics objects with specific properties.
 - [gca](2_graphics_objects/1_object_management/gca.md) - get current axes graphics object.
+- [gcbf](2_graphics_objects/1_object_management/gcbf.md) - Figure that contains the object whose callback is running.
+- [gcbo](2_graphics_objects/1_object_management/gcbo.md) - Graphics object whose callback is running.
 - [gcf](2_graphics_objects/1_object_management/gcf.md) - get current figure graphics object.
+- [gco](2_graphics_objects/1_object_management/gco.md) - Current object of the current figure.
 - [getappdata](2_graphics_objects/1_object_management/getappdata.md) - Retrieve application-defined data from an object.
+- [getpixelposition](2_graphics_objects/1_object_management/getpixelposition.md) - Position of a graphics object in pixels.
+- [gobjects](2_graphics_objects/1_object_management/gobjects.md) - Create an array of graphics placeholders.
 - [groot](2_graphics_objects/1_object_management/groot.md) - graphic root object.
 - [hggroup](2_graphics_objects/1_object_management/hggroup.md) - Create group object.
 - [hgtransform](2_graphics_objects/1_object_management/hgtransform.md) - Create transform object.
@@ -260,9 +267,11 @@ Functions for creating, finding, querying, clearing, and closing graphics object
 - [ishold](2_graphics_objects/1_object_management/ishold.md) - Get current hold state.
 - [makehgtform](2_graphics_objects/1_object_management/makehgtform.md) - Create a 4-by-4 transform matrix.
 - [newplot](2_graphics_objects/1_object_management/newplot.md) - Prepare to produce a new plot.
+- [rendererinfo](2_graphics_objects/1_object_management/rendererinfo.md) - Graphics renderer information.
 - [rmappdata](2_graphics_objects/1_object_management/rmappdata.md) - Remove application-defined data from an object.
 - [rotate](2_graphics_objects/1_object_management/rotate.md) - Rotate graphics objects about an axis.
 - [setappdata](2_graphics_objects/1_object_management/setappdata.md) - Store application-defined data on an object.
+- [setpixelposition](2_graphics_objects/1_object_management/setpixelposition.md) - Set the position of a graphics object in pixels.
 - [shg](2_graphics_objects/1_object_management/shg.md) - Show the current graph window.
 
 ### Layout Objects
@@ -291,6 +300,11 @@ Functions for user interface controls, menus, and context menus.
 
 #### Functions
 
+- [addStyle](2_graphics_objects/3_ui_controls/addStyle.md) - Apply a style to cells, rows or columns of a table.
+- [collapse](2_graphics_objects/3_ui_controls/collapse.md) - Collapse the nodes of a tree.
+- [expand](2_graphics_objects/3_ui_controls/expand.md) - Expand the nodes of a tree.
+- [removeStyle](2_graphics_objects/3_ui_controls/removeStyle.md) - Remove styles from a table.
+- [sendEventToHTMLSource](2_graphics_objects/3_ui_controls/sendEventToHTMLSource.md) - Send an event to the page of an HTML UI component.
 - [uiaxes](2_graphics_objects/3_ui_controls/uiaxes.md) - Create axes for App Designer style apps.
 - [uibutton](2_graphics_objects/3_ui_controls/uibutton.md) - Create push button or state button component.
 - [uibuttongroup](2_graphics_objects/3_ui_controls/uibuttongroup.md) - Create button group container.
@@ -312,6 +326,7 @@ Functions for user interface controls, menus, and context menus.
 - [uiradiobutton](2_graphics_objects/3_ui_controls/uiradiobutton.md) - Create radio button in a button group.
 - [uislider](2_graphics_objects/3_ui_controls/uislider.md) - Create slider or range slider component.
 - [uispinner](2_graphics_objects/3_ui_controls/uispinner.md) - Create spinner component.
+- [uistyle](2_graphics_objects/3_ui_controls/uistyle.md) - Create a style for the cells of a table.
 - [uiswitch](2_graphics_objects/3_ui_controls/uiswitch.md) - Create switch component (slider, rocker, toggle).
 - [uitab](2_graphics_objects/3_ui_controls/uitab.md) - Create tab container.
 - [uitabgroup](2_graphics_objects/3_ui_controls/uitabgroup.md) - Create tab group container.

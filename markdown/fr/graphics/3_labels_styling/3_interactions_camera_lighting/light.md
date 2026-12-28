@@ -1,6 +1,6 @@
 # light
 
-Cree un objet lumiere dans des axes.
+Crée un objet lumière dans des axes.
 
 ## 📝 Syntaxe
 
@@ -12,8 +12,8 @@ Cree un objet lumiere dans des axes.
 ## 📥 Argument d'entrée
 
 - ax - Axes cible.
-- propertyName - Nom de propriete de light.
-- propertyValue - Valeur de propriete de light.
+- propertyName - Nom de propriété de light.
+- propertyValue - Valeur de propriété de light.
 
 ## 📤 Argument de sortie
 
@@ -22,9 +22,9 @@ Cree un objet lumiere dans des axes.
 ## 📄 Description
 
 
-<b>light</b> cree une lumiere qui agit sur les surfaces et les patchs du meme axe lorsque leur eclairage est actif. 
+<b>light</b> crée une lumière qui agit sur les surfaces et les patchs du même axe lorsque leur éclairage est actif. 
 
-Voir [proprietes de light](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.light.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de light](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.light.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemple
 

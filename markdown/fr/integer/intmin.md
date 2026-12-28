@@ -6,10 +6,12 @@ Renvoie le plus petit entier pouvant être représenté pour un type entier.
 
 - imin = intmin()
 - imin = intmin(classname)
+- imin = intmin('like', p)
 
 ## 📥 Argument d'entrée
 
 - classname - une chaîne : par défaut : int32
+- p - un tableau d'entiers dont la classe est reprise par le résultat.
 
 ## 📤 Argument de sortie
 
@@ -36,7 +38,9 @@ Les valeurs prises en charge pour la chaîne <b>classname</b> sont :
 
 'int64' 
 
-'uint64'
+'uint64' 
+
+<b>intmin('like', p)</b> renvoie la valeur pour la classe entière de <b>p</b>.
 
 ## 💡 Exemples
 
@@ -63,6 +67,7 @@ res = class(C)
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
+| 2.0.0   | forme 'like' ajoutée. |
 
 <!--
 ## 👤 Auteur

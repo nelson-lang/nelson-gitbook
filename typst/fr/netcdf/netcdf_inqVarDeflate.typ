@@ -2,7 +2,7 @@
 
 = netcdf.inqVarDeflate <netcdf:netcdf_inqVarDeflate>
 
-Retourne les reglages de compression d'une variable netCDF.
+Retourne les réglages de compression d'une variable netCDF.
 
 == Syntaxe
 
@@ -10,21 +10,21 @@ Retourne les reglages de compression d'une variable netCDF.
 
 == Argument d'entrée
 
-/ ncid: Identifiant numerique d'un fichier ou groupe netCDF ouvert.
-/ varid: Identifiant numerique d'une variable netCDF.
+/ ncid: Identifiant numérique d'un fichier ou groupe netCDF ouvert.
+/ varid: Identifiant numérique d'une variable netCDF.
 / storage: Mode de stockage de la variable netCDF.
 / chunksizes: Tailles de blocs pour chaque dimension de la variable.
-/ fillValue: Valeur de remplissage associee a une variable.
+/ fillValue: Valeur de remplissage associée à une variable.
 
 == Argument de sortie
 
-/ \[shuffle, deflate, deflateLevel\]: Valeur retournee par la syntaxe indiquee ci-dessus.
+/ \[shuffle, deflate, deflateLevel\]: Valeur retournée par la syntaxe indiquée ci-dessus.
 
 == Description
 
-netcdf.inqVarDeflate expose une operation bas niveau de la bibliotheque netCDF.
+netcdf.inqVarDeflate expose une opération bas niveau de la bibliothèque netCDF.
 
- Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+ Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 
 == Exemple

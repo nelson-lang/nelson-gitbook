@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">validateattributes</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Verifie les classes et attributs demandes pour un tableau.</div></div>
+<div class="section syntax-section"><div class="subtitle">Vérifie les classes et attributs demandes pour un tableau.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -40,27 +40,27 @@ validateattributes(A, classes, attributes, funcName, varName, argIndex)
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>tableau ou objet a verifier.</td>
+<td>tableau ou objet à vérifier.</td>
 </tr>
 <tr>
 <td class="param-name">classes</td>
-<td>noms de classes acceptes, sous forme de vecteur de caracteres, tableau de chaines ou cellule de vecteurs de caracteres.</td>
+<td>noms de classes acceptés, sous forme de vecteur de caractères, tableau de chaînes ou cellule de vecteurs de caractères.</td>
 </tr>
 <tr>
 <td class="param-name">attributes</td>
-<td>attributs requis, sous forme de cellule ou tableau de chaines. Les attributs qui demandent une valeur doivent etre suivis immediatement par cette valeur.</td>
+<td>attributs requis, sous forme de cellule ou tableau de chaînes. Les attributs qui demandent une valeur doivent être suivis immédiatement par cette valeur.</td>
 </tr>
 <tr>
 <td class="param-name">argIndex</td>
-<td>entier positif utilise dans les messages d'erreur pour indiquer la position de l'argument.</td>
+<td>entier positif utilisé dans les messages d'erreur pour indiquer la position de l'argument.</td>
 </tr>
 <tr>
 <td class="param-name">funcName</td>
-<td>nom de fonction utilise dans les identifiants d'erreur generes.</td>
+<td>nom de fonction utilisé dans les identifiants d'erreur générés.</td>
 </tr>
 <tr>
 <td class="param-name">varName</td>
-<td>nom de variable utilise dans les messages d'erreur generes.</td>
+<td>nom de variable utilisé dans les messages d'erreur générés.</td>
 </tr>
 </table>
 </div>
@@ -68,27 +68,27 @@ validateattributes(A, classes, attributes, funcName, varName, argIndex)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>validateattributes</b> emet une erreur si <b>A</b> n'appartient pas a au moins une classe demandee ou ne satisfait pas tous les attributs demandes. La fonction ne renvoie aucune sortie lorsque la verification reussit.</p>
-    <p><b>classes</b> accepte les noms de classes concretes et les noms de classes personnalisees testes avec <b>isa</b>. Les alias <b>numeric</b>, <b>integer</b> et <b>float</b> sont aussi pris en charge.</p>
+    <p><b>validateattributes</b> émet une erreur si <b>A</b> n'appartient pas a au moins une classe demandée ou ne satisfait pas tous les attributs demandes. La fonction ne renvoie aucune sortie lorsque la vérification réussit.</p>
+    <p><b>classes</b> accepte les noms de classes concrètes et les noms de classes personnalisées testés avec <b>isa</b>. Les alias <b>numeric</b>, <b>integer</b> et <b>float</b> sont aussi pris en charge.</p>
     <p>Les attributs de forme pris en charge sont <b>2d</b>, <b>3d</b>, <b>column</b>, <b>row</b>, <b>scalar</b>, <b>scalartext</b>, <b>vector</b>, <b>square</b>, <b>diag</b>, <b>nonempty</b> et <b>nonsparse</b>.</p>
     <p>Les attributs de taille avec valeur sont <b>size</b>, <b>numel</b>, <b>ncols</b>, <b>nrows</b> et <b>ndims</b>. Pour <b>size</b>, utilisez <b>NaN</b> dans une dimension attendue pour ignorer cette dimension.</p>
     <p>Les attributs de valeur pris en charge sont <b>finite</b>, <b>nonnan</b>, <b>binary</b>, <b>even</b>, <b>odd</b>, <b>integer</b>, <b>real</b>, <b>nonnegative</b>, <b>nonpositive</b>, <b>negative</b>, <b>nonzero</b> et <b>positive</b>.</p>
     <p>Les attributs de plage sont <b>&gt;</b>, <b>&gt;=</b>, <b>&lt;</b> et <b>&lt;=</b>. La valeur de comparaison doit suivre le nom de l'attribut.</p>
-    <p>Les attributs de monotonie sont <b>decreasing</b>, <b>increasing</b>, <b>nondecreasing</b> et <b>nonincreasing</b>. La monotonie est verifiee colonne par colonne.</p>
+    <p>Les attributs de monotonie sont <b>decreasing</b>, <b>increasing</b>, <b>nondecreasing</b> et <b>nonincreasing</b>. La monotonie est vérifiée colonne par colonne.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Verifier une classe, une forme et des valeurs.</div>
+<div class="example-title">Vérifier une classe, une forme et des valeurs.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">validateattributes([1 2 3], {'numeric'}, {'row', 'vector', 'positive'})</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Verifier une taille partiellement specifiee.</div>
+<div class="example-title">Vérifier une taille partiellement spécifiée.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = ones(2, 3, 4);
 validateattributes(A, {'numeric'}, {'3d', 'size', [2 NaN 4], 'ndims', 3})</code></pre>
@@ -96,7 +96,7 @@ validateattributes(A, {'numeric'}, {'3d', 'size', [2 NaN 4], 'ndims', 3})</code>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Verifier la monotonie colonne par colonne.</div>
+<div class="example-title">Vérifier la monotonie colonne par colonne.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = [1 4; 2 4; 3 5];
 validateattributes(A, {'numeric'}, {'nondecreasing'})</code></pre>
@@ -104,7 +104,7 @@ validateattributes(A, {'numeric'}, {'nondecreasing'})</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser la verification dans un analyseur d'entrees.</div>
+<div class="example-title">Utiliser la vérification dans un analyseur d'entrées.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">p = inputParser();
 addRequired(p, 'name', @(x) validateattributes(x, {'char'}, {'nonempty'}));

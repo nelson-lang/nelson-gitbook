@@ -36,7 +36,7 @@ La fonction #strong[imresize]; redimensionne une image selon un facteur d'échel
 
  Lors du redimensionnement, imresize applique le facteur d'échelle aux dimensions ligne et colonne sauf si un vecteur à deux éléments est spécifié. Si la taille de sortie n'est pas entière, imresize arrondit vers le haut en utilisant la fonction ceil.
 
- Pour les images indexées, imresize retourne par défaut l'image redimensionnée et une colormap optimisée. La colormap originale peut être retournée en utilisant l'argument nom-valeur 'Colormap'.
+ Pour les images indexées, imresize retourné par défaut l'image redimensionnée et une colormap optimisée. La colormap originale peut être retournée en utilisant l'argument nom-valeur 'Colormap'.
 
  Les méthodes d'interpolation prises en charge incluent :
 

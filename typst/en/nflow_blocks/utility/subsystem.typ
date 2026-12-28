@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= subsystem <nflow_blocks:utility.subsystem>
+= SubSystem <nflow_blocks:utility.SubSystem>
 
 
-#block-icon(image("subsystem.svg"))
+#block-icon(image("SubSystem.svg"))
 
 Runs a nested block diagram as a single block.
 
 == Syntax
 
-- #raw("Block type: subsystem");
+- #raw("Block type: SubSystem");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Runs a nested block diagram as a single block.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Utility blocks], 
-  [Type], [#raw("subsystem");], 
+  [Type], [#raw("SubSystem");], 
   [Label], [Subsystem], 
 )
   #strong[Description];
@@ -37,6 +37,10 @@ Runs a nested block diagram as a single block.
  A container block that embeds another diagram as a reusable subsystem. Supports external input\/output mapping.
 
  #strong[For-each];
+
+ The ports of the subsystem are the #nlink(<nflow_blocks:source.Inport>)[Inport]; and #nlink(<nflow_blocks:sink.Outport>)[Outport]; blocks of its content: an Inport for each input, an Outport for each output. Their #raw("Port"); parameter (1, 2, ...) sets the order of the ports, and their #raw("name"); parameter the name of each port; the content stores no port list. A port block without #raw("Port"); comes after the numbered ones. Two port blocks of one side cannot share a #raw("Port");, which is an integer from 1: the simulation stops with #raw("duplicatePortNumber"); or #raw("invalidPortNumber");. Adding an Inport or Outport gives it the next number, deleting one renumbers the others, and creating a subsystem in the editor numbers its ports from top to bottom. #nlink(<nflow_blocks:source.From>)[From]; and #nlink(<nflow_blocks:sink.Goto>)[Goto]; blocks only connect signals inside a level.
+
+ #strong[Mask.]; A subsystem with #raw("params.mask"); is masked: its mask parameters (#raw("params.mask.parameters");, each with a #raw("name"); and a #raw("value");) are variables of its content, so two instances of the same subsystem can run with their own values (a gain #raw("K"); inside reads the #raw("K"); of its instance). This version runs the evaluated #raw("edit"); parameters with a numeric value; the other mask features stop the run with #raw("maskFeatureUnsupported");. See #nlink(<nflow_engine:nflow_model_format>)[nflow\_model\_format];.
 
  With a #raw("forEach"); parameter #raw("{\"numIterations\": N, \"partition\": [ports]}"); the subsystem runs its body #raw("N"); times per step: a partitioned input of width #raw("N * w"); feeds iteration #raw("i"); its #raw("i");-th width-#raw("w"); slice, an unpartitioned input is broadcast to every iteration, and each inner output of width #raw("w_out"); is concatenated into an outer output of width #raw("N * w_out");. This applies one reusable sub-diagram element-wise across a vector or channel bank. The body may carry per-iteration state, discrete (a unit delay or discrete filter) or continuous (an integrator or transfer function integrated by the solver): each iteration keeps independent history \/ integrates its own channel.
 
@@ -68,8 +72,6 @@ Runs a nested block diagram as a single block.
   columns: 2,
   table.header([Parameter], [Default value], ),
   [#raw("name");], [Subsystem], 
-  [#raw("externalInputs");], [\[\]], 
-  [#raw("externalOutputs");], [\[\]], 
   [#raw("subsystem");], [], 
   [#raw("forEach");], [\[\] (no iteration)], 
 )
@@ -80,15 +82,13 @@ Runs a nested block diagram as a single block.
  
 
 - #raw("name");
-- #raw("externalInputs");
-- #raw("externalOutputs");
 - #raw("subsystem"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [subsystem], 
+  [Block type], [SubSystem], 
   [Family], [Utility blocks], 
   [Rendered size], [120 x 80], 
   [Phases], [INIT, OUTPUT, ALGEBRAIC, UPDATE], 
@@ -123,7 +123,7 @@ Runs a nested block diagram as a single block.
 
 == See also
 
-#nlink(<nflow_blocks:utility.mux>)[mux];, #nlink(<nflow_blocks:utility.demux>)[demux];, #nlink(<nflow_blocks:utility.comment>)[comment];.
+#nlink(<nflow_blocks:utility.Mux>)[Mux];, #nlink(<nflow_blocks:utility.Demux>)[Demux];, #nlink(<nflow_blocks:utility.comment>)[comment];.
 
 == History
 

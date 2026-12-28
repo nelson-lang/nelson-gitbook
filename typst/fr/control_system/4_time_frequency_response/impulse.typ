@@ -2,7 +2,7 @@
 
 = impulse <control_system:4_time_frequency_response.impulse>
 
-RÃ©ponse impulsionnelle d'un systÃ¨me dynamique.
+Réponse impulsionnelle d'un système dynamique.
 
 == Syntaxe
 
@@ -14,20 +14,20 @@ RÃ©ponse impulsionnelle d'un systÃ¨me dynamique.
 
 == Argument d'entrée
 
-/ sys: un modÃ¨le lti.
-/ t: Ã‰chantillons temporels : vecteur.
-/ tFinal: Temps de fin pour la rÃ©ponse Ã  l'Ã©chelon : scalaire.
-/ \[t0, tFinal\]: Plage temporelle pour la rÃ©ponse Ã  l'Ã©chelon : vecteur Ã  deux Ã©lÃ©ments.
+/ sys: un modèle lti.
+/ t: Échantillons temporels : vecteur.
+/ tFinal: Temps de fin pour la réponse à l'échelon : scalaire.
+/ \[t0, tFinal\]: Plage temporelle pour la réponse à l'échelon : vecteur à deux éléments.
 
 == Argument de sortie
 
-/ y: DonnÃ©es de rÃ©ponse simulÃ©e : matrice ou vecteur.
+/ y: Données de réponse simulée : matrice ou vecteur.
 / tOut: Vecteur temporel : vecteur.
-/ x: Trajectoires d'Ã©tat : matrice ou vecteur.
+/ x: Trajectoires d'état : matrice ou vecteur.
 
 == Description
 
-Calcule et trace la rÃ©ponse impulsionnelle du systÃ¨me dynamique pour un signal impulsionnel appliquÃ© en entrÃ©e.
+Calcule et trace la réponse impulsionnelle du système dynamique pour un signal impulsionnel appliqué en entrée.
 
 
 == Exemple

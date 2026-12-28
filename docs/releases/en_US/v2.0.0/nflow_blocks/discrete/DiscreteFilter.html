@@ -1,0 +1,1664 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DiscreteFilter</title>
+<link rel="stylesheet" href="../highlight.css">
+<link rel="stylesheet" href="../nelson_common.css">
+<script src="../nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">DiscreteFilter</span></div></div>
+<div class="section" style="text-align:center;"><img src="./DiscreteFilter.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<div class="section syntax-section"><div class="subtitle">Discrete filter with numerator and denominator in ascending powers of z^-1.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntax</div>
+<pre class="syntax-block"><code class="language-matlab">Block type: DiscreteFilter
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Input Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">input ports</td>
+<td>1 input port: the signal to filter (scalar or vector, element by element).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Output Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">output ports</td>
+<td>1 output port, of the width of the input.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>Discrete filter with numerator and denominator in ascending powers of z^-1.</p>
+    <table border="1">
+      
+        <tr>
+          <td>Module</td>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nflow_blocks</code>
+          </td>
+        </tr>
+        <tr>
+          <td>Library</td>
+          <td>Discrete blocks</td>
+        </tr>
+        <tr>
+          <td>Type</td>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">DiscreteFilter</code>
+          </td>
+        </tr>
+        <tr>
+          <td>Label</td>
+          <td>Discrete Filter</td>
+        </tr>
+      
+    </table>
+    
+    <p>
+      <b>Description</b>
+    </p>
+    <p>Numerator and Denominator are coefficients in ascending powers of z^-1, as the de facto standard: [1 0.4] over [1 -0.5] is (1 + 0.4 z^-1) / (1 - 0.5 z^-1). The shorter list is padded with zeros on the right. DiscreteTransferFcn reads the same lists in descending powers of z.</p>
+    <p>The block runs the kernel of DiscreteTransferFcn: its parameters become a transfer function in z (normalized by the leading denominator coefficient), evaluated by the direct form I recurrence at each sample hit and held between the hits. The output reads the current input (direct feedthrough when the leading numerator coefficient is nonzero). Self-scheduled: the block keeps its rate inside a subsystem.</p>
+    <p>InitialStates are the states of the direct form II realization, w(k) = u(k) - a1 w(k-1) - ... - an w(k-n), y(k) = b0 w(k) + ... + bn w(k-n): x(i) = w(-i) for i = 1..n, the most recent first. A scalar sets every state. They are turned into the input and output histories of the direct form I recurrence, which gives the same output.</p>
+    <p>
+      <b>Parameters</b>
+    </p>
+    <table border="1">
+      
+        <tr>
+          <th>Parameter</th>
+          <th>Default value</th>
+          <th>Description</th>
+        </tr>
+      
+      
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Numerator</code>
+          </td>
+          <td>[1]</td>
+          <td>Numerator coefficients b0, b1, ... in ascending powers of z^-1.</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Denominator</code>
+          </td>
+          <td>[1, 0.5]</td>
+          <td>Denominator coefficients a0, a1, ... in ascending powers of z^-1; a0 must be nonzero.</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">InitialStates</code>
+          </td>
+          <td>0</td>
+          <td>Initial states of the direct form II realization: a scalar or one value per state (n = the longer list length - 1).</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">SampleTime</code>
+          </td>
+          <td>-1</td>
+          <td>Sample time in seconds: -1 inherits the model step, inf is a constant sample time (sampled once), a text is evaluated on the model variables.</td>
+        </tr>
+      
+    </table>
+    <p>
+      <b>Algorithms</b>
+    </p>
+    <ul>
+      <li>INIT pads both lists to the same length, normalizes by a0 and loads the histories given by InitialStates. A zero a0, an empty Numerator or an InitialStates of another length is an error.</li>
+      <li>ALGEBRAIC computes the output at a sample hit and holds it in between; UPDATE shifts the histories at the sample hit.</li>
+    </ul>
+    <p>
+      <b>Equation or Rule</b>
+    </p>
+    <span class="math display">$$H(z) = \frac{b_0 + b_1 z^{-1} + \dots + b_n z^{-n}}{a_0 + a_1 z^{-1} + \dots + a_n z^{-n}}$$</span>
+    <p>
+      <b>Extended Capabilities</b>
+    </p>
+    <p>Code generation: supported for C and Rust.</p>
+    <p>
+      <b>Implementation Sources</b>
+    </p>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/discrete/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
+  "id": "builtin.discrete",
+  "title": "Discrete",
+  "version": "1.0.0",
+  "format": "nflow-3",
+  "metadata": {
+    "author": "Allan CORNET",
+    "created": "2026-03-21",
+    "tool": "Nelson nflow"
+  },
+  "comment": "Blocks for discrete-time systems",
+  "license": "LGPL-3.0",
+  "builtin": true,
+  "blocks": [
+    {
+      "type": "ZeroOrderHold",
+      "label": "ZOH",
+      "icon": "ZeroOrderHold.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "SampleTime": 0.1
+      },
+      "paramSpecs": {
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "ZeroOrderHold.svg"
+      }
+    },
+    {
+      "type": "foh",
+      "label": "FOH",
+      "icon": "foh.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "SampleTime": 0.1
+      },
+      "paramSpecs": {
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "foh.svg"
+      }
+    },
+    {
+      "type": "DiscreteTransferFcn",
+      "icon": "DiscreteTransferFcn.svg",
+      "label": "Discrete TF",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Numerator": [
+          1
+        ],
+        "Denominator": [
+          1,
+          -0.5
+        ],
+        "SampleTime": 0.1
+      },
+      "paramSpecs": {
+        "Numerator": {
+          "kind": "expression"
+        },
+        "Denominator": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "DiscreteTransferFcn.svg"
+      }
+    },
+    {
+      "type": "Delay",
+      "icon": "Delay.svg",
+      "label": "Discrete Delay",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "DelayLength": 1,
+        "DelayLengthSource": "Dialog",
+        "DelayLengthUpperLimit": 100,
+        "InitialCondition": 0,
+        "InitialConditionSource": "Dialog",
+        "ExternalReset": "None",
+        "ShowEnablePort": false,
+        "SampleTime": 0.1
+      },
+      "paramSpecs": {
+        "DelayLength": {
+          "kind": "expression"
+        },
+        "DelayLengthSource": {
+          "kind": "enum",
+          "values": [
+            "Dialog",
+            "Input port"
+          ]
+        },
+        "DelayLengthUpperLimit": {
+          "kind": "expression"
+        },
+        "InitialCondition": {
+          "kind": "expression"
+        },
+        "InitialConditionSource": {
+          "kind": "enum",
+          "values": [
+            "Dialog",
+            "Input port"
+          ]
+        },
+        "ExternalReset": {
+          "kind": "enum",
+          "values": [
+            "None",
+            "Rising",
+            "Falling",
+            "Either",
+            "Level",
+            "Level hold"
+          ]
+        },
+        "ShowEnablePort": {
+          "kind": "boolean"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "Delay.svg"
+      }
+    },
+    {
+      "type": "TappedDelayLine",
+      "label": "Tapped Delay",
+      "icon": "TappedDelayLine.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "NumDelays": 4,
+        "vinit": 0,
+        "DelayOrder": "Oldest",
+        "includeCurrent": false,
+        "samptime": -1
+      },
+      "paramSpecs": {
+        "NumDelays": {
+          "kind": "expression"
+        },
+        "vinit": {
+          "kind": "expression"
+        },
+        "DelayOrder": {
+          "kind": "enum",
+          "values": [
+            "Oldest",
+            "Newest"
+          ]
+        },
+        "includeCurrent": {
+          "kind": "boolean"
+        },
+        "samptime": {
+          "kind": "expression"
+        }
+      }
+    },
+    {
+      "type": "DiscreteStateSpace",
+      "icon": "DiscreteStateSpace.svg",
+      "label": "Discrete State-Space",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 0,
+        "SampleTime": 0.1
+      },
+      "paramSpecs": {
+        "A": {
+          "kind": "expression"
+        },
+        "B": {
+          "kind": "expression"
+        },
+        "C": {
+          "kind": "expression"
+        },
+        "D": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "DiscreteStateSpace.svg"
+      }
+    },
+    {
+      "type": "UnitDelay",
+      "label": "Unit Delay",
+      "icon": "UnitDelay.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/UnitDelay.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "RateTransition",
+      "label": "Rate Transition",
+      "icon": "RateTransition.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "OutPortSampleTime": -1,
+        "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "OutPortSampleTime": {
+          "kind": "expression"
+        },
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/RateTransition.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Difference",
+      "label": "Difference",
+      "icon": "Difference.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "ICPrevInput": 0
+      },
+      "paramSpecs": {
+        "ICPrevInput": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Difference.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DetectChange",
+      "label": "Detect Change",
+      "icon": "DetectChange.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DetectChange.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DetectIncrease",
+      "label": "Detect Increase",
+      "icon": "DetectIncrease.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DetectIncrease.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DetectDecrease",
+      "label": "Detect Decrease",
+      "icon": "DetectDecrease.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DetectDecrease.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DetectRisePositive",
+      "label": "Rising Edge",
+      "icon": "DetectRisePositive.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      }
+    },
+    {
+      "type": "DetectFallNegative",
+      "label": "Falling Edge",
+      "icon": "DetectFallNegative.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      }
+    },
+    {
+      "type": "Memory",
+      "label": "Memory",
+      "icon": "Memory.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialCondition": 0,
+        "InheritSampleTime": false
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        },
+        "InheritSampleTime": {
+          "kind": "boolean"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Memory.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DiscreteIntegrator",
+      "label": "Discrete-Time Integrator",
+      "icon": "DiscreteIntegrator.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "IntegratorMethod": "Integration: Forward Euler",
+        "gainval": 1,
+        "InitialCondition": 0,
+        "InitialConditionSource": "internal",
+        "ExternalReset": "none",
+        "LimitOutput": false,
+        "UpperSaturationLimit": "inf",
+        "LowerSaturationLimit": "-inf",
+        "ShowSaturationPort": false,
+        "ShowStatePort": false,
+        "SampleTime": 1
+      },
+      "paramSpecs": {
+        "IntegratorMethod": {
+          "kind": "enum",
+          "values": [
+            "Integration: Forward Euler",
+            "Integration: Backward Euler",
+            "Integration: Trapezoidal",
+            "Accumulation: Forward Euler",
+            "Accumulation: Backward Euler",
+            "Accumulation: Trapezoidal"
+          ]
+        },
+        "gainval": {
+          "kind": "expression"
+        },
+        "InitialCondition": {
+          "kind": "expression"
+        },
+        "InitialConditionSource": {
+          "kind": "enum",
+          "values": [
+            "internal",
+            "external"
+          ]
+        },
+        "ExternalReset": {
+          "kind": "enum",
+          "values": [
+            "none",
+            "rising",
+            "falling",
+            "either",
+            "level",
+            "sampled level"
+          ]
+        },
+        "LimitOutput": {
+          "kind": "boolean"
+        },
+        "UpperSaturationLimit": {
+          "kind": "expression"
+        },
+        "LowerSaturationLimit": {
+          "kind": "expression"
+        },
+        "ShowSaturationPort": {
+          "kind": "boolean"
+        },
+        "ShowStatePort": {
+          "kind": "boolean"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DiscreteIntegrator.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DiscreteDerivative",
+      "label": "Discrete Derivative",
+      "icon": "DiscreteDerivative.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "gainval": 1,
+        "ICPrevScaledInput": 0,
+        "SampleTime": -1
+      },
+      "paramSpecs": {
+        "gainval": {
+          "kind": "expression"
+        },
+        "ICPrevScaledInput": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DiscreteDerivative.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DiscreteFilter",
+      "label": "Discrete Filter",
+      "icon": "DiscreteFilter.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Numerator": [
+          1
+        ],
+        "Denominator": [
+          1,
+          0.5
+        ],
+        "InitialStates": 0,
+        "SampleTime": -1
+      },
+      "paramSpecs": {
+        "Numerator": {
+          "kind": "expression"
+        },
+        "Denominator": {
+          "kind": "expression"
+        },
+        "InitialStates": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DiscreteFilter.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DiscreteFir",
+      "label": "Discrete FIR Filter",
+      "icon": "DiscreteFir.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Coefficients": [
+          0.5,
+          0.5
+        ],
+        "InitialStates": 0,
+        "SampleTime": -1
+      },
+      "paramSpecs": {
+        "Coefficients": {
+          "kind": "expression"
+        },
+        "InitialStates": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DiscreteFir.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DiscreteZeroPole",
+      "label": "Discrete Zero-Pole",
+      "icon": "DiscreteZeroPole.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Zeros": [
+          1
+        ],
+        "Poles": [
+          0,
+          0.5
+        ],
+        "Gain": 1,
+        "SampleTime": -1
+      },
+      "paramSpecs": {
+        "Zeros": {
+          "kind": "expression"
+        },
+        "Poles": {
+          "kind": "expression"
+        },
+        "Gain": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DiscreteZeroPole.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    }
+  ]
+}
+</code></pre></details>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/discrete/DiscreteTransferFcn.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+// Copyright (c) 2016-present Allan CORNET (Nelson)
+//=============================================================================
+// This file is part of Nelson.
+//=============================================================================
+// LICENCE_BLOCK_BEGIN
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// LICENCE_BLOCK_END
+//=============================================================================
+#include "SimEngineTypes.hpp"
+#include "BlockRegistry.hpp"
+#include "FieldNames.hpp"
+#include "NFlowBlockDescriptor.hpp"
+#include "NFlowCodegenHelpers.hpp"
+#include &lt;cmath&gt;
+#include &lt;algorithm&gt;
+#include "discrete_blocks.hpp"
+//=============================================================================
+namespace {
+//=============================================================================
+// The coefficients of a parameter, or `fallback` when the parameter is absent.
+std::vector&lt;double&gt;
+listOr(const nflow::BlockDescriptor&amp; bd, const char* key, const std::vector&lt;double&gt;&amp; fallback)
+{
+    const nflow::json&amp; params = bd.raw()[nflow::kParams];
+    if (!params.is_object() || !params.contains(key) || params[key].is_null()) {
+        return fallback;
+    }
+    return bd.paramList(key);
+}
+//=============================================================================
+} // namespace
+//=============================================================================
+Nelson::NFlow::DtfKernelModel
+Nelson::NFlow::dtfKernelModel(const nflow::BlockDescriptor&amp; bd, const nflow::VarMap&amp; vars)
+{
+    DtfKernelModel m;
+    const std::string type = bd.type();
+    std::vector&lt;double&gt; num;
+    std::vector&lt;double&gt; den;
+    bool withStates = false;
+    if (type == "DiscreteFilter" || type == "DiscreteFir") {
+        // Ascending powers of z^-1: padded on the right to a common length
+        // n + 1, the same lists are the polynomials in z of degree n.
+        if (type == "DiscreteFilter") {
+            num = listOr(bd, nflow::kNum, { 1.0 });
+            den = listOr(bd, nflow::kDen, { 1.0, 0.5 });
+        } else {
+            num = listOr(bd, "Coefficients", { 0.5, 0.5 });
+            den = { 1.0 };
+        }
+        const char* numName = (type == "DiscreteFir") ? "Coefficients" : nflow::kNum;
+        if (num.empty()) {
+            m.error = std::string(numName) + " is empty";
+        } else if (den.empty() || den[0] == 0.0 || !std::isfinite(den[0])) {
+            m.error = "the first Denominator coefficient (z^0) must be nonzero";
+        }
+        const size_t len = std::max(num.size(), den.size());
+        num.resize(len, 0.0);
+        den.resize(len, 0.0);
+        withStates = true;
+    } else if (type == "DiscreteZeroPole") {
+        if (!nflow::zeroPolePolynomials(bd.raw()[nflow::kParams], vars, true, num, den, m.error)) {
+            num = { 0.0 };
+            den = { 1.0 };
+        }
+    } else {
+        // DiscreteTransferFcn: descending powers of z. Coefficients as the
+        // emitted code reads them (paramList): arrays, numbers and expression
+        // texts alike.
+        num = bd.paramList(nflow::kNum);
+        den = bd.paramList(nflow::kDen);
+    }
+    // buildDiscreteTf normalises by the leading denominator coefficient and pads
+    // a lower-degree numerator on the left, so both lists are polynomials in z.
+    m.tf = nflow::buildDiscreteTf(num, den);
+    const size_t nx = m.tf.num.size();
+    const size_t n = m.tf.den.empty() ? 0 : m.tf.den.size() - 1;
+    m.xHist0.assign(nx, 0.0);
+    m.yHist0.assign(n, 0.0);
+    if (!withStates || !m.error.empty()) {
+        return m;
+    }
+    std::vector&lt;double&gt; w = listOr(bd, "InitialStates", { 0.0 });
+    if (w.size() == 1) {
+        // assign(n, t) requires t not to refer into the vector: copy the value
+        // first (libc++ frees the old storage before filling, so assign(n, w[0])
+        // spread freed memory over the states).
+        const double w0 = w[0];
+        w.assign(n, w0);
+    } else if (w.size() != n) {
+        m.error = "InitialStates has " + std::to_string(w.size()) + " values; expected 1 or "
+            + std::to_string(n) + " (the number of states)";
+        return m;
+    }
+    // Direct form II: w(k) = u(k) - a1 w(k-1) - ..., y(k) = b0 w(k) + b1 w(k-1)
+    // + ... With w(-j) = InitialStates(j) for j = 1..n and 0 before, the inputs
+    // u(-j) = sum a_i w(-j-i) and the outputs y(-j) = sum b_i w(-j-i) are the
+    // histories of the direct form I recurrence that continue the same w.
+    const std::vector&lt;double&gt;&amp; a = m.tf.den;
+    const std::vector&lt;double&gt;&amp; b = m.tf.num;
+    if (nx != n + 1) {
+        return m;
+    }
+    for (size_t j = 1; j &lt;= n; ++j) {
+        double u = 0.0;
+        double y = 0.0;
+        for (size_t i = 0; j + i &lt;= n; ++i) {
+            u += a[i] * w[j + i - 1];
+            y += b[i] * w[j + i - 1];
+        }
+        m.xHist0[j - 1] = u;
+        m.yHist0[j - 1] = y;
+    }
+    return m;
+}
+//=============================================================================
+// DiscreteTransferFcn, and DiscreteFilter, DiscreteFir and DiscreteZeroPole
+// through dtfKernelModel().
+bool
+Nelson::NFlow::handleDtf(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+{
+    auto&amp; st = getState(ctx, b.nid);
+    if (phase == Phase::INIT) {
+        nflow::BlockDescriptor bd(b, ctx.variables);
+        const DtfKernelModel model = dtfKernelModel(bd, ctx.variables);
+        if (!model.error.empty()) {
+            failBlock(ctx, b, "invalid_parameter", model.error);
+            return false;
+        }
+        const std::vector&lt;double&gt;&amp; numArr = model.tf.num;
+        const std::vector&lt;double&gt;&amp; denArr = model.tf.den;
+        // Per-element input/output histories: xHist is flat [width * nx],
+        // yHist flat [width * ny]; the coefficients and the initial histories
+        // are shared.
+        const int w = std::max(1, outputWidth(ctx, b.nid, 0));
+        st.tfNum = numArr;
+        st.tfDen = denArr;
+        st.xHist.clear();
+        st.yHist.clear();
+        for (int e = 0; e &lt; w; ++e) {
+            st.xHist.insert(st.xHist.end(), model.xHist0.begin(), model.xHist0.end());
+            st.yHist.insert(st.yHist.end(), model.yHist0.begin(), model.yHist0.end());
+        }
+        st.outLatch.assign(w, 0.0);
+        st.dNextTime = 0.0;
+        st.output = 0.0;
+        return false;
+    }
+    if (phase == Phase::ALGEBRAIC) {
+        // The output answers the CURRENT input: a biproper system feeds through
+        // and only a lower-degree numerator delays.
+        const int w = std::max(1, outputWidth(ctx, b.nid, 0));
+        const bool onHit = (ctx.t + 1e-6 &gt;= st.dNextTime);
+        if (!onHit) {
+            if (w &lt;= 1) {
+                setOutput(ctx, b.nid, st.outLatch.empty() ? st.output : st.outLatch[0]);
+            } else {
+                double* yv = outputSlice(ctx, b.nid, 0);
+                for (int e = 0; e &lt; w; ++e) {
+                    yv[e] = (e &lt; (int)st.outLatch.size()) ? st.outLatch[e] : 0.0;
+                }
+            }
+            return false;
+        }
+        const int nx = (int)st.tfNum.size();
+        const int ny = std::max((int)st.tfDen.size() - 1, 0);
+        SigView u = getInputSig(ctx, b.nid, 0);
+        std::vector&lt;double&gt; xs(nx), ys(ny);
+        if (w &lt;= 1) {
+            const double* xh = st.xHist.data();
+            const double* yh = st.yHist.data();
+            if (nx &gt; 0) {
+                xs[0] = sigAt(u, 0);
+            }
+            for (int k = 1; k &lt; nx; ++k) {
+                xs[k] = xh[k - 1];
+            }
+            for (int k = 0; k &lt; ny; ++k) {
+                ys[k] = yh[k];
+            }
+            setOutput(ctx, b.nid, evalDiscreteTf(st.tfNum, st.tfDen, xs, ys));
+        } else {
+            double* yv = outputSlice(ctx, b.nid, 0);
+            for (int e = 0; e &lt; w; ++e) {
+                const double* xh = st.xHist.data() + (size_t)e * nx;
+                const double* yh = st.yHist.data() + (size_t)e * ny;
+                if (nx &gt; 0) {
+                    xs[0] = sigAt(u, e);
+                }
+                for (int k = 1; k &lt; nx; ++k) {
+                    xs[k] = xh[k - 1];
+                }
+                for (int k = 0; k &lt; ny; ++k) {
+                    ys[k] = yh[k];
+                }
+                yv[e] = evalDiscreteTf(st.tfNum, st.tfDen, xs, ys);
+            }
+        }
+        return false;
+    }
+    if (phase == Phase::UPDATE) {
+        nflow::BlockDescriptor bd(b, ctx.variables);
+        double ts = selfClockPeriod(bd, ctx.dt);
+        if (ctx.t + 1e-6 &gt;= st.dNextTime) {
+            const int w = std::max(1, outputWidth(ctx, b.nid, 0));
+            const int nx = (int)st.tfNum.size();
+            const int ny = std::max((int)st.tfDen.size() - 1, 0);
+            SigView u = getInputSig(ctx, b.nid, 0);
+            if ((int)st.outLatch.size() != w) {
+                st.outLatch.assign(w, 0.0);
+            }
+            std::vector&lt;double&gt; xs(nx), ys(ny);
+            for (int e = 0; e &lt; w; ++e) {
+                double* xh = st.xHist.data() + (size_t)e * nx;
+                double* yh = st.yHist.data() + (size_t)e * ny;
+                for (int k = nx - 1; k &gt; 0; --k) {
+                    xh[k] = xh[k - 1];
+                }
+                if (nx &gt; 0) {
+                    xh[0] = sigAt(u, e);
+                }
+                for (int k = 0; k &lt; nx; ++k) {
+                    xs[k] = xh[k];
+                }
+                for (int k = 0; k &lt; ny; ++k) {
+                    ys[k] = yh[k];
+                }
+                double y = evalDiscreteTf(st.tfNum, st.tfDen, xs, ys);
+                for (int k = ny - 1; k &gt; 0; --k) {
+                    yh[k] = yh[k - 1];
+                }
+                if (ny &gt; 0) {
+                    yh[0] = y;
+                }
+                st.outLatch[e] = y;
+            }
+            st.dNextTime = ctx.t + ts;
+            st.output = st.outLatch.empty() ? 0.0 : st.outLatch[0];
+        }
+        return false;
+    }
+    return false;
+}
+//=============================================================================
+Nelson::NFlow::BlockCodegenTemplate
+Nelson::NFlow::getCodeGenCDtf()
+{
+    BlockCodegenTemplate t;
+    t.emitState = [](const BlockCodegenStateArgs&amp; a) {
+        nflow::BlockDescriptor bd(*a.block, *a.variables);
+        const DtfKernelModel kernel = dtfKernelModel(bd, *a.variables);
+        const nflow::DiscreteTf&amp; model = kernel.tf;
+        int numLen = static_cast&lt;int&gt;(model.num.size());
+        int denLen = static_cast&lt;int&gt;(model.den.size());
+        a.addConst("static const int dtf_num_" + a.id + "_n = " + std::to_string(numLen) + ";");
+        a.addConst("static const int dtf_den_" + a.id + "_n = " + std::to_string(denLen) + ";");
+        std::string numStr = "";
+        for (int i = 0; i &lt; numLen; ++i) {
+            if (i &gt; 0) {
+                numStr += ", ";
+            }
+            numStr += a.fmt(model.num[i]);
+        }
+        std::string denStr = "";
+        for (int i = 0; i &lt; denLen; ++i) {
+            if (i &gt; 0) {
+                denStr += ", ";
+            }
+            denStr += a.fmt(model.den[i]);
+        }
+        a.addConst("static const double dtf_num_" + a.id + "[" + std::to_string(numLen) + "] = {"
+            + numStr + "};");
+        a.addConst("static const double dtf_den_" + a.id + "[" + std::to_string(denLen) + "] = {"
+            + denStr + "};");
+        a.declState("double dtf_x_" + a.id + "[" + std::to_string(numLen) + "];");
+        a.declState("double dtf_y_" + a.id + "[" + std::to_string(std::max(0, denLen - 1)) + "];");
+        a.addState("dtf_next_" + a.id, "", "");
+        a.addState("dtf_last_" + a.id, "", "");
+        a.addInit("  for (int i = 0; i &lt; " + std::to_string(numLen) + "; i++) s-&gt;dtf_x_" + a.id
+            + "[i] = 0.0;");
+        a.addInit("  for (int i = 0; i &lt; " + std::to_string(std::max(0, denLen - 1))
+            + "; i++) s-&gt;dtf_y_" + a.id + "[i] = 0.0;");
+        // Initial states (DiscreteFilter, DiscreteFir): the histories they give.
+        for (size_t i = 0; i &lt; kernel.xHist0.size(); ++i) {
+            if (kernel.xHist0[i] != 0.0) {
+                a.addInit("  s-&gt;dtf_x_" + a.id + "[" + std::to_string(i)
+                    + "] = " + a.fmt(kernel.xHist0[i]) + ";");
+            }
+        }
+        for (size_t i = 0; i &lt; kernel.yHist0.size(); ++i) {
+            if (kernel.yHist0[i] != 0.0) {
+                a.addInit("  s-&gt;dtf_y_" + a.id + "[" + std::to_string(i)
+                    + "] = " + a.fmt(kernel.yHist0[i]) + ";");
+            }
+        }
+    };
+    t.emitOutput = [](const BlockCodegenArgs&amp; a) {
+        a.line("out_" + a.id + " = (dtf_den_" + a.id + "_n &gt; 1) ? s-&gt;dtf_y_" + a.id + "[0] : 0.0;");
+    };
+    t.emitStep = [](const BlockCodegenArgs&amp; a) {
+        nflow::BlockDescriptor bd(*a.block, *a.variables);
+        const std::string error = dtfKernelModel(bd, *a.variables).error;
+        if (!error.empty()) {
+            codegenError(a, false, error);
+            return;
+        }
+        double ts = selfClockPeriod(bd, a.dt);
+        // The output is the value computed ON the hit (held between hits), not
+        // the one from the previous hit: a biproper system feeds through.
+        a.line("if (t + 1e-6 &gt;= s-&gt;dtf_next_" + a.id + ") {");
+        a.line("  for (int i = dtf_num_" + a.id + "_n - 1; i &gt; 0; i--) s-&gt;dtf_x_" + a.id
+            + "[i] = s-&gt;dtf_x_" + a.id + "[i - 1];");
+        a.line("  s-&gt;dtf_x_" + a.id + "[0] = " + a.in[0] + ";");
+        a.line("  double y = 0.0;");
+        a.line("  for (int i = 0; i &lt; dtf_num_" + a.id + "_n; i++) y += dtf_num_" + a.id
+            + "[i] * s-&gt;dtf_x_" + a.id + "[i];");
+        a.line("  for (int i = 1; i &lt; dtf_den_" + a.id + "_n; i++) y -= dtf_den_" + a.id
+            + "[i] * s-&gt;dtf_y_" + a.id + "[i - 1];");
+        a.line("  for (int i = dtf_den_" + a.id + "_n - 2; i &gt; 0; i--) s-&gt;dtf_y_" + a.id
+            + "[i] = s-&gt;dtf_y_" + a.id + "[i - 1];");
+        a.line("  if (dtf_den_" + a.id + "_n &gt; 1) s-&gt;dtf_y_" + a.id + "[0] = y;");
+        a.line("  s-&gt;dtf_last_" + a.id + " = y;");
+        a.line("  s-&gt;dtf_next_" + a.id + " = t + " + clockPeriodLiteral(ts, a.fmt, false) + ";");
+        a.line("}");
+        a.line("out_" + a.id + " = s-&gt;dtf_last_" + a.id + ";");
+    };
+    return t;
+}
+//=============================================================================
+Nelson::NFlow::BlockCodegenTemplate
+Nelson::NFlow::getCodeGenRustDtf()
+{
+    BlockCodegenTemplate t;
+    t.emitState = [](const BlockCodegenStateArgs&amp; a) {
+        nflow::BlockDescriptor bd(*a.block, *a.variables);
+        const DtfKernelModel kernel = dtfKernelModel(bd, *a.variables);
+        const nflow::DiscreteTf&amp; model = kernel.tf;
+        int numLen = static_cast&lt;int&gt;(model.num.size());
+        int denLen = static_cast&lt;int&gt;(model.den.size());
+        std::string cu = a.id;
+        for (auto&amp; c : cu) {
+            c = static_cast&lt;char&gt;(std::toupper(static_cast&lt;unsigned char&gt;(c)));
+        }
+        a.addConst("const DTF_NUM_" + cu + "_N: usize = " + std::to_string(numLen) + ";");
+        a.addConst("const DTF_DEN_" + cu + "_N: usize = " + std::to_string(denLen) + ";");
+        std::string numStr;
+        for (int i = 0; i &lt; numLen; ++i) {
+            if (i &gt; 0) {
+                numStr += ", ";
+            }
+            numStr += a.fmt(model.num[i]);
+        }
+        std::string denStr;
+        for (int i = 0; i &lt; denLen; ++i) {
+            if (i &gt; 0) {
+                denStr += ", ";
+            }
+            denStr += a.fmt(model.den[i]);
+        }
+        a.addConst(
+            "const DTF_NUM_" + cu + ": [f64; " + std::to_string(numLen) + "] = [" + numStr + "];");
+        a.addConst(
+            "const DTF_DEN_" + cu + ": [f64; " + std::to_string(denLen) + "] = [" + denStr + "];");
+        a.declState("    pub dtf_x_" + a.id + ": [f64; " + std::to_string(numLen) + "],");
+        a.declState(
+            "    pub dtf_y_" + a.id + ": [f64; " + std::to_string(std::max(1, denLen - 1)) + "],");
+        a.declState("    pub dtf_next_" + a.id + ": f64,");
+        a.declState("    pub dtf_last_" + a.id + ": f64,");
+        a.addInit(
+            "    s.dtf_x_" + a.id + " = [" + a.fmt(0.0) + "; " + std::to_string(numLen) + "]; ");
+        a.addInit("    s.dtf_y_" + a.id + " = [" + a.fmt(0.0) + "; "
+            + std::to_string(std::max(1, denLen - 1)) + "]; ");
+        a.addInit("    s.dtf_next_" + a.id + " = 0.0_f64;");
+        a.addInit("    s.dtf_last_" + a.id + " = 0.0_f64;");
+        // Initial states (DiscreteFilter, DiscreteFir): the histories they give.
+        for (size_t i = 0; i &lt; kernel.xHist0.size(); ++i) {
+            if (kernel.xHist0[i] != 0.0) {
+                a.addInit("    s.dtf_x_" + a.id + "[" + std::to_string(i)
+                    + "] = " + a.fmt(kernel.xHist0[i]) + ";");
+            }
+        }
+        for (size_t i = 0; i &lt; kernel.yHist0.size(); ++i) {
+            if (kernel.yHist0[i] != 0.0) {
+                a.addInit("    s.dtf_y_" + a.id + "[" + std::to_string(i)
+                    + "] = " + a.fmt(kernel.yHist0[i]) + ";");
+            }
+        }
+    };
+    t.emitOutput
+        = [](const BlockCodegenArgs&amp; a) { a.line("out_" + a.id + " = s.dtf_last_" + a.id + ";"); };
+    t.emitStep = [](const BlockCodegenArgs&amp; a) {
+        nflow::BlockDescriptor bd(*a.block, *a.variables);
+        const std::string error = dtfKernelModel(bd, *a.variables).error;
+        if (!error.empty()) {
+            codegenError(a, true, error);
+            return;
+        }
+        double ts = selfClockPeriod(bd, a.dt);
+        std::string cu = a.id;
+        for (auto&amp; c : cu) {
+            c = static_cast&lt;char&gt;(std::toupper(static_cast&lt;unsigned char&gt;(c)));
+        }
+        // The value computed ON the hit is what leaves, held between hits: a
+        // biproper system feeds through.
+        a.line("if (t + 1e-6 &gt;= s.dtf_next_" + a.id + ") {");
+        a.line("    for i in (1..DTF_NUM_" + cu + "_N).rev() { s.dtf_x_" + a.id + "[i] = s.dtf_x_"
+            + a.id + "[i - 1]; }");
+        a.line("    s.dtf_x_" + a.id + "[0] = " + a.in[0] + ";");
+        a.line("    let mut y = 0.0_f64;");
+        a.line("    for i in 0..DTF_NUM_" + cu + "_N { y += DTF_NUM_" + cu + "[i] * s.dtf_x_" + a.id
+            + "[i]; }");
+        a.line("    for i in 1..DTF_DEN_" + cu + "_N { y -= DTF_DEN_" + cu + "[i] * s.dtf_y_" + a.id
+            + "[i - 1]; }");
+        a.line("    for i in (1..(DTF_DEN_" + cu + "_N - 1)).rev() { s.dtf_y_" + a.id
+            + "[i] = s.dtf_y_" + a.id + "[i - 1]; }");
+        a.line("    if DTF_DEN_" + cu + "_N &gt; 1 { s.dtf_y_" + a.id + "[0] = y; }");
+        a.line("    s.dtf_last_" + a.id + " = y;");
+        a.line("    s.dtf_next_" + a.id + " = t + " + clockPeriodLiteral(ts, a.fmt, true) + ";");
+        a.line("}");
+        a.line("out_" + a.id + " = s.dtf_last_" + a.id + ";");
+    };
+    return t;
+}
+//=============================================================================
+</code></pre></details>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>See Also</div>
+<div>
+<a class="see-also-link" href="../../nflow_blocks/discrete/DiscreteTransferFcn.html">DiscreteTransferFcn</a><a class="see-also-link" href="../../nflow_blocks/discrete/DiscreteFir.html">DiscreteFir</a><a class="see-also-link" href="../../nflow_blocks/discrete/DiscreteZeroPole.html">DiscreteZeroPole</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Version History</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>initial version</td>
+</tr>
+</table>
+</div>
+<!--Author: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Edit this page on GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

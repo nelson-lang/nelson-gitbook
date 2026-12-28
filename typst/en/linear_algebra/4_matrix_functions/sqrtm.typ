@@ -18,7 +18,7 @@ Computes the matrix square root of a square matrix.
 
 == Description
 
-#strong[expm(x)]; computes the matrix square root of x.
+#strong[sqrtm(x)]; computes the matrix square root of x.
 
 
 == Example

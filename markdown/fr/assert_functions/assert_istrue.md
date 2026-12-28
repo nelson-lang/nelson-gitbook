@@ -11,20 +11,20 @@ Nom historique de asserts.istrue.
 
 ## 📥 Argument d'entrée
 
-- condition - Scalaire ou tableau logique a tester. Chaque entree doit etre true.
-- message - Message d'echec personnalise optionnel.
+- condition - Scalaire ou tableau logique à tester. Chaque entrée doit être true.
+- message - Message d'échec personnalisé optionnel.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - Message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - Message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-<b>assert\_istrue</b> est conservee pour compatibilite. 
+<b>assert\_istrue</b> est conservée pour compatibilité. 
 
-Pour la documentation complete, utiliser [asserts.istrue](../assert_functions/asserts.istrue.md).
+Pour la documentation complète, utiliser [asserts.istrue](../assert_functions/asserts.istrue.md).
 
 ## 💡 Exemples
 
@@ -49,7 +49,7 @@ asserts.istrue(true);
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
-| 2.0.0   | documentee comme nom historique de asserts.istrue |
+| 2.0.0   | documentée comme nom historique de asserts.istrue |
 
 <!--
 ## 👤 Auteur

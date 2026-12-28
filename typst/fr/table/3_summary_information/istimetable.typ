@@ -2,7 +2,7 @@
 
 = istimetable <table:3_summary_information.istimetable>
 
-Determiner si l'entree est une timetable.
+Déterminer si l'entrée est une timetable.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Determiner si l'entree est une timetable.
 
 == Argument d'entrée
 
-/ A: Tableau d'entree.
+/ A: Tableau d'entrée.
 
 == Argument de sortie
 

@@ -24,7 +24,7 @@ Convertit une chaîne binaire en complément à deux en nombre.
 
  -#strong[num2bin]; renvoie toujours les représentations binaires en colonne.
 
- - #strong[bin2num]; et#strong[num2bin]; sont mutuellement inverses.
+ - #strong[bin2num]; et#strong[num2bin]; sont mutuellement inversés.
 
 
 == Fonction(s) utilisée(s)

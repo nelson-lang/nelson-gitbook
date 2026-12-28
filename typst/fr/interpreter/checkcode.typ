@@ -2,7 +2,7 @@
 
 = checkcode <interpreter:checkcode>
 
-Analyse les fichiers source Nelson et signale les problemes de code.
+Analyse les fichiers source Nelson et signale les problèmes de code.
 
 == Syntaxe
 
@@ -11,25 +11,25 @@ Analyse les fichiers source Nelson et signale les problemes de code.
 
 == Argument d'entrée
 
-/ filename: une chaine : fichier source Nelson a analyser.
-/ names: une chaine, un tableau de chaines ou un tableau de cellules de chaines : fichiers a analyser.
+/ filename: une chaîne : fichier source Nelson à analyser.
+/ names: une chaîne, un tableau de chaînes ou un tableau de cellules de chaînes : fichiers à analyser.
 / option: une option parmi '-id', '-fullpath', '-notok', '-cyc', '-modcyc', '-config\=file', '-struct' et '-string'.
 
 == Argument de sortie
 
-/ issues: un tableau de structures avec les champs id, message, fix, line et column, ou une chaine formatee lorsque '-string' est utilise.
+/ issues: un tableau de structures avec les champs id, message, fix, line et column, ou une chaîne formatée lorsque '-string' est utilisé.
 
 == Description
 
-#strong[checkcode]; analyse les fichiers source Nelson et signale les problemes de syntaxe, de style, de flux de donnees, de nommage et de complexite.
+#strong[checkcode]; analyse les fichiers source Nelson et signale les problèmes de syntaxe, de style, de flux de données, de nommage et de complexité.
 
- L'option '-notok' inclut les diagnostics supprimes par les commentaires #strong[%\#ok]; ou #strong[%\#ok\<NLS0001\>];.
+ L'option '-notok' inclut les diagnostics supprimés par les commentaires #strong[%\#ok]; ou #strong[%\#ok\<NLS0001\>];.
 
- L'option '-config\=file' charge un fichier de configuration JSON. Le nom par defaut utilise par les workflows en ligne de commande est #strong[nelson-lint.json];.
+ L'option '-config\=file' charge un fichier de configuration JSON. Le nom par défaut utilisé par les workflows en ligne de commande est #strong[nelson-lint.json];.
 
- La configuration JSON doit declarer #strong[version]; egale a 2. Elle peut contenir #strong[extends];, #strong[files.include];, #strong[files.exclude];, #strong[rules]; et #strong[ci.failOn];.
+ La configuration JSON doit déclarer #strong[version]; égale à 2. Elle peut contenir #strong[extends];, #strong[files.include];, #strong[files.exclude];, #strong[rules]; et #strong[ci.failOn];.
 
- #strong[rules]; associe des identifiants de regle comme #strong[NLS0001]; a un objet contenant #strong[level]; (#strong[allow];, #strong[info];, #strong[warning]; ou #strong[error];) et des #strong[options]; propres a la regle.
+ #strong[rules]; associe des identifiants de règle comme #strong[NLS0001]; a un objet contenant #strong[level]; (#strong[allow];, #strong[info];, #strong[warning]; ou #strong[error];) et des #strong[options]; propres a la règle.
 
 
 == Fonction(s) utilisée(s)

@@ -38,7 +38,7 @@ J = imrotate(I, angle, method, bbox)
 </tr>
 <tr>
 <td class="param-name">I</td>
-<td>Image d'entree : image 2D en niveaux de gris, RGB ou RGBA, numerique ou logique</td>
+<td>Image d'entrée : image 2D en niveaux de gris, RGB ou RGBA, numérique ou logique</td>
 </tr>
 <tr>
 <td class="param-name">angle</td>
@@ -46,7 +46,7 @@ J = imrotate(I, angle, method, bbox)
 </tr>
 <tr>
 <td class="param-name">method</td>
-<td>Methode d'interpolation (optionnelle, par defaut : 'nearest') :                  - 'nearest' : interpolation au plus proche voisin                  - 'bilinear' : interpolation bilineaire                  - 'bicubic' : interpolation bicubique</td>
+<td>Méthode d'interpolation (optionnelle, par défaut : 'nearest') :                  - 'nearest' : interpolation au plus proche voisin                  - 'bilinear' : interpolation bilinéaire                  - 'bicubic' : interpolation bicubique</td>
 </tr>
 <tr>
 <td class="param-name">bbox</td>
@@ -73,7 +73,7 @@ J = imrotate(I, angle, method, bbox)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>La fonction<b>imrotate</b> fait pivoter une image de l'angle spécifié autour de son centre. La rotation utilise la méthode d'interpolation spécifiée.</p>
-    <p>La fonction prend en charge les images en niveaux de gris, RGB et RGBA. L'image de sortie conserve le meme type de donnees que l'image d'entree.</p>
+    <p>La fonction prend en charge les images en niveaux de gris, RGB et RGBA. L'image de sortie conserve le même type de données que l'image d'entrée.</p>
     <p>Pour les angles multiples de 90°, la rotation est effectuée exactement sans interpolation afin de préserver la qualité. Pour les autres angles, l'interpolation est utilisée pour estimer les valeurs de pixels aux coordonnées non entières.</p>
     <p>L'option de boîte englobante contrôle la taille de l'image de sortie :</p>
     <ul>
@@ -99,7 +99,7 @@ J = imrotate(I, angle, method, bbox)
       <b>Convention d'angle :</b> les angles positifs tournent dans le sens anti-horaire, conformément à la convention mathématique standard. Cela peut être l'inverse de certaines applications de traitement d'images qui utilisent la rotation positive dans le sens horaire.</p>
     <p></p>
     <p>Limitations:</p>
-    <p>L'image d'entree doit etre 2D en niveaux de gris, RGB ou RGBA. Les autres espaces colorimetriques ne sont pas directement supportes.</p>
+    <p>L'image d'entrée doit être 2D en niveaux de gris, RGB ou RGBA. Les autres espaces colorimétriques ne sont pas directement supportés.</p>
     <p>La rotation est toujours effectuée autour du centre de l'image. Les rotations hors-centre requièrent un prétraitement supplémentaire.</p>
     <p>Pour des angles très grands (&gt;360°), considérez l'utilisation de l'arithmétique modulo pour normaliser l'angle et améliorer les performances.</p>
     <p>L'interpolation bicubique peut produire des artefacts de dépassement près des contours nets de l'image.</p>

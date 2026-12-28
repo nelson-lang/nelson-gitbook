@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">checkcode</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Analyse les fichiers source Nelson et signale les problemes de code.</div></div>
+<div class="section syntax-section"><div class="subtitle">Analyse les fichiers source Nelson et signale les problèmes de code.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -37,11 +37,11 @@ issues = checkcode(names, option1, ..., optionN)
 </tr>
 <tr>
 <td class="param-name">filename</td>
-<td>une chaine : fichier source Nelson a analyser.</td>
+<td>une chaîne : fichier source Nelson à analyser.</td>
 </tr>
 <tr>
 <td class="param-name">names</td>
-<td>une chaine, un tableau de chaines ou un tableau de cellules de chaines : fichiers a analyser.</td>
+<td>une chaîne, un tableau de chaînes ou un tableau de cellules de chaînes : fichiers à analyser.</td>
 </tr>
 <tr>
 <td class="param-name">option</td>
@@ -59,7 +59,7 @@ issues = checkcode(names, option1, ..., optionN)
 </tr>
 <tr>
 <td class="param-name">issues</td>
-<td>un tableau de structures avec les champs id, message, fix, line et column, ou une chaine formatee lorsque '-string' est utilise.</td>
+<td>un tableau de structures avec les champs id, message, fix, line et column, ou une chaîne formatée lorsque '-string' est utilisé.</td>
 </tr>
 </table>
 </div>
@@ -67,11 +67,11 @@ issues = checkcode(names, option1, ..., optionN)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>checkcode</b> analyse les fichiers source Nelson et signale les problemes de syntaxe, de style, de flux de donnees, de nommage et de complexite.</p>
-    <p>L'option '-notok' inclut les diagnostics supprimes par les commentaires <b>%#ok</b> ou <b>%#ok&lt;NLS0001&gt;</b>.</p>
-    <p>L'option '-config=file' charge un fichier de configuration JSON. Le nom par defaut utilise par les workflows en ligne de commande est <b>nelson-lint.json</b>.</p>
-    <p>La configuration JSON doit declarer <b>version</b> egale a 2. Elle peut contenir <b>extends</b>, <b>files.include</b>, <b>files.exclude</b>, <b>rules</b> et <b>ci.failOn</b>.</p>
-    <p><b>rules</b> associe des identifiants de regle comme <b>NLS0001</b> a un objet contenant <b>level</b> (<b>allow</b>, <b>info</b>, <b>warning</b> ou <b>error</b>) et des <b>options</b> propres a la regle.</p>
+    <p><b>checkcode</b> analyse les fichiers source Nelson et signale les problèmes de syntaxe, de style, de flux de données, de nommage et de complexité.</p>
+    <p>L'option '-notok' inclut les diagnostics supprimés par les commentaires <b>%#ok</b> ou <b>%#ok&lt;NLS0001&gt;</b>.</p>
+    <p>L'option '-config=file' charge un fichier de configuration JSON. Le nom par défaut utilisé par les workflows en ligne de commande est <b>nelson-lint.json</b>.</p>
+    <p>La configuration JSON doit déclarer <b>version</b> égale à 2. Elle peut contenir <b>extends</b>, <b>files.include</b>, <b>files.exclude</b>, <b>rules</b> et <b>ci.failOn</b>.</p>
+    <p><b>rules</b> associe des identifiants de règle comme <b>NLS0001</b> a un objet contenant <b>level</b> (<b>allow</b>, <b>info</b>, <b>warning</b> ou <b>error</b>) et des <b>options</b> propres a la règle.</p>
   </div>
 </div>
 <div class="section">

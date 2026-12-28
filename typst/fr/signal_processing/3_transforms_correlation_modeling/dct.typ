@@ -2,7 +2,7 @@
 
 = dct <signal_processing:3_transforms_correlation_modeling.dct>
 
-Transformation en cosinus discrete.
+Transformation en cosinus discrète.
 
 == Syntaxe
 
@@ -12,17 +12,17 @@ Transformation en cosinus discrete.
 
 == Argument d'entrée
 
-/ X: signal ou matrice d'entree.
-/ N: longueur de transformation : X est complete par des zeros ou tronque a la longueur N.
-/ DIM: dimension le long de laquelle operer.
+/ X: signal ou matrice d'entrée.
+/ N: longueur de transformation : X est complété par des zéros ou tronque a la longueur N.
+/ DIM: dimension le long de laquelle opérer.
 
 == Argument de sortie
 
-/ Y: coefficients de la transformation en cosinus discrete (DCT-II orthonormale).
+/ Y: coefficients de la transformation en cosinus discrète (DCT-II orthonormale).
 
 == Description
 
-#strong[dct]; calcule la transformation en cosinus discrete de type II orthonormale le long de la premiere dimension non singleton par defaut. Pour les matrices, chaque colonne est transformee independamment.
+#strong[dct]; calcule la transformation en cosinus discrète de type II orthonormale le long de la première dimension non singleton par défaut. Pour les matrices, chaque colonne est transformée indépendamment.
 
 
 == Exemple

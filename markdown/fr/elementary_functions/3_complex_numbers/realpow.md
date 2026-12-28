@@ -1,6 +1,6 @@
 # realpow
 
-Puissance element par element avec resultat reel.
+Puissance élément par élément avec résultat réel.
 
 ## 📝 Syntaxe
 
@@ -8,19 +8,19 @@ Puissance element par element avec resultat reel.
 
 ## 📥 Argument d'entrée
 
-- X - Valeurs reelles de base.
-- Y - Valeurs reelles d'exposant.
+- X - Valeurs réelles de base.
+- Y - Valeurs réelles d'exposant.
 
 ## 📤 Argument de sortie
 
-- Z - resultat de X .^ Y lorsque toutes les valeurs sont reelles.
+- Z - résultat de X .^ Y lorsque toutes les valeurs sont réelles.
 
 ## 📄 Description
 
 
-<b>realpow</b> calcule les puissances element par element et retourne une erreur si une entree ou le resultat est complexe. 
+<b>realpow</b> calcule les puissances élément par élément et retourne une erreur si une entrée ou le résultat est complexe. 
 
-<b>X</b> et <b>Y</b> doivent avoir des tailles compatibles pour la puissance element par element.
+<b>X</b> et <b>Y</b> doivent avoir des tailles compatibles pour la puissance élément par élément.
 
 ## 💡 Exemple
 

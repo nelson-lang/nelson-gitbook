@@ -1,25 +1,29 @@
 # tzoffset
 
-Renvoie les decalages UTC pour des valeurs datetime avec fuseau horaire.
+Renvoie les décalages UTC pour des valeurs datetime avec fuseau horaire.
 
 ## 📝 Syntaxe
 
 - d = tzoffset(t)
+- [d, dst] = tzoffset(t)
 
 ## 📥 Argument d'entrée
 
-- inputs - Un tableau datetime dont TimeZone est vide, un decalage fixe, local ou un nom de fuseau supporte.
+- t - Un tableau datetime dont TimeZone est vide, un décalage fixe, local ou un nom de fuseau supporté.
 
 ## 📤 Argument de sortie
 
-- output - Un tableau duration contenant les decalages par rapport a UTC.
+- d - Un tableau duration contenant les décalages par rapport à UTC, au format 'hh:mm'.
+- dst - Un tableau duration contenant le décalage d'heure d'été inclus dans d, au format 'hh:mm'.
 
 ## 📄 Description
 
 
-Renvoie les decalages UTC pour des valeurs datetime avec fuseau horaire. 
+Renvoie les décalages UTC pour des valeurs datetime avec fuseau horaire. 
 
-Les decalages de fuseaux nommes sont lus depuis la base timezone embarquee. Les decalages fixes comme +02:30 sont analyses directement. 
+Les décalages de fuseaux nommés sont lus depuis la base timezone embarquée. Les décalages fixes comme +02:30 sont analysés directement. 
+
+Les éléments NaT, ou les tableaux datetime sans fuseau horaire, donnent des décalages NaN. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 
@@ -30,6 +34,7 @@ Utilisation de base.
 ```matlab
 tzoffset(datetime(2024, 7, 1, 'TimeZone', 'Europe/Paris'))
 tzoffset(datetime(2024, 1, 1, 'TimeZone', '+02:30'))
+[d, dst] = tzoffset(datetime(2024, [1 7], 1, 'TimeZone', 'America/New_York'))
 
 ```
 

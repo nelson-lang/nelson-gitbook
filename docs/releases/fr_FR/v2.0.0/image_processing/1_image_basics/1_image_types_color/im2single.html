@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">im2single</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Convertit une image en precision simple.</div></div>
+<div class="section syntax-section"><div class="subtitle">Convertit une image en précision simple.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -37,11 +37,11 @@ J = im2single(I, 'indexed')
 </tr>
 <tr>
 <td class="param-name">I</td>
-<td>Image d'entree.</td>
+<td>Image d'entrée.</td>
 </tr>
 <tr>
 <td class="param-name">'indexed'</td>
-<td>Mode optionnel pour les images indexees. Les valeurs uint8 et uint16 sont converties en indices single en base un.</td>
+<td>Mode optionnel pour les images indexées. Les valeurs uint8 et uint16 sont converties en indices single en base un.</td>
 </tr>
 </table>
 </div>
@@ -55,7 +55,7 @@ J = im2single(I, 'indexed')
 </tr>
 <tr>
 <td class="param-name">J</td>
-<td>Image convertie en precision simple.</td>
+<td>Image convertie en précision simple.</td>
 </tr>
 </table>
 </div>
@@ -63,15 +63,15 @@ J = im2single(I, 'indexed')
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Convertit une image en precision simple.</p>
-    <p>Pour les images indexees, les entrees uint8 et uint16 sont decalees de un dans la sortie single.</p>
+    <p>Convertit une image en précision simple.</p>
+    <p>Pour les images indexées, les entrées uint8 et uint16 sont décalées de un dans la sortie single.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Convertir un tableau uint8 en precision simple</div>
+<div class="example-title">Convertir un tableau uint8 en précision simple</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">I=reshape(uint8(linspace(1,255,25)),[5 5]);
 J=im2single(I);

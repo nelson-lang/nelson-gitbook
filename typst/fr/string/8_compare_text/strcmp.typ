@@ -21,6 +21,8 @@ Comparaison de chaînes.
 
 #strong[strcmp]; compare deux chaînes.
 
+ Deux tableaux de caractères sont égaux quand ils ont la même taille et les mêmes caractères, tableaux vides compris : #strong[strcmp('', char(zeros(1, 0)))]; est faux. Une chaîne (string) ou un élément de cellule est comparé par son texte seul.
+
 
 == Exemple
 
@@ -48,6 +50,7 @@ strcmp(C, 'C')
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
+  [2.0.0], [Tableaux de caractères comparés avec leur taille, chaque caractère compris.],
 )
 
 // Auteur: Allan CORNET

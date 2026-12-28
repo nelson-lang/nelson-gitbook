@@ -1,46 +1,46 @@
-# dashboardDisplay
+# DashboardDisplay
 
 
 <p align="center">
-<img src="dashboardDisplay.svg" width="72"/>
+<img src="DashboardDisplay.svg" width="72"/>
 </p>
-Affiche la valeur courante d un signal lie sous forme de texte.
+Affiche la valeur courante d un signal lié sous forme de texte.
 
 ## 📝 Syntaxe
 
-- Block type: dashboardDisplay
+- Block type: DashboardDisplay
 
 ## 📄 Description
 
 
-Affiche la valeur courante d un signal lie sous forme de texte. 
+Affiche la valeur courante d un signal lié sous forme de texte. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs tableau de bord | 
-| Type | <code>dashboardDisplay</code> | 
-| Libelle | Display | 
+| Bibliothèque | Blocs tableau de bord | 
+| Type | <code>DashboardDisplay</code> | 
+| Libellé | Display | 
 
   
 
 <b>Description</b> 
 
-Le bloc Display affiche la valeur instantanee du signal lie sous forme de texte, selon le format numerique choisi. Il se met a jour apres chaque pas de simulation. 
+Le bloc Display affiche la valeur instantanée du signal lié sous forme de texte, selon le format numérique choisi. Il se met à jour après chaque pas de simulation. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-Ce bloc ne declare aucune entree. 
+Ce bloc ne déclare aucune entrée. 
 
 <b>Sortie(s)</b> 
 
-Ce bloc ne declare aucune sortie. 
+Ce bloc ne déclare aucune sortie. 
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
 | <code>LabelPosition</code> | Hide | 
 | <code>Binding</code> |  | 
@@ -48,16 +48,16 @@ Ce bloc ne declare aucune sortie.
 | <code>Format</code> | short | 
 | <code>Alignment</code> | Center | 
 | <code>Opacity</code> | 1 | 
-| <code>Layout</code> | Preserve dimensions | 
+| <code>Layout</code> | Préserve dimensions | 
 | <code>FormatString</code> | %d | 
 | <code>GridColor</code> | [0.502, 0.502, 0.502] | 
 | <code>ShowGrid</code> | on | 
 
  
 
-<b>Cles de l inspecteur</b> 
+<b>Clés de l inspecteur</b> 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
 - <code>LabelPosition</code> 
 - <code>Binding</code> 
@@ -70,33 +70,33 @@ Ces cles serialisees sont exposees par l inspecteur du bloc.
 - <code>GridColor</code> 
 - <code>ShowGrid</code> 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | dashboardDisplay | 
+| Type de bloc | DashboardDisplay | 
 | Famille | Blocs tableau de bord | 
 | Taille graphique | 180 x 40 | 
 | Phases | INIT, AFTER\_STEP | 
-| Traversee directe | voir Algorithmes | 
-| Etat ou historique interne | oui | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | voir Algorithmes | 
+| État ou historique interne | oui | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- INIT reinitialise le widget a son affichage initial. 
-- AFTER\_STEP echantillonne le signal lie et rafraichit l affichage. 
-- Le bloc ne fait que visualiser le signal; il ne declare aucun port de signal en entree ou sortie. 
+- INIT réinitialise le widget a son affichage initial. 
+- AFTER\_STEP échantillonne le signal lié et rafraîchit l affichage. 
+- Le bloc ne fait que visualiser le signal; il ne déclare aucun port de signal en entrée ou sortie. 
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/dashboard/library.json`
  
@@ -107,7 +107,7 @@ Generation de code : prise en charge pour C et Rust.
 
 ## 🔗 Voir aussi
 
-[dashboardEdit](../../nflow_blocks/dashboard/dashboardEdit.md), [dashboardGauge](../../nflow_blocks/dashboard/dashboardGauge.md), [dashboardHalfGauge](../../nflow_blocks/dashboard/dashboardHalfGauge.md), [dashboardKnob](../../nflow_blocks/dashboard/dashboardKnob.md).
+[Edit](../../nflow_blocks/dashboard/Edit.md), [Gauge](../../nflow_blocks/dashboard/Gauge.md), [HalfGauge](../../nflow_blocks/dashboard/HalfGauge.md), [Knob](../../nflow_blocks/dashboard/Knob.md).
 
 ## 🕔 Historique
 

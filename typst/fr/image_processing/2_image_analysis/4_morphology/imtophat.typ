@@ -10,12 +10,12 @@ Applique un filtrage chapeau haut.
 
 == Argument d'entrée
 
-/ I: Image d'entree en niveaux de gris.
-/ SE: Structure d'element structurant ou voisinage logique.
+/ I: Image d'entrée en niveaux de gris.
+/ SE: Structure d'élément structurant ou voisinage logique.
 
 == Argument de sortie
 
-/ J: Image filtree top-hat.
+/ J: Image filtrée top-hat.
 
 == Description
 

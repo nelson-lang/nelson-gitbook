@@ -2,7 +2,7 @@
 
 = insertAfter <string:7_edit_text.insertAfter>
 
-Insere du texte apres une limite.
+Insère du texte après une limite.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Insere du texte apres une limite.
 
 == Description
 
-#strong[insertAfter]; Insere du texte apres une limite.
+#strong[insertAfter]; Insère du texte après une limite.
 
 
 == Exemple

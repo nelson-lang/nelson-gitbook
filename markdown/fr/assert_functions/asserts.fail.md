@@ -1,6 +1,6 @@
 # asserts.fail
 
-Force un echec d'assertion.
+Force un échec d'assertion.
 
 ## 📝 Syntaxe
 
@@ -10,19 +10,19 @@ Force un echec d'assertion.
 
 ## 📥 Argument d'entrée
 
-- message - Message d'echec personnalise optionnel.
+- message - Message d'échec personnalisé optionnel.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-Utiliser cette assertion pour marquer un chemin d'execution qui ne doit pas etre atteint. 
+Utiliser cette assertion pour marquer un chemin d'exécution qui ne doit pas être atteint. 
 
-Avec sorties, aucune erreur n'est levee et res vaut false.
+Avec sorties, aucune erreur n'est levée et res vaut false.
 
 ## 💡 Exemples
 

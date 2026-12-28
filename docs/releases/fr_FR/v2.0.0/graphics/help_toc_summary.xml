@@ -9,15 +9,15 @@
   </chapter_description>
       <section name="Fonctions de traces 2-D et 3-D">
         <chapter_description>
-    <p>Fonctions regroupees par type de visualisation, notamment les lignes, distributions, donnees discretes, graphiques polaires, contours, champs de vecteurs, surfaces, volumes, polygones et animations.</p>
+    <p>Fonctions regroupées par type de visualisation, notamment les lignes, distributions, données discrètes, graphiques polaires, contours, champs de vecteurs, surfaces, volumes, polygones et animations.</p>
   </chapter_description>
         <section name="Courbes">
           <chapter_description>
     <p>Fonctions pour les courbes, les traces de fonctions et les traces avec barres d'erreur.</p>
   </chapter_description>
-          <keyword name="errorbar" link="1_plots/1_line_plots/errorbar.html" description="Trace des donnees avec barres d'erreur."/>
-          <keyword name="fplot" link="1_plots/1_line_plots/fplot.html" description="Trace une expression ou une fonction parametrique."/>
-          <keyword name="fplot3" link="1_plots/1_line_plots/fplot3.html" description="Tracer une courbe parametrique 3-D depuis des handles de fonctions."/>
+          <keyword name="errorbar" link="1_plots/1_line_plots/errorbar.html" description="Trace des données avec barres d'erreur."/>
+          <keyword name="fplot" link="1_plots/1_line_plots/fplot.html" description="Trace une expression ou une fonction paramétrique."/>
+          <keyword name="fplot3" link="1_plots/1_line_plots/fplot3.html" description="Tracer une courbe paramétrique 3-D depuis des handles de fonctions."/>
           <keyword name="line" link="1_plots/1_line_plots/line.html" description="Crée une ligne primitive."/>
           <keyword name="loglog" link="1_plots/1_line_plots/loglog.html" description="Tracé en échelle log-log."/>
           <keyword name="plot" link="1_plots/1_line_plots/plot.html" description="Tracé linéaire 2D."/>
@@ -30,18 +30,18 @@
         </section>
         <section name="Graphiques polaires">
           <chapter_description>
-    <p>Fonctions pour creer et configurer des graphiques polaires.</p>
+    <p>Fonctions pour créer et configurer des graphiques polaires.</p>
   </chapter_description>
-          <keyword name="fpolarplot" link="1_plots/2_polar_plots/fpolarplot.html" description="Trace une fonction en coordonnees polaires."/>
-          <keyword name="polaraxes" link="1_plots/2_polar_plots/polaraxes.html" description="Cree des axes configures pour les traces polaires."/>
-          <keyword name="polarbubblechart" link="1_plots/2_polar_plots/polarbubblechart.html" description="Affiche un graphique a bulles en coordonnees polaires."/>
+          <keyword name="fpolarplot" link="1_plots/2_polar_plots/fpolarplot.html" description="Trace une fonction en coordonnées polaires."/>
+          <keyword name="polaraxes" link="1_plots/2_polar_plots/polaraxes.html" description="Crée des axes configurés pour les traces polaires."/>
+          <keyword name="polarbubblechart" link="1_plots/2_polar_plots/polarbubblechart.html" description="Affiche un graphique a bulles en coordonnées polaires."/>
           <keyword name="polarhistogram" link="1_plots/2_polar_plots/polarhistogram.html" description="Affiche des angles sous forme d'histogramme polaire."/>
-          <keyword name="polarplot" link="1_plots/2_polar_plots/polarplot.html" description="Trace des donnees en coordonnees polaires."/>
-          <keyword name="polarscatter" link="1_plots/2_polar_plots/polarscatter.html" description="Affiche des points en coordonnees polaires."/>
+          <keyword name="polarplot" link="1_plots/2_polar_plots/polarplot.html" description="Trace des données en coordonnées polaires."/>
+          <keyword name="polarscatter" link="1_plots/2_polar_plots/polarscatter.html" description="Affiche des points en coordonnées polaires."/>
         </section>
         <section name="Graphiques de contours">
           <chapter_description>
-    <p>Fonctions pour le calcul de contours, les graphiques de contours et leurs etiquettes.</p>
+    <p>Fonctions pour le calcul de contours, les graphiques de contours et leurs étiquettes.</p>
   </chapter_description>
           <keyword name="clabel" link="1_plots/3_contour_plots/clabel.html" description="Étiquetage des contours"/>
           <keyword name="contour" link="1_plots/3_contour_plots/contour.html" description="Tracé de contours d'une matrice"/>
@@ -50,26 +50,26 @@
           <keyword name="contourf" link="1_plots/3_contour_plots/contourf.html" description="Trace de contours remplis d'une matrice"/>
           <keyword name="fcontour" link="1_plots/3_contour_plots/fcontour.html" description="Tracer des contours depuis une fonction de deux variables."/>
         </section>
-        <section name="Graphiques de distribution de donnees">
+        <section name="Graphiques de distribution de données">
           <chapter_description>
-    <p>Fonctions pour les histogrammes, nuages de points, graphiques de distribution et visualisations de synthese de donnees.</p>
+    <p>Fonctions pour les histogrammes, nuages de points, graphiques de distribution et visualisations de synthèse de données.</p>
   </chapter_description>
           <keyword name="binscatter" link="1_plots/4_data_distribution_plots/binscatter.html" description="Afficher un nuage de points regroupe par bins."/>
-          <keyword name="boxchart" link="1_plots/4_data_distribution_plots/boxchart.html" description="Afficher une boite a moustaches pour donnees numeriques groupees."/>
-          <keyword name="boxplot" link="1_plots/4_data_distribution_plots/boxplot.html" description="Afficher des boites a moustaches pour des donnees numeriques."/>
+          <keyword name="boxchart" link="1_plots/4_data_distribution_plots/boxchart.html" description="Afficher une boîte a moustaches pour données numériques groupées."/>
+          <keyword name="boxplot" link="1_plots/4_data_distribution_plots/boxplot.html" description="Afficher des boîtes a moustaches pour des données numériques."/>
           <keyword name="bubblechart" link="1_plots/4_data_distribution_plots/bubblechart.html" description="Afficher un graphique a bulles."/>
           <keyword name="bubblechart3" link="1_plots/4_data_distribution_plots/bubblechart3.html" description="Afficher un graphique a bulles 3-D."/>
-          <keyword name="bubblecloud" link="1_plots/4_data_distribution_plots/bubblecloud.html" description="Afficher des bulles etiquetees dans une disposition en nuage."/>
-          <keyword name="bubblelegend" link="1_plots/4_data_distribution_plots/bubblelegend.html" description="Ajoute une legende de taille de bulles."/>
-          <keyword name="bubblelim" link="1_plots/4_data_distribution_plots/bubblelim.html" description="Definit ou retourne les limites des donnees de taille des bulles."/>
-          <keyword name="bubblesize" link="1_plots/4_data_distribution_plots/bubblesize.html" description="Definit ou retourne la plage des diametres affiches des bulles."/>
-          <keyword name="heatmap" link="1_plots/4_data_distribution_plots/heatmap.html" description="Creer une carte de chaleur depuis une matrice numerique ou une table."/>
+          <keyword name="bubblecloud" link="1_plots/4_data_distribution_plots/bubblecloud.html" description="Afficher des bulles étiquetées dans une disposition en nuage."/>
+          <keyword name="bubblelegend" link="1_plots/4_data_distribution_plots/bubblelegend.html" description="Ajoute une légende de taille de bulles."/>
+          <keyword name="bubblelim" link="1_plots/4_data_distribution_plots/bubblelim.html" description="Définit ou retourne les limites des données de taille des bulles."/>
+          <keyword name="bubblesize" link="1_plots/4_data_distribution_plots/bubblesize.html" description="Définit ou retourne la plage des diamètres affichés des bulles."/>
+          <keyword name="heatmap" link="1_plots/4_data_distribution_plots/heatmap.html" description="Créer une carte de chaleur depuis une matrice numérique ou une table."/>
           <keyword name="hist" link="1_plots/4_data_distribution_plots/hist.html" description="Tracé d'histogramme."/>
           <keyword name="histogram" link="1_plots/4_data_distribution_plots/histogram.html" description="Crée un histogramme."/>
-          <keyword name="histogram2" link="1_plots/4_data_distribution_plots/histogram2.html" description="Cree un histogramme bivarie."/>
-          <keyword name="parallelplot" link="1_plots/4_data_distribution_plots/parallelplot.html" description="Affiche un graphique en coordonnees paralleles."/>
+          <keyword name="histogram2" link="1_plots/4_data_distribution_plots/histogram2.html" description="Crée un histogramme bivarie."/>
+          <keyword name="parallelplot" link="1_plots/4_data_distribution_plots/parallelplot.html" description="Affiche un graphique en coordonnées parallèles."/>
           <keyword name="plotmatrix" link="1_plots/4_data_distribution_plots/plotmatrix.html" description="Affiche une matrice de graphiques deux a deux."/>
-          <keyword name="raincloudplot" link="1_plots/4_data_distribution_plots/raincloudplot.html" description="Visualiser des donnees numeriques groupees avec des graphiques en nuage de pluie."/>
+          <keyword name="raincloudplot" link="1_plots/4_data_distribution_plots/raincloudplot.html" description="Visualiser des données numériques groupées avec des graphiques en nuage de pluie."/>
           <keyword name="scatter" link="1_plots/4_data_distribution_plots/scatter.html" description="Nuage de points."/>
           <keyword name="scatter3" link="1_plots/4_data_distribution_plots/scatter3.html" description="Nuage de points 3D."/>
           <keyword name="scatterhistogram" link="1_plots/4_data_distribution_plots/scatterhistogram.html" description="Affiche un nuage de points avec histogrammes marginaux."/>
@@ -84,9 +84,9 @@
           <chapter_description>
     <p>Fonctions pour les champs de vecteurs et les visualisations de flux.</p>
   </chapter_description>
-          <keyword name="compass" link="1_plots/5_vector_fields/compass.html" description="Afficher des fleches depuis l'origine sur une grille polaire."/>
-          <keyword name="compassplot" link="1_plots/5_vector_fields/compassplot.html" description="Affiche des vecteurs depuis l'origine en coordonnees polaires."/>
-          <keyword name="coneplot" link="1_plots/5_vector_fields/coneplot.html" description="Afficher des directions vectorielles 3-D avec des fleches de style cone."/>
+          <keyword name="compass" link="1_plots/5_vector_fields/compass.html" description="Afficher des flèches depuis l'origine sur une grille polaire."/>
+          <keyword name="compassplot" link="1_plots/5_vector_fields/compassplot.html" description="Affiche des vecteurs depuis l'origine en coordonnées polaires."/>
+          <keyword name="coneplot" link="1_plots/5_vector_fields/coneplot.html" description="Afficher des directions vectorielles 3-D avec des flèches de style cone."/>
           <keyword name="feather" link="1_plots/5_vector_fields/feather.html" description="Afficher des vecteurs depuis une ligne de base."/>
           <keyword name="quiver" link="1_plots/5_vector_fields/quiver.html" description="Trace de champ vectoriel 2-D."/>
           <keyword name="quiver3" link="1_plots/5_vector_fields/quiver3.html" description="Trace de champ vectoriel 3-D."/>
@@ -98,9 +98,9 @@
           <keyword name="streamslice" link="1_plots/5_vector_fields/streamslice.html" description="Afficher la direction d'un champ vectoriel sur un plan."/>
           <keyword name="streamtube" link="1_plots/5_vector_fields/streamtube.html" description="Afficher des chemins de courant avec un style tube."/>
         </section>
-        <section name="Graphiques de donnees discretes">
+        <section name="Graphiques de données discrètes">
           <chapter_description>
-    <p>Fonctions pour les diagrammes en barres, traces en tiges, diagrammes circulaires et autres affichages de donnees discretes.</p>
+    <p>Fonctions pour les diagrammes en barres, traces en tiges, diagrammes circulaires et autres affichages de données discrètes.</p>
   </chapter_description>
           <keyword name="bar" link="1_plots/6_discrete_data_plots/bar.html" description="Diagramme en barres."/>
           <keyword name="bar3" link="1_plots/6_discrete_data_plots/bar3.html" description="Afficher un diagramme en barres verticales 3-D."/>
@@ -118,35 +118,35 @@
           <chapter_description>
     <p>Fonctions pour les surfaces, maillages, volumes, zones remplies et graphiques polygonaux.</p>
   </chapter_description>
-          <keyword name="area" link="1_plots/7_surfaces_volumes_polygons/area.html" description="Creer des graphes d'aires."/>
+          <keyword name="area" link="1_plots/7_surfaces_volumes_polygons/area.html" description="Créer des graphes d'aires."/>
           <keyword name="contourslice" link="1_plots/7_surfaces_volumes_polygons/contourslice.html" description="Afficher des lignes de contour sur des coupes de volume."/>
           <keyword name="cylinder" link="1_plots/7_surfaces_volumes_polygons/cylinder.html" description="Créer un cylindre."/>
           <keyword name="ellipsoid" link="1_plots/7_surfaces_volumes_polygons/ellipsoid.html" description="Crée un ellipsoïde."/>
           <keyword name="fill" link="1_plots/7_surfaces_volumes_polygons/fill.html" description="Créer des formes 2D remplies."/>
-          <keyword name="fill3" link="1_plots/7_surfaces_volumes_polygons/fill3.html" description="Creer des patchs 3-D remplis."/>
+          <keyword name="fill3" link="1_plots/7_surfaces_volumes_polygons/fill3.html" description="Créer des patchs 3-D remplis."/>
           <keyword name="fimplicit" link="1_plots/7_surfaces_volumes_polygons/fimplicit.html" description="Tracer une courbe de fonction implicite."/>
           <keyword name="fimplicit3" link="1_plots/7_surfaces_volumes_polygons/fimplicit3.html" description="Tracer une approximation de surface implicite 3-D."/>
           <keyword name="fmesh" link="1_plots/7_surfaces_volumes_polygons/fmesh.html" description="Tracer un maillage depuis une fonction de deux variables."/>
-          <keyword name="fsurf" link="1_plots/7_surfaces_volumes_polygons/fsurf.html" description="Trace une surface definie par une fonction."/>
+          <keyword name="fsurf" link="1_plots/7_surfaces_volumes_polygons/fsurf.html" description="Trace une surface définie par une fonction."/>
           <keyword name="isonormals" link="1_plots/7_surfaces_volumes_polygons/isonormals.html" description="Calculer les normales des sommets d'une isosurface."/>
-          <keyword name="isosurface" link="1_plots/7_surfaces_volumes_polygons/isosurface.html" description="Extraire une isosurface depuis des donnees volumiques."/>
+          <keyword name="isosurface" link="1_plots/7_surfaces_volumes_polygons/isosurface.html" description="Extraire une isosurface depuis des données volumiques."/>
           <keyword name="knot" link="1_plots/7_surfaces_volumes_polygons/knot.html" description="Créer une surface en nœud de trèfle."/>
           <keyword name="mesh" link="1_plots/7_surfaces_volumes_polygons/mesh.html" description="Tracé de surface en maillage (mesh)."/>
           <keyword name="meshc" link="1_plots/7_surfaces_volumes_polygons/meshc.html" description="Afficher un maillage avec des contours en dessous."/>
           <keyword name="meshz" link="1_plots/7_surfaces_volumes_polygons/meshz.html" description="Tracé de surface en maillage (mesh) avec rideau."/>
           <keyword name="patch" link="1_plots/7_surfaces_volumes_polygons/patch.html" description="Créer des patchs de polygones colorés"/>
           <keyword name="pcolor" link="1_plots/7_surfaces_volumes_polygons/pcolor.html" description="Graphique en pseudo-couleurs."/>
-          <keyword name="rectangle" link="1_plots/7_surfaces_volumes_polygons/rectangle.html" description="Cree un rectangle a coins droits, arrondis ou courbes"/>
+          <keyword name="rectangle" link="1_plots/7_surfaces_volumes_polygons/rectangle.html" description="Crée un rectangle a coins droits, arrondis ou courbes"/>
           <keyword name="ribbon" link="1_plots/7_surfaces_volumes_polygons/ribbon.html" description="Graphique en ruban."/>
-          <keyword name="shrinkfaces" link="1_plots/7_surfaces_volumes_polygons/shrinkfaces.html" description="Reduire la taille des faces d'un patch."/>
-          <keyword name="slice" link="1_plots/7_surfaces_volumes_polygons/slice.html" description="Afficher des coupes orthogonales dans des donnees volumiques."/>
-          <keyword name="smooth3" link="1_plots/7_surfaces_volumes_polygons/smooth3.html" description="Lisser des donnees 3-D."/>
+          <keyword name="shrinkfaces" link="1_plots/7_surfaces_volumes_polygons/shrinkfaces.html" description="Réduire la taille des faces d'un patch."/>
+          <keyword name="slice" link="1_plots/7_surfaces_volumes_polygons/slice.html" description="Afficher des coupes orthogonales dans des données volumiques."/>
+          <keyword name="smooth3" link="1_plots/7_surfaces_volumes_polygons/smooth3.html" description="Lisser des données 3-D."/>
           <keyword name="sphere" link="1_plots/7_surfaces_volumes_polygons/sphere.html" description="Créer une sphère."/>
           <keyword name="surf" link="1_plots/7_surfaces_volumes_polygons/surf.html" description="tracé de surface."/>
           <keyword name="surf2patch" link="1_plots/7_surfaces_volumes_polygons/surf2patch.html" description="Convertit des données de surface en données de patch."/>
           <keyword name="surface" link="1_plots/7_surfaces_volumes_polygons/surface.html" description="Tracé de surface primitif."/>
           <keyword name="surfc" link="1_plots/7_surfaces_volumes_polygons/surfc.html" description="Afficher une surface avec des contours en dessous."/>
-          <keyword name="surfl" link="1_plots/7_surfaces_volumes_polygons/surfl.html" description="Afficher une surface eclairee."/>
+          <keyword name="surfl" link="1_plots/7_surfaces_volumes_polygons/surfl.html" description="Afficher une surface éclairée."/>
           <keyword name="surfnorm" link="1_plots/7_surfaces_volumes_polygons/surfnorm.html" description="Calculer ou afficher les vecteurs normaux d'une surface."/>
           <keyword name="triplot" link="1_plots/7_surfaces_volumes_polygons/triplot.html" description="Trace de triangles 2-D"/>
           <keyword name="trisurf" link="1_plots/7_surfaces_volumes_polygons/trisurf.html" description="Trace de surface triangulaire"/>
@@ -154,23 +154,23 @@
         </section>
         <section name="Animation">
           <chapter_description>
-    <p>Fonctions pour les graphiques animes et les mises a jour dynamiques de points.</p>
+    <p>Fonctions pour les graphiques animes et les mises à jour dynamiques de points.</p>
   </chapter_description>
-          <keyword name="addpoints" link="1_plots/8_animation/addpoints.html" description="Ajouter des points a une ligne animee."/>
-          <keyword name="animatedline" link="1_plots/8_animation/animatedline.html" description="Creer une ligne animee."/>
-          <keyword name="clearpoints" link="1_plots/8_animation/clearpoints.html" description="Effacer les points d'une ligne animee."/>
-          <keyword name="comet" link="1_plots/8_animation/comet.html" description="Creer un trace comete 2-D."/>
-          <keyword name="comet3" link="1_plots/8_animation/comet3.html" description="Creer un trace comete 3-D."/>
-          <keyword name="getpoints" link="1_plots/8_animation/getpoints.html" description="Retourner les points d'une ligne animee."/>
+          <keyword name="addpoints" link="1_plots/8_animation/addpoints.html" description="Ajouter des points a une ligne animée."/>
+          <keyword name="animatedline" link="1_plots/8_animation/animatedline.html" description="Créer une ligne animée."/>
+          <keyword name="clearpoints" link="1_plots/8_animation/clearpoints.html" description="Effacer les points d'une ligne animée."/>
+          <keyword name="comet" link="1_plots/8_animation/comet.html" description="Créer un trace comete 2-D."/>
+          <keyword name="comet3" link="1_plots/8_animation/comet3.html" description="Créer un trace comete 3-D."/>
+          <keyword name="getpoints" link="1_plots/8_animation/getpoints.html" description="Retourner les points d'une ligne animée."/>
         </section>
       </section>
       <section name="Objets graphiques">
         <chapter_description>
-    <p>Fonctions et pages de reference pour la gestion des objets graphiques, objets de disposition, objets d'interface utilisateur et proprietes d'objets.</p>
+    <p>Fonctions et pages de référence pour la gestion des objets graphiques, objets de disposition, objets d'interface utilisateur et propriétés d'objets.</p>
   </chapter_description>
         <section name="Gestion des objets graphiques">
           <chapter_description>
-    <p>Fonctions pour creer, rechercher, interroger, effacer et fermer des objets graphiques.</p>
+    <p>Fonctions pour créer, rechercher, interroger, effacer et fermer des objets graphiques.</p>
   </chapter_description>
           <keyword name="allchild" link="2_graphics_objects/1_object_management/allchild.html" description="Retourne tous les enfants directs d'objets graphiques."/>
           <keyword name="ancestor" link="2_graphics_objects/1_object_management/ancestor.html" description="Ancêtre d'un objet graphique."/>
@@ -179,26 +179,35 @@
           <keyword name="cla" link="2_graphics_objects/1_object_management/cla.html" description="Efface les axes."/>
           <keyword name="clf" link="2_graphics_objects/1_object_management/clf.html" description="Efface la figure."/>
           <keyword name="close" link="2_graphics_objects/1_object_management/close.html" description="Ferme une ou plusieurs figures"/>
+          <keyword name="copyobj" link="2_graphics_objects/1_object_management/copyobj.html" description="Copie des objets graphiques et leurs enfants."/>
           <keyword name="figure" link="2_graphics_objects/1_object_management/figure.html" description="Crée une fenêtre figure."/>
           <keyword name="findall" link="2_graphics_objects/1_object_management/findall.html" description="Trouve des objets graphiques, y compris les handles caches."/>
-          <keyword name="findobj" link="2_graphics_objects/1_object_management/findobj.html" description="Trouve des objets graphiques avec des proprietes donnees."/>
+          <keyword name="findfigs" link="2_graphics_objects/1_object_management/findfigs.html" description="Trouve les figures visibles placées hors de l'écran."/>
+          <keyword name="findobj" link="2_graphics_objects/1_object_management/findobj.html" description="Trouve des objets graphiques avec des propriétés données."/>
           <keyword name="gca" link="2_graphics_objects/1_object_management/gca.html" description="Récupère l'objet axes courant."/>
+          <keyword name="gcbf" link="2_graphics_objects/1_object_management/gcbf.html" description="Figure contenant l'objet dont le callback est en cours d'exécution."/>
+          <keyword name="gcbo" link="2_graphics_objects/1_object_management/gcbo.html" description="Objet graphique dont le callback est en cours d'exécution."/>
           <keyword name="gcf" link="2_graphics_objects/1_object_management/gcf.html" description="Récupère l'objet figure courant."/>
+          <keyword name="gco" link="2_graphics_objects/1_object_management/gco.html" description="Objet courant de la figure courante."/>
           <keyword name="getappdata" link="2_graphics_objects/1_object_management/getappdata.html" description="Récupère des données applicatives d'un objet."/>
+          <keyword name="getpixelposition" link="2_graphics_objects/1_object_management/getpixelposition.html" description="Position d'un objet graphique en pixels."/>
+          <keyword name="gobjects" link="2_graphics_objects/1_object_management/gobjects.html" description="Crée un tableau d'emplacements réservés pour objets graphiques."/>
           <keyword name="groot" link="2_graphics_objects/1_object_management/groot.html" description="Objet racine graphique."/>
           <keyword name="hggroup" link="2_graphics_objects/1_object_management/hggroup.html" description="Créer un objet groupe."/>
           <keyword name="hold" link="2_graphics_objects/1_object_management/hold.html" description="Conserver le tracé courant lors de l'ajout de nouveaux tracés."/>
           <keyword name="inspect" link="2_graphics_objects/1_object_management/inspect.html" description="Ouvre l'inspecteur de propriétés des objets graphiques."/>
           <keyword name="is2D" link="2_graphics_objects/1_object_management/is2D.html" description="Vérifie si ax est un axe 2D polaire ou cartésien."/>
-          <keyword name="isValidGraphicsProperty" link="2_graphics_objects/1_object_management/isValidGraphicsProperty.html" description="Vérifie si le nom de propriété est valide."/>
+          <keyword name="isValidGraphicsProperty" link="2_graphics_objects/1_object_management/isValidGraphicsProperty.html" description="Vérifie si le nom de propriété est validé."/>
           <keyword name="isappdata" link="2_graphics_objects/1_object_management/isappdata.html" description="Vrai si des données applicatives existent."/>
           <keyword name="isgraphics" link="2_graphics_objects/1_object_management/isgraphics.html" description="Vérifie si l'objet est graphique."/>
           <keyword name="ishold" link="2_graphics_objects/1_object_management/ishold.html" description="Obtient l'état actuel du mode hold."/>
           <keyword name="makehgtform" link="2_graphics_objects/1_object_management/makehgtform.html" description="Crée une matrice de transformation 4 par 4."/>
           <keyword name="newplot" link="2_graphics_objects/1_object_management/newplot.html" description="Préparer la création d'un nouveau graphique."/>
+          <keyword name="rendererinfo" link="2_graphics_objects/1_object_management/rendererinfo.html" description="Informations sur le moteur de rendu graphique."/>
           <keyword name="rmappdata" link="2_graphics_objects/1_object_management/rmappdata.html" description="Supprime des données applicatives d'un objet."/>
           <keyword name="rotate" link="2_graphics_objects/1_object_management/rotate.html" description="Fait tourner des objets graphiques autour d'un axe."/>
           <keyword name="setappdata" link="2_graphics_objects/1_object_management/setappdata.html" description="Stocke des données applicatives sur un objet."/>
+          <keyword name="setpixelposition" link="2_graphics_objects/1_object_management/setpixelposition.html" description="Définit la position d'un objet graphique en pixels."/>
           <keyword name="shg" link="2_graphics_objects/1_object_management/shg.html" description="Affiche la fenêtre graphique courante."/>
         </section>
         <section name="Objets de disposition">
@@ -213,159 +222,165 @@
         </section>
         <section name="Objets d'interface utilisateur">
           <chapter_description>
-    <p>Fonctions pour les controles d'interface utilisateur, menus et menus contextuels.</p>
+    <p>Fonctions pour les contrôles d'interface utilisateur, menus et menus contextuels.</p>
   </chapter_description>
-          <keyword name="uiaxes" link="2_graphics_objects/3_ui_controls/uiaxes.html" description="Crée des axes pour les applications de style App Designer."/>
+          <keyword name="addStyle" link="2_graphics_objects/3_ui_controls/addStyle.html" description="Applique un style à des cellules, des lignes ou des colonnes d'une table."/>
+          <keyword name="collapse" link="2_graphics_objects/3_ui_controls/collapse.html" description="Replie les nœuds d'un arbre."/>
+          <keyword name="expand" link="2_graphics_objects/3_ui_controls/expand.html" description="Déplie les nœuds d'un arbre."/>
+          <keyword name="removeStyle" link="2_graphics_objects/3_ui_controls/removeStyle.html" description="Retire des styles d'une table."/>
+          <keyword name="sendEventToHTMLSource" link="2_graphics_objects/3_ui_controls/sendEventToHTMLSource.html" description="Envoie un événement à la page d'un composant HTML."/>
+          <keyword name="uiaxes" link="2_graphics_objects/3_ui_controls/uiaxes.html" description="Crée des axes pour les applications de style App Désigner."/>
           <keyword name="uibutton" link="2_graphics_objects/3_ui_controls/uibutton.html" description="Crée un bouton poussoir ou un bouton à état."/>
           <keyword name="uibuttongroup" link="2_graphics_objects/3_ui_controls/uibuttongroup.html" description="Crée un groupe de boutons."/>
           <keyword name="uicheckbox" link="2_graphics_objects/3_ui_controls/uicheckbox.html" description="Crée une case à cocher."/>
-          <keyword name="uicontextmenu" link="2_graphics_objects/3_ui_controls/uicontextmenu.html" description="Creer un objet graphique de menu contextuel."/>
+          <keyword name="uicontextmenu" link="2_graphics_objects/3_ui_controls/uicontextmenu.html" description="Créer un objet graphique de menu contextuel."/>
           <keyword name="uicontrol" link="2_graphics_objects/3_ui_controls/uicontrol.html" description="Créer un composant d'interface utilisateur."/>
           <keyword name="uidatepicker" link="2_graphics_objects/3_ui_controls/uidatepicker.html" description="Crée un sélecteur de date."/>
           <keyword name="uidropdown" link="2_graphics_objects/3_ui_controls/uidropdown.html" description="Crée une liste déroulante."/>
           <keyword name="uieditfield" link="2_graphics_objects/3_ui_controls/uieditfield.html" description="Crée un champ d'édition texte ou numérique."/>
           <keyword name="uigauge" link="2_graphics_objects/3_ui_controls/uigauge.html" description="Crée une jauge (circular, linear, ninetydegree, semicircular)."/>
           <keyword name="uigridlayout" link="2_graphics_objects/3_ui_controls/uigridlayout.html" description="Crée un gestionnaire de disposition en grille."/>
-          <keyword name="uihtml" link="2_graphics_objects/3_ui_controls/uihtml.html" description="Cree un composant HTML."/>
+          <keyword name="uihtml" link="2_graphics_objects/3_ui_controls/uihtml.html" description="Crée un composant HTML."/>
           <keyword name="uiknob" link="2_graphics_objects/3_ui_controls/uiknob.html" description="Crée un bouton rotatif (knob), continu ou discret."/>
           <keyword name="uilabel" link="2_graphics_objects/3_ui_controls/uilabel.html" description="Crée un composant étiquette (label)."/>
           <keyword name="uilamp" link="2_graphics_objects/3_ui_controls/uilamp.html" description="Crée un témoin lumineux (lamp)."/>
           <keyword name="uilistbox" link="2_graphics_objects/3_ui_controls/uilistbox.html" description="Crée une liste de sélection."/>
-          <keyword name="uimenu" link="2_graphics_objects/3_ui_controls/uimenu.html" description="Creer un objet graphique menu ou entree de menu."/>
+          <keyword name="uimenu" link="2_graphics_objects/3_ui_controls/uimenu.html" description="Créer un objet graphique menu ou entrée de menu."/>
           <keyword name="uipanel" link="2_graphics_objects/3_ui_controls/uipanel.html" description="Crée un panneau conteneur."/>
           <keyword name="uiradiobutton" link="2_graphics_objects/3_ui_controls/uiradiobutton.html" description="Crée un bouton radio dans un groupe de boutons."/>
           <keyword name="uislider" link="2_graphics_objects/3_ui_controls/uislider.html" description="Crée un curseur (slider) ou un curseur de plage."/>
           <keyword name="uispinner" link="2_graphics_objects/3_ui_controls/uispinner.html" description="Crée un compteur numérique (spinner)."/>
+          <keyword name="uistyle" link="2_graphics_objects/3_ui_controls/uistyle.html" description="Crée un style pour les cellules d'une table."/>
           <keyword name="uiswitch" link="2_graphics_objects/3_ui_controls/uiswitch.html" description="Crée un interrupteur (slider, rocker, toggle)."/>
           <keyword name="uitab" link="2_graphics_objects/3_ui_controls/uitab.html" description="Crée un onglet."/>
           <keyword name="uitabgroup" link="2_graphics_objects/3_ui_controls/uitabgroup.html" description="Crée un groupe d'onglets."/>
-          <keyword name="uitable" link="2_graphics_objects/3_ui_controls/uitable.html" description="Crée un composant table (style App Designer)."/>
+          <keyword name="uitable" link="2_graphics_objects/3_ui_controls/uitable.html" description="Crée un composant table (style App Désigner)."/>
           <keyword name="uitextarea" link="2_graphics_objects/3_ui_controls/uitextarea.html" description="Crée une zone de texte multiligne."/>
           <keyword name="uitogglebutton" link="2_graphics_objects/3_ui_controls/uitogglebutton.html" description="Crée un bouton bascule dans un groupe de boutons."/>
           <keyword name="uitree" link="2_graphics_objects/3_ui_controls/uitree.html" description="Crée un arbre ou un arbre à cases à cocher."/>
           <keyword name="uitreenode" link="2_graphics_objects/3_ui_controls/uitreenode.html" description="Crée un nœud d'arbre."/>
         </section>
-        <section name="Proprietes des objets graphiques">
+        <section name="Propriétés des objets graphiques">
           <chapter_description>
-    <p>Pages de reference des proprietes visibles des objets graphiques, types de valeurs pris en charge et actions associees.</p>
+    <p>Pages de référence des propriétés visibles des objets graphiques, types de valeurs pris en charge et actions associées.</p>
   </chapter_description>
-          <keyword name="animatedline properties" link="2_graphics_objects/4_properties/nelson.graphics.animatedline.properties.html" description="Proprietes de l'objet graphique animatedline."/>
-          <keyword name="annotation arrow properties" link="2_graphics_objects/4_properties/nelson.graphics.annotation.arrow.properties.html" description="Proprietes de l'annotation arrow."/>
-          <keyword name="annotation doublearrow properties" link="2_graphics_objects/4_properties/nelson.graphics.annotation.doublearrow.properties.html" description="Proprietes de l'annotation doublearrow."/>
-          <keyword name="annotation ellipse properties" link="2_graphics_objects/4_properties/nelson.graphics.annotation.ellipse.properties.html" description="Proprietes de l'annotation ellipse."/>
-          <keyword name="line annotation properties" link="2_graphics_objects/4_properties/nelson.graphics.annotation.line.properties.html" description="Proprietes de l'annotation line."/>
-          <keyword name="annotation properties" link="2_graphics_objects/4_properties/nelson.graphics.annotation.properties.html" description="Proprietes des annotations."/>
-          <keyword name="annotation rectangle properties" link="2_graphics_objects/4_properties/nelson.graphics.annotation.rectangle.properties.html" description="Proprietes de l'annotation rectangle."/>
-          <keyword name="annotation textarrow properties" link="2_graphics_objects/4_properties/nelson.graphics.annotation.textarrow.properties.html" description="Proprietes de l'annotation textarrow."/>
-          <keyword name="annotation textbox properties" link="2_graphics_objects/4_properties/nelson.graphics.annotation.textbox.properties.html" description="Proprietes de l'annotation textbox."/>
-          <keyword name="area properties" link="2_graphics_objects/4_properties/nelson.graphics.area.properties.html" description="Proprietes de l'objet graphique area."/>
-          <keyword name="axes properties" link="2_graphics_objects/4_properties/nelson.graphics.axes.properties.html" description="Proprietes de l'objet graphique axes."/>
-          <keyword name="bar properties" link="2_graphics_objects/4_properties/nelson.graphics.bar.properties.html" description="Proprietes de l'objet graphique bar."/>
-          <keyword name="binscatter properties" link="2_graphics_objects/4_properties/nelson.graphics.binscatter.properties.html" description="Proprietes de l'objet graphique binscatter."/>
-          <keyword name="boxchart properties" link="2_graphics_objects/4_properties/nelson.graphics.boxchart.properties.html" description="Proprietes de l'objet graphique boxchart."/>
-          <keyword name="bubblechart properties" link="2_graphics_objects/4_properties/nelson.graphics.bubblechart.properties.html" description="Proprietes de l'objet graphique bubblechart."/>
-          <keyword name="bubblecloud properties" link="2_graphics_objects/4_properties/nelson.graphics.bubblecloud.properties.html" description="Proprietes de l'objet graphique bubblecloud."/>
-          <keyword name="bubblelegend properties" link="2_graphics_objects/4_properties/nelson.graphics.bubblelegend.properties.html" description="Proprietes de l'objet graphique bubblelegend."/>
-          <keyword name="colorbar properties" link="2_graphics_objects/4_properties/nelson.graphics.colorbar.properties.html" description="Proprietes de l'objet graphique colorbar."/>
-          <keyword name="compassplot properties" link="2_graphics_objects/4_properties/nelson.graphics.compassplot.properties.html" description="Proprietes de l'objet graphique compassplot."/>
-          <keyword name="contour properties" link="2_graphics_objects/4_properties/nelson.graphics.contour.properties.html" description="Proprietes de l'objet graphique contour."/>
-          <keyword name="donutchart properties" link="2_graphics_objects/4_properties/nelson.graphics.donutchart.properties.html" description="Proprietes de l'objet graphique donutchart."/>
-          <keyword name="errorbar properties" link="2_graphics_objects/4_properties/nelson.graphics.errorbar.properties.html" description="Proprietes de l'objet graphique errorbar."/>
-          <keyword name="figure properties" link="2_graphics_objects/4_properties/nelson.graphics.figure.properties.html" description="Proprietes de l'objet graphique figure."/>
-          <keyword name="functioncontour properties" link="2_graphics_objects/4_properties/nelson.graphics.functioncontour.properties.html" description="Proprietes de l'objet graphique functioncontour."/>
-          <keyword name="functionline properties" link="2_graphics_objects/4_properties/nelson.graphics.functionline.properties.html" description="Proprietes de l'objet graphique functionline."/>
-          <keyword name="functionsurface properties" link="2_graphics_objects/4_properties/nelson.graphics.functionsurface.properties.html" description="Proprietes de l'objet graphique functionsurface."/>
-          <keyword name="groot properties" link="2_graphics_objects/4_properties/nelson.graphics.groot.properties.html" description="Proprietes de l'objet graphique groot."/>
-          <keyword name="hggroup properties" link="2_graphics_objects/4_properties/nelson.graphics.hggroup.properties.html" description="Proprietes de l'objet graphique hggroup."/>
-          <keyword name="histogram properties" link="2_graphics_objects/4_properties/nelson.graphics.histogram.properties.html" description="Proprietes de l'objet graphique histogram."/>
-          <keyword name="histogram2 properties" link="2_graphics_objects/4_properties/nelson.graphics.histogram2.properties.html" description="Proprietes de l'objet graphique histogram2."/>
-          <keyword name="image properties" link="2_graphics_objects/4_properties/nelson.graphics.image.properties.html" description="Proprietes de l'objet graphique image."/>
-          <keyword name="implicitfunctionline properties" link="2_graphics_objects/4_properties/nelson.graphics.implicitfunctionline.properties.html" description="Proprietes de l'objet graphique implicitfunctionline."/>
-          <keyword name="implicitfunctionsurface properties" link="2_graphics_objects/4_properties/nelson.graphics.implicitfunctionsurface.properties.html" description="Proprietes de l'objet graphique implicitfunctionsurface."/>
-          <keyword name="legend properties" link="2_graphics_objects/4_properties/nelson.graphics.legend.properties.html" description="Proprietes de l'objet graphique legend."/>
-          <keyword name="light properties" link="2_graphics_objects/4_properties/nelson.graphics.light.properties.html" description="Proprietes de l'objet graphique light."/>
-          <keyword name="line properties" link="2_graphics_objects/4_properties/nelson.graphics.line.properties.html" description="Proprietes de l'objet graphique line."/>
-          <keyword name="parallelplot properties" link="2_graphics_objects/4_properties/nelson.graphics.parallelplot.properties.html" description="Proprietes de l'objet graphique parallelplot."/>
-          <keyword name="parameterizedfunctionline properties" link="2_graphics_objects/4_properties/nelson.graphics.parameterizedfunctionline.properties.html" description="Proprietes de l'objet graphique parameterizedfunctionline."/>
-          <keyword name="patch properties" link="2_graphics_objects/4_properties/nelson.graphics.patch.properties.html" description="Proprietes de l'objet graphique patch."/>
-          <keyword name="piechart properties" link="2_graphics_objects/4_properties/nelson.graphics.piechart.properties.html" description="Proprietes de l'objet graphique piechart."/>
-          <keyword name="polaraxes properties" link="2_graphics_objects/4_properties/nelson.graphics.polaraxes.properties.html" description="Proprietes de l'objet graphique polaraxes."/>
-          <keyword name="proprietes des objets graphiques" link="2_graphics_objects/4_properties/nelson.graphics.properties.html" description="Reference des proprietes des objets graphiques."/>
-          <keyword name="quiver properties" link="2_graphics_objects/4_properties/nelson.graphics.quiver.properties.html" description="Proprietes de l'objet graphique quiver."/>
-          <keyword name="raincloudplot properties" link="2_graphics_objects/4_properties/nelson.graphics.raincloudplot.properties.html" description="Proprietes de l'objet graphique raincloudplot."/>
-          <keyword name="scatter properties" link="2_graphics_objects/4_properties/nelson.graphics.scatter.properties.html" description="Proprietes de l'objet graphique scatter."/>
-          <keyword name="scatterhistogram properties" link="2_graphics_objects/4_properties/nelson.graphics.scatterhistogram.properties.html" description="Proprietes de l'objet graphique scatterhistogram."/>
-          <keyword name="stackedplot properties" link="2_graphics_objects/4_properties/nelson.graphics.stackedplot.properties.html" description="Proprietes de l'objet graphique stackedplot."/>
-          <keyword name="stem properties" link="2_graphics_objects/4_properties/nelson.graphics.stem.properties.html" description="Proprietes de l'objet graphique stem."/>
-          <keyword name="surface properties" link="2_graphics_objects/4_properties/nelson.graphics.surface.properties.html" description="Proprietes de l'objet graphique surface."/>
-          <keyword name="text properties" link="2_graphics_objects/4_properties/nelson.graphics.text.properties.html" description="Proprietes de l'objet graphique text."/>
-          <keyword name="tiledlayout properties" link="2_graphics_objects/4_properties/nelson.graphics.tiledlayout.properties.html" description="Proprietes de l'objet graphique tiledlayout."/>
-          <keyword name="uicontextmenu properties" link="2_graphics_objects/4_properties/nelson.graphics.uicontextmenu.properties.html" description="Proprietes de l'objet graphique uicontextmenu."/>
-          <keyword name="uicontrol properties" link="2_graphics_objects/4_properties/nelson.graphics.uicontrol.properties.html" description="Proprietes de l'objet graphique uicontrol."/>
-          <keyword name="uimenu properties" link="2_graphics_objects/4_properties/nelson.graphics.uimenu.properties.html" description="Proprietes de l'objet graphique uimenu."/>
-          <keyword name="violinplot properties" link="2_graphics_objects/4_properties/nelson.graphics.violinplot.properties.html" description="Proprietes de l'objet graphique violinplot."/>
-          <keyword name="wordcloud properties" link="2_graphics_objects/4_properties/nelson.graphics.wordcloud.properties.html" description="Proprietes de l'objet graphique wordcloud."/>
+          <keyword name="animatedline properties" link="2_graphics_objects/4_properties/nelson.graphics.animatedline.properties.html" description="Propriétés de l'objet graphique animatedline."/>
+          <keyword name="annotation arrow properties" link="2_graphics_objects/4_properties/nelson.graphics.annotation.arrow.properties.html" description="Propriétés de l'annotation arrow."/>
+          <keyword name="annotation doublearrow properties" link="2_graphics_objects/4_properties/nelson.graphics.annotation.doublearrow.properties.html" description="Propriétés de l'annotation doublearrow."/>
+          <keyword name="annotation ellipse properties" link="2_graphics_objects/4_properties/nelson.graphics.annotation.ellipse.properties.html" description="Propriétés de l'annotation ellipse."/>
+          <keyword name="line annotation properties" link="2_graphics_objects/4_properties/nelson.graphics.annotation.line.properties.html" description="Propriétés de l'annotation line."/>
+          <keyword name="annotation properties" link="2_graphics_objects/4_properties/nelson.graphics.annotation.properties.html" description="Propriétés des annotations."/>
+          <keyword name="annotation rectangle properties" link="2_graphics_objects/4_properties/nelson.graphics.annotation.rectangle.properties.html" description="Propriétés de l'annotation rectangle."/>
+          <keyword name="annotation textarrow properties" link="2_graphics_objects/4_properties/nelson.graphics.annotation.textarrow.properties.html" description="Propriétés de l'annotation textarrow."/>
+          <keyword name="annotation textbox properties" link="2_graphics_objects/4_properties/nelson.graphics.annotation.textbox.properties.html" description="Propriétés de l'annotation textbox."/>
+          <keyword name="area properties" link="2_graphics_objects/4_properties/nelson.graphics.area.properties.html" description="Propriétés de l'objet graphique area."/>
+          <keyword name="axes properties" link="2_graphics_objects/4_properties/nelson.graphics.axes.properties.html" description="Propriétés de l'objet graphique axes."/>
+          <keyword name="bar properties" link="2_graphics_objects/4_properties/nelson.graphics.bar.properties.html" description="Propriétés de l'objet graphique bar."/>
+          <keyword name="binscatter properties" link="2_graphics_objects/4_properties/nelson.graphics.binscatter.properties.html" description="Propriétés de l'objet graphique binscatter."/>
+          <keyword name="boxchart properties" link="2_graphics_objects/4_properties/nelson.graphics.boxchart.properties.html" description="Propriétés de l'objet graphique boxchart."/>
+          <keyword name="bubblechart properties" link="2_graphics_objects/4_properties/nelson.graphics.bubblechart.properties.html" description="Propriétés de l'objet graphique bubblechart."/>
+          <keyword name="bubblecloud properties" link="2_graphics_objects/4_properties/nelson.graphics.bubblecloud.properties.html" description="Propriétés de l'objet graphique bubblecloud."/>
+          <keyword name="bubblelegend properties" link="2_graphics_objects/4_properties/nelson.graphics.bubblelegend.properties.html" description="Propriétés de l'objet graphique bubblelegend."/>
+          <keyword name="colorbar properties" link="2_graphics_objects/4_properties/nelson.graphics.colorbar.properties.html" description="Propriétés de l'objet graphique colorbar."/>
+          <keyword name="compassplot properties" link="2_graphics_objects/4_properties/nelson.graphics.compassplot.properties.html" description="Propriétés de l'objet graphique compassplot."/>
+          <keyword name="contour properties" link="2_graphics_objects/4_properties/nelson.graphics.contour.properties.html" description="Propriétés de l'objet graphique contour."/>
+          <keyword name="donutchart properties" link="2_graphics_objects/4_properties/nelson.graphics.donutchart.properties.html" description="Propriétés de l'objet graphique donutchart."/>
+          <keyword name="errorbar properties" link="2_graphics_objects/4_properties/nelson.graphics.errorbar.properties.html" description="Propriétés de l'objet graphique errorbar."/>
+          <keyword name="figure properties" link="2_graphics_objects/4_properties/nelson.graphics.figure.properties.html" description="Propriétés de l'objet graphique figure."/>
+          <keyword name="functioncontour properties" link="2_graphics_objects/4_properties/nelson.graphics.functioncontour.properties.html" description="Propriétés de l'objet graphique functioncontour."/>
+          <keyword name="functionline properties" link="2_graphics_objects/4_properties/nelson.graphics.functionline.properties.html" description="Propriétés de l'objet graphique functionline."/>
+          <keyword name="functionsurface properties" link="2_graphics_objects/4_properties/nelson.graphics.functionsurface.properties.html" description="Propriétés de l'objet graphique functionsurface."/>
+          <keyword name="groot properties" link="2_graphics_objects/4_properties/nelson.graphics.groot.properties.html" description="Propriétés de l'objet graphique groot."/>
+          <keyword name="hggroup properties" link="2_graphics_objects/4_properties/nelson.graphics.hggroup.properties.html" description="Propriétés de l'objet graphique hggroup."/>
+          <keyword name="histogram properties" link="2_graphics_objects/4_properties/nelson.graphics.histogram.properties.html" description="Propriétés de l'objet graphique histogram."/>
+          <keyword name="histogram2 properties" link="2_graphics_objects/4_properties/nelson.graphics.histogram2.properties.html" description="Propriétés de l'objet graphique histogram2."/>
+          <keyword name="image properties" link="2_graphics_objects/4_properties/nelson.graphics.image.properties.html" description="Propriétés de l'objet graphique image."/>
+          <keyword name="implicitfunctionline properties" link="2_graphics_objects/4_properties/nelson.graphics.implicitfunctionline.properties.html" description="Propriétés de l'objet graphique implicitfunctionline."/>
+          <keyword name="implicitfunctionsurface properties" link="2_graphics_objects/4_properties/nelson.graphics.implicitfunctionsurface.properties.html" description="Propriétés de l'objet graphique implicitfunctionsurface."/>
+          <keyword name="legend properties" link="2_graphics_objects/4_properties/nelson.graphics.legend.properties.html" description="Propriétés de l'objet graphique legend."/>
+          <keyword name="light properties" link="2_graphics_objects/4_properties/nelson.graphics.light.properties.html" description="Propriétés de l'objet graphique light."/>
+          <keyword name="line properties" link="2_graphics_objects/4_properties/nelson.graphics.line.properties.html" description="Propriétés de l'objet graphique line."/>
+          <keyword name="parallelplot properties" link="2_graphics_objects/4_properties/nelson.graphics.parallelplot.properties.html" description="Propriétés de l'objet graphique parallelplot."/>
+          <keyword name="parameterizedfunctionline properties" link="2_graphics_objects/4_properties/nelson.graphics.parameterizedfunctionline.properties.html" description="Propriétés de l'objet graphique parameterizedfunctionline."/>
+          <keyword name="patch properties" link="2_graphics_objects/4_properties/nelson.graphics.patch.properties.html" description="Propriétés de l'objet graphique patch."/>
+          <keyword name="piechart properties" link="2_graphics_objects/4_properties/nelson.graphics.piechart.properties.html" description="Propriétés de l'objet graphique piechart."/>
+          <keyword name="polaraxes properties" link="2_graphics_objects/4_properties/nelson.graphics.polaraxes.properties.html" description="Propriétés de l'objet graphique polaraxes."/>
+          <keyword name="proprietes des objets graphiques" link="2_graphics_objects/4_properties/nelson.graphics.properties.html" description="Référence des propriétés des objets graphiques."/>
+          <keyword name="quiver properties" link="2_graphics_objects/4_properties/nelson.graphics.quiver.properties.html" description="Propriétés de l'objet graphique quiver."/>
+          <keyword name="raincloudplot properties" link="2_graphics_objects/4_properties/nelson.graphics.raincloudplot.properties.html" description="Propriétés de l'objet graphique raincloudplot."/>
+          <keyword name="scatter properties" link="2_graphics_objects/4_properties/nelson.graphics.scatter.properties.html" description="Propriétés de l'objet graphique scatter."/>
+          <keyword name="scatterhistogram properties" link="2_graphics_objects/4_properties/nelson.graphics.scatterhistogram.properties.html" description="Propriétés de l'objet graphique scatterhistogram."/>
+          <keyword name="stackedplot properties" link="2_graphics_objects/4_properties/nelson.graphics.stackedplot.properties.html" description="Propriétés de l'objet graphique stackedplot."/>
+          <keyword name="stem properties" link="2_graphics_objects/4_properties/nelson.graphics.stem.properties.html" description="Propriétés de l'objet graphique stem."/>
+          <keyword name="surface properties" link="2_graphics_objects/4_properties/nelson.graphics.surface.properties.html" description="Propriétés de l'objet graphique surface."/>
+          <keyword name="text properties" link="2_graphics_objects/4_properties/nelson.graphics.text.properties.html" description="Propriétés de l'objet graphique text."/>
+          <keyword name="tiledlayout properties" link="2_graphics_objects/4_properties/nelson.graphics.tiledlayout.properties.html" description="Propriétés de l'objet graphique tiledlayout."/>
+          <keyword name="uicontextmenu properties" link="2_graphics_objects/4_properties/nelson.graphics.uicontextmenu.properties.html" description="Propriétés de l'objet graphique uicontextmenu."/>
+          <keyword name="uicontrol properties" link="2_graphics_objects/4_properties/nelson.graphics.uicontrol.properties.html" description="Propriétés de l'objet graphique uicontrol."/>
+          <keyword name="uimenu properties" link="2_graphics_objects/4_properties/nelson.graphics.uimenu.properties.html" description="Propriétés de l'objet graphique uimenu."/>
+          <keyword name="violinplot properties" link="2_graphics_objects/4_properties/nelson.graphics.violinplot.properties.html" description="Propriétés de l'objet graphique violinplot."/>
+          <keyword name="wordcloud properties" link="2_graphics_objects/4_properties/nelson.graphics.wordcloud.properties.html" description="Propriétés de l'objet graphique wordcloud."/>
         </section>
       </section>
-      <section name="Etiquettes et style">
+      <section name="Étiquettes et style">
         <chapter_description>
-    <p>Fonctions pour les etiquettes, annotations, apparence des axes, couleurs, interactions, vues camera et eclairage.</p>
+    <p>Fonctions pour les étiquettes, annotations, apparence des axes, couleurs, interactions, vues caméra et éclairage.</p>
   </chapter_description>
-        <keyword name="caxis" link="3_labels_styling/caxis.html" description="Lit ou definit les limites de couleur des axes."/>
+        <keyword name="caxis" link="3_labels_styling/caxis.html" description="Lit ou définit les limites de couleur des axes."/>
         <section name="Apparence des axes">
           <chapter_description>
-    <p>Fonctions pour les limites d'axes, graduations, grilles, boites et rapports d'aspect.</p>
+    <p>Fonctions pour les limites d'axes, graduations, grilles, boîtes et rapports d'aspect.</p>
   </chapter_description>
           <keyword name="axis" link="3_labels_styling/1_axes_appearance/axis.html" description="Définit les limites et les rapports d'aspect des axes."/>
           <keyword name="box" link="3_labels_styling/1_axes_appearance/box.html" description="Afficher ou masquer le contour d'un objet graphique."/>
           <keyword name="daspect" link="3_labels_styling/1_axes_appearance/daspect.html" description="Contrôler la longueur des unités de données le long de chaque axe."/>
-          <keyword name="datetick" link="3_labels_styling/1_axes_appearance/datetick.html" description="Etiquettes de graduation au format date."/>
+          <keyword name="datetick" link="3_labels_styling/1_axes_appearance/datetick.html" description="Étiquettes de graduation au format date."/>
           <keyword name="grid" link="3_labels_styling/1_axes_appearance/grid.html" description="Afficher ou masquer les lignes de grille des axes."/>
           <keyword name="pbaspect" link="3_labels_styling/1_axes_appearance/pbaspect.html" description="Contrôler les longueurs relatives de chaque axe dans la boîte de tracé."/>
-          <keyword name="rlim" link="3_labels_styling/1_axes_appearance/rlim.html" description="Definit ou retourne les limites radiales des axes polaires."/>
-          <keyword name="rticklabels" link="3_labels_styling/1_axes_appearance/rticklabels.html" description="Definit ou retourne les etiquettes radiales des axes polaires."/>
-          <keyword name="rticks" link="3_labels_styling/1_axes_appearance/rticks.html" description="Definit ou retourne les graduations radiales des axes polaires."/>
-          <keyword name="thetalim" link="3_labels_styling/1_axes_appearance/thetalim.html" description="Definit ou retourne les limites angulaires des axes polaires."/>
-          <keyword name="thetaticklabels" link="3_labels_styling/1_axes_appearance/thetaticklabels.html" description="Definit ou retourne les etiquettes angulaires des axes polaires."/>
-          <keyword name="thetaticks" link="3_labels_styling/1_axes_appearance/thetaticks.html" description="Definit ou retourne les graduations angulaires des axes polaires."/>
+          <keyword name="rlim" link="3_labels_styling/1_axes_appearance/rlim.html" description="Définit ou retourne les limites radiales des axes polaires."/>
+          <keyword name="rticklabels" link="3_labels_styling/1_axes_appearance/rticklabels.html" description="Définit ou retourne les étiquettes radiales des axes polaires."/>
+          <keyword name="rticks" link="3_labels_styling/1_axes_appearance/rticks.html" description="Définit ou retourne les graduations radiales des axes polaires."/>
+          <keyword name="thetalim" link="3_labels_styling/1_axes_appearance/thetalim.html" description="Définit ou retourne les limites angulaires des axes polaires."/>
+          <keyword name="thetaticklabels" link="3_labels_styling/1_axes_appearance/thetaticklabels.html" description="Définit ou retourne les étiquettes angulaires des axes polaires."/>
+          <keyword name="thetaticks" link="3_labels_styling/1_axes_appearance/thetaticks.html" description="Définit ou retourne les graduations angulaires des axes polaires."/>
           <keyword name="xlim" link="3_labels_styling/1_axes_appearance/xlim.html" description="définir ou obtenir les limites de l'axe des x."/>
-          <keyword name="xtickangle" link="3_labels_styling/1_axes_appearance/xtickangle.html" description="Faire pivoter les etiquettes de l'axe des x."/>
-          <keyword name="xtickformat" link="3_labels_styling/1_axes_appearance/xtickformat.html" description="Definir ou obtenir le format des etiquettes de l'axe des x."/>
-          <keyword name="xticklabels" link="3_labels_styling/1_axes_appearance/xticklabels.html" description="Definir ou obtenir les etiquettes de l'axe des x."/>
-          <keyword name="xticks" link="3_labels_styling/1_axes_appearance/xticks.html" description="Definir ou obtenir les graduations de l'axe des x."/>
+          <keyword name="xtickangle" link="3_labels_styling/1_axes_appearance/xtickangle.html" description="Faire pivoter les étiquettes de l'axe des x."/>
+          <keyword name="xtickformat" link="3_labels_styling/1_axes_appearance/xtickformat.html" description="Définir ou obtenir le format des étiquettes de l'axe des x."/>
+          <keyword name="xticklabels" link="3_labels_styling/1_axes_appearance/xticklabels.html" description="Définir ou obtenir les étiquettes de l'axe des x."/>
+          <keyword name="xticks" link="3_labels_styling/1_axes_appearance/xticks.html" description="Définir ou obtenir les graduations de l'axe des x."/>
           <keyword name="ylim" link="3_labels_styling/1_axes_appearance/ylim.html" description="définir ou obtenir les limites de l'axe des y."/>
-          <keyword name="ytickangle" link="3_labels_styling/1_axes_appearance/ytickangle.html" description="Faire pivoter les etiquettes de l'axe des y."/>
-          <keyword name="ytickformat" link="3_labels_styling/1_axes_appearance/ytickformat.html" description="Definir ou obtenir le format des etiquettes de l'axe des y."/>
-          <keyword name="yticklabels" link="3_labels_styling/1_axes_appearance/yticklabels.html" description="Definir ou interroger les etiquettes des graduations de l'axe y."/>
-          <keyword name="yticks" link="3_labels_styling/1_axes_appearance/yticks.html" description="Definir ou obtenir les graduations de l'axe des y."/>
-          <keyword name="yyaxis" link="3_labels_styling/1_axes_appearance/yyaxis.html" description="Cree ou selectionne un axe avec deux axes y."/>
+          <keyword name="ytickangle" link="3_labels_styling/1_axes_appearance/ytickangle.html" description="Faire pivoter les étiquettes de l'axe des y."/>
+          <keyword name="ytickformat" link="3_labels_styling/1_axes_appearance/ytickformat.html" description="Définir ou obtenir le format des étiquettes de l'axe des y."/>
+          <keyword name="yticklabels" link="3_labels_styling/1_axes_appearance/yticklabels.html" description="Définir ou interroger les étiquettes des graduations de l'axe y."/>
+          <keyword name="yticks" link="3_labels_styling/1_axes_appearance/yticks.html" description="Définir ou obtenir les graduations de l'axe des y."/>
+          <keyword name="yyaxis" link="3_labels_styling/1_axes_appearance/yyaxis.html" description="Crée ou sélectionne un axe avec deux axes y."/>
           <keyword name="zlim" link="3_labels_styling/1_axes_appearance/zlim.html" description="définir ou obtenir les limites de l'axe des z."/>
-          <keyword name="ztickangle" link="3_labels_styling/1_axes_appearance/ztickangle.html" description="Faire pivoter les etiquettes de l'axe des z."/>
-          <keyword name="ztickformat" link="3_labels_styling/1_axes_appearance/ztickformat.html" description="Definir ou obtenir le format des etiquettes de l'axe des z."/>
-          <keyword name="zticklabels" link="3_labels_styling/1_axes_appearance/zticklabels.html" description="Definir ou obtenir les etiquettes de l'axe des z."/>
-          <keyword name="zticks" link="3_labels_styling/1_axes_appearance/zticks.html" description="Definir ou obtenir les graduations de l'axe des z."/>
+          <keyword name="ztickangle" link="3_labels_styling/1_axes_appearance/ztickangle.html" description="Faire pivoter les étiquettes de l'axe des z."/>
+          <keyword name="ztickformat" link="3_labels_styling/1_axes_appearance/ztickformat.html" description="Définir ou obtenir le format des étiquettes de l'axe des z."/>
+          <keyword name="zticklabels" link="3_labels_styling/1_axes_appearance/zticklabels.html" description="Définir ou obtenir les étiquettes de l'axe des z."/>
+          <keyword name="zticks" link="3_labels_styling/1_axes_appearance/zticks.html" description="Définir ou obtenir les graduations de l'axe des z."/>
         </section>
         <section name="Couleurs et style">
           <chapter_description>
     <p>Fonctions pour les couleurs, palettes de couleurs, limites de couleur, ordre des couleurs et style de rendu.</p>
   </chapter_description>
           <keyword name="clim" link="3_labels_styling/2_color_styling/clim.html" description="Définit les limites de la palette de couleurs."/>
-          <keyword name="colororder" link="3_labels_styling/2_color_styling/colororder.html" description="Definir ou interroger l'ordre des couleurs des axes."/>
+          <keyword name="colororder" link="3_labels_styling/2_color_styling/colororder.html" description="Définir ou interroger l'ordre des couleurs des axes."/>
           <keyword name="colstyle" link="3_labels_styling/2_color_styling/colstyle.html" description="Analyse la couleur et le style à partir d'une chaîne."/>
           <keyword name="fliplightness" link="3_labels_styling/2_color_styling/fliplightness.html" description="Assombrir les couleurs claires et éclaircir les couleurs sombres."/>
           <keyword name="rgbplot" link="3_labels_styling/2_color_styling/rgbplot.html" description="Tracer une palette de couleurs."/>
-          <keyword name="shading" link="3_labels_styling/2_color_styling/shading.html" description="Definit le mode d'ombrage des surfaces et patchs."/>
-          <keyword name="theme" link="3_labels_styling/2_color_styling/theme.html" description="Definit le theme de couleur d'une figure."/>
+          <keyword name="shading" link="3_labels_styling/2_color_styling/shading.html" description="Définit le mode d'ombrage des surfaces et patchs."/>
+          <keyword name="theme" link="3_labels_styling/2_color_styling/theme.html" description="Définit le thème de couleur d'une figure."/>
           <keyword name="validatecolor" link="3_labels_styling/2_color_styling/validatecolor.html" description="Valider les valeurs de couleur."/>
           <section name="Palettes de couleurs">
             <chapter_description>
-    <p>Fonctions pour creer, selectionner et lister les palettes de couleurs.</p>
+    <p>Fonctions pour créer, sélectionner et lister les palettes de couleurs.</p>
   </chapter_description>
             <keyword name="abyss" link="3_labels_styling/2_color_styling/colormaps/abyss.html" description="Palette de couleurs abyss."/>
             <keyword name="autumn" link="3_labels_styling/2_color_styling/colormaps/autumn.html" description="Palette de couleurs autumn."/>
             <keyword name="bone" link="3_labels_styling/2_color_styling/colormaps/bone.html" description="Palette de couleurs bone."/>
             <keyword name="brighten" link="3_labels_styling/2_color_styling/colormaps/brighten.html" description="Éclaircit ou assombrit une palette de couleurs."/>
-            <keyword name="colorcube" link="3_labels_styling/2_color_styling/colormaps/colorcube.html" description="Tableau de colormap RGB en cube ameliore."/>
+            <keyword name="colorcube" link="3_labels_styling/2_color_styling/colormaps/colorcube.html" description="Tableau de colormap RGB en cube améliore."/>
             <keyword name="colormap" link="3_labels_styling/2_color_styling/colormaps/colormap.html" description="Afficher et définir la palette de couleurs courante."/>
             <keyword name="colormaplist" link="3_labels_styling/2_color_styling/colormaps/colormaplist.html" description="Fournit la liste des palettes de couleurs."/>
             <keyword name="cool" link="3_labels_styling/2_color_styling/colormaps/cool.html" description="Palette de couleurs cool."/>
@@ -389,13 +404,13 @@
             <keyword name="winter" link="3_labels_styling/2_color_styling/colormaps/winter.html" description="Tableau de colormap hiver."/>
           </section>
         </section>
-        <section name="Interactions, vues camera et eclairage">
+        <section name="Interactions, vues caméra et éclairage">
           <chapter_description>
-    <p>Fonctions pour les graphiques interactifs, callbacks, vues camera et eclairage.</p>
+    <p>Fonctions pour les graphiques interactifs, callbacks, vues caméra et éclairage.</p>
   </chapter_description>
           <keyword name="axtoolbar" link="3_labels_styling/3_interactions_camera_lighting/axtoolbar.html" description="Obtient ou configure la barre d'outils des axes."/>
           <keyword name="camdolly" link="3_labels_styling/3_interactions_camera_lighting/camdolly.html" description="Déplace la position et la cible de la caméra."/>
-          <keyword name="camlight" link="3_labels_styling/3_interactions_camera_lighting/camlight.html" description="Cree ou positionne une lumiere par rapport a la camera."/>
+          <keyword name="camlight" link="3_labels_styling/3_interactions_camera_lighting/camlight.html" description="Crée ou positionne une lumière par rapport à la caméra."/>
           <keyword name="camlookat" link="3_labels_styling/3_interactions_camera_lighting/camlookat.html" description="Pointe la caméra vers un objet."/>
           <keyword name="camorbit" link="3_labels_styling/3_interactions_camera_lighting/camorbit.html" description="Fait orbiter la position de la caméra autour de la cible."/>
           <keyword name="campan" link="3_labels_styling/3_interactions_camera_lighting/campan.html" description="Fait pivoter la cible de la caméra autour de la position."/>
@@ -406,14 +421,14 @@
           <keyword name="camup" link="3_labels_styling/3_interactions_camera_lighting/camup.html" description="Définit ou interroge le vecteur vertical de la caméra."/>
           <keyword name="camva" link="3_labels_styling/3_interactions_camera_lighting/camva.html" description="Définit ou interroge l'angle de vue de la caméra."/>
           <keyword name="camzoom" link="3_labels_styling/3_interactions_camera_lighting/camzoom.html" description="Zoome la caméra en avant ou en arrière."/>
-          <keyword name="disableDefaultInteractivity" link="3_labels_styling/3_interactions_camera_lighting/disableDefaultInteractivity.html" description="Desactive les interactions integrees des axes."/>
+          <keyword name="disableDefaultInteractivity" link="3_labels_styling/3_interactions_camera_lighting/disableDefaultInteractivity.html" description="Désactive les interactions intégrées des axes."/>
           <keyword name="drawnow" link="3_labels_styling/3_interactions_camera_lighting/drawnow.html" description="Met à jour les figures et traite les callbacks"/>
-          <keyword name="enableDefaultInteractivity" link="3_labels_styling/3_interactions_camera_lighting/enableDefaultInteractivity.html" description="Active les interactions integrees des axes."/>
+          <keyword name="enableDefaultInteractivity" link="3_labels_styling/3_interactions_camera_lighting/enableDefaultInteractivity.html" description="Active les interactions intégrées des axes."/>
           <keyword name="Gestion des interruptions de callback dans Nelson" link="3_labels_styling/3_interactions_camera_lighting/graphical_callback.html" description=""/>
-          <keyword name="light" link="3_labels_styling/3_interactions_camera_lighting/light.html" description="Cree un objet lumiere dans des axes."/>
-          <keyword name="lightangle" link="3_labels_styling/3_interactions_camera_lighting/lightangle.html" description="Cree ou positionne une lumiere a partir d'angles."/>
-          <keyword name="lighting" link="3_labels_styling/3_interactions_camera_lighting/lighting.html" description="Definit le mode d'eclairage des surfaces et patchs."/>
-          <keyword name="material" link="3_labels_styling/3_interactions_camera_lighting/material.html" description="Definit les proprietes de materiau."/>
+          <keyword name="light" link="3_labels_styling/3_interactions_camera_lighting/light.html" description="Crée un objet lumière dans des axes."/>
+          <keyword name="lightangle" link="3_labels_styling/3_interactions_camera_lighting/lightangle.html" description="Crée ou positionne une lumière à partir d'angles."/>
+          <keyword name="lighting" link="3_labels_styling/3_interactions_camera_lighting/lighting.html" description="Définit le mode d'éclairage des surfaces et patchs."/>
+          <keyword name="material" link="3_labels_styling/3_interactions_camera_lighting/material.html" description="Définit les propriétés de matériau."/>
           <keyword name="pan" link="3_labels_styling/3_interactions_camera_lighting/pan.html" description="Activer le mode déplacement (pan)."/>
           <keyword name="refresh" link="3_labels_styling/3_interactions_camera_lighting/refresh.html" description="Rafraîchir la figure courante."/>
           <keyword name="rotate3d" link="3_labels_styling/3_interactions_camera_lighting/rotate3d.html" description="Activer le mode rotation."/>
@@ -422,13 +437,13 @@
           <keyword name="waitforbuttonpress" link="3_labels_styling/3_interactions_camera_lighting/waitforbuttonpress.html" description="Attendre un clic ou une pression sur une touche."/>
           <keyword name="zoom" link="3_labels_styling/3_interactions_camera_lighting/zoom.html" description="Activer le mode zoom."/>
         </section>
-        <section name="Etiquettes et annotations">
+        <section name="Étiquettes et annotations">
           <chapter_description>
-    <p>Fonctions pour les titres, etiquettes d'axes, legendes, barres de couleur, texte et annotations.</p>
+    <p>Fonctions pour les titres, étiquettes d'axes, légendes, barres de couleur, texte et annotations.</p>
   </chapter_description>
-          <keyword name="annotation" link="3_labels_styling/4_labels_annotations/annotation.html" description="Creer des annotations de figure."/>
-          <keyword name="colorbar" link="3_labels_styling/4_labels_annotations/colorbar.html" description="Ajoute une echelle de couleurs aux axes."/>
-          <keyword name="legend" link="3_labels_styling/4_labels_annotations/legend.html" description="Ajoute une legende aux axes."/>
+          <keyword name="annotation" link="3_labels_styling/4_labels_annotations/annotation.html" description="Créer des annotations de figure."/>
+          <keyword name="colorbar" link="3_labels_styling/4_labels_annotations/colorbar.html" description="Ajoute une échelle de couleurs aux axes."/>
+          <keyword name="legend" link="3_labels_styling/4_labels_annotations/legend.html" description="Ajoute une légende aux axes."/>
           <keyword name="sgtitle" link="3_labels_styling/4_labels_annotations/sgtitle.html" description="Ajouter un titre commun a une disposition graphique."/>
           <keyword name="subtitle" link="3_labels_styling/4_labels_annotations/subtitle.html" description="Ajouter un sous-titre."/>
           <keyword name="text" link="3_labels_styling/4_labels_annotations/text.html" description="crée des descriptions textuelles pour les points de données."/>
@@ -440,7 +455,7 @@
       </section>
       <section name="Images">
         <chapter_description>
-    <p>Fonctions pour afficher des images, convertir des frames et lire des frames enregistrees.</p>
+    <p>Fonctions pour afficher des images, convertir des frames et lire des frames enregistrées.</p>
   </chapter_description>
         <keyword name="frame2im" link="4_images/frame2im.html" description="Récupère les données d'image d'une image vidéo."/>
         <keyword name="getframe" link="4_images/getframe.html" description="Capture une figure ou des axes comme image vidéo."/>

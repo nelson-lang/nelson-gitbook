@@ -1,6 +1,6 @@
 # skewness
 
-Asymetrie d'un jeu de donnees.
+Asymétrie d'un jeu de données.
 
 ## 📝 Syntaxe
 
@@ -13,9 +13,9 @@ Asymetrie d'un jeu de donnees.
 ## 📄 Description
 
 
-<b>skewness</b> calcule l'asymetrie d'echantillon de donnees numeriques. Les valeurs <b>NaN</b> sont omises. 
+<b>skewness</b> calcule l'asymétrie d'échantillon de données numériques. Les valeurs <b>NaN</b> sont omises. 
 
-<b>flag</b> vaut 1 par defaut. Mettre <b>flag</b> a 0 applique la correction de biais.
+<b>flag</b> vaut 1 par défaut. Mettre <b>flag</b> a 0 applique la correction de biais.
 
 ## 💡 Exemple
 

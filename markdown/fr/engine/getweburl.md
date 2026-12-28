@@ -8,13 +8,13 @@ Retourne l'URL et le port Web GUI courants.
 
 ## 📤 Argument de sortie
 
-- url - URL Web GUI courante, ou une chaine vide hors lancement web actif.
+- url - URL Web GUI courante, ou une chaîne vide hors lancement web actif.
 - port - Port Web GUI courant, ou <b>0</b> hors lancement web actif.
 
 ## 📄 Description
 
 
-<b>getweburl()</b> retourne l'URL HTTP et le port effectifs de la session Web GUI courante. Un lancement webview prive utilise toujours un port localhost interne, mais cette URL n'est pas affichee au demarrage.
+<b>getweburl()</b> retourne l'URL HTTP et le port effectifs de la session Web GUI courante. Un lancement webview privé utilise toujours un port localhost interne, mais cette URL n'est pas affichée au démarrage.
 
 ## 💡 Exemple
 

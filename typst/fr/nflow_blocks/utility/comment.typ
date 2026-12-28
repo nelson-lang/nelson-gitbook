@@ -5,7 +5,7 @@
 
 #block-icon(image("comment.svg"))
 
-Ajoute un texte d annotation non execute au diagramme.
+Ajoute un texte d annotation non exécute au diagramme.
 
 == Syntaxe
 
@@ -13,49 +13,49 @@ Ajoute un texte d annotation non execute au diagramme.
 
 == Description
 
-Ajoute un texte d annotation non execute au diagramme.
+Ajoute un texte d annotation non exécute au diagramme.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs utilitaires], 
+  [Bibliothèque], [Blocs utilitaires], 
   [Type], [#raw("comment");], 
-  [Libelle], [Comment], 
+  [Libellé], [Comment], 
 )
   #strong[Description];
 
- Ajoute un texte d annotation non execute au diagramme.
+ Ajoute un texte d annotation non exécute au diagramme.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
- Ce bloc ne declare aucune entree.
+ Ce bloc ne déclare aucune entrée.
 
  #strong[Sortie(s)];
 
- Ce bloc ne declare aucune sortie.
+ Ce bloc ne déclare aucune sortie.
 
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
-  [#raw("commentText");], [], 
-  [#raw("showBorder");], [true], 
+  table.header([Paramètre], [Valeur par défaut], ),
+  [#raw("CommentText");], [], 
+  [#raw("ShowBorder");], [true], 
 )
- #strong[Cles de l inspecteur];
+ #strong[Clés de l inspecteur];
 
- Ces cles serialisees sont exposees par l inspecteur du bloc.
+ Ces clés sérialisées sont exposées par l inspecteur du bloc.
 
  
 
-- #raw("commentText");
-- #raw("showBorder"); #strong[Caracteristiques du bloc];
+- #raw("CommentText");
+- #raw("ShowBorder"); #strong[Caractéristiques du bloc];
 
  
 
@@ -65,31 +65,31 @@ Ajoute un texte d annotation non execute au diagramme.
   [Famille], [Blocs utilitaires], 
   [Taille graphique], [220 x 120], 
   [Phases], [none], 
-  [Traversee directe], [voir Algorithmes], 
-  [Etat ou historique interne], [non observe dans le code documente], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [voir Algorithmes], 
+  [État ou historique interne], [non observé dans le code documente], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- Aucun handler numerique natif et aucun port de signal.
-- Utilise par l editeur et le rendu pour le texte de commentaire et l affichage de bordure. #strong[Capacites et limites];
+- Aucun handler numérique natif et aucun port de signal.
+- Utilisé par l éditeur et le rendu pour le texte de commentaire et l affichage de bordure. #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
 #source-ref("modules/nflow_blocks/libraries/utility/library.json", title: "Manifest")
 
- Runtime: registre de famille, chemin UI ou codegen; aucun fichier runtime natif dedie trouve.
+ Runtime: registre de famille, chemin UI ou codegen; aucun fichier runtime natif dédie trouvé.
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:utility.subsystem>)[subsystem];.
+#nlink(<nflow_blocks:utility.SubSystem>)[SubSystem];.
 
 == Historique
 

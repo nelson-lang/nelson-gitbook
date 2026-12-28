@@ -2,7 +2,7 @@
 
 = evrnd <statistics:2_probability_distributions.evrnd>
 
-Nombres aleatoires de loi extreme value
+Nombres aléatoires de loi extrême value
 
 == Syntaxe
 
@@ -12,17 +12,17 @@ Nombres aleatoires de loi extreme value
 
 == Argument d'entrée
 
-/ mu: scalaire ou tableau reel : parametre de position.
-/ sigma: scalaire ou tableau positif : parametre d'echelle.
-/ sz: scalaire, vecteur ou dimensions separees par des virgules : taille de sortie.
+/ mu: scalaire ou tableau réel : paramètre de position.
+/ sigma: scalaire ou tableau positif : paramètre d'échelle.
+/ sz: scalaire, vecteur ou dimensions séparées par des virgules : taille de sortie.
 
 == Argument de sortie
 
-/ r: tableau : valeurs aleatoires.
+/ r: tableau : valeurs aléatoires.
 
 == Description
 
-#strong[evrnd]; genere des valeurs aleatoires de loi extreme value.
+#strong[evrnd]; génère des valeurs aléatoires de loi extrême value.
 
 
 == Exemple

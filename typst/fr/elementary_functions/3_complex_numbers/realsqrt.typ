@@ -2,7 +2,7 @@
 
 = realsqrt <elementary_functions:3_complex_numbers.realsqrt>
 
-Racine carree avec resultat reel uniquement.
+Racine carrée avec résultat réel uniquement.
 
 == Syntaxe
 
@@ -18,7 +18,7 @@ Racine carree avec resultat reel uniquement.
 
 == Description
 
-#strong[realsqrt]; calcule sqrt(X) et renvoie une erreur si une entree ou le resultat est complexe.
+#strong[realsqrt]; calcule sqrt(X) et renvoie une erreur si une entrée ou le résultat est complexe.
 
 
 == Exemple

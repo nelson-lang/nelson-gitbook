@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= signalConversion <nflow_blocks:utility.signalConversion>
+= SignalConversion <nflow_blocks:utility.SignalConversion>
 
 
-#block-icon(image("signalConversion.svg"))
+#block-icon(image("SignalConversion.svg"))
 
 Pass-through that copies its input to its output unchanged (conversion point).
 
 == Syntax
 
-- #raw("Block type: signalConversion");
+- #raw("Block type: SignalConversion");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Pass-through that copies its input to its output unchanged (conversion point).
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Utility], 
-  [Type], [#raw("signalConversion");], 
+  [Type], [#raw("SignalConversion");], 
   [Label], [Signal Conversion], 
 )
   #strong[Description];
@@ -71,7 +71,7 @@ Pass-through that copies its input to its output unchanged (conversion point).
 
 #table(
   columns: 2,
-  [Block type], [signalConversion], 
+  [Block type], [SignalConversion], 
   [Family], [Utility], 
   [Rendered size], [90 x 50], 
   [Phases], [ALGEBRAIC], 
@@ -96,7 +96,7 @@ Pass-through that copies its input to its output unchanged (conversion point).
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/signalConversion.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/SignalConversion.cpp", title: "Runtime")
 
 
 == Example
@@ -104,7 +104,7 @@ Pass-through that copies its input to its output unchanged (conversion point).
 Input 5 passes through unchanged to 5.
 
 ``````matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',5)), struct('id','s','type','signalConversion','inputs',1,'outputs',1,'params',struct()), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',5)), struct('id','s','type','SignalConversion','inputs',1,'outputs',1,'params',struct()), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','s','fromIndex',0,'toIndex',0), struct('from','s','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -113,7 +113,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == See also
 
-#nlink(<nflow_blocks:utility.convert>)[convert];, #nlink(<nflow_blocks:utility.reshape>)[reshape];.
+#nlink(<nflow_blocks:utility.DataTypeConversion>)[DataTypeConversion];, #nlink(<nflow_blocks:utility.Reshape>)[Reshape];.
 
 == History
 

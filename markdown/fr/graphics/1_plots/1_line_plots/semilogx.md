@@ -18,7 +18,7 @@ Graphique semi-logarithmique (axe x en échelle logarithmique).
 - Y - Coordonnées en échelle linéaire : scalaire, vecteur ou matrice.
 - LineSpec - Style de ligne, marqueur et/ou couleur : vecteur de caractères ou chaîne scalaire.
 - ax - Un objet graphique scalaire : conteneur parent, spécifié comme axes.
-- propertyName - Une chaine scalaire ou un vecteur ligne de caracteres. Voir [proprietes de line](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.line.properties.md) pour la liste des proprietes.
+- propertyName - Une chaîne scalaire ou un vecteur ligne de caractères. Voir [proprietes de line](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.line.properties.md) pour la liste des propriétés.
 - propertyValue - Une valeur.
 
 ## 📤 Argument de sortie

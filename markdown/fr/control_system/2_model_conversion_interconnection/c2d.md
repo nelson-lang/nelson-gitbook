@@ -8,6 +8,7 @@ Convertit le modèle du temps continu au temps discret.
 - sysd = c2d(sysc, Ts)
 - sysd = c2d(sysc, Ts, method)
 - sysd = c2d(sysc, Ts, 'prewarp', w0)
+- sysd = c2d(sysc, Ts, opts)
 
 ## 📥 Argument d'entrée
 
@@ -15,8 +16,9 @@ Convertit le modèle du temps continu au temps discret.
 - B - Matrice entrée-état : matrice Nx-par-Nu.
 - Ts - Temps d'échantillonnage : scalaire positif.
 - sysc - Système dynamique en temps continu : modèle LTI.
-- method - Méthode de discrétisation : 'zoh', 'tustin', 'prewarp'
+- method - Méthode de discrétisation : 'zoh', 'foh', 'impulse', 'tustin', 'prewarp', 'matched', 'least-squares'
 - w0 - fréquence de pré-distorsion.
+- opts - options créées par c2dOptions.
 
 ## 📤 Argument de sortie
 
@@ -29,7 +31,11 @@ Convertit le modèle du temps continu au temps discret.
 
 La fonction <b>sysd = c2d(sysc, Ts)</b> discrétise le modèle dynamique en temps continu <b>sysc</b> en utilisant un maintien d'ordre zéro sur les entrées avec un temps d'échantillonnage de <b>Ts</b>. 
 
-Par exemple, vous pouvez utiliser <b>sysd = c2d(sysc, Ts, method)</b> pour spécifier explicitement la méthode de discrétisation.
+Par exemple, vous pouvez utiliser <b>sysd = c2d(sysc, Ts, method)</b> pour spécifier explicitement la méthode de discrétisation. 
+
+<b>'zoh'</b> suppose des entrées constantes entre deux échantillons, et <b>'foh'</b> des entrées linéaires. <b>'impulse'</b> conserve la réponse impulsionnelle aux instants d'échantillonnage. <b>'matched'</b> transforme les pôles et les zéros d'un modèle à une entrée et une sortie. 
+
+<b>'least-squares'</b> cherche un modèle stable dont la réponse en fréquence est proche. Utilisez <b>c2dOptions</b> pour les autres réglages.
 
 ## 💡 Exemple
 
@@ -49,7 +55,7 @@ sysd = c2d(sys, Ts, 'zoh')
 
 ## 🔗 Voir aussi
 
-[d2c](../../control_system/2_model_conversion_interconnection/d2c.md), [ss](../../control_system/1_dynamic_system_models/ss.md).
+[c2dOptions](../../control_system/2_model_conversion_interconnection/c2dOptions.md), [d2c](../../control_system/2_model_conversion_interconnection/d2c.md), [ss](../../control_system/1_dynamic_system_models/ss.md).
 
 ## 🕔 Historique
 

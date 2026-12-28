@@ -2,7 +2,7 @@
 
 = nelson.ode.ODEResults <ode_solvers:nelson.ode.ODEResults>
 
-Objet resultat retourne par solve sur un objet ode.
+Objet résultat retourné par solve sur un objet ode.
 
 == Syntaxe
 
@@ -12,30 +12,30 @@ Objet resultat retourne par solve sur un objet ode.
 
 == Description
 
-#strong[nelson.ode.ODEResults]; stocke le resultat d'une integration realisee avec le workflow objet #strong[ode];. L'appel de #strong[solve]; sur un objet #strong[ode]; retourne une instance de cette classe.
+#strong[nelson.ode.ODEResults]; stocke le résultat d'une intégration réalisée avec le workflow objet #strong[ode];. L'appel de #strong[solve]; sur un objet #strong[ode]; retourne une instance de cette classe.
 
  
 
 #table(
   columns: 2,
-  [Propriete], [Contenu], 
-  [#strong[Time];], [Vecteur ligne des points de temps de l'integration.], 
+  [Propriété], [Contenu], 
+  [#strong[Time];], [Vecteur ligne des points de temps de l'intégration.], 
   [#strong[Solution];], [Matrice des valeurs de la solution, une ligne par composante et une colonne par point de temps.], 
-  [#strong[Sensitivity];], [Valeurs de sensibilite lorsqu'une analyse de sensibilite est demandee, vide sinon.], 
-  [#strong[EventTime];], [Instants auxquels des evenements ont ete detectes, vide lorsqu'aucune fonction d'evenement n'est definie.], 
-  [#strong[EventSolution];], [Valeurs de la solution aux evenements detectes.], 
-  [#strong[EventIndex];], [Indices des fonctions d'evenement declenchees.], 
-  [#strong[EventSensitivity];], [Valeurs de sensibilite aux evenements detectes, vide sinon.], 
-  [#strong[AdjointGradient];], [Gradient calcule par analyse de sensibilite adjointe, vide sinon.], 
+  [#strong[Sensitivity];], [Valeurs de sensibilité lorsqu'une analyse de sensibilité est demandée, vide sinon.], 
+  [#strong[EventTime];], [Instants auxquels des événements ont été détectés, vide lorsqu'aucune fonction d'événement n'est définie.], 
+  [#strong[EventSolution];], [Valeurs de la solution aux événements détectés.], 
+  [#strong[EventIndex];], [Indices des fonctions d'événement déclenchées.], 
+  [#strong[EventSensitivity];], [Valeurs de sensibilité aux événements détectés, vide sinon.], 
+  [#strong[AdjointGradient];], [Gradient calculé par analyse de sensibilité adjointe, vide sinon.], 
 )
- La classe porte aussi les proprietes cachees #strong[RawSolution]; (la structure de solution sous-jacente, utilisable avec #strong[deval]; et #strong[odextend];), #strong[SolutionValues]; (la transposee de #strong[Solution];, une ligne par point de temps) et #strong[Stats]; (les statistiques du solveur lorsqu'elles sont disponibles).
+ La classe porte aussi les propriétés cachées #strong[RawSolution]; (la structure de solution sous-jacente, utilisable avec #strong[deval]; et #strong[odextend];), #strong[SolutionValues]; (la transposée de #strong[Solution];, une ligne par point de temps) et #strong[Stats]; (les statistiques du solveur lorsqu'elles sont disponibles).
 
- Le constructeur #strong[nelson.ode.ODEResults(sol)]; construit un objet resultat a partir d'une structure de solution comportant au moins les champs #strong[x]; et #strong[y];, telle que la structure retournee par les fonctions solveurs. Les proprietes d'evenement et de sensibilite sont remplies a partir des champs optionnels #strong[xe];, #strong[ye];, #strong[ie];, #strong[sensitivity];, #strong[eventSensitivity]; et #strong[adjointGradient];. Appele sans argument, le constructeur retourne un objet dont toutes les proprietes sont vides.
+ Le constructeur #strong[nelson.ode.ODEResults(sol)]; construit un objet résultat à partir d'une structure de solution comportant au moins les champs #strong[x]; et #strong[y];, telle que la structure retournée par les fonctions solveurs. Les propriétés d'événement et de sensibilité sont remplies à partir des champs optionnels #strong[xe];, #strong[ye];, #strong[ie];, #strong[sensitivity];, #strong[eventSensitivity]; et #strong[adjointGradient];. Appele sans argument, le constructeur retourne un objet dont toutes les propriétés sont vides.
 
 
 == Exemple
 
-Resoudre un probleme et inspecter l'objet resultat.
+Résoudre un problème et inspecter l'objet résultat.
 
 ``````matlab
 problem = ode('ODEFcn', @(t,y) -y, 'InitialValue', 1);

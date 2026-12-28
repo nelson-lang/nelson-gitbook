@@ -1,0 +1,131 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>timezonedst</title>
+<link rel="stylesheet" href="../highlight.css">
+<link rel="stylesheet" href="../nelson_common.css">
+<script src="../nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">timezonedst</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Indique si l'heure d'été est en vigueur dans un fuseau horaire à des dates numériques données.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">tf = timezonedst(dn, tz)
+[tf, shift] = timezonedst(dn, tz)
+tf = timezonedst(dn, tz, dataPath)
+[tf, shift] = timezonedst(dn, tz, dataPath)
+[tf, shift] = timezonedst(dn, tz, dataPath, reference)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">dn</td>
+<td>un tableau numérique : dates numériques (voir datenum), lues comme des heures locales de tz.</td>
+</tr>
+<tr>
+<td class="param-name">tz</td>
+<td>une chaîne : nom du fuseau horaire (par exemple 'Europe/Paris', 'UTC', 'local', '+05:30' ou une règle TZ POSIX).</td>
+</tr>
+<tr>
+<td class="param-name">dataPath</td>
+<td>une chaîne : dossier de la base de fuseaux horaires à utiliser. Une valeur vide conserve le réglage courant.</td>
+</tr>
+<tr>
+<td class="param-name">reference</td>
+<td>une chaîne : 'local' (par défaut) ou 'first', l'occurrence lue pour une heure locale ambiguë (fin de l'heure d'été).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">tf</td>
+<td>un tableau logique de même taille que dn : vrai là où l'heure d'été s'applique.</td>
+</tr>
+<tr>
+<td class="param-name">shift</td>
+<td>un tableau double de même taille que dn : décalage d'heure d'été en secondes inclus dans le décalage UTC (0 en heure standard).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>
+      <b>timezonedst</b> retourne vrai pour chaque date numérique de <b>dn</b> à laquelle le fuseau horaire <b>tz</b> applique l'heure d'été.</p>
+    <p>C'est une fonction de bas niveau utilisée par <b>isdst</b>. Dans la plupart des scripts, il vaut mieux appeler <b>isdst</b> sur un datetime.</p>
+    <p>Les noms de fuseaux horaires sont interprétés comme dans <b>timezoneoffset</b>. UTC et les décalages fixes comme '+05:30' n'ont jamais d'heure d'été. Les valeurs non finies de <b>dn</b> donnent faux.</p>
+    <p>Lorsque <b>dataPath</b> est fourni, il devient le dossier de la base de toutes les fonctions de fuseau horaire pour le reste de la session. Un fuseau horaire inconnu provoque une erreur.</p>
+    <p>La seconde sortie <b>shift</b> donne le décalage réel, par exemple 1800 pour une règle de 30 minutes. Les valeurs non finies de <b>dn</b> donnent 0.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Exemples</div>
+<div class="example">
+<div class="example-title">Heure d'été à New York en hiver et en été.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">dataPath = [modulepath('time'), '/resources/tzdata'];
+dn = datenum(2024, [1 7], 15, 12, 0, 0);
+tf = timezonedst(dn, 'America/New_York', dataPath)
+timezonedst(dn, 'UTC')</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../../time/5_query_date_time_arrays/isdst.html">isdst</a><a class="see-also-link" href="../../time/5_query_date_time_arrays/timezoneoffset.html">timezoneoffset</a><a class="see-also-link" href="../../time/5_query_date_time_arrays/timezonename.html">timezonename</a><a class="see-also-link" href="../../time/1_create_date_time_arrays/datenum.html">datenum</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>version initiale</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

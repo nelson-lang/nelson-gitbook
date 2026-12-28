@@ -15,7 +15,7 @@ Objet datastore pour fichiers Parquet.
 
 == Argument d'entrée
 
-/ location: un nom de fichier, un dossier, un motif avec jokers, un tableau de chaines ou une cellule de vecteurs de caracteres.
+/ location: un nom de fichier, un dossier, un motif avec jokers, un tableau de chaînes ou une cellule de vecteurs de caractères.
 / pds: un objet #strong[nelson.io.datastore.ParquetDatastore];.
 
 == Argument de sortie
@@ -26,11 +26,11 @@ Objet datastore pour fichiers Parquet.
 
 == Description
 
-#strong[nelson.io.datastore.ParquetDatastore]; est cree par #strong[parquetDatastore];.
+#strong[nelson.io.datastore.ParquetDatastore]; est créé par #strong[parquetDatastore];.
 
- Les proprietes sont #strong[Files];, #strong[ReadSize];, #strong[SelectedVariableNames];, #strong[OutputType];, #strong[RowTimes];, #strong[RowFilter];, #strong[VariableNamingRule]; et la propriete dependante #strong[VariableNames];.
+ Les propriétés sont #strong[Files];, #strong[ReadSize];, #strong[SelectedVariableNames];, #strong[OutputType];, #strong[RowTimes];, #strong[RowFilter];, #strong[VariableNamingRule]; et la propriété dépendante #strong[VariableNames];.
 
- #strong[read]; retourne le fichier suivant comme table et avance le datastore. #strong[readall]; concatene les fichiers restants apres reinitialisation du datastore. #strong[preview]; lit les premieres lignes du premier fichier. #strong[hasdata]; indique si des fichiers restent a lire. #strong[reset]; replace le datastore sur le premier fichier.
+ #strong[read]; retourne le fichier suivant comme table et avance le datastore. #strong[readall]; concatène les fichiers restants après réinitialisation du datastore. #strong[preview]; lit les premières lignes du premier fichier. #strong[hasdata]; indique si des fichiers restent à lire. #strong[reset]; replace le datastore sur le premier fichier.
 
 
 == Exemple

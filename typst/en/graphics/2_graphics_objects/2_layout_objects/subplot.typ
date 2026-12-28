@@ -28,6 +28,10 @@ Create axes in tiled positions.
 
  Each of which can contain a plot of some kind.
 
+ When cell p already holds an axes, #strong[subplot(n, m, p)]; makes it the current axes and returns it.
+
+ When the tick labels, the labels or the title of an axes take more room than the margins of its cell, the plot boxes of the grid shrink by the same amount, so that they stay aligned.
+
 
 == Examples
 

@@ -22,7 +22,7 @@ Renvoie vrai si la variable var est un tableau creux (sparse).
 
  Le test porte sur le stockage sparse, pas sur la classe des valeurs. Les tableaux sparse double, single, logiques, double complexes et single complexes retournent tous vrai.
 
- Les tableaux pleins retournent faux meme lorsqu'ils contiennent principalement des valeurs nulles.
+ Les tableaux pleins retournent faux même lorsqu'ils contiennent principalement des valeurs nulles.
 
 
 == Exemples

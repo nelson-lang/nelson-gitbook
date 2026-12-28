@@ -13,11 +13,11 @@ Enveloppe convexe en N dimensions
 
 <b>convhulln</b> calcule les facettes de l'enveloppe convexe de la matrice de points <b>P</b>. 
 
-Les lignes de <b>K</b> contiennent des indices de points a partir de un.
+Les lignes de <b>K</b> contiennent des indices de points à partir de un.
 
 ## 💡 Exemple
 
-Enveloppe convexe d'un carre.
+Enveloppe convexe d'un carré.
 
 ```matlab
 P = [0 0; 1 0; 1 1; 0 1];

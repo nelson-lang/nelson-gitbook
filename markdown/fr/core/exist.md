@@ -1,6 +1,6 @@
 # exist
 
-Verifie l'existence d'une variable, fonction ou fichier.
+Vérifie l'existence d'une variable, fonction ou fichier.
 
 ## 📝 Syntaxe
 
@@ -9,8 +9,8 @@ Verifie l'existence d'une variable, fonction ou fichier.
 
 ## 📥 Argument d'entrée
 
-- name - chaine : nom de l'entite a tester
-- type - chaine : type recherche (optionnel) : 'var', 'builtin', 'file', 'dir' ou 'class'
+- name - chaîne : nom de l'entité à tester
+- type - chaîne : type recherche (optionnel) : 'var', 'builtin', 'file', 'dir' ou 'class'
 
 ## 📤 Argument de sortie
 
@@ -19,9 +19,11 @@ Verifie l'existence d'une variable, fonction ou fichier.
 ## 📄 Description
 
 
-Verifie si une entite (variable, fonction, fichier, dossier, classe, etc.) existe et retourne un code indiquant son type. 
+Vérifie si une entité (variable, fonction, fichier, dossier, classe, etc.) existe et retourne un code indiquant son type. 
 
-<b>8</b> indique une classe.
+<b>8</b> indique une classe. 
+
+Un nom de fichier avec son extension, comme 'cos.m', est aussi recherché dans le chemin. Avec 'file', un dossier renvoie <b>7</b>.
 
 ## 💡 Exemple
 

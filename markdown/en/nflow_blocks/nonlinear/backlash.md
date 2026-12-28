@@ -1,14 +1,14 @@
-# backlash
+# Backlash
 
 
 <p align="center">
-<img src="backlash.svg" width="72"/>
+<img src="Backlash.svg" width="72"/>
 </p>
 Models backlash with a dead band around the previous output.
 
 ## 📝 Syntax
 
-- Block type: backlash
+- Block type: Backlash
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Models backlash with a dead band around the previous output.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Nonlinear blocks | 
-| Type | <code>backlash</code> | 
+| Type | <code>Backlash</code> | 
 | Label | Backlash | 
 
   
@@ -58,7 +58,7 @@ Models mechanical backlash (deadband / play) behavior. The output sticks until i
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>width</code> | 1 | 
+| <code>BacklashWidth</code> | 1 | 
 
  
 
@@ -66,13 +66,13 @@ Models mechanical backlash (deadband / play) behavior. The output sticks until i
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>width</code> 
+- <code>BacklashWidth</code> 
 
 <b>Block Characteristics</b> 
 
 | Field | Value |
 | --- | --- |
-| Block type | backlash | 
+| Block type | Backlash | 
 | Family | Nonlinear blocks | 
 | Rendered size | 80 x 80 | 
 | Phases | INIT, OUTPUT, UPDATE | 
@@ -85,12 +85,12 @@ These serialized keys are exposed by the block inspector.
 <b>Algorithms</b> 
 
 - INIT clears the stored output. 
-- OUTPUT emits the stored value. UPDATE moves only when the input leaves width / 2 around the stored value. 
-- width is clamped to a nonnegative value. 
+- OUTPUT emits the stored value. UPDATE moves only when the input leaves BacklashWidth / 2 around the stored value. 
+- BacklashWidth is clamped to a nonnegative value. 
 
 <b>Equation or Rule</b> 
 
-y follows u outside the +/- width/2 band 
+y follows u outside the +/- BacklashWidth/2 band 
 
 <b>Extended Capabilities</b> 
 
@@ -103,13 +103,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/nonlinear/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/nonlinear/backlash.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/nonlinear/Backlash.cpp`
 
 
 
 ## 🔗 See also
 
-[deadZone](../../nflow_blocks/nonlinear/deadZone.md), [saturation](../../nflow_blocks/nonlinear/saturation.md).
+[DeadZone](../../nflow_blocks/nonlinear/DeadZone.md), [Saturate](../../nflow_blocks/nonlinear/Saturate.md).
 
 ## 🕔 History
 

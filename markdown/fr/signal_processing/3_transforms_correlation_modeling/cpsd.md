@@ -1,6 +1,6 @@
 # cpsd
 
-Estimation de densite spectrale croisee.
+Estimation de densité spectrale croisée.
 
 ## 📝 Syntaxe
 
@@ -10,22 +10,22 @@ Estimation de densite spectrale croisee.
 
 ## 📥 Argument d'entrée
 
-- X, Y - signaux d'entree.
-- window - fenetre d'analyse.
-- noverlap - nombre d'echantillons de recouvrement.
+- X, Y - signaux d'entrée.
+- window - fenêtre d'analyse.
+- noverlap - nombre d'échantillons de recouvrement.
 - nfft - longueur de FFT.
-- fs - frequence d'echantillonnage.
+- fs - fréquence d'échantillonnage.
 - FREQRANGE - <code>'onesided'</code>, <code>'twosided'</code>, <code>'centered'</code>, <code>'half'</code> ou <code>'whole'</code>.
 
 ## 📤 Argument de sortie
 
-- Pxy - estimation de densite spectrale croisee.
-- F - vecteur de frequences.
+- Pxy - estimation de densité spectrale croisée.
+- F - vecteur de fréquences.
 
 ## 📄 Description
 
 
-<b>cpsd</b> estime une densite spectrale croisee en moyennant des segments recouvrants.
+<b>cpsd</b> estime une densité spectrale croisée en moyennant des segments recouvrants.
 
 ## 💡 Exemple
 

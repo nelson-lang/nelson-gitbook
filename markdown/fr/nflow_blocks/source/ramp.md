@@ -1,108 +1,108 @@
-# ramp
+# Ramp
 
 
 <p align="center">
-<img src="ramp.svg" width="192"/>
+<img src="Ramp.svg" width="192"/>
 </p>
-Genere une rampe commencant a start.
+Génère une rampe commençant a start.
 
 ## 📝 Syntaxe
 
-- Block type: ramp
+- Block type: Ramp
 
 ## 📤 Argument de sortie
 
-- output ports - 1 port(s) de sortie declare(s).
+- output ports - 1 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
 
-Genere une rampe commencant a start. 
+Génère une rampe commençant a start. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs sources | 
-| Type | <code>ramp</code> | 
-| Libelle | Ramp | 
+| Bibliothèque | Blocs sources | 
+| Type | <code>Ramp</code> | 
+| Libellé | Ramp | 
 
   
 
 <b>Description</b> 
 
-Genere une rampe commencant a start. 
+Génère une rampe commençant a start. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-Ce bloc ne declare aucune entree. 
+Ce bloc ne déclare aucune entrée. 
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | right | x=80, y=40 | 
+| Port\_1 | Signal numérique produit par le bloc. | right | x=80, y=40 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
 | <code>slope</code> | 1 | 
 | <code>start</code> | 0 | 
 
  
 
-<b>Cles de l inspecteur</b> 
+<b>Clés de l inspecteur</b> 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
 - <code>slope</code> 
 - <code>start</code> 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | ramp | 
+| Type de bloc | Ramp | 
 | Famille | Blocs sources | 
 | Taille graphique | 80 x 80 | 
 | Phases | OUTPUT | 
-| Traversee directe | voir Algorithmes | 
-| Etat ou historique interne | non observe dans le code documente | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | voir Algorithmes | 
+| État ou historique interne | non observé dans le code documente | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- Bloc OUTPUT sans entree. 
-- Avant start, la sortie vaut 0; a partir de start, elle vaut slope \* (t - start). 
+- Bloc OUTPUT sans entrée. 
+- Avant start, la sortie vaut 0; à partir de start, elle vaut slope \* (t - start). 
 
-<b>Equation ou regle</b> 
+<b>Équation ou règle</b> 
 $$y = \begin{cases} slope\,(t - start), & t \ge start \\ 0, & t < start \end{cases}$$
  
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/source/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/source/ramp.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/source/Ramp.cpp`
 
 
 
 ## 🔗 Voir aussi
 
-[step](../../nflow_blocks/source/step.md), [sine](../../nflow_blocks/source/sine.md), [clock](../../nflow_blocks/source/clock.md).
+[Step](../../nflow_blocks/source/Step.md), [Sin](../../nflow_blocks/source/Sin.md), [Clock](../../nflow_blocks/source/Clock.md).
 
 ## 🕔 Historique
 

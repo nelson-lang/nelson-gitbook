@@ -18,6 +18,7 @@ The Operators module provides tools for performing arithmetic, logical, relation
 - #nlink(<operators:bitget>)[bitget]: Get selected bits.
 - #nlink(<operators:bitor>)[bitor]: Bit-wise OR
 - #nlink(<operators:bitset>)[bitset]: Set bit at a specified position.
+- #nlink(<operators:bitshift>)[bitshift]: Shift bits by a given number of places.
 - #nlink(<operators:bitxor>)[bitxor]: Bit-wise XOR
 - #nlink(<operators:cat>)[cat]: Concatenate arrays.
 - #nlink(<operators:colon>)[colon]: colon operator ':'.
@@ -70,6 +71,8 @@ The Operators module provides tools for performing arithmetic, logical, relation
 #include "bitor.typ"
 #pagebreak(weak: true)
 #include "bitset.typ"
+#pagebreak(weak: true)
+#include "bitshift.typ"
 #pagebreak(weak: true)
 #include "bitxor.typ"
 #pagebreak(weak: true)

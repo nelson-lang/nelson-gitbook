@@ -37,6 +37,7 @@
       <keyword name="stdin" link="stdin.html" description="File identifier of the standard input stream."/>
       <keyword name="stdout" link="stdout.html" description="File identifier of the standard output stream."/>
       <keyword name="textscan" link="textscan.html" description="Read formatted data from a character vector, string or file."/>
+      <keyword name="writelines" link="writelines.html" description="Write lines of text to a file."/>
     </section>
   </toc>
 </help_summary>

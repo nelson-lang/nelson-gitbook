@@ -9,8 +9,8 @@ Estimation du taux de Poisson
 
 ## 📥 Argument d'entrée
 
-- x - vecteur ou matrice reel non vide d'entiers finis positifs ou nuls : comptes observes.
-- alpha - scalaire dans l'intervalle [0, 1] : niveau de signification. La valeur par defaut est 0.05.
+- x - vecteur ou matrice réel non vide d'entiers finis positifs ou nuls : comptes observes.
+- alpha - scalaire dans l'intervalle [0, 1] : niveau de signification. La valeur par défaut est 0.05.
 
 ## 📤 Argument de sortie
 
@@ -20,7 +20,7 @@ Estimation du taux de Poisson
 ## 📄 Description
 
 
-<b>poissfit</b> estime le parametre de taux de la loi de Poisson.
+<b>poissfit</b> estime le paramètre de taux de la loi de Poisson.
 
 ## 💡 Exemple
 

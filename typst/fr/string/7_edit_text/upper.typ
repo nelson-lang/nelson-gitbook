@@ -10,22 +10,22 @@ Convertir du texte en majuscules.
 
 == Argument d'entrée
 
-/ str: tableau de caracteres, chaine scalaire, tableau de chaines ou cellule de vecteurs de caracteres.
+/ str: tableau de caractères, chaîne scalaire, tableau de chaînes ou cellule de vecteurs de caractères.
 
 == Argument de sortie
 
-/ res: texte converti en majuscules avec conservation de la forme d'entree.
+/ res: texte converti en majuscules avec conservation de la forme d'entrée.
 
 == Description
 
-upper convertit les tableaux de caracteres, les chaines et les tableaux de chaines en majuscules.
+upper convertit les tableaux de caractères, les chaînes et les tableaux de chaînes en majuscules.
 
- La forme du texte d'entree est conservee dans le resultat.
+ La forme du texte d'entrée est conservée dans le résultat.
 
 
 == Exemple
 
-Convertir une chaine en majuscules.
+Convertir une chaîne en majuscules.
 
 ``````matlab
 txt = upper("NelSon")

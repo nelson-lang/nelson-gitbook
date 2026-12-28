@@ -2,7 +2,7 @@
 
 = interpn <special_functions:interpn>
 
-Interpolation de donnees grillees N-D au format ndgrid
+Interpolation de données grillées N-D au format ndgrid
 
 == Syntaxe
 
@@ -16,21 +16,21 @@ Interpolation de donnees grillees N-D au format ndgrid
 == Argument d'entrée
 
 / X1, ..., Xn: Points de grille : vecteurs ou tableaux ndgrid.
-/ V: Valeurs : tableau reel ou complexe. Les dimensions supplementaires representent plusieurs jeux de donnees sur la meme grille.
-/ Xq1, ..., Xqn: Points de requete.
-/ method: 'linear', 'nearest', 'pchip', 'cubic', 'makima' ou 'spline'. PCHIP est reserve au 1-D.
+/ V: Valeurs : tableau réel ou complexe. Les dimensions supplémentaires représentent plusieurs jeux de données sur la même grille.
+/ Xq1, ..., Xqn: Points de requête.
+/ method: 'linear', 'nearest', 'pchip', 'cubic', 'makima' ou 'spline'. PCHIP est réservé au 1-D.
 
 == Argument de sortie
 
-/ Vq: Valeurs interpolees.
+/ Vq: Valeurs interpolées.
 
 == Description
 
-#strong[interpn]; interpole des donnees grillees N-D avec les conventions ndgrid. La grille par defaut est 1:size(V,i) dans chaque dimension.
+#strong[interpn]; interpole des données grillées N-D avec les conventions ndgrid. La grille par défaut est 1:size(V,i) dans chaque dimension.
 
- Les methodes cubiques utilisent un stencil natif tensoriel a quatre points, avec repli lineaire sur les dimensions qui ont moins de quatre echantillons. PCHIP reste reserve a la syntaxe interpn 1-D.
+ Les méthodes cubiques utilisent un stencil natif tensoriel a quatre points, avec repli linéaire sur les dimensions qui ont moins de quatre échantillons. PCHIP reste réserve à la syntaxe interpn 1-D.
 
- #strong[interpn(V)]; et #strong[interpn(V,k)]; raffinent la grille par defaut. Les tableaux de requete de meme taille sont traites comme des points disperses; des vecteurs d'orientations mixtes definissent une grille complete.
+ #strong[interpn(V)]; et #strong[interpn(V,k)]; raffinent la grille par défaut. Les tableaux de requête de même taille sont traités comme des points dispersés; des vecteurs d'orientations mixtes définissent une grille complète.
 
 
 == Exemples

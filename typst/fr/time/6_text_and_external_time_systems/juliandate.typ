@@ -20,7 +20,7 @@ Convertit des valeurs datetime en dates juliennes.
 
 Convertit des valeurs datetime en dates juliennes.
 
- La conversion ajoute le decalage de date julienne aux numeros de date serie Nelson.
+ La conversion ajoute le décalage de date julienne aux numéros de date série Nelson.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

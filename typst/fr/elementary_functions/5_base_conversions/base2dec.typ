@@ -23,7 +23,7 @@ Convertit un nombre d'une base donnée en décimal.
 
  Remarques :
 
- - #strong[dec2base]; et#strong[base2dec]; sont mutuellement inverses.
+ - #strong[dec2base]; et#strong[base2dec]; sont mutuellement inversés.
 
  - des valeurs sont mises en cache pour accélérer les calculs ultérieurs ; utiliser#strong[base2dec(' ', 2)]; pour vider le cache.
 

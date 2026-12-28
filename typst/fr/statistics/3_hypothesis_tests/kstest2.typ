@@ -2,7 +2,7 @@
 
 = kstest2 <statistics:3_hypothesis_tests.kstest2>
 
-Test de Kolmogorov-Smirnov a deux echantillons
+Test de Kolmogorov-Smirnov a deux échantillons
 
 == Syntaxe
 
@@ -13,22 +13,22 @@ Test de Kolmogorov-Smirnov a deux echantillons
 
 == Argument d'entrée
 
-/ x1: vecteur reel : premier echantillon.
-/ x2: vecteur reel : second echantillon.
-/ alpha: scalaire dans (0,1), 0.05 par defaut : niveau de signification.
+/ x1: vecteur réel : premier échantillon.
+/ x2: vecteur réel : second échantillon.
+/ alpha: scalaire dans (0,1), 0.05 par défaut : niveau de signification.
 / tail: 'unequal', 'larger' ou 'smaller'.
 
 == Argument de sortie
 
-/ h: scalaire logique : decision du test.
+/ h: scalaire logique : décision du test.
 / p: p-value asymptotique.
-/ ks2stat: statistique du test a deux echantillons.
+/ ks2stat: statistique du test a deux échantillons.
 
 == Description
 
-#strong[kstest2]; compare les distributions empiriques de deux vecteurs d'echantillons.
+#strong[kstest2]; compare les distributions empiriques de deux vecteurs d'échantillons.
 
- Les valeurs NaN sont ignorees independamment avant le tri et le calcul des distributions empiriques.
+ Les valeurs NaN sont ignorées indépendamment avant le tri et le calcul des distributions empiriques.
 
 
 == Exemple

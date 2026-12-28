@@ -25,7 +25,11 @@ Créer des axes en positions mosaïques.
 
 <b>subplot(n, m, p)</b> divise la figure courante en une grille à deux dimensions. 
 
-Chacune des cases peut contenir un graphique quelconque.
+Chacune des cases peut contenir un graphique quelconque. 
+
+Quand la case p contient déjà des axes, <b>subplot(n, m, p)</b> en fait les axes courants et les renvoie. 
+
+Quand les libellés des graduations, les labels ou le titre d'un des axes prennent plus de place que les marges de sa case, les zones de tracé de la grille rétrécissent toutes de la même quantité, pour rester alignées.
 
 ## 💡 Exemples
 

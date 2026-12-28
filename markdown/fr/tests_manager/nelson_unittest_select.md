@@ -1,6 +1,6 @@
 # nelson.unittest.select
 
-Filtrer une suite de tests decouverte.
+Filtrer une suite de tests découverte.
 
 ## 📝 Syntaxe
 
@@ -8,17 +8,17 @@ Filtrer une suite de tests decouverte.
 
 ## 📥 Argument d'entrée
 
-- suite - TestSuite retournee par nelson.unittest.discover.
-- Name, Value - options de selection : Name, Module, File, Kind, Tags, ExcludeTags, Match et Exclude.
+- suite - TestSuite retournée par nelson.unittest.discover.
+- Name, Value - options de sélection : Name, Module, File, Kind, Tags, ExcludeTags, Match et Exclude.
 
 ## 📤 Argument de sortie
 
-- selected - TestSuite filtree conservant les metadonnees de filtrage.
+- selected - TestSuite filtrée conservant les métadonnées de filtrage.
 
 ## 📄 Description
 
 
-<b>nelson.unittest.select</b> applique les filtres de selection sans executer les tests. 
+<b>nelson.unittest.select</b> applique les filtres de sélection sans exécuter les tests. 
 
 <b>Kind</b> accepte <b>test</b>, <b>bug</b>, <b>bench</b>, <b>all\_tests</b> et <b>all</b>.
 

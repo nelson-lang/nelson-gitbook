@@ -1,6 +1,6 @@
 # asserts.checkerror
 
-Verifie qu'une commande leve une erreur attendue.
+Vérifie qu'une commande lève une erreur attendue.
 
 ## 📝 Syntaxe
 
@@ -10,21 +10,21 @@ Verifie qu'une commande leve une erreur attendue.
 
 ## 📥 Argument d'entrée
 
-- command - Commande texte evaluee dans le contexte courant.
+- command - Commande texte évaluée dans le contexte courant.
 - expectedMessage - Message d'erreur complet attendu.
 - expectedIdentifier - Identifiant d'erreur attendu optionnel.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit seulement lorsque la commande leve l'erreur attendue. 
+L'assertion réussit seulement lorsque la commande lève l'erreur attendue. 
 
-Utiliser asserts.throws quand seule une sous-chaine du message doit correspondre.
+Utiliser asserts.throws quand seule une sous-chaîne du message doit correspondre.
 
 ## 💡 Exemples
 

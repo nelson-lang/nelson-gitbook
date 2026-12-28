@@ -5,7 +5,7 @@
 
 #block-icon(image("PlanarPointMass.svg"))
 
-Masse ponctuelle (sans orientation) : quatre etats (xc, yc, vx, vy) ; attachez les liaisons a son point.
+Masse ponctuelle (sans orientation) : quatre états (xc, yc, vx, vy) ; attachez les liaisons a son point.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Masse ponctuelle (sans orientation) : quatre etats (xc, yc, vx, vy) ; attachez l
 
 == Argument d'entrée
 
-/ broches physiques: 1 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 1 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Masse ponctuelle (sans orientation) : quatre etats (xc, yc, vx, vy) ; attachez l
 
 == Description
 
-Composant acausal (Planaire (acausal)). Masse ponctuelle (sans orientation) : quatre etats (xc, yc, vx, vy) ; attachez les liaisons a son point.
+Composant acausal (Planaire (acausal)). Masse ponctuelle (sans orientation) : quatre états (xc, yc, vx, vy) ; attachez les liaisons a son point.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Planaire (acausal)], 
+  [Bibliothèque], [Planaire (acausal)], 
   [Type], [#raw("PlanarPointMass");], 
-  [Libelle], [PlanarPointMass], 
-  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de reference #raw("dae"); (algebro-differentiel) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [PlanarPointMass], 
+  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de référence #raw("dae"); (algébro-différentiel) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

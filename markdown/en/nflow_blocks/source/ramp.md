@@ -1,14 +1,14 @@
-# ramp
+# Ramp
 
 
 <p align="center">
-<img src="ramp.svg" width="192"/>
+<img src="Ramp.svg" width="192"/>
 </p>
 Generates a ramp beginning at start.
 
 ## 📝 Syntax
 
-- Block type: ramp
+- Block type: Ramp
 
 ## 📤 Output argument
 
@@ -23,7 +23,7 @@ Generates a ramp beginning at start.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Source blocks | 
-| Type | <code>ramp</code> | 
+| Type | <code>Ramp</code> | 
 | Label | Ramp | 
 
   
@@ -66,7 +66,7 @@ These serialized keys are exposed by the block inspector.
 
 | Field | Value |
 | --- | --- |
-| Block type | ramp | 
+| Block type | Ramp | 
 | Family | Source blocks | 
 | Rendered size | 80 x 80 | 
 | Phases | OUTPUT | 
@@ -96,13 +96,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/source/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/source/ramp.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/source/Ramp.cpp`
 
 
 
 ## 🔗 See also
 
-[step](../../nflow_blocks/source/step.md), [sine](../../nflow_blocks/source/sine.md), [clock](../../nflow_blocks/source/clock.md).
+[Step](../../nflow_blocks/source/Step.md), [Sin](../../nflow_blocks/source/Sin.md), [Clock](../../nflow_blocks/source/Clock.md).
 
 ## 🕔 History
 

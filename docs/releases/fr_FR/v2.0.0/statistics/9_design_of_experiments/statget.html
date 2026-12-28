@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">statget</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Acceder aux valeurs de champs dans les structures d'options statistiques.</div></div>
+<div class="section syntax-section"><div class="subtitle">Accéder aux valeurs de champs dans les structures d'options statistiques.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -41,11 +41,11 @@ val = statget(options, field, defaultData)
 </tr>
 <tr>
 <td class="param-name">field</td>
-<td>nom de champ ou debut unique d'un nom de champ.</td>
+<td>nom de champ ou début unique d'un nom de champ.</td>
 </tr>
 <tr>
 <td class="param-name">defaultData</td>
-<td>valeur retournee lorsque le champ trouve est vide.</td>
+<td>valeur retournée lorsque le champ trouve est vide.</td>
 </tr>
 </table>
 </div>
@@ -59,7 +59,7 @@ val = statget(options, field, defaultData)
 </tr>
 <tr>
 <td class="param-name">val</td>
-<td>valeur du champ, valeur par defaut ou tableau vide lorsque le champ n'est pas trouve de facon unique.</td>
+<td>valeur du champ, valeur par défaut ou tableau vide lorsque le champ n'est pas trouvé de façon unique.</td>
 </tr>
 </table>
 </div>
@@ -67,7 +67,7 @@ val = statget(options, field, defaultData)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>statget</b> retourne une valeur depuis une structure d'options. Les noms de champs sont compares sans tenir compte de la casse et peuvent etre abreges lorsque l'abreviation est unique.</p>
+    <p><b>statget</b> retourne une valeur depuis une structure d'options. Les noms de champs sont comparés sans tenir compte de la casse et peuvent être abrégés lorsque l'abréviation est unique.</p>
   </div>
 </div>
 <div class="section">
@@ -82,7 +82,7 @@ statget(opts, 'MaxI')</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Retourner une valeur par defaut lorsque le champ est vide.</div>
+<div class="example-title">Retourner une valeur par défaut lorsque le champ est vide.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">opts = statset();
 statget(opts, 'TolX', 1e-6)</code></pre>

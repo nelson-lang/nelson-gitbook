@@ -1,12 +1,15 @@
 #import "nelson_help.typ": *
 
-- Analyse de donnees
+- Analyse de données
   - #nlink(<data_analysis:accumarray>)[accumarray]
   - #nlink(<data_analysis:allbetween>)[allbetween]
+  - #nlink(<data_analysis:allunique>)[allunique]
   - #nlink(<data_analysis:anymissing>)[anymissing]
+  - #nlink(<data_analysis:anynan>)[anynan]
   - #nlink(<data_analysis:bounds>)[bounds]
   - #nlink(<data_analysis:conv>)[conv]
   - #nlink(<data_analysis:conv2>)[conv2]
+  - #nlink(<data_analysis:convn>)[convn]
   - #nlink(<data_analysis:cummax>)[cummax]
   - #nlink(<data_analysis:cummin>)[cummin]
   - #nlink(<data_analysis:cumprod>)[cumprod]
@@ -24,6 +27,7 @@
   - #nlink(<data_analysis:ismembertol>)[ismembertol]
   - #nlink(<data_analysis:ismissing>)[ismissing]
   - #nlink(<data_analysis:issorted>)[issorted]
+  - #nlink(<data_analysis:isuniform>)[isuniform]
   - #nlink(<data_analysis:max>)[max]
   - #nlink(<data_analysis:min>)[min]
   - #nlink(<data_analysis:movmad>)[movmad]
@@ -36,6 +40,8 @@
   - #nlink(<data_analysis:movsum>)[movsum]
   - #nlink(<data_analysis:movvar>)[movvar]
   - #nlink(<data_analysis:normalize>)[normalize]
+  - #nlink(<data_analysis:numunique>)[numunique]
+  - #nlink(<data_analysis:paddata>)[paddata]
   - #nlink(<data_analysis:prod>)[prod]
   - #nlink(<data_analysis:rescale>)[rescale]
   - #nlink(<data_analysis:rmmissing>)[rmmissing]
@@ -48,6 +54,7 @@
   - #nlink(<data_analysis:subspace>)[subspace]
   - #nlink(<data_analysis:sum>)[sum]
   - #nlink(<data_analysis:summary>)[summary]
+  - #nlink(<data_analysis:trimdata>)[trimdata]
   - #nlink(<data_analysis:union>)[union]
   - #nlink(<data_analysis:unique>)[unique]
   - #nlink(<data_analysis:uniquetol>)[uniquetol]

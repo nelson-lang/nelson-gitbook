@@ -40,11 +40,11 @@ p = piechart(...)
 </tr>
 <tr>
 <td class="param-name">data</td>
-<td>Vecteur numerique des valeurs des secteurs. Les valeurs negatives, infinies et NaN sont ignorees pour l'affichage.</td>
+<td>Vecteur numérique des valeurs des secteurs. Les valeurs négatives, infinies et NaN sont ignorées pour l'affichage.</td>
 </tr>
 <tr>
 <td class="param-name">names</td>
-<td>Tableau de chaines, chaine de caracteres ou cellule de chaines utilisee comme noms des secteurs.</td>
+<td>Tableau de chaînes, chaîne de caractères ou cellule de chaînes utilisée comme noms des secteurs.</td>
 </tr>
 <tr>
 <td class="param-name">fig</td>
@@ -52,11 +52,11 @@ p = piechart(...)
 </tr>
 <tr>
 <td class="param-name">propertyName</td>
-<td>Nom de propriete du graphique.</td>
+<td>Nom de propriété du graphique.</td>
 </tr>
 <tr>
 <td class="param-name">propertyValue</td>
-<td>Valeur assignee a la propriete nommee.</td>
+<td>Valeur assignée à la propriété nommée.</td>
 </tr>
 </table>
 </div>
@@ -78,17 +78,17 @@ p = piechart(...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>piechart(data)</b> cree un objet graphique en secteurs dans la figure courante.</p>
-    <p>L'objet expose les proprietes de donnees, etiquettes, couleurs, traits, police, legende, visibilite, disposition et ordre d'affichage. Les valeurs affichees sont recalculees quand les donnees ou les proprietes d'affichage changent.</p>
-    <p><b>FaceColor</b> peut valoir <b>flat</b>, <b>none</b> ou une couleur RGB. <b>FaceAlpha</b>, <b>EdgeColor</b> et <b>LineWidth</b> modifient le rendu des secteurs. <b>Proportions</b>, <b>CategoryCounts</b>, <b>WedgeDisplayData</b> et <b>WedgeDisplayNames</b> sont des proprietes derivees en lecture seule.</p>
-    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.piechart.properties.html">proprietes de piechart</a> pour la liste complete des proprietes.</p>
+    <p><b>piechart(data)</b> crée un objet graphique en secteurs dans la figure courante.</p>
+    <p>L'objet expose les propriétés de données, étiquettes, couleurs, traits, police, légende, visibilité, disposition et ordre d'affichage. Les valeurs affichées sont recalculées quand les données ou les propriétés d'affichage changent.</p>
+    <p><b>FaceColor</b> peut valoir <b>flat</b>, <b>none</b> ou une couleur RGB. <b>FaceAlpha</b>, <b>EdgeColor</b> et <b>LineWidth</b> modifient le rendu des secteurs. <b>Proportions</b>, <b>CategoryCounts</b>, <b>WedgeDisplayData</b> et <b>WedgeDisplayNames</b> sont des propriétés dérivées en lecture seule.</p>
+    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.piechart.properties.html">proprietes de piechart</a> pour la liste complète des propriétés.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Graphique en secteurs avec etiquettes en pourcentage.</div>
+<div class="example-title">Graphique en secteurs avec étiquettes en pourcentage.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">figure('Color', [1 1 1]);
 p = piechart([1 2 3 4]);</code></pre>
@@ -97,7 +97,7 @@ p = piechart([1 2 3 4]);</code></pre>
 <img src="./piechart_1.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Secteurs nommes avec legende.</div>
+<div class="example-title">Secteurs nommés avec légende.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">figure('Color', [1 1 1]);
 p = piechart([4 3 2], ["A", "B", "C"], 'LegendVisible', 'on', ...

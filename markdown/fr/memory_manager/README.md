@@ -1,14 +1,14 @@
-# Fonctions du gestionnaire de memoire
+# Fonctions du gestionnaire de mémoire
 
 
     
-Le module Memory Manager fournit des outils pour gerer les variables et la memoire dans Nelson.
+Le module Memory Manager fournit des outils pour gérer les variables et la mémoire dans Nelson.
 
     
-Il prend en charge la creation, l'affectation, l'interrogation et la suppression de variables dans differentes portees, ainsi que la gestion des variables globales et persistantes.
+Il prend en charge la création, l'affectation, l'interrogation et la suppression de variables dans différentes portées, ainsi que la gestion des variables globales et persistantes.
 
     
-Le module permet aussi d'inspecter la memoire, de verrouiller des variables et d'enumerer le contenu de l'espace de travail.
+Le module permet aussi d'inspecter la mémoire, de verrouiller des variables et d'enumerer le contenu de l'espace de travail.
 
   
 

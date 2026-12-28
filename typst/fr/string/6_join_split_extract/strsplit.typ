@@ -2,7 +2,7 @@
 
 = strsplit <string:6_join_split_extract.strsplit>
 
-Decoupe un vecteur de caracteres aux delimiteurs.
+Découpe un vecteur de caractères aux délimiteurs.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Decoupe un vecteur de caracteres aux delimiteurs.
 
 == Description
 
-#strong[strsplit]; Decoupe un vecteur de caracteres aux delimiteurs.
+#strong[strsplit]; Découpe un vecteur de caractères aux délimiteurs.
 
 
 == Exemple

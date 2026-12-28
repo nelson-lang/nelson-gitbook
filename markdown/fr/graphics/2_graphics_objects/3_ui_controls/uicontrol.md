@@ -36,7 +36,7 @@ Créer un composant d'interface utilisateur.
 
  
 
-Voir [proprietes de uicontrol](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.uicontrol.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de uicontrol](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.uicontrol.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemples
 

@@ -104,6 +104,7 @@ go = patch(...)
       <b>patch('Faces', F, 'Vertices', V)</b> creates one or more polygons .</p>
     <p>
       <b>go = patch(...)</b> returns the handle <b>go</b> to the created patch object.</p>
+    <p>A face can be concave. When its outline crosses itself, a point is filled if a ray from it crosses the outline an odd number of times (even-odd rule): the center of a five-pointed star drawn in one stroke stays empty. NaN vertices split a face into separate outlines.</p>
     <p>See <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.patch.properties.html">patch properties</a> for the complete property list.</p>
 </div>
 </div>

@@ -1,6 +1,6 @@
 # asserts.istrue
 
-Verifie qu'une condition logique est vraie.
+Vérifie qu'une condition logique est vraie.
 
 ## 📝 Syntaxe
 
@@ -11,20 +11,20 @@ Verifie qu'une condition logique est vraie.
 
 ## 📥 Argument d'entrée
 
-- condition - Scalaire ou tableau logique a tester. Chaque entree doit etre true.
-- message - Message d'echec personnalise optionnel.
+- condition - Scalaire ou tableau logique à tester. Chaque entrée doit être true.
+- message - Message d'échec personnalisé optionnel.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-Forme methode de assert\_istrue. 
+Forme méthode de assert\_istrue. 
 
-Sans sortie, un echec leve une erreur. Avec sorties, la fonction retourne false et le message d'echec.
+Sans sortie, un échec lève une erreur. Avec sorties, la fonction retourne false et le message d'échec.
 
 ## 💡 Exemples
 

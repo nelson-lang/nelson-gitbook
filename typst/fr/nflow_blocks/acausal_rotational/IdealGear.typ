@@ -5,7 +5,7 @@
 
 #block-icon(image("IdealGear.svg"))
 
-Engrenage ideal phi\_a \= ratio phi\_b (fusion structurelle de noeuds, inertie repliee).
+Engrenage idéal phi\_a \= ratio phi\_b (fusion structurelle de noeuds, inertie repliée).
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Engrenage ideal phi\_a \= ratio phi\_b (fusion structurelle de noeuds, inertie r
 
 == Argument d'entrée
 
-/ broches physiques: 2 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Engrenage ideal phi\_a \= ratio phi\_b (fusion structurelle de noeuds, inertie r
 
 == Description
 
-Composant acausal (Rotation (acausal)). Engrenage ideal phi\_a \= ratio phi\_b (fusion structurelle de noeuds, inertie repliee).
+Composant acausal (Rotation (acausal)). Engrenage idéal phi\_a \= ratio phi\_b (fusion structurelle de noeuds, inertie repliée).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Rotation (acausal)], 
+  [Bibliothèque], [Rotation (acausal)], 
   [Type], [#raw("IdealGear");], 
-  [Libelle], [IdealGear], 
-  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [IdealGear], 
+  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

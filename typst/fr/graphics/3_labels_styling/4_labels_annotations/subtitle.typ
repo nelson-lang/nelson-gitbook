@@ -13,10 +13,10 @@ Ajouter un sous-titre.
 
 == Argument d'entrée
 
-/ text: Texte a afficher : vecteur de caracteres, chaine scalaire, tableau de chaines ou tableau de cellules de vecteurs de caracteres.
-/ target: Objet graphique axes ou tiled layout, ou tableau d'objets de la meme classe prise en charge.
-/ propertyName: Nom de propriete de l'objet sous-titre.
-/ propertyValue: Valeur de propriete de l'objet sous-titre.
+/ text: Texte à afficher : vecteur de caractères, chaîne scalaire, tableau de chaînes ou tableau de cellules de vecteurs de caractères.
+/ target: Objet graphique axes ou tiled layout, ou tableau d'objets de la même classe prise en charge.
+/ propertyName: Nom de propriété de l'objet sous-titre.
+/ propertyValue: Valeur de propriété de l'objet sous-titre.
 
 == Argument de sortie
 
@@ -24,19 +24,19 @@ Ajouter un sous-titre.
 
 == Description
 
-#strong[subtitle]; ajoute un sous-titre aux axes courants ou a la cible specifiee.
+#strong[subtitle]; ajoute un sous-titre aux axes courants ou a la cible spécifiée.
 
- Lorsque la cible possede deja un objet texte de sous-titre, #strong[subtitle]; met a jour et renvoie cet objet.
+ Lorsque la cible possède déjà un objet texte de sous-titre, #strong[subtitle]; met à jour et renvoie cet objet.
 
- Pour les cibles axes, le texte du sous-titre utilise les unites data et suit l'alignement horizontal du titre des axes.
+ Pour les cibles axes, le texte du sous-titre utilise les unités data et suit l'alignement horizontal du titre des axes.
 
- Pour les cibles tiled layout, l'objet renvoye expose les proprietes de texte de tiled layout.
+ Pour les cibles tiled layout, l'objet renvoye expose les propriétés de texte de tiled layout.
 
- Les tableaux de chaines et les tableaux de cellules de vecteurs de caracteres sont stockes comme plusieurs lignes de sous-titre.
+ Les tableaux de chaînes et les tableaux de cellules de vecteurs de caractères sont stockés comme plusieurs lignes de sous-titre.
 
- Les paires nom de propriete et valeur sont appliquees a l'objet sous-titre.
+ Les paires nom de propriété et valeur sont appliquées à l'objet sous-titre.
 
- La propriete #strong[Visible]; est heritee des axes parents lorsqu'un nouvel objet texte de sous-titre est cree.
+ La propriété #strong[Visible]; est héritée des axes parents lorsqu'un nouvel objet texte de sous-titre est créé.
 
 
 == Exemples
@@ -52,7 +52,7 @@ subtitle('Pente = 2, ordonnee a l''origine = 1');
 
 
 #align(center)[#image("subtitle.svg")]
-Definir les proprietes du sous-titre.
+Définir les propriétés du sous-titre.
 
 ``````matlab
 f = figure();

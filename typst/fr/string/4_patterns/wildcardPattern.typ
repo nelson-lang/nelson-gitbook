@@ -2,7 +2,7 @@
 
 = wildcardPattern <string:4_patterns.wildcardPattern>
 
-Motif pour le texte avec caracteres generiques.
+Motif pour le texte avec caractères génériques.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Motif pour le texte avec caracteres generiques.
 
 == Description
 
-#strong[wildcardPattern]; Motif pour le texte avec caracteres generiques.
+#strong[wildcardPattern]; Motif pour le texte avec caractères génériques.
 
 
 == Exemple

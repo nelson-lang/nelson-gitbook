@@ -2,7 +2,7 @@
 <html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
 <head>
 <meta charset="UTF-8">
-<title>rateTransition</title>
+<title>RateTransition</title>
 <link rel="stylesheet" href="../highlight.css">
 <link rel="stylesheet" href="../nelson_common.css">
 <script src="../nelson_help.js"></script><style>
@@ -18,12 +18,12 @@
             </style>
 </head>
 <body>
-<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">rateTransition</span></div></div>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">RateTransition</span></div></div>
 <div class="section syntax-section"><div class="subtitle">Resamples a signal at its own sample time (zero-order hold).</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntax</div>
-<pre class="syntax-block"><code class="language-matlab">Block type: rateTransition
+<pre class="syntax-block"><code class="language-matlab">Block type: RateTransition
 </code></pre>
 </div>
 <div class="section">
@@ -97,7 +97,7 @@
       
         <tr>
           <td>Block type</td>
-          <td>rateTransition</td>
+          <td>RateTransition</td>
         </tr>
         <tr>
           <td>Family</td>
@@ -116,7 +116,7 @@
   "id": "builtin.discrete",
   "title": "Discrete",
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-03-21",
@@ -127,9 +127,9 @@
   "builtin": true,
   "blocks": [
     {
-      "type": "zoh",
+      "type": "ZeroOrderHold",
       "label": "ZOH",
-      "icon": "zoh.svg",
+      "icon": "ZeroOrderHold.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -154,9 +154,14 @@
       "defaultParams": {
         "SampleTime": 0.1
       },
+      "paramSpecs": {
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "zoh.svg"
+        "src": "ZeroOrderHold.svg"
       }
     },
     {
@@ -187,14 +192,19 @@
       "defaultParams": {
         "SampleTime": 0.1
       },
+      "paramSpecs": {
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
         "src": "foh.svg"
       }
     },
     {
-      "type": "dtf",
-      "icon": "dtf.svg",
+      "type": "DiscreteTransferFcn",
+      "icon": "DiscreteTransferFcn.svg",
       "label": "Discrete TF",
       "phases": [
         "INIT",
@@ -227,18 +237,30 @@
         ],
         "SampleTime": 0.1
       },
+      "paramSpecs": {
+        "Numerator": {
+          "kind": "expression"
+        },
+        "Denominator": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "dtf.svg"
+        "src": "DiscreteTransferFcn.svg"
       }
     },
     {
-      "type": "ddelay",
-      "icon": "ddelay.svg",
+      "type": "Delay",
+      "icon": "Delay.svg",
       "label": "Discrete Delay",
       "phases": [
         "INIT",
         "OUTPUT",
+        "ALGEBRAIC",
         "UPDATE"
       ],
       "width": 80,
@@ -259,16 +281,119 @@
       ],
       "defaultParams": {
         "DelayLength": 1,
+        "DelayLengthSource": "Dialog",
+        "DelayLengthUpperLimit": 100,
+        "InitialCondition": 0,
+        "InitialConditionSource": "Dialog",
+        "ExternalReset": "None",
+        "ShowEnablePort": false,
         "SampleTime": 0.1
+      },
+      "paramSpecs": {
+        "DelayLength": {
+          "kind": "expression"
+        },
+        "DelayLengthSource": {
+          "kind": "enum",
+          "values": [
+            "Dialog",
+            "Input port"
+          ]
+        },
+        "DelayLengthUpperLimit": {
+          "kind": "expression"
+        },
+        "InitialCondition": {
+          "kind": "expression"
+        },
+        "InitialConditionSource": {
+          "kind": "enum",
+          "values": [
+            "Dialog",
+            "Input port"
+          ]
+        },
+        "ExternalReset": {
+          "kind": "enum",
+          "values": [
+            "None",
+            "Rising",
+            "Falling",
+            "Either",
+            "Level",
+            "Level hold"
+          ]
+        },
+        "ShowEnablePort": {
+          "kind": "boolean"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "image",
-        "src": "ddelay.svg"
+        "src": "Delay.svg"
       }
     },
     {
-      "type": "dstateSpace",
-      "icon": "dstateSpace.svg",
+      "type": "TappedDelayLine",
+      "label": "Tapped Delay",
+      "icon": "TappedDelayLine.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "NumDelays": 4,
+        "vinit": 0,
+        "DelayOrder": "Oldest",
+        "includeCurrent": false,
+        "samptime": -1
+      },
+      "paramSpecs": {
+        "NumDelays": {
+          "kind": "expression"
+        },
+        "vinit": {
+          "kind": "expression"
+        },
+        "DelayOrder": {
+          "kind": "enum",
+          "values": [
+            "Oldest",
+            "Newest"
+          ]
+        },
+        "includeCurrent": {
+          "kind": "boolean"
+        },
+        "samptime": {
+          "kind": "expression"
+        }
+      }
+    },
+    {
+      "type": "DiscreteStateSpace",
+      "icon": "DiscreteStateSpace.svg",
       "label": "Discrete State-Space",
       "phases": [
         "INIT",
@@ -298,15 +423,32 @@
         "D": 0,
         "SampleTime": 0.1
       },
+      "paramSpecs": {
+        "A": {
+          "kind": "expression"
+        },
+        "B": {
+          "kind": "expression"
+        },
+        "C": {
+          "kind": "expression"
+        },
+        "D": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "dstateSpace.svg"
+        "src": "DiscreteStateSpace.svg"
       }
     },
     {
-      "type": "unitDelay",
+      "type": "UnitDelay",
       "label": "Unit Delay",
-      "icon": "unitDelay.svg",
+      "icon": "UnitDelay.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -331,9 +473,14 @@
       "defaultParams": {
         "InitialCondition": 0
       },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/unitDelay.svg",
+        "src": "exports/UnitDelay.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -343,9 +490,9 @@
       }
     },
     {
-      "type": "rateTransition",
+      "type": "RateTransition",
       "label": "Rate Transition",
-      "icon": "rateTransition.svg",
+      "icon": "RateTransition.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -371,9 +518,17 @@
         "OutPortSampleTime": -1,
         "InitialCondition": 0
       },
+      "paramSpecs": {
+        "OutPortSampleTime": {
+          "kind": "expression"
+        },
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/rateTransition.svg",
+        "src": "exports/RateTransition.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -383,9 +538,9 @@
       }
     },
     {
-      "type": "difference",
+      "type": "Difference",
       "label": "Difference",
-      "icon": "difference.svg",
+      "icon": "Difference.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -410,9 +565,14 @@
       "defaultParams": {
         "ICPrevInput": 0
       },
+      "paramSpecs": {
+        "ICPrevInput": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/difference.svg",
+        "src": "exports/Difference.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -422,9 +582,9 @@
       }
     },
     {
-      "type": "detectChange",
+      "type": "DetectChange",
       "label": "Detect Change",
-      "icon": "detectChange.svg",
+      "icon": "DetectChange.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -449,9 +609,14 @@
       "defaultParams": {
         "InitialCondition": 0
       },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/detectChange.svg",
+        "src": "exports/DetectChange.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -461,9 +626,9 @@
       }
     },
     {
-      "type": "detectIncrease",
+      "type": "DetectIncrease",
       "label": "Detect Increase",
-      "icon": "detectIncrease.svg",
+      "icon": "DetectIncrease.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -488,9 +653,14 @@
       "defaultParams": {
         "InitialCondition": 0
       },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/detectIncrease.svg",
+        "src": "exports/DetectIncrease.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -500,9 +670,9 @@
       }
     },
     {
-      "type": "detectDecrease",
+      "type": "DetectDecrease",
       "label": "Detect Decrease",
-      "icon": "detectDecrease.svg",
+      "icon": "DetectDecrease.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -527,9 +697,14 @@
       "defaultParams": {
         "InitialCondition": 0
       },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/detectDecrease.svg",
+        "src": "exports/DetectDecrease.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -539,9 +714,9 @@
       }
     },
     {
-      "type": "risingEdge",
+      "type": "DetectRisePositive",
       "label": "Rising Edge",
-      "icon": "risingEdge.svg",
+      "icon": "DetectRisePositive.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -565,12 +740,17 @@
       ],
       "defaultParams": {
         "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
       }
     },
     {
-      "type": "fallingEdge",
+      "type": "DetectFallNegative",
       "label": "Falling Edge",
-      "icon": "fallingEdge.svg",
+      "icon": "DetectFallNegative.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -594,12 +774,399 @@
       ],
       "defaultParams": {
         "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      }
+    },
+    {
+      "type": "Memory",
+      "label": "Memory",
+      "icon": "Memory.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialCondition": 0,
+        "InheritSampleTime": false
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        },
+        "InheritSampleTime": {
+          "kind": "boolean"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Memory.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DiscreteIntegrator",
+      "label": "Discrete-Time Integrator",
+      "icon": "DiscreteIntegrator.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "IntegratorMethod": "Integration: Forward Euler",
+        "gainval": 1,
+        "InitialCondition": 0,
+        "InitialConditionSource": "internal",
+        "ExternalReset": "none",
+        "LimitOutput": false,
+        "UpperSaturationLimit": "inf",
+        "LowerSaturationLimit": "-inf",
+        "ShowSaturationPort": false,
+        "ShowStatePort": false,
+        "SampleTime": 1
+      },
+      "paramSpecs": {
+        "IntegratorMethod": {
+          "kind": "enum",
+          "values": [
+            "Integration: Forward Euler",
+            "Integration: Backward Euler",
+            "Integration: Trapezoidal",
+            "Accumulation: Forward Euler",
+            "Accumulation: Backward Euler",
+            "Accumulation: Trapezoidal"
+          ]
+        },
+        "gainval": {
+          "kind": "expression"
+        },
+        "InitialCondition": {
+          "kind": "expression"
+        },
+        "InitialConditionSource": {
+          "kind": "enum",
+          "values": [
+            "internal",
+            "external"
+          ]
+        },
+        "ExternalReset": {
+          "kind": "enum",
+          "values": [
+            "none",
+            "rising",
+            "falling",
+            "either",
+            "level",
+            "sampled level"
+          ]
+        },
+        "LimitOutput": {
+          "kind": "boolean"
+        },
+        "UpperSaturationLimit": {
+          "kind": "expression"
+        },
+        "LowerSaturationLimit": {
+          "kind": "expression"
+        },
+        "ShowSaturationPort": {
+          "kind": "boolean"
+        },
+        "ShowStatePort": {
+          "kind": "boolean"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DiscreteIntegrator.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DiscreteDerivative",
+      "label": "Discrete Derivative",
+      "icon": "DiscreteDerivative.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "gainval": 1,
+        "ICPrevScaledInput": 0,
+        "SampleTime": -1
+      },
+      "paramSpecs": {
+        "gainval": {
+          "kind": "expression"
+        },
+        "ICPrevScaledInput": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DiscreteDerivative.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DiscreteFilter",
+      "label": "Discrete Filter",
+      "icon": "DiscreteFilter.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Numerator": [
+          1
+        ],
+        "Denominator": [
+          1,
+          0.5
+        ],
+        "InitialStates": 0,
+        "SampleTime": -1
+      },
+      "paramSpecs": {
+        "Numerator": {
+          "kind": "expression"
+        },
+        "Denominator": {
+          "kind": "expression"
+        },
+        "InitialStates": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DiscreteFilter.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DiscreteFir",
+      "label": "Discrete FIR Filter",
+      "icon": "DiscreteFir.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Coefficients": [
+          0.5,
+          0.5
+        ],
+        "InitialStates": 0,
+        "SampleTime": -1
+      },
+      "paramSpecs": {
+        "Coefficients": {
+          "kind": "expression"
+        },
+        "InitialStates": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DiscreteFir.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "DiscreteZeroPole",
+      "label": "Discrete Zero-Pole",
+      "icon": "DiscreteZeroPole.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Zeros": [
+          1
+        ],
+        "Poles": [
+          0,
+          0.5
+        ],
+        "Gain": 1,
+        "SampleTime": -1
+      },
+      "paramSpecs": {
+        "Zeros": {
+          "kind": "expression"
+        },
+        "Poles": {
+          "kind": "expression"
+        },
+        "Gain": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DiscreteZeroPole.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
       }
     }
   ]
 }
 </code></pre></details>
-    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/discrete/rateTransition.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/discrete/RateTransition.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
 // Copyright (c) 2016-present Allan CORNET (Nelson)
 //=============================================================================
 // This file is part of Nelson.
@@ -704,7 +1271,7 @@ Nelson::NFlow::handleRateTransition(SimCtx&amp; ctx, const Block&amp; b, Phase p
     return false;
 }
 //=============================================================================
-// Single language-parameterized emitter (CodegenLang), the zoh shape: a held
+// Single language-parameterized emitter (CodegenLang), the ZeroOrderHold shape: a held
 // sample with time-based self-scheduling on OutPortSampleTime. The tick samples
 // FIRST and the output answers with what it just sampled, as in the simulator.
 // OutPortSampleTime &lt;= the base step (or the default -1 = inherit) samples every
@@ -769,7 +1336,7 @@ Nelson::NFlow::getCodeGenRustRateTransition()
 <div class="section-title">
 <span class="syntax-icon">🔗</span>See Also</div>
 <div>
-<a class="see-also-link" href="../../nflow_blocks/discrete/unitDelay.html">unitDelay</a><a class="see-also-link" href="../../nflow_blocks/discrete/zoh.html">zoh</a>
+<a class="see-also-link" href="../../nflow_blocks/discrete/UnitDelay.html">UnitDelay</a><a class="see-also-link" href="../../nflow_blocks/discrete/ZeroOrderHold.html">ZeroOrderHold</a>
 </div>
 </div>
 <div class="section">

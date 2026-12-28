@@ -19,17 +19,17 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">tutoriel masse implicite edo</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Resoudre des problemes EDO avec matrice de masse ou forme implicite.</div></div>
+<div class="section syntax-section"><div class="subtitle">Résoudre des problèmes EDO avec matrice de masse ou forme implicite.</div></div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Utilisez l'option <b>Mass</b> quand le systeme est ecrit <b>M(t,y)y'=f(t,y)</b>. Une matrice constante, un scalaire ou un handle de fonction peut definir la matrice de masse.</p>
+    <p>Utilisez l'option <b>Mass</b> quand le système est écrit <b>M(t,y)y'=f(t,y)</b>. Une matrice constante, un scalaire ou un handle de fonction peut définir la matrice de masse.</p>
     <table style="width:100%">
   <tr>
-<th>Forme du probleme</th>
-<th>Entree</th>
-<th>Donnees requises</th>
+<th>Forme du problème</th>
+<th>Entrée</th>
+<th>Données requises</th>
 </tr>
   <tr>
 <td><b>M(t,y)y' = f(t,y)</b></td>
@@ -48,10 +48,10 @@
 <td>
 <b>ode</b> avec <b>EquationType</b>
 </td>
-<td>Fonction residuelle, valeur initiale et pente initiale optionnelle.</td>
+<td>Fonction résiduelle, valeur initiale et pente initiale optionnelle.</td>
 </tr>
 </table>
-    <p>Utilisez <b>ode15i</b> pour les equations residuelles implicites <b>F(t,y,yp)=0</b>. La forme fonction utilise la valeur initiale et la pente initiale fournies. Dans le workflow objet, <b>ComputeConsistentInitialConditions</b> peut ajuster la pente initiale en gardant la valeur initiale fixe.</p>
+    <p>Utilisez <b>ode15i</b> pour les équations résiduelles implicites <b>F(t,y,yp)=0</b>. La forme fonction utilise la valeur initiale et la pente initiale fournies. Dans le workflow objet, <b>ComputeConsistentInitialConditions</b> peut ajuster la pente initiale en gardant la valeur initiale fixe.</p>
   </div>
 </div>
 <div class="section">
@@ -66,7 +66,7 @@
 </div>
 </div>
 <div class="example">
-<div class="example-title">Equation residuelle implicite.</div>
+<div class="example-title">Équation résiduelle implicite.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = @(t,y,yp) yp + y;
 [t, y] = ode15i(f, [0 1], 1, -1)</code></pre>

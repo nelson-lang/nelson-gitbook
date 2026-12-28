@@ -1,6 +1,6 @@
 # rayllike
 
-Log-vraisemblance negative Rayleigh
+Log-vraisemblance négative Rayleigh
 
 ## 📝 Syntaxe
 
@@ -9,20 +9,20 @@ Log-vraisemblance negative Rayleigh
 
 ## 📥 Argument d'entrée
 
-- b - scalaire positif : parametre d'echelle.
-- x - tableau reel non negatif fini non vide : donnees d'echantillon.
-- censoring - tableau contenant les valeurs 0 ou 1 : indicateurs de censure a droite.
-- freq - tableau de valeurs finies non negatives : frequences des observations.
+- b - scalaire positif : paramètre d'échelle.
+- x - tableau réel non négatif fini non vide : données d'échantillon.
+- censoring - tableau contenant les valeurs 0 ou 1 : indicateurs de censure à droite.
+- freq - tableau de valeurs finies non négatives : fréquences des observations.
 
 ## 📤 Argument de sortie
 
-- nlogL - scalaire : log-vraisemblance negative.
-- avar - scalaire : variance approchee.
+- nlogL - scalaire : log-vraisemblance négative.
+- avar - scalaire : variance approchée.
 
 ## 📄 Description
 
 
-<b>rayllike</b> evalue la log-vraisemblance negative de la distribution Rayleigh.
+<b>rayllike</b> évalue la log-vraisemblance négative de la distribution Rayleigh.
 
 ## 💡 Exemple
 

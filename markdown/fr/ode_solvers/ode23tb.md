@@ -1,6 +1,6 @@
 # ode23tb
 
-Entree de solveur EDO raide.
+Entrée de solveur EDO raide.
 
 ## 📝 Syntaxe
 
@@ -9,14 +9,14 @@ Entree de solveur EDO raide.
 ## 📄 Description
 
 
-<b>ode23tb</b> fournit une interface de solveur raide avec le moteur adaptatif partage. 
+<b>ode23tb</b> fournit une interface de solveur raide avec le moteur adaptatif partagé. 
 
-| Element | Details | 
+| Élément | Détails | 
 | --- | --- | 
-| Forme du probleme | **y' = f(t,y)**, avec valeur initiale **y0**. | 
-| Entrees | **odefun**, **tspan**, **y0**, et options creees avec **odeset**. | 
+| Forme du problème | **y' = f(t,y)**, avec valeur initiale **y0**. | 
+| Entrées | **odefun**, **tspan**, **y0**, et options créées avec **odeset**. | 
 | Sorties | **[t,y]** pour les tableaux ou **sol** pour une structure compatible avec **deval** et **odextend**. | 
-| Evenements | Les options **Events** renseignent **te**, **ye** et **ie** ou les champs **xe**, **ye** et **ie** de la structure. | 
+| Événements | Les options **Events** renseignent **te**, **ye** et **ie** ou les champs **xe**, **ye** et **ie** de la structure. | 
 
 
 

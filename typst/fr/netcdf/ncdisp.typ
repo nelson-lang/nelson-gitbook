@@ -2,7 +2,7 @@
 
 = ncdisp <netcdf:ncdisp>
 
-Affiche le contenu d'une source de donnees netCDF.
+Affiche le contenu d'une source de données netCDF.
 
 == Syntaxe
 
@@ -12,9 +12,9 @@ Affiche le contenu d'une source de donnees netCDF.
 
 == Argument d'entrée
 
-/ filename: Chemin du fichier netCDF a creer, ouvrir ou modifier.
+/ filename: Chemin du fichier netCDF à créer, ouvrir ou modifier.
 / location: Chemin de groupe, de variable ou d'attribut dans la source netCDF.
-/ mode: Mode numerique construit avec les constantes netCDF lorsque necessaire.
+/ mode: Mode numérique construit avec les constantes netCDF lorsque nécessaire.
 
 == Argument de sortie
 

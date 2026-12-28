@@ -18,6 +18,7 @@
     - #nlink(<statistics:1_descriptive_statistics_visualization.ksdensity>)[ksdensity]
     - #nlink(<statistics:1_descriptive_statistics_visualization.kurtosis>)[kurtosis]
     - #nlink(<statistics:1_descriptive_statistics_visualization.mad>)[mad]
+    - #nlink(<statistics:1_descriptive_statistics_visualization.mape>)[mape]
     - #nlink(<statistics:1_descriptive_statistics_visualization.mean>)[mean]
     - #nlink(<statistics:1_descriptive_statistics_visualization.median>)[median]
     - #nlink(<statistics:1_descriptive_statistics_visualization.mode>)[mode]
@@ -34,6 +35,7 @@
     - #nlink(<statistics:1_descriptive_statistics_visualization.qqplot>)[qqplot]
     - #nlink(<statistics:1_descriptive_statistics_visualization.quantile>)[quantile]
     - #nlink(<statistics:1_descriptive_statistics_visualization.range>)[range]
+    - #nlink(<statistics:1_descriptive_statistics_visualization.rmse>)[rmse]
     - #nlink(<statistics:1_descriptive_statistics_visualization.skewness>)[skewness]
     - #nlink(<statistics:1_descriptive_statistics_visualization.std>)[std]
     - #nlink(<statistics:1_descriptive_statistics_visualization.tabulate>)[tabulate]
@@ -42,7 +44,7 @@
     - #nlink(<statistics:1_descriptive_statistics_visualization.trimmean>)[trimmean]
     - #nlink(<statistics:1_descriptive_statistics_visualization.var>)[var]
     - #nlink(<statistics:1_descriptive_statistics_visualization.zscore>)[zscore]
-  - Distributions de probabilites
+  - Distributions de probabilités
     - #nlink(<statistics:2_probability_distributions.betacdf>)[betacdf]
     - #nlink(<statistics:2_probability_distributions.betafit>)[betafit]
     - #nlink(<statistics:2_probability_distributions.betainv>)[betainv]
@@ -164,7 +166,7 @@
     - #nlink(<statistics:2_probability_distributions.wblpdf>)[wblpdf]
     - #nlink(<statistics:2_probability_distributions.wblrnd>)[wblrnd]
     - #nlink(<statistics:2_probability_distributions.wblstat>)[wblstat]
-  - Tests d hypotheses
+  - Tests d hypothèses
     - #nlink(<statistics:3_hypothesis_tests.adtest>)[adtest]
     - #nlink(<statistics:3_hypothesis_tests.ansaribradley>)[ansaribradley]
     - #nlink(<statistics:3_hypothesis_tests.chi2gof>)[chi2gof]
@@ -188,7 +190,7 @@
   - ANOVA
     - #nlink(<statistics:4_anova.anova1>)[anova1]
     - #nlink(<statistics:4_anova.anova2>)[anova2]
-  - Regression
+  - Régression
     - #nlink(<statistics:5_regression.GeneralizedLinearModel>)[GeneralizedLinearModel]
     - #nlink(<statistics:5_regression.LinearModel>)[LinearModel]
     - #nlink(<statistics:5_regression.RegressionEnsemble>)[RegressionEnsemble]
@@ -228,7 +230,7 @@
     - #nlink(<statistics:6_classification.fitcsvm>)[fitcsvm]
     - #nlink(<statistics:6_classification.fitctree>)[fitctree]
     - #nlink(<statistics:6_classification.grp2idx>)[grp2idx]
-  - Regroupement et detection d anomalies
+  - Regroupement et détection d anomalies
     - #nlink(<statistics:7_clustering_anomaly_detection.KDTreeSearcher>)[KDTreeSearcher]
     - #nlink(<statistics:7_clustering_anomaly_detection.cluster>)[cluster]
     - #nlink(<statistics:7_clustering_anomaly_detection.clusterdata>)[clusterdata]
@@ -257,7 +259,7 @@
     - #nlink(<statistics:7_clustering_anomaly_detection.silhouette>)[silhouette]
     - #nlink(<statistics:7_clustering_anomaly_detection.spectralcluster>)[spectralcluster]
     - #nlink(<statistics:7_clustering_anomaly_detection.squareform>)[squareform]
-  - Reduction de dimension et selection de variables
+  - Réduction de dimension et sélection de variables
     - #nlink(<statistics:8_dimension_reduction_feature_selection.cmdscale>)[cmdscale]
     - #nlink(<statistics:8_dimension_reduction_feature_selection.factoran>)[factoran]
     - #nlink(<statistics:8_dimension_reduction_feature_selection.mdscale>)[mdscale]
@@ -269,7 +271,7 @@
     - #nlink(<statistics:8_dimension_reduction_feature_selection.relieff>)[relieff]
     - #nlink(<statistics:8_dimension_reduction_feature_selection.rotatefactors>)[rotatefactors]
     - #nlink(<statistics:8_dimension_reduction_feature_selection.sequentialfs>)[sequentialfs]
-  - Plans d experiences
+  - Plans d expériences
     - #nlink(<statistics:9_design_of_experiments.candexch>)[candexch]
     - #nlink(<statistics:9_design_of_experiments.candgen>)[candgen]
     - #nlink(<statistics:9_design_of_experiments.cordexch>)[cordexch]

@@ -1,6 +1,6 @@
 # betafit
 
-Estimation des parametres beta
+Estimation des paramètres beta
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Estimation des parametres beta
 
 ## 📥 Argument d'entrée
 
-- x - vecteur ou matrice reel non vide de valeurs finies dans l'intervalle ouvert (0, 1) : donnees observees.
-- alpha - scalaire dans l'intervalle [0, 1] : niveau de signification. La valeur par defaut est 0.05.
+- x - vecteur ou matrice réel non vide de valeurs finies dans l'intervalle ouvert (0, 1) : données observées.
+- alpha - scalaire dans l'intervalle [0, 1] : niveau de signification. La valeur par défaut est 0.05.
 
 ## 📤 Argument de sortie
 
-- phat - tableau : estimations des parametres de forme de la loi beta.
+- phat - tableau : estimations des paramètres de forme de la loi beta.
 - pci - tableau : intervalles de confiance des estimations.
 
 ## 📄 Description
 
 
-<b>betafit</b> estime les deux parametres de forme de la loi beta.
+<b>betafit</b> estime les deux paramètres de forme de la loi beta.
 
 ## 💡 Exemple
 

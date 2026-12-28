@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">residue</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Decomposition en fractions simples (residus)</div></div>
+<div class="section syntax-section"><div class="subtitle">Décomposition en fractions simples (résidus)</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -37,19 +37,19 @@
 </tr>
 <tr>
 <td class="param-name">b</td>
-<td>vecteur : coefficients du polynome numerateur.</td>
+<td>vecteur : coefficients du polynôme numérateur.</td>
 </tr>
 <tr>
 <td class="param-name">a</td>
-<td>vecteur : coefficients du polynome denominateur.</td>
+<td>vecteur : coefficients du polynôme dénominateur.</td>
 </tr>
 <tr>
 <td class="param-name">r</td>
-<td>vecteur colonne : residus.</td>
+<td>vecteur colonne : résidus.</td>
 </tr>
 <tr>
 <td class="param-name">p</td>
-<td>vecteur colonne : poles.</td>
+<td>vecteur colonne : pôles.</td>
 </tr>
 <tr>
 <td class="param-name">k</td>
@@ -67,11 +67,11 @@
 </tr>
 <tr>
 <td class="param-name">r</td>
-<td>vecteur colonne : residus.</td>
+<td>vecteur colonne : résidus.</td>
 </tr>
 <tr>
 <td class="param-name">p</td>
-<td>vecteur colonne : poles.</td>
+<td>vecteur colonne : pôles.</td>
 </tr>
 <tr>
 <td class="param-name">k</td>
@@ -84,11 +84,11 @@
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>residue</b> calcule la decomposition en fractions simples du rapport de deux polynomes b(s) / a(s).</p>
-    <p>Avec deux entrees, la fonction retourne les residus r, les poles p et le terme direct k tels que</p>
+      <b>residue</b> calcule la décomposition en fractions simples du rapport de deux polynômes b(s) / a(s).</p>
+    <p>Avec deux entrées, la fonction retourne les résidus r, les pôles p et le terme direct k tels que</p>
     <p>b(s) / a(s) = r(1) / (s - p(1)) + ... + r(n) / (s - p(n)) + k(s).</p>
-    <p>Pour un pole de multiplicite m repete dans p, les termes correspondants sont r(j) / (s - p) ^ 1, ..., r(j + m - 1) / (s - p) ^ m.</p>
-    <p>Avec trois entrees, <b>residue</b> effectue l'operation inverse et retourne le numerateur b et le denominateur a de la fraction rationnelle equivalente.</p>
+    <p>Pour un pôle de multiplicité m répète dans p, les termes correspondants sont r(j) / (s - p) ^ 1, ..., r(j + m - 1) / (s - p) ^ m.</p>
+    <p>Avec trois entrées, <b>residue</b> effectue l'opération inverse et retourne le numérateur b et le dénominateur a de la fraction rationnelle équivalente.</p>
   </div>
 </div>
 <div class="section">

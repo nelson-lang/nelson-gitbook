@@ -18,13 +18,13 @@ Le module Fichiers et Dossiers fournit des outils pour gérer les fichiers, rép
 - #nlink(<files_folders_functions:filesep>)[filesep]: Renvoie le caractère séparateur de fichiers pour la plateforme courante.
 - #nlink(<files_folders_functions:fullfile>)[fullfile]: Construit un nom de fichier complet à partir de ses parties.
 - #nlink(<files_folders_functions:fullpath>)[fullpath]: Renvoie le chemin absolu canonique.
-- #nlink(<files_folders_functions:genpath>)[genpath]: Genere une chaine de chemin recursive.
+- #nlink(<files_folders_functions:genpath>)[genpath]: Génère une chaîne de chemin récursive.
 - #nlink(<files_folders_functions:isdir>)[isdir]: Retourne vrai si l'argument est un répertoire.
 - #nlink(<files_folders_functions:isfile>)[isfile]: Retourne vrai si l'argument est un fichier.
 - #nlink(<files_folders_functions:isfolder>)[isfolder]: Retourne vrai si l'argument est un répertoire.
 - #nlink(<files_folders_functions:ls>)[ls]: Liste le contenu d'un répertoire.
 - #nlink(<files_folders_functions:mkdir>)[mkdir]: Crée un nouveau répertoire.
-- #nlink(<files_folders_functions:movefile>)[movefile]: Deplace un fichier ou un dossier.
+- #nlink(<files_folders_functions:movefile>)[movefile]: Déplace un fichier ou un dossier.
 - #nlink(<files_folders_functions:pathsep>)[pathsep]: Renvoie le caractère séparateur de chemins pour la plateforme courante.
 - #nlink(<files_folders_functions:pwd>)[pwd]: Renvoie le répertoire courant.
 - #nlink(<files_folders_functions:relativepath>)[relativepath]: Renvoie le chemin relatif d'un chemin actuel vers un chemin cible.

@@ -2,7 +2,7 @@
 
 = bandpower <signal_processing:2_measurements_feature_extraction.bandpower>
 
-Estime la puissance d'un signal dans une bande de frequences.
+Estime la puissance d'un signal dans une bande de fréquences.
 
 == Syntaxe
 
@@ -13,18 +13,18 @@ Estime la puissance d'un signal dans une bande de frequences.
 
 == Argument d'entrée
 
-/ X: signal temporel d'entree.
-/ Fs: frequence d'echantillonnage.
-/ freqRange: intervalle de frequences a deux elements.
-/ Pxx, F: estimation de densite spectrale de puissance et vecteur de frequences associe.
+/ X: signal temporel d'entrée.
+/ Fs: fréquence d'échantillonnage.
+/ freqRange: intervalle de fréquences a deux éléments.
+/ Pxx, F: estimation de densité spectrale de puissance et vecteur de fréquences associé.
 
 == Argument de sortie
 
-/ P: puissance moyenne estimee.
+/ P: puissance moyenne estimée.
 
 == Description
 
-#strong[bandpower]; calcule la puissance temporelle moyenne ou integre une estimation PSD par approximation rectangulaire. Pour les mesures de bande depuis un signal temporel, un periodogramme fenetre par Hamming de longueur egale a l'entree est utilise.
+#strong[bandpower]; calcule la puissance temporelle moyenne ou intègre une estimation PSD par approximation rectangulaire. Pour les mesures de bande depuis un signal temporel, un périodogramme fenêtre par Hamming de longueur égale à l'entrée est utilisé.
 
 
 == Exemple

@@ -1,6 +1,6 @@
 # timetable
 
-Creer une timetable a partir de variables et de temps de lignes.
+Créer une timetable à partir de variables et de temps de lignes.
 
 ## 📝 Syntaxe
 
@@ -10,7 +10,7 @@ Creer une timetable a partir de variables et de temps de lignes.
 
 ## 📥 Argument d'entrée
 
-- rowTimes - Vecteur datetime ou duration utilise comme temps de lignes.
+- rowTimes - Vecteur datetime ou duration utilisé comme temps de lignes.
 - var1, ..., varN - Variables avec une ligne par temps de ligne.
 
 ## 📤 Argument de sortie
@@ -20,11 +20,13 @@ Creer une timetable a partir de variables et de temps de lignes.
 ## 📄 Description
 
 
-<b>timetable</b> cree une timetable, un objet tabulaire dont les lignes sont identifiees par des temps. 
+<b>timetable</b> crée une timetable, un objet tabulaire dont les lignes sont identifiées par des temps. 
 
-Les temps de lignes peuvent etre fournis comme premier argument ou avec l'argument nom-valeur <b>'RowTimes'</b>. 
+Les temps de lignes peuvent être fournis comme premier argument ou avec l'argument nom-valeur <b>'RowTimes'</b>. 
 
-Les noms de variables, noms de dimensions, description, donnees utilisateur et proprietes personnalisees sont stockes dans <b>TT.Properties</b>.
+Les noms de variables, noms de dimensions, description, données utilisateur et propriétés personnalisées sont stockés dans <b>TT.Properties</b>. 
+
+Les temps de ligne peuvent aussi être des nombres réels <b>double</b> ou <b>single</b> (distance, profondeur, ...), donnés par l'argument nom-valeur <b>RowTimes</b>, ou produits par un <b>StartTime</b> ou un <b>TimeStep</b> numérique (<b>timetable(x, 'SampleRate', 100, 'StartTime', 1)</b> donne 1, 1.01, 1.02, ...). Un indice numérique reste une position de ligne : utilisez <b>labels</b> pour sélectionner les lignes par leurs temps de ligne numériques (<b>TT(labels(3), :)</b>). Le premier argument positionnel doit rester un vecteur datetime ou duration.
 
 ## 💡 Exemple
 

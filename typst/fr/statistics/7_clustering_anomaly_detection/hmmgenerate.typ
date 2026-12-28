@@ -2,7 +2,7 @@
 
 = hmmgenerate <statistics:7_clustering_anomaly_detection.hmmgenerate>
 
-Genere une sequence de Markov cachee discrete.
+Génère une séquence de Markov cachée discrète.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Genere une sequence de Markov cachee discrete.
 
 == Description
 
-#strong[hmmgenerate]; genere des symboles et des etats a partir de matrices de transition et d'emission.
+#strong[hmmgenerate]; génère des symboles et des états à partir de matrices de transition et d'émission.
 
 
 == Exemple

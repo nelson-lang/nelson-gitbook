@@ -1,6 +1,6 @@
 # convertContainedStringsToChars
 
-Convertit les tableaux de chaines contenus en vecteurs de caracteres.
+Convertit les tableaux de chaînes contenus en vecteurs de caractères.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Convertit les tableaux de chaines contenus en vecteurs de caracteres.
 ## 📄 Description
 
 
-<b>convertContainedStringsToChars</b> Convertit les tableaux de chaines contenus en vecteurs de caracteres.
+<b>convertContainedStringsToChars</b> Convertit les tableaux de chaînes contenus en vecteurs de caractères.
 
 ## 💡 Exemple
 

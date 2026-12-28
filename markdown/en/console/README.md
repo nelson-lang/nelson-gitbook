@@ -17,5 +17,6 @@ These features allow scripts and applications to communicate directly with the u
 - [clc](clc.md) - Clear Command Window.
 - [consolebox](consolebox.md) - Displays or hides the Windows terminal associated with the Nelson session.
 - [input](input.md) - Display prompt and wait for user input.
+- [more](more.md) - Display long output one page at a time.
 - [terminal_size](terminal_size.md) - Query the size of the terminal window.
 

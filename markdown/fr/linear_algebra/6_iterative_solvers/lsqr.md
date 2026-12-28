@@ -1,6 +1,6 @@
 # lsqr
 
-Methode LSQR pour equations sparse et moindres carres.
+Méthode LSQR pour équations sparse et moindres carrés.
 
 ## 📝 Syntaxe
 
@@ -11,34 +11,34 @@ Methode LSQR pour equations sparse et moindres carres.
 
 ## 📥 Argument d'entrée
 
-- A - une matrice sparse flottante reelle ou complexe.
-- b - un vecteur second membre flottant reel ou complexe.
-- tol - tolerance de convergence scalaire reelle finie. La valeur par defaut est 1e-6.
-- maxit - nombre maximal d'iterations, entier positif ou nul.
-- M1, M2 - preconditionneurs a droite optionnels : matrices carrees sparse ou pleines, vecteurs diagonaux ou handles de fonction. Les handles de fonction doivent accepter un vecteur et un indicateur de transposition.
+- A - une matrice réelle ou complexe single ou double, creuse ou pleine, ou un pointeur de fonction : <b>afun(x, 'notransp')</b> renvoie <b>A\*x</b> et <b>afun(x, 'transp')</b> renvoie <b>A'\*x</b>.
+- b - un vecteur second membre flottant réel ou complexe.
+- tol - tolérance de convergence scalaire réelle finie. La valeur par défaut est 1e-6.
+- maxit - nombre maximal d'itérations, entier positif ou nul.
+- M1, M2 - préconditionneurs à droite optionnels : matrices carrées sparse ou pleines, vecteurs diagonaux ou handles de fonction. Les handles de fonction doivent accepter un vecteur et un indicateur de transposition.
 - x0 - vecteur initial optionnel.
 
 ## 📤 Argument de sortie
 
-- x - vecteur solution calcule.
-- flag - 0 si la convergence est atteinte, 1 si maxit est atteint, 4 en cas de rupture numerique.
-- relres - norme relative du residu.
-- iter - nombre d'iterations.
-- resvec - historique des normes de residu.
-- lsvec - historique estime du residu moindres carres.
+- x - vecteur solution calculé.
+- flag - 0 si la convergence est atteinte, 1 si maxit est atteint, 4 en cas de rupture numérique.
+- relres - norme relative du résidu.
+- iter - nombre d'itérations.
+- resvec - historique des normes de résidu.
+- lsvec - historique estime du résidu moindres carrés.
 
 ## 📄 Description
 
 
-<b>lsqr</b> resout des equations sparse et des problemes de moindres carres avec une methode de bidiagonalisation de Lanczos. 
+<b>lsqr</b> résout des équations sparse et des problèmes de moindres carrés avec une méthode de bidiagonalisation de Lanczos. 
 
-La methode prend en charge les matrices sparse double, single, double complexes et single complexes, carrees ou rectangulaires. 
+La méthode prend en charge les matrices sparse double, single, double complexes et single complexes, carrées ou rectangulaires. 
 
-<b>M1</b> et <b>M2</b> sont des preconditionneurs a droite. Ils peuvent etre des vecteurs diagonaux, des matrices carrees sparse ou pleines, ou des handles de fonction acceptant un vecteur et l'indicateur de transposition <b>'notransp'</b> ou <b>'transp'</b>. 
+<b>M1</b> et <b>M2</b> sont des préconditionneurs à droite. Ils peuvent être des vecteurs diagonaux, des matrices carrées sparse ou pleines, ou des handles de fonction acceptant un vecteur et l'indicateur de transposition <b>'notransp'</b> ou <b>'transp'</b>. 
 
-<b>resvec</b> stocke les normes de residu et <b>lsvec</b> stocke les normes des residus des equations normales a chaque iteration. 
+<b>resvec</b> stocke les normes de résidu et <b>lsvec</b> stocke les normes des résidus des équations normales à chaque itération. 
 
-Si <b>M1</b>, <b>M2</b> ou <b>x0</b> est complexe, le calcul utilise le chemin complexe adapte.
+Si <b>M1</b>, <b>M2</b> ou <b>x0</b> est complexe, le calcul utilise le chemin complexe adapté.
 
 ## 💡 Exemples
 
@@ -50,7 +50,7 @@ b = [1; 2; 4; 1];
 [x, flag, relres, iter] = lsqr(A, b, 1e-12, 20)
 
 ```
-Moindres carres sparse single avec preconditionnement diagonal.
+Moindres carrés sparse single avec preconditionnement diagonal.
 
 ```matlab
 A = sparse(single([1 0; 0 1; 1 1]));
@@ -58,7 +58,7 @@ b = single([1; 2; 3]);
 M = single([1; 2]);
 [x, flag] = lsqr(A, b, 1e-6, 20, M)
 ```
-Moindres carres avec preconditionneurs a droite separes.
+Moindres carrés avec préconditionneurs à droite séparés.
 
 ```matlab
 A = sparse([1 0; 0 1; 1 1; 2 -1]);
@@ -78,7 +78,8 @@ M2 = [1 0.5; 0 3];
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 2.0.0   | version initiale |
-| 2.0.0   | ajout de la couverture single, single complexe, preconditionneur a droite, vecteur initial et historique des residus. |
+| 2.0.0   | ajout de la couverture single, single complexe, préconditionneur à droite, vecteur initial et historique des résidus. |
+| 2.0.0   | A peut être une matrice pleine ou un pointeur de fonction |
 
 <!--
 ## 👤 Auteur

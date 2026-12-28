@@ -27,6 +27,7 @@
 A = accumarray(subs, val, sz)
 A = accumarray(subs, val, sz, fun)
 A = accumarray(subs, val, sz, fun, fillval)
+A = accumarray(subs, val, sz, fun, fillval, issparse)
 </code></pre>
 </div>
 <div class="section">
@@ -39,11 +40,11 @@ A = accumarray(subs, val, sz, fun, fillval)
 </tr>
 <tr>
 <td class="param-name">subs</td>
-<td>indices : vecteur colonne ou matrice d'entiers positifs.</td>
+<td>indices : vecteur colonne, matrice d'entiers positifs (une colonne par dimension) ou tableau de cellules de vecteurs d'indices.</td>
 </tr>
 <tr>
 <td class="param-name">val</td>
-<td>valeurs a accumuler : vecteur colonne ou scalaire.</td>
+<td>valeurs à accumuler : vecteur ou scalaire, numérique, logique ou caractère.</td>
 </tr>
 <tr>
 <td class="param-name">sz</td>
@@ -51,11 +52,15 @@ A = accumarray(subs, val, sz, fun, fillval)
 </tr>
 <tr>
 <td class="param-name">fun</td>
-<td>fonction d'accumulation : handle de fonction (defaut @sum).</td>
+<td>fonction d'accumulation : handle de fonction (défaut @sum).</td>
 </tr>
 <tr>
 <td class="param-name">fillval</td>
-<td>valeur des positions vides (defaut 0).</td>
+<td>valeur des positions vides (défaut 0) : un scalaire de la classe de la sortie, ou une cellule scalaire pour une sortie en cellules.</td>
+</tr>
+<tr>
+<td class="param-name">issparse</td>
+<td>scalaire logique : true retourne un tableau creux (valeurs double ou single, remplissage nul).</td>
 </tr>
 </table>
 </div>
@@ -69,7 +74,7 @@ A = accumarray(subs, val, sz, fun, fillval)
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>tableau accumule.</td>
+<td>tableau accumulé.</td>
 </tr>
 </table>
 </div>
@@ -77,9 +82,11 @@ A = accumarray(subs, val, sz, fun, fillval)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>accumarray(subs, val)</b> regroupe les elements de <b>val</b> selon les indices de <b>subs</b> et applique <b>@sum</b> a chaque groupe.</p>
-    <p>Chaque ligne de <b>subs</b> designe la position de sortie ou la valeur correspondante de <b>val</b> est accumulee.</p>
-    <p><b>fun</b> remplace la somme par defaut, et <b>fillval</b> fixe la valeur des positions ne recevant aucune contribution.</p>
+    <p><b>accumarray(subs, val)</b> regroupe les éléments de <b>val</b> selon les indices de <b>subs</b> et applique <b>@sum</b> à chaque groupe.</p>
+    <p>Chaque ligne de <b>subs</b> désigne la position de sortie ou la valeur correspondante de <b>val</b> est accumulée.</p>
+    <p><b>fun</b> remplace la somme par défaut, et <b>fillval</b> fixe la valeur des positions ne recevant aucune contribution.</p>
+    <p>Classe de la sortie : la somme par défaut retourné <b>single</b> pour des valeurs single et <b>double</b> pour toute autre classe (les sommes entières ne saturent pas). Avec <b>fun</b>, la sortie prend la classe des valeurs retournées par <b>fun</b>, qui reçoit chaque groupe avec la classe de <b>val</b> ; chaque appel doit retourner un scalaire de même classe. Une fonction retournant une cellule scalaire donne un tableau de cellules.</p>
+    <p><b>fillval</b> doit avoir la classe de la sortie. Si aucun groupe n'est formé, <b>fun</b> n'est jamais appelée et la sortie prend la classe de <b>fillval</b> (double par défaut).</p>
   </div>
 </div>
 <div class="section">
@@ -87,7 +94,9 @@ A = accumarray(subs, val, sz, fun, fillval)
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">accumarray([1;2;1;3], [10;20;30;40])
-accumarray([1;1;2], [3;5;7], [], @max)</code></pre>
+accumarray([1;1;2], [3;5;7], [], @max)
+class(accumarray([1;2;1], single([1;2;3])))
+accumarray([1;2;1], int8([1;2;3]), [], @max)</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
 </div>

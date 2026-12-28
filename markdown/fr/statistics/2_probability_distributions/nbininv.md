@@ -1,6 +1,6 @@
 # nbininv
 
-Inverse de repartition binomiale negative
+Inverse de répartition binomiale négative
 
 ## 📝 Syntaxe
 
@@ -8,18 +8,18 @@ Inverse de repartition binomiale negative
 
 ## 📥 Argument d'entrée
 
-- y - probabilites dans l'intervalle [0, 1].
-- r - scalaire positif ou tableau : nombre de succes.
-- p - scalaire ou tableau dans l'intervalle [0, 1] : probabilite de succes.
+- y - probabilités dans l'intervalle [0, 1].
+- r - scalaire positif ou tableau : nombre de succès.
+- p - scalaire ou tableau dans l'intervalle [0, 1] : probabilité de succès.
 
 ## 📤 Argument de sortie
 
-- x - valeurs inverses.
+- x - valeurs inversés.
 
 ## 📄 Description
 
 
-<b>nbininv</b> calcule l'inverse de repartition de la loi binomiale negative.
+<b>nbininv</b> calcule l'inverse de répartition de la loi binomiale négative.
 
 ## 💡 Exemple
 

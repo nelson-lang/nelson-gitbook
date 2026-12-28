@@ -2,7 +2,7 @@
 
 = tsdata.qualmetadata <time:8_timeseries.tsdata.qualmetadata>
 
-Fonction pour objets de serie temporelle.
+Fonction pour objets de série temporelle.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Fonction pour objets de serie temporelle.
 
 == Description
 
-#strong[qualmetadata]; opere sur les objets timeseries, tscollection ou les metadonnees tsdata.
+#strong[qualmetadata]; opère sur les objets timeseries, tscollection ou les métadonnées tsdata.
 
 
 == Exemple

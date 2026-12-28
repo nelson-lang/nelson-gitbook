@@ -1,6 +1,6 @@
 # decimate
 
-Filtre passe-bas puis sous-echantillonne un vecteur.
+Filtre passe-bas puis sous-échantillonne un vecteur.
 
 ## 📝 Syntaxe
 
@@ -11,18 +11,18 @@ Filtre passe-bas puis sous-echantillonne un vecteur.
 
 ## 📥 Argument d'entrée
 
-- X - vecteur d'entree non vide.
-- Q - facteur entier de decimation strictement superieur a un.
-- N - ordre du filtre. L'ordre par defaut vaut 8 en mode IIR et 30 en mode FIR.
+- X - vecteur d'entrée non vide.
+- Q - facteur entier de décimation strictement supérieur à un.
+- N - ordre du filtre. L'ordre par défaut vaut 8 en mode IIR et 30 en mode FIR.
 
 ## 📤 Argument de sortie
 
-- Y - vecteur decime.
+- Y - vecteur décimé.
 
 ## 📄 Description
 
 
-<b>decimate</b> applique un filtre passe-bas anti-repliement puis conserve un echantillon sur Q. Le mode par defaut utilise un filtre IIR de Chebyshev type I avec filtrage aller-retour a phase nulle. Le mode <b>'fir'</b> utilise un filtre passe-bas FIR fenetre et compense son delai avant le sous-echantillonnage.
+<b>decimate</b> applique un filtre passe-bas anti-repliement puis conserve un échantillon sur Q. Le mode par défaut utilise un filtre IIR de Chebyshev type I avec filtrage aller-retour a phase nulle. Le mode <b>'fir'</b> utilise un filtre passe-bas FIR fenêtre et compense son délai avant le sous-échantillonnage.
 
 ## 💡 Exemple
 

@@ -33,6 +33,8 @@ Somme des éléments d'un tableau.
 
  Les arguments texte optionnels contrôlent le type de sortie (#strong['default'];, #strong['double']; ou #strong['native'];) et le traitement des NaN (#strong['includenan']; ou #strong['omitnan'];).
 
+ Avec #strong['native'];, les entiers sont additionnés dans leur propre classe, dans l'ordre des indices, et chaque somme partielle est saturée à l'intervalle de cette classe : #strong[sum(int8(\[100 100 -10\]), 'native')]; renvoie 117.
+
 
 == Exemples
 

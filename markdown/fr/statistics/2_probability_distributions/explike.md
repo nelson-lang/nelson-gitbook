@@ -10,10 +10,10 @@ Oppose de la log-vraisemblance exponentielle
 
 ## 📥 Argument d'entrée
 
-- mu - scalaire positif : parametre de moyenne exponentielle.
-- x - tableau reel non vide de valeurs finies positives ou nulles : donnees observees.
-- censoring - tableau contenant des valeurs 0 ou 1 : indicateurs de censure a droite.
-- freq - tableau de valeurs finies positives ou nulles : frequences d'observation.
+- mu - scalaire positif : paramètre de moyenne exponentielle.
+- x - tableau réel non vide de valeurs finies positives ou nulles : données observées.
+- censoring - tableau contenant des valeurs 0 ou 1 : indicateurs de censure à droite.
+- freq - tableau de valeurs finies positives ou nulles : fréquences d'observation.
 
 ## 📤 Argument de sortie
 
@@ -23,7 +23,7 @@ Oppose de la log-vraisemblance exponentielle
 ## 📄 Description
 
 
-<b>explike</b> retourne l'oppose de la log-vraisemblance pour des donnees de loi exponentielle et l'estimation de variance asymptotique.
+<b>explike</b> retourne l'oppose de la log-vraisemblance pour des données de loi exponentielle et l'estimation de variance asymptotique.
 
 ## 💡 Exemple
 

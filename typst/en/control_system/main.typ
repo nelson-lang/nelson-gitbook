@@ -17,20 +17,40 @@ Functions for creating, inspecting, and reducing dynamic system models.
 === Functions
 
 - #nlink(<control_system:1_dynamic_system_models.balreal>)[balreal]: Gramian-based balancing of state-space realizations.
+- #nlink(<control_system:1_dynamic_system_models.chgFreqUnit>)[chgFreqUnit]: Changes the frequency unit of a frequency response.
+- #nlink(<control_system:1_dynamic_system_models.drss>)[drss]: Random stable discrete-time state-space model.
+- #nlink(<control_system:1_dynamic_system_models.dss>)[dss]: Descriptor state-space model.
+- #nlink(<control_system:1_dynamic_system_models.fcat>)[fcat]: Puts together the frequencies of several responses.
+- #nlink(<control_system:1_dynamic_system_models.fdel>)[fdel]: Removes frequencies from a frequency response.
+- #nlink(<control_system:1_dynamic_system_models.fnorm>)[fnorm]: Norm of a frequency response at each frequency.
+- #nlink(<control_system:1_dynamic_system_models.frd>)[frd]: Frequency response data model.
+- #nlink(<control_system:1_dynamic_system_models.frdata>)[frdata]: Data of a frequency response model.
+- #nlink(<control_system:1_dynamic_system_models.fselect>)[fselect]: Keeps some frequencies of a frequency response.
+- #nlink(<control_system:1_dynamic_system_models.hasInternalDelay>)[hasInternalDelay]: Check if a model has internal delays.
+- #nlink(<control_system:1_dynamic_system_models.hasdelay>)[hasdelay]: Check if a model has time delays.
+- #nlink(<control_system:1_dynamic_system_models.interp>)[interp]: Estimates a frequency response at other frequencies.
 - #nlink(<control_system:1_dynamic_system_models.isct>)[isct]: Checks if dynamic system model is in continuous time.
 - #nlink(<control_system:1_dynamic_system_models.isdt>)[isdt]: Checks if dynamic system model is in discrete time.
 - #nlink(<control_system:1_dynamic_system_models.islti>)[islti]: Checks if variable is an linear model tf, ss or zpk.
+- #nlink(<control_system:1_dynamic_system_models.isproper>)[isproper]: Check if a model is proper.
 - #nlink(<control_system:1_dynamic_system_models.issiso>)[issiso]: Checks if dynamic system model is single input and single output.
 - #nlink(<control_system:1_dynamic_system_models.isstatic>)[isstatic]: Checks if model is static or dynamic.
 - #nlink(<control_system:1_dynamic_system_models.minreal>)[minreal]: Minimal realization or pole-zero cancellation.
+- #nlink(<control_system:1_dynamic_system_models.nmodels>)[nmodels]: Number of models.
+- #nlink(<control_system:1_dynamic_system_models.order>)[order]: Number of states of a model.
 - #nlink(<control_system:1_dynamic_system_models.pole>)[pole]: Poles of dynamic system.
+- #nlink(<control_system:1_dynamic_system_models.repsys>)[repsys]: Repeat a model.
+- #nlink(<control_system:1_dynamic_system_models.rss>)[rss]: Random stable continuous-time state-space model.
 - #nlink(<control_system:1_dynamic_system_models.ss>)[ss]: State-space model.
 - #nlink(<control_system:1_dynamic_system_models.ssdata>)[ssdata]: Access state-space model data.
+- #nlink(<control_system:1_dynamic_system_models.stack>)[stack]: Array of models.
 - #nlink(<control_system:1_dynamic_system_models.tf>)[tf]: Constructs a transfer function model.
 - #nlink(<control_system:1_dynamic_system_models.tfdata>)[tfdata]: Access transfer function model data.
+- #nlink(<control_system:1_dynamic_system_models.totaldelay>)[totaldelay]: Total delay between each input and each output.
 - #nlink(<control_system:1_dynamic_system_models.tzero>)[tzero]: Invariant zeros of linear system.
 - #nlink(<control_system:1_dynamic_system_models.zero>)[zero]: Zeros and gain of SISO dynamic system.
 - #nlink(<control_system:1_dynamic_system_models.zpk>)[zpk]: Constructs a zero-pole-gain model.
+- #nlink(<control_system:1_dynamic_system_models.zpkdata>)[zpkdata]: Access zero-pole-gain model data.
 
 == Model Conversion and Interconnection
 
@@ -39,15 +59,20 @@ Functions for model conversion, composition, selection, and interconnection.
 === Functions
 
 - #nlink(<control_system:2_model_conversion_interconnection.abcdchk>)[abcdchk]: Verifies the dimensional compatibility of matrices A, B, C, and D.
+- #nlink(<control_system:2_model_conversion_interconnection.absorbDelay>)[absorbDelay]: Replace time delays.
 - #nlink(<control_system:2_model_conversion_interconnection.append>)[append]: Appends the inputs and outputs of the two models.
 - #nlink(<control_system:2_model_conversion_interconnection.augstate>)[augstate]: Append state vector to output vector.
 - #nlink(<control_system:2_model_conversion_interconnection.c2d>)[c2d]: Convert model from continuous to discrete time.
+- #nlink(<control_system:2_model_conversion_interconnection.c2dOptions>)[c2dOptions]: Options of the conversion from continuous to discrete time.
 - #nlink(<control_system:2_model_conversion_interconnection.d2c>)[d2c]: Convert model from discrete to continuous time.
 - #nlink(<control_system:2_model_conversion_interconnection.feedback>)[feedback]: Feedback connection of multiple models.
 - #nlink(<control_system:2_model_conversion_interconnection.gensig>)[gensig]: Create periodic signals for simulating system response.
+- #nlink(<control_system:2_model_conversion_interconnection.getDelayModel>)[getDelayModel]: Separate the internal delays of a model.
+- #nlink(<control_system:2_model_conversion_interconnection.pade>)[pade]: Rational approximation of time delays.
 - #nlink(<control_system:2_model_conversion_interconnection.padecoef>)[padecoef]: Computes the Pade approximation of time delays.
 - #nlink(<control_system:2_model_conversion_interconnection.parallel>)[parallel]: Parallel connection of two models.
 - #nlink(<control_system:2_model_conversion_interconnection.series>)[series]: Series connection of two models.
+- #nlink(<control_system:2_model_conversion_interconnection.setDelayModel>)[setDelayModel]: Create a model with internal delays.
 - #nlink(<control_system:2_model_conversion_interconnection.ss2tf>)[ss2tf]: Convert state-space representation to transfer function.
 - #nlink(<control_system:2_model_conversion_interconnection.ssdelete>)[ssdelete]: Remove inputs, outputs and states from state-space system.
 - #nlink(<control_system:2_model_conversion_interconnection.ssselect>)[ssselect]: Extract subsystem from larger system.
@@ -60,6 +85,7 @@ Functions for time-domain, frequency-domain, and model-response analysis.
 
 === Functions
 
+- #nlink(<control_system:3_linear_analysis.allmargin>)[allmargin]: Gain, phase, and delay margins.
 - #nlink(<control_system:3_linear_analysis.bode>)[bode]: Bode plot of frequency response, magnitude and phase data.
 - #nlink(<control_system:3_linear_analysis.bodeoptions>)[bodeoptions]: Options for a Bode plot.
 - #nlink(<control_system:3_linear_analysis.bodeplot>)[bodeplot]: Bode plot of a SISO LTI system with plotting options.
@@ -129,11 +155,37 @@ Control-oriented matrix computations for state-space analysis.
 #pagebreak(weak: true)
 #include "1_dynamic_system_models/balreal.typ"
 #pagebreak(weak: true)
+#include "1_dynamic_system_models/chgFreqUnit.typ"
+#pagebreak(weak: true)
+#include "1_dynamic_system_models/drss.typ"
+#pagebreak(weak: true)
+#include "1_dynamic_system_models/dss.typ"
+#pagebreak(weak: true)
+#include "1_dynamic_system_models/fcat.typ"
+#pagebreak(weak: true)
+#include "1_dynamic_system_models/fdel.typ"
+#pagebreak(weak: true)
+#include "1_dynamic_system_models/fnorm.typ"
+#pagebreak(weak: true)
+#include "1_dynamic_system_models/frd.typ"
+#pagebreak(weak: true)
+#include "1_dynamic_system_models/frdata.typ"
+#pagebreak(weak: true)
+#include "1_dynamic_system_models/fselect.typ"
+#pagebreak(weak: true)
+#include "1_dynamic_system_models/hasInternalDelay.typ"
+#pagebreak(weak: true)
+#include "1_dynamic_system_models/hasdelay.typ"
+#pagebreak(weak: true)
+#include "1_dynamic_system_models/interp.typ"
+#pagebreak(weak: true)
 #include "1_dynamic_system_models/isct.typ"
 #pagebreak(weak: true)
 #include "1_dynamic_system_models/isdt.typ"
 #pagebreak(weak: true)
 #include "1_dynamic_system_models/islti.typ"
+#pagebreak(weak: true)
+#include "1_dynamic_system_models/isproper.typ"
 #pagebreak(weak: true)
 #include "1_dynamic_system_models/issiso.typ"
 #pagebreak(weak: true)
@@ -141,15 +193,27 @@ Control-oriented matrix computations for state-space analysis.
 #pagebreak(weak: true)
 #include "1_dynamic_system_models/minreal.typ"
 #pagebreak(weak: true)
+#include "1_dynamic_system_models/nmodels.typ"
+#pagebreak(weak: true)
+#include "1_dynamic_system_models/order.typ"
+#pagebreak(weak: true)
 #include "1_dynamic_system_models/pole.typ"
+#pagebreak(weak: true)
+#include "1_dynamic_system_models/repsys.typ"
+#pagebreak(weak: true)
+#include "1_dynamic_system_models/rss.typ"
 #pagebreak(weak: true)
 #include "1_dynamic_system_models/ss.typ"
 #pagebreak(weak: true)
 #include "1_dynamic_system_models/ssdata.typ"
 #pagebreak(weak: true)
+#include "1_dynamic_system_models/stack.typ"
+#pagebreak(weak: true)
 #include "1_dynamic_system_models/tf.typ"
 #pagebreak(weak: true)
 #include "1_dynamic_system_models/tfdata.typ"
+#pagebreak(weak: true)
+#include "1_dynamic_system_models/totaldelay.typ"
 #pagebreak(weak: true)
 #include "1_dynamic_system_models/tzero.typ"
 #pagebreak(weak: true)
@@ -157,7 +221,11 @@ Control-oriented matrix computations for state-space analysis.
 #pagebreak(weak: true)
 #include "1_dynamic_system_models/zpk.typ"
 #pagebreak(weak: true)
+#include "1_dynamic_system_models/zpkdata.typ"
+#pagebreak(weak: true)
 #include "2_model_conversion_interconnection/abcdchk.typ"
+#pagebreak(weak: true)
+#include "2_model_conversion_interconnection/absorbDelay.typ"
 #pagebreak(weak: true)
 #include "2_model_conversion_interconnection/append.typ"
 #pagebreak(weak: true)
@@ -165,17 +233,25 @@ Control-oriented matrix computations for state-space analysis.
 #pagebreak(weak: true)
 #include "2_model_conversion_interconnection/c2d.typ"
 #pagebreak(weak: true)
+#include "2_model_conversion_interconnection/c2dOptions.typ"
+#pagebreak(weak: true)
 #include "2_model_conversion_interconnection/d2c.typ"
 #pagebreak(weak: true)
 #include "2_model_conversion_interconnection/feedback.typ"
 #pagebreak(weak: true)
 #include "2_model_conversion_interconnection/gensig.typ"
 #pagebreak(weak: true)
+#include "2_model_conversion_interconnection/getDelayModel.typ"
+#pagebreak(weak: true)
+#include "2_model_conversion_interconnection/pade.typ"
+#pagebreak(weak: true)
 #include "2_model_conversion_interconnection/padecoef.typ"
 #pagebreak(weak: true)
 #include "2_model_conversion_interconnection/parallel.typ"
 #pagebreak(weak: true)
 #include "2_model_conversion_interconnection/series.typ"
+#pagebreak(weak: true)
+#include "2_model_conversion_interconnection/setDelayModel.typ"
 #pagebreak(weak: true)
 #include "2_model_conversion_interconnection/ss2tf.typ"
 #pagebreak(weak: true)
@@ -186,6 +262,8 @@ Control-oriented matrix computations for state-space analysis.
 #include "2_model_conversion_interconnection/tf2ss.typ"
 #pagebreak(weak: true)
 #include "2_model_conversion_interconnection/zpk2tf.typ"
+#pagebreak(weak: true)
+#include "3_linear_analysis/allmargin.typ"
 #pagebreak(weak: true)
 #include "3_linear_analysis/bode.typ"
 #pagebreak(weak: true)

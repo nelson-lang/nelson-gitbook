@@ -6,6 +6,8 @@ Vérifie que la valeur n'est pas creuse (sparse).
 
 - mustBeNonSparse(var)
 - mustBeNonSparse(var, argPosition)
+- mustBeNonsparse(var)
+- mustBeNonsparse(var, argPosition)
 - C++: void mustBeNonSparse(const ArrayOfVector& args, int argPosition)
 
 ## 📥 Argument d'entrée
@@ -16,7 +18,9 @@ Vérifie que la valeur n'est pas creuse (sparse).
 ## 📄 Description
 
 
-<b>mustBeNonSparse</b> vérifie que la valeur n'est pas creuse (sparse) ou renvoie une erreur.
+<b>mustBeNonSparse</b> vérifie que la valeur n'est pas creuse (sparse) ou renvoie une erreur. 
+
+<b>mustBeNonsparse</b> est une autre écriture de <b>mustBeNonSparse</b> : les deux noms appellent la même fonction et provoquent la même erreur.
 
 ## 💡 Exemple
 
@@ -39,6 +43,7 @@ mustBeNonSparse(sparse(3))
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
+| 2.0.0   | ajout de l'écriture mustBeNonsparse en minuscules |
 
 <!--
 ## 👤 Auteur

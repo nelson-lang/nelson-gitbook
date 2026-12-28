@@ -2,7 +2,7 @@
 
 = movstd <data_analysis:movstd>
 
-Ecart type mobile.
+Écart type mobile.
 
 == Syntaxe
 
@@ -25,7 +25,7 @@ Ecart type mobile.
 
 == Description
 
-#strong[movstd]; calcule les ecarts types sur une fenetre mobile centree.
+#strong[movstd]; calcule les écarts types sur une fenêtre mobile centrée.
 
 
 == Exemples

@@ -9,17 +9,17 @@ Rogne une image avec un rectangle.
 
 ## 📥 Argument d'entrée
 
-- I - Image d'entree en niveaux de gris ou RGB.
-- rect - Rectangle de rognage [x y width height] avec largeur et hauteur non negatives.
+- I - Image d'entrée en niveaux de gris ou RGB.
+- rect - Rectangle de rognage [x y width height] avec largeur et hauteur non négatives.
 
 ## 📤 Argument de sortie
 
-- J - Image rognee. Sans rect, l'image d'entree est renvoyee inchangee.
+- J - Image rognée. Sans rect, l'image d'entrée est renvoyée inchangée.
 
 ## 📄 Description
 
 
-Rogne une image avec un rectangle [x y width height]. Le rectangle doit etre un vecteur numerique a 4 elements avec une largeur et une hauteur non negatives.
+Rogne une image avec un rectangle [x y width height]. Le rectangle doit être un vecteur numérique a 4 éléments avec une largeur et une hauteur non négatives.
 
 ## 💡 Exemple
 

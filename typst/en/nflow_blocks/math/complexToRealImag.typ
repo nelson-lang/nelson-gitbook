@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= complexToRealImag <nflow_blocks:math.complexToRealImag>
+= ComplexToRealImag <nflow_blocks:math.ComplexToRealImag>
 
 Splits a complex signal into real and imaginary outputs.
 
 == Syntax
 
-- #raw("Block type: complexToRealImag");
+- #raw("Block type: ComplexToRealImag");
 
 == Input argument
 
@@ -26,7 +26,7 @@ Splits a complex signal into real and imaginary outputs.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Math blocks], 
-  [Type], [#raw("complexToRealImag");], 
+  [Type], [#raw("ComplexToRealImag");], 
   [Label], [Complex to Re-Im], 
 )
  #strong[Description];
@@ -50,7 +50,7 @@ Splits a complex signal into real and imaginary outputs.
 
 == See also
 
-#nlink(<nflow_blocks:math.realImagToComplex>)[realImagToComplex];, #nlink(<nflow_blocks:math.complexToMagnitudeAngle>)[complexToMagnitudeAngle];.
+#nlink(<nflow_blocks:math.RealImagToComplex>)[RealImagToComplex];, #nlink(<nflow_blocks:math.ComplexToMagnitudeAngle>)[ComplexToMagnitudeAngle];.
 
 == History
 

@@ -18,11 +18,11 @@ Coefficients de filtre Savitzky-Golay.
 == Argument de sortie
 
 / B: matrice de coefficients de lissage.
-/ G: matrice de coefficients de moindres carres.
+/ G: matrice de coefficients de moindres carrés.
 
 == Description
 
-#strong[sgolay]; calcule des coefficients locaux de moindres carres polynomiaux.
+#strong[sgolay]; calcule des coefficients locaux de moindres carrés polynomiaux.
 
 
 == Exemple

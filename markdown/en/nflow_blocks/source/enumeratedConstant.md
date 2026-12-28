@@ -1,14 +1,14 @@
-# enumeratedConstant
+# EnumeratedConstant
 
 
 <p align="center">
-<img src="enumeratedConstant.svg" width="72"/>
+<img src="EnumeratedConstant.svg" width="72"/>
 </p>
 Outputs a fixed enumeration value (EnumClass documents it, Value is the number).
 
 ## 📝 Syntax
 
-- Block type: enumeratedConstant
+- Block type: EnumeratedConstant
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Outputs a fixed enumeration value (EnumClass documents it, Value is the number).
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Source | 
-| Type | <code>enumeratedConstant</code> | 
+| Type | <code>EnumeratedConstant</code> | 
 | Label | Enumerated Constant | 
 
   
@@ -61,7 +61,7 @@ This block has no input ports.
 
 | Field | Value |
 | --- | --- |
-| Block type | enumeratedConstant | 
+| Block type | EnumeratedConstant | 
 | Family | Source | 
 | Rendered size | 90 x 50 | 
 | Phases | OUTPUT | 
@@ -83,7 +83,7 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/source/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/source/enumeratedConstant.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/source/EnumeratedConstant.cpp`
 
 
 ## 💡 Example
@@ -91,7 +91,7 @@ Code generation: supported for C and Rust.
 EnumClass 'Color', Value 7 outputs 7 at every step.
 
 ```matlab
-d.blocks={ struct('id','e','type','enumeratedConstant','inputs',0,'outputs',1,'params',struct('EnumClass','Color','Value',7)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','e','type','EnumeratedConstant','inputs',0,'outputs',1,'params',struct('EnumClass','Color','Value',7)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','e','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -100,7 +100,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 See also
 
-[constant](../../nflow_blocks/source/constant.md).
+[Constant](../../nflow_blocks/source/Constant.md).
 
 ## 🕔 History
 

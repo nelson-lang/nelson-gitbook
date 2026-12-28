@@ -8,15 +8,15 @@ Ordre minimal pour un filtre Butterworth.
 
 ## 📥 Argument d'entrée
 
-- Wp - frequence limite de bande passante.
-- Ws - frequence limite de bande attenuee.
+- Wp - fréquence limite de bande passante.
+- Ws - fréquence limite de bande atténuée.
 - Rp - ondulation de bande passante en dB.
-- Rs - attenuation de bande attenuee en dB.
+- Rs - atténuation de bande atténuée en dB.
 
 ## 📤 Argument de sortie
 
 - N - ordre du filtre.
-- Wn - frequence de coupure naturelle.
+- Wn - fréquence de coupure naturelle.
 
 ## 📄 Description
 

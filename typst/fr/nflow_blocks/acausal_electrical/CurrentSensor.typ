@@ -5,7 +5,7 @@
 
 #block-icon(image("CurrentSensor.svg"))
 
-Mesure le courant de branche de p vers n (amperemetre ideal).
+Mesure le courant de branche de p vers n (amperemetre idéal).
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Mesure le courant de branche de p vers n (amperemetre ideal).
 
 == Argument d'entrée
 
-/ broches physiques: 2 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Mesure le courant de branche de p vers n (amperemetre ideal).
 
 == Description
 
-Composant acausal (Electrique (acausal)). Mesure le courant de branche de p vers n (amperemetre ideal).
+Composant acausal (Électrique (acausal)). Mesure le courant de branche de p vers n (amperemetre idéal).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Electrique (acausal)], 
+  [Bibliothèque], [Électrique (acausal)], 
   [Type], [#raw("CurrentSensor");], 
-  [Libelle], [CurrentSensor], 
-  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [CurrentSensor], 
+  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

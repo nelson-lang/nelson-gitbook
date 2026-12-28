@@ -36,6 +36,8 @@ Add a color scale to axes.
 
  The default location is #strong[eastoutside];. Outside locations reserve space next to the peer axes. Inside locations draw the colorbar over the axes area. Setting the #strong[Position]; property changes #strong[Location]; to #strong[manual];.
 
+ Each call creates a new colorbar. It replaces the colorbar of the same axes at the same location; the colorbars of that axes at other locations stay.
+
  The #strong[Location]; property also accepts #strong[layout]; for tiled layouts. Use #strong[colorbar(ax, 'Location', 'layout')]; and set #strong[c.Layout.Tile]; to a tile number or to 'east', 'west', 'north', or 'south'. The positional form #strong[colorbar(ax, 'layout')]; is not accepted.
 
  Important visual properties include #strong[Box];, #strong[Color];, #strong[Direction];, #strong[FontAngle];, #strong[FontName];, #strong[FontSize];, #strong[FontWeight];, #strong[Limits];, #strong[LineWidth];, #strong[AxisLocation];, #strong[TickDirection];, #strong[TickLabelInterpreter];, #strong[TickLabels];, #strong[TickLength];, #strong[Ticks];, #strong[Units];, #strong[Visible];, and #strong[Label];.

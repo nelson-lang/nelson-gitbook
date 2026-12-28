@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= dashboardDisplay <nflow_blocks:dashboard.dashboardDisplay>
+= DashboardDisplay <nflow_blocks:dashboard.DashboardDisplay>
 
 
-#block-icon(image("dashboardDisplay.svg"))
+#block-icon(image("DashboardDisplay.svg"))
 
 Shows the current value of a bound signal as formatted text.
 
 == Syntax
 
-- #raw("Block type: dashboardDisplay");
+- #raw("Block type: DashboardDisplay");
 
 == Description
 
@@ -21,7 +21,7 @@ Shows the current value of a bound signal as formatted text.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Dashboard blocks], 
-  [Type], [#raw("dashboardDisplay");], 
+  [Type], [#raw("DashboardDisplay");], 
   [Label], [Display], 
 )
   #strong[Description];
@@ -77,7 +77,7 @@ Shows the current value of a bound signal as formatted text.
 
 #table(
   columns: 2,
-  [Block type], [dashboardDisplay], 
+  [Block type], [DashboardDisplay], 
   [Family], [Dashboard blocks], 
   [Rendered size], [180 x 40], 
   [Phases], [INIT, AFTER\_STEP], 
@@ -110,7 +110,7 @@ Shows the current value of a bound signal as formatted text.
 
 == See also
 
-#nlink(<nflow_blocks:dashboard.dashboardEdit>)[dashboardEdit];, #nlink(<nflow_blocks:dashboard.dashboardGauge>)[dashboardGauge];, #nlink(<nflow_blocks:dashboard.dashboardHalfGauge>)[dashboardHalfGauge];, #nlink(<nflow_blocks:dashboard.dashboardKnob>)[dashboardKnob];.
+#nlink(<nflow_blocks:dashboard.Edit>)[Edit];, #nlink(<nflow_blocks:dashboard.Gauge>)[Gauge];, #nlink(<nflow_blocks:dashboard.HalfGauge>)[HalfGauge];, #nlink(<nflow_blocks:dashboard.Knob>)[Knob];.
 
 == History
 

@@ -13,9 +13,9 @@ Moyenne en ignorant les valeurs NaN.
 
 == Description
 
-#strong[nanmean]; calcule la moyenne apres suppression des valeurs #strong[NaN]; dans chaque tranche traitee.
+#strong[nanmean]; calcule la moyenne après suppression des valeurs #strong[NaN]; dans chaque tranche traitée.
 
- La dimension par defaut est la premiere dimension non singleton.
+ La dimension par défaut est la première dimension non singleton.
 
 
 == Exemple

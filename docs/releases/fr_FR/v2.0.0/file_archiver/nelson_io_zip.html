@@ -1,0 +1,281 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>nelson.io.zip</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">nelson.io.zip</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Lit et écrit les entrées d'une archive ZIP sans extraire de fichiers.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">z = nelson.io.zip.open(filename)
+z = nelson.io.zip.open(filename, mode)
+z = nelson.io.zip.open(filename, mode, 'Compression', method, 'Level', level)
+z = nelson.io.zip.open(filename, 'r', 'Password', password)
+z = nelson.io.zip.open(filename, mode, 'Password', password, 'Encryption', encryption)
+z = nelson.io.zip.open(url)
+z = nelson.io.zip.open(bytes)
+z = nelson.io.zip.open([], 'w')
+T = nelson.io.zip.entries(z)
+data = nelson.io.zip.read(z, name)
+data = nelson.io.zip.read(z, name, 'MaxSize', maxsize)
+txt = nelson.io.zip.readtext(z, name)
+txt = nelson.io.zip.readtext(z, name, 'Encoding', encoding, 'MaxSize', maxsize)
+nelson.io.zip.write(z, name, data)
+nelson.io.zip.write(z, name, data, 'Compression', method, 'Level', level, 'Modified', when)
+names = nelson.io.zip.add(z, path)
+names = nelson.io.zip.add(z, path, entryname)
+fid = nelson.io.zip.fopen(z, name)
+fid = nelson.io.zip.fopen(z, name, permission, encoding)
+fid = nelson.io.zip.fopen(z, name, 'r', encoding, 'MaxSize', maxsize)
+fid = nelson.io.zip.fopen(z, name, 'w', encoding, 'Compression', method, 'Level', level, 'Modified', when)
+bytes = nelson.io.zip.tobytes(z)
+nelson.io.zip.close(z)
+methods = nelson.io.zip.compressions()
+nelson.io.zip.remove(filename, names)
+nelson.io.zip.rename(filename, oldnames, newnames)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">filename</td>
+<td>une chaîne : nom du fichier ZIP.</td>
+</tr>
+<tr>
+<td class="param-name">mode</td>
+<td>'r' (lecture, par défaut), 'w' (nouvelle archive, remplace le fichier), 'a' (ajout d'entrées à une archive existante) ou 'x' (nouvelle archive, le fichier ne doit pas exister).</td>
+</tr>
+<tr>
+<td class="param-name">password</td>
+<td>un vecteur de caractères ou une chaîne : mot de passe pour lire les entrées chiffrées (mode 'r') ou pour chiffrer les fichiers écrits (modes 'w', 'a' et 'x').</td>
+</tr>
+<tr>
+<td class="param-name">encryption</td>
+<td>'aes256' (par défaut), 'aes128' (WinZip AES) ou 'zipcrypto' (chiffrement traditionnel, faible, seulement pour d'anciens outils). Les archives chiffrées en 'aes192' peuvent être lues, mais pas écrites.</td>
+</tr>
+<tr>
+<td class="param-name">url</td>
+<td>une chaîne : URL http ou https d'une archive ZIP, ouverte en mode 'r'.</td>
+</tr>
+<tr>
+<td class="param-name">bytes</td>
+<td>un vecteur uint8 : octets d'une archive ZIP en mémoire.</td>
+</tr>
+<tr>
+<td class="param-name">z</td>
+<td>un objet nelson.io.ZipArchive.</td>
+</tr>
+<tr>
+<td class="param-name">name, entryname</td>
+<td>une chaîne : nom de l'entrée dans l'archive, avec '/' comme séparateur de dossiers.</td>
+</tr>
+<tr>
+<td class="param-name">data</td>
+<td>vecteur uint8, vecteur de caractères ou chaîne scalaire (le texte est stocké en UTF-8).</td>
+</tr>
+<tr>
+<td class="param-name">path</td>
+<td>une chaîne : fichier, ou dossier ajouté avec ses fichiers et ses sous-dossiers vides.</td>
+</tr>
+<tr>
+<td class="param-name">method</td>
+<td>'deflate' (par défaut), 'store', 'zstd', 'xz', 'bzip2' ou 'lzma'.</td>
+</tr>
+<tr>
+<td class="param-name">level</td>
+<td>niveau de compression de 0 à 9 pour toutes les méthodes (6 par défaut pour deflate). Le niveau 0 stocke les données. Un seul niveau est utilisé pour toute l'archive.</td>
+</tr>
+<tr>
+<td class="param-name">when</td>
+<td>un datetime : date de modification enregistrée pour l'entrée (par défaut : maintenant).</td>
+</tr>
+<tr>
+<td class="param-name">maxsize</td>
+<td>taille d'entrée maximale acceptée, en octets (par défaut : Inf). Une entrée plus grande est refusée avant la décompression.</td>
+</tr>
+<tr>
+<td class="param-name">encoding</td>
+<td>un vecteur de caractères : encodage utilisé pour décoder l'entrée (par défaut : 'UTF-8').</td>
+</tr>
+<tr>
+<td class="param-name">names, oldnames, newnames</td>
+<td>tableaux de chaînes de noms d'entrées.</td>
+</tr>
+<tr>
+<td class="param-name">permission</td>
+<td>'r' (lecture, par défaut) ou 'w' (écriture d'une nouvelle entrée ou de données .zst).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">T</td>
+<td>une table avec les variables Name, Size, CompressedSize, Compression, Modified, IsFolder, CRC32 et Encrypted.</td>
+</tr>
+<tr>
+<td class="param-name">data</td>
+<td>un vecteur ligne uint8.</td>
+</tr>
+<tr>
+<td class="param-name">txt</td>
+<td>un vecteur ligne de caractères.</td>
+</tr>
+<tr>
+<td class="param-name">methods</td>
+<td>un tableau de chaînes : méthodes de compression disponibles dans cette version.</td>
+</tr>
+<tr>
+<td class="param-name">fid</td>
+<td>un identificateur de fichier pour fread, fgetl, fgets, fscanf, textscan, fwrite, fprintf, feof, ftell, fseek, frewind, fsize et fclose.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p><b>nelson.io.zip</b> lit, écrit et inspecte les archives ZIP entrée par entrée, sur disque ou en mémoire, sans les extraire dans des fichiers.</p>
+    <p>Les entrées stockées ou compressées en deflate, zstd, xz, bzip2 ou lzma sont lues de façon transparente. Toute autre méthode de compression (par exemple deflate64) provoque une erreur qui indique la méthode et l'entrée. La lecture vérifie la taille et la somme de contrôle de chaque entrée. <b>MaxSize</b> protège contre des entrées qui se décompressent bien au-delà de la taille attendue.</p>
+    <p>Les entrées chiffrées (WinZip AES avec des clés de 128, 192 ou 256 bits, ou chiffrement PKWARE traditionnel) se lisent avec le <b>Password</b> donné à l'ouverture ; la variable <b>Encrypted</b> de <b>entries</b> indique lesquelles le sont. Le mot de passe est utilisé en texte UTF-8. Un mauvais mot de passe lève une erreur, et une entrée AES modifiée échoue au contrôle de son code d'authentification quand elle a été lue jusqu'au bout.</p>
+    <p>Une archive ouverte avec le mode 'w', 'a' ou 'x' et un <b>Password</b> chiffre les fichiers écrits ensuite par <b>write</b>, <b>add</b> et <b>fopen</b>. <b>Encryption</b> choisit la méthode : 'aes256' (par défaut), 'aes128' ou 'zipcrypto'. 'zipcrypto' est faible : utilisez-le seulement pour d'anciens outils. Les archives chiffrées en 'aes192' sont lues, mais écrire avec 'aes192' lève l'erreur Nelson:io:zip:invalidArgument. Les dossiers ne sont pas chiffrés. <b>Encryption</b> sans <b>Password</b>, ou en mode 'r', lève l'erreur Nelson:io:zip:encryptionNeedsPassword. Une méthode inconnue lève l'erreur Nelson:io:zip:unknownEncryption. Un mot de passe qui n'est pas du texte lève l'erreur Nelson:io:zip:invalidTextOption.</p>
+    <p><b>open</b> accepte aussi une URL http ou https en mode 'r'. L'archive est téléchargée dans un fichier temporaire, supprimé par <b>close</b>.</p>
+    <p><b>add</b> compresse les fichiers d'un dossier l'un après l'autre et les écrit dans l'ordre.</p>
+    <p>Les nouvelles entrées utilisent deflate, sauf si <b>Compression</b> est donnée pour l'archive (à l'ouverture) ou pour une entrée. <b>nelson.io.zip.compressions</b> liste les méthodes de la version en cours. Dans la version WebAssembly, seules store et deflate sont disponibles, et 'zipcrypto' est la seule méthode de chiffrement.</p>
+    <p>Le niveau de compression s'applique à toute l'archive : le premier fichier écrit le fixe. Une entrée suivante qui demande un autre niveau lève l'erreur Nelson:io:zip:invalidArgument. Si besoin, donnez le niveau une seule fois, à l'ouverture : <b>nelson.io.zip.open(filename, 'w', 'Level', 9)</b>.</p>
+    <p>Les fichiers de plus de 4 Go et les archives de plus de 65535 entrées sont écrits au format ZIP64.</p>
+    <p>Une archive ouverte en écriture doit être fermée pour être complète : <b>close</b> écrit le répertoire central. <b>tobytes</b> ferme une archive en mémoire ouverte en écriture et renvoie ses octets.</p>
+    <p><b>remove</b> et <b>rename</b> réécrivent un fichier ZIP : les entrées conservées sont décompressées puis compressées à nouveau. Elles ne peuvent pas conserver d'entrées chiffrées (erreur). Un nom terminé par '/', ou un nom qui ne correspond à aucune entrée mais sert de dossier, s'applique à toutes les entrées de ce dossier : <b>rename(f, 'old', 'new')</b> transforme 'old/a.txt' en 'new/a.txt'.</p>
+    <p>Une archive ouverte avec le mode 'a' connaît ses entrées existantes : <b>entries</b> les liste, et <b>write</b> ou <b>add</b> refusent un nom déjà présent. L'archive est écrite à nouveau : les entrées existantes sont décompressées puis compressées à nouveau dans un fichier temporaire, qui remplace le fichier d'origine à la fermeture. Une archive qui contient des entrées chiffrées ne peut pas être ouverte en mode 'a' (erreur Nelson:io:zip:invalidArgument).</p>
+    <p>Les fonctions sont aussi des méthodes de <b>nelson.io.ZipArchive</b> : <b>z.read(name)</b> équivaut à <b>nelson.io.zip.read(z, name)</b>.</p>
+    <p><b>fopen</b> ouvre une entrée comme un identificateur de fichier : les fonctions de fichier habituelles la lisent ou l'écrivent bloc par bloc, sans la charger en mémoire. <b>fclose</b> vérifie la somme de contrôle d'une entrée lue et termine une entrée écrite.</p>
+    <p>Le positionnement est exact. Avancer décompresse en sautant les données ; reculer dans une entrée compressée la relit depuis le début, ce qui est lent pour les grosses entrées.</p>
+    <p>Plusieurs entrées peuvent être lues en même temps. Une seule entrée à la fois est écrite : tant que son identificateur n'est pas fermé, <b>write</b>, <b>add</b>, un autre <b>fopen</b> en écriture et <b>close</b> provoquent une erreur. Supprimer l'objet archive le ferme quand cette entrée se termine, et fclose('all') termine l'entrée.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Exemples</div>
+<div class="example">
+<div class="example-title">Écrire et lire une archive en mémoire</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">z = nelson.io.zip.open([], 'w');
+z.write('notes/hello.txt', 'Hello ZIP');
+z.write('data.bin', uint8(1:100), 'Compression', 'store');
+bytes = nelson.io.zip.tobytes(z);
+r = nelson.io.zip.open(bytes);
+nelson.io.zip.entries(r)
+nelson.io.zip.readtext(r, 'notes/hello.txt')
+nelson.io.zip.close(r);</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Créer un fichier d'archive, puis y ajouter une entrée</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">filename = [tempdir(), 'nelson_io_zip_example.zip'];
+z = nelson.io.zip.open(filename, 'w');
+nelson.io.zip.add(z, [modulepath('file_archiver'), '/etc/startup.m']);
+nelson.io.zip.close(z);
+z = nelson.io.zip.open(filename, 'a');
+z.write('readme.txt', "appended");
+z.close();
+r = nelson.io.zip.open(filename);
+r.entries().Name
+r.close();</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Lire et écrire des entrées avec des identificateurs de fichier</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">z = nelson.io.zip.open([], 'w');
+fid = z.fopen('table.csv', 'w');
+fprintf(fid, '%d,%g\n', [1:3; (1:3) / 10]);
+fclose(fid);
+r = nelson.io.zip.open(z.tobytes());
+fid = r.fopen('table.csv');
+C = textscan(fid, '%d,%f')
+fclose(fid);
+r.close();</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Écrire et lire une archive chiffrée</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">filename = [tempname(), '.zip'];
+z = nelson.io.zip.open(filename, 'w', 'Password', 'secret', 'Encryption', 'aes256');
+z.Encryption
+z.write('notes/private.txt', 'Hidden text');
+z.close();
+r = nelson.io.zip.open(filename, 'r', 'Password', 'secret');
+r.entries().Encrypted
+r.readtext('notes/private.txt')
+r.close();
+delete(filename);</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../file_archiver/zip.html">zip</a><a class="see-also-link" href="../file_archiver/unzip.html">unzip</a><a class="see-also-link" href="../file_archiver/nelson_io_zstd.html">nelson.io.zstd</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>chiffrement en écriture, source URL, compression xz, bzip2 et lzma ajoutés</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

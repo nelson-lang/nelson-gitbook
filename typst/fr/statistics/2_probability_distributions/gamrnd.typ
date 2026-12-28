@@ -2,7 +2,7 @@
 
 = gamrnd <statistics:2_probability_distributions.gamrnd>
 
-Nombres aleatoires gamma
+Nombres aléatoires gamma
 
 == Syntaxe
 
@@ -12,17 +12,17 @@ Nombres aleatoires gamma
 
 == Argument d'entrée
 
-/ a: scalaire positif ou tableau : parametre de forme.
-/ b: scalaire positif ou tableau : parametre d'echelle.
-/ sz: scalaire, vecteur ou dimensions separees par des virgules : taille de la sortie.
+/ a: scalaire positif ou tableau : paramètre de forme.
+/ b: scalaire positif ou tableau : paramètre d'échelle.
+/ sz: scalaire, vecteur ou dimensions séparées par des virgules : taille de la sortie.
 
 == Argument de sortie
 
-/ r: tableau : valeurs aleatoires.
+/ r: tableau : valeurs aléatoires.
 
 == Description
 
-#strong[gamrnd]; genere des valeurs aleatoires de loi gamma.
+#strong[gamrnd]; génère des valeurs aléatoires de loi gamma.
 
 
 == Exemple

@@ -2,7 +2,7 @@
 
 = pcares <statistics:8_dimension_reduction_feature_selection.pcares>
 
-Residus d'une analyse en composantes principales.
+Résidus d'une analyse en composantes principales.
 
 == Syntaxe
 
@@ -11,9 +11,9 @@ Residus d'une analyse en composantes principales.
 
 == Description
 
-#strong[pcares]; retourne les residus obtenus en conservant le nombre demande de composantes principales de la matrice de donnees X.
+#strong[pcares]; retourne les résidus obtenus en conservant le nombre demande de composantes principales de la matrice de données X.
 
- La sortie reconstructed est l'approximation de X de dimension reduite, et residuals est egal a X moins reconstructed.
+ La sortie reconstructed est l'approximation de X de dimension réduite, et residuals est égal à X moins reconstructed.
 
 
 == Exemple

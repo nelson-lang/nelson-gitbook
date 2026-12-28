@@ -32,21 +32,21 @@ sol = ode45(odefun, tspan, y0, options)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>ode45</b> resout un probleme a valeur initiale avec des pas explicites adaptatifs.</p>
+      <b>ode45</b> résout un problème a valeur initiale avec des pas explicites adaptatifs.</p>
     <table style="width:100%">
       <tr>
-        <th>Element</th>
-        <th>Details</th>
+        <th>Élément</th>
+        <th>Détails</th>
       </tr>
       <tr>
-        <td>Forme du probleme</td>
+        <td>Forme du problème</td>
         <td>
 <b>y' = f(t,y)</b>, avec valeur initiale <b>y0</b>.</td>
       </tr>
       <tr>
-        <td>Entrees</td>
+        <td>Entrées</td>
         <td>
-<b>odefun</b>, <b>tspan</b>, <b>y0</b>, et options creees avec <b>odeset</b>.</td>
+<b>odefun</b>, <b>tspan</b>, <b>y0</b>, et options créées avec <b>odeset</b>.</td>
       </tr>
       <tr>
         <td>Sorties</td>
@@ -54,7 +54,7 @@ sol = ode45(odefun, tspan, y0, options)
 <b>[t,y]</b> pour les tableaux ou <b>sol</b> pour une structure compatible avec <b>deval</b> et <b>odextend</b>.</td>
       </tr>
       <tr>
-        <td>Evenements</td>
+        <td>Événements</td>
         <td>Les options <b>Events</b> renseignent <b>te</b>, <b>ye</b> et <b>ie</b> ou les champs <b>xe</b>, <b>ye</b> et <b>ie</b> de la structure.</td>
       </tr>
     </table>
@@ -64,7 +64,7 @@ sol = ode45(odefun, tspan, y0, options)
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Decroissance exponentielle.</div>
+<div class="example-title">Décroissance exponentielle.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">[t, y] = ode45(@(t,y) -y, [0 1], 1)</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>

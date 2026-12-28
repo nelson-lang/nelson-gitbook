@@ -1,6 +1,6 @@
 # lsim
 
-Trace la rÃ©ponse temporelle simulÃ©e d'un systÃ¨me dynamique Ã  des entrÃ©es arbitraires.
+Trace la réponse temporelle simulée d'un système dynamique à des entrées arbitraires.
 
 ## 📝 Syntaxe
 
@@ -10,33 +10,33 @@ Trace la rÃ©ponse temporelle simulÃ©e d'un systÃ¨me dynamique Ã  des ent
 
 ## 📥 Argument d'entrée
 
-- sys - un modÃ¨le lti.
-- u - Signal d'entrÃ©e : matrice ou vecteur.
-- t - Ã‰chantillons temporels : vecteur.
-- x0 - Valeurs d'Ã©tat initiales : vecteur.
+- sys - un modèle lti.
+- u - Signal d'entrée : matrice ou vecteur.
+- t - Échantillons temporels : vecteur.
+- x0 - Valeurs d'état initiales : vecteur.
 
 ## 📤 Argument de sortie
 
-- y - DonnÃ©es de rÃ©ponse simulÃ©es : matrice ou vecteur.
+- y - Données de réponse simulées : matrice ou vecteur.
 - tOut - Vecteur temporel : vecteur.
-- x - Trajectoires d'Ã©tat : matrice ou vecteur.
+- x - Trajectoires d'état : matrice ou vecteur.
 
 ## 📄 Description
 
 
-La fonction <b>lsim(sys, u, t)</b> gÃ©nÃ¨re un tracÃ© illustrant la rÃ©ponse temporelle simulÃ©e du modÃ¨le de systÃ¨me dynamique <b>sys</b> Ã  l'historique d'entrÃ©e (<b>t</b>, <b>u</b>). 
+La fonction <b>lsim(sys, u, t)</b> génère un tracé illustrant la réponse temporelle simulée du modèle de système dynamique <b>sys</b> à l'historique d'entrée (<b>t</b>, <b>u</b>). 
 
-Les Ã©chantillons temporels pour la simulation sont spÃ©cifiÃ©s par le vecteur <b>t</b>. 
+Les échantillons temporels pour la simulation sont spécifiés par le vecteur <b>t</b>. 
 
-Dans le cas des systÃ¨mes Ã  entrÃ©e unique, le signal d'entrÃ©e <b>u</b> est un vecteur de la mÃªme longueur que <b>t</b>. 
+Dans le cas des systèmes à entrée unique, le signal d'entrée <b>u</b> est un vecteur de la même longueur que <b>t</b>. 
 
-Pour les systÃ¨mes Ã  entrÃ©es multiples, <b>u</b> est un tableau avec des lignes correspondant aux Ã©chantillons temporels (length(t)) et des colonnes correspondant aux entrÃ©es de <b>sys</b>. 
+Pour les systèmes à entrées multiples, <b>u</b> est un tableau avec des lignes correspondant aux échantillons temporels (length(t)) et des colonnes correspondant aux entrées de <b>sys</b>. 
 
-Une utilisation supplÃ©mentaire de la fonction est dÃ©montrÃ©e par l'exemple <b>lsim(sys, u, t, x0)</b>, oÃ¹ un vecteur <b>x0</b> est fourni pour spÃ©cifier les valeurs d'Ã©tat initiales. 
+Une utilisation supplémentaire de la fonction est démontrée par l'exemple <b>lsim(sys, u, t, x0)</b>, où un vecteur <b>x0</b> est fourni pour spécifier les valeurs d'état initiales. 
 
-Cela est particuliÃ¨rement pertinent lorsque <b>sys</b> est un modÃ¨le d'Ã©tat-espace. 
+Cela est particulièrement pertinent lorsque <b>sys</b> est un modèle d'état-espace. 
 
-La fonction simule la rÃ©ponse temporelle du systÃ¨me dynamique pour un signal d'entrÃ©e arbitraire et trace les sorties correspondantes.
+La fonction simule la réponse temporelle du système dynamique pour un signal d'entrée arbitraire et trace les sorties correspondantes.
 
 ## 💡 Exemples
 

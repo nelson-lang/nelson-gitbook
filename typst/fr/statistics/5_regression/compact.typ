@@ -2,7 +2,7 @@
 
 = compact <statistics:5_regression.compact>
 
-Retourne un modele predictif compact.
+Retourne un modèle predictif compact.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Retourne un modele predictif compact.
 
 == Description
 
-#strong[compact]; retourne un modele predictif qui conserve les predictions pour les objets statistiques pris en charge.
+#strong[compact]; retourne un modèle predictif qui conserve les predictions pour les objets statistiques pris en charge.
 
 
 == Voir aussi

@@ -10,7 +10,7 @@ Crée un onglet.
 
 ## 📥 Argument d'entrée
 
-- parent - conteneur parent (uifigure, figure, uipanel, uitab, uibuttongroup, uigridlayout).
+- parent - objet TabGroup parent (uitabgroup).
 - propertyName, propertyValue - paires nom-valeur.
 
 ## 📤 Argument de sortie
@@ -20,7 +20,7 @@ Crée un onglet.
 ## 📄 Description
 
 
-<b>t = uitab</b> crée un onglet dans un groupe d'onglets et retourne l'objet Tab. Si le parent fourni n'est pas un TabGroup, un uitabgroup implicite est créé. Propriétés principales : <b>Title</b>, <b>BackgroundColor</b>, <b>ForegroundColor</b>, <b>Scrollable</b>. La géométrie de l'onglet est gérée par le TabGroup parent (<b>Position</b> en lecture seule).
+<b>t = uitab</b> crée un onglet dans un groupe d'onglets et retourne l'objet Tab. Le parent doit être un TabGroup : tout autre parent provoque une erreur. Sans parent, l'onglet est placé dans un groupe d'onglets de la figure courante (une figure et un groupe d'onglets sont créés si besoin). Propriétés principales : <b>Title</b>, <b>BackgroundColor</b>, <b>ForegroundColor</b>, <b>Scrollable</b>. La géométrie de l'onglet est gérée par le TabGroup parent (<b>Position</b> en lecture seule).
 
 ## 💡 Exemples
 

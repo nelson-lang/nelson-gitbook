@@ -5,7 +5,7 @@
 
 #block-icon(image("foh.svg"))
 
-Maintien d ordre un pour valeurs d entree echantillonnees.
+Maintien d ordre un pour valeurs d entrée échantillonnées.
 
 == Syntaxe
 
@@ -13,39 +13,39 @@ Maintien d ordre un pour valeurs d entree echantillonnees.
 
 == Argument d'entrée
 
-/ input ports: 1 port(s) d entree declare(s).
+/ input ports: 1 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ output ports: 1 port(s) de sortie declare(s).
+/ output ports: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Maintien d ordre un pour valeurs d entree echantillonnees.
+Maintien d ordre un pour valeurs d entrée échantillonnées.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs discrets], 
+  [Bibliothèque], [Blocs discrets], 
   [Type], [#raw("foh");], 
-  [Libelle], [FOH], 
+  [Libellé], [FOH], 
 )
   #strong[Description];
 
- Maintien d ordre un pour valeurs d entree echantillonnees.
+ Maintien d ordre un pour valeurs d entrée échantillonnées.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [left], [x\=0, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [left], [x\=0, y\=40], 
 )
  #strong[Sortie(s)];
 
@@ -53,25 +53,25 @@ Maintien d ordre un pour valeurs d entree echantillonnees.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [right], [x\=80, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [right], [x\=80, y\=40], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
-  [#raw("ts");], [0.1], 
+  table.header([Paramètre], [Valeur par défaut], ),
+  [#raw("SampleTime");], [0.1], 
 )
- #strong[Cles de l inspecteur];
+ #strong[Clés de l inspecteur];
 
- Ces cles serialisees sont exposees par l inspecteur du bloc.
+ Ces clés sérialisées sont exposées par l inspecteur du bloc.
 
  
 
-- #raw("ts"); #strong[Caracteristiques du bloc];
+- #raw("SampleTime"); #strong[Caractéristiques du bloc];
 
  
 
@@ -81,27 +81,27 @@ Maintien d ordre un pour valeurs d entree echantillonnees.
   [Famille], [Blocs discrets], 
   [Taille graphique], [80 x 80], 
   [Phases], [INIT, OUTPUT, UPDATE], 
-  [Traversee directe], [voir Algorithmes], 
-  [Etat ou historique interne], [oui], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [voir Algorithmes], 
+  [État ou historique interne], [oui], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- INIT efface les echantillons precedent\/courant et planifie l echantillonnage.
-- OUTPUT emet la sortie maintenue interpolee. UPDATE echantillonne l entree a ts.
-- ts est contraint a au moins 0.001. #strong[Equation ou regle];
+- INIT efface les échantillons précédent\/courant et planifie l échantillonnage.
+- OUTPUT émet la sortie maintenue interpolée. UPDATE échantillonne l entrée a SampleTime.
+- SampleTime : -1 (hérité) et 0 (continu) échantillonnent au pas de base, inf (constant) échantillonne une fois puis maintient ; il n'y a pas de borne inférieure. #strong[Équation ou règle];
 
  linear interpolation between sampled values
 
- #strong[Capacites et limites];
+ #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -114,7 +114,7 @@ Maintien d ordre un pour valeurs d entree echantillonnees.
 
 == Voir aussi
 
-#nlink(<nflow_blocks:discrete.zoh>)[zoh];, #nlink(<nflow_blocks:discrete.unitDelay>)[unitDelay];.
+#nlink(<nflow_blocks:discrete.ZeroOrderHold>)[ZeroOrderHold];, #nlink(<nflow_blocks:discrete.UnitDelay>)[UnitDelay];.
 
 == Historique
 

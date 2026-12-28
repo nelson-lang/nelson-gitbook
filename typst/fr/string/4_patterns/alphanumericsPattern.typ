@@ -2,7 +2,7 @@
 
 = alphanumericsPattern <string:4_patterns.alphanumericsPattern>
 
-Motif pour les caracteres alphanumeriques.
+Motif pour les caractères alphanumériques.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Motif pour les caracteres alphanumeriques.
 
 == Description
 
-#strong[alphanumericsPattern]; Motif pour les caracteres alphanumeriques.
+#strong[alphanumericsPattern]; Motif pour les caractères alphanumériques.
 
 
 == Exemple

@@ -195,12 +195,19 @@ Functions for creating, finding, querying, clearing, and closing graphics object
 - #nlink(<graphics:2_graphics_objects.1_object_management.cla>)[cla]: Clear axes.
 - #nlink(<graphics:2_graphics_objects.1_object_management.clf>)[clf]: Clear figure.
 - #nlink(<graphics:2_graphics_objects.1_object_management.close>)[close]: Close one or more figures
+- #nlink(<graphics:2_graphics_objects.1_object_management.copyobj>)[copyobj]: Copy graphics objects and their children.
 - #nlink(<graphics:2_graphics_objects.1_object_management.figure>)[figure]: Creates an figure window.
 - #nlink(<graphics:2_graphics_objects.1_object_management.findall>)[findall]: Find graphics objects, including hidden handles.
+- #nlink(<graphics:2_graphics_objects.1_object_management.findfigs>)[findfigs]: Find visible figures placed off screen.
 - #nlink(<graphics:2_graphics_objects.1_object_management.findobj>)[findobj]: Find graphics objects with specific properties.
 - #nlink(<graphics:2_graphics_objects.1_object_management.gca>)[gca]: get current axes graphics object.
+- #nlink(<graphics:2_graphics_objects.1_object_management.gcbf>)[gcbf]: Figure that contains the object whose callback is running.
+- #nlink(<graphics:2_graphics_objects.1_object_management.gcbo>)[gcbo]: Graphics object whose callback is running.
 - #nlink(<graphics:2_graphics_objects.1_object_management.gcf>)[gcf]: get current figure graphics object.
+- #nlink(<graphics:2_graphics_objects.1_object_management.gco>)[gco]: Current object of the current figure.
 - #nlink(<graphics:2_graphics_objects.1_object_management.getappdata>)[getappdata]: Retrieve application-defined data from an object.
+- #nlink(<graphics:2_graphics_objects.1_object_management.getpixelposition>)[getpixelposition]: Position of a graphics object in pixels.
+- #nlink(<graphics:2_graphics_objects.1_object_management.gobjects>)[gobjects]: Create an array of graphics placeholders.
 - #nlink(<graphics:2_graphics_objects.1_object_management.groot>)[groot]: graphic root object.
 - #nlink(<graphics:2_graphics_objects.1_object_management.hggroup>)[hggroup]: Create group object.
 - #nlink(<graphics:2_graphics_objects.1_object_management.hgtransform>)[hgtransform]: Create transform object.
@@ -213,9 +220,11 @@ Functions for creating, finding, querying, clearing, and closing graphics object
 - #nlink(<graphics:2_graphics_objects.1_object_management.ishold>)[ishold]: Get current hold state.
 - #nlink(<graphics:2_graphics_objects.1_object_management.makehgtform>)[makehgtform]: Create a 4-by-4 transform matrix.
 - #nlink(<graphics:2_graphics_objects.1_object_management.newplot>)[newplot]: Prepare to produce a new plot.
+- #nlink(<graphics:2_graphics_objects.1_object_management.rendererinfo>)[rendererinfo]: Graphics renderer information.
 - #nlink(<graphics:2_graphics_objects.1_object_management.rmappdata>)[rmappdata]: Remove application-defined data from an object.
 - #nlink(<graphics:2_graphics_objects.1_object_management.rotate>)[rotate]: Rotate graphics objects about an axis.
 - #nlink(<graphics:2_graphics_objects.1_object_management.setappdata>)[setappdata]: Store application-defined data on an object.
+- #nlink(<graphics:2_graphics_objects.1_object_management.setpixelposition>)[setpixelposition]: Set the position of a graphics object in pixels.
 - #nlink(<graphics:2_graphics_objects.1_object_management.shg>)[shg]: Show the current graph window.
 
 === Layout Objects
@@ -236,6 +245,11 @@ Functions for user interface controls, menus, and context menus.
 
 ==== Functions
 
+- #nlink(<graphics:2_graphics_objects.3_ui_controls.addStyle>)[addStyle]: Apply a style to cells, rows or columns of a table.
+- #nlink(<graphics:2_graphics_objects.3_ui_controls.collapse>)[collapse]: Collapse the nodes of a tree.
+- #nlink(<graphics:2_graphics_objects.3_ui_controls.expand>)[expand]: Expand the nodes of a tree.
+- #nlink(<graphics:2_graphics_objects.3_ui_controls.removeStyle>)[removeStyle]: Remove styles from a table.
+- #nlink(<graphics:2_graphics_objects.3_ui_controls.sendEventToHTMLSource>)[sendEventToHTMLSource]: Send an event to the page of an HTML UI component.
 - #nlink(<graphics:2_graphics_objects.3_ui_controls.uiaxes>)[uiaxes]: Create axes for App Designer style apps.
 - #nlink(<graphics:2_graphics_objects.3_ui_controls.uibutton>)[uibutton]: Create push button or state button component.
 - #nlink(<graphics:2_graphics_objects.3_ui_controls.uibuttongroup>)[uibuttongroup]: Create button group container.
@@ -257,6 +271,7 @@ Functions for user interface controls, menus, and context menus.
 - #nlink(<graphics:2_graphics_objects.3_ui_controls.uiradiobutton>)[uiradiobutton]: Create radio button in a button group.
 - #nlink(<graphics:2_graphics_objects.3_ui_controls.uislider>)[uislider]: Create slider or range slider component.
 - #nlink(<graphics:2_graphics_objects.3_ui_controls.uispinner>)[uispinner]: Create spinner component.
+- #nlink(<graphics:2_graphics_objects.3_ui_controls.uistyle>)[uistyle]: Create a style for the cells of a table.
 - #nlink(<graphics:2_graphics_objects.3_ui_controls.uiswitch>)[uiswitch]: Create switch component (slider, rocker, toggle).
 - #nlink(<graphics:2_graphics_objects.3_ui_controls.uitab>)[uitab]: Create tab container.
 - #nlink(<graphics:2_graphics_objects.3_ui_controls.uitabgroup>)[uitabgroup]: Create tab group container.
@@ -738,17 +753,31 @@ Functions for opening and saving figure files.
 #pagebreak(weak: true)
 #include "2_graphics_objects/1_object_management/close.typ"
 #pagebreak(weak: true)
+#include "2_graphics_objects/1_object_management/copyobj.typ"
+#pagebreak(weak: true)
 #include "2_graphics_objects/1_object_management/figure.typ"
 #pagebreak(weak: true)
 #include "2_graphics_objects/1_object_management/findall.typ"
+#pagebreak(weak: true)
+#include "2_graphics_objects/1_object_management/findfigs.typ"
 #pagebreak(weak: true)
 #include "2_graphics_objects/1_object_management/findobj.typ"
 #pagebreak(weak: true)
 #include "2_graphics_objects/1_object_management/gca.typ"
 #pagebreak(weak: true)
+#include "2_graphics_objects/1_object_management/gcbf.typ"
+#pagebreak(weak: true)
+#include "2_graphics_objects/1_object_management/gcbo.typ"
+#pagebreak(weak: true)
 #include "2_graphics_objects/1_object_management/gcf.typ"
 #pagebreak(weak: true)
+#include "2_graphics_objects/1_object_management/gco.typ"
+#pagebreak(weak: true)
 #include "2_graphics_objects/1_object_management/getappdata.typ"
+#pagebreak(weak: true)
+#include "2_graphics_objects/1_object_management/getpixelposition.typ"
+#pagebreak(weak: true)
+#include "2_graphics_objects/1_object_management/gobjects.typ"
 #pagebreak(weak: true)
 #include "2_graphics_objects/1_object_management/groot.typ"
 #pagebreak(weak: true)
@@ -774,11 +803,15 @@ Functions for opening and saving figure files.
 #pagebreak(weak: true)
 #include "2_graphics_objects/1_object_management/newplot.typ"
 #pagebreak(weak: true)
+#include "2_graphics_objects/1_object_management/rendererinfo.typ"
+#pagebreak(weak: true)
 #include "2_graphics_objects/1_object_management/rmappdata.typ"
 #pagebreak(weak: true)
 #include "2_graphics_objects/1_object_management/rotate.typ"
 #pagebreak(weak: true)
 #include "2_graphics_objects/1_object_management/setappdata.typ"
+#pagebreak(weak: true)
+#include "2_graphics_objects/1_object_management/setpixelposition.typ"
 #pagebreak(weak: true)
 #include "2_graphics_objects/1_object_management/shg.typ"
 #pagebreak(weak: true)
@@ -791,6 +824,16 @@ Functions for opening and saving figure files.
 #include "2_graphics_objects/2_layout_objects/tilenum.typ"
 #pagebreak(weak: true)
 #include "2_graphics_objects/2_layout_objects/tilerowcol.typ"
+#pagebreak(weak: true)
+#include "2_graphics_objects/3_ui_controls/addStyle.typ"
+#pagebreak(weak: true)
+#include "2_graphics_objects/3_ui_controls/collapse.typ"
+#pagebreak(weak: true)
+#include "2_graphics_objects/3_ui_controls/expand.typ"
+#pagebreak(weak: true)
+#include "2_graphics_objects/3_ui_controls/removeStyle.typ"
+#pagebreak(weak: true)
+#include "2_graphics_objects/3_ui_controls/sendEventToHTMLSource.typ"
 #pagebreak(weak: true)
 #include "2_graphics_objects/3_ui_controls/uiaxes.typ"
 #pagebreak(weak: true)
@@ -833,6 +876,8 @@ Functions for opening and saving figure files.
 #include "2_graphics_objects/3_ui_controls/uislider.typ"
 #pagebreak(weak: true)
 #include "2_graphics_objects/3_ui_controls/uispinner.typ"
+#pagebreak(weak: true)
+#include "2_graphics_objects/3_ui_controls/uistyle.typ"
 #pagebreak(weak: true)
 #include "2_graphics_objects/3_ui_controls/uiswitch.typ"
 #pagebreak(weak: true)

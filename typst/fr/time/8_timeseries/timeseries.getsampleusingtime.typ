@@ -2,7 +2,7 @@
 
 = timeseries.getsampleusingtime <time:8_timeseries.timeseries.getsampleusingtime>
 
-Renvoie les echantillons selectionnes par temps.
+Renvoie les échantillons sélectionnés par temps.
 
 == Syntaxe
 
@@ -11,18 +11,18 @@ Renvoie les echantillons selectionnes par temps.
 
 == Argument d'entrée
 
-/ ts: Objet timeseries en entree.
-/ t: Temps exact de l'echantillon.
-/ t1: Temps de debut.
+/ ts: Objet timeseries en entrée.
+/ t: Temps exact de l'échantillon.
+/ t1: Temps de début.
 / t2: Temps de fin.
 
 == Argument de sortie
 
-/ tsOut: Timeseries avec les echantillons selectionnes.
+/ tsOut: Timeseries avec les échantillons sélectionnés.
 
 == Description
 
-#strong[getsampleusingtime]; Selectionne des echantillons a des temps exacts ou dans un intervalle temporel ferme.
+#strong[getsampleusingtime]; Sélectionne des échantillons a des temps exacts ou dans un intervalle temporel fermé.
 
 
 == Exemple

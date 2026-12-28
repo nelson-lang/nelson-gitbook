@@ -59,7 +59,7 @@ Voir <b>sous-systèmes For / While Iterator</b> pour la sémantique complète.
 
 ## 🔗 Voir aussi
 
-[iteratorCondition](../../nflow_blocks/utility/iteratorCondition.md), [subsystem](../../nflow_blocks/utility/subsystem.md).
+[iteratorCondition](../../nflow_blocks/utility/iteratorCondition.md), [SubSystem](../../nflow_blocks/utility/SubSystem.md).
 
 ## 🕔 Historique
 

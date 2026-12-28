@@ -14,18 +14,18 @@ Ouvre une page web, un fichier local ou du texte HTML.
 
 == Argument d'entrée
 
-/ url: chaine : adresse web, chemin local, URL file ou URL text.
+/ url: chaîne : adresse web, chemin local, URL file ou URL text.
 / option: une valeur parmi '-browser', '-new', '-noaddressbox' ou '-notoolbar'.
 
 == Argument de sortie
 
-/ stat: 0 en cas de succes, valeur non nulle sinon.
-/ h: handle du visualiseur HTML, ou vide lorsque le navigateur systeme est utilise.
-/ url: entree courante du visualiseur HTML, ou chaine vide lorsque le navigateur systeme est utilise.
+/ stat: 0 en cas de succès, valeur non nulle sinon.
+/ h: handle du visualiseur HTML, ou vide lorsque le navigateur système est utilisé.
+/ url: entrée courante du visualiseur HTML, ou chaîne vide lorsque le navigateur système est utilisé.
 
 == Description
 
-#strong[web]; ouvre les adresses externes dans le navigateur systeme et ouvre le contenu HTML local ou inline dans le visualiseur HTML Nelson.
+#strong[web]; ouvre les adresses externes dans le navigateur système et ouvre le contenu HTML local ou inline dans le visualiseur HTML Nelson.
 
 
 == Exemple

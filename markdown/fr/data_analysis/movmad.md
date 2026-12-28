@@ -1,6 +1,6 @@
 # movmad
 
-Ecart absolu median mobile.
+Écart absolu median mobile.
 
 ## 📝 Syntaxe
 
@@ -20,7 +20,7 @@ Ecart absolu median mobile.
 ## 📄 Description
 
 
-<b>movmad</b> calcule l'ecart absolu median sur une fenetre mobile centree.
+<b>movmad</b> calcule l'écart absolu median sur une fenêtre mobile centrée.
 
 ## 💡 Exemple
 

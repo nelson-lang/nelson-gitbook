@@ -39,7 +39,7 @@ R = flintmax('like', V)
 </tr>
 <tr>
 <td class="param-name">V</td>
-<td>une variable double ou single.</td>
+<td>un tableau dont la classe, la complexité et le caractère creux sont repris par le résultat.</td>
 </tr>
 </table>
 </div>
@@ -63,6 +63,7 @@ R = flintmax('like', V)
 <div>
     <p>
       <b>flintmax</b> renvoie le plus grand entier consécutif représentable au format virgule flottante.</p>
+    <p><b>flintmax('like', V)</b> renvoie la valeur pour la classe de <b>V</b> ; un <b>V</b> complexe ou creux donne un résultat complexe ou creux.</p>
   </div>
 </div>
 <div class="section">
@@ -92,6 +93,10 @@ flintmax('single')</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>'like' conserve la complexité et le caractère creux du prototype.</td>
 </tr>
 </table>
 </div>

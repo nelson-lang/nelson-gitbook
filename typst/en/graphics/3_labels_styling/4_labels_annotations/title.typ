@@ -28,6 +28,8 @@ Add title.
 
  #strong[Visible]; property is inherited from the parent if not explicitly defined.
 
+ In a 3D view the title sits above the plot box as in 2D, whatever the camera. Its #strong[Position]; in data units lies in the plane through #strong[CameraTarget]; that faces the view; in other units it gives the same place as in 2D.
+
 
 == Example
 

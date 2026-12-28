@@ -2,7 +2,7 @@
 
 = timeseries.gettsbetweenevents <time:8_timeseries.timeseries.gettsbetweenevents>
 
-Renvoie les echantillons entre deux evenements.
+Renvoie les échantillons entre deux événements.
 
 == Syntaxe
 
@@ -10,17 +10,17 @@ Renvoie les echantillons entre deux evenements.
 
 == Argument d'entrée
 
-/ ts: Objet timeseries en entree.
-/ firstEvent: Nom du premier evenement.
-/ secondEvent: Nom du second evenement.
+/ ts: Objet timeseries en entrée.
+/ firstEvent: Nom du premier événement.
+/ secondEvent: Nom du second événement.
 
 == Argument de sortie
 
-/ tsOut: Objet timeseries en sortie contenant les echantillons selectionnes.
+/ tsOut: Objet timeseries en sortie contenant les échantillons sélectionnés.
 
 == Description
 
-#strong[gettsbetweenevents]; Conserve les echantillons dont le temps est compris entre les temps des evenements nommes, bornes incluses.
+#strong[gettsbetweenevents]; Conserve les échantillons dont le temps est compris entre les temps des événements nommés, bornes incluses.
 
 
 == Exemple

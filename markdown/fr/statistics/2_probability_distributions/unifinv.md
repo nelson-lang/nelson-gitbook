@@ -1,6 +1,6 @@
 # unifinv
 
-Fonction de repartition inverse uniforme continue
+Fonction de répartition inverse uniforme continue
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Fonction de repartition inverse uniforme continue
 
 ## 📥 Argument d'entrée
 
-- p - tableau numerique reel de probabilites.
-- a - borne inferieure, 0 par defaut.
-- b - borne superieure, 1 par defaut.
+- p - tableau numérique réel de probabilités.
+- a - borne inférieure, 0 par défaut.
+- b - borne supérieure, 1 par défaut.
 
 ## 📤 Argument de sortie
 
-- x - valeurs inverses de queue inferieure uniforme continue.
+- x - valeurs inversés de queue inférieure uniforme continue.
 
 ## 📄 Description
 
 
-<b>unifinv</b> calcule les probabilites inverses de queue inferieure de la distribution uniforme continue.
+<b>unifinv</b> calcule les probabilités inversés de queue inférieure de la distribution uniforme continue.
 
 ## 💡 Exemple
 

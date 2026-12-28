@@ -1,6 +1,6 @@
 # comet
 
-Creer un trace comete 2-D.
+Créer un trace comete 2-D.
 
 ## 📝 Syntaxe
 
@@ -11,16 +11,16 @@ Creer un trace comete 2-D.
 
 ## 📥 Argument d'entrée
 
-- x, y - vecteurs numeriques avec le meme nombre d'elements.
+- x, y - vecteurs numériques avec le même nombre d'éléments.
 - p - facteur de longueur du corps dans l'intervalle [0, 1).
 - ax - axes cible.
 
 ## 📄 Description
 
 
-<b>comet</b> anime une tete avec marqueur, un corps mobile et une trace complete pour un trace comete deux dimensions. 
+<b>comet</b> anime une tête avec marqueur, un corps mobile et une trace complète pour un trace comete deux dimensions. 
 
-L'etat final des axes contient deux objets animatedline et un objet line avec marqueur seulement.
+L'état final des axes contient deux objets animatedline et un objet line avec marqueur seulement.
 
 ## 💡 Exemple
 

@@ -1,0 +1,188 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
+<head>
+<meta charset="UTF-8">
+<title>nflow_library_format</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">nflow_library_format</span></div></div>
+<div class="section syntax-section"><div class="subtitle">The library.json block library manifest format, explained (JSON schema reference).</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntax</div>
+<pre class="syntax-block"><code class="language-matlab">Reference: the JSON structure of a library.json manifest.
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>An NFlow block library is a folder that holds a <b>library.json</b> manifest, encoded in UTF-8, and usually a native library with the block handlers and a <b>blocks.js</b> drawing module. The manifest gives the identity of the library and one entry per block type: its geometry, its ports, its default parameters, the kind of each parameter and how the editor draws it. <b>ngen.blocklib</b> and <b>NFlow.fmi.toBlock</b> write it; the libraries shipped with NFlow are in the <b>libraries</b> folder of the <b>nflow_blocks</b> module.</p>
+    <p><b>nflow-3, the format of Nelson 2.0.0.</b> A manifest declares <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"format": "nflow-3"</code>, and this format is frozen, like the model format. A manifest that does not conform is not loaded: <b>NFlow.addlibrarypath</b> and the editor report it with the warning <b>Nelson:nflow_engine:libraryIgnored</b>, which names the library, its manifest and its first problems, and <b>NFlow.validateLibrary</b> lists them all.</p>
+
+    <p><b>The root keys</b></p>
+    <ul>
+      <li>
+<b>id</b> (required): the library identifier, unique among the loaded libraries. The prefix <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">builtin.</code> is reserved for the libraries shipped with NFlow; an external library with such an id is ignored.</li>
+      <li>
+<b>format</b> (required): always <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"nflow-3"</code>.</li>
+      <li>
+<b>blocks</b> (required): the block types of the library (see below).</li>
+      <li>
+<b>title</b>: the name shown in the palette (the id when absent). <b>version</b>: the version of the library, for example <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"1.0.0"</code>.</li>
+      <li>
+<b>comment</b>, <b>license</b> (an SPDX identifier), <b>author</b>: optional strings. <b>metadata</b>: an object recording the authoring tool (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"tool"</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"author"</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"created"</code>); other entries are allowed.</li>
+      <li>
+<b>native</b>: the base name of the native library that holds the block handlers, next to the manifest; the platform extension is added when absent. Without it, a native library named <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">blocks</code> is looked for.</li>
+      <li>
+<b>builtin</b>: true for the libraries shipped with NFlow. <b>renderModule</b>: <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">false</code> when the library has no <b>blocks.js</b>; the editor then draws the blocks from their <b>render</b> descriptor.</li>
+    </ul>
+    <p>The root has no other key.</p>
+
+    <p><b>A block type</b></p>
+    <ul>
+      <li>
+<b>type</b> (required): the block type, unique in the library. It is the <b>type</b> of the blocks of a model.</li>
+      <li>
+<b>label</b> (required): the name shown in the palette and on a new block. <b>icon</b>: the palette icon file, relative to the library folder. <b>help</b>: a one-line description.</li>
+      <li>
+<b>phases</b>: the simulation phases of the block handler, among <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"INIT"</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"OUTPUT"</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"ALGEBRAIC"</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"AFTER_STEP"</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"UPDATE"</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"DERIVATIVE"</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"ZERO_CROSSING"</code> and <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"EVENT"</code>.</li>
+      <li>
+<b>width</b>, <b>height</b>: the size of a new block in pixels, greater than 0 (80 when absent).</li>
+      <li>
+<b>inputs</b>, <b>outputs</b>: the ports, in port order. Each port is an object with optional <b>x</b>, <b>y</b> (its position on the block), <b>side</b> (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"left"</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"right"</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"top"</code> or <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"bottom"</code>), <b>name</b> (unique among the ports of that side) and <b>wireX</b>, <b>wireY</b> (the offset of the wire end).</li>
+      <li>
+<b>acausal</b>, <b>domain</b>, <b>physicalPins</b>: a physical component has <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"acausal": true</code>, its <b>domain</b> (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"electrical"</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"thermal"</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"translational"</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"rotational"</code> or <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"planar"</code>) and its pins, each an object with a <b>name</b> (required, unique in the block, the name a model writes as <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"blockId.pinName"</code> in its <b>physicalWires</b>), and optionally its <b>domain</b>, <b>side</b>, <b>x</b> and <b>y</b>. Only an acausal block has pins, and an acausal block has at least one.</li>
+      <li>
+<b>defaultParams</b>: the parameters of a new block and their default values.</li>
+      <li>
+<b>paramSpecs</b>: the kind of each declared parameter (see below).</li>
+      <li>
+<b>render</b>: how the editor draws the block when the library has no drawing for it (see below).</li>
+      <li>
+<b>fmiVersion</b>, <b>parameters</b>, <b>parameterDefaults</b>: written by <b>NFlow.fmi.toBlock</b> for a block that runs an FMU: the FMI version, the FMU parameter names and their start values.</li>
+    </ul>
+    <p>A block type has no other key.</p>
+
+    <p><b>Parameter kinds (paramSpecs)</b></p>
+    <p><b>paramSpecs</b> maps a parameter name to its kind, an object told apart by <b>kind</b>. <b>NFlow.validate</b> checks the parameters of the blocks of a model against these kinds, and the default value of a parameter in <b>defaultParams</b> must be of its kind too.</p>
+    <ul>
+      <li>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">{"kind": "expression"}</code>: a number, an array or an expression text.</li>
+      <li>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">{"kind": "boolean"}</code>: a checkbox: true or false, 1 or 0, or the text <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'on'</code> or <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'off'</code>.</li>
+      <li>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">{"kind": "string"}</code>: a text; with <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"allowNumber": true</code>, a number is accepted too (the number of inputs of <b>Sum</b> and <b>Product</b>).</li>
+      <li>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">{"kind": "enum", "values": [...]}</code>: one of the listed texts (at least one); with <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"caseInsensitive": true</code>, compared without case.</li>
+    </ul>
+
+    <p><b>Drawing (render)</b></p>
+    <p><b>render</b> is an object told apart by <b>type</b>. Every form accepts the colors <b>backgroundColor</b>, <b>borderColor</b> and <b>textColor</b>.</p>
+    <ul>
+      <li>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"image"</code>: an image file, <b>src</b> (required, relative to the library folder), with <b>svgMode</b> (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"element"</code> or <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"inline"</code>), <b>preserveAspectRatio</b>, <b>bodyClass</b>, <b>x</b>, <b>y</b>, <b>width</b>, <b>height</b> and <b>defaultParams</b>.</li>
+      <li>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"math"</code>: a formula in TeX notation, <b>formula</b>, with <b>textSize</b> (a number of pixels or a CSS size), <b>transferVariable</b> (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"s"</code> or <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"z"</code> for a transfer function drawn from its num and den), <b>bodyClass</b>, <b>mathGroupClass</b>, <b>useRectElement</b>, <b>width</b>, <b>height</b> and <b>defaultParams</b>.</li>
+      <li>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"plot"</code>: a plot outline, <b>path</b> (required, SVG path data where <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">{axisX}</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">{axisY}</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">{axisTop}</code> and <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">{axisRight}</code> are the plot area bounds).</li>
+      <li>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"toggle"</code>: a two-position switch, with <b>trackWidth</b>, <b>trackHeight</b>, <b>knobRadius</b>, <b>bodyClass</b>, <b>trackClass</b>, <b>knobClass</b>, <b>labelClass</b> and <b>defaultParams</b>.</li>
+      <li>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"comment"</code>: a text annotation of the canvas, with <b>bodyClass</b>.</li>
+      <li>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">"label"</code>: a text, <b>text</b> (required), drawn on the block.</li>
+    </ul>
+
+    <p><b>Schema.</b> The format is defined by a JSON Schema, <b>resources/schema/nflow-3.library.schema.json</b> in the <b>nflow_engine</b> module. <b>NFlow.validateLibrary</b> checks a manifest against it and against the rules above that a schema cannot express, and reports each problem with a JSON pointer.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Examples</div>
+<div class="example">
+<div class="example-title">A library with one block type: a gain with an expression parameter and a choice parameter, drawn as a formula.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">{
+  "id": "user.demo",
+  "title": "Demo",
+  "version": "1.0.0",
+  "format": "nflow-3",
+  "native": "demo",
+  "blocks": [
+    {
+      "type": "demoGain",
+      "label": "Demo Gain",
+      "phases": ["OUTPUT"],
+      "width": 80,
+      "height": 60,
+      "inputs": [{ "x": 0, "y": 30, "side": "left" }],
+      "outputs": [{ "x": 80, "y": 30, "side": "right" }],
+      "defaultParams": { "Gain": 1, "Mode": "linear" },
+      "paramSpecs": {
+        "Gain": { "kind": "expression" },
+        "Mode": { "kind": "enum", "values": ["linear", "square"] }
+      },
+      "render": { "type": "math", "formula": "K" }
+    }
+  ]
+}</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Check every library shipped with NFlow.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">root = [modulepath('nflow_blocks'), '/libraries'];
+d = dir(root);
+for k = 1:numel(d)
+  if d(k).isdir &amp;&amp; isfile([root, '/', d(k).name, '/library.json'])
+    NFlow.validateLibrary([root, '/', d(k).name]);
+  end
+end</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>See Also</div>
+<div>
+<a class="see-also-link" href="../nflow_engine/NFlow.validateLibrary.html">NFlow.validateLibrary</a><a class="see-also-link" href="../nflow_engine/NFlow.addlibrarypath.html">NFlow.addlibrarypath</a><a class="see-also-link" href="../nflow_engine/nflow_model_format.html">nflow_model_format</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Version History</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>initial version</td>
+</tr>
+</table>
+</div>
+<!--Author: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Edit this page on GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

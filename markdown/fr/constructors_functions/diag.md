@@ -22,7 +22,11 @@ Obtenir les éléments diagonaux d'une matrice ou créer une matrice diagonale.
 ## 📄 Description
 
 
-<b>diag</b> retourne les éléments diagonaux d'une matrice ou crée une matrice diagonale.
+<b>diag</b> retourne les éléments diagonaux d'une matrice ou crée une matrice diagonale. 
+
+Les entrées pleines et creuses de type double, single (réelles ou complexes) et logical sont prises en charge ; une entrée creuse donne un résultat creux. 
+
+Une diagonale extraite d'une matrice complexe est réelle si aucune de ses valeurs n'a de partie imaginaire.
 
 ## 💡 Exemple
 
@@ -43,6 +47,7 @@ diag(diag(eye(3)))
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
+| 2.0.0   | prise en charge des entrées creuses single ; une diagonale extraite d'une matrice complexe est réelle si ses valeurs sont réelles |
 
 <!--
 ## 👤 Auteur

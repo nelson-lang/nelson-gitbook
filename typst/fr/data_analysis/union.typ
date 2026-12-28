@@ -15,12 +15,12 @@ Union ensembliste de deux tableaux.
 
 == Argument de sortie
 
-/ C: Valeurs triees presentes dans #strong[A]; ou #strong[B];.
+/ C: Valeurs triées présentes dans #strong[A]; ou #strong[B];.
 / ia, ib: Indices dans #strong[A]; et #strong[B];.
 
 == Description
 
-#strong[union(A, B)]; retourne l'ensemble trie des valeurs presentes dans au moins un des tableaux.
+#strong[union(A, B)]; retourne l'ensemble trie des valeurs présentes dans au moins un des tableaux.
 
 
 == Exemple

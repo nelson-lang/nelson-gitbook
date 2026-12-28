@@ -9,9 +9,9 @@ Oppose de la log-vraisemblance binomiale
 
 ## 📥 Argument d'entrée
 
-- p - scalaire : parametre de probabilite binomiale.
-- x - tableau reel non vide d'entiers finis positifs ou nuls : succes observes.
-- n - tableau ou scalaire reel non vide d'entiers finis positifs ou nuls : nombres d'essais. Chaque valeur doit etre superieure ou egale a la valeur correspondante dans x.
+- p - scalaire : paramètre de probabilité binomiale.
+- x - tableau réel non vide d'entiers finis positifs ou nuls : succès observes.
+- n - tableau ou scalaire réel non vide d'entiers finis positifs ou nuls : nombres d'essais. Chaque valeur doit être supérieure ou égale à la valeur correspondante dans x.
 
 ## 📤 Argument de sortie
 
@@ -21,7 +21,7 @@ Oppose de la log-vraisemblance binomiale
 ## 📄 Description
 
 
-<b>binolike</b> retourne l'oppose de la log-vraisemblance pour des donnees de loi binomiale et l'estimation de variance asymptotique.
+<b>binolike</b> retourne l'oppose de la log-vraisemblance pour des données de loi binomiale et l'estimation de variance asymptotique.
 
 ## 💡 Exemple
 

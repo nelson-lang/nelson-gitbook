@@ -2,7 +2,7 @@
 
 = poisscdf <statistics:2_probability_distributions.poisscdf>
 
-Fonction de repartition de Poisson
+Fonction de répartition de Poisson
 
 == Syntaxe
 
@@ -11,16 +11,16 @@ Fonction de repartition de Poisson
 
 == Argument d'entrée
 
-/ x: tableau numerique reel.
-/ lambda: parametre de taux non negatif.
+/ x: tableau numérique réel.
+/ lambda: paramètre de taux non négatif.
 
 == Argument de sortie
 
-/ p: probabilites cumulees ou de queue superieure.
+/ p: probabilités cumulées ou de queue supérieure.
 
 == Description
 
-#strong[poisscdf]; calcule par defaut les probabilites de queue inferieure de Poisson et les probabilites de queue superieure avec #strong['upper'];.
+#strong[poisscdf]; calculé par défaut les probabilités de queue inférieure de Poisson et les probabilités de queue supérieure avec #strong['upper'];.
 
 
 == Exemple

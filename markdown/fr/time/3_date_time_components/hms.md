@@ -1,6 +1,6 @@
 # hms
 
-Separe les valeurs datetime ou duration en heures, minutes et secondes.
+Sépare les valeurs datetime ou duration en heures, minutes et secondes.
 
 ## 📝 Syntaxe
 
@@ -8,7 +8,7 @@ Separe les valeurs datetime ou duration en heures, minutes et secondes.
 
 ## 📥 Argument d'entrée
 
-- inputs - Entree datetime, duration, numero de date serie ou compatible date.
+- inputs - Entrée datetime, duration, numéro de date série ou compatible date.
 
 ## 📤 Argument de sortie
 
@@ -17,9 +17,9 @@ Separe les valeurs datetime ou duration en heures, minutes et secondes.
 ## 📄 Description
 
 
-Separe les valeurs datetime ou duration en heures, minutes et secondes. 
+Sépare les valeurs datetime ou duration en heures, minutes et secondes. 
 
-Pour une entree duration, la partie heures peut depasser 23 car elle represente des heures ecoulees. Pour datetime, elle represente l heure du jour. 
+Pour une entrée duration, la partie heures peut dépasser 23 car elle représente des heures écoulées. Pour datetime, elle représente l heure du jour. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

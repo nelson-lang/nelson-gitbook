@@ -5,7 +5,7 @@
 
 #block-icon(image("chirp.svg"))
 
-Genere un chirp sinusoidal de f0 a f1.
+Génère un chirp sinusoidal de f1 a f2.
 
 == Syntaxe
 
@@ -13,30 +13,30 @@ Genere un chirp sinusoidal de f0 a f1.
 
 == Argument de sortie
 
-/ output ports: 1 port(s) de sortie declare(s).
+/ output ports: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Genere un chirp sinusoidal de f0 a f1.
+Génère un chirp sinusoidal de f1 a f2.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs sources], 
+  [Bibliothèque], [Blocs sources], 
   [Type], [#raw("chirp");], 
-  [Libelle], [Chirp], 
+  [Libellé], [Chirp], 
 )
   #strong[Description];
 
- Genere un chirp sinusoidal de f0 a f1.
+ Génère un chirp sinusoidal de f1 a f2.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
- Ce bloc ne declare aucune entree.
+ Ce bloc ne déclare aucune entrée.
 
  #strong[Sortie(s)];
 
@@ -44,31 +44,31 @@ Genere un chirp sinusoidal de f0 a f1.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [right], [x\=80, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [right], [x\=80, y\=40], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
-  [#raw("f0");], [1], 
-  [#raw("f1");], [10], 
-  [#raw("k");], [1], 
-  [#raw("phase");], [0], 
+  table.header([Paramètre], [Valeur par défaut], ),
+  [#raw("Amplitude");], [1], 
+  [#raw("f1");], [1], 
+  [#raw("f2");], [10], 
+  [#raw("T");], [10], 
 )
- #strong[Cles de l inspecteur];
+ #strong[Clés de l inspecteur];
 
- Ces cles serialisees sont exposees par l inspecteur du bloc.
+ Ces clés sérialisées sont exposées par l inspecteur du bloc.
 
  
 
-- #raw("f0");
+- #raw("Amplitude");
 - #raw("f1");
-- #raw("k");
-- #raw("phase"); #strong[Caracteristiques du bloc];
+- #raw("f2");
+- #raw("T"); #strong[Caractéristiques du bloc];
 
  
 
@@ -78,25 +78,25 @@ Genere un chirp sinusoidal de f0 a f1.
   [Famille], [Blocs sources], 
   [Taille graphique], [80 x 80], 
   [Phases], [OUTPUT], 
-  [Traversee directe], [voir Algorithmes], 
-  [Etat ou historique interne], [non observe dans le code documente], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [voir Algorithmes], 
+  [État ou historique interne], [non observé dans le code documente], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- Bloc OUTPUT sans entree.
-- Le runtime natif derive k depuis f0, f1 et max(t1, 0.001).
-- Le parametre k du manifest est une metadonnee visuelle\/configuration; le handler natif calcule la vitesse de balayage. #strong[Equation ou regle];
+- Bloc OUTPUT sans entrée.
+- Le runtime natif dérive k depuis f1, f2 et max(T, 0.001).
+- k n'est pas un paramètre : le handler natif calcule la vitesse de balayage k \= (f2 - f1) \/ T. #strong[Équation ou règle];
 
- #latex("y = amp\\,\\sin\\left(2\\pi\\left(f_0 t + \\frac{1}{2} k t^2\\right)\\right)"); #strong[Capacites et limites];
+ #latex("y = Amplitude\\,\\sin\\left(2\\pi\\left(f_1 t + \\frac{1}{2} k t^2\\right)\\right)"); #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -109,7 +109,7 @@ Genere un chirp sinusoidal de f0 a f1.
 
 == Voir aussi
 
-#nlink(<nflow_blocks:source.sine>)[sine];, #nlink(<nflow_blocks:source.noise>)[noise];.
+#nlink(<nflow_blocks:source.Sin>)[Sin];, #nlink(<nflow_blocks:source.UniformRandomNumber>)[UniformRandomNumber];.
 
 == Historique
 

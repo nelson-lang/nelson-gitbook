@@ -2,7 +2,7 @@
 
 = gevstat <statistics:2_probability_distributions.gevstat>
 
-Moyenne et variance de loi extreme generalisee
+Moyenne et variance de loi extrême généralisée
 
 == Syntaxe
 
@@ -11,9 +11,9 @@ Moyenne et variance de loi extreme generalisee
 
 == Argument d'entrée
 
-/ k: tableau reel : parametre de forme.
-/ sigma: tableau reel positif : parametre d'echelle.
-/ mu: tableau reel : parametre de position.
+/ k: tableau réel : paramètre de forme.
+/ sigma: tableau réel positif : paramètre d'échelle.
+/ mu: tableau réel : paramètre de position.
 
 == Argument de sortie
 
@@ -22,7 +22,7 @@ Moyenne et variance de loi extreme generalisee
 
 == Description
 
-#strong[gevstat]; calcule la moyenne et la variance des lois extremes generalisees lorsqu'elles sont finies.
+#strong[gevstat]; calcule la moyenne et la variance des lois extrêmes généralisées lorsqu'elles sont finies.
 
 
 == Exemple

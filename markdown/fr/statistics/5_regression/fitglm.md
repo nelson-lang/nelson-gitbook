@@ -1,6 +1,6 @@
 # fitglm
 
-Ajuste un modele de regression lineaire generalise.
+Ajuste un modèle de régression linéaire generalise.
 
 ## 📝 Syntaxe
 
@@ -12,11 +12,11 @@ Ajuste un modele de regression lineaire generalise.
 ## 📄 Description
 
 
-<b>fitglm</b> cree un objet <b>GeneralizedLinearModel</b> a partir des predicteurs numeriques <b>X</b> et de la reponse <b>y</b>. 
+<b>fitglm</b> crée un objet <b>GeneralizedLinearModel</b> à partir des prédicteurs numériques <b>X</b> et de la réponse <b>y</b>. 
 
-Les distributions prises en charge sont <b>normal</b>, <b>binomial</b> et <b>poisson</b>. Les liens pris en charge sont <b>identity</b>, <b>log</b> et <b>logit</b>, avec des valeurs par defaut canoniques pour chaque distribution. 
+Les distributions prises en charge sont <b>normal</b>, <b>binomial</b> et <b>poisson</b>. Les liens pris en charge sont <b>identity</b>, <b>log</b> et <b>logit</b>, avec des valeurs par défaut canoniques pour chaque distribution. 
 
-Les specifications de modele prises en charge incluent <b>constant</b>, <b>linear</b>, <b>interactions</b>, <b>quadratic</b>, <b>purequadratic</b> et les matrices de termes numeriques. Les arguments nom-valeur incluent <b>Distribution</b>, <b>Link</b>, <b>Intercept</b>, <b>PredictorNames</b>, <b>ResponseName</b>, <b>MaxIter</b> et <b>TolFun</b>.
+Les specifications de modèle prises en charge incluent <b>constant</b>, <b>linear</b>, <b>interactions</b>, <b>quadratic</b>, <b>purequadratic</b> et les matrices de termes numériques. Les arguments nom-valeur incluent <b>Distribution</b>, <b>Link</b>, <b>Intercept</b>, <b>PredictorNames</b>, <b>ResponseName</b>, <b>MaxIter</b> et <b>TolFun</b>.
 
 ## 💡 Exemple
 

@@ -1,12 +1,12 @@
 #import "nelson_help.typ": *
 
-= Encodage des caracteres
+= Encodage des caractères
 
-Le module d'encodage des caracteres fournit des outils pour convertir entre les representations d'octets natives et les caracteres Unicode.
+Le module d'encodage des caractères fournit des outils pour convertir entre les représentations d'octets natives et les caractères Unicode.
 
- Il permet aux scripts de lire et manipuler du texte dans plusieurs encodages, sur differentes plateformes et locales.
+ Il permet aux scripts de lire et manipuler du texte dans plusieurs encodages, sur différentes plateformes et locales.
 
- Le module inclut aussi la detection des jeux de caracteres compatibles avec une entree donnee.
+ Le module inclut aussi la détection des jeux de caractères compatibles avec une entrée donnée.
 
 == Functions
 

@@ -1,6 +1,6 @@
 # methods
 
-Renvoie les noms des methodes publiques d'un objet ou d'une classe.
+Renvoie les noms des méthodes publiques d'un objet ou d'une classe.
 
 ## 📝 Syntaxe
 
@@ -12,24 +12,24 @@ Renvoie les noms des methodes publiques d'un objet ou d'une classe.
 
 - h - un objet handle
 - obj - un objet classdef
-- className - un nom de classe sous forme de chaine, y compris les noms qualifies par paquet
+- className - un nom de classe sous forme de chaîne, y compris les noms qualifiés par paquet
 
 ## 📤 Argument de sortie
 
-- c - un tableau (cell) de chaines
+- c - un tableau (cell) de chaînes
 
 ## 📄 Description
 
 
-<b>methods</b> renvoie un tableau de chaines contenant les noms des methodes publiques. 
+<b>methods</b> renvoie un tableau de chaînes contenant les noms des méthodes publiques. 
 
-Pour les classes classdef, les methodes privees ou protegees ne sont pas listees. Les methodes statiques sont listees et peuvent etre appelees avec <b>ClassName.method</b>. 
+Pour les classes classdef, les méthodes privées ou protégées ne sont pas listées. Les méthodes statiques sont listées et peuvent être appelées avec <b>ClassName.method</b>. 
 
-Pour les tableaux d'objets classdef, <b>methods</b> renvoie les methodes publiques de la classe des elements.
+Pour les tableaux d'objets classdef, <b>methods</b> renvoie les méthodes publiques de la classe des éléments.
 
 ## 💡 Exemple
 
-Lister les methodes publiques d'un tableau d'objets classdef.
+Lister les méthodes publiques d'un tableau d'objets classdef.
 
 ```matlab
 clear classes
@@ -52,8 +52,8 @@ m = methods([a, b])
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
-| 2.0.0   | support des noms de classe classdef ajoute |
-| 2.0.0   | support des tableaux d'objets classdef ajoute |
+| 2.0.0   | support des noms de classe classdef ajouté |
+| 2.0.0   | support des tableaux d'objets classdef ajouté |
 
 <!--
 ## 👤 Auteur

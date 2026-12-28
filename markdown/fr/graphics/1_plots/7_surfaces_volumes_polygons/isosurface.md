@@ -1,6 +1,6 @@
 # isosurface
 
-Extraire une isosurface depuis des donnees volumiques.
+Extraire une isosurface depuis des données volumiques.
 
 ## 📝 Syntaxe
 
@@ -17,26 +17,26 @@ Extraire une isosurface depuis des donnees volumiques.
 
 ## 📥 Argument d'entrée
 
-- X, Y, Z - Vecteurs de grille ou tableaux 3-D de meme taille que V.
-- V - Donnees volumiques 3-D numeriques reelles.
-- isovalue - Niveau scalaire utilise pour extraire la surface. Si la valeur est omise, Nelson choisit un niveau depuis les valeurs finies.
-- colors - Donnees de couleur 3-D numeriques reelles de meme taille que V.
+- X, Y, Z - Vecteurs de grille ou tableaux 3-D de même taille que V.
+- V - Données volumiques 3-D numériques réelles.
+- isovalue - Niveau scalaire utilisé pour extraire la surface. Si la valeur est omise, Nelson choisit un niveau depuis les valeurs finies.
+- colors - Données de couleur 3-D numériques réelles de même taille que V.
 
 ## 📤 Argument de sortie
 
-- s - Structure avec les champs faces et vertices, et facevertexcdata lorsque des donnees de couleur sont fournies.
-- faces, vertices, colors - Connectivite triangulaire, coordonnees des sommets et valeurs de couleur interpolees.
+- s - Structure avec les champs faces et vertices, et facevertexcdata lorsque des données de couleur sont fournies.
+- faces, vertices, colors - Connectivité triangulaire, coordonnées des sommets et valeurs de couleur interpolées.
 
 ## 📄 Description
 
 
-<b>isosurface</b> extrait une surface triangulaire ou les donnees volumiques atteignent une valeur scalaire demandee. Sans argument de sortie, la surface est affichee comme un objet patch dans les axes courants. 
+<b>isosurface</b> extrait une surface triangulaire ou les données volumiques atteignent une valeur scalaire demandée. Sans argument de sortie, la surface est affichée comme un objet patch dans les axes courants. 
 
-L'option <b>'noshare'</b> ignore la reduction des sommets partages. L'option <b>'verbose'</b> est acceptee pour compatibilite.
+L'option <b>'noshare'</b> ignore la réduction des sommets partagés. L'option <b>'verbose'</b> est acceptée pour compatibilité.
 
 ## 💡 Exemple
 
-Afficher une isosurface depuis des donnees volumiques.
+Afficher une isosurface depuis des données volumiques.
 
 ```matlab
 [x, y, z] = meshgrid(-2:0.25:2, -2:0.25:2, -2:0.25:2);

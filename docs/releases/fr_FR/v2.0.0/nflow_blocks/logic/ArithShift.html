@@ -1,0 +1,1104 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>ArithShift</title>
+<link rel="stylesheet" href="../highlight.css">
+<link rel="stylesheet" href="../nelson_common.css">
+<script src="../nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">ArithShift</span></div></div>
+<div class="section" style="text-align:center;"><img src="./ArithShift.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<div class="section syntax-section"><div class="subtitle">Décalage arithmétique de bits à gauche/droite de ShiftNumber (64 bits signes).</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">Type de bloc : ArithShift
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">ports d'entrée</td>
+<td>1 port(s) d entrée déclare(s).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">ports de sortie</td>
+<td>1 port(s) de sortie déclare(s).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>Décalage arithmétique de bits à gauche/droite de ShiftNumber (64 bits signes).</p>
+    <table border="1">
+      
+        <tr>
+<td>Module</td>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nflow_blocks</code></td>
+</tr>
+        <tr>
+<td>Bibliothèque</td>
+<td>Logique / Opérations sur les bits</td>
+</tr>
+        <tr>
+<td>Type</td>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ArithShift</code></td>
+</tr>
+        <tr>
+<td>Libellé</td>
+<td>Shift Arithmetic</td>
+</tr>
+      
+    </table>
+    
+    <p><b>Description</b></p>
+    <p>Décalage arithmétique de bits de l'entrée entière. <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ShiftDirection</code> = "Left" multiplié par 2^ShiftNumber ; "Right" effectue un décalage arithmétique à droite préservant le signe (division par 2^ShiftNumber, arrondi vers moins l'infini). Les valeurs sont traitées comme entiers signes 64 bits ; le décalage à gauche passe par de l'arithmétique non signée pour rester bien défini. Élément par élément.</p>
+    <p><b>Ports</b></p>
+    <p><b>Entrée(s)</b></p>
+    <table border="1">
+      <tr>
+<th>Port</th>
+<th>Rôle</th>
+<th>Cote</th>
+<th>Position</th>
+</tr>
+      
+        <tr>
+<td>Port_1</td>
+<td>Signal numérique lu par le bloc.</td>
+<td>gauche</td>
+<td>x=0, y=40</td>
+</tr>
+      
+    </table>
+    <p><b>Sortie(s)</b></p>
+    <table border="1">
+      <tr>
+<th>Port</th>
+<th>Rôle</th>
+<th>Cote</th>
+<th>Position</th>
+</tr>
+      
+        <tr>
+<td>Port_1</td>
+<td>Signal numérique produit par le bloc.</td>
+<td>droite</td>
+<td>x=90, y=40</td>
+</tr>
+      
+    </table>
+    <p><b>Paramètres</b></p>
+    <table border="1">
+      <tr>
+<th>Paramètre</th>
+<th>Valeur par défaut</th>
+</tr>
+      
+        <tr>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ShiftDirection</code></td>
+<td>Left</td>
+</tr>
+        <tr>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ShiftNumber</code></td>
+<td>1</td>
+</tr>
+      
+    </table>
+    <p><b>Caractéristiques du bloc</b></p>
+    <table border="1">
+      
+        <tr>
+<td>Type de bloc</td>
+<td>ArithShift</td>
+</tr>
+        <tr>
+<td>Famille</td>
+<td>Logique / Opérations sur les bits</td>
+</tr>
+        <tr>
+<td>Taille rendue</td>
+<td>90 x 80</td>
+</tr>
+        <tr>
+<td>Phases</td>
+<td>ALGEBRAIC</td>
+</tr>
+        <tr>
+<td>État interne ou historique</td>
+<td>non</td>
+</tr>
+        <tr>
+<td>Type de données du signal</td>
+<td>valeurs numériques double</td>
+</tr>
+      
+    </table>
+    <p><b>Algorithmes</b></p>
+    <ul>
+      <li>ALGEBRAIC : Left -&gt; out = x &lt;&lt; ShiftNumber ; Right -&gt; out = x &gt;&gt; ShiftNumber (arithmétique).</li>
+    </ul>
+    <p><b>Équation ou règle</b></p>
+    <span class="math display">$$y = u \cdot 2^{\pm \text{ShiftNumber}}$$</span>
+    <p><b>Capacités étendues</b></p>
+    <p><b>Sources d implémentation</b></p>
+    <p>Génération de code : prise en charge pour C et Rust.</p>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/logic/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
+  "id": "builtin.logic",
+  "title": "Logic / Bit Operations",
+  "version": "0.1.0",
+  "format": "nflow-3",
+  "builtin": true,
+  "blocks": [
+    {
+      "type": "CompareToConstant",
+      "label": "Compare Const",
+      "icon": "CompareToConstant.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "relop": "&gt;=",
+        "const": 0
+      },
+      "paramSpecs": {
+        "relop": {
+          "kind": "enum",
+          "values": [
+            "==",
+            "~=",
+            "&lt;",
+            "&lt;=",
+            "&gt;=",
+            "&gt;"
+          ]
+        },
+        "const": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/CompareToConstant.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "IntervalTest",
+      "label": "Interval Test",
+      "icon": "IntervalTest.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "LowerLimit": 0,
+        "UpperLimit": 1,
+        "IntervalClosedLeft": 1,
+        "IntervalClosedRight": 1
+      },
+      "paramSpecs": {
+        "LowerLimit": {
+          "kind": "expression"
+        },
+        "UpperLimit": {
+          "kind": "expression"
+        },
+        "IntervalClosedLeft": {
+          "kind": "expression"
+        },
+        "IntervalClosedRight": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/IntervalTest.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "IntervalTestDynamic",
+      "label": "Interval Test Dynamic",
+      "icon": "IntervalTestDynamic.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 60,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "IntervalClosedLeft": 1,
+        "IntervalClosedRight": 1
+      },
+      "paramSpecs": {
+        "IntervalClosedLeft": {
+          "kind": "expression"
+        },
+        "IntervalClosedRight": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/IntervalTestDynamic.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "BitwiseOperator",
+      "label": "Bitwise Operator",
+      "icon": "BitwiseOperator.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Operation": "AND",
+        "BitMask": 0,
+        "NumBits": 32
+      },
+      "paramSpecs": {
+        "Operation": {
+          "kind": "enum",
+          "values": [
+            "AND",
+            "OR",
+            "XOR",
+            "NAND",
+            "NOR",
+            "NOT"
+          ]
+        },
+        "BitMask": {
+          "kind": "expression"
+        },
+        "NumBits": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/BitwiseOperator.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 80
+      }
+    },
+    {
+      "type": "BitSet",
+      "label": "Bit Set",
+      "icon": "BitSet.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "BitIndex": 0,
+        "NumBits": 32
+      },
+      "paramSpecs": {
+        "BitIndex": {
+          "kind": "expression"
+        },
+        "NumBits": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/BitSet.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "BitClear",
+      "label": "Bit Clear",
+      "icon": "BitClear.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "BitIndex": 0,
+        "NumBits": 32
+      },
+      "paramSpecs": {
+        "BitIndex": {
+          "kind": "expression"
+        },
+        "NumBits": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/BitClear.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "ExtractBits",
+      "label": "Extract Bits",
+      "icon": "ExtractBits.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "StartBit": 0,
+        "NumBitsToExtract": 8,
+        "NumBits": 32,
+        "OutputScaling": "keepWeight"
+      },
+      "paramSpecs": {
+        "StartBit": {
+          "kind": "expression"
+        },
+        "NumBitsToExtract": {
+          "kind": "expression"
+        },
+        "NumBits": {
+          "kind": "expression"
+        },
+        "OutputScaling": {
+          "kind": "enum",
+          "values": [
+            "keepWeight",
+            "rightAligned"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/ExtractBits.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 80
+      }
+    },
+    {
+      "type": "ArithShift",
+      "label": "Shift Arithmetic",
+      "icon": "ArithShift.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "ShiftDirection": "Left",
+        "ShiftNumber": 1
+      },
+      "paramSpecs": {
+        "ShiftDirection": {
+          "kind": "enum",
+          "values": [
+            "Left",
+            "Right"
+          ]
+        },
+        "ShiftNumber": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/ArithShift.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 80
+      }
+    },
+    {
+      "type": "CombinatorialLogic",
+      "label": "Combinatorial Logic",
+      "icon": "CombinatorialLogic.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "TruthTable": [
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "paramSpecs": {
+        "TruthTable": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/CombinatorialLogic.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 80
+      }
+    },
+    {
+      "type": "CompareToZero",
+      "label": "Compare Zero",
+      "icon": "CompareToZero.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "relop": "~="
+      },
+      "paramSpecs": {
+        "relop": {
+          "kind": "enum",
+          "values": [
+            "==",
+            "~=",
+            "&lt;",
+            "&lt;=",
+            "&gt;=",
+            "&gt;"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/CompareToZero.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "RelationalOperator",
+      "label": "Relational",
+      "icon": "RelationalOperator.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 50,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Operator": "&gt;="
+      },
+      "paramSpecs": {
+        "Operator": {
+          "kind": "enum",
+          "values": [
+            "==",
+            "~=",
+            "&lt;",
+            "&lt;=",
+            "&gt;=",
+            "&gt;"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/RelationalOperator.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "SwitchCase",
+      "label": "Switch Case",
+      "icon": "SwitchCase.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 30,
+          "side": "right"
+        },
+        {
+          "x": 100,
+          "y": 50,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "CaseConditions": "{1}",
+        "ShowDefaultCase": "on"
+      },
+      "paramSpecs": {
+        "CaseConditions": {
+          "kind": "string"
+        },
+        "ShowDefaultCase": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off",
+            "true",
+            "false",
+            "1",
+            "0"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/SwitchCase.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "If",
+      "label": "If",
+      "icon": "If.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 50,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 30,
+          "side": "right"
+        },
+        {
+          "x": 100,
+          "y": 50,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "IfExpression": "u1 &gt; 0",
+        "ElseIfExpressions": "",
+        "ShowElse": "on"
+      },
+      "paramSpecs": {
+        "IfExpression": {
+          "kind": "string"
+        },
+        "ElseIfExpressions": {
+          "kind": "string"
+        },
+        "ShowElse": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off",
+            "true",
+            "false",
+            "1",
+            "0"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/If.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "Logic",
+      "label": "Logical Operator",
+      "icon": "Logic.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 50,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Operator": "AND",
+        "Inputs": "2"
+      },
+      "paramSpecs": {
+        "Operator": {
+          "kind": "enum",
+          "values": [
+            "AND",
+            "OR",
+            "NAND",
+            "NOR",
+            "XOR",
+            "NXOR",
+            "NOT"
+          ]
+        },
+        "Inputs": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Logic.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    }
+  ]
+}
+</code></pre></details>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/logic/ArithShift.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+// Copyright (c) 2016-present Allan CORNET (Nelson)
+//=============================================================================
+// This file is part of Nelson.
+//=============================================================================
+// LICENCE_BLOCK_BEGIN
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// LICENCE_BLOCK_END
+//=============================================================================
+// ArithShift: arithmetic bit shift of the (integer-valued) input (Shift
+// Arithmetic). ShiftDirection is "Left" (multiply by 2^ShiftNumber) or "Right"
+// (sign-preserving divide by 2^ShiftNumber, i.e. arithmetic right shift).
+// Values are treated as signed 64-bit integers. Pure algebraic feedthrough,
+// element-wise over the input width. C / Rust code generation.
+//=============================================================================
+#include "SimEngineTypes.hpp"
+#include "BlockRegistry.hpp"
+#include "FieldNames.hpp"
+#include "NFlowBlockDescriptor.hpp"
+#include "NFlowCodegenHelpers.hpp"
+#include &lt;cmath&gt;
+#include &lt;cstdint&gt;
+#include &lt;string&gt;
+#include "logic_blocks.hpp"
+//=============================================================================
+namespace Nelson {
+//=============================================================================
+namespace NFlow {
+    //=============================================================================
+    // Signed shift amount, clamped to a well-defined range: positive shifts left,
+    // negative shifts right.
+    static int
+    shiftAmount(const nflow::BlockDescriptor&amp; bd)
+    {
+        long long raw = std::llround(bd.paramDouble("ShiftNumber", 1.0));
+        const std::string dir = bd.paramStr("ShiftDirection", "Left");
+        if (dir == "Right") {
+            raw = -raw;
+        }
+        if (raw &gt; 62) {
+            raw = 62;
+        }
+        if (raw &lt; -62) {
+            raw = -62;
+        }
+        return static_cast&lt;int&gt;(raw);
+    }
+    //=============================================================================
+    bool
+    handleShiftArithmetic(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+    {
+        if (phase != Phase::ALGEBRAIC) {
+            return false;
+        }
+        if (!hasInput(ctx, b.nid, 0)) {
+            return false;
+        }
+        nflow::BlockDescriptor bd(b, ctx.variables);
+        const int n = shiftAmount(bd);
+        SigView u = getInputSig(ctx, b.nid, 0);
+        return emitElementwise(ctx, b.nid, [&amp;](int i) -&gt; double {
+            const int64_t x = static_cast&lt;int64_t&gt;(std::llround(sigAt(u, i)));
+            int64_t r;
+            if (n &gt;= 0) {
+                r = static_cast&lt;int64_t&gt;(static_cast&lt;uint64_t&gt;(x) &lt;&lt; static_cast&lt;unsigned&gt;(n));
+            } else {
+                r = x &gt;&gt; static_cast&lt;unsigned&gt;(-n);
+            }
+            return static_cast&lt;double&gt;(r);
+        });
+    }
+    //=============================================================================
+    BlockCodegenTemplate
+    getCodeGenCShiftArithmetic()
+    {
+        BlockCodegenTemplate t;
+        t.emitStep = [](const BlockCodegenArgs&amp; a) {
+            nflow::BlockDescriptor bd(*a.block, *a.variables);
+            const int n = shiftAmount(bd);
+            const std::string x = "((long long)llround(" + a.in[0] + "))";
+            if (n &gt;= 0) {
+                a.line("out_" + a.id + " = (double)((long long)(((unsigned long long)" + x + ") &lt;&lt; "
+                    + std::to_string(n) + "));");
+            } else {
+                a.line("out_" + a.id + " = (double)(" + x + " &gt;&gt; " + std::to_string(-n) + ");");
+            }
+        };
+        return t;
+    }
+    //=============================================================================
+    BlockCodegenTemplate
+    getCodeGenRustShiftArithmetic()
+    {
+        BlockCodegenTemplate t;
+        t.emitStep = [](const BlockCodegenArgs&amp; a) {
+            nflow::BlockDescriptor bd(*a.block, *a.variables);
+            const int n = shiftAmount(bd);
+            const std::string x = "(" + a.in[0] + ".round() as i64)";
+            if (n &gt;= 0) {
+                a.line("out_" + a.id + " = (((" + x + " as u64) &lt;&lt; " + std::to_string(n)
+                    + "u32) as i64) as f64;");
+            } else {
+                a.line("out_" + a.id + " = (" + x + " &gt;&gt; " + std::to_string(-n) + "u32) as f64;");
+            }
+        };
+        return t;
+    }
+    //=============================================================================
+} // namespace NFlow
+//=============================================================================
+} // namespace Nelson
+//=============================================================================
+</code></pre></details>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Exemples</div>
+<div class="example">
+<div class="example-title">Décaler 5 de 3 bits à gauche donne 40.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',5)), struct('id','s','type','ArithShift','inputs',1,'outputs',1,'params',struct('ShiftDirection','Left','ShiftNumber',3)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.connections={ struct('from','c','to','s','fromIndex',0,'toIndex',0), struct('from','s','to','w','fromIndex',0,'toIndex',0) };
+d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
+r=jsondecode(__nflow_simulate__(jsonencode(d)));</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../../nflow_blocks/logic/BitwiseOperator.html">BitwiseOperator</a><a class="see-also-link" href="../../nflow_blocks/logic/ExtractBits.html">ExtractBits</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">1.0.0</td>
+<td>initial version</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

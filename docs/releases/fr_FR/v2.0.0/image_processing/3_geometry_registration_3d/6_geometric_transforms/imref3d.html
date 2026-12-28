@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">imref3d</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Cree une structure de reference spatiale 3-D.</div></div>
+<div class="section syntax-section"><div class="subtitle">Crée une structure de référence spatiale 3-D.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -39,23 +39,23 @@ R = imref3d(imageSize, xWorldLimits, yWorldLimits, zWorldLimits)
 </tr>
 <tr>
 <td class="param-name">imageSize</td>
-<td>Vecteur d'entiers positifs qui definit la taille du volume en lignes, colonnes et plans.</td>
+<td>Vecteur d'entiers positifs qui définit la taille du volume en lignes, colonnes et plans.</td>
 </tr>
 <tr>
 <td class="param-name">pixelExtentInWorldX, pixelExtentInWorldY, pixelExtentInWorldZ</td>
-<td>Tailles de voxel scalaires positives et finies en coordonnees monde.</td>
+<td>Tailles de voxel scalaires positives et finies en coordonnées monde.</td>
 </tr>
 <tr>
 <td class="param-name">xWorldLimits</td>
-<td>Deux valeurs finies croissantes qui definissent les limites monde selon les colonnes.</td>
+<td>Deux valeurs finies croissantes qui définissent les limites monde selon les colonnes.</td>
 </tr>
 <tr>
 <td class="param-name">yWorldLimits</td>
-<td>Deux valeurs finies croissantes qui definissent les limites monde selon les lignes.</td>
+<td>Deux valeurs finies croissantes qui définissent les limites monde selon les lignes.</td>
 </tr>
 <tr>
 <td class="param-name">zWorldLimits</td>
-<td>Deux valeurs finies croissantes qui definissent les limites monde selon les plans.</td>
+<td>Deux valeurs finies croissantes qui définissent les limites monde selon les plans.</td>
 </tr>
 </table>
 </div>
@@ -69,7 +69,7 @@ R = imref3d(imageSize, xWorldLimits, yWorldLimits, zWorldLimits)
 </tr>
 <tr>
 <td class="param-name">R</td>
-<td>Structure de reference spatiale 3-D avec taille d'image, limites intrinseques, limites monde, etendues monde et tailles de voxels.</td>
+<td>Structure de référence spatiale 3-D avec taille d'image, limites intrinseques, limites monde, étendues monde et tailles de voxels.</td>
 </tr>
 </table>
 </div>
@@ -77,14 +77,14 @@ R = imref3d(imageSize, xWorldLimits, yWorldLimits, zWorldLimits)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Cree une structure de reference spatiale 3-D avec taille d'image, limites monde, limites intrinseques, etendues monde et tailles de voxels.</p>
+    <p>Crée une structure de référence spatiale 3-D avec taille d'image, limites monde, limites intrinseques, étendues monde et tailles de voxels.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Creer une grille de volume referencee</div>
+<div class="example-title">Créer une grille de volume référencée</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">R = imref3d([32 40 12], [0.5 40.5], [0.5 32.5], [10.5 22.5]);
 R.PixelExtentInWorldZ</code></pre>
@@ -92,7 +92,7 @@ R.PixelExtentInWorldZ</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Creer une reference de volume depuis les tailles de voxel</div>
+<div class="example-title">Créer une référence de volume depuis les tailles de voxel</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">R = imref3d([2 3 4], 2, 3, 4);
 R.XWorldLimits

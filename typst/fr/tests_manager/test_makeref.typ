@@ -20,7 +20,7 @@ Crée un fichier '.ref' pour un test
 
 #strong[test\_makeref]; crée un fichier '.ref' à partir d'un fichier de test.
 
- #strong[test\_makeref]; est un wrapper de compatibilite au dessus de #strong[nelson.unittest.makeref];.
+ #strong[test\_makeref]; est un wrapper de compatibilité au dessus de #strong[nelson.unittest.makeref];.
 
  Le fichier de test doit contenir la balise \<--CHECK REF--\>.
 

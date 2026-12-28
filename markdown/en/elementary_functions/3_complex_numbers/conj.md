@@ -17,7 +17,9 @@ Complex conjugate
 ## 📄 Description
 
 
-<b>conj</b> returns the complex conjugate.
+<b>conj</b> returns the complex conjugate. 
+
+For a <b>tf</b>, <b>ss</b>, or <b>zpk</b> model, <b>conj</b> returns the model with conjugate coefficients.
 
 ## 💡 Example
 

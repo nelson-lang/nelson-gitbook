@@ -36,11 +36,11 @@ h = bubblechart3(...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>bubblechart3</b> affiche un nuage de points 3-D dont les tailles de marqueurs sont controlees par <b>sz</b>.</p>
-    <p><b>c</b> specifie les couleurs des bulles. Il peut s'agir d'un nom de couleur, d'un nom court, d'un triplet RGB, d'un vecteur de couleurs ou d'une matrice RGB.</p>
-    <p>L'entree table selectionne les donnees depuis les variables de <b>tbl</b>. Chaque selecteur peut etre un nom de variable, une string, un indice, un selecteur logique, ou un vecteur cellule/string de noms. Plusieurs variables selectionnees creent plusieurs objets <b>bubblechart</b>.</p>
+    <p><b>bubblechart3</b> affiche un nuage de points 3-D dont les tailles de marqueurs sont contrôlées par <b>sz</b>.</p>
+    <p><b>c</b> spécifie les couleurs des bulles. Il peut s'agir d'un nom de couleur, d'un nom court, d'un triplet RGB, d'un vecteur de couleurs ou d'une matrice RGB.</p>
+    <p>L'entrée table sélectionne les données depuis les variables de <b>tbl</b>. Chaque sélecteur peut être un nom de variable, une string, un indice, un sélecteur logique, ou un vecteur cellule/string de noms. Plusieurs variables sélectionnées créent plusieurs objets <b>bubblechart</b>.</p>
     <p>Le handle retourne est un objet <b>bubblechart</b> avec <b>XData</b>, <b>YData</b>, <b>ZData</b> et <b>SizeData</b>.</p>
-    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.bubblechart.properties.html">proprietes de bubblechart</a> pour la liste complete des proprietes.</p>
+    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.bubblechart.properties.html">proprietes de bubblechart</a> pour la liste complète des propriétés.</p>
   </div>
 </div>
 <div class="section">
@@ -56,7 +56,7 @@ bubblechart3(cos(t), sin(t), t, 30 + 20 * t, 'b');</code></pre>
 <img src="./bubblechart3_1.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Creer un graphique a bulles 3-D depuis une table.</div>
+<div class="example-title">Créer un graphique a bulles 3-D depuis une table.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">t = table((1:4)', [4; 2; 6; 3], [7; 8; 9; 10], [20; 60; 30; 80], [1; 2; 3; 4], ...
   'VariableNames', {'x', 'y', 'z', 's', 'c'});

@@ -1,6 +1,6 @@
 # norminv
 
-Inverse de la fonction de repartition normale
+Inverse de la fonction de répartition normale
 
 ## 📝 Syntaxe
 
@@ -11,24 +11,24 @@ Inverse de la fonction de repartition normale
 
 ## 📥 Argument d'entrée
 
-- p - scalaire reel ou tableau : probabilites.
-- mu - scalaire reel ou tableau, 0 par defaut : moyenne.
-- sigma - scalaire reel positif ou tableau, 1 par defaut : ecart-type.
-- pCov - matrice de covariance 2-par-2 pour les parametres estimes.
-- alpha - scalaire dans (0,1), 0.05 par defaut : niveau de signification.
+- p - scalaire réel ou tableau : probabilités.
+- mu - scalaire réel ou tableau, 0 par défaut : moyenne.
+- sigma - scalaire réel positif ou tableau, 1 par défaut : écart-type.
+- pCov - matrice de covariance 2-par-2 pour les paramètres estimes.
+- alpha - scalaire dans (0,1), 0.05 par défaut : niveau de signification.
 
 ## 📤 Argument de sortie
 
 - x - scalaire ou tableau : quantiles.
-- xLo - borne inferieure de confiance.
-- xUp - borne superieure de confiance.
+- xLo - borne inférieure de confiance.
+- xUp - borne supérieure de confiance.
 
 ## 📄 Description
 
 
-<b>norminv</b> evalue les quantiles de la loi normale. 
+<b>norminv</b> évalue les quantiles de la loi normale. 
 
-Les probabilites hors de [0,1] retournent NaN. Les probabilites 0 et 1 retournent les bornes infinies.
+Les probabilités hors de [0,1] retournent NaN. Les probabilités 0 et 1 retournent les bornes infinies.
 
 ## 💡 Exemple
 

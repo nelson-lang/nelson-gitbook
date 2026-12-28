@@ -33,7 +33,11 @@ Tracé de contours 3D d'une matrice
 
 Les coordonnées x et y dans le plan correspondent respectivement aux indices de colonnes et de lignes de Z. 
 
-Pour spécifier les coordonnées x et y pour les valeurs de Z, utilisez <b>contour3(X,Y,Z)</b>.
+Pour spécifier les coordonnées x et y pour les valeurs de Z, utilisez <b>contour3(X,Y,Z)</b>. 
+
+Les axes gardent des limites ajustées aux données : <b>XLimitMethod</b>, <b>YLimitMethod</b> et <b>ZLimitMethod</b> valent <b>tight</b>, et les limites couvrent la grille des données, pas seulement les lignes tracées. 
+
+Avec <b>ShowText</b> à <b>'on'</b>, les étiquettes prennent leur place sur les lignes vues de dessus et flottent à la hauteur de leur niveau : une vue change l'endroit où elles apparaissent, pas leur nombre.
 
 ## 💡 Exemple
 

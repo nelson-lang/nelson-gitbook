@@ -10,16 +10,16 @@ Applique une fonction aux lignes d'une table.
 ## 📥 Argument d'entrée
 
 - fun - Fonction.
-- T - Table d'entree.
+- T - Table d'entrée.
 
 ## 📤 Argument de sortie
 
-- R - Resultat sous forme de table, tableau ou cellule selon OutputFormat.
+- R - Résultat sous forme de table, tableau ou cellule selon OutputFormat.
 
 ## 📄 Description
 
 
-<b>rowfun</b> applique une fonction a chaque ligne avec les variables selectionnees comme entrees.
+<b>rowfun</b> applique une fonction à chaque ligne avec les variables sélectionnées comme entrées.
 
 ## 💡 Exemple
 

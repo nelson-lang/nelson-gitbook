@@ -1,0 +1,182 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
+<head>
+<meta charset="UTF-8">
+<title>nflow_build_model</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">nflow_build_model</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Build an nflow model with the scripted API, step by step.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntax</div>
+<pre class="syntax-block"><code class="language-matlab">Guide: new_system, add_block, add_line, set_param, sim, save_system.
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>This guide teaches how to build a complete nflow model from the Nelson command line, without the editor. We start from the smallest model that runs, explain every line, then grow it into a realistic signal model and a physical (acausal) circuit. If you have not seen nflow before, read it top to bottom; if you only need a reminder, jump to the examples.</p>
+
+    <p><b>The mental model</b></p>
+    <p>An nflow model is a set of <b>blocks</b> (boxes that produce or transform values) joined by <b>wires</b>. You build one in the same five moves every time:</p>
+    
+      <li>
+<b>Create</b> the model with <b>new_system</b>.</li>
+      <li>
+<b>Add</b> each block with <b>add_block</b>.</li>
+      <li>
+<b>Wire</b> the blocks together with <b>add_line</b>.</li>
+      <li>
+<b>Configure</b> the run (duration, step, solver) with <b>set_param</b>.</li>
+      <li>
+<b>Run or save</b> with <b>sim</b>, <b>save_system</b>, and tidy the picture with <b>nflow_layout</b>.</li>
+    
+    <p>There are two families of model. A <b>causal</b> (signal) model flows in one direction: a value leaves an output port, travels along a wire, and arrives at an input port, like the blocks of a flowchart. A <b>physical</b> (acausal) model instead describes real components (resistors, masses, thermal bodies) whose <b>pins</b> are tied together into nodes, with no fixed direction of flow. We build a causal model first, then a physical one.</p>
+
+    <p><b>Step 1: the smallest model that runs</b></p>
+    <p>Before anything realistic, here is the whole workflow in four blocks of code: a constant value shown on a scope. Read the comments, then run it.</p>
+    <p>Line by line: <b>new_system</b> opens an empty model named <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'first'</code>. Each <b>add_block</b> takes a <b>library path</b> (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'nflow/&lt;library&gt;/&lt;type&gt;'</code>, telling nflow which kind of block to create) and a <b>destination</b> (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'first/Name'</code>, where <b>Name</b> is how you will refer to that block). Optional name/value pairs set parameters, so <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'Value', 1</code> makes the constant equal to 1. <b>add_line</b> draws the wire: <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'C/1'</code> is output port 1 of block <b>C</b>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'Scope/1'</code> is input port 1 of block <b>Scope</b>. <b>set_param</b> says how long to run. <b>bdclose</b> discards the in-memory model at the end so the example leaves nothing behind.</p>
+
+    <p><b>Step 2: a realistic signal model</b></p>
+    <p>Now the same recipe with three blocks that actually compute something: a sine source, a gain that multiplies by 2, and a scope. The new ideas are that a block can transform its input (the gain), and that you can chain several wires. We also lay the diagram out and save it to a file, then run it from that file.</p>
+    <p>Two practices are worth keeping. We call <b>nflow_layout</b> so the auto-placed blocks are spread into a readable left-to-right diagram instead of stacked. And we write the file under <b>tempdir</b> (a scratch folder), never into your project, so the example is self-contained.</p>
+
+    <p><b>Wiring: numbered ports vs named pins</b></p>
+    <p>An <b>add_line</b> endpoint is written <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'Block/port'</code>. The text after the slash decides what kind of connection you are making, and this is the single most important rule to understand:</p>
+    <ul>
+      <li>A <b>number</b>, such as <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'Src/1'</code>, means a <b>signal port</b>: output port 1 on the source side, input port 1 on the target side. Numbering is <b>1-based</b> (the first port is 1, not 0). Signal wires have a direction: value flows from the output to the input.</li>
+      <li>A <b>name</b>, such as <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'R1/p'</code> or <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'M1/flange'</code>, means a <b>physical pin</b> of an acausal block. Physical joints have no direction; they tie two pins into one node.</li>
+    </ul>
+    <p>Both ends of one <b>add_line</b> must be the <b>same kind</b>. Joining <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'A/1'</code> (a number) to <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'B/p'</code> (a name) is an error, because a signal wire and a physical joint are different things.</p>
+
+    <p><b>Step 3: a physical (acausal) model: series RLC</b></p>
+    <p>Physical models look different because you wire real components, not signals. A few points explain how they work:</p>
+    <ul>
+      <li>A pin carries two quantities at once: an <b>across</b> variable (voltage, temperature, position) and a <b>through</b> variable (current, heat flow, force). When you join pins, nflow balances both at that point. That is what <b>acausal</b> means: you state what is connected, and the solver works out the directions.</li>
+      <li>Joining two pins makes one <b>node</b>. To tie three or more pins to the same node (a single electrical junction, mechanical joint, or thermal point), make successive <b>add_line</b> calls that <b>share a pin</b>: they merge into one node. In the example, the two calls on <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'C1/p'</code> put <b>L1.n</b>, <b>C1.p</b> and <b>VS.p</b> on one node.</li>
+      <li>An electrical circuit needs a <b>Ground</b> on every reference node, or the equations have no unique solution. We add two grounds and wire their <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'p'</code> pins.</li>
+      <li>A <b>sensor</b> is a bridge between the two worlds: it has physical pins (wired with named <b>add_line</b>) <b>and</b> one numbered signal output (wired with a numbered <b>add_line</b> to the scope). So <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'VS/p'</code> and <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'VS/n'</code> join the circuit, while <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'VS/1'</code> carries the measured voltage out as a signal.</li>
+      <li>Every physical model uses the <b>'dae'</b> solver: <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">set_param(model, 'Solver', 'dae')</code>.</li>
+    </ul>
+    <p>The example below builds a series RLC circuit: a constant voltage source drives a resistor, inductor and capacitor in series back to ground, and a voltage sensor reads the capacitor voltage onto a scope.</p>
+
+    <p><b>Choosing the solver and the step</b></p>
+    <p>Set the run with <b>set_param</b>: <b>StopTime</b> (how many seconds), <b>SampleTime</b> (the base step), and <b>Solver</b>. Causal models use <b>'discrete'</b> (the default fixed-step engine), <b>'ode4'</b> (fixed-step Runge-Kutta, more accurate) or <b>'ode45'</b> (adaptive step). Physical models require <b>'dae'</b>. See <b>nflow_solvers</b> for the full list and the tolerances.</p>
+
+    <p><b>Common mistakes</b></p>
+    <ul>
+      <li>Mixing a numbered port and a named pin in one <b>add_line</b>: pick one kind for both ends.</li>
+      <li>Forgetting a <b>Ground</b> on a physical reference node: the solver reports a singular system.</li>
+      <li>Leaving the solver on the default for a physical model: set <b>'dae'</b>.</li>
+      <li>Expecting a signal input to stay unconnected: every input port a block needs must be wired.</li>
+      <li>Confusing the API and the file: <b>add_line</b> uses <b>1-based</b> port numbers, while the saved <b>.nflow</b> stores <b>0-based</b> indices (see <b>nflow_model_format</b>).</li>
+    </ul>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Examples</div>
+<div class="example">
+<div class="example-title">Step 1: the smallest model that runs, a constant shown on a scope.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">new_system('first');                              % create an empty model
+add_block('nflow/source/Constant', 'first/C', 'Value', 1);  % a block named C
+add_block('nflow/sink/Scope', 'first/Scope');     % a scope named Scope
+add_line('first', 'C/1', 'Scope/1');              % wire C output 1 -&gt; Scope input 1
+set_param('first', 'StopTime', 5);                % run for 5 seconds
+bdclose('first');                                 % discard the in-memory model</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Step 2: a signal model (sine -&gt; gain -&gt; scope); lay it out, save to tempdir, then simulate from the file.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">new_system('sig');
+add_block('nflow/source/Sin', 'sig/Src');
+add_block('nflow/math/Gain', 'sig/K', 'Gain', 2);
+add_block('nflow/sink/Scope', 'sig/Scope');
+add_line('sig', 'Src/1', 'K/1');      % numbered: signal port 1 -&gt; 1
+add_line('sig', 'K/1', 'Scope/1');
+set_param('sig', 'StopTime', 10, 'SampleTime', 0.01, 'Solver', 'discrete');
+nflow_layout('sig');
+f = [tempdir(), 'sig.nflow'];
+save_system('sig', f);
+bdclose('sig');
+out = sim(f, 'StopTime', 10);</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Step 3: a physical series RLC; named pins joined with add_line, shared pins merge into one node, solver 'dae'.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">new_system('rlc');
+add_block('nflow/acausal_electrical/ConstantVoltage', 'rlc/V1', 'V', 1);
+add_block('nflow/acausal_electrical/Resistor', 'rlc/R1', 'R', 1);
+add_block('nflow/acausal_electrical/Inductor', 'rlc/L1', 'L', 1, 'i0', 0);
+add_block('nflow/acausal_electrical/Capacitor', 'rlc/C1', 'C', 1, 'v0', 0);
+add_block('nflow/acausal_electrical/VoltageSensor', 'rlc/VS');
+add_block('nflow/acausal_electrical/Ground', 'rlc/G1');
+add_block('nflow/acausal_electrical/Ground', 'rlc/G2');
+add_block('nflow/sink/Scope', 'rlc/Scope');
+add_line('rlc', 'V1/p', 'R1/p');      % named pins: physical joints
+add_line('rlc', 'R1/n', 'L1/p');
+add_line('rlc', 'L1/n', 'C1/p');      % node L1.n-C1.p ...
+add_line('rlc', 'C1/p', 'VS/p');      % ... VS.p merges into it
+add_line('rlc', 'G1/p', 'V1/n');
+add_line('rlc', 'C1/n', 'VS/n');      % node C1.n-VS.n ...
+add_line('rlc', 'G2/p', 'C1/n');      % ... G2.p merges into it
+add_line('rlc', 'VS/1', 'Scope/1');   % numbered: sensor signal output
+set_param('rlc', 'StopTime', 10, 'SampleTime', 0.05, 'Solver', 'dae');
+nflow_layout('rlc');
+f = [tempdir(), 'rlc.nflow'];
+save_system('rlc', f);
+bdclose('rlc');
+out = sim(f, 'StopTime', 10);</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>See Also</div>
+<div>
+<a class="see-also-link" href="../nflow_engine/nflow_model_format.html">nflow_model_format</a><a class="see-also-link" href="../nflow_engine/new_system.html">new_system</a><a class="see-also-link" href="../nflow_engine/add_block.html">add_block</a><a class="see-also-link" href="../nflow_engine/add_line.html">add_line</a><a class="see-also-link" href="../nflow_engine/set_param.html">set_param</a><a class="see-also-link" href="../nflow_engine/sim.html">sim</a><a class="see-also-link" href="../nflow_engine/save_system.html">save_system</a><a class="see-also-link" href="../nflow_engine/nflow_layout.html">nflow_layout</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Version History</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">1.0.0</td>
+<td>initial version</td>
+</tr>
+</table>
+</div>
+<!--Author: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Edit this page on GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

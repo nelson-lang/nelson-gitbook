@@ -2,7 +2,7 @@
 
 = setdiff <data_analysis:setdiff>
 
-Difference ensembliste de deux tableaux.
+Différence ensembliste de deux tableaux.
 
 == Syntaxe
 
@@ -11,16 +11,16 @@ Difference ensembliste de deux tableaux.
 
 == Argument d'entrée
 
-/ A, B: Tableaux d'entree.
+/ A, B: Tableaux d'entrée.
 
 == Argument de sortie
 
-/ C: Valeurs triees presentes dans #strong[A]; et absentes de #strong[B];.
+/ C: Valeurs triées présentes dans #strong[A]; et absentes de #strong[B];.
 / ia: Indices dans #strong[A];.
 
 == Description
 
-#strong[setdiff(A, B)]; retourne les valeurs triees presentes dans #strong[A]; mais pas dans #strong[B];.
+#strong[setdiff(A, B)]; retourne les valeurs triées présentes dans #strong[A]; mais pas dans #strong[B];.
 
 
 == Exemple

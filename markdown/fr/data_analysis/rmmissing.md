@@ -1,6 +1,6 @@
 # rmmissing
 
-Supprime les donnees manquantes.
+Supprime les données manquantes.
 
 ## 📝 Syntaxe
 
@@ -9,17 +9,17 @@ Supprime les donnees manquantes.
 
 ## 📥 Argument d'entrée
 
-- A - Tableau ou table d'entree.
+- A - Tableau ou table d'entrée.
 - dim - Dimension de traitement.
 
 ## 📤 Argument de sortie
 
-- B - Donnees sans lignes, colonnes ou elements manquants.
+- B - Données sans lignes, colonnes ou éléments manquants.
 
 ## 📄 Description
 
 
-<b>rmmissing</b> supprime les donnees manquantes des tableaux et supprime les lignes ou variables contenant des valeurs manquantes dans les tables.
+<b>rmmissing</b> supprime les données manquantes des tableaux et supprime les lignes ou variables contenant des valeurs manquantes dans les tables.
 
 ## 💡 Exemples
 

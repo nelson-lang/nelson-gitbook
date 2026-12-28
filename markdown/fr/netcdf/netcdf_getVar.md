@@ -1,6 +1,6 @@
 # netcdf.getVar
 
-Lit les donnees d'une variable netCDF.
+Lit les données d'une variable netCDF.
 
 ## 📝 Syntaxe
 
@@ -9,23 +9,23 @@ Lit les donnees d'une variable netCDF.
 
 ## 📥 Argument d'entrée
 
-- ncid - Identifiant numerique d'un fichier ou groupe netCDF ouvert.
-- varid - Identifiant numerique d'une variable netCDF.
+- ncid - Identifiant numérique d'un fichier ou groupe netCDF ouvert.
+- varid - Identifiant numérique d'une variable netCDF.
 - varname - Nom de la variable netCDF.
-- xtype - Constante numerique de type netCDF.
+- xtype - Constante numérique de type netCDF.
 - dimids - Identifiant de dimension ou vecteur d'identifiants.
-- data - Tableau Nelson a lire ou a ecrire.
+- data - Tableau Nelson à lire ou à écrire.
 
 ## 📤 Argument de sortie
 
-- data - Donnees lues depuis la variable ou l'attribut netCDF.
+- data - Données lues depuis la variable ou l'attribut netCDF.
 
 ## 📄 Description
 
 
-netcdf.getVar expose une operation bas niveau de la bibliotheque netCDF. 
+netcdf.getVar expose une opération bas niveau de la bibliothèque netCDF. 
 
-Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 ## 💡 Exemple
 

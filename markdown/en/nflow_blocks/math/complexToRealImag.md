@@ -1,10 +1,10 @@
-# complexToRealImag
+# ComplexToRealImag
 
 Splits a complex signal into real and imaginary outputs.
 
 ## 📝 Syntax
 
-- Block type: complexToRealImag
+- Block type: ComplexToRealImag
 
 ## 📥 Input argument
 
@@ -23,7 +23,7 @@ Splits a complex signal into real and imaginary outputs.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Math blocks | 
-| Type | <code>complexToRealImag</code> | 
+| Type | <code>ComplexToRealImag</code> | 
 | Label | Complex to Re-Im | 
 
  
@@ -47,7 +47,7 @@ Code generation: supported for C and Rust.
 
 ## 🔗 See also
 
-[realImagToComplex](../../nflow_blocks/math/realImagToComplex.md), [complexToMagnitudeAngle](../../nflow_blocks/math/complexToMagnitudeAngle.md).
+[RealImagToComplex](../../nflow_blocks/math/RealImagToComplex.md), [ComplexToMagnitudeAngle](../../nflow_blocks/math/ComplexToMagnitudeAngle.md).
 
 ## 🕔 History
 

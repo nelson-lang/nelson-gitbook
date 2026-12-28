@@ -10,18 +10,18 @@ Calcule les effectifs de l histogramme d image.
 
 ## 📥 Argument d'entrée
 
-- I - Image d'entree d'intensite ou logique.
+- I - Image d'entrée d'intensité ou logique.
 - n - Nombre entier positif de bins d'histogramme.
 
 ## 📤 Argument de sortie
 
 - counts - Effectifs de l'histogramme sous forme de vecteur colonne.
-- binLocations - Emplacements des bins dans l'echelle native de l'image.
+- binLocations - Emplacements des bins dans l'échelle native de l'image.
 
 ## 📄 Description
 
 
-Calcule les effectifs de l histogramme d image. Les emplacements de bins utilisent l echelle native des images entieres et l intervalle [0, 1] pour les images flottantes et logiques.
+Calcule les effectifs de l histogramme d image. Les emplacements de bins utilisent l échelle native des images entières et l intervalle [0, 1] pour les images flottantes et logiques.
 
 ## 💡 Exemple
 

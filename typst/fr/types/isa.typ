@@ -2,7 +2,7 @@
 
 = isa <types:isa>
 
-Renvoie true si une variable a la classe ou le type demande.
+Renvoie true si une variable a la classe ou le type demandé.
 
 == Syntaxe
 
@@ -11,7 +11,7 @@ Renvoie true si une variable a la classe ou le type demande.
 == Argument d'entrée
 
 / var: une variable
-/ className: un nom de classe ou de type sous forme de chaine
+/ className: un nom de classe ou de type sous forme de chaîne
 
 == Argument de sortie
 
@@ -21,23 +21,23 @@ Renvoie true si une variable a la classe ou le type demande.
 
 #strong[isa]; renvoie un logique 1 quand #strong[var]; est une instance de #strong[className];, et 0 sinon.
 
- #strong[className]; peut etre un nom de type Nelson comme #strong[double];, #strong[cell];, #strong[numeric];, #strong[float]; ou #strong[integer];.
+ #strong[className]; peut être un nom de type Nelson comme #strong[double];, #strong[cell];, #strong[numeric];, #strong[float]; ou #strong[integer];.
 
- Pour les objets classdef, #strong[isa]; accepte le nom de classe et les noms de superclasses supportes, y compris #strong[handle]; pour les classes handle.
+ Pour les objets classdef, #strong[isa]; accepte le nom de classe et les noms de superclasses supportés, y compris #strong[handle]; pour les classes handle.
 
- Pour les tableaux sparse, #strong[isa]; teste la classe de valeur stockee, par exemple #strong[double]; ou #strong[logical];. Utiliser #strong[issparse]; pour tester le stockage sparse.
+ Pour les tableaux sparse, #strong[isa]; teste la classe de valeur stockée, par exemple #strong[double]; ou #strong[logical];. Utiliser #strong[issparse]; pour tester le stockage sparse.
 
 
 == Exemples
 
-Tester un type numerique.
+Tester un type numérique.
 
 ``````matlab
 A = 3;
 res = isa(A, 'double')
 ``````
 
-Tester la classe de valeur stockee d'un tableau sparse.
+Tester la classe de valeur stockée d'un tableau sparse.
 
 ``````matlab
 S = sparse([2 0 3]);
@@ -71,7 +71,7 @@ delete(obj)
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
   [2.0.0], [support des objets classdef documente],
-  [2.0.0], [les tableaux sparse sont testes par classe de valeur stockee],
+  [2.0.0], [les tableaux sparse sont testés par classe de valeur stockée],
 )
 
 // Auteur: Allan CORNET

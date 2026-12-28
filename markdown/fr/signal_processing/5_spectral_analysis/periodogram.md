@@ -1,6 +1,6 @@
 # periodogram
 
-Estimation de densite spectrale de puissance par periodogramme.
+Estimation de densité spectrale de puissance par périodogramme.
 
 ## 📝 Syntaxe
 
@@ -11,22 +11,22 @@ Estimation de densite spectrale de puissance par periodogramme.
 
 ## 📥 Argument d'entrée
 
-- X - signal d'entree.
-- WINDOW - vecteur de fenetre ou longueur.
+- X - signal d'entrée.
+- WINDOW - vecteur de fenêtre ou longueur.
 - NFFT - longueur de FFT.
-- Fs - frequence d'echantillonnage.
-- FREQRANGE - "onesided", "twosided", "centered", "half" ou "whole". "half" est traite comme "onesided" et "whole" comme "twosided".
+- Fs - fréquence d'échantillonnage.
+- FREQRANGE - "onesided", "twosided", "centered", "half" ou "whole". "half" est traité comme "onesided" et "whole" comme "twosided".
 - SPECTRUMTYPE - "psd" ou "power".
 
 ## 📤 Argument de sortie
 
-- Pxx - estimation de densite spectrale de puissance ou de spectre de puissance.
-- F - vecteur de frequences.
+- Pxx - estimation de densité spectrale de puissance ou de spectre de puissance.
+- F - vecteur de fréquences.
 
 ## 📄 Description
 
 
-<b>periodogram</b> estime la repartition de puissance d'un signal en frequence.
+<b>periodogram</b> estime la répartition de puissance d'un signal en fréquence.
 
 ## 💡 Exemples
 
@@ -37,7 +37,7 @@ Estimation de densite spectrale de puissance par periodogramme.
 [pxx, f] = periodogram(sin((0:127)' * 0.1), [], 128, 10);
 
 ```
-Tracer l'estimation de la densite spectrale de puissance.
+Tracer l'estimation de la densité spectrale de puissance.
 
 ```matlab
 periodogram(sin((0:127)' * 0.1), [], 128, 10);

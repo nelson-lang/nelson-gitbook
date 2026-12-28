@@ -4,7 +4,7 @@
 <p align="center">
 <img src="VoltageSensor.svg" width="192"/>
 </p>
-Mesure la tension v\_p - v\_n (ideale, sans charge).
+Mesure la tension v\_p - v\_n (idéale, sans charge).
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Mesure la tension v\_p - v\_n (ideale, sans charge).
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 2 broche(s) physique(s) non orientee(s) ; 0 entree(s) signal.
+- broches physiques - 2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ Mesure la tension v\_p - v\_n (ideale, sans charge).
 ## 📄 Description
 
 
-Composant acausal (Electrique (acausal)). Mesure la tension v\_p - v\_n (ideale, sans charge). 
+Composant acausal (Électrique (acausal)). Mesure la tension v\_p - v\_n (idéale, sans charge). 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Electrique (acausal) | 
+| Bibliothèque | Électrique (acausal) | 
 | Type | <code>VoltageSensor</code> | 
-| Libelle | VoltageSensor | 
-| Solveur | Abaisse vers <code>physicalIsland</code>. Solveur de reference <code>dae</code> (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | VoltageSensor | 
+| Solveur | Abaisse vers <code>physicalIsland</code>. Solveur de référence <code>dae</code> (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_electrical/library.json`
  

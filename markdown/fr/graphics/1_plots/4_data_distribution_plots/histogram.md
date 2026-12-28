@@ -35,7 +35,7 @@ Crée un histogramme.
 
 Lorsque <b>C</b> est un tableau catégoriel, <b>histogram</b> trace une barre par catégorie, dont la hauteur est le nombre d'éléments de cette catégorie. Les barres sont affichées dans l'ordre des catégories (celui renvoyé par <b>categories</b>) et les noms des catégories servent d'étiquettes de graduation. Un second argument peut indiquer les catégories à afficher et leur ordre. 
 
-Voir [proprietes de histogram](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.histogram.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de histogram](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.histogram.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemples
 

@@ -26,10 +26,12 @@ Des utilitaires sont disponibles pour vérifier l'existence de fonctions intégr
 - [localfunctions](localfunctions.md) - Retourne les handles des fonctions locales du fichier courant.
 - [macroargs](macroargs.md) - Retourne les noms des variables d'une fonction.
 - [path](path.md) - Modifie ou affiche le chemin de chargement de Nelson.
+- [pathdef](pathdef.md) - Chemin de recherche enregistré par savepath.
 - [private functions](private_functions.md) - Fonctions privées.
 - [rehash](rehash.md) - Réinitialise le cache des répertoires du chemin de recherche de Nelson.
 - [restoredefaultpath](restoredefaultpath.md) - Restaure le chemin de Nelson à son état initial au démarrage.
 - [rmpath](rmpath.md) - Supprime un répertoire du chemin de recherche.
+- [savepath](savepath.md) - Enregistre le chemin de recherche pour les prochaines sessions.
 - [userpath](userpath.md) - Affiche ou modifie le répertoire par défaut des fonctions utilisateur.
 - [what](what.md) - Obtient la liste des fonctions intégrées et macros de Nelson.
 - [which](which.md) - Localise les fonctions et intégrées.

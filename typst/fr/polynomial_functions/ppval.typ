@@ -2,7 +2,7 @@
 
 = ppval <polynomial_functions:ppval>
 
-Evalue une forme polynomiale par morceaux
+Évalue une forme polynomiale par morceaux
 
 == Syntaxe
 
@@ -10,18 +10,18 @@ Evalue une forme polynomiale par morceaux
 
 == Argument d'entrée
 
-/ pp: Structure polynomiale par morceaux, par exemple la structure retournee par interp1(..., 'pp').
-/ xq: Points de requete.
+/ pp: Structure polynomiale par morceaux, par exemple la structure retournée par interp1(..., 'pp').
+/ xq: Points de requête.
 
 == Argument de sortie
 
-/ vq: Valeurs du polynome par morceaux aux points xq.
+/ vq: Valeurs du polynôme par morceaux aux points xq.
 
 == Description
 
-#strong[ppval]; evalue une structure polynomiale par morceaux. La structure contient les ruptures, les coefficients, le nombre de morceaux, l'ordre et la dimension de sortie.
+#strong[ppval]; évalue une structure polynomiale par morceaux. La structure contient les ruptures, les coefficients, le nombre de morceaux, l'ordre et la dimension de sortie.
 
- Pour le flux d'interpolation, creez pp avec #strong[interp1(x, v, method, 'pp')];, puis evaluez-la avec #strong[ppval];.
+ Pour le flux d'interpolation, créez pp avec #strong[interp1(x, v, method, 'pp')];, puis évaluez-la avec #strong[ppval];.
 
 
 == Exemple

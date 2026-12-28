@@ -21,7 +21,7 @@ Moyenne mobile.
 
 == Description
 
-#strong[movmean]; calcule les moyennes sur une fenetre mobile centree.
+#strong[movmean]; calcule les moyennes sur une fenêtre mobile centrée.
 
 
 == Exemple

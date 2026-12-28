@@ -2,7 +2,7 @@
 
 = kmedoids <statistics:7_clustering_anomaly_detection.kmedoids>
 
-Partitionner des donnees en groupes avec des medoides.
+Partitionner des données en groupes avec des médoïdes.
 
 == Syntaxe
 
@@ -11,7 +11,7 @@ Partitionner des donnees en groupes avec des medoides.
 
 == Description
 
-#strong[kmedoids]; groupe les lignes de X avec une boucle serie de type PAM et le generateur aleatoire de Nelson pour les depart aleatoires.
+#strong[kmedoids]; groupe les lignes de X avec une boucle série de type PAM et le générateur aléatoire de Nelson pour les départ aléatoires.
 
 
 == Fonction(s) utilisée(s)
@@ -20,7 +20,7 @@ kmeans pdist2 statset rng
 
 == Exemples
 
-Classer des observations et retourner les informations de medoides.
+Classer des observations et retourner les informations de médoïdes.
 
 ``````matlab
 X = [0; 1; 10; 11];

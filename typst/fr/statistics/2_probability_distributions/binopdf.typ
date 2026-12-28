@@ -10,17 +10,17 @@ Fonction de masse binomiale
 
 == Argument d'entrée
 
-/ x: tableau numerique reel.
-/ n: nombre entier non negatif d'essais.
-/ p: probabilite de succes dans \[0,1\].
+/ x: tableau numérique réel.
+/ n: nombre entier non négatif d'essais.
+/ p: probabilité de succès dans \[0,1\].
 
 == Argument de sortie
 
-/ y: valeurs de masse de probabilite.
+/ y: valeurs de masse de probabilité.
 
 == Description
 
-#strong[binopdf]; calcule les valeurs de masse de probabilite binomiale.
+#strong[binopdf]; calcule les valeurs de masse de probabilité binomiale.
 
 
 == Exemple

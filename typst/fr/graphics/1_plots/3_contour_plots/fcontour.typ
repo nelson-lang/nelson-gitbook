@@ -16,9 +16,9 @@ Tracer des contours depuis une fonction de deux variables.
 
 == Description
 
-#strong[fcontour]; echantillonne #strong[fun(x,y)]; sur une grille reguliere et affiche des lignes de contour comme objet graphique #strong[functioncontour];.
+#strong[fcontour]; échantillonne #strong[fun(x,y)]; sur une grille régulière et affiche des lignes de contour comme objet graphique #strong[functioncontour];.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.functioncontour.properties>)[proprietes de functioncontour]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.functioncontour.properties>)[proprietes de functioncontour]; pour la liste complète des propriétés.
 
 
 == Exemples

@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= unitDelay <nflow_blocks:discrete.unitDelay>
+= UnitDelay <nflow_blocks:discrete.UnitDelay>
 
 
-#block-icon(image("unitDelay.svg"))
+#block-icon(image("UnitDelay.svg"))
 
 Delays the input by one update.
 
 == Syntax
 
-- #raw("Block type: unitDelay");
+- #raw("Block type: UnitDelay");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Delays the input by one update.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Discrete blocks], 
-  [Type], [#raw("unitDelay");], 
+  [Type], [#raw("UnitDelay");], 
   [Label], [Unit Delay], 
 )
   #strong[Description];
@@ -63,7 +63,7 @@ Delays the input by one update.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("initial");], [0], 
+  [#raw("InitialCondition");], [0], 
 )
  #strong[Inspector Keys];
 
@@ -71,13 +71,13 @@ Delays the input by one update.
 
  
 
-- #raw("initial"); #strong[Block Characteristics];
+- #raw("InitialCondition"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [unitDelay], 
+  [Block type], [UnitDelay], 
   [Family], [Discrete blocks], 
   [Rendered size], [80 x 80], 
   [Phases], [INIT, OUTPUT, UPDATE], 
@@ -89,7 +89,7 @@ Delays the input by one update.
 
  
 
-- INIT stores initial.
+- INIT stores InitialCondition.
 - OUTPUT emits the stored value. UPDATE stores the current input for the next output phase. #strong[Equation or Rule];
 
  #latex("y_k = u_{k-1}"); #strong[Extended Capabilities];
@@ -106,12 +106,12 @@ Delays the input by one update.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/discrete/unitDelay.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/discrete/UnitDelay.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:discrete.ddelay>)[ddelay];, #nlink(<nflow_blocks:discrete.difference>)[difference];, #nlink(<nflow_blocks:discrete.zoh>)[zoh];.
+#nlink(<nflow_blocks:discrete.Delay>)[Delay];, #nlink(<nflow_blocks:discrete.Difference>)[Difference];, #nlink(<nflow_blocks:discrete.ZeroOrderHold>)[ZeroOrderHold];.
 
 == History
 

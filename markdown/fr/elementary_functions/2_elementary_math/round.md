@@ -12,8 +12,8 @@ Arrondir à l'entier le plus proche
 ## 📥 Argument d'entrée
 
 - A - une variable
-- N - nombre de chiffres : entier reel scalaire.
-- type - 'decimals' (defaut) ou 'significant'.
+- N - nombre de chiffres : entier réel scalaire.
+- type - 'decimals' (défaut) ou 'significant'.
 
 ## 📤 Argument de sortie
 
@@ -24,11 +24,11 @@ Arrondir à l'entier le plus proche
 
 <b>round</b> arrondit les éléments à l'entier le plus proche. 
 
-<b>round(A, N)</b> arrondit a <b>N</b> chiffres apres la virgule (<b>N</b> peut etre negatif). Equivalent a <b>round(A, N, 'decimals')</b>. 
+<b>round(A, N)</b> arrondit a <b>N</b> chiffres après la virgule (<b>N</b> peut être négatif). Équivalent à <b>round(A, N, 'decimals')</b>. 
 
-<b>round(A, N, 'significant')</b> arrondit a <b>N</b> chiffres significatifs ; ici <b>N</b> doit etre positif. 
+<b>round(A, N, 'significant')</b> arrondit a <b>N</b> chiffres significatifs ; ici <b>N</b> doit être positif. 
 
-Les entrees sparse single et sparse single complexes sont prises en charge. Seules les entrees non nulles stockees sont arrondies et le resultat conserve le stockage sparse.
+Les entrées sparse single et sparse single complexes sont prises en charge. Seules les entrées non nulles stockées sont arrondies et le résultat conserve le stockage sparse.
 
 ## 💡 Exemples
 
@@ -37,7 +37,7 @@ Les entrees sparse single et sparse single complexes sont prises en charge. Seul
 ```matlab
 round(pi)
 ```
-Arrondi a un nombre de decimales ou de chiffres significatifs.
+Arrondi a un nombre de décimales ou de chiffres significatifs.
 
 ```matlab
 round(3.14159, 2)
@@ -60,7 +60,7 @@ C = round(S)
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
-| 2.0.0   | prise en charge des entrees sparse single et sparse single complexes. |
+| 2.0.0   | prise en charge des entrées sparse single et sparse single complexes. |
 | 2.0.0   | ajout de round(A, N) et des options 'decimals' / 'significant'. |
 
 <!--

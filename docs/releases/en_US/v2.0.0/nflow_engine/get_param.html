@@ -57,16 +57,23 @@
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
-<div><p><b>get_param</b> queries a model or block parameter.</p></div>
+<div>
+    <p><b>get_param</b> queries a model or block parameter.</p>
+    <p>Model parameters: <b>Name</b>, <b>StartTime</b>, <b>StopTime</b>, <b>SampleTime</b>, <b>Solver</b>, <b>SolverType</b>, <b>FixedStep</b>, <b>RelTol</b>, <b>AbsTol</b>, <b>MaxStep</b>, <b>MinStep</b>, <b>InitialStep</b>, <b>ZeroCrossControl</b>, <b>AutoRoute</b>, <b>Locked</b>, <b>ScreenColor</b>, <b>Variables</b>, and the read-only <b>Dirty</b> (<b>'on'</b> when the model has unsaved changes) and <b>FileName</b> (full path of the file the model was loaded from or saved to, <b>''</b> for a model never saved).</p>
+    <p><b>Solver</b> returns the name as stored (a de facto standard name such as <b>'ode15s'</b> stays as written). <b>SolverType</b> is derived from it: <b>'Fixed-step'</b> or <b>'Variable-step'</b>, the type the de facto standard gives that name. <b>FixedStep</b> is the model sample time. <b>ZeroCrossControl</b> is <b>'UseLocalSettings'</b> when the model does not set it; the other solver parameters are <b>''</b> when absent. The accepted names, their substitutions and the meaning of each parameter are listed in <a href="../nflow_engine/set_param.html">set_param</a>.</p>
+  </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Examples</div>
 <div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">new_system('demo');
-add_block('nflow/source/sine', 'demo/Sine');
-add_block('nflow/math/gain', 'demo/Gain', 'Gain', 2);
+add_block('nflow/source/Sin', 'demo/Sine');
+add_block('nflow/math/Gain', 'demo/Gain', 'Gain', 2);
 add_line('demo', 'Sine/1', 'Gain/1');
+get_param('demo', 'Solver')
+get_param('demo', 'SolverType')
+get_param('demo', 'FileName')
 bdclose('demo');</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
@@ -89,6 +96,14 @@ bdclose('demo');</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">1.1.0</td>
+<td>FileName model parameter.</td>
+</tr>
+<tr>
+<td class="version">1.2.0</td>
+<td>SolverType, FixedStep, MinStep, InitialStep and ZeroCrossControl model parameters.</td>
 </tr>
 </table>
 </div>

@@ -13,7 +13,7 @@ Trace de triangles 2-D
 ## 📄 Description
 
 
-<b>triplot</b> trace un maillage triangulaire 2-D depuis une matrice de connectivite ou un objet de triangulation.
+<b>triplot</b> trace un maillage triangulaire 2-D depuis une matrice de connectivité ou un objet de triangulation.
 
 ## 💡 Exemple
 

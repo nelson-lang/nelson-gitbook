@@ -16,7 +16,9 @@ Vérifie que la valeur est positive ou renvoie une erreur.
 ## 📄 Description
 
 
-<b>mustBePositive</b> vérifie que la valeur est positive ou renvoie une erreur.
+<b>mustBePositive</b> vérifie que la valeur est positive ou renvoie une erreur. 
+
+La valeur est comparée à 0 par l'opérateur <b>></b> (<b>gt</b>) : tout type qui l'implémente est accepté (char, duration, ...), sans restriction numérique, logique ou réelle. Ajoutez <b>mustBeNumericOrLogical</b> et <b>mustBeReal</b> pour en garder une. Les valeurs vides sont acceptées.
 
 ## 💡 Exemple
 
@@ -37,6 +39,7 @@ mustBePositive(-1)
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
+| 2.0.0   | tout type qui implémente la comparaison est accepté. |
 
 <!--
 ## 👤 Auteur

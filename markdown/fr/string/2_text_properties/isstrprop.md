@@ -1,6 +1,6 @@
 # isstrprop
 
-Determine les categories de caracteres.
+Détermine les catégories de caractères.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Determine les categories de caracteres.
 ## 📄 Description
 
 
-<b>isstrprop</b> Determine les categories de caracteres.
+<b>isstrprop</b> Détermine les catégories de caractères.
 
 ## 💡 Exemple
 

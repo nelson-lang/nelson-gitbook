@@ -14,29 +14,29 @@ Conditions initiales et configurations de simulation.
 
 == Argument d'entrée
 
-/ sys: un modÃ¨le lti.
-/ x0: Valeurs initiales de l'Ã©tat : vecteur.
-/ t: Ã‰chantillons de temps : vecteur.
-/ tFinal: Temps de fin pour la rÃ©ponse Ã  l'Ã©tape : scalaire.
-/ \[t0, tFinal\]: Plage de temps pour la rÃ©ponse Ã  l'Ã©tape : vecteur Ã  deux Ã©lÃ©ments.
+/ sys: un modèle lti.
+/ x0: Valeurs initiales de l'état : vecteur.
+/ t: Échantillons de temps : vecteur.
+/ tFinal: Temps de fin pour la réponse à l'étape : scalaire.
+/ \[t0, tFinal\]: Plage de temps pour la réponse à l'étape : vecteur à deux éléments.
 
 == Argument de sortie
 
-/ y: DonnÃ©es de rÃ©ponse simulÃ©es : matrice ou vecteur.
+/ y: Données de réponse simulées : matrice ou vecteur.
 / tOut: Vecteur temps : vecteur.
-/ x: Trajectoires d'Ã©tat : matrice ou vecteur.
+/ x: Trajectoires d'état : matrice ou vecteur.
 
 == Description
 
-#strong[\[y, tOut\] \= initial(sys, x0)]; calcule la rÃ©ponse initiale non forcÃ©e (y) du systÃ¨me dynamique #strong[sys]; Ã  partir de l'Ã©tat initial spÃ©cifiÃ© #strong[x0];.
+#strong[\[y, tOut\] \= initial(sys, x0)]; calcule la réponse initiale non forcée (y) du système dynamique #strong[sys]; à partir de l'état initial spécifié #strong[x0];.
 
- Le vecteur temps #strong[tOut]; est fourni dans les unitÃ©s de temps de #strong[sys];, et la fonction initial s'adapte automatiquement les pas de temps et la durÃ©e de la simulation en fonction de la dynamique du systÃ¨me.
+ Le vecteur temps #strong[tOut]; est fourni dans les unités de temps de #strong[sys];, et la fonction initial s'adapte automatiquement les pas de temps et la durée de la simulation en fonction de la dynamique du système.
 
- Lorsque vous utilisez #strong[\[y, tOut\] \= initial(sys, x0, tFinal)];, la fonction simule la rÃ©ponse de t \= 0 Ã  l'heure finale t \= tFinal.
+ Lorsque vous utilisez #strong[\[y, tOut\] \= initial(sys, x0, tFinal)];, la fonction simule la réponse de t \= 0 à l'heure finale t \= tFinal.
 
- De mÃªme, #strong[\[y, tOut\] \= initial(sys, x0, \[t0, tFinal\])]; simule la rÃ©ponse de t0 Ã  tFinal.
+ De même, #strong[\[y, tOut\] \= initial(sys, x0, \[t0, tFinal\])]; simule la réponse de t0 à tFinal.
 
- De plus, #strong[\[y, tOut\] \= initial(sys, x0, t)]; renvoie la rÃ©ponse initiale de #strong[sys]; aux moments spÃ©cifiÃ©s dans le vecteur #strong[t];.
+ De plus, #strong[\[y, tOut\] \= initial(sys, x0, t)]; renvoie la réponse initiale de #strong[sys]; aux moments spécifiés dans le vecteur #strong[t];.
 
 
 == Exemple

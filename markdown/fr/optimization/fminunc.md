@@ -21,7 +21,7 @@ Minimisation non linéaire sans contrainte.
 - x - Minimiseur calculé.
 - fval - Valeur de l'objectif en x.
 - exitflag - Indicateur de terminaison.
-- output - Structure de diagnostics avec iterations, funcCount, stepsize, algorithm, firstorderopt et message.
+- output - Structure de diagnostics avec itérations, funcCount, stepsize, algorithm, firstorderopt et message.
 - grad - Gradient en x.
 - hessian - Hessien approché ou fourni par l'utilisateur en x.
 
@@ -57,7 +57,7 @@ fun = @(x) 3*x(1)^2 + 2*x(1)*x(2) + x(2)^2 - 4*x(1) + 5*x(2);
 [x, fval] = fminunc(fun, [1, 1])
 
 ```
-Utiliser un gradient avec l'algorithme trust-region.
+Utiliser un gradient avec l'algorithme trust-région.
 
 ```matlab
 function [f, g] = rosenwithgrad(x)

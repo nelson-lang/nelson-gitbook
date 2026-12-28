@@ -12,17 +12,17 @@ Ajoute une cause a MException.
 == Argument d'entrée
 
 / ME: un objet MException scalaire.
-/ causeException: un objet MException scalaire a ajouter comme cause.
+/ causeException: un objet MException scalaire à ajouter comme cause.
 
 == Argument de sortie
 
-/ ME: un nouvel objet MException contenant la cause supplementaire.
+/ ME: un nouvel objet MException contenant la cause supplémentaire.
 
 == Description
 
-#strong[addCause]; renvoie un nouvel objet MException avec #strong[causeException]; ajoutee a la propriete #strong[cause];.
+#strong[addCause]; renvoie un nouvel objet MException avec #strong[causeException]; ajoutée à la propriété #strong[cause];.
 
- L'objet MException original n'est pas modifie.
+ L'objet MException original n'est pas modifié.
 
 
 == Exemples

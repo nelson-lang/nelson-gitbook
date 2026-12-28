@@ -2,7 +2,7 @@
 
 = timeseries.addevent <time:8_timeseries.timeseries.addevent>
 
-Ajoute un evenement a un objet timeseries.
+Ajoute un événement a un objet timeseries.
 
 == Syntaxe
 
@@ -10,16 +10,16 @@ Ajoute un evenement a un objet timeseries.
 
 == Argument d'entrée
 
-/ ts: Objet timeseries en entree.
-/ eventObj: Evenement cree avec tsdata.event.
+/ ts: Objet timeseries en entrée.
+/ eventObj: Événement crée avec tsdata.event.
 
 == Argument de sortie
 
-/ tsOut: Objet timeseries en sortie avec l'evenement ajoute.
+/ tsOut: Objet timeseries en sortie avec l'événement ajouté.
 
 == Description
 
-#strong[addevent]; Ajoute un evenement nomme a la liste Events d'un objet timeseries. Les temps des evenements utilisent le meme axe temporel que la serie.
+#strong[addevent]; Ajoute un événement nomme a la liste Events d'un objet timeseries. Les temps des événements utilisent le même axe temporel que la série.
 
 
 == Exemple

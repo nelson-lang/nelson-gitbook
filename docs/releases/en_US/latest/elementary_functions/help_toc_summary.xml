@@ -126,7 +126,8 @@
         <keyword name="histcounts2" link="7_indexing_dimensions/histcounts2.html" description="Bivariate histogram bin counts."/>
         <keyword name="ind2sub" link="7_indexing_dimensions/ind2sub.html" description="Linear index to matrix subscript values"/>
         <keyword name="ipermute" link="7_indexing_dimensions/ipermute.html" description="Inverse permute array dimensions."/>
-        <keyword name="isapprox" link="7_indexing_dimensions/isapprox.html" description="Return true if arguments are approximately equal, within the precision."/>
+        <keyword name="isapprox" link="7_indexing_dimensions/isapprox.html" description="Determine approximate equality, element by element."/>
+        <keyword name="isapproxnorm" link="7_indexing_dimensions/isapproxnorm.html" description="Determine approximate equality of whole arrays with a norm."/>
         <keyword name="iscolumn" link="7_indexing_dimensions/iscolumn.html" description="Determine whether input is column vector."/>
         <keyword name="isdiag" link="7_indexing_dimensions/isdiag.html" description="Checks if matrix is diagonal."/>
         <keyword name="isequal" link="7_indexing_dimensions/isequal.html" description="Return true if all arguments x1, x2, ... , xn are equal (same dimensions, same values)."/>

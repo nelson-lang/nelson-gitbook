@@ -5,7 +5,7 @@
 
 #block-icon(image("RotAccelerate.svg"))
 
-Mouvement impose : l acceleration angulaire de la bride suit le signal d entree.
+Mouvement impose : l accélération angulaire de la bride suit le signal d entrée.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Mouvement impose : l acceleration angulaire de la bride suit le signal d entree.
 
 == Argument d'entrée
 
-/ broches physiques: 1 broche(s) physique(s) non orientee(s) ; 1 entree(s) de signal.
+/ broches physiques: 1 broche(s) physique(s) non orientée(s) ; 1 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Mouvement impose : l acceleration angulaire de la bride suit le signal d entree.
 
 == Description
 
-Composant acausal (Rotation (acausal)). Mouvement impose : l acceleration angulaire de la bride suit le signal d entree.
+Composant acausal (Rotation (acausal)). Mouvement impose : l accélération angulaire de la bride suit le signal d entrée.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Rotation (acausal)], 
+  [Bibliothèque], [Rotation (acausal)], 
   [Type], [#raw("RotAccelerate");], 
-  [Libelle], [RotAccelerate], 
-  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [RotAccelerate], 
+  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

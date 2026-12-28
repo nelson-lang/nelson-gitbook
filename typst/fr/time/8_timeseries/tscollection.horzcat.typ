@@ -2,7 +2,7 @@
 
 = tscollection.horzcat <time:8_timeseries.tscollection.horzcat>
 
-Fonction pour objets de serie temporelle.
+Fonction pour objets de série temporelle.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Fonction pour objets de serie temporelle.
 
 == Description
 
-#strong[horzcat]; opere sur les objets timeseries, tscollection ou les metadonnees tsdata.
+#strong[horzcat]; opère sur les objets timeseries, tscollection ou les métadonnées tsdata.
 
 
 == Exemple

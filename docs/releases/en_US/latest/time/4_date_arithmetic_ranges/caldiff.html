@@ -26,6 +26,7 @@
 <pre class="syntax-block"><code class="language-matlab">c = caldiff(t)
 c = caldiff(t, components)
 c = caldiff(t, components, dim)
+c = caldiff(t, components, 'ArithmeticMethod', method)
 </code></pre>
 </div>
 <div class="section">
@@ -63,6 +64,7 @@ c = caldiff(t, components, dim)
     <p>Return calendar differences between adjacent datetime values.</p>
     <p>caldiff computes pairwise adjacent differences by delegating each interval to between.</p>
     <p>Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.</p>
+    <p><b>ArithmeticMethod</b> ('default', 'endofmonth' with the 'months' component only, 'endofquarter' with the 'quarters' component only) counts months or quarters with month or quarter ends kept, and is the arithmetic method of the result (see <b>calendarDuration</b>).</p>
   </div>
 </div>
 <div class="section">

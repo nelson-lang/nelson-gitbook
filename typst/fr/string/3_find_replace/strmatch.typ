@@ -2,7 +2,7 @@
 
 = strmatch <string:3_find_replace.strmatch>
 
-Recherche les chaines qui commencent par un texte.
+Recherche les chaînes qui commencent par un texte.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Recherche les chaines qui commencent par un texte.
 
 == Description
 
-#strong[strmatch]; Recherche les chaines qui commencent par un texte.
+#strong[strmatch]; Recherche les chaînes qui commencent par un texte.
 
 
 == Exemple

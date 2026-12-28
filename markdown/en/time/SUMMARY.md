@@ -60,7 +60,11 @@
     - [isweekend](5_query_date_time_arrays/isweekend.md)
     - [leapseconds](5_query_date_time_arrays/leapseconds.md)
     - [leapyear](5_query_date_time_arrays/leapyear.md)
+    - [timezonedst](5_query_date_time_arrays/timezonedst.md)
+    - [timezonename](5_query_date_time_arrays/timezonename.md)
+    - [timezoneoffset](5_query_date_time_arrays/timezoneoffset.md)
     - [timezones](5_query_date_time_arrays/timezones.md)
+    - [timezoneslist](5_query_date_time_arrays/timezoneslist.md)
     - [tzoffset](5_query_date_time_arrays/tzoffset.md)
   - Text and External Time Systems
     - [convertTo](6_text_and_external_time_systems/convertTo.md)

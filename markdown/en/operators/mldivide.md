@@ -21,6 +21,12 @@ Matrix left division, \\ operator.
 
 <b>C = mldivide(A, B)</b> returns the matrix left division of A and B. 
 
+For dense matrices, a triangular <b>A</b> uses forward or back substitution, a symmetric or Hermitian positive definite <b>A</b> uses a Cholesky factorization, and any other square <b>A</b> uses an LU factorization with partial pivoting. When <b>A</b> is singular, the LU result is returned as it is, so it can hold Inf or NaN values, and the warning <b>Nelson:singularMatrix</b> is raised. When <b>A</b> is nearly singular, the warning <b>Nelson:nearlySingularMatrix</b> gives the reciprocal condition number RCOND. 
+
+For a dense rectangular <b>A</b>, the least-squares solution comes from a QR factorization with column pivoting. When <b>A</b> is rank deficient, the basic solution is returned: the dependent columns get the value 0 and the warning <b>Nelson:rankDeficientMatrix</b> gives the rank and the tolerance <b>max(m, n) \* eps \* abs(R(1, 1))</b> (ten times larger for complex data). Use <b>pinv</b> to get the minimum norm solution instead. 
+
+When the result is complex and all its imaginary parts are zero, it is returned as a real array. 
+
 For sparse floating-point matrices, Nelson uses Eigen-based sparse solvers. Symmetric positive definite systems use sparse Cholesky paths, Hermitian or symmetric indefinite systems can use sparse LDLT, general square systems use sparse LU, and rectangular systems use sparse QR or iterative least-squares fallback paths. 
 
 Sparse double, single, complex double, and complex single matrices are supported. Mixed real and complex inputs promote to the matching complex class. Sparse right-hand sides preserve sparse storage when the result can be represented sparsely. 
@@ -86,6 +92,12 @@ Element-wise operation between a table and a scalar.
 T = table([1; 2], [4; 8]);
 2 \ T
 ```
+Singular and rank deficient dense systems.
+
+```matlab
+x1 = [1 2; 2 4] \ [1; 1]
+x2 = [1 2; 2 4; 3 6] \ [1; 1; 1]
+```
 
 
 ## 🔗 See also
@@ -99,6 +111,7 @@ T = table([1; 2], [4; 8]);
 | 1.0.0   | initial version |
 | 2.0.0   | added Eigen-based sparse single, complex single, square, rectangular, sparse right-hand side, and underdetermined fallback documentation |
 | 2.0.0   | table and timetable operands combined with a scalar (element-wise operation). |
+| 2.0.0   | dense singular systems return the LU result and rank deficient systems return the basic solution. |
 
 <!--
 ## 👤 Author

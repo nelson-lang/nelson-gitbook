@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= combinatorialLogic <nflow_blocks:logic.combinatorialLogic>
+= CombinatorialLogic <nflow_blocks:logic.CombinatorialLogic>
 
 
-#block-icon(image("combinatorialLogic.svg"))
+#block-icon(image("CombinatorialLogic.svg"))
 
 Truth-table lookup: an N-bit input vector indexes a 2^N-entry TruthTable.
 
 == Syntax
 
-- #raw("Block type: combinatorialLogic");
+- #raw("Block type: CombinatorialLogic");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Truth-table lookup: an N-bit input vector indexes a 2^N-entry TruthTable.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Logic \/ Bit Operations], 
-  [Type], [#raw("combinatorialLogic");], 
+  [Type], [#raw("CombinatorialLogic");], 
   [Label], [Combinatorial Logic], 
 )
   #strong[Description];
@@ -73,7 +73,7 @@ Truth-table lookup: an N-bit input vector indexes a 2^N-entry TruthTable.
 
 #table(
   columns: 2,
-  [Block type], [combinatorialLogic], 
+  [Block type], [CombinatorialLogic], 
   [Family], [Logic \/ Bit Operations], 
   [Rendered size], [90 x 80], 
   [Phases], [ALGEBRAIC], 
@@ -100,7 +100,7 @@ Truth-table lookup: an N-bit input vector indexes a 2^N-entry TruthTable.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/logic/combinatorialLogic.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/logic/CombinatorialLogic.cpp", title: "Runtime")
 
 
 == Example
@@ -108,7 +108,7 @@ Truth-table lookup: an N-bit input vector indexes a 2^N-entry TruthTable.
 A 2-input XOR truth table \[0 1 1 0\] applied to the vector \[1 0\] gives 1.
 
 ``````matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',[1 0])), struct('id','cl','type','combinatorialLogic','inputs',1,'outputs',1,'params',struct('TruthTable',[0 1 1 0])), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',[1 0])), struct('id','cl','type','CombinatorialLogic','inputs',1,'outputs',1,'params',struct('TruthTable',[0 1 1 0])), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','cl','fromIndex',0,'toIndex',0), struct('from','cl','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -117,7 +117,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == See also
 
-#nlink(<nflow_blocks:logic.bitwiseOperator>)[bitwiseOperator];.
+#nlink(<nflow_blocks:logic.BitwiseOperator>)[BitwiseOperator];.
 
 == History
 

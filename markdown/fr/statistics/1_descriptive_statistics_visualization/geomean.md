@@ -1,6 +1,6 @@
 # geomean
 
-Moyenne geometrique d'un jeu de donnees.
+Moyenne géométrique d'un jeu de données.
 
 ## 📝 Syntaxe
 
@@ -13,9 +13,9 @@ Moyenne geometrique d'un jeu de donnees.
 ## 📄 Description
 
 
-<b>geomean</b> calcule la moyenne geometrique de donnees numeriques. 
+<b>geomean</b> calcule la moyenne géométrique de données numériques. 
 
-Par defaut, les valeurs <b>NaN</b> sont incluses. Utiliser <b>omitnan</b> pour les ignorer.
+Par défaut, les valeurs <b>NaN</b> sont incluses. Utiliser <b>omitnan</b> pour les ignorer.
 
 ## 💡 Exemple
 

@@ -4,7 +4,7 @@
 <p align="center">
 <img src="HeatingResistor.svg" width="192"/>
 </p>
-Resistance qui dissipe sa puissance P = v^2 / R sous forme de chaleur dans un port thermique.
+Résistance qui dissipe sa puissance P = v^2 / R sous forme de chaleur dans un port thermique.
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Resistance qui dissipe sa puissance P = v^2 / R sous forme de chaleur dans un po
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 3 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+- broches physiques - 3 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ Resistance qui dissipe sa puissance P = v^2 / R sous forme de chaleur dans un po
 ## 📄 Description
 
 
-Composant acausal (Electrique (acausal)). Resistance qui dissipe sa puissance P = v^2 / R sous forme de chaleur dans un port thermique. 
+Composant acausal (Électrique (acausal)). Résistance qui dissipe sa puissance P = v^2 / R sous forme de chaleur dans un port thermique. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Electrique (acausal) | 
+| Bibliothèque | Électrique (acausal) | 
 | Type | <code>HeatingResistor</code> | 
-| Libelle | HeatingResistor | 
-| Solveur | Abaisse vers <code>physicalIsland</code>. Solveur de reference <code>dae</code> (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | HeatingResistor | 
+| Solveur | Abaisse vers <code>physicalIsland</code>. Solveur de référence <code>dae</code> (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_electrical/library.json`
  

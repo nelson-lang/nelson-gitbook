@@ -1,6 +1,6 @@
 #import "nelson_help.typ": *
 
-- Tableaux categoriels
+- Tableaux catégoriels
   - #nlink(<categorical:addcats>)[addcats]
   - #nlink(<categorical:categorical>)[categorical]
   - #nlink(<categorical:categories>)[categories]

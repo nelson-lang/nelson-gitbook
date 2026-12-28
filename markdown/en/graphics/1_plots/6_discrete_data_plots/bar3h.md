@@ -30,7 +30,9 @@ Display a 3-D horizontal bar chart.
 
 <b>bar3h</b> displays horizontal 3-D bars extending from x = 0. 
 
-Use <b>'grouped'</b> to group matrix columns at each row position and <b>'stacked'</b> to stack matrix columns at each row position.
+Use <b>'grouped'</b> to group matrix columns at each row position and <b>'stacked'</b> to stack matrix columns at each row position. 
+
+The x limits and ticks follow the columns and the z ticks the rows; the y and z limits and the y ticks stay automatic, so they follow the data and the size of the axes.
 
 ## 💡 Examples
 

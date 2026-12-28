@@ -1,6 +1,6 @@
 # timeseries.mldivide
 
-Division matricielle gauche pour les donnees timeseries.
+Division matricielle gauche pour les données timeseries.
 
 ## 📝 Syntaxe
 
@@ -14,12 +14,12 @@ Division matricielle gauche pour les donnees timeseries.
 
 ## 📤 Argument de sortie
 
-- tsOut - Objet timeseries resultant.
+- tsOut - Objet timeseries résultant.
 
 ## 📄 Description
 
 
-<b>mldivide</b> Applique la division matricielle gauche aux valeurs de donnees et preserve l'axe temporel d'une entree timeseries.
+<b>mldivide</b> Applique la division matricielle gauche aux valeurs de données et préserve l'axe temporel d'une entrée timeseries.
 
 ## 💡 Exemple
 

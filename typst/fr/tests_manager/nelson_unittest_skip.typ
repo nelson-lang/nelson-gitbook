@@ -12,7 +12,7 @@ Ignorer le test courant.
 
 == Description
 
-#strong[nelson.unittest.skip]; marque le test courant comme ignore. #strong[skip\_testsuite]; est l'alias de compatibilite.
+#strong[nelson.unittest.skip]; marque le test courant comme ignore. #strong[skip\_testsuite]; est l'alias de compatibilité.
 
 
 == Voir aussi

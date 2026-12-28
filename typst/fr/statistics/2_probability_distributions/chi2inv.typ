@@ -2,7 +2,7 @@
 
 = chi2inv <statistics:2_probability_distributions.chi2inv>
 
-Inverse de la fonction de repartition chi-square
+Inverse de la fonction de répartition chi-square
 
 == Syntaxe
 
@@ -10,16 +10,16 @@ Inverse de la fonction de repartition chi-square
 
 == Argument d'entrée
 
-/ p: tableau numerique reel de probabilites dans \[0,1\].
-/ v: tableau numerique reel positif ou scalaire : degres de liberte.
+/ p: tableau numérique réel de probabilités dans \[0,1\].
+/ v: tableau numérique réel positif ou scalaire : degrés de liberté.
 
 == Argument de sortie
 
-/ x: valeurs cumulees inverses.
+/ x: valeurs cumulées inversés.
 
 == Description
 
-#strong[chi2inv]; calcule l'inverse des probabilites chi-square de queue inferieure.
+#strong[chi2inv]; calcule l'inverse des probabilités chi-square de queue inférieure.
 
 
 == Exemple

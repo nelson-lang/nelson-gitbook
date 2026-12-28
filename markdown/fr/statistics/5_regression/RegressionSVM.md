@@ -1,6 +1,6 @@
 # RegressionSVM
 
-Modele de regression par machine a vecteurs de support.
+Modèle de régression par machine a vecteurs de support.
 
 ## 📝 Syntaxe
 
@@ -9,21 +9,21 @@ Modele de regression par machine a vecteurs de support.
 
 ## 📥 Argument d'entrée
 
-- X - matrice numerique : les lignes sont les observations et les colonnes sont les predicteurs.
-- y - vecteur numerique : reponses, une valeur pour chaque ligne de X.
-- Name, Value - arguments nom-valeur optionnels acceptes par la fonction d'ajustement correspondante.
+- X - matrice numérique : les lignes sont les observations et les colonnes sont les prédicteurs.
+- y - vecteur numérique : réponses, une valeur pour chaque ligne de X.
+- Name, Value - arguments nom-valeur optionnels acceptés par la fonction d'ajustement correspondante.
 
 ## 📤 Argument de sortie
 
-- mdl - objet modele de regression renvoye par la fonction d'ajustement.
-- yfit - reponses predites pour de nouvelles observations.
+- mdl - objet modèle de régression renvoyé par la fonction d'ajustement.
+- yfit - réponses prédites pour de nouvelles observations.
 
 ## 📄 Description
 
 
-RegressionSVM stocke un modele de regression a vecteurs de support, notamment les vecteurs support, les informations de noyau et les donnees de reponse. 
+RegressionSVM stocke un modèle de régression a vecteurs de support, notamment les vecteurs support, les informations de noyau et les données de réponse. 
 
-Creez cet objet avec fitrsvm. Utilisez predict pour estimer les reponses de nouvelles observations.
+Créez cet objet avec fitrsvm. Utilisez predict pour estimer les réponses de nouvelles observations.
 
 ## Fonction(s) utilisée(s)
 
@@ -34,7 +34,7 @@ Creez cet objet avec fitrsvm. Utilisez predict pour estimer les reponses de nouv
 
 ## 💡 Exemple
 
-Entrainer un modele de regression a vecteurs de support et predire deux reponses.
+Entraîner un modèle de régression a vecteurs de support et prédire deux réponses.
 
 ```matlab
 X = [1 1; 2 1; 3 2; 4 3; 5 3; 6 4];

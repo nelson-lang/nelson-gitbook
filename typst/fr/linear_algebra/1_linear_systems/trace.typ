@@ -20,7 +20,7 @@ Trace d'une matrice.
 
 #strong[trace(x)]; calcule la trace de x, la somme des éléments sur la diagonale principale.
 
- Les matrices sparse single et sparse single complexes sont prises en charge. Seules les valeurs de la diagonale contribuent a la somme et la precision de l'entree est preservee.
+ Les matrices sparse single et sparse single complexes sont prises en charge. Seules les valeurs de la diagonale contribuent a la somme et la précision de l'entrée est préservée.
 
 
 == Exemples

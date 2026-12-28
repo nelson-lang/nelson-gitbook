@@ -10,8 +10,8 @@ Ouvre une image par erosion puis dilatation.
 
 == Argument d'entrée
 
-/ I: Image binaire ou en niveaux de gris d'entree.
-/ SE: Structure d'element structurant ou voisinage logique.
+/ I: Image binaire ou en niveaux de gris d'entrée.
+/ SE: Structure d'élément structurant ou voisinage logique.
 
 == Argument de sortie
 

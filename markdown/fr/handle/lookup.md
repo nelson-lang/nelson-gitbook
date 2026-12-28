@@ -9,20 +9,20 @@ Rechercher des valeurs dans un objet.
 
 ## 📥 Argument d'entrée
 
-- obj - objet qui implemente la recherche de valeur par cle.
-- key - cle a rechercher.
+- obj - objet qui implémente la recherche de valeur par clé.
+- key - clé à rechercher.
 
 ## 📤 Argument de sortie
 
-- value - valeur associee a la cle.
-- found - valeur logique indiquant si la recherche a reussi, lorsque l'implementation de l'objet la renvoie.
+- value - valeur associée à la clé.
+- found - valeur logique indiquant si la recherche a réussi, lorsque l'implémentation de l'objet la renvoie.
 
 ## 📄 Description
 
 
 lookup delegue la recherche de valeur au type de l'objet passe en premier argument. 
 
-Si le premier argument n'implemente pas la recherche, Nelson signale que la fonction n'est pas implementee pour ce type.
+Si le premier argument n'implémente pas la recherche, Nelson signale que la fonction n'est pas implémentée pour ce type.
 
 ## Fonction(s) utilisée(s)
 
@@ -32,7 +32,7 @@ Si le premier argument n'implemente pas la recherche, Nelson signale que la fonc
 
 ## 💡 Exemple
 
-Rechercher une valeur dans un dictionnaire via la fonction generique.
+Rechercher une valeur dans un dictionnaire via la fonction générique.
 
 ```matlab
 d = dictionary(["one" "two"], [1 2]);

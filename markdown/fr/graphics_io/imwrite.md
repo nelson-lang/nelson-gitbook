@@ -43,7 +43,7 @@ Noms de propriétés :
 
 <b>Author</b> : auteur enregistré lorsque le codec sélectionné prend cette métadonnée en charge. 
 
-PNG, JPEG et TIFF enregistrent <b>Comment</b> et <b>Author</b> ; GIF enregistre <b>Comment</b>. Les autres codecs ignorent ces propriétés sans faire échouer l'écriture. 
+PNG, JPEG et TIFF enregistrent <b>Comment</b> et <b>Author</b> ; GIF enregistré <b>Comment</b>. Les autres codecs ignorent ces propriétés sans faire échouer l'écriture. 
 
  
 

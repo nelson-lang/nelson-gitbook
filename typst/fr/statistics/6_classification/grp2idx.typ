@@ -2,7 +2,7 @@
 
 = grp2idx <statistics:6_classification.grp2idx>
 
-Cree un vecteur d'indices depuis une variable de groupe.
+Crée un vecteur d'indices depuis une variable de groupe.
 
 == Syntaxe
 
@@ -11,9 +11,9 @@ Cree un vecteur d'indices depuis une variable de groupe.
 
 == Description
 
-#strong[grp2idx]; convertit une variable de groupe en indices numeriques.
+#strong[grp2idx]; convertit une variable de groupe en indices numériques.
 
- #strong[gN]; est un tableau de cellules de noms de groupes. #strong[gL]; contient les niveaux de groupes dans un type proche de l'entree lorsque c'est possible. Les valeurs de groupe manquantes produisent des indices #strong[NaN];.
+ #strong[gN]; est un tableau de cellules de noms de groupes. #strong[gL]; contient les niveaux de groupes dans un type proche de l'entrée lorsque c'est possible. Les valeurs de groupe manquantes produisent des indices #strong[NaN];.
 
 
 == Exemple

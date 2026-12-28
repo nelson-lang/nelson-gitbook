@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= merge <nflow_blocks:utility.merge>
+= Merge <nflow_blocks:utility.Merge>
 
 Recombine les sorties de sous-systèmes conditionnels mutuellement exclusifs.
 
 == Syntaxe
 
-- #raw("Type de bloc : merge");
+- #raw("Type de bloc : Merge");
 
 == Argument d'entrée
 
@@ -37,18 +37,18 @@ Recombine les sorties de sous-systèmes conditionnels mutuellement exclusifs.
 
 #table(
   columns: 2,
-  [Type de bloc], [merge], 
+  [Type de bloc], [Merge], 
   [Famille], [Blocs utilitaires], 
   [Phases], [INIT, ALGEBRAIC], 
 )
- #strong[Capacites etendues];
+ #strong[Capacités étendues];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:logic.if>)[if];, #nlink(<nflow_blocks:logic.switchCase>)[switchCase];.
+#nlink(<nflow_blocks:logic.If>)[If];, #nlink(<nflow_blocks:logic.SwitchCase>)[SwitchCase];.
 
 == Historique
 

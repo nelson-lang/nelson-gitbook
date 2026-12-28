@@ -2,7 +2,7 @@
 
 = unidlike <statistics:2_probability_distributions.unidlike>
 
-Oppose de la log-vraisemblance uniforme discrete
+Oppose de la log-vraisemblance uniforme discrète
 
 == Syntaxe
 
@@ -12,7 +12,7 @@ Oppose de la log-vraisemblance uniforme discrete
 == Argument d'entrée
 
 / n: scalaire entier strictement positif : valeur maximale.
-/ x: tableau reel non vide d'entiers finis strictement positifs : donnees echantillon.
+/ x: tableau réel non vide d'entiers finis strictement positifs : données échantillon.
 
 == Argument de sortie
 
@@ -21,7 +21,7 @@ Oppose de la log-vraisemblance uniforme discrete
 
 == Description
 
-#strong[unidlike]; retourne l'oppose de la log-vraisemblance pour des donnees de loi uniforme discrete.
+#strong[unidlike]; retourne l'oppose de la log-vraisemblance pour des données de loi uniforme discrète.
 
 
 == Exemple

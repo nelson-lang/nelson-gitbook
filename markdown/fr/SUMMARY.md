@@ -16,10 +16,12 @@
   - [localfunctions](./functions_manager/localfunctions.md)
   - [macroargs](./functions_manager/macroargs.md)
   - [path](./functions_manager/path.md)
+  - [pathdef](./functions_manager/pathdef.md)
   - [private functions](./functions_manager/private_functions.md)
   - [rehash](./functions_manager/rehash.md)
   - [restoredefaultpath](./functions_manager/restoredefaultpath.md)
   - [rmpath](./functions_manager/rmpath.md)
+  - [savepath](./functions_manager/savepath.md)
   - [userpath](./functions_manager/userpath.md)
   - [what](./functions_manager/what.md)
   - [which](./functions_manager/which.md)
@@ -171,6 +173,7 @@
   - [clc](./console/clc.md)
   - [consolebox](./console/consolebox.md)
   - [input](./console/input.md)
+  - [more](./console/more.md)
   - [terminal_size](./console/terminal_size.md)
 
 - [text_completion](./text_completion/README.md)
@@ -205,6 +208,7 @@
   - [class](./types/class.md)
   - [cpp_api](./types/cpp_api.md)
   - [inferiorto](./types/inferiorto.md)
+  - [isUnderlyingType](./types/isUnderlyingType.md)
   - [isa](./types/isa.md)
   - [iscell](./types/iscell.md)
   - [ischar](./types/ischar.md)
@@ -274,6 +278,8 @@
 
 - [sparse](./sparse/README.md)
   - [IJV](./sparse/IJV.md)
+  - [colperm](./sparse/colperm.md)
+  - [dmperm](./sparse/dmperm.md)
   - [full](./sparse/full.md)
   - [nnz](./sparse/nnz.md)
   - [nonzeros](./sparse/nonzeros.md)
@@ -288,11 +294,12 @@
   - [spones](./sparse/spones.md)
   - [sprand](./sparse/sprand.md)
   - [sprandn](./sparse/sprandn.md)
+  - [sprandsym](./sparse/sprandsym.md)
   - [sprank](./sparse/sprank.md)
   - [symrcm](./sparse/symrcm.md)
 
 - [string](./string/README.md)
-  - Creation et conversion de texte
+  - Création et conversion de texte
     - [append](./string/1_create_convert_text/append.md)
     - [blanks](./string/1_create_convert_text/blanks.md)
     - [char](./string/1_create_convert_text/char.md)
@@ -311,7 +318,7 @@
     - [strcat](./string/1_create_convert_text/strcat.md)
     - [string](./string/1_create_convert_text/string.md)
     - [strings](./string/1_create_convert_text/strings.md)
-  - Proprietes du texte
+  - Propriétés du texte
     - [isStringScalar](./string/2_text_properties/isStringScalar.md)
     - [isletter](./string/2_text_properties/isletter.md)
     - [isspace](./string/2_text_properties/isspace.md)
@@ -354,13 +361,13 @@
     - [whitespaceBoundary](./string/4_patterns/whitespaceBoundary.md)
     - [whitespacePattern](./string/4_patterns/whitespacePattern.md)
     - [wildcardPattern](./string/4_patterns/wildcardPattern.md)
-  - Expressions regulieres
+  - Expressions régulières
     - [regexp](./string/5_regular_expressions/regexp.md)
     - [regexpPattern](./string/5_regular_expressions/regexpPattern.md)
     - [regexpi](./string/5_regular_expressions/regexpi.md)
     - [regexprep](./string/5_regular_expressions/regexprep.md)
     - [regexptranslate](./string/5_regular_expressions/regexptranslate.md)
-  - Joindre, separer et extraire
+  - Joindre, séparer et extraire
     - [extract](./string/6_join_split_extract/extract.md)
     - [extractAfter](./string/6_join_split_extract/extractAfter.md)
     - [extractBefore](./string/6_join_split_extract/extractBefore.md)
@@ -373,7 +380,7 @@
     - [strsplit](./string/6_join_split_extract/strsplit.md)
     - [strtok](./string/6_join_split_extract/strtok.md)
     - [strvcat](./string/6_join_split_extract/strvcat.md)
-  - Edition de texte
+  - Édition de texte
     - [deblank](./string/7_edit_text/deblank.md)
     - [insertAfter](./string/7_edit_text/insertAfter.md)
     - [insertBefore](./string/7_edit_text/insertBefore.md)
@@ -434,6 +441,7 @@
   - [properties](./handle/properties.md)
   - [remove](./handle/remove.md)
   - [set](./handle/set.md)
+  - [setProperties](./handle/setProperties.md)
   - [superclasses](./handle/superclasses.md)
 
 - [data_structures](./data_structures/README.md)
@@ -482,7 +490,7 @@
   - [writedictionary](./dictionary/writedictionary.md)
 
 - [table](./table/README.md)
-  - Creation et conversion de tableaux
+  - Création et conversion de tableaux
     - [array2table](./table/1_create_convert_tables/array2table.md)
     - [array2timetable](./table/1_create_convert_tables/array2timetable.md)
     - [cell2table](./table/1_create_convert_tables/cell2table.md)
@@ -497,9 +505,9 @@
     - [timetable](./table/1_create_convert_tables/timetable.md)
     - [timetable2table](./table/1_create_convert_tables/timetable2table.md)
     - [vartype](./table/1_create_convert_tables/vartype.md)
-  - Lecture et ecriture de tableaux
+  - Lecture et écriture de tableaux
     - [Lecture/Écriture de tables vers des fichiers](./table/2_read_write_tables/3_read_write_table.md)
-  - Informations de synthese
+  - Informations de synthèse
     - [head](./table/3_summary_information/head.md)
     - [height](./table/3_summary_information/height.md)
     - [istable](./table/3_summary_information/istable.md)
@@ -508,7 +516,7 @@
     - [tail](./table/3_summary_information/tail.md)
     - [width](./table/3_summary_information/width.md)
   - Tri, filtrage et reorganisation
-    - [AccÃ¨s et manipulation des tables dans Nelson](./table/4_sort_filter_rearrange/1_accessing_manipulating_table.md)
+    - [Accès et manipulation des tables dans Nelson](./table/4_sort_filter_rearrange/1_accessing_manipulating_table.md)
     - [addprop](./table/4_sort_filter_rearrange/addprop.md)
     - [addvars](./table/4_sort_filter_rearrange/addvars.md)
     - [mergevars](./table/4_sort_filter_rearrange/mergevars.md)
@@ -522,7 +530,7 @@
     - [stack](./table/4_sort_filter_rearrange/stack.md)
     - [topkrows](./table/4_sort_filter_rearrange/topkrows.md)
     - [unstack](./table/4_sort_filter_rearrange/unstack.md)
-  - Jointures et operations ensemblistes
+  - Jointures et opérations ensemblistes
     - [innerjoin](./table/5_join_set_operations/innerjoin.md)
     - [join](./table/5_join_set_operations/join.md)
     - [outerjoin](./table/5_join_set_operations/outerjoin.md)
@@ -530,12 +538,13 @@
     - [Calcul direct avec Table](./table/7_apply_functions/2_direct_computation_with_table.md)
     - [rowfun](./table/7_apply_functions/rowfun.md)
     - [varfun](./table/7_apply_functions/varfun.md)
-  - Timetables et evenements
+  - Timetables et événements
     - [containsrange](./table/8_timetables_events/containsrange.md)
     - [eventtable](./table/8_timetables_events/eventtable.md)
     - [extractevents](./table/8_timetables_events/extractevents.md)
     - [isregular](./table/8_timetables_events/isregular.md)
     - [issortedrows](./table/8_timetables_events/issortedrows.md)
+    - [labels](./table/8_timetables_events/labels.md)
     - [lag](./table/8_timetables_events/lag.md)
     - [overlapsrange](./table/8_timetables_events/overlapsrange.md)
     - [retime](./table/8_timetables_events/retime.md)
@@ -575,6 +584,7 @@
   - [bitget](./operators/bitget.md)
   - [bitor](./operators/bitor.md)
   - [bitset](./operators/bitset.md)
+  - [bitshift](./operators/bitshift.md)
   - [bitxor](./operators/bitxor.md)
   - [cat](./operators/cat.md)
   - [colon](./operators/colon.md)
@@ -612,6 +622,7 @@
 - [constructors_functions](./constructors_functions/README.md)
   - [Inf](./constructors_functions/Inf.md)
   - [NaN](./constructors_functions/NaN.md)
+  - [createArray](./constructors_functions/createArray.md)
   - [diag](./constructors_functions/diag.md)
   - [eps](./constructors_functions/eps.md)
   - [eye](./constructors_functions/eye.md)
@@ -622,7 +633,7 @@
   - [zeros](./constructors_functions/zeros.md)
 
 - [elementary_functions](./elementary_functions/README.md)
-  - Creation et forme des tableaux
+  - Création et forme des tableaux
     - [blkdiag](./elementary_functions/1_array_creation_shape/blkdiag.md)
     - [deal](./elementary_functions/1_array_creation_shape/deal.md)
     - [linspace](./elementary_functions/1_array_creation_shape/linspace.md)
@@ -633,7 +644,7 @@
     - [repmat](./elementary_functions/1_array_creation_shape/repmat.md)
     - [reshape](./elementary_functions/1_array_creation_shape/reshape.md)
     - [squeeze](./elementary_functions/1_array_creation_shape/squeeze.md)
-  - Mathematiques elementaires
+  - Mathématiques élémentaires
     - [abs](./elementary_functions/2_elementary_math/abs.md)
     - [bsxfun](./elementary_functions/2_elementary_math/bsxfun.md)
     - [ceil](./elementary_functions/2_elementary_math/ceil.md)
@@ -690,7 +701,7 @@
     - [num2hex](./elementary_functions/5_base_conversions/num2hex.md)
     - [swapbytes](./elementary_functions/5_base_conversions/swapbytes.md)
     - [typecast](./elementary_functions/5_base_conversions/typecast.md)
-  - Generation de matrices
+  - Génération de matrices
     - [bernsteinMatrix](./elementary_functions/6_matrix_generation/bernsteinMatrix.md)
     - [gallery](./elementary_functions/6_matrix_generation/gallery.md)
     - [hadamard](./elementary_functions/6_matrix_generation/hadamard.md)
@@ -718,6 +729,7 @@
     - [ind2sub](./elementary_functions/7_indexing_dimensions/ind2sub.md)
     - [ipermute](./elementary_functions/7_indexing_dimensions/ipermute.md)
     - [isapprox](./elementary_functions/7_indexing_dimensions/isapprox.md)
+    - [isapproxnorm](./elementary_functions/7_indexing_dimensions/isapproxnorm.md)
     - [iscolumn](./elementary_functions/7_indexing_dimensions/iscolumn.md)
     - [isdiag](./elementary_functions/7_indexing_dimensions/isdiag.md)
     - [isequal](./elementary_functions/7_indexing_dimensions/isequal.md)
@@ -807,8 +819,15 @@
   - [wrapToPi](./trigonometric_functions/wrapToPi.md)
 
 - [special_functions](./special_functions/README.md)
+  - [airy](./special_functions/airy.md)
+  - [besselh](./special_functions/besselh.md)
+  - [besseli](./special_functions/besseli.md)
+  - [besselj](./special_functions/besselj.md)
+  - [besselk](./special_functions/besselk.md)
+  - [bessely](./special_functions/bessely.md)
   - [beta](./special_functions/beta.md)
   - [betainc](./special_functions/betainc.md)
+  - [betaincinv](./special_functions/betaincinv.md)
   - [betaln](./special_functions/betaln.md)
   - [cross](./special_functions/cross.md)
   - [dot](./special_functions/dot.md)
@@ -817,9 +836,11 @@
   - [erfcinv](./special_functions/erfcinv.md)
   - [erfcx](./special_functions/erfcx.md)
   - [erfinv](./special_functions/erfinv.md)
+  - [expint](./special_functions/expint.md)
   - [factor](./special_functions/factor.md)
   - [gamma](./special_functions/gamma.md)
   - [gammainc](./special_functions/gammainc.md)
+  - [gammaincinv](./special_functions/gammaincinv.md)
   - [gammaln](./special_functions/gammaln.md)
   - [gcd](./special_functions/gcd.md)
   - [griddedInterpolant](./special_functions/griddedInterpolant.md)
@@ -834,16 +855,18 @@
   - [interpn](./special_functions/interpn.md)
   - [isprime](./special_functions/isprime.md)
   - [lcm](./special_functions/lcm.md)
+  - [legendre](./special_functions/legendre.md)
   - [makima](./special_functions/makima.md)
   - [membrane](./special_functions/membrane.md)
   - [pchip](./special_functions/pchip.md)
   - [peaks](./special_functions/peaks.md)
   - [primes](./special_functions/primes.md)
+  - [psi](./special_functions/psi.md)
   - [quadgk](./special_functions/quadgk.md)
   - [spline](./special_functions/spline.md)
 
 - [linear_algebra](./linear_algebra/README.md)
-  - Systemes lineaires
+  - Systèmes linéaires
     - [cumtrapz](./linear_algebra/1_linear_systems/cumtrapz.md)
     - [curl](./linear_algebra/1_linear_systems/curl.md)
     - [del2](./linear_algebra/1_linear_systems/del2.md)
@@ -853,6 +876,8 @@
     - [inv](./linear_algebra/1_linear_systems/inv.md)
     - [kron](./linear_algebra/1_linear_systems/kron.md)
     - [linsolve](./linear_algebra/1_linear_systems/linsolve.md)
+    - [lscov](./linear_algebra/1_linear_systems/lscov.md)
+    - [lsqminnorm](./linear_algebra/1_linear_systems/lsqminnorm.md)
     - [null](./linear_algebra/1_linear_systems/null.md)
     - [orth](./linear_algebra/1_linear_systems/orth.md)
     - [rank](./linear_algebra/1_linear_systems/rank.md)
@@ -862,16 +887,23 @@
     - [trace](./linear_algebra/1_linear_systems/trace.md)
     - [trapz](./linear_algebra/1_linear_systems/trapz.md)
     - [vecnorm](./linear_algebra/1_linear_systems/vecnorm.md)
-  - Decompositions
+  - Décompositions
     - [chol](./linear_algebra/2_decompositions/chol.md)
+    - [decomposition](./linear_algebra/2_decompositions/decomposition.md)
     - [hess](./linear_algebra/2_decompositions/hess.md)
     - [lu](./linear_algebra/2_decompositions/lu.md)
     - [planerot](./linear_algebra/2_decompositions/planerot.md)
     - [qr](./linear_algebra/2_decompositions/qr.md)
-  - Valeurs propres et valeurs singulieres
+  - Valeurs propres et valeurs singulières
     - [balance](./linear_algebra/3_eigen_singular_values/balance.md)
+    - [cdf2rdf](./linear_algebra/3_eigen_singular_values/cdf2rdf.md)
     - [eig](./linear_algebra/3_eigen_singular_values/eig.md)
     - [eigs](./linear_algebra/3_eigen_singular_values/eigs.md)
+    - [gsvd](./linear_algebra/3_eigen_singular_values/gsvd.md)
+    - [ordeig](./linear_algebra/3_eigen_singular_values/ordeig.md)
+    - [ordqz](./linear_algebra/3_eigen_singular_values/ordqz.md)
+    - [ordschur](./linear_algebra/3_eigen_singular_values/ordschur.md)
+    - [qz](./linear_algebra/3_eigen_singular_values/qz.md)
     - [rsf2csf](./linear_algebra/3_eigen_singular_values/rsf2csf.md)
     - [schur](./linear_algebra/3_eigen_singular_values/schur.md)
     - [svd](./linear_algebra/3_eigen_singular_values/svd.md)
@@ -881,11 +913,16 @@
     - [logm](./linear_algebra/4_matrix_functions/logm.md)
     - [pagectranspose](./linear_algebra/4_matrix_functions/pagectranspose.md)
     - [pageinv](./linear_algebra/4_matrix_functions/pageinv.md)
+    - [pagelsqminnorm](./linear_algebra/4_matrix_functions/pagelsqminnorm.md)
+    - [pagemldivide](./linear_algebra/4_matrix_functions/pagemldivide.md)
+    - [pagemrdivide](./linear_algebra/4_matrix_functions/pagemrdivide.md)
     - [pagemtimes](./linear_algebra/4_matrix_functions/pagemtimes.md)
     - [pagenorm](./linear_algebra/4_matrix_functions/pagenorm.md)
+    - [pagepinv](./linear_algebra/4_matrix_functions/pagepinv.md)
+    - [pagesvd](./linear_algebra/4_matrix_functions/pagesvd.md)
     - [pagetranspose](./linear_algebra/4_matrix_functions/pagetranspose.md)
     - [sqrtm](./linear_algebra/4_matrix_functions/sqrtm.md)
-  - Proprietes matricielles
+  - Propriétés matricielles
     - [bandwidth](./linear_algebra/5_matrix_properties/bandwidth.md)
     - [cond](./linear_algebra/5_matrix_properties/cond.md)
     - [condeig](./linear_algebra/5_matrix_properties/condeig.md)
@@ -894,7 +931,7 @@
     - [ishermitian](./linear_algebra/5_matrix_properties/ishermitian.md)
     - [issymmetric](./linear_algebra/5_matrix_properties/issymmetric.md)
     - [rcond](./linear_algebra/5_matrix_properties/rcond.md)
-  - Solveurs iteratifs
+  - Solveurs itératifs
     - [bicg](./linear_algebra/6_iterative_solvers/bicg.md)
     - [bicgstab](./linear_algebra/6_iterative_solvers/bicgstab.md)
     - [cgs](./linear_algebra/6_iterative_solvers/cgs.md)
@@ -904,7 +941,8 @@
     - [minres](./linear_algebra/6_iterative_solvers/minres.md)
     - [pcg](./linear_algebra/6_iterative_solvers/pcg.md)
     - [qmr](./linear_algebra/6_iterative_solvers/qmr.md)
-  - Preconditionneurs
+    - [tfqmr](./linear_algebra/6_iterative_solvers/tfqmr.md)
+  - Préconditionneurs
     - [ichol](./linear_algebra/7_preconditioners/ichol.md)
     - [ilu](./linear_algebra/7_preconditioners/ilu.md)
 
@@ -926,6 +964,7 @@
     - [ksdensity](./statistics/1_descriptive_statistics_visualization/ksdensity.md)
     - [kurtosis](./statistics/1_descriptive_statistics_visualization/kurtosis.md)
     - [mad](./statistics/1_descriptive_statistics_visualization/mad.md)
+    - [mape](./statistics/1_descriptive_statistics_visualization/mape.md)
     - [mean](./statistics/1_descriptive_statistics_visualization/mean.md)
     - [median](./statistics/1_descriptive_statistics_visualization/median.md)
     - [mode](./statistics/1_descriptive_statistics_visualization/mode.md)
@@ -942,6 +981,7 @@
     - [qqplot](./statistics/1_descriptive_statistics_visualization/qqplot.md)
     - [quantile](./statistics/1_descriptive_statistics_visualization/quantile.md)
     - [range](./statistics/1_descriptive_statistics_visualization/range.md)
+    - [rmse](./statistics/1_descriptive_statistics_visualization/rmse.md)
     - [skewness](./statistics/1_descriptive_statistics_visualization/skewness.md)
     - [std](./statistics/1_descriptive_statistics_visualization/std.md)
     - [tabulate](./statistics/1_descriptive_statistics_visualization/tabulate.md)
@@ -950,7 +990,7 @@
     - [trimmean](./statistics/1_descriptive_statistics_visualization/trimmean.md)
     - [var](./statistics/1_descriptive_statistics_visualization/var.md)
     - [zscore](./statistics/1_descriptive_statistics_visualization/zscore.md)
-  - Distributions de probabilites
+  - Distributions de probabilités
     - [betacdf](./statistics/2_probability_distributions/betacdf.md)
     - [betafit](./statistics/2_probability_distributions/betafit.md)
     - [betainv](./statistics/2_probability_distributions/betainv.md)
@@ -1072,7 +1112,7 @@
     - [wblpdf](./statistics/2_probability_distributions/wblpdf.md)
     - [wblrnd](./statistics/2_probability_distributions/wblrnd.md)
     - [wblstat](./statistics/2_probability_distributions/wblstat.md)
-  - Tests d hypotheses
+  - Tests d hypothèses
     - [adtest](./statistics/3_hypothesis_tests/adtest.md)
     - [ansaribradley](./statistics/3_hypothesis_tests/ansaribradley.md)
     - [chi2gof](./statistics/3_hypothesis_tests/chi2gof.md)
@@ -1096,7 +1136,7 @@
   - ANOVA
     - [anova1](./statistics/4_anova/anova1.md)
     - [anova2](./statistics/4_anova/anova2.md)
-  - Regression
+  - Régression
     - [GeneralizedLinearModel](./statistics/5_regression/GeneralizedLinearModel.md)
     - [LinearModel](./statistics/5_regression/LinearModel.md)
     - [RegressionEnsemble](./statistics/5_regression/RegressionEnsemble.md)
@@ -1136,7 +1176,7 @@
     - [fitcsvm](./statistics/6_classification/fitcsvm.md)
     - [fitctree](./statistics/6_classification/fitctree.md)
     - [grp2idx](./statistics/6_classification/grp2idx.md)
-  - Regroupement et detection d anomalies
+  - Regroupement et détection d anomalies
     - [KDTreeSearcher](./statistics/7_clustering_anomaly_detection/KDTreeSearcher.md)
     - [cluster](./statistics/7_clustering_anomaly_detection/cluster.md)
     - [clusterdata](./statistics/7_clustering_anomaly_detection/clusterdata.md)
@@ -1165,7 +1205,7 @@
     - [silhouette](./statistics/7_clustering_anomaly_detection/silhouette.md)
     - [spectralcluster](./statistics/7_clustering_anomaly_detection/spectralcluster.md)
     - [squareform](./statistics/7_clustering_anomaly_detection/squareform.md)
-  - Reduction de dimension et selection de variables
+  - Réduction de dimension et sélection de variables
     - [cmdscale](./statistics/8_dimension_reduction_feature_selection/cmdscale.md)
     - [factoran](./statistics/8_dimension_reduction_feature_selection/factoran.md)
     - [mdscale](./statistics/8_dimension_reduction_feature_selection/mdscale.md)
@@ -1177,7 +1217,7 @@
     - [relieff](./statistics/8_dimension_reduction_feature_selection/relieff.md)
     - [rotatefactors](./statistics/8_dimension_reduction_feature_selection/rotatefactors.md)
     - [sequentialfs](./statistics/8_dimension_reduction_feature_selection/sequentialfs.md)
-  - Plans d experiences
+  - Plans d expériences
     - [candexch](./statistics/9_design_of_experiments/candexch.md)
     - [candgen](./statistics/9_design_of_experiments/candgen.md)
     - [cordexch](./statistics/9_design_of_experiments/cordexch.md)
@@ -1189,7 +1229,7 @@
 
 # summary
 
-Resumer les variables de table ou les valeurs categorielles.
+Resumer les variables de table ou les valeurs catégorielles.
 
 ## 📝 Syntaxe
 
@@ -1198,21 +1238,21 @@ Resumer les variables de table ou les valeurs categorielles.
 
 ## 📥 Argument d'entrée
 
-- T - Table d'entree.
-- A - Tableau categoriel d'entree.
+- T - Table d'entrée.
+- A - Tableau catégoriel d'entrée.
 
 ## 📤 Argument de sortie
 
-- S - Structure contenant les informations de resume des variables de table.
+- S - Structure contenant les informations de résume des variables de table.
 
 ## 📄 Description
 
 
 <b>summary</b> retourne la taille et le type de chaque variable de table. 
 
-Les variables numeriques de table incluent aussi le minimum, le maximum, la moyenne, la mediane, l'ecart type et le nombre de valeurs manquantes. 
+Les variables numériques de table incluent aussi le minimum, le maximum, la moyenne, la médiane, l'écart type et le nombre de valeurs manquantes. 
 
-Pour les tableaux categoriels, <b>summary</b> affiche le nombre d'elements pour chaque categorie et pour les valeurs non definies.
+Pour les tableaux catégoriels, <b>summary</b> affiche le nombre d'éléments pour chaque catégorie et pour les valeurs non définies.
 
 ## 💡 Exemples
 
@@ -1222,7 +1262,7 @@ Resumer une table.
 T = table([1; 2; 3], ["a"; "b"; "c"], 'VariableNames', {'A', 'Label'});
 S = summary(T)
 ```
-Afficher les comptes categoriels.
+Afficher les comptes catégoriels.
 
 ```matlab
 A = categorical({'red','blue','red',''});
@@ -1334,6 +1374,7 @@ Allan CORNET
   - [dsearchn](./geometry/dsearchn.md)
   - [ellipse1](./geometry/ellipse1.md)
   - [griddata](./geometry/griddata.md)
+  - [inpolygon](./geometry/inpolygon.md)
   - [nsidedpoly](./geometry/nsidedpoly.md)
   - [polyarea](./geometry/polyarea.md)
   - [polyshape](./geometry/polyshape.md)
@@ -1351,39 +1392,65 @@ Allan CORNET
   - [voronoin](./geometry/voronoin.md)
 
 - [control_system](./control_system/README.md)
-  - Modeles de systemes dynamiques
+  - Modèles de systèmes dynamiques
     - [balreal](./control_system/1_dynamic_system_models/balreal.md)
+    - [chgFreqUnit](./control_system/1_dynamic_system_models/chgFreqUnit.md)
+    - [drss](./control_system/1_dynamic_system_models/drss.md)
+    - [dss](./control_system/1_dynamic_system_models/dss.md)
+    - [fcat](./control_system/1_dynamic_system_models/fcat.md)
+    - [fdel](./control_system/1_dynamic_system_models/fdel.md)
+    - [fnorm](./control_system/1_dynamic_system_models/fnorm.md)
+    - [frd](./control_system/1_dynamic_system_models/frd.md)
+    - [frdata](./control_system/1_dynamic_system_models/frdata.md)
+    - [fselect](./control_system/1_dynamic_system_models/fselect.md)
+    - [hasInternalDelay](./control_system/1_dynamic_system_models/hasInternalDelay.md)
+    - [hasdelay](./control_system/1_dynamic_system_models/hasdelay.md)
+    - [interp](./control_system/1_dynamic_system_models/interp.md)
     - [isct](./control_system/1_dynamic_system_models/isct.md)
     - [isdt](./control_system/1_dynamic_system_models/isdt.md)
     - [islti](./control_system/1_dynamic_system_models/islti.md)
+    - [isproper](./control_system/1_dynamic_system_models/isproper.md)
     - [issiso](./control_system/1_dynamic_system_models/issiso.md)
     - [isstatic](./control_system/1_dynamic_system_models/isstatic.md)
     - [minreal](./control_system/1_dynamic_system_models/minreal.md)
+    - [nmodels](./control_system/1_dynamic_system_models/nmodels.md)
+    - [order](./control_system/1_dynamic_system_models/order.md)
     - [pole](./control_system/1_dynamic_system_models/pole.md)
+    - [repsys](./control_system/1_dynamic_system_models/repsys.md)
+    - [rss](./control_system/1_dynamic_system_models/rss.md)
     - [ss](./control_system/1_dynamic_system_models/ss.md)
     - [ssdata](./control_system/1_dynamic_system_models/ssdata.md)
+    - [stack](./control_system/1_dynamic_system_models/stack.md)
     - [tf](./control_system/1_dynamic_system_models/tf.md)
     - [tfdata](./control_system/1_dynamic_system_models/tfdata.md)
+    - [totaldelay](./control_system/1_dynamic_system_models/totaldelay.md)
     - [tzero](./control_system/1_dynamic_system_models/tzero.md)
     - [zero](./control_system/1_dynamic_system_models/zero.md)
     - [zpk](./control_system/1_dynamic_system_models/zpk.md)
-  - Conversion et interconnexion de modeles
+    - [zpkdata](./control_system/1_dynamic_system_models/zpkdata.md)
+  - Conversion et interconnexion de modèles
     - [abcdchk](./control_system/2_model_conversion_interconnection/abcdchk.md)
+    - [absorbDelay](./control_system/2_model_conversion_interconnection/absorbDelay.md)
     - [append](./control_system/2_model_conversion_interconnection/append.md)
     - [augstate](./control_system/2_model_conversion_interconnection/augstate.md)
     - [c2d](./control_system/2_model_conversion_interconnection/c2d.md)
+    - [c2dOptions](./control_system/2_model_conversion_interconnection/c2dOptions.md)
     - [d2c](./control_system/2_model_conversion_interconnection/d2c.md)
     - [feedback](./control_system/2_model_conversion_interconnection/feedback.md)
     - [gensig](./control_system/2_model_conversion_interconnection/gensig.md)
+    - [getDelayModel](./control_system/2_model_conversion_interconnection/getDelayModel.md)
+    - [pade](./control_system/2_model_conversion_interconnection/pade.md)
     - [padecoef](./control_system/2_model_conversion_interconnection/padecoef.md)
     - [parallel](./control_system/2_model_conversion_interconnection/parallel.md)
     - [series](./control_system/2_model_conversion_interconnection/series.md)
+    - [setDelayModel](./control_system/2_model_conversion_interconnection/setDelayModel.md)
     - [ss2tf](./control_system/2_model_conversion_interconnection/ss2tf.md)
     - [ssdelete](./control_system/2_model_conversion_interconnection/ssdelete.md)
     - [ssselect](./control_system/2_model_conversion_interconnection/ssselect.md)
     - [tf2ss](./control_system/2_model_conversion_interconnection/tf2ss.md)
     - [zpk2tf](./control_system/2_model_conversion_interconnection/zpk2tf.md)
-  - Analyse lineaire
+  - Analyse linéaire
+    - [allmargin](./control_system/3_linear_analysis/allmargin.md)
     - [bode](./control_system/3_linear_analysis/bode.md)
     - [bodeoptions](./control_system/3_linear_analysis/bodeoptions.md)
     - [bodeplot](./control_system/3_linear_analysis/bodeplot.md)
@@ -1397,12 +1464,12 @@ Allan CORNET
     - [pzmap](./control_system/3_linear_analysis/pzmap.md)
     - [rlocus](./control_system/3_linear_analysis/rlocus.md)
     - [sigma](./control_system/3_linear_analysis/sigma.md)
-  - Reponses temporelles et frequentielles
+  - Réponses temporelles et fréquentielles
     - [impulse](./control_system/4_time_frequency_response/impulse.md)
     - [initial](./control_system/4_time_frequency_response/initial.md)
     - [lsim](./control_system/4_time_frequency_response/lsim.md)
     - [step](./control_system/4_time_frequency_response/step.md)
-  - Conception et reglage de commande
+  - Conception et réglage de commande
     - [acker](./control_system/5_control_design_tuning/acker.md)
     - [are](./control_system/5_control_design_tuning/are.md)
     - [care](./control_system/5_control_design_tuning/care.md)
@@ -1457,7 +1524,7 @@ Allan CORNET
   - [slicot_tg01ad](./slicot/slicot_tg01ad.md)
 
 - [signal_processing](./signal_processing/README.md)
-  - Generation et pretraitement des signaux
+  - Génération et prétraitement des signaux
     - [chirp](./signal_processing/1_signal_generation_preprocessing/chirp.md)
     - [decimate](./signal_processing/1_signal_generation_preprocessing/decimate.md)
     - [downsample](./signal_processing/1_signal_generation_preprocessing/downsample.md)
@@ -1475,7 +1542,7 @@ Allan CORNET
     - [tripuls](./signal_processing/1_signal_generation_preprocessing/tripuls.md)
     - [upfirdn](./signal_processing/1_signal_generation_preprocessing/upfirdn.md)
     - [upsample](./signal_processing/1_signal_generation_preprocessing/upsample.md)
-  - Mesures et extraction de caracteristiques
+  - Mesures et extraction de caractéristiques
     - [bandpower](./signal_processing/2_measurements_feature_extraction/bandpower.md)
     - [findpeaks](./signal_processing/2_measurements_feature_extraction/findpeaks.md)
     - [meanfreq](./signal_processing/2_measurements_feature_extraction/meanfreq.md)
@@ -1484,7 +1551,7 @@ Allan CORNET
     - [rms](./signal_processing/2_measurements_feature_extraction/rms.md)
     - [snr](./signal_processing/2_measurements_feature_extraction/snr.md)
     - [thd](./signal_processing/2_measurements_feature_extraction/thd.md)
-  - Transformees, correlation et modelisation
+  - Transformées, corrélation et modélisation
     - [cconv](./signal_processing/3_transforms_correlation_modeling/cconv.md)
     - [cpsd](./signal_processing/3_transforms_correlation_modeling/cpsd.md)
     - [dct](./signal_processing/3_transforms_correlation_modeling/dct.md)
@@ -1496,7 +1563,7 @@ Allan CORNET
     - [xcorr](./signal_processing/3_transforms_correlation_modeling/xcorr.md)
     - [xcorr2](./signal_processing/3_transforms_correlation_modeling/xcorr2.md)
     - [xcov](./signal_processing/3_transforms_correlation_modeling/xcov.md)
-  - Filtres numeriques
+  - Filtres numériques
     - [butter](./signal_processing/4_digital_filters/butter.md)
     - [buttord](./signal_processing/4_digital_filters/buttord.md)
     - [cheb1ord](./signal_processing/4_digital_filters/cheb1ord.md)
@@ -1511,6 +1578,7 @@ Allan CORNET
     - [filtord](./signal_processing/4_digital_filters/filtord.md)
     - [fir1](./signal_processing/4_digital_filters/fir1.md)
     - [fir2](./signal_processing/4_digital_filters/fir2.md)
+    - [freqspace](./signal_processing/4_digital_filters/freqspace.md)
     - [freqz](./signal_processing/4_digital_filters/freqz.md)
     - [grpdelay](./signal_processing/4_digital_filters/grpdelay.md)
     - [impz](./signal_processing/4_digital_filters/impz.md)
@@ -1546,7 +1614,7 @@ Allan CORNET
     - [rectwin](./signal_processing/5_spectral_analysis/rectwin.md)
     - [triang](./signal_processing/5_spectral_analysis/triang.md)
     - [tukeywin](./signal_processing/5_spectral_analysis/tukeywin.md)
-  - Analyse temps-frequence
+  - Analyse temps-fréquence
     - [istft](./signal_processing/6_time_frequency_analysis/istft.md)
     - [spectrogram](./signal_processing/6_time_frequency_analysis/spectrogram.md)
     - [stft](./signal_processing/6_time_frequency_analysis/stft.md)
@@ -1586,6 +1654,7 @@ Allan CORNET
   - [isunix](./os_functions/isunix.md)
   - [iswasm](./os_functions/iswasm.md)
   - [loadenv](./os_functions/loadenv.md)
+  - [nelson.os.Process](./os_functions/nelson.os.Process.md)
   - [searchenv](./os_functions/searchenv.md)
   - [setenv](./os_functions/setenv.md)
   - [system](./os_functions/system.md)
@@ -1623,6 +1692,17 @@ Allan CORNET
   - [userdir](./files_folders_functions/userdir.md)
 
 - [file_archiver](./file_archiver/README.md)
+  - [nelson.io.TarArchive](./file_archiver/class_TarArchive.md)
+  - [nelson.io.ZipArchive](./file_archiver/class_ZipArchive.md)
+  - [gunzip](./file_archiver/gunzip.md)
+  - [gzip](./file_archiver/gzip.md)
+  - [nelson.io.archive](./file_archiver/nelson_io_archive.md)
+  - [nelson.io.gzip](./file_archiver/nelson_io_gzip.md)
+  - [nelson.io.tar](./file_archiver/nelson_io_tar.md)
+  - [nelson.io.zip](./file_archiver/nelson_io_zip.md)
+  - [nelson.io.zstd](./file_archiver/nelson_io_zstd.md)
+  - [tar](./file_archiver/tar.md)
+  - [untar](./file_archiver/untar.md)
   - [unzip](./file_archiver/unzip.md)
   - [zip](./file_archiver/zip.md)
 
@@ -1643,7 +1723,7 @@ Allan CORNET
   - [whos](./memory_manager/whos.md)
 
 - [time](./time/README.md)
-  - Creation de tableaux de date et heure
+  - Création de tableaux de date et heure
     - [NaT](./time/1_create_date_time_arrays/NaT.md)
     - [calendar](./time/1_create_date_time_arrays/calendar.md)
     - [clock](./time/1_create_date_time_arrays/clock.md)
@@ -1657,7 +1737,7 @@ Allan CORNET
     - [now](./time/1_create_date_time_arrays/now.md)
     - [nweekdate](./time/1_create_date_time_arrays/nweekdate.md)
     - [today](./time/1_create_date_time_arrays/today.md)
-  - Durees et durees calendaires
+  - Durées et durées calendaires
     - [caldays](./time/2_duration_calendar_duration/caldays.md)
     - [calendarDuration](./time/2_duration_calendar_duration/calendarDuration.md)
     - [calmonths](./time/2_duration_calendar_duration/calmonths.md)
@@ -1693,7 +1773,7 @@ Allan CORNET
     - [etime](./time/4_date_arithmetic_ranges/etime.md)
     - [isbetween](./time/4_date_arithmetic_ranges/isbetween.md)
     - [months](./time/4_date_arithmetic_ranges/months.md)
-  - Requetes sur les tableaux de date et heure
+  - Requêtes sur les tableaux de date et heure
     - [iscalendarduration](./time/5_query_date_time_arrays/iscalendarduration.md)
     - [isdatetime](./time/5_query_date_time_arrays/isdatetime.md)
     - [isdst](./time/5_query_date_time_arrays/isdst.md)
@@ -1704,9 +1784,13 @@ Allan CORNET
     - [isweekend](./time/5_query_date_time_arrays/isweekend.md)
     - [leapseconds](./time/5_query_date_time_arrays/leapseconds.md)
     - [leapyear](./time/5_query_date_time_arrays/leapyear.md)
+    - [timezonedst](./time/5_query_date_time_arrays/timezonedst.md)
+    - [timezonename](./time/5_query_date_time_arrays/timezonename.md)
+    - [timezoneoffset](./time/5_query_date_time_arrays/timezoneoffset.md)
     - [timezones](./time/5_query_date_time_arrays/timezones.md)
+    - [timezoneslist](./time/5_query_date_time_arrays/timezoneslist.md)
     - [tzoffset](./time/5_query_date_time_arrays/tzoffset.md)
-  - Texte et systemes de temps externes
+  - Texte et systèmes de temps externes
     - [convertTo](./time/6_text_and_external_time_systems/convertTo.md)
     - [datestr](./time/6_text_and_external_time_systems/datestr.md)
     - [exceltime](./time/6_text_and_external_time_systems/exceltime.md)
@@ -1748,7 +1832,7 @@ Allan CORNET
     - [toc](./time/7_timers/toc.md)
     - [wait](./time/7_timers/wait.md)
     - [timer.wait](./time/7_timers/wait.md)
-  - Series temporelles
+  - Séries temporelles
     - [timeseries.addevent](./time/8_timeseries/timeseries.addevent.md)
     - [timeseries.addsample](./time/8_timeseries/timeseries.addsample.md)
     - [timeseries.append](./time/8_timeseries/timeseries.append.md)
@@ -1857,6 +1941,7 @@ Allan CORNET
   - [stdin](./stream_manager/stdin.md)
   - [stdout](./stream_manager/stdout.md)
   - [textscan](./stream_manager/textscan.md)
+  - [writelines](./stream_manager/writelines.md)
 
 - [hdf5](./hdf5/README.md)
   - [h5create](./hdf5/h5create.md)
@@ -1868,9 +1953,20 @@ Allan CORNET
   - [h5writeatt](./hdf5/h5writeatt.md)
   - [isnh5file](./hdf5/isnh5file.md)
   - [loadnh5](./hdf5/loadnh5.md)
+  - [nh5file](./hdf5/nh5file.md)
   - [savenh5](./hdf5/savenh5.md)
   - [whonh5](./hdf5/whonh5.md)
   - [whosnh5](./hdf5/whosnh5.md)
+
+- [preferences](./preferences/README.md)
+  - [addpref](./preferences/addpref.md)
+  - [getpref](./preferences/getpref.md)
+  - [ispref](./preferences/ispref.md)
+  - [preferences](./preferences/preferences.md)
+  - [rmpref](./preferences/rmpref.md)
+  - [setpref](./preferences/setpref.md)
+  - [uigetpref](./preferences/uigetpref.md)
+  - [uisetpref](./preferences/uisetpref.md)
 
 - [netcdf](./netcdf/README.md)
   - [nccreate](./netcdf/nccreate.md)
@@ -1940,6 +2036,7 @@ Allan CORNET
 - [matio](./matio/README.md)
   - [ismatfile](./matio/ismatfile.md)
   - [loadmat](./matio/loadmat.md)
+  - [matfile](./matio/matfile.md)
   - [savemat](./matio/savemat.md)
   - [whomat](./matio/whomat.md)
   - [whosmat](./matio/whosmat.md)
@@ -1947,6 +2044,9 @@ Allan CORNET
 - [xml](./xml/README.md)
   - [readstruct](./xml/readstruct.md)
   - [writestruct](./xml/writestruct.md)
+  - [xmlDocument](./xml/xmlDocument.md)
+  - [xmlElement](./xml/xmlElement.md)
+  - [xmlNodeList](./xml/xmlNodeList.md)
   - [xmlchecker](./xml/xmlchecker.md)
   - [xmlprettyprint](./xml/xmlprettyprint.md)
   - [xmlread](./xml/xmlread.md)
@@ -1960,12 +2060,22 @@ Allan CORNET
   - [jsonprettyprint](./json/jsonprettyprint.md)
 
 - [ai](./ai/README.md)
-  - [aiask](./ai/aiask.md)
-  - [aimodels](./ai/aimodels.md)
-  - [aioptions](./ai/aioptions.md)
-  - [mcpinfo](./ai/mcpinfo.md)
-  - [mcpserver](./ai/mcpserver.md)
   - [mcpusage](./ai/mcpusage.md)
+  - [nelson.ai.acp.permissionMode](./ai/nelson.ai.acp.permissionMode.md)
+  - [nelson.ai.agent](./ai/nelson.ai.agent.md)
+  - [nelson.ai.ask](./ai/nelson.ai.ask.md)
+  - [nelson.ai.attachImage](./ai/nelson.ai.attachImage.md)
+  - [nelson.ai.isAssistantEnabled](./ai/nelson.ai.isAssistantEnabled.md)
+  - [nelson.ai.marketplace.install](./ai/nelson.ai.marketplace.install.md)
+  - [nelson.ai.marketplace.installed](./ai/nelson.ai.marketplace.installed.md)
+  - [nelson.ai.marketplace.remove](./ai/nelson.ai.marketplace.remove.md)
+  - [nelson.ai.marketplace.search](./ai/nelson.ai.marketplace.search.md)
+  - [nelson.ai.mcp.call](./ai/nelson.ai.mcp.call.md)
+  - [nelson.ai.mcp.info](./ai/nelson.ai.mcp.info.md)
+  - [nelson.ai.mcp.server](./ai/nelson.ai.mcp.server.md)
+  - [nelson.ai.models](./ai/nelson.ai.models.md)
+  - [nelson.ai.options](./ai/nelson.ai.options.md)
+  - [nelson.ai.skills](./ai/nelson.ai.skills.md)
 
 - [parquet](./parquet/README.md)
   - [nelson.io.datastore.ParquetDatastore](./parquet/class_ParquetDatastore.md)
@@ -2183,7 +2293,7 @@ Allan CORNET
       - [contourc](./graphics/1_plots/3_contour_plots/contourc.md)
       - [contourf](./graphics/1_plots/3_contour_plots/contourf.md)
       - [fcontour](./graphics/1_plots/3_contour_plots/fcontour.md)
-    - Graphiques de distribution de donnees
+    - Graphiques de distribution de données
       - [binscatter](./graphics/1_plots/4_data_distribution_plots/binscatter.md)
       - [boxchart](./graphics/1_plots/4_data_distribution_plots/boxchart.md)
       - [boxplot](./graphics/1_plots/4_data_distribution_plots/boxplot.md)
@@ -2223,7 +2333,7 @@ Allan CORNET
       - [streamribbon](./graphics/1_plots/5_vector_fields/streamribbon.md)
       - [streamslice](./graphics/1_plots/5_vector_fields/streamslice.md)
       - [streamtube](./graphics/1_plots/5_vector_fields/streamtube.md)
-    - Graphiques de donnees discretes
+    - Graphiques de données discrètes
       - [bar](./graphics/1_plots/6_discrete_data_plots/bar.md)
       - [bar3](./graphics/1_plots/6_discrete_data_plots/bar3.md)
       - [bar3h](./graphics/1_plots/6_discrete_data_plots/bar3h.md)
@@ -2285,12 +2395,19 @@ Allan CORNET
       - [cla](./graphics/2_graphics_objects/1_object_management/cla.md)
       - [clf](./graphics/2_graphics_objects/1_object_management/clf.md)
       - [close](./graphics/2_graphics_objects/1_object_management/close.md)
+      - [copyobj](./graphics/2_graphics_objects/1_object_management/copyobj.md)
       - [figure](./graphics/2_graphics_objects/1_object_management/figure.md)
       - [findall](./graphics/2_graphics_objects/1_object_management/findall.md)
+      - [findfigs](./graphics/2_graphics_objects/1_object_management/findfigs.md)
       - [findobj](./graphics/2_graphics_objects/1_object_management/findobj.md)
       - [gca](./graphics/2_graphics_objects/1_object_management/gca.md)
+      - [gcbf](./graphics/2_graphics_objects/1_object_management/gcbf.md)
+      - [gcbo](./graphics/2_graphics_objects/1_object_management/gcbo.md)
       - [gcf](./graphics/2_graphics_objects/1_object_management/gcf.md)
+      - [gco](./graphics/2_graphics_objects/1_object_management/gco.md)
       - [getappdata](./graphics/2_graphics_objects/1_object_management/getappdata.md)
+      - [getpixelposition](./graphics/2_graphics_objects/1_object_management/getpixelposition.md)
+      - [gobjects](./graphics/2_graphics_objects/1_object_management/gobjects.md)
       - [groot](./graphics/2_graphics_objects/1_object_management/groot.md)
       - [hggroup](./graphics/2_graphics_objects/1_object_management/hggroup.md)
       - [hold](./graphics/2_graphics_objects/1_object_management/hold.md)
@@ -2302,9 +2419,11 @@ Allan CORNET
       - [ishold](./graphics/2_graphics_objects/1_object_management/ishold.md)
       - [makehgtform](./graphics/2_graphics_objects/1_object_management/makehgtform.md)
       - [newplot](./graphics/2_graphics_objects/1_object_management/newplot.md)
+      - [rendererinfo](./graphics/2_graphics_objects/1_object_management/rendererinfo.md)
       - [rmappdata](./graphics/2_graphics_objects/1_object_management/rmappdata.md)
       - [rotate](./graphics/2_graphics_objects/1_object_management/rotate.md)
       - [setappdata](./graphics/2_graphics_objects/1_object_management/setappdata.md)
+      - [setpixelposition](./graphics/2_graphics_objects/1_object_management/setpixelposition.md)
       - [shg](./graphics/2_graphics_objects/1_object_management/shg.md)
     - Objets de disposition
       - [nexttile](./graphics/2_graphics_objects/2_layout_objects/nexttile.md)
@@ -2313,6 +2432,11 @@ Allan CORNET
       - [tilenum](./graphics/2_graphics_objects/2_layout_objects/tilenum.md)
       - [tilerowcol](./graphics/2_graphics_objects/2_layout_objects/tilerowcol.md)
     - Objets d'interface utilisateur
+      - [addStyle](./graphics/2_graphics_objects/3_ui_controls/addStyle.md)
+      - [collapse](./graphics/2_graphics_objects/3_ui_controls/collapse.md)
+      - [expand](./graphics/2_graphics_objects/3_ui_controls/expand.md)
+      - [removeStyle](./graphics/2_graphics_objects/3_ui_controls/removeStyle.md)
+      - [sendEventToHTMLSource](./graphics/2_graphics_objects/3_ui_controls/sendEventToHTMLSource.md)
       - [uiaxes](./graphics/2_graphics_objects/3_ui_controls/uiaxes.md)
       - [uibutton](./graphics/2_graphics_objects/3_ui_controls/uibutton.md)
       - [uibuttongroup](./graphics/2_graphics_objects/3_ui_controls/uibuttongroup.md)
@@ -2334,6 +2458,7 @@ Allan CORNET
       - [uiradiobutton](./graphics/2_graphics_objects/3_ui_controls/uiradiobutton.md)
       - [uislider](./graphics/2_graphics_objects/3_ui_controls/uislider.md)
       - [uispinner](./graphics/2_graphics_objects/3_ui_controls/uispinner.md)
+      - [uistyle](./graphics/2_graphics_objects/3_ui_controls/uistyle.md)
       - [uiswitch](./graphics/2_graphics_objects/3_ui_controls/uiswitch.md)
       - [uitab](./graphics/2_graphics_objects/3_ui_controls/uitab.md)
       - [uitabgroup](./graphics/2_graphics_objects/3_ui_controls/uitabgroup.md)
@@ -2342,7 +2467,7 @@ Allan CORNET
       - [uitogglebutton](./graphics/2_graphics_objects/3_ui_controls/uitogglebutton.md)
       - [uitree](./graphics/2_graphics_objects/3_ui_controls/uitree.md)
       - [uitreenode](./graphics/2_graphics_objects/3_ui_controls/uitreenode.md)
-    - Proprietes des objets graphiques
+    - Propriétés des objets graphiques
       - [animatedline properties](./graphics/2_graphics_objects/4_properties/nelson.graphics.animatedline.properties.md)
       - [annotation arrow properties](./graphics/2_graphics_objects/4_properties/nelson.graphics.annotation.arrow.properties.md)
       - [annotation doublearrow properties](./graphics/2_graphics_objects/4_properties/nelson.graphics.annotation.doublearrow.properties.md)
@@ -2399,7 +2524,7 @@ Allan CORNET
       - [uimenu properties](./graphics/2_graphics_objects/4_properties/nelson.graphics.uimenu.properties.md)
       - [violinplot properties](./graphics/2_graphics_objects/4_properties/nelson.graphics.violinplot.properties.md)
       - [wordcloud properties](./graphics/2_graphics_objects/4_properties/nelson.graphics.wordcloud.properties.md)
-  - Etiquettes et style
+  - Étiquettes et style
     - Apparence des axes
       - [axis](./graphics/3_labels_styling/1_axes_appearance/axis.md)
       - [box](./graphics/3_labels_styling/1_axes_appearance/box.md)
@@ -2465,7 +2590,7 @@ Allan CORNET
       - [shading](./graphics/3_labels_styling/2_color_styling/shading.md)
       - [theme](./graphics/3_labels_styling/2_color_styling/theme.md)
       - [validatecolor](./graphics/3_labels_styling/2_color_styling/validatecolor.md)
-    - Interactions, vues camera et eclairage
+    - Interactions, vues caméra et éclairage
       - [axtoolbar](./graphics/3_labels_styling/3_interactions_camera_lighting/axtoolbar.md)
       - [camdolly](./graphics/3_labels_styling/3_interactions_camera_lighting/camdolly.md)
       - [camlight](./graphics/3_labels_styling/3_interactions_camera_lighting/camlight.md)
@@ -2494,7 +2619,7 @@ Allan CORNET
       - [waitfor](./graphics/3_labels_styling/3_interactions_camera_lighting/waitfor.md)
       - [waitforbuttonpress](./graphics/3_labels_styling/3_interactions_camera_lighting/waitforbuttonpress.md)
       - [zoom](./graphics/3_labels_styling/3_interactions_camera_lighting/zoom.md)
-    - Etiquettes et annotations
+    - Étiquettes et annotations
       - [annotation](./graphics/3_labels_styling/4_labels_annotations/annotation.md)
       - [colorbar](./graphics/3_labels_styling/4_labels_annotations/colorbar.md)
       - [legend](./graphics/3_labels_styling/4_labels_annotations/legend.md)
@@ -2530,6 +2655,7 @@ Allan CORNET
 - [image_processing](./image_processing/README.md)
   - Bases de l'image
     - Types d'image et couleur
+      - [getrangefromclass](./image_processing/1_image_basics/1_image_types_color/getrangefromclass.md)
       - [hsv2rgb](./image_processing/1_image_basics/1_image_types_color/hsv2rgb.md)
       - [im2double](./image_processing/1_image_basics/1_image_types_color/im2double.md)
       - [im2gray](./image_processing/1_image_basics/1_image_types_color/im2gray.md)
@@ -2574,7 +2700,7 @@ Allan CORNET
       - [imopen](./image_processing/2_image_analysis/4_morphology/imopen.md)
       - [imtophat](./image_processing/2_image_analysis/4_morphology/imtophat.md)
       - [strel](./image_processing/2_image_analysis/4_morphology/strel.md)
-    - Regions et frontieres
+    - Regions et frontières
       - [bwboundaries](./image_processing/2_image_analysis/5_regions_boundaries/bwboundaries.md)
       - [bwconncomp](./image_processing/2_image_analysis/5_regions_boundaries/bwconncomp.md)
       - [bwlabel](./image_processing/2_image_analysis/5_regions_boundaries/bwlabel.md)
@@ -2594,12 +2720,12 @@ Allan CORNET
       - [imregionalmax](./image_processing/2_image_analysis/7_segmentation/imregionalmax.md)
       - [imregionalmin](./image_processing/2_image_analysis/7_segmentation/imregionalmin.md)
       - [watershed](./image_processing/2_image_analysis/7_segmentation/watershed.md)
-    - Detection de points caracteristiques
+    - Détection de points caractéristiques
       - [cornermetric](./image_processing/2_image_analysis/9_feature_detection/cornermetric.md)
       - [detectFASTFeatures](./image_processing/2_image_analysis/9_feature_detection/detectFASTFeatures.md)
       - [detectHarrisFeatures](./image_processing/2_image_analysis/9_feature_detection/detectHarrisFeatures.md)
-  - Geometrie, recalage et 3-D
-    - Transformations geometriques
+  - Géométrie, recalage et 3-D
+    - Transformations géométriques
       - [affine2d](./image_processing/3_geometry_registration_3d/6_geometric_transforms/affine2d.md)
       - [affine3d](./image_processing/3_geometry_registration_3d/6_geometric_transforms/affine3d.md)
       - [fitgeotrans](./image_processing/3_geometry_registration_3d/6_geometric_transforms/fitgeotrans.md)
@@ -2633,6 +2759,7 @@ Allan CORNET
   - [checkupdate](./webtools/checkupdate.md)
   - [repo](./webtools/repo.md)
   - [urlencode](./webtools/urlencode.md)
+  - [webREST](./webtools/webREST.md)
   - [weboptions](./webtools/weboptions.md)
   - [webread](./webtools/webread.md)
   - [websave](./webtools/websave.md)
@@ -2667,6 +2794,7 @@ Allan CORNET
   - [dlsym](./dynamic_link/dlsym.md)
   - [dlsym_delete](./dynamic_link/dlsym_delete.md)
   - [dlsym_used](./dynamic_link/dlsym_used.md)
+  - [dltarget](./dynamic_link/dltarget.md)
   - [findcmake](./dynamic_link/findcmake.md)
   - [getdynlibext](./dynamic_link/getdynlibext.md)
   - [havecompiler](./dynamic_link/havecompiler.md)
@@ -2770,12 +2898,20 @@ Allan CORNET
 
 - [gpu_engine](./gpu_engine/README.md)
   - [canUseGPU](./gpu_engine/canUseGPU.md)
+  - [classUnderlying](./gpu_engine/classUnderlying.md)
+  - [existsOnGPU](./gpu_engine/existsOnGPU.md)
   - [gather](./gpu_engine/gather.md)
   - [gpuArray](./gpu_engine/gpuArray.md)
   - [gpuArrayFunctions](./gpu_engine/gpuArrayFunctions.md)
   - [gpuDevice](./gpu_engine/gpuDevice.md)
   - [gpuDeviceCount](./gpu_engine/gpuDeviceCount.md)
+  - [gpuDeviceTable](./gpu_engine/gpuDeviceTable.md)
+  - [gpurng](./gpu_engine/gpurng.md)
+  - [gputimeit](./gpu_engine/gputimeit.md)
+  - [isaUnderlying](./gpu_engine/isaUnderlying.md)
   - [isgpuarray](./gpu_engine/isgpuarray.md)
+  - [pagefun](./gpu_engine/pagefun.md)
+  - [parallel.gpu.WGSLKernel](./gpu_engine/parallel.gpu.WGSLKernel.md)
 
 - [debugger](./debugger/README.md)
   - [dbclear](./debugger/dbclear.md)
@@ -2787,6 +2923,7 @@ Allan CORNET
   - [dbstep](./debugger/dbstep.md)
   - [dbstop](./debugger/dbstop.md)
   - [dbup](./debugger/dbup.md)
+  - [debug adapter](./debugger/debug_adapter.md)
 
 - [profiler](./profiler/README.md)
   - [profile](./profiler/profile.md)
@@ -3063,187 +3200,204 @@ Allan CORNET
     - [TranslationalEMF](./nflow_blocks/acausal_translational/TranslationalEMF.md)
     - [TrapezoidForce](./nflow_blocks/acausal_translational/TrapezoidForce.md)
   - Blocs continus
+    - [Derivative](./nflow_blocks/continuous/Derivative.md)
+    - [Integrator](./nflow_blocks/continuous/Integrator.md)
+    - [PID1dof](./nflow_blocks/continuous/PID1dof.md)
+    - [StateSpace](./nflow_blocks/continuous/StateSpace.md)
+    - [TransferFcn](./nflow_blocks/continuous/TransferFcn.md)
+    - [TransportDelay](./nflow_blocks/continuous/TransportDelay.md)
+    - [ZeroPole](./nflow_blocks/continuous/ZeroPole.md)
     - [constraint](./nflow_blocks/continuous/constraint.md)
-    - [delay](./nflow_blocks/continuous/delay.md)
-    - [derivative](./nflow_blocks/continuous/derivative.md)
     - [hpf](./nflow_blocks/continuous/hpf.md)
-    - [integrator](./nflow_blocks/continuous/integrator.md)
     - [lpf](./nflow_blocks/continuous/lpf.md)
-    - [pid](./nflow_blocks/continuous/pid.md)
-    - [stateSpace](./nflow_blocks/continuous/stateSpace.md)
-    - [tf](./nflow_blocks/continuous/tf.md)
   - Blocs tableau de bord
-    - [dashboardCallbackButton](./nflow_blocks/dashboard/dashboardCallbackButton.md)
-    - [dashboardCheckBox](./nflow_blocks/dashboard/dashboardCheckBox.md)
-    - [dashboardComboBox](./nflow_blocks/dashboard/dashboardComboBox.md)
-    - [dashboardDisplay](./nflow_blocks/dashboard/dashboardDisplay.md)
-    - [dashboardEdit](./nflow_blocks/dashboard/dashboardEdit.md)
-    - [dashboardGauge](./nflow_blocks/dashboard/dashboardGauge.md)
-    - [dashboardHalfGauge](./nflow_blocks/dashboard/dashboardHalfGauge.md)
-    - [dashboardKnob](./nflow_blocks/dashboard/dashboardKnob.md)
-    - [dashboardLamp](./nflow_blocks/dashboard/dashboardLamp.md)
-    - [dashboardLinearGauge](./nflow_blocks/dashboard/dashboardLinearGauge.md)
-    - [dashboardMultiStateImage](./nflow_blocks/dashboard/dashboardMultiStateImage.md)
-    - [dashboardPushButton](./nflow_blocks/dashboard/dashboardPushButton.md)
-    - [dashboardQuarterGauge](./nflow_blocks/dashboard/dashboardQuarterGauge.md)
-    - [dashboardRadioButton](./nflow_blocks/dashboard/dashboardRadioButton.md)
-    - [dashboardRockerSwitch](./nflow_blocks/dashboard/dashboardRockerSwitch.md)
-    - [dashboardRotarySwitch](./nflow_blocks/dashboard/dashboardRotarySwitch.md)
-    - [dashboardScope](./nflow_blocks/dashboard/dashboardScope.md)
-    - [dashboardSlider](./nflow_blocks/dashboard/dashboardSlider.md)
-    - [dashboardSliderSwitch](./nflow_blocks/dashboard/dashboardSliderSwitch.md)
-    - [dashboardToggleSwitch](./nflow_blocks/dashboard/dashboardToggleSwitch.md)
+    - [CallbackButton](./nflow_blocks/dashboard/CallbackButton.md)
+    - [CheckBox](./nflow_blocks/dashboard/CheckBox.md)
+    - [ComboBox](./nflow_blocks/dashboard/ComboBox.md)
+    - [DashboardDisplay](./nflow_blocks/dashboard/DashboardDisplay.md)
+    - [DashboardScope](./nflow_blocks/dashboard/DashboardScope.md)
+    - [Edit](./nflow_blocks/dashboard/Edit.md)
+    - [Gauge](./nflow_blocks/dashboard/Gauge.md)
+    - [HalfGauge](./nflow_blocks/dashboard/HalfGauge.md)
+    - [Knob](./nflow_blocks/dashboard/Knob.md)
+    - [Lamp](./nflow_blocks/dashboard/Lamp.md)
+    - [LinearGauge](./nflow_blocks/dashboard/LinearGauge.md)
+    - [MultiStateImage](./nflow_blocks/dashboard/MultiStateImage.md)
+    - [PushButton](./nflow_blocks/dashboard/PushButton.md)
+    - [QuarterGauge](./nflow_blocks/dashboard/QuarterGauge.md)
+    - [RadioButton](./nflow_blocks/dashboard/RadioButton.md)
+    - [RockerSwitch](./nflow_blocks/dashboard/RockerSwitch.md)
+    - [RotarySwitch](./nflow_blocks/dashboard/RotarySwitch.md)
+    - [Slider](./nflow_blocks/dashboard/Slider.md)
+    - [SliderSwitch](./nflow_blocks/dashboard/SliderSwitch.md)
+    - [ToggleSwitch](./nflow_blocks/dashboard/ToggleSwitch.md)
   - Blocs discrets
-    - [ddelay](./nflow_blocks/discrete/ddelay.md)
-    - [detectChange](./nflow_blocks/discrete/detectChange.md)
-    - [detectDecrease](./nflow_blocks/discrete/detectDecrease.md)
-    - [detectIncrease](./nflow_blocks/discrete/detectIncrease.md)
-    - [difference](./nflow_blocks/discrete/difference.md)
-    - [dstateSpace](./nflow_blocks/discrete/dstateSpace.md)
-    - [dtf](./nflow_blocks/discrete/dtf.md)
-    - [fallingEdge](./nflow_blocks/discrete/fallingEdge.md)
+    - [Delay](./nflow_blocks/discrete/Delay.md)
+    - [DetectChange](./nflow_blocks/discrete/DetectChange.md)
+    - [DetectDecrease](./nflow_blocks/discrete/DetectDecrease.md)
+    - [DetectFallNegative](./nflow_blocks/discrete/DetectFallNegative.md)
+    - [DetectIncrease](./nflow_blocks/discrete/DetectIncrease.md)
+    - [DetectRisePositive](./nflow_blocks/discrete/DetectRisePositive.md)
+    - [Difference](./nflow_blocks/discrete/Difference.md)
+    - [DiscreteDerivative](./nflow_blocks/discrete/DiscreteDerivative.md)
+    - [DiscreteFilter](./nflow_blocks/discrete/DiscreteFilter.md)
+    - [DiscreteFir](./nflow_blocks/discrete/DiscreteFir.md)
+    - [DiscreteIntegrator](./nflow_blocks/discrete/DiscreteIntegrator.md)
+    - [DiscreteStateSpace](./nflow_blocks/discrete/DiscreteStateSpace.md)
+    - [DiscreteTransferFcn](./nflow_blocks/discrete/DiscreteTransferFcn.md)
+    - [DiscreteZeroPole](./nflow_blocks/discrete/DiscreteZeroPole.md)
+    - [Memory](./nflow_blocks/discrete/Memory.md)
+    - [RateTransition](./nflow_blocks/discrete/RateTransition.md)
+    - [TappedDelayLine](./nflow_blocks/discrete/TappedDelayLine.md)
+    - [UnitDelay](./nflow_blocks/discrete/UnitDelay.md)
+    - [ZeroOrderHold](./nflow_blocks/discrete/ZeroOrderHold.md)
     - [foh](./nflow_blocks/discrete/foh.md)
-    - [rateTransition](./nflow_blocks/discrete/rateTransition.md)
-    - [risingEdge](./nflow_blocks/discrete/risingEdge.md)
-    - [unitDelay](./nflow_blocks/discrete/unitDelay.md)
-    - [zoh](./nflow_blocks/discrete/zoh.md)
   - Blocs FMI et Modelica
     - [fmu](./nflow_blocks/fmi/fmu.md)
     - [fmuMe](./nflow_blocks/fmi/fmuMe.md)
     - [modelica](./nflow_blocks/fmi/modelica.md)
   - Blocs logiques
-    - [and](./nflow_blocks/logic/and.md)
-    - [bitClear](./nflow_blocks/logic/bitClear.md)
-    - [bitSet](./nflow_blocks/logic/bitSet.md)
-    - [bitwiseOperator](./nflow_blocks/logic/bitwiseOperator.md)
-    - [combinatorialLogic](./nflow_blocks/logic/combinatorialLogic.md)
-    - [compareToConstant](./nflow_blocks/logic/compareToConstant.md)
-    - [compareToZero](./nflow_blocks/logic/compareToZero.md)
-    - [extractBits](./nflow_blocks/logic/extractBits.md)
-    - [if](./nflow_blocks/logic/if.md)
-    - [intervalTest](./nflow_blocks/logic/intervalTest.md)
-    - [intervalTestDynamic](./nflow_blocks/logic/intervalTestDynamic.md)
-    - [logicalOperator](./nflow_blocks/logic/logicalOperator.md)
-    - [not](./nflow_blocks/logic/not.md)
-    - [or](./nflow_blocks/logic/or.md)
-    - [relationalOperator](./nflow_blocks/logic/relationalOperator.md)
-    - [shiftArithmetic](./nflow_blocks/logic/shiftArithmetic.md)
-    - [switchCase](./nflow_blocks/logic/switchCase.md)
-    - [xor](./nflow_blocks/logic/xor.md)
+    - [ArithShift](./nflow_blocks/logic/ArithShift.md)
+    - [BitClear](./nflow_blocks/logic/BitClear.md)
+    - [BitSet](./nflow_blocks/logic/BitSet.md)
+    - [BitwiseOperator](./nflow_blocks/logic/BitwiseOperator.md)
+    - [CombinatorialLogic](./nflow_blocks/logic/CombinatorialLogic.md)
+    - [CompareToConstant](./nflow_blocks/logic/CompareToConstant.md)
+    - [CompareToZero](./nflow_blocks/logic/CompareToZero.md)
+    - [ExtractBits](./nflow_blocks/logic/ExtractBits.md)
+    - [If](./nflow_blocks/logic/If.md)
+    - [IntervalTest](./nflow_blocks/logic/IntervalTest.md)
+    - [IntervalTestDynamic](./nflow_blocks/logic/IntervalTestDynamic.md)
+    - [Logic](./nflow_blocks/logic/Logic.md)
+    - [RelationalOperator](./nflow_blocks/logic/RelationalOperator.md)
+    - [SwitchCase](./nflow_blocks/logic/SwitchCase.md)
   - Tables de consultation
-    - [directLookup](./nflow_blocks/lookup/directLookup.md)
-    - [interpolationPrelookup](./nflow_blocks/lookup/interpolationPrelookup.md)
-    - [lookup1D](./nflow_blocks/lookup/lookup1D.md)
-    - [lookup2D](./nflow_blocks/lookup/lookup2D.md)
-    - [lookupDynamic](./nflow_blocks/lookup/lookupDynamic.md)
-    - [lookupND](./nflow_blocks/lookup/lookupND.md)
-    - [prelookup](./nflow_blocks/lookup/prelookup.md)
-  - Blocs mathematiques
-    - [abs](./nflow_blocks/math/abs.md)
-    - [atan2](./nflow_blocks/math/atan2.md)
-    - [bias](./nflow_blocks/math/bias.md)
-    - [complexToMagnitudeAngle](./nflow_blocks/math/complexToMagnitudeAngle.md)
-    - [complexToRealImag](./nflow_blocks/math/complexToRealImag.md)
-    - [conjugate](./nflow_blocks/math/conjugate.md)
+    - [Interpolation_n-D](./nflow_blocks/lookup/Interpolation_n-D.md)
+    - [LookupNDDirect](./nflow_blocks/lookup/LookupNDDirect.md)
+    - [LookupTableDynamic](./nflow_blocks/lookup/LookupTableDynamic.md)
+    - [Lookup_n-D](./nflow_blocks/lookup/Lookup_n-D.md)
+    - [PreLookup](./nflow_blocks/lookup/PreLookup.md)
+  - Blocs mathématiques
+    - [Abs](./nflow_blocks/math/Abs.md)
+    - [Bias](./nflow_blocks/math/Bias.md)
+    - [Cart2Polar](./nflow_blocks/math/Cart2Polar.md)
+    - [ComplexToMagnitudeAngle](./nflow_blocks/math/ComplexToMagnitudeAngle.md)
+    - [ComplexToRealImag](./nflow_blocks/math/ComplexToRealImag.md)
+    - [DotProduct](./nflow_blocks/math/DotProduct.md)
+    - [Gain](./nflow_blocks/math/Gain.md)
+    - [MagnitudeAngleToComplex](./nflow_blocks/math/MagnitudeAngleToComplex.md)
+    - [Math](./nflow_blocks/math/Math.md)
+    - [MinMax](./nflow_blocks/math/MinMax.md)
+    - [Polar2Cart](./nflow_blocks/math/Polar2Cart.md)
+    - [Polyval](./nflow_blocks/math/Polyval.md)
+    - [Product](./nflow_blocks/math/Product.md)
+    - [RealImagToComplex](./nflow_blocks/math/RealImagToComplex.md)
+    - [Rounding](./nflow_blocks/math/Rounding.md)
+    - [Signum](./nflow_blocks/math/Signum.md)
+    - [Sqrt](./nflow_blocks/math/Sqrt.md)
+    - [Sum](./nflow_blocks/math/Sum.md)
+    - [Trigonometry](./nflow_blocks/math/Trigonometry.md)
+    - [UnaryMinus](./nflow_blocks/math/UnaryMinus.md)
+    - [UnitConversion](./nflow_blocks/math/UnitConversion.md)
+    - [WrapToZero](./nflow_blocks/math/WrapToZero.md)
     - [crossProduct](./nflow_blocks/math/crossProduct.md)
-    - [divide](./nflow_blocks/math/divide.md)
-    - [dotProduct](./nflow_blocks/math/dotProduct.md)
-    - [gain](./nflow_blocks/math/gain.md)
-    - [magnitudeAngleToComplex](./nflow_blocks/math/magnitudeAngleToComplex.md)
-    - [mathFunction](./nflow_blocks/math/mathFunction.md)
-    - [matmul](./nflow_blocks/math/matmul.md)
-    - [max](./nflow_blocks/math/max.md)
-    - [min](./nflow_blocks/math/min.md)
-    - [mult](./nflow_blocks/math/mult.md)
-    - [negate](./nflow_blocks/math/negate.md)
-    - [polynomial](./nflow_blocks/math/polynomial.md)
-    - [productOfElements](./nflow_blocks/math/productOfElements.md)
-    - [realImagToComplex](./nflow_blocks/math/realImagToComplex.md)
-    - [roundingFunction](./nflow_blocks/math/roundingFunction.md)
-    - [sign](./nflow_blocks/math/sign.md)
-    - [sqrt](./nflow_blocks/math/sqrt.md)
-    - [sum](./nflow_blocks/math/sum.md)
-    - [sumElements](./nflow_blocks/math/sumElements.md)
-    - [trigFunction](./nflow_blocks/math/trigFunction.md)
-    - [wrapToZero](./nflow_blocks/math/wrapToZero.md)
-  - Blocs non lineaires
-    - [backlash](./nflow_blocks/nonlinear/backlash.md)
-    - [coulombViscousFriction](./nflow_blocks/nonlinear/coulombViscousFriction.md)
-    - [deadZone](./nflow_blocks/nonlinear/deadZone.md)
-    - [hitCrossing](./nflow_blocks/nonlinear/hitCrossing.md)
-    - [hysteresis](./nflow_blocks/nonlinear/hysteresis.md)
-    - [quantizer](./nflow_blocks/nonlinear/quantizer.md)
-    - [rate](./nflow_blocks/nonlinear/rate.md)
-    - [saturation](./nflow_blocks/nonlinear/saturation.md)
+  - Blocs non linéaires
+    - [Backlash](./nflow_blocks/nonlinear/Backlash.md)
+    - [CoulombicandViscousFriction](./nflow_blocks/nonlinear/CoulombicandViscousFriction.md)
+    - [DeadZone](./nflow_blocks/nonlinear/DeadZone.md)
+    - [DeadZoneDynamic](./nflow_blocks/nonlinear/DeadZoneDynamic.md)
+    - [HitCross](./nflow_blocks/nonlinear/HitCross.md)
+    - [Quantizer](./nflow_blocks/nonlinear/Quantizer.md)
+    - [RateLimiter](./nflow_blocks/nonlinear/RateLimiter.md)
+    - [RateLimiterDynamic](./nflow_blocks/nonlinear/RateLimiterDynamic.md)
+    - [Relay](./nflow_blocks/nonlinear/Relay.md)
+    - [Saturate](./nflow_blocks/nonlinear/Saturate.md)
+    - [SaturationDynamic](./nflow_blocks/nonlinear/SaturationDynamic.md)
   - Développement de plugins natifs
     - [dlgetnflowincludes](./nflow_blocks/plugin_development/dlgetnflowincludes.md)
     - [dlgetnflowlibraries](./nflow_blocks/plugin_development/dlgetnflowlibraries.md)
-  - Blocs recepteurs
-    - [display](./nflow_blocks/sink/display.md)
-    - [fileSink](./nflow_blocks/sink/fileSink.md)
-    - [labelSink](./nflow_blocks/sink/labelSink.md)
-    - [scope](./nflow_blocks/sink/scope.md)
-    - [stopSimulation](./nflow_blocks/sink/stopSimulation.md)
-    - [terminator](./nflow_blocks/sink/terminator.md)
-    - [toWorkspace](./nflow_blocks/sink/toWorkspace.md)
+  - Blocs récepteurs
+    - [Assertion](./nflow_blocks/sink/Assertion.md)
+    - [Display](./nflow_blocks/sink/Display.md)
+    - [Goto](./nflow_blocks/sink/Goto.md)
+    - [Outport](./nflow_blocks/sink/Outport.md)
+    - [Scope](./nflow_blocks/sink/Scope.md)
+    - [Stop](./nflow_blocks/sink/Stop.md)
+    - [Terminator](./nflow_blocks/sink/Terminator.md)
+    - [ToFile](./nflow_blocks/sink/ToFile.md)
+    - [ToWorkspace](./nflow_blocks/sink/ToWorkspace.md)
     - [xyScope](./nflow_blocks/sink/xyScope.md)
     - [xyzScope](./nflow_blocks/sink/xyzScope.md)
   - Blocs sources
+    - [Clock](./nflow_blocks/source/Clock.md)
+    - [Constant](./nflow_blocks/source/Constant.md)
+    - [CounterFree-Running](./nflow_blocks/source/CounterFree-Running.md)
+    - [CounterLimited](./nflow_blocks/source/CounterLimited.md)
+    - [DiscretePulseGenerator](./nflow_blocks/source/DiscretePulseGenerator.md)
+    - [EnumeratedConstant](./nflow_blocks/source/EnumeratedConstant.md)
+    - [From](./nflow_blocks/source/From.md)
+    - [FromFile](./nflow_blocks/source/FromFile.md)
+    - [FromWorkspace](./nflow_blocks/source/FromWorkspace.md)
+    - [Inport](./nflow_blocks/source/Inport.md)
+    - [Ramp](./nflow_blocks/source/Ramp.md)
+    - [RepeatingSequenceInterpolated](./nflow_blocks/source/RepeatingSequenceInterpolated.md)
+    - [RepeatingSequenceStair](./nflow_blocks/source/RepeatingSequenceStair.md)
+    - [SignalGenerator](./nflow_blocks/source/SignalGenerator.md)
+    - [Sin](./nflow_blocks/source/Sin.md)
+    - [Step](./nflow_blocks/source/Step.md)
+    - [UniformRandomNumber](./nflow_blocks/source/UniformRandomNumber.md)
     - [chirp](./nflow_blocks/source/chirp.md)
-    - [clock](./nflow_blocks/source/clock.md)
-    - [constant](./nflow_blocks/source/constant.md)
-    - [counterFreeRunning](./nflow_blocks/source/counterFreeRunning.md)
-    - [counterLimited](./nflow_blocks/source/counterLimited.md)
-    - [enumeratedConstant](./nflow_blocks/source/enumeratedConstant.md)
-    - [fileSource](./nflow_blocks/source/fileSource.md)
-    - [fromWorkspace](./nflow_blocks/source/fromWorkspace.md)
     - [impulse](./nflow_blocks/source/impulse.md)
-    - [labelSource](./nflow_blocks/source/labelSource.md)
-    - [noise](./nflow_blocks/source/noise.md)
-    - [pulse](./nflow_blocks/source/pulse.md)
-    - [ramp](./nflow_blocks/source/ramp.md)
-    - [repeatingSequenceInterpolated](./nflow_blocks/source/repeatingSequenceInterpolated.md)
-    - [repeatingSequenceStair](./nflow_blocks/source/repeatingSequenceStair.md)
-    - [signalGenerator](./nflow_blocks/source/signalGenerator.md)
-    - [sine](./nflow_blocks/source/sine.md)
-    - [step](./nflow_blocks/source/step.md)
+  - Blocs chaîne
+    - [stringCompare](./nflow_blocks/string/stringCompare.md)
+    - [stringConcatenate](./nflow_blocks/string/stringConcatenate.md)
+    - [stringConstant](./nflow_blocks/string/stringConstant.md)
+    - [stringLength](./nflow_blocks/string/stringLength.md)
+    - [stringToDouble](./nflow_blocks/string/stringToDouble.md)
+    - [toString](./nflow_blocks/string/toString.md)
   - Blocs fonctions utilisateur
-    - [expression](./nflow_blocks/userdefined/expression.md)
+    - [Fcn](./nflow_blocks/userdefined/Fcn.md)
     - [nelsonFunction](./nflow_blocks/userdefined/nelsonFunction.md)
   - Blocs utilitaires
-    - [assignment](./nflow_blocks/utility/assignment.md)
-    - [busAssignment](./nflow_blocks/utility/busAssignment.md)
-    - [busCreator](./nflow_blocks/utility/busCreator.md)
-    - [busSelector](./nflow_blocks/utility/busSelector.md)
+    - [Assignment](./nflow_blocks/utility/Assignment.md)
+    - [BusAssignment](./nflow_blocks/utility/BusAssignment.md)
+    - [BusCreator](./nflow_blocks/utility/BusCreator.md)
+    - [BusSelector](./nflow_blocks/utility/BusSelector.md)
+    - [Concatenate](./nflow_blocks/utility/Concatenate.md)
+    - [DataStoreMemory](./nflow_blocks/utility/DataStoreMemory.md)
+    - [DataStoreRead](./nflow_blocks/utility/DataStoreRead.md)
+    - [DataStoreWrite](./nflow_blocks/utility/DataStoreWrite.md)
+    - [DataTypeConversion](./nflow_blocks/utility/DataTypeConversion.md)
+    - [Demux](./nflow_blocks/utility/Demux.md)
+    - [Function-CallGenerator](./nflow_blocks/utility/Function-CallGenerator.md)
+    - [InitialCondition](./nflow_blocks/utility/InitialCondition.md)
+    - [ManualSwitch](./nflow_blocks/utility/ManualSwitch.md)
+    - [Merge](./nflow_blocks/utility/Merge.md)
+    - [MultiPortSwitch](./nflow_blocks/utility/MultiPortSwitch.md)
+    - [Mux](./nflow_blocks/utility/Mux.md)
+    - [Reshape](./nflow_blocks/utility/Reshape.md)
+    - [Selector](./nflow_blocks/utility/Selector.md)
+    - [SignalConversion](./nflow_blocks/utility/SignalConversion.md)
+    - [SubSystem](./nflow_blocks/utility/SubSystem.md)
+    - [Switch](./nflow_blocks/utility/Switch.md)
+    - [Width](./nflow_blocks/utility/Width.md)
     - [comment](./nflow_blocks/utility/comment.md)
-    - [concatenate](./nflow_blocks/utility/concatenate.md)
-    - [convert](./nflow_blocks/utility/convert.md)
-    - [dataStoreMemory](./nflow_blocks/utility/dataStoreMemory.md)
-    - [dataStoreRead](./nflow_blocks/utility/dataStoreRead.md)
-    - [dataStoreWrite](./nflow_blocks/utility/dataStoreWrite.md)
-    - [demux](./nflow_blocks/utility/demux.md)
-    - [functionCallGenerator](./nflow_blocks/utility/functionCallGenerator.md)
     - [functionCallSplit](./nflow_blocks/utility/functionCallSplit.md)
-    - [initialCondition](./nflow_blocks/utility/initialCondition.md)
     - [iteratorCondition](./nflow_blocks/utility/iteratorCondition.md)
     - [iteratorNumber](./nflow_blocks/utility/iteratorNumber.md)
-    - [merge](./nflow_blocks/utility/merge.md)
-    - [multiportSwitch](./nflow_blocks/utility/multiportSwitch.md)
-    - [mux](./nflow_blocks/utility/mux.md)
-    - [reshape](./nflow_blocks/utility/reshape.md)
-    - [selector](./nflow_blocks/utility/selector.md)
-    - [signalConversion](./nflow_blocks/utility/signalConversion.md)
-    - [subsystem](./nflow_blocks/utility/subsystem.md)
-    - [switch](./nflow_blocks/utility/switch.md)
-    - [toggleSwitch](./nflow_blocks/utility/toggleSwitch.md)
-    - [width](./nflow_blocks/utility/width.md)
+  - [block_names](./nflow_blocks/block_names.md)
 
 - [nflow_engine](./nflow_engine/README.md)
   - [NFlow.addlibrarypath](./nflow_engine/NFlow.addlibrarypath.md)
   - [NFlow.exportfmu](./nflow_engine/NFlow.exportfmu.md)
+  - [NFlow.importers](./nflow_engine/NFlow.importers.md)
   - [NFlow.librarypaths](./nflow_engine/NFlow.librarypaths.md)
   - [NFlow.plotScopes](./nflow_engine/NFlow.plotScopes.md)
+  - [NFlow.registerImporter](./nflow_engine/NFlow.registerImporter.md)
   - [NFlow.rmlibrarypath](./nflow_engine/NFlow.rmlibrarypath.md)
+  - [NFlow.unregisterImporter](./nflow_engine/NFlow.unregisterImporter.md)
+  - [NFlow.validate](./nflow_engine/NFlow.validate.md)
+  - [NFlow.validateLibrary](./nflow_engine/NFlow.validateLibrary.md)
   - [add_block](./nflow_engine/add_block.md)
   - [add_line](./nflow_engine/add_line.md)
   - [bdIsDirty](./nflow_engine/bdIsDirty.md)
@@ -3261,23 +3415,37 @@ Allan CORNET
   - [linmod](./nflow_engine/linmod.md)
   - [load_system](./nflow_engine/load_system.md)
   - [new_system](./nflow_engine/new_system.md)
+  - [nflow_build_model](./nflow_engine/nflow_build_model.md)
   - [nflow_codegenerate](./nflow_engine/nflow_codegenerate.md)
   - [nflow_layout](./nflow_engine/nflow_layout.md)
+  - [nflow_library_format](./nflow_engine/nflow_library_format.md)
+  - [nflow_model_format](./nflow_engine/nflow_model_format.md)
   - [nflow_reroute](./nflow_engine/nflow_reroute.md)
   - [save_system](./nflow_engine/save_system.md)
   - [set_param](./nflow_engine/set_param.md)
   - [sim](./nflow_engine/sim.md)
-  - [NFlow.sspInfo](./nflow_engine/ssp.md)
   - [trim](./nflow_engine/trim.md)
 
 - [nflow_fmi](./nflow_fmi/README.md)
-  - [fmiCoSimulate](./nflow_fmi/fmiCoSimulate.md)
-  - [fmiInfo](./nflow_fmi/fmiInfo.md)
-  - [fmiModelExchange](./nflow_fmi/fmiModelExchange.md)
-  - [fmuToBlock](./nflow_fmi/fmuToBlock.md)
-  - [modelicaConfigure](./nflow_fmi/modelicaConfigure.md)
-  - [modelicaInfo](./nflow_fmi/modelicaInfo.md)
-  - [modelicaToFmu](./nflow_fmi/modelicaToFmu.md)
+  - [NFlow.fmi.build](./nflow_fmi/NFlow.fmi.build.md)
+  - [NFlow.fmi.coSimulate](./nflow_fmi/NFlow.fmi.coSimulate.md)
+  - [NFlow.fmi.info](./nflow_fmi/NFlow.fmi.info.md)
+  - [NFlow.fmi.modelExchange](./nflow_fmi/NFlow.fmi.modelExchange.md)
+  - [NFlow.fmi.toBlock](./nflow_fmi/NFlow.fmi.toBlock.md)
+  - [NFlow.modelica.configure](./nflow_fmi/NFlow.modelica.configure.md)
+  - [NFlow.modelica.info](./nflow_fmi/NFlow.modelica.info.md)
+  - [NFlow.modelica.toFmu](./nflow_fmi/NFlow.modelica.toFmu.md)
+
+- [nflow_ssp](./nflow_ssp/README.md)
+  - [NFlow.ssp.compose](./nflow_ssp/NFlow.ssp.compose.md)
+  - [NFlow.ssp.export](./nflow_ssp/NFlow.ssp.export.md)
+  - [NFlow.ssp.import](./nflow_ssp/NFlow.ssp.import.md)
+  - [NFlow.ssp.info](./nflow_ssp/NFlow.ssp.info.md)
+  - [NFlow.ssp.read](./nflow_ssp/NFlow.ssp.read.md)
+  - [NFlow.ssp.readSsv](./nflow_ssp/NFlow.ssp.readSsv.md)
+  - [NFlow.ssp.validate](./nflow_ssp/NFlow.ssp.validate.md)
+  - [NFlow.ssp.write](./nflow_ssp/NFlow.ssp.write.md)
+  - [NFlow.ssp.writeSsv](./nflow_ssp/NFlow.ssp.writeSsv.md)
 
 - [nflow_gui](./nflow_gui/README.md)
   - [nflow_tutorial_first_model](./nflow_gui/1_nflow_tutorial_first_model.md)

@@ -71,6 +71,8 @@ X = diag(A, k)
 <div>
     <p>
       <b>diag</b> returns diagonal elements of matrix or create diagonal matrix.</p>
+    <p>Dense and sparse inputs of type double, single (real or complex) and logical are supported; a sparse input gives a sparse result.</p>
+    <p>A diagonal taken from a complex matrix is real when none of its values has an imaginary part.</p>
   </div>
 </div>
 <div class="section">
@@ -98,6 +100,10 @@ diag(diag(eye(3)))</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>sparse single inputs supported; a diagonal taken from a complex matrix is real when its values are real</td>
 </tr>
 </table>
 </div>

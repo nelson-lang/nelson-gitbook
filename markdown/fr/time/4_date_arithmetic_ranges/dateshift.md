@@ -1,6 +1,6 @@
 # dateshift
 
-Decale des valeurs datetime vers des bornes calendaires ou jours de semaine choisis.
+Décale des valeurs datetime vers des bornes calendaires ou jours de semaine choisis.
 
 ## 📝 Syntaxe
 
@@ -11,18 +11,18 @@ Decale des valeurs datetime vers des bornes calendaires ou jours de semaine choi
 
 ## 📥 Argument d'entrée
 
-- inputs - Un tableau datetime, un mode de decalage, une unite ou un jour de semaine, et une regle optionnelle.
+- inputs - Un tableau datetime, un mode de décalage, une unité ou un jour de semaine, et une règle optionnelle.
 
 ## 📤 Argument de sortie
 
-- output - Un tableau datetime decale selon la regle choisie.
+- output - Un tableau datetime décale selon la règle choisie.
 
 ## 📄 Description
 
 
-Decale des valeurs datetime vers des bornes calendaires ou jours de semaine choisis. 
+Décale des valeurs datetime vers des bornes calendaires ou jours de semaine choisis. 
 
-Les unites de borne incluent year, quarter, month, week, day, hour, minute et second. Le decalage par jour accepte noms, numeros, weekday et weekend. 
+Les unités de borne incluent year, quarter, month, week, day, hour, minute et second. Le décalage par jour accepte noms, numéros, weekday et weekend. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

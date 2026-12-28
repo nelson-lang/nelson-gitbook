@@ -12,9 +12,9 @@ Moyenne en ignorant les valeurs NaN.
 ## 📄 Description
 
 
-<b>nanmean</b> calcule la moyenne apres suppression des valeurs <b>NaN</b> dans chaque tranche traitee. 
+<b>nanmean</b> calcule la moyenne après suppression des valeurs <b>NaN</b> dans chaque tranche traitée. 
 
-La dimension par defaut est la premiere dimension non singleton.
+La dimension par défaut est la première dimension non singleton.
 
 ## 💡 Exemple
 

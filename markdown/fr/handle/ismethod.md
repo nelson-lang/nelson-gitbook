@@ -1,6 +1,6 @@
 # ismethod
 
-Renvoie true si une methode publique appartient a un objet ou une classe.
+Renvoie true si une méthode publique appartient a un objet ou une classe.
 
 ## 📝 Syntaxe
 
@@ -12,8 +12,8 @@ Renvoie true si une methode publique appartient a un objet ou une classe.
 
 - h - un objet handle
 - obj - un objet classdef
-- className - un nom de classe sous forme de chaine
-- methodname - une chaine
+- className - un nom de classe sous forme de chaîne
+- methodname - une chaîne
 
 ## 📤 Argument de sortie
 
@@ -22,13 +22,13 @@ Renvoie true si une methode publique appartient a un objet ou une classe.
 ## 📄 Description
 
 
-<b>ismethod</b> renvoie un logique 1 si la methode est publique pour l'objet ou la classe, et 0 sinon. 
+<b>ismethod</b> renvoie un logique 1 si la méthode est publique pour l'objet ou la classe, et 0 sinon. 
 
-Pour les classes classdef, les methodes privees et protegees ne sont pas exposees comme methodes publiques.
+Pour les classes classdef, les méthodes privées et protégées ne sont pas exposées comme méthodes publiques.
 
 ## 💡 Exemple
 
-Tester l'existence d'une methode publique.
+Tester l'existence d'une méthode publique.
 
 ```matlab
 d = [tempdir(), 'nelson_help_ismethod/'];
@@ -48,7 +48,7 @@ tf = ismethod('NelsonHelpIsMethodPoint', 'value')
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
-| 2.0.0   | support des noms de classe classdef ajoute |
+| 2.0.0   | support des noms de classe classdef ajouté |
 
 <!--
 ## 👤 Auteur

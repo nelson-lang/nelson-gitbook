@@ -21,7 +21,7 @@ Activer le mode zoom.
 
 ## 📤 Argument de sortie
 
-- z - objet mode zoom. Il désigne la figure cible via sa propriété <b>Figure</b> et expose les propriétés <b>Enable</b>, <b>Motion</b> et <b>Direction</b>. Appelez <b>z.setAxes3DPanAndZoomStyle(ax, style)</b> pour mémoriser le style de pan et de zoom 3D ('limits' ou 'camera') sur un axes.
+- z - objet mode zoom. Il désigne la figure cible via sa propriété <b>Figure</b> et expose les propriétés <b>Enable</b>, <b>Motion</b> et <b>Direction</b>. Appelez <b>z.setAxes3DPanAndZoomStyle(ax, style)</b> pour mémoriser le style de pan et de zoom 3D ('limits' ou 'caméra') sur un axes.
 
 ## 📄 Description
 
@@ -76,7 +76,7 @@ L'option de mode zoom peut être spécifiée en utilisant l'une des valeurs suiv
 
  
 
-<b>z = zoom(fig)</b> ou <b>z = zoom(ax)</b> renvoie l'objet mode zoom de la figure cible sans modifier l'état de zoom courant. Utilisez <b>z.setAxes3DPanAndZoomStyle(ax, 'camera')</b> ou <b>z.setAxes3DPanAndZoomStyle(ax, 'limits')</b> pour choisir le comportement d'un axes lors du pan et du zoom 3D.
+<b>z = zoom(fig)</b> ou <b>z = zoom(ax)</b> renvoie l'objet mode zoom de la figure cible sans modifier l'état de zoom courant. Utilisez <b>z.setAxes3DPanAndZoomStyle(ax, 'caméra')</b> ou <b>z.setAxes3DPanAndZoomStyle(ax, 'limits')</b> pour choisir le comportement d'un axes lors du pan et du zoom 3D.
 
 ## 💡 Exemple
 

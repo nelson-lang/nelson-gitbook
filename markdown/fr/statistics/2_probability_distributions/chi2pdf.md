@@ -1,6 +1,6 @@
 # chi2pdf
 
-Densite de probabilite chi-square
+Densité de probabilité chi-square
 
 ## 📝 Syntaxe
 
@@ -8,17 +8,17 @@ Densite de probabilite chi-square
 
 ## 📥 Argument d'entrée
 
-- x - tableau numerique reel : valeurs ou la densite est evaluee.
-- v - tableau numerique reel positif ou scalaire : degres de liberte.
+- x - tableau numérique réel : valeurs ou la densité est évaluée.
+- v - tableau numérique réel positif ou scalaire : degrés de liberté.
 
 ## 📤 Argument de sortie
 
-- y - valeurs de densite.
+- y - valeurs de densité.
 
 ## 📄 Description
 
 
-<b>chi2pdf</b> calcule la densite de probabilite chi-square. Les entrees scalaires sont etendues aux tableaux.
+<b>chi2pdf</b> calcule la densité de probabilité chi-square. Les entrées scalaires sont étendues aux tableaux.
 
 ## 💡 Exemple
 

@@ -16,7 +16,7 @@ Copie un tracé vers le presse-papiers.
 
 #strong[copygraphics]; copie la figure dans le presse-papiers.
 
- Sur le bureau, l'image RGBA rendue est envoyée au presse-papiers natif par l'adaptateur de bureau optionnel. En mode web, le même rendu est encodé en PNG RGBA puis transmis par #strong[clipboard.image]; au navigateur. Cet accès exige un contexte sécurisé et peut demander une permission ou un geste utilisateur. Si la demande automatique est refusée, une action visible #strong[Copy image]; permet de recommencer l'opération.
+ Sur le bureau, l'image RGBA rendue est envoyée au presse-papiers natif par l'adaptateur de bureau optionnel. En mode web, y compris WebAssembly, le rendu est encodé en PNG RGBA puis transmis au navigateur. Cet accès exige un contexte sécurisé et peut demander une permission ou un geste utilisateur. Si la demande automatique est refusée, une action visible #strong[Copy image]; permet de recommencer l'opération.
 
 
 == Exemple

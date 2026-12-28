@@ -2,7 +2,7 @@
 
 = sosfilt <signal_processing:4_digital_filters.sosfilt>
 
-Filtre des donnees avec des sections du second ordre.
+Filtre des données avec des sections du second ordre.
 
 == Syntaxe
 
@@ -12,12 +12,12 @@ Filtre des donnees avec des sections du second ordre.
 == Argument d'entrée
 
 / SOS: matrice de sections du second ordre.
-/ X: donnees d'entree.
+/ X: données d'entrée.
 / DIM: dimension sur laquelle appliquer le filtre.
 
 == Argument de sortie
 
-/ Y: donnees filtrees.
+/ Y: données filtrées.
 
 == Description
 

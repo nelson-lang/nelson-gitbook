@@ -1,6 +1,6 @@
 # wildcardPattern
 
-Motif pour le texte avec caracteres generiques.
+Motif pour le texte avec caractères génériques.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Motif pour le texte avec caracteres generiques.
 ## 📄 Description
 
 
-<b>wildcardPattern</b> Motif pour le texte avec caracteres generiques.
+<b>wildcardPattern</b> Motif pour le texte avec caractères génériques.
 
 ## 💡 Exemple
 

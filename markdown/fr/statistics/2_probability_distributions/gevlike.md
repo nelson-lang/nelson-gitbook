@@ -1,6 +1,6 @@
 # gevlike
 
-Oppose de la log-vraisemblance de la loi extreme generalisee
+Oppose de la log-vraisemblance de la loi extrême généralisée
 
 ## 📝 Syntaxe
 
@@ -9,20 +9,20 @@ Oppose de la log-vraisemblance de la loi extreme generalisee
 
 ## 📥 Argument d'entrée
 
-- params - vecteur a trois elements : parametres de forme, d'echelle et de position.
-- x - tableau reel fini non vide : donnees d'echantillon.
-- censoring - tableau contenant des valeurs 0 ou 1 : indicateurs de censure a droite.
-- freq - tableau de valeurs finies non negatives : frequences d'observation.
+- params - vecteur à trois éléments : paramètres de forme, d'échelle et de position.
+- x - tableau réel fini non vide : données d'échantillon.
+- censoring - tableau contenant des valeurs 0 ou 1 : indicateurs de censure à droite.
+- freq - tableau de valeurs finies non négatives : fréquences d'observation.
 
 ## 📤 Argument de sortie
 
 - nlogL - scalaire : oppose de la log-vraisemblance.
-- avar - tableau 3-par-3 : matrice de covariance approchee.
+- avar - tableau 3-par-3 : matrice de covariance approchée.
 
 ## 📄 Description
 
 
-<b>gevlike</b> evalue l'oppose de la log-vraisemblance de la loi extreme generalisee.
+<b>gevlike</b> évalue l'oppose de la log-vraisemblance de la loi extrême généralisée.
 
 ## 💡 Exemple
 

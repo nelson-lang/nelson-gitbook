@@ -12,6 +12,7 @@ Le module MATIO prend en charge la lecture et l'écriture de fichiers MAT, un fo
 
 - #nlink(<matio:ismatfile>)[ismatfile]: Vérifie si le nom de fichier est un fichier .mat valide
 - #nlink(<matio:loadmat>)[loadmat]: charge des données depuis un fichier .mat dans l'espace de travail de Nelson.
+- #nlink(<matio:matfile>)[matfile]: Charge et sauvegarde des parties de variables d'un fichier MAT.
 - #nlink(<matio:savemat>)[savemat]: enregistre les variables de l'espace de travail dans un fichier .mat
 - #nlink(<matio:whomat>)[whomat]: Liste les variables d'un fichier .mat valide.
 - #nlink(<matio:whosmat>)[whosmat]: Liste les variables d'un fichier .mat valide avec tailles et types.
@@ -22,6 +23,8 @@ Le module MATIO prend en charge la lecture et l'écriture de fichiers MAT, un fo
 #include "ismatfile.typ"
 #pagebreak(weak: true)
 #include "loadmat.typ"
+#pagebreak(weak: true)
+#include "matfile.typ"
 #pagebreak(weak: true)
 #include "savemat.typ"
 #pagebreak(weak: true)

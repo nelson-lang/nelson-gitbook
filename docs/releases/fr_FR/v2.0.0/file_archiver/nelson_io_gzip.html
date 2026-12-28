@@ -1,0 +1,238 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>nelson.io.gzip</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">nelson.io.gzip</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Compresse et décompresse des données gzip et des fichiers .gz.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">bytes = nelson.io.gzip.compress(data)
+bytes = nelson.io.gzip.compress(data, 'Level', level)
+data = nelson.io.gzip.decompress(bytes)
+data = nelson.io.gzip.decompress(bytes, 'MaxSize', maxsize)
+data = nelson.io.gzip.decompress(bytes, 'MaxSize', maxsize, 'MaxCompressionRatio', maxratio)
+txt = nelson.io.gzip.decompresstext(bytes)
+txt = nelson.io.gzip.decompresstext(bytes, 'Encoding', encoding, 'MaxSize', maxsize)
+txt = nelson.io.gzip.decompresstext(bytes, 'MaxCompressionRatio', maxratio)
+destination = nelson.io.gzip.compressfile(source)
+destination = nelson.io.gzip.compressfile(source, destination, 'Level', level)
+destination = nelson.io.gzip.decompressfile(source)
+destination = nelson.io.gzip.decompressfile(source, destination, 'MaxSize', maxsize)
+destination = nelson.io.gzip.decompressfile(source, destination, 'MaxSize', maxsize, 'MaxCompressionRatio', maxratio)
+fid = nelson.io.gzip.fopen(source)
+fid = nelson.io.gzip.fopen(source, 'r', encoding, 'MaxSize', maxsize)
+fid = nelson.io.gzip.fopen(filename, 'w', encoding, 'Level', level)
+fid = nelson.io.gzip.fopen(filename, 'a')
+fid = nelson.io.gzip.fopen([], 'w')
+bytes = nelson.io.gzip.tobytes(fid)
+tf = nelson.io.gzip.isavailable()
+v = nelson.io.gzip.version()
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">data</td>
+<td>vecteur uint8, vecteur de caractères ou chaîne scalaire (le texte est compressé en UTF-8).</td>
+</tr>
+<tr>
+<td class="param-name">bytes</td>
+<td>un vecteur uint8 : un ou plusieurs membres gzip.</td>
+</tr>
+<tr>
+<td class="param-name">level</td>
+<td>niveau de compression : de 0 (sans compression) à 9 (compact), -1 pour la valeur par défaut de zlib (6). Par défaut : -1.</td>
+</tr>
+<tr>
+<td class="param-name">maxsize</td>
+<td>taille décompressée maximale acceptée, en octets (par défaut : Inf).</td>
+</tr>
+<tr>
+<td class="param-name">maxratio</td>
+<td>un nombre positif : des données dont la taille décompressée dépasse maxratio fois leur taille compressée provoquent une erreur (par défaut : Inf, sans limite).</td>
+</tr>
+<tr>
+<td class="param-name">encoding</td>
+<td>un vecteur de caractères : encodage utilisé pour décoder ou encoder les données (par défaut : 'UTF-8').</td>
+</tr>
+<tr>
+<td class="param-name">source, destination</td>
+<td>chaînes : noms de fichiers. Par défaut, compressfile ajoute '.gz' et decompressfile le retire.</td>
+</tr>
+<tr>
+<td class="param-name">source</td>
+<td>pour fopen : nom d'un fichier .gz, octets uint8 ou URL http/https (lecture seule).</td>
+</tr>
+<tr>
+<td class="param-name">filename</td>
+<td>une chaîne : fichier .gz à écrire ('w') ou à compléter ('a').</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">bytes, data</td>
+<td>vecteurs ligne uint8.</td>
+</tr>
+<tr>
+<td class="param-name">txt</td>
+<td>un vecteur de caractères : texte décompressé.</td>
+</tr>
+<tr>
+<td class="param-name">destination</td>
+<td>un vecteur de caractères : nom du fichier écrit.</td>
+</tr>
+<tr>
+<td class="param-name">tf</td>
+<td>un logique : toujours vrai, gzip est présent dans toutes les versions.</td>
+</tr>
+<tr>
+<td class="param-name">v</td>
+<td>une chaîne : version de la bibliothèque zlib.</td>
+</tr>
+<tr>
+<td class="param-name">fid</td>
+<td>un identificateur de fichier pour fread, fgetl, fgets, fscanf, textscan, fwrite, fprintf, feof, ftell, fseek, frewind et fclose.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p><b>nelson.io.gzip</b> compresse et décompresse des données au format gzip (RFC 1952) avec la bibliothèque zlib, en mémoire ou entre fichiers.</p>
+    <p>La décompression vérifie la somme de contrôle de chaque membre et s'arrête sur une erreur si les données sont tronquées ou abîmées. Plusieurs membres gzip placés les uns à la suite des autres sont lus comme un seul flux.</p>
+    <p><b>decompresstext</b> décode les octets décompressés en texte.</p>
+    <p><b>MaxSize</b> protège contre des données qui se décompressent bien au-delà de la taille attendue.</p>
+    <p><b>MaxCompressionRatio</b> est contrôlé pendant la décompression par <b>decompress</b>, <b>decompresstext</b> et <b>decompressfile</b>. <b>decompressfile</b> s'arrête aussi quand la sortie dépasserait l'espace disque libre de la destination. En cas d'échec, aucun fichier de destination ne reste.</p>
+    <p>Les fichiers sont traités par blocs : leur taille n'est pas limitée par la mémoire. La destination est écrite dans un fichier temporaire et ne remplace le fichier final qu'en cas de succès.</p>
+    <p><b>decompressfile</b> sans destination retire l'extension '.gz' ; un nom de source sans cette extension provoque l'erreur <b>Nelson:io:gzip:destinationExpected</b>.</p>
+    <p><b>fopen</b> ouvre des données gzip comme un identificateur de fichier : les fonctions de fichier habituelles les lisent ou les écrivent bloc par bloc. Une URL est d'abord téléchargée dans un fichier temporaire. Un fichier .gz écrit ainsi apparaît sous son nom quand <b>fclose</b> réussit.</p>
+    <p>Le mode 'a' ajoute un nouveau membre gzip à la fin d'un fichier .gz existant : la lecture du fichier renvoie alors les anciennes données suivies des nouvelles.</p>
+    <p><b>tobytes</b> termine un écrivain ouvert avec <b>fopen([], 'w')</b>, ferme son identificateur et renvoie les octets compressés.</p>
+    <p>Le positionnement est exact. Les octets décodés sont conservés dans un fichier temporaire : reculer n'est lent que la première fois.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Exemples</div>
+<div class="example">
+<div class="example-title">Compresser du texte en mémoire</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">text = repmat('gzip ', 1, 100);
+packed = nelson.io.gzip.compress(text, 'Level', 9);
+[numel(text), numel(packed)]
+isequal(nelson.io.gzip.decompresstext(packed), text)
+nelson.io.gzip.version()</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Compresser un fichier puis le restaurer</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">folder = tempname();
+mkdir(folder);
+source = fullfile(folder, 'gzip_example.txt');
+filewrite(source, repmat(sprintf('line\n'), 1, 1000));
+packed = nelson.io.gzip.compressfile(source)
+delete(source);
+restored = nelson.io.gzip.decompressfile(packed)
+rmdir(folder, 's');</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Écrire, compléter et lire un fichier .gz avec des identificateurs de fichier</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">filename = [tempname(), '.gz'];
+fid = nelson.io.gzip.fopen(filename, 'w');
+fprintf(fid, 'line %d\n', 1:2);
+fclose(fid);
+fid = nelson.io.gzip.fopen(filename, 'a');
+fprintf(fid, 'line %d\n', 3);
+fclose(fid);
+fid = nelson.io.gzip.fopen(filename);
+first = fgetl(fid)
+rest = fread(fid, [1, Inf], '*char')
+fclose(fid);
+delete(filename);</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Écrire des données gzip en mémoire</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">fid = nelson.io.gzip.fopen([], 'w');
+fprintf(fid, '%d,%g\n', [1:3; (1:3) / 10]);
+bytes = nelson.io.gzip.tobytes(fid);
+fid = nelson.io.gzip.fopen(bytes);
+C = textscan(fid, '%d,%f')
+fclose(fid);</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../file_archiver/gzip.html">gzip</a><a class="see-also-link" href="../file_archiver/gunzip.html">gunzip</a><a class="see-also-link" href="../file_archiver/nelson_io_zstd.html">nelson.io.zstd</a><a class="see-also-link" href="../file_archiver/nelson_io_tar.html">nelson.io.tar</a><a class="see-also-link" href="../stream_manager/fopen.html">fopen</a><a class="see-also-link" href="../stream_manager/fread.html">fread</a><a class="see-also-link" href="../stream_manager/textscan.html">textscan</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📚</span>Bibliographie</div>
+<div>RFC 1952 : GZIP file format specification version 4.3.</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>version initiale, avec l'option MaxCompressionRatio</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

@@ -14,12 +14,12 @@ Trace de surface triangulaire
 
 == Description
 
-#strong[trisurf]; trace une surface triangulaire 3-D depuis une matrice de connectivite ou un objet de triangulation.
+#strong[trisurf]; trace une surface triangulaire 3-D depuis une matrice de connectivité ou un objet de triangulation.
 
 
 == Exemples
 
-Tracer les facettes de l'enveloppe convexe de points 3-D aleatoires.
+Tracer les facettes de l'enveloppe convexe de points 3-D aléatoires.
 
 ``````matlab
 rng(0);

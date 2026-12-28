@@ -2,7 +2,7 @@
 
 = evfit <statistics:2_probability_distributions.evfit>
 
-Estimation des parametres de la loi extreme value
+Estimation des paramètres de la loi extrême value
 
 == Syntaxe
 
@@ -13,20 +13,20 @@ Estimation des parametres de la loi extreme value
 
 == Argument d'entrée
 
-/ x: vecteur ou matrice reel non vide : donnees d'echantillon.
-/ alpha: scalaire dans l'intervalle \[0, 1\] : niveau de signification. La valeur par defaut est 0.05.
-/ censoring: tableau contenant des valeurs 0 ou 1 : indicateurs de censure a droite.
-/ freq: tableau de valeurs finies non negatives : frequences d'observation.
-/ options: structure scalaire : options acceptees pour compatibilite.
+/ x: vecteur ou matrice réel non vide : données d'échantillon.
+/ alpha: scalaire dans l'intervalle \[0, 1\] : niveau de signification. La valeur par défaut est 0.05.
+/ censoring: tableau contenant des valeurs 0 ou 1 : indicateurs de censure à droite.
+/ freq: tableau de valeurs finies non négatives : fréquences d'observation.
+/ options: structure scalaire : options acceptées pour compatibilité.
 
 == Argument de sortie
 
-/ phat: tableau : estimations des parametres de position et d'echelle.
+/ phat: tableau : estimations des paramètres de position et d'échelle.
 / pci: tableau : intervalles de confiance des estimations.
 
 == Description
 
-#strong[evfit]; estime les parametres de la loi extreme value.
+#strong[evfit]; estime les paramètres de la loi extrême value.
 
 
 == Exemple

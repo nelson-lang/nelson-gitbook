@@ -2,7 +2,7 @@
 
 = histfit <statistics:1_descriptive_statistics_visualization.histfit>
 
-Histogramme avec courbe de distribution ajustee.
+Histogramme avec courbe de distribution ajustée.
 
 == Syntaxe
 
@@ -14,9 +14,9 @@ Histogramme avec courbe de distribution ajustee.
 
 == Description
 
-#strong[histfit]; affiche un histogramme et superpose une courbe de densite ajustee, mise a l'echelle sur les comptes de l'histogramme.
+#strong[histfit]; affiche un histogramme et superpose une courbe de densité ajustée, mise à l'échelle sur les comptes de l'histogramme.
 
- La distribution par defaut est normale. Les noms de distribution pris en charge incluent normal, kernel, exponential, gamma, beta, extreme value, half normal, lognormal, logistic, loglogistic, rayleigh et weibull.
+ La distribution par défaut est normale. Les noms de distribution pris en charge incluent normal, kernel, exponential, gamma, beta, extrême value, half normal, lognormal, logistic, loglogistic, rayleigh et weibull.
 
 
 == Exemple

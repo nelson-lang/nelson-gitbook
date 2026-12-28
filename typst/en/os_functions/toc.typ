@@ -13,6 +13,7 @@
   - #nlink(<os_functions:isunix>)[isunix]
   - #nlink(<os_functions:iswasm>)[iswasm]
   - #nlink(<os_functions:loadenv>)[loadenv]
+  - #nlink(<os_functions:nelson.os.Process>)[nelson.os.Process]
   - #nlink(<os_functions:searchenv>)[searchenv]
   - #nlink(<os_functions:setenv>)[setenv]
   - #nlink(<os_functions:system>)[system]

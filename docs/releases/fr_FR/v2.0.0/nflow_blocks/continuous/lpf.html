@@ -37,7 +37,7 @@
 </tr>
 <tr>
 <td class="param-name">input ports</td>
-<td>1 port(s) d entree declare(s).</td>
+<td>1 port(s) d entrée déclare(s).</td>
 </tr>
 </table>
 </div>
@@ -51,7 +51,7 @@
 </tr>
 <tr>
 <td class="param-name">output ports</td>
-<td>1 port(s) de sortie declare(s).</td>
+<td>1 port(s) de sortie déclare(s).</td>
 </tr>
 </table>
 </div>
@@ -69,7 +69,7 @@
           </td>
         </tr>
         <tr>
-          <td>Bibliotheque</td>
+          <td>Bibliothèque</td>
           <td>Blocs continus</td>
         </tr>
         <tr>
@@ -79,7 +79,7 @@
           </td>
         </tr>
         <tr>
-          <td>Libelle</td>
+          <td>Libellé</td>
           <td>LPF</td>
         </tr>
       
@@ -93,13 +93,13 @@
       <b>Ports</b>
     </p>
     <p>
-      <b>Entree(s)</b>
+      <b>Entrée(s)</b>
     </p>
     <table border="1">
       
         <tr>
           <th>Port</th>
-          <th>Role</th>
+          <th>Rôle</th>
           <th>Cote</th>
           <th>Position</th>
         </tr>
@@ -107,7 +107,7 @@
       
         <tr>
           <td>Port_1</td>
-          <td>Signal numerique lu par le bloc.</td>
+          <td>Signal numérique lu par le bloc.</td>
           <td>left</td>
           <td>x=0, y=40</td>
         </tr>
@@ -120,7 +120,7 @@
       
         <tr>
           <th>Port</th>
-          <th>Role</th>
+          <th>Rôle</th>
           <th>Cote</th>
           <th>Position</th>
         </tr>
@@ -128,42 +128,42 @@
       
         <tr>
           <td>Port_1</td>
-          <td>Signal numerique produit par le bloc.</td>
+          <td>Signal numérique produit par le bloc.</td>
           <td>right</td>
           <td>x=80, y=40</td>
         </tr>
       
     </table>
     <p>
-      <b>Parametres</b>
+      <b>Paramètres</b>
     </p>
     <table border="1">
       
         <tr>
-          <th>Parametre</th>
-          <th>Valeur par defaut</th>
+          <th>Paramètre</th>
+          <th>Valeur par défaut</th>
         </tr>
       
       
         <tr>
           <td>
-            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">cutoff</code>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Cutoff</code>
           </td>
           <td>1</td>
         </tr>
       
     </table>
     <p>
-      <b>Cles de l inspecteur</b>
+      <b>Clés de l inspecteur</b>
     </p>
-    <p>Ces cles serialisees sont exposees par l inspecteur du bloc.</p>
+    <p>Ces clés sérialisées sont exposées par l inspecteur du bloc.</p>
     <ul>
       <li>
-        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">cutoff</code>
+        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Cutoff</code>
       </li>
     </ul>
     <p>
-      <b>Caracteristiques du bloc</b>
+      <b>Caractéristiques du bloc</b>
     </p>
     <table border="1">
       
@@ -184,16 +184,16 @@
           <td>INIT, OUTPUT, UPDATE</td>
         </tr>
         <tr>
-          <td>Traversee directe</td>
+          <td>Traversée directe</td>
           <td>voir Algorithmes</td>
         </tr>
         <tr>
-          <td>Etat ou historique interne</td>
+          <td>État ou historique interne</td>
           <td>oui</td>
         </tr>
         <tr>
-          <td>Type de donnees signaux</td>
-          <td>valeurs numeriques double</td>
+          <td>Type de données signaux</td>
+          <td>valeurs numériques double</td>
         </tr>
       
     </table>
@@ -201,27 +201,27 @@
       <b>Algorithmes</b>
     </p>
     <ul>
-      <li>INIT efface la sortie memorisee.</li>
-      <li>OUTPUT emet la sortie memorisee. UPDATE applique la mise a jour passe-bas discrete.</li>
-      <li>Si cutoff n est pas positif, la sortie suit l entree.</li>
+      <li>INIT efface la sortie mémorisée.</li>
+      <li>OUTPUT émet la sortie mémorisée. UPDATE applique la mise à jour passe-bas discrète.</li>
+      <li>Si Cutoff n est pas positif, la sortie suit l entrée.</li>
     </ul>
     <p>
-      <b>Equation ou regle</b>
+      <b>Équation ou règle</b>
     </p>
     <span class="math display">$$y_k = y_{k-1} + \alpha\,(u_k - y_{k-1})$$</span>
     <p>
-      <b>Capacites et limites</b>
+      <b>Capacités et limites</b>
     </p>
-    <p>La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.</p>
-    <p>Generation de code : prise en charge pour C et Rust.</p>
+    <p>La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.</p>
+    <p>Génération de code : prise en charge pour C et Rust.</p>
     <p>
-      <b>Sources d implementation</b>
+      <b>Sources d implémentation</b>
     </p>
     <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/continuous/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
   "id": "builtin.continuous",
   "title": "Continuous",
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-03-21",
@@ -232,9 +232,9 @@
   "builtin": true,
   "blocks": [
     {
-      "type": "integrator",
+      "type": "Integrator",
       "label": "Integrator",
-      "icon": "integrator.svg",
+      "icon": "Integrator.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -263,6 +263,34 @@
         "LowerSaturationLimit": "-inf",
         "UpperSaturationLimit": "inf"
       },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        },
+        "ExternalReset": {
+          "kind": "enum",
+          "values": [
+            "none",
+            "rising",
+            "falling",
+            "either",
+            "level"
+          ]
+        },
+        "InitialConditionSource": {
+          "kind": "enum",
+          "values": [
+            "internal",
+            "external"
+          ]
+        },
+        "LowerSaturationLimit": {
+          "kind": "expression"
+        },
+        "UpperSaturationLimit": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "useRectElement": true,
@@ -272,9 +300,9 @@
       }
     },
     {
-      "type": "tf",
+      "type": "TransferFcn",
       "label": "Transfer Fn",
-      "icon": "tf.svg",
+      "icon": "TransferFcn.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -306,6 +334,14 @@
           1
         ]
       },
+      "paramSpecs": {
+        "Numerator": {
+          "kind": "expression"
+        },
+        "Denominator": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "bodyClass": "nf-block",
@@ -314,9 +350,9 @@
       }
     },
     {
-      "type": "delay",
+      "type": "TransportDelay",
       "label": "Delay",
-      "icon": "delay.svg",
+      "icon": "TransportDelay.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -341,6 +377,11 @@
       "defaultParams": {
         "DelayTime": 1
       },
+      "paramSpecs": {
+        "DelayTime": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "bodyClass": "nf-block",
@@ -349,9 +390,9 @@
       }
     },
     {
-      "type": "stateSpace",
+      "type": "StateSpace",
       "label": "State-Space",
-      "icon": "stateSpace.svg",
+      "icon": "StateSpace.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -379,6 +420,23 @@
         "C": 1,
         "D": 1,
         "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "A": {
+          "kind": "expression"
+        },
+        "B": {
+          "kind": "expression"
+        },
+        "C": {
+          "kind": "expression"
+        },
+        "D": {
+          "kind": "expression"
+        },
+        "InitialCondition": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "math",
@@ -416,6 +474,11 @@
       "defaultParams": {
         "Cutoff": 1
       },
+      "paramSpecs": {
+        "Cutoff": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "src": "lpf.svg",
         "type": "image"
@@ -449,15 +512,20 @@
       "defaultParams": {
         "Cutoff": 1
       },
+      "paramSpecs": {
+        "Cutoff": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "src": "hpf.svg",
         "type": "image"
       }
     },
     {
-      "type": "derivative",
+      "type": "Derivative",
       "label": "Derivative",
-      "icon": "derivative.svg",
+      "icon": "Derivative.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -480,6 +548,7 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "render": {
         "type": "math",
         "useRectElement": true,
@@ -489,13 +558,15 @@
       }
     },
     {
-      "type": "pid",
+      "type": "PID1dof",
       "label": "PID",
-      "icon": "pid.svg",
+      "icon": "PID1dof.svg",
       "phases": [
         "INIT",
         "OUTPUT",
-        "UPDATE"
+        "ALGEBRAIC",
+        "UPDATE",
+        "DERIVATIVE"
       ],
       "width": 80,
       "height": 80,
@@ -514,12 +585,106 @@
         }
       ],
       "defaultParams": {
+        "Controller": "PID",
+        "Form": "Parallel",
+        "TimeDomain": "Continuous-time",
+        "SampleTime": -1,
+        "IntegratorMethod": "Forward Euler",
+        "FilterMethod": "Forward Euler",
         "P": 1,
         "I": 1,
         "D": 0,
-        "N": 0,
+        "N": 100,
+        "InitialConditionForIntegrator": 0,
+        "InitialConditionForFilter": 0,
+        "LimitOutput": false,
+        "UpperSaturationLimit": "inf",
         "LowerSaturationLimit": "-inf",
-        "UpperSaturationLimit": "inf"
+        "AntiWindupMode": "none",
+        "Kb": 1
+      },
+      "paramSpecs": {
+        "Controller": {
+          "kind": "enum",
+          "values": [
+            "PID",
+            "PI",
+            "PD",
+            "P",
+            "I"
+          ]
+        },
+        "Form": {
+          "kind": "enum",
+          "values": [
+            "Parallel",
+            "Ideal"
+          ]
+        },
+        "TimeDomain": {
+          "kind": "enum",
+          "values": [
+            "Continuous-time",
+            "Discrete-time"
+          ]
+        },
+        "SampleTime": {
+          "kind": "expression"
+        },
+        "IntegratorMethod": {
+          "kind": "enum",
+          "values": [
+            "Forward Euler",
+            "Backward Euler",
+            "Trapezoidal"
+          ]
+        },
+        "FilterMethod": {
+          "kind": "enum",
+          "values": [
+            "Forward Euler",
+            "Backward Euler",
+            "Trapezoidal"
+          ]
+        },
+        "P": {
+          "kind": "expression"
+        },
+        "I": {
+          "kind": "expression"
+        },
+        "D": {
+          "kind": "expression"
+        },
+        "N": {
+          "kind": "expression"
+        },
+        "InitialConditionForIntegrator": {
+          "kind": "expression"
+        },
+        "InitialConditionForFilter": {
+          "kind": "expression"
+        },
+        "LimitOutput": {
+          "kind": "boolean"
+        },
+        "UpperSaturationLimit": {
+          "kind": "expression"
+        },
+        "LowerSaturationLimit": {
+          "kind": "expression"
+        },
+        "AntiWindupMode": {
+          "kind": "enum",
+          "values": [
+            "none",
+            "back-calculation",
+            "clamping"
+          ]
+        },
+        "Kb": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "math",
@@ -556,11 +721,74 @@
       "defaultParams": {
         "InitialCondition": 0
       },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "bodyClass": "nf-block",
         "mathGroupClass": "nf-constraint-formula",
         "formula": "g=0"
+      }
+    },
+    {
+      "type": "ZeroPole",
+      "label": "Zero-Pole",
+      "icon": "ZeroPole.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Zeros": [
+          1
+        ],
+        "Poles": [
+          0,
+          -1
+        ],
+        "Gain": 1
+      },
+      "paramSpecs": {
+        "Zeros": {
+          "kind": "expression"
+        },
+        "Poles": {
+          "kind": "expression"
+        },
+        "Gain": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/ZeroPole.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
       }
     }
   ]
@@ -720,7 +948,7 @@ Nelson::NFlow::getCodeGenRustLpf()
 <div class="section-title">
 <span class="syntax-icon">🔗</span>Voir aussi</div>
 <div>
-<a class="see-also-link" href="../../nflow_blocks/continuous/hpf.html">hpf</a><a class="see-also-link" href="../../nflow_blocks/continuous/tf.html">tf</a><a class="see-also-link" href="../../nflow_blocks/continuous/derivative.html">derivative</a>
+<a class="see-also-link" href="../../nflow_blocks/continuous/hpf.html">hpf</a><a class="see-also-link" href="../../nflow_blocks/continuous/TransferFcn.html">TransferFcn</a><a class="see-also-link" href="../../nflow_blocks/continuous/Derivative.html">Derivative</a>
 </div>
 </div>
 <div class="section">

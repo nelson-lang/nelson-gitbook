@@ -2,7 +2,7 @@
 
 = mad <statistics:1_descriptive_statistics_visualization.mad>
 
-Ecart absolu moyen ou median.
+Écart absolu moyen ou median.
 
 == Syntaxe
 
@@ -14,9 +14,9 @@ Ecart absolu moyen ou median.
 
 == Description
 
-#strong[mad]; calcule l'ecart absolu moyen lorsque #strong[flag]; vaut 0, et l'ecart absolu median lorsque #strong[flag]; vaut 1. Les valeurs #strong[NaN]; sont omises.
+#strong[mad]; calcule l'écart absolu moyen lorsque #strong[flag]; vaut 0, et l'écart absolu median lorsque #strong[flag]; vaut 1. Les valeurs #strong[NaN]; sont omises.
 
- Les dimensions de calcul peuvent etre une dimension scalaire, un vecteur de dimensions ou #strong[all];.
+ Les dimensions de calcul peuvent être une dimension scalaire, un vecteur de dimensions ou #strong[all];.
 
 
 == Exemple

@@ -25,6 +25,7 @@
 <span class="syntax-icon">📝</span>Syntax</div>
 <pre class="syntax-block"><code class="language-matlab">which(function_name)
 p = which(function_name)
+p = which('file&gt;local_function')
 c = which(function_name, '-all')
 m = which(function_name, '-module')
 </code></pre>
@@ -71,6 +72,7 @@ m = which(function_name, '-module')
 <div>
     <p>
       <b>which</b> returns the path of a function or a built-in.</p>
+    <p><b>which('file&gt;local_function')</b> returns the path of the file that defines this local function, or an empty string when the file has no local function of that name. It is the form used by <b>dbstop</b>, <b>dbstatus</b> and the call stack displays.</p>
   </div>
 </div>
 <div class="section">
@@ -100,6 +102,10 @@ m = which('cos', '-module')</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>file&gt;local_function form.</td>
 </tr>
 </table>
 </div>

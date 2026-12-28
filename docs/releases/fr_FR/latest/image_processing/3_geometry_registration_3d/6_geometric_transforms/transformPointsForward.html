@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">transformPointsForward</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Applique une transformation geometrique directe a des points.</div></div>
+<div class="section syntax-section"><div class="subtitle">Applique une transformation géométrique directe a des points.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -38,15 +38,15 @@ X = transformPointsForward(tform, U)
 </tr>
 <tr>
 <td class="param-name">tform</td>
-<td>Structure de transformation geometrique creee par affine2d, affine3d ou projective2d.</td>
+<td>Structure de transformation géométrique créée par affine2d, affine3d ou projective2d.</td>
 </tr>
 <tr>
 <td class="param-name">u, v, w</td>
-<td>Tableaux de coordonnees de meme taille. Fournir u et v pour une transformation 2-D, ou u, v et w pour une transformation 3-D.</td>
+<td>Tableaux de coordonnées de même taille. Fournir u et v pour une transformation 2-D, ou u, v et w pour une transformation 3-D.</td>
 </tr>
 <tr>
 <td class="param-name">U</td>
-<td>Matrice de points compactee avec une colonne par dimension : N-by-2 en 2-D, N-by-3 en 3-D.</td>
+<td>Matrice de points compactée avec une colonne par dimension : N-by-2 en 2-D, N-by-3 en 3-D.</td>
 </tr>
 </table>
 </div>
@@ -60,11 +60,11 @@ X = transformPointsForward(tform, U)
 </tr>
 <tr>
 <td class="param-name">x, y, z</td>
-<td>Tableaux de coordonnees transformees, de meme taille que les entrees correspondantes.</td>
+<td>Tableaux de coordonnées transformées, de même taille que les entrées correspondantes.</td>
 </tr>
 <tr>
 <td class="param-name">X</td>
-<td>Matrice compactee des points transformes, de meme taille que U.</td>
+<td>Matrice compactée des points transformés, de même taille que U.</td>
 </tr>
 </table>
 </div>
@@ -72,15 +72,15 @@ X = transformPointsForward(tform, U)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Applique la transformation geometrique directe contenue dans <b>tform</b> a un ensemble de points, selon la convention vecteur ligne <b>[x ... 1] = [u ... 1] * tform.T</b>. Pour une transformation projective, le resultat est normalise par sa coordonnee homogene.</p>
-    <p>Les points peuvent etre fournis soit comme des tableaux de coordonnees distincts de meme taille, soit comme une seule matrice compactee avec une colonne par dimension.</p>
+    <p>Applique la transformation géométrique directe contenue dans <b>tform</b> a un ensemble de points, selon la convention vecteur ligne <b>[x ... 1] = [u ... 1] * tform.T</b>. Pour une transformation projective, le résultat est normalisé par sa coordonnée homogène.</p>
+    <p>Les points peuvent être fournis soit comme des tableaux de coordonnées distincts de même taille, soit comme une seule matrice compactée avec une colonne par dimension.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Rotation de points de 30 degres</div>
+<div class="example-title">Rotation de points de 30 degrés</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">tform = affine2d([cosd(30) sind(30) 0; -sind(30) cosd(30) 0; 0 0 1]);
 [x, y] = transformPointsForward(tform, 1, 0)</code></pre>

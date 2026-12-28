@@ -1,6 +1,6 @@
 # im2gray
 
-Convertit une image RGB en niveaux de gris et conserve les images deja grises.
+Convertit une image RGB en niveaux de gris et conserve les images déjà grises.
 
 ## 📝 Syntaxe
 
@@ -8,18 +8,18 @@ Convertit une image RGB en niveaux de gris et conserve les images deja grises.
 
 ## 📥 Argument d'entrée
 
-- I - Image d'entree numerique en niveaux de gris ou image RGB m-by-n-by-3.
+- I - Image d'entrée numérique en niveaux de gris ou image RGB m-by-n-by-3.
 
 ## 📤 Argument de sortie
 
-- J - Image en niveaux de gris. Les entrees deja grises sont renvoyees inchangees.
+- J - Image en niveaux de gris. Les entrées déjà grises sont renvoyées inchangées.
 
 ## 📄 Description
 
 
-Convertit une image RGB en niveaux de gris et conserve les images deja grises. 
+Convertit une image RGB en niveaux de gris et conserve les images déjà grises. 
 
-L'entree doit etre numerique et non logique. Les entrees 3-D doivent etre des images RGB avec exactement trois plans de couleur.
+L'entrée doit être numérique et non logique. Les entrées 3-D doivent être des images RGB avec exactement trois plans de couleur.
 
 ## 💡 Exemple
 

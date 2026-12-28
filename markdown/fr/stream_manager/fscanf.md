@@ -31,8 +31,8 @@ L'encodage des caractères utilise le paramètre <b>fopen</b>.
 | Integer signed | %d | base 10 | 
 | Integer unsigned | %u | base 10 | 
 | Integer | %o | Octal (base 8) | 
-| Integer | %x | Hexadecimal (lowercase) | 
-| Integer | %X | Hexadecimal (uppercase) | 
+| Integer | %x | Hexadécimal (lowercase) | 
+| Integer | %X | Hexadécimal (uppercase) | 
 | Floating-point number | %f | Fixed-point notation | 
 | Floating-point number | %e | Exponential notation (lowercase) | 
 | Floating-point number | %E | Exponential notation (uppercase) | 

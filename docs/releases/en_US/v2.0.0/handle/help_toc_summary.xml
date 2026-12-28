@@ -41,6 +41,7 @@
       <keyword name="properties" link="properties.html" description="Returns public property names for an object or class."/>
       <keyword name="remove" link="remove.html" description="Remove entries from an object."/>
       <keyword name="set" link="set.html" description="Set a property value of an handle object."/>
+      <keyword name="setProperties" link="setProperties.html" description="Set property values from constructor arguments."/>
       <keyword name="superclasses" link="superclasses.html" description="Names of the superclasses of a class."/>
     </section>
   </toc>

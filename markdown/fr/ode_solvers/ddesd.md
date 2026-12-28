@@ -1,6 +1,6 @@
 # ddesd
 
-Resout des equations a temps retardes dependants de l'etat.
+Résout des équations a temps retardes dépendants de l'état.
 
 ## 📝 Syntaxe
 
@@ -10,20 +10,20 @@ Resout des equations a temps retardes dependants de l'etat.
 ## 📄 Description
 
 
-<b>ddesd</b> resout des equations a retard ou <b>delays(t,y)</b> retourne des temps retardes. Les vecteurs constants sont interpretes comme des lags positifs. 
+<b>ddesd</b> résout des équations a retard ou <b>delays(t,y)</b> retourne des temps retardes. Les vecteurs constants sont interprétés comme des lags positifs. 
 
-| Element | Details | 
+| Élément | Détails | 
 | --- | --- | 
-| Type de retard | Temps retardes dependants de **t** et **y**. | 
+| Type de retard | Temps retardes dépendants de **t** et **y**. | 
 | Callback | **f(t,y,z)** | 
-| Historique | Scalaire, vecteur, structure de solution ou fonction selon la forme appelee. | 
+| Historique | Scalaire, vecteur, structure de solution ou fonction selon la forme appelée. | 
 | Solution | Structure **sol** avec **x**, **y**, **yp**, **solver** et interpolation par **deval**. | 
 
 
 
 ## 💡 Exemple
 
-Exemple complet des fonctionnalites DDE et BVP ajoutees.
+Exemple complet des fonctionnalités DDE et BVP ajoutées.
 
 ```matlab
 rootPath = modulepath('ode_solvers', 'root');

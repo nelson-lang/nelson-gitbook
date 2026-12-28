@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= switchCase <nflow_blocks:logic.switchCase>
+= SwitchCase <nflow_blocks:logic.SwitchCase>
 
 Aiguille un contrôle entier vers l'une de plusieurs sorties d'action.
 
 == Syntaxe
 
-- #raw("Type de bloc : switchCase");
+- #raw("Type de bloc : SwitchCase");
 
 == Argument d'entrée
 
@@ -38,18 +38,18 @@ Aiguille un contrôle entier vers l'une de plusieurs sorties d'action.
 
 #table(
   columns: 2,
-  [Type de bloc], [switchCase], 
+  [Type de bloc], [SwitchCase], 
   [Famille], [Blocs logiques], 
   [Phases], [ALGEBRAIC], 
 )
- #strong[Capacites etendues];
+ #strong[Capacités étendues];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:logic.if>)[if];, #nlink(<nflow_blocks:utility.merge>)[merge];.
+#nlink(<nflow_blocks:logic.If>)[If];, #nlink(<nflow_blocks:utility.Merge>)[Merge];.
 
 == Historique
 

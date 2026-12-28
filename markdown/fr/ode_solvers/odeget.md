@@ -10,11 +10,11 @@ Lire une option EDO.
 ## 📄 Description
 
 
-<b>odeget</b> renvoie une option nommee ou une valeur par defaut. 
+<b>odeget</b> renvoie une option nommée ou une valeur par défaut. 
 
-| Appel | Role | 
+| Appel | Rôle | 
 | --- | --- | 
-| **value = \*get(options,name)** | Retourne la valeur stockee pour **name**. | 
+| **value = \*get(options,name)** | Retourne la valeur stockée pour **name**. | 
 | **value = \*get(options,name,default)** | Retourne **default** si l option est absente ou vide. | 
 
 

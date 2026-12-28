@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">duration</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Cree des durees de temps ecoule.</div></div>
+<div class="section syntax-section"><div class="subtitle">Crée des durées de temps écoule.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -40,7 +40,7 @@ d = duration(x)
 </tr>
 <tr>
 <td class="param-name">inputs</td>
-<td>Heures, minutes, secondes, millisecondes optionnelles, texte de duree ou matrice numerique N par 3.</td>
+<td>Heures, minutes, secondes, millisecondes optionnelles, texte de durée ou matrice numérique N par 3.</td>
 </tr>
 </table>
 </div>
@@ -54,7 +54,7 @@ d = duration(x)
 </tr>
 <tr>
 <td class="param-name">output</td>
-<td>Un tableau duration contenant des secondes ecoulees et un format d affichage.</td>
+<td>Un tableau duration contenant des secondes écoulées et un format d affichage.</td>
 </tr>
 </table>
 </div>
@@ -62,10 +62,12 @@ d = duration(x)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Cree des durees de temps ecoule.</p>
-    <p>Le constructeur accepte des composants numeriques et des textes separes par deux-points. Utilisez hours, minutes, seconds, milliseconds, days et years pour construire ou convertir par unite.</p>
-    <p><b>string</b> renvoie le texte affiche de chaque element et <b>&lt;missing&gt;</b> pour une duree <b>NaN</b> ; l'affichage, <b>char</b> et <b>cellstr</b> conservent le texte NaN (<b>cellstr(d, fmt)</b> utilise le format <b>fmt</b>). <b>duration(missing)</b>, et l'affectation de <b>missing</b> dans un tableau duration, donnent <b>NaN</b>.</p>
-    <p><b>duration.empty(m, n, ...)</b> renvoie un tableau duration vide. Une comparaison avec <b>missing</b> est fausse (<b>~=</b> est vraie), comme avec une duree <b>NaN</b>.</p>
+    <p>Crée des durées de temps écoule.</p>
+    <p>Le constructeur accepte des composants numériques et des textes séparés par deux-points. Utilisez hours, minutes, seconds, milliseconds, days et years pour construire ou convertir par unité.</p>
+    <p><b>string</b> renvoie le texte affiche de chaque élément et <b>&lt;missing&gt;</b> pour une durée <b>NaN</b> ; l'affichage, <b>char</b> et <b>cellstr</b> conservent le texte NaN (<b>cellstr(d, fmt)</b> utilise le format <b>fmt</b>). <b>duration(missing)</b>, et l'affectation de <b>missing</b> dans un tableau duration, donnent <b>NaN</b>.</p>
+    <p><b>duration.empty(m, n, ...)</b> renvoie un tableau duration vide. Une comparaison avec <b>missing</b> est fausse (<b>~=</b> est vraie), comme avec une durée <b>NaN</b>.</p>
+    <p>Un texte vide ou manquant donne <b>NaN</b> : <b>d(2) = ''</b> remplace l'élément par <b>NaN</b>, et <b>d(2) = []</b> le supprime. Les textes <b>NaN</b>, <b>Inf</b> et <b>-Inf</b> sont acceptés.</p>
+    <p>Un texte est converti par les comparaisons (<b>d == '00:00:02'</b>) et par <b>isequal</b>, <b>min</b>, <b>max</b>, <b>mod</b>, <b>rem</b>, <b>ismember</b> et les fonctions d'ensembles. Dans un tableau de textes, un texte invalide donne <b>NaN</b> quand au moins un autre texte est valide. Une valeur <b>double</b> est un nombre de jours. Le pas par défaut de <b>d1:d2</b> est d'un jour.</p>
     <p>Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.</p>
   </div>
 </div>

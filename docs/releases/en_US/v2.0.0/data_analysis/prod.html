@@ -76,6 +76,8 @@ R = prod(M, d, t, f)
 <div>
     <p>
       <b>R = prod(M)</b> returns the product of the array elements of M.</p>
+    <p>
+      With <b>'native'</b>, integer values are multiplied in their own class, in index order, and each partial product saturates to the range of that class: <b>prod(int8([100 2 -1]), 'native')</b> returns -127.</p>
   </div>
 </div>
 <div class="section">

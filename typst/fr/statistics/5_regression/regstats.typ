@@ -2,7 +2,7 @@
 
 = regstats <statistics:5_regression.regstats>
 
-Statistiques de diagnostic de regression.
+Statistiques de diagnostic de régression.
 
 == Syntaxe
 
@@ -12,11 +12,11 @@ Statistiques de diagnostic de regression.
 
 == Description
 
-#strong[regstats]; ajuste un modele de regression lineaire du vecteur reponse #strong[y]; sur la matrice de predicteurs #strong[X]; et retourne des statistiques de diagnostic dans une structure.
+#strong[regstats]; ajuste un modèle de régression linéaire du vecteur réponse #strong[y]; sur la matrice de prédicteurs #strong[X]; et retourne des statistiques de diagnostic dans une structure.
 
- Le modele inclut une constante par defaut. Les specifications de modele supportees sont #strong[linear];, #strong[additive];, #strong[interactions];, #strong[quadratic];, #strong[purequadratic];, un degre entier positif ou une matrice numerique d'exposants de termes.
+ Le modèle inclut une constante par défaut. Les specifications de modèle supportées sont #strong[linear];, #strong[additive];, #strong[interactions];, #strong[quadratic];, #strong[purequadratic];, un degré entier positif ou une matrice numérique d'exposants de termes.
 
- #strong[StatNames]; peut etre #strong[all];, un scalaire texte ou un tableau cellulaire de noms. Les noms supportes incluent #strong[Q];, #strong[R];, #strong[beta];, #strong[covb];, #strong[yhat];, #strong[r];, #strong[mse];, #strong[rsquare];, #strong[adjrsquare];, #strong[leverage];, #strong[hatmat];, #strong[s2\_i];, #strong[beta\_i];, #strong[standres];, #strong[studres];, #strong[dfbetas];, #strong[dffit];, #strong[dffits];, #strong[covratio];, #strong[cookd];, #strong[tstat];, #strong[fstat]; et #strong[dwstat];.
+ #strong[StatNames]; peut être #strong[all];, un scalaire texte ou un tableau cellulaire de noms. Les noms supportés incluent #strong[Q];, #strong[R];, #strong[beta];, #strong[covb];, #strong[yhat];, #strong[r];, #strong[mse];, #strong[rsquare];, #strong[adjrsquare];, #strong[leverage];, #strong[hatmat];, #strong[s2\_i];, #strong[beta\_i];, #strong[standres];, #strong[studres];, #strong[dfbetas];, #strong[dffit];, #strong[dffits];, #strong[covratio];, #strong[cookd];, #strong[tstat];, #strong[fstat]; et #strong[dwstat];.
 
 
 == Exemples

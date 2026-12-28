@@ -8,22 +8,22 @@ Retourne la valeur de remplissage d'une variable netCDF.
 
 ## 📥 Argument d'entrée
 
-- ncid - Identifiant numerique d'un fichier ou groupe netCDF ouvert.
-- varid - Identifiant numerique d'une variable netCDF.
+- ncid - Identifiant numérique d'un fichier ou groupe netCDF ouvert.
+- varid - Identifiant numérique d'une variable netCDF.
 - storage - Mode de stockage de la variable netCDF.
 - chunksizes - Tailles de blocs pour chaque dimension de la variable.
-- fillValue - Valeur de remplissage associee a une variable.
+- fillValue - Valeur de remplissage associée à une variable.
 
 ## 📤 Argument de sortie
 
-- [noFillMode, fillValue] - Valeur retournee par la syntaxe indiquee ci-dessus.
+- [noFillMode, fillValue] - Valeur retournée par la syntaxe indiquée ci-dessus.
 
 ## 📄 Description
 
 
-netcdf.inqVarFill expose une operation bas niveau de la bibliotheque netCDF. 
+netcdf.inqVarFill expose une opération bas niveau de la bibliothèque netCDF. 
 
-Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 ## 💡 Exemple
 

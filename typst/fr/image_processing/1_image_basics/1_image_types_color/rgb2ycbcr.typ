@@ -14,16 +14,16 @@ Convertit des valeurs couleur RGB en valeurs YCbCr.
 
 == Argument de sortie
 
-/ YCBCR: Image ou colormap YCbCr. Les entrees uint8, uint16 et single conservent leur classe ; les autres entrees renvoient double.
+/ YCBCR: Image ou colormap YCbCr. Les entrées uint8, uint16 et single conservent leur classe ; les autres entrées renvoient double.
 
 == Description
 
-Convertit des valeurs couleur RGB en valeurs YCbCr. Les entrees peuvent etre des images m-by-n-by-3 ou des colormaps double c-by-3 avec des valeurs dans l intervalle \[0, 1\].
+Convertit des valeurs couleur RGB en valeurs YCbCr. Les entrées peuvent être des images m-by-n-by-3 ou des colormaps double c-by-3 avec des valeurs dans l intervalle \[0, 1\].
 
 
 == Exemple
 
-Afficher la luminance apres conversion RGB vers YCbCr
+Afficher la luminance après conversion RGB vers YCbCr
 
 ``````matlab
 RGB=zeros(64,64,3);

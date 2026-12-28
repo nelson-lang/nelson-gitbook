@@ -21,6 +21,8 @@
         <keyword name="inv" link="1_linear_systems/inv.html" description="Matrix inverse."/>
         <keyword name="kron" link="1_linear_systems/kron.html" description="Kronecker tensor product."/>
         <keyword name="linsolve" link="1_linear_systems/linsolve.html" description="Solve a linear system of equations."/>
+        <keyword name="lscov" link="1_linear_systems/lscov.html" description="Least-squares solution with known covariance."/>
+        <keyword name="lsqminnorm" link="1_linear_systems/lsqminnorm.html" description="Minimum norm least-squares solution of a linear system."/>
         <keyword name="null" link="1_linear_systems/null.html" description="Null space of a matrix."/>
         <keyword name="orth" link="1_linear_systems/orth.html" description="Range space of a matrix."/>
         <keyword name="rank" link="1_linear_systems/rank.html" description="Rank of matrix."/>
@@ -36,6 +38,7 @@
     <p>Matrix factorization and plane rotation functions.</p>
   </chapter_description>
         <keyword name="chol" link="2_decompositions/chol.html" description="Cholesky factorization."/>
+        <keyword name="decomposition" link="2_decompositions/decomposition.html" description="Matrix decomposition to solve several linear systems."/>
         <keyword name="hess" link="2_decompositions/hess.html" description="Hessenberg form of a square matrix."/>
         <keyword name="lu" link="2_decompositions/lu.html" description="LU matrix factorization."/>
         <keyword name="planerot" link="2_decompositions/planerot.html" description="Givens plane rotation."/>
@@ -46,8 +49,14 @@
     <p>Functions for eigenvalue, singular-value, and Schur computations.</p>
   </chapter_description>
         <keyword name="balance" link="3_eigen_singular_values/balance.html" description="Diagonal scaling to improve eigenvalue accuracy."/>
+        <keyword name="cdf2rdf" link="3_eigen_singular_values/cdf2rdf.html" description="Convert complex diagonal form to real block diagonal form."/>
         <keyword name="eig" link="3_eigen_singular_values/eig.html" description="Eigenvalues and eigenvectors."/>
         <keyword name="eigs" link="3_eigen_singular_values/eigs.html" description="Selected eigenvalues and eigenvectors of a sparse matrix."/>
+        <keyword name="gsvd" link="3_eigen_singular_values/gsvd.html" description="Generalized singular value decomposition."/>
+        <keyword name="ordeig" link="3_eigen_singular_values/ordeig.html" description="Eigenvalues of a matrix in Schur form."/>
+        <keyword name="ordqz" link="3_eigen_singular_values/ordqz.html" description="Reorder the eigenvalues of a generalized Schur decomposition."/>
+        <keyword name="ordschur" link="3_eigen_singular_values/ordschur.html" description="Reorder the eigenvalues of a Schur decomposition."/>
+        <keyword name="qz" link="3_eigen_singular_values/qz.html" description="Generalized Schur decomposition."/>
         <keyword name="rsf2csf" link="3_eigen_singular_values/rsf2csf.html" description="Convert real Schur form to complex Schur form."/>
         <keyword name="schur" link="3_eigen_singular_values/schur.html" description="Schur decomposition."/>
         <keyword name="svd" link="3_eigen_singular_values/svd.html" description="Singular Value Decomposition."/>
@@ -61,8 +70,13 @@
         <keyword name="logm" link="4_matrix_functions/logm.html" description="Computes the matrix logarithm of a square matrix."/>
         <keyword name="pagectranspose" link="4_matrix_functions/pagectranspose.html" description="Page-wise complex conjugate transpose."/>
         <keyword name="pageinv" link="4_matrix_functions/pageinv.html" description="Page-wise matrix inverse."/>
+        <keyword name="pagelsqminnorm" link="4_matrix_functions/pagelsqminnorm.html" description="Page-wise minimum norm least-squares solution."/>
+        <keyword name="pagemldivide" link="4_matrix_functions/pagemldivide.html" description="Page-wise left matrix division."/>
+        <keyword name="pagemrdivide" link="4_matrix_functions/pagemrdivide.html" description="Page-wise right matrix division."/>
         <keyword name="pagemtimes" link="4_matrix_functions/pagemtimes.html" description="Page-wise matrix multiplication."/>
         <keyword name="pagenorm" link="4_matrix_functions/pagenorm.html" description="Page-wise matrix or vector norm."/>
+        <keyword name="pagepinv" link="4_matrix_functions/pagepinv.html" description="Page-wise pseudoinverse."/>
+        <keyword name="pagesvd" link="4_matrix_functions/pagesvd.html" description="Page-wise singular value decomposition."/>
         <keyword name="pagetranspose" link="4_matrix_functions/pagetranspose.html" description="Page-wise transpose."/>
         <keyword name="sqrtm" link="4_matrix_functions/sqrtm.html" description="Computes the matrix square root of a square matrix."/>
       </section>
@@ -92,6 +106,7 @@
         <keyword name="minres" link="6_iterative_solvers/minres.html" description="Minimum residual method for symmetric or Hermitian sparse systems."/>
         <keyword name="pcg" link="6_iterative_solvers/pcg.html" description="Preconditioned conjugate gradients method."/>
         <keyword name="qmr" link="6_iterative_solvers/qmr.html" description="Quasi-minimal residual method for sparse linear systems."/>
+        <keyword name="tfqmr" link="6_iterative_solvers/tfqmr.html" description="Transpose-free quasi-minimal residual method."/>
       </section>
       <section name="Preconditioners">
         <chapter_description>

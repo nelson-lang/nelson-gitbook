@@ -9,17 +9,17 @@ Convolution circulaire.
 
 ## 📥 Argument d'entrée
 
-- A, B - vecteurs d'entree.
-- N - longueur de convolution, entiere positive.
+- A, B - vecteurs d'entrée.
+- N - longueur de convolution, entière positive.
 
 ## 📤 Argument de sortie
 
-- Y - resultat de convolution circulaire.
+- Y - résultat de convolution circulaire.
 
 ## 📄 Description
 
 
-<b>cconv</b> calcule une convolution circulaire a l'aide de FFT.
+<b>cconv</b> calcule une convolution circulaire à l'aide de FFT.
 
 ## 💡 Exemple
 

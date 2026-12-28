@@ -11,7 +11,7 @@ Filtrage FIR auxiliaire.
 == Argument d'entrée
 
 / B: coefficients FIR.
-/ X: signal ou matrice d'entree.
+/ X: signal ou matrice d'entrée.
 
 == Argument de sortie
 
@@ -19,7 +19,7 @@ Filtrage FIR auxiliaire.
 
 == Description
 
-#strong[fftfilt]; retourne les premiers length(X) echantillons de la convolution entre B et X. Les matrices sont filtrees colonne par colonne.
+#strong[fftfilt]; retourne les premiers length(X) échantillons de la convolution entre B et X. Les matrices sont filtrées colonne par colonne.
 
 
 == Exemple

@@ -4,7 +4,7 @@
 <p align="center">
 <img src="foh.svg" width="192"/>
 </p>
-Maintien d ordre un pour valeurs d entree echantillonnees.
+Maintien d ordre un pour valeurs d entrée échantillonnées.
 
 ## 📝 Syntaxe
 
@@ -12,63 +12,63 @@ Maintien d ordre un pour valeurs d entree echantillonnees.
 
 ## 📥 Argument d'entrée
 
-- input ports - 1 port(s) d entree declare(s).
+- input ports - 1 port(s) d entrée déclare(s).
 
 ## 📤 Argument de sortie
 
-- output ports - 1 port(s) de sortie declare(s).
+- output ports - 1 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
 
-Maintien d ordre un pour valeurs d entree echantillonnees. 
+Maintien d ordre un pour valeurs d entrée échantillonnées. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs discrets | 
+| Bibliothèque | Blocs discrets | 
 | Type | <code>foh</code> | 
-| Libelle | FOH | 
+| Libellé | FOH | 
 
   
 
 <b>Description</b> 
 
-Maintien d ordre un pour valeurs d entree echantillonnees. 
+Maintien d ordre un pour valeurs d entrée échantillonnées. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique lu par le bloc. | left | x=0, y=40 | 
+| Port\_1 | Signal numérique lu par le bloc. | left | x=0, y=40 | 
 
  
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | right | x=80, y=40 | 
+| Port\_1 | Signal numérique produit par le bloc. | right | x=80, y=40 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
-| <code>ts</code> | 0.1 | 
+| <code>SampleTime</code> | 0.1 | 
 
  
 
-<b>Cles de l inspecteur</b> 
+<b>Clés de l inspecteur</b> 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
-- <code>ts</code> 
+- <code>SampleTime</code> 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
@@ -76,29 +76,29 @@ Ces cles serialisees sont exposees par l inspecteur du bloc.
 | Famille | Blocs discrets | 
 | Taille graphique | 80 x 80 | 
 | Phases | INIT, OUTPUT, UPDATE | 
-| Traversee directe | voir Algorithmes | 
-| Etat ou historique interne | oui | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | voir Algorithmes | 
+| État ou historique interne | oui | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- INIT efface les echantillons precedent/courant et planifie l echantillonnage. 
-- OUTPUT emet la sortie maintenue interpolee. UPDATE echantillonne l entree a ts. 
-- ts est contraint a au moins 0.001. 
+- INIT efface les échantillons précédent/courant et planifie l échantillonnage. 
+- OUTPUT émet la sortie maintenue interpolée. UPDATE échantillonne l entrée a SampleTime. 
+- SampleTime : -1 (hérité) et 0 (continu) échantillonnent au pas de base, inf (constant) échantillonne une fois puis maintient ; il n'y a pas de borne inférieure. 
 
-<b>Equation ou regle</b> 
+<b>Équation ou règle</b> 
 
 linear interpolation between sampled values 
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/discrete/library.json`
  
@@ -109,7 +109,7 @@ Generation de code : prise en charge pour C et Rust.
 
 ## 🔗 Voir aussi
 
-[zoh](../../nflow_blocks/discrete/zoh.md), [unitDelay](../../nflow_blocks/discrete/unitDelay.md).
+[ZeroOrderHold](../../nflow_blocks/discrete/ZeroOrderHold.md), [UnitDelay](../../nflow_blocks/discrete/UnitDelay.md).
 
 ## 🕔 Historique
 

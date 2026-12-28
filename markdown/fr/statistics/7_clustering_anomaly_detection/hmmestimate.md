@@ -1,6 +1,6 @@
 # hmmestimate
 
-Estime les probabilites d'un modele de Markov cache discret avec etats connus.
+Estime les probabilités d'un modèle de Markov cache discret avec états connus.
 
 ## 📝 Syntaxe
 
@@ -10,7 +10,7 @@ Estime les probabilites d'un modele de Markov cache discret avec etats connus.
 ## 📄 Description
 
 
-<b>hmmestimate</b> estime les matrices de transition et d'emission a partir d'une sequence de symboles et d'un chemin d'etats connu.
+<b>hmmestimate</b> estime les matrices de transition et d'émission à partir d'une séquence de symboles et d'un chemin d'états connu.
 
 Les arguments nom-valeur incluent NStates, NSymbols, PseudoTransitions et PseudoEmissions.
 

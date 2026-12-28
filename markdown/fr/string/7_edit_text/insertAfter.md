@@ -1,6 +1,6 @@
 # insertAfter
 
-Insere du texte apres une limite.
+Insère du texte après une limite.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Insere du texte apres une limite.
 ## 📄 Description
 
 
-<b>insertAfter</b> Insere du texte apres une limite.
+<b>insertAfter</b> Insère du texte après une limite.
 
 ## 💡 Exemple
 

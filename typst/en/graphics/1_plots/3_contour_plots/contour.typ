@@ -40,6 +40,8 @@ Contour plot of matrix
 
  See #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.contour.properties>)[contour properties]; for the complete property list.
 
+ The axes keep their limits tight to the data: #strong[XLimitMethod];, #strong[YLimitMethod]; and #strong[ZLimitMethod]; are set to #strong[tight];, and the limits span the grid of the data, not only the lines drawn.
+
 
 == Examples
 

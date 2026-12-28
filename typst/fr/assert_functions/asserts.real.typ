@@ -2,7 +2,7 @@
 
 = asserts.real <assert_functions:asserts.real>
 
-Verifie qu'une valeur est reelle.
+Vérifie qu'une valeur est réelle.
 
 == Syntaxe
 
@@ -11,18 +11,18 @@ Verifie qu'une valeur est reelle.
 
 == Argument d'entrée
 
-/ value: Valeur a tester.
+/ value: Valeur à tester.
 
 == Argument de sortie
 
-/ res: true si l'assertion reussit, false sinon.
-/ msg: message d'echec de l'assertion, vide en cas de succes.
+/ res: true si l'assertion réussit, false sinon.
+/ msg: message d'échec de l'assertion, vide en cas de succès.
 
 == Description
 
-L'assertion reussit lorsque value n'a pas de partie complexe.
+L'assertion réussit lorsque value n'a pas de partie complexe.
 
- Les diagnostics incluent la classe et les dimensions calculees.
+ Les diagnostics incluent la classe et les dimensions calculées.
 
 
 == Exemples

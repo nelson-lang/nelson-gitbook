@@ -24,7 +24,9 @@ Product of array elements.
 ## 📄 Description
 
 
-<b>R = prod(M)</b> returns the product of the array elements of M.
+<b>R = prod(M)</b> returns the product of the array elements of M. 
+
+With <b>'native'</b>, integer values are multiplied in their own class, in index order, and each partial product saturates to the range of that class: <b>prod(int8([100 2 -1]), 'native')</b> returns -127.
 
 ## 💡 Example
 

@@ -2,7 +2,7 @@
 
 = istimeseries <time:5_query_date_time_arrays.istimeseries>
 
-Determine si l entree est un objet timeseries.
+Détermine si l entrée est un objet timeseries.
 
 == Syntaxe
 
@@ -10,15 +10,15 @@ Determine si l entree est un objet timeseries.
 
 == Argument d'entrée
 
-/ value: Valeur d entree.
+/ value: Valeur d entrée.
 
 == Argument de sortie
 
-/ tf: Resultat logique.
+/ tf: Résultat logique.
 
 == Description
 
-#strong[istimeseries]; retourne true lorsque l entree est un objet timeseries.
+#strong[istimeseries]; retourne true lorsque l entrée est un objet timeseries.
 
 
 == Exemple

@@ -30,3 +30,4 @@
   - #nlink(<stream_manager:stdin>)[stdin]
   - #nlink(<stream_manager:stdout>)[stdout]
   - #nlink(<stream_manager:textscan>)[textscan]
+  - #nlink(<stream_manager:writelines>)[writelines]

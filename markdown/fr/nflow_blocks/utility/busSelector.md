@@ -1,10 +1,10 @@
-# busSelector
+# BusSelector
 
 Extrait des membres d’un bus par chemin.
 
 ## 📝 Syntaxe
 
-- Block type: busSelector
+- Block type: BusSelector
 
 ## 📥 Argument d'entrée
 
@@ -23,7 +23,7 @@ Extrait des membres d’un bus par chemin.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Blocs utilitaires | 
-| Type | <code>busSelector</code> | 
+| Type | <code>BusSelector</code> | 
 | Label | Bus Selector | 
 
  
@@ -38,18 +38,18 @@ La page décrit le comportement runtime natif observé dans les sources C++ du m
 
 <b>Sources d’implémentation</b> 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/routing/busSelector.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/routing/BusSelector.cpp`
 
 
 
 ## 🔗 Voir aussi
 
-[busCreator](../../nflow_blocks/utility/busCreator.md), [demux](../../nflow_blocks/utility/demux.md).
+[BusCreator](../../nflow_blocks/utility/BusCreator.md), [Demux](../../nflow_blocks/utility/Demux.md).
 
 ## 🕔 Historique
 

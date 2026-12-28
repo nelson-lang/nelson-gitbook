@@ -9,14 +9,14 @@ Solveur EDO non raide bas ordre.
 ## 📄 Description
 
 
-<b>ode23</b> resout un probleme a valeur initiale avec le moteur adaptatif partage. 
+<b>ode23</b> résout un problème a valeur initiale avec le moteur adaptatif partagé. 
 
-| Element | Details | 
+| Élément | Détails | 
 | --- | --- | 
-| Forme du probleme | **y' = f(t,y)**, avec valeur initiale **y0**. | 
-| Entrees | **odefun**, **tspan**, **y0**, et options creees avec **odeset**. | 
+| Forme du problème | **y' = f(t,y)**, avec valeur initiale **y0**. | 
+| Entrées | **odefun**, **tspan**, **y0**, et options créées avec **odeset**. | 
 | Sorties | **[t,y]** pour les tableaux ou **sol** pour une structure compatible avec **deval** et **odextend**. | 
-| Evenements | Les options **Events** renseignent **te**, **ye** et **ie** ou les champs **xe**, **ye** et **ie** de la structure. | 
+| Événements | Les options **Events** renseignent **te**, **ye** et **ie** ou les champs **xe**, **ye** et **ie** de la structure. | 
 
 
 

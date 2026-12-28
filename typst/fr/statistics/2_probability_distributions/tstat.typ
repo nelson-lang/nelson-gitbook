@@ -10,7 +10,7 @@ Moyenne et variance Student t
 
 == Argument d'entrée
 
-/ nu: scalaire positif ou tableau : degres de liberte.
+/ nu: scalaire positif ou tableau : degrés de liberté.
 
 == Argument de sortie
 

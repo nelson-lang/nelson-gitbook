@@ -2,7 +2,7 @@
 
 = clearpoints <graphics:1_plots.8_animation.clearpoints>
 
-Effacer les points d'une ligne animee.
+Effacer les points d'une ligne animée.
 
 == Syntaxe
 
@@ -14,7 +14,7 @@ Effacer les points d'une ligne animee.
 
 == Description
 
-#strong[clearpoints]; supprime toutes les coordonnees stockees dans une ligne animee et rafraichit la figure parente.
+#strong[clearpoints]; supprime toutes les coordonnées stockées dans une ligne animée et rafraîchit la figure parente.
 
 
 == Exemple

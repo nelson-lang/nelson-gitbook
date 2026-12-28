@@ -43,6 +43,10 @@ Remove variable from workspace.
 
  #strong[clear classes]; removes live classdef variables and reloads classdef definitions from disk on the next use.
 
+ #strong[clear]; with a name containing #strong[\*]; or #strong[?]; removes all the matching variables. A name that matches nothing is ignored.
+
+ #strong[clear +pkg\/name]; reloads the package function pkg.name from disk on the next call.
+
 
 == Examples
 

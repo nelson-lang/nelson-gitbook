@@ -2,7 +2,7 @@
 
 = timeseries.plus <time:8_timeseries.timeseries.plus>
 
-Ajoute des donnees timeseries.
+Ajoute des données timeseries.
 
 == Syntaxe
 
@@ -16,11 +16,11 @@ Ajoute des donnees timeseries.
 
 == Argument de sortie
 
-/ tsOut: Objet timeseries resultant.
+/ tsOut: Objet timeseries résultant.
 
 == Description
 
-#strong[plus]; Ajoute les valeurs de donnees et preserve l'axe temporel d'une entree timeseries.
+#strong[plus]; Ajoute les valeurs de données et préserve l'axe temporel d'une entrée timeseries.
 
 
 == Exemple

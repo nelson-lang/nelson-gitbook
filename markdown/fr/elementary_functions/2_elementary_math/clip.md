@@ -8,22 +8,22 @@ Limiter des valeurs a un intervalle.
 
 ## 📥 Argument d'entrée
 
-- X - un tableau numerique ou logique.
-- lowerBound - un scalaire numerique : borne inferieure de l'intervalle.
-- upperBound - un scalaire numerique : borne superieure de l'intervalle.
+- X - un tableau numérique ou logique.
+- lowerBound - un scalaire numérique : borne inférieure de l'intervalle.
+- upperBound - un scalaire numérique : borne supérieure de l'intervalle.
 
 ## 📤 Argument de sortie
 
-- Y - le tableau limite, de meme taille que X.
+- Y - le tableau limite, de même taille que X.
 
 ## 📄 Description
 
 
 <b>clip</b> limite les valeurs de <b>X</b> a l'intervalle <b>[lowerBound, upperBound]</b>. 
 
-Les valeurs inferieures a <b>lowerBound</b> sont fixees a <b>lowerBound</b> et les valeurs superieures a <b>upperBound</b> sont fixees a <b>upperBound</b>. 
+Les valeurs inférieures à <b>lowerBound</b> sont fixées a <b>lowerBound</b> et les valeurs supérieures à <b>upperBound</b> sont fixées a <b>upperBound</b>. 
 
-Les valeurs <b>NaN</b> d'une entree en virgule flottante sont preservees.
+Les valeurs <b>NaN</b> d'une entrée en virgule flottante sont préservées.
 
 ## 💡 Exemple
 

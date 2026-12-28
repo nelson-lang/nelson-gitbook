@@ -2,7 +2,7 @@
 
 = isdatetime <time:5_query_date_time_arrays.isdatetime>
 
-Teste si une entree est un tableau datetime.
+Teste si une entrée est un tableau datetime.
 
 == Syntaxe
 
@@ -18,7 +18,7 @@ Teste si une entree est un tableau datetime.
 
 == Description
 
-Teste si une entree est un tableau datetime.
+Teste si une entrée est un tableau datetime.
 
  Utilisez isdatetime pour tester le type avant d appeler des fonctions propres a datetime comme datenum, dateshift, tzoffset ou isnat.
 

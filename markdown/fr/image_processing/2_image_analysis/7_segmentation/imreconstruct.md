@@ -9,9 +9,9 @@ Effectue une reconstruction morphologique par dilatation.
 
 ## 📥 Argument d'entrée
 
-- marker - Image marqueur. Les valeurs doivent etre inferieures ou egales aux valeurs de mask.
-- mask - Image masque de meme taille que marker.
-- conn - Connectivite, soit 4, 8, ou une matrice 3-by-3 equivalente.
+- marker - Image marqueur. Les valeurs doivent être inférieures ou égales aux valeurs de mask.
+- mask - Image masque de même taille que marker.
+- conn - Connectivité, soit 4, 8, ou une matrice 3-by-3 équivalente.
 
 ## 📤 Argument de sortie
 
@@ -20,7 +20,7 @@ Effectue une reconstruction morphologique par dilatation.
 ## 📄 Description
 
 
-imreconstruct dilate marker de facon repetee sous la contrainte de mask jusqu'a stabilite. La fonction prend en charge les images 2-D reelles finies en niveaux de gris ou binaires.
+imreconstruct dilate marker de façon répétée sous la contrainte de mask jusqu'a stabilité. La fonction prend en charge les images 2-D réelles finies en niveaux de gris ou binaires.
 
 ## 💡 Exemple
 

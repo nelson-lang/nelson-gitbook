@@ -4,7 +4,7 @@
 <p align="center">
 <img src="impulse.svg" width="72"/>
 </p>
-Produit une impulsion a un instant configure.
+Produit une impulsion a un instant configuré.
 
 ## 📝 Syntaxe
 
@@ -12,57 +12,57 @@ Produit une impulsion a un instant configure.
 
 ## 📤 Argument de sortie
 
-- output ports - 1 port(s) de sortie declare(s).
+- output ports - 1 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
 
-Produit une impulsion a un instant configure. 
+Produit une impulsion a un instant configuré. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs sources | 
+| Bibliothèque | Blocs sources | 
 | Type | <code>impulse</code> | 
-| Libelle | Impulse | 
+| Libellé | Impulse | 
 
   
 
 <b>Description</b> 
 
-Produit une impulsion a un instant configure. 
+Produit une impulsion a un instant configuré. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-Ce bloc ne declare aucune entree. 
+Ce bloc ne déclare aucune entrée. 
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | right | x=80, y=40 | 
+| Port\_1 | Signal numérique produit par le bloc. | right | x=80, y=40 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
-| <code>time</code> | 0 | 
-| <code>amp</code> | 1 | 
+| <code>Time</code> | 0 | 
+| <code>Amplitude</code> | 1 | 
 
  
 
-<b>Cles de l inspecteur</b> 
+<b>Clés de l inspecteur</b> 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
-- <code>time</code> 
-- <code>amp</code> 
+- <code>Time</code> 
+- <code>Amplitude</code> 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
@@ -70,28 +70,28 @@ Ces cles serialisees sont exposees par l inspecteur du bloc.
 | Famille | Blocs sources | 
 | Taille graphique | 80 x 80 | 
 | Phases | OUTPUT | 
-| Traversee directe | voir Algorithmes | 
-| Etat ou historique interne | non observe dans le code documente | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | voir Algorithmes | 
+| État ou historique interne | non observé dans le code documente | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- Bloc OUTPUT sans entree. 
-- La sortie vaut amp lorsque abs(t - time) <= dt / 2, sinon 0. 
+- Bloc OUTPUT sans entrée. 
+- La sortie vaut Amplitude lorsque abs(t - Time) <= dt / 2, sinon 0. 
 
-<b>Equation ou regle</b> 
-$$y = \begin{cases} amp, & t \approx time \\ 0, & \mathrm{otherwise} \end{cases}$$
+<b>Équation ou règle</b> 
+$$y = \begin{cases} Amplitude, & t \approx Time \\ 0, & \mathrm{otherwise} \end{cases}$$
  
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/source/library.json`
  
@@ -102,7 +102,7 @@ Generation de code : prise en charge pour C et Rust.
 
 ## 🔗 Voir aussi
 
-[step](../../nflow_blocks/source/step.md), [constant](../../nflow_blocks/source/constant.md).
+[Step](../../nflow_blocks/source/Step.md), [Constant](../../nflow_blocks/source/Constant.md).
 
 ## 🕔 Historique
 

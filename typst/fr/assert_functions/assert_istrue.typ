@@ -13,19 +13,19 @@ Nom historique de asserts.istrue.
 
 == Argument d'entrée
 
-/ condition: Scalaire ou tableau logique a tester. Chaque entree doit etre true.
-/ message: Message d'echec personnalise optionnel.
+/ condition: Scalaire ou tableau logique à tester. Chaque entrée doit être true.
+/ message: Message d'échec personnalisé optionnel.
 
 == Argument de sortie
 
-/ res: true si l'assertion reussit, false sinon.
-/ msg: Message d'echec de l'assertion, vide en cas de succes.
+/ res: true si l'assertion réussit, false sinon.
+/ msg: Message d'échec de l'assertion, vide en cas de succès.
 
 == Description
 
-#strong[assert\_istrue]; est conservee pour compatibilite.
+#strong[assert\_istrue]; est conservée pour compatibilité.
 
- Pour la documentation complete, utiliser #nlink(<assert_functions:asserts.istrue>)[asserts.istrue];.
+ Pour la documentation complète, utiliser #nlink(<assert_functions:asserts.istrue>)[asserts.istrue];.
 
 
 == Exemples
@@ -53,7 +53,7 @@ asserts.istrue(true);
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
-  [2.0.0], [documentee comme nom historique de asserts.istrue],
+  [2.0.0], [documentée comme nom historique de asserts.istrue],
 )
 
 // Auteur: Allan CORNET

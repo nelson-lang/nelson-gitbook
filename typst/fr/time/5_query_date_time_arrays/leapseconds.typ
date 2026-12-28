@@ -2,7 +2,7 @@
 
 = leapseconds <time:5_query_date_time_arrays.leapseconds>
 
-Renvoie les donnees de secondes intercalaires disponibles pour le module time.
+Renvoie les données de secondes intercalaires disponibles pour le module time.
 
 == Syntaxe
 
@@ -10,17 +10,17 @@ Renvoie les donnees de secondes intercalaires disponibles pour le module time.
 
 == Argument d'entrée
 
-/ inputs: Aucun argument d entree.
+/ inputs: Aucun argument d entrée.
 
 == Argument de sortie
 
-/ output: Un tableau contenant les donnees de secondes intercalaires; actuellement vide lorsqu aucune table n est embarquee.
+/ output: Un tableau contenant les données de secondes intercalaires; actuellement vide lorsqu aucune table n est embarquée.
 
 == Description
 
-Renvoie les donnees de secondes intercalaires disponibles pour le module time.
+Renvoie les données de secondes intercalaires disponibles pour le module time.
 
- La fonction est presente pour completer l API date et heure. Le sous-ensemble timezone embarque actuel ne contient pas d enregistrements de secondes intercalaires.
+ La fonction est présenté pour compléter l API date et heure. Le sous-ensemble timezone embarque actuel ne contient pas d enregistrements de secondes intercalaires.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

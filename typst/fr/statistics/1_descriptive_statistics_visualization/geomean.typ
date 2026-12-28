@@ -2,7 +2,7 @@
 
 = geomean <statistics:1_descriptive_statistics_visualization.geomean>
 
-Moyenne geometrique d'un jeu de donnees.
+Moyenne géométrique d'un jeu de données.
 
 == Syntaxe
 
@@ -14,9 +14,9 @@ Moyenne geometrique d'un jeu de donnees.
 
 == Description
 
-#strong[geomean]; calcule la moyenne geometrique de donnees numeriques.
+#strong[geomean]; calcule la moyenne géométrique de données numériques.
 
- Par defaut, les valeurs #strong[NaN]; sont incluses. Utiliser #strong[omitnan]; pour les ignorer.
+ Par défaut, les valeurs #strong[NaN]; sont incluses. Utiliser #strong[omitnan]; pour les ignorer.
 
 
 == Exemple

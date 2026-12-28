@@ -67,7 +67,7 @@ See <b>For / While Iterator subsystems</b> for the full loop semantics.
 
 ## 🔗 See also
 
-[iteratorNumber](../../nflow_blocks/utility/iteratorNumber.md), [subsystem](../../nflow_blocks/utility/subsystem.md).
+[iteratorNumber](../../nflow_blocks/utility/iteratorNumber.md), [SubSystem](../../nflow_blocks/utility/SubSystem.md).
 
 ## 🕔 History
 

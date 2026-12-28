@@ -39,11 +39,11 @@ TB = addvars(TA, X, 'After', varName)
 </tr>
 <tr>
 <td class="param-name">TA</td>
-<td>Table ou timetable d'entree.</td>
+<td>Table ou timetable d'entrée.</td>
 </tr>
 <tr>
 <td class="param-name">X, X1, ... , XN</td>
-<td>Donnees de variables a ajouter. Chaque variable doit avoir le meme nombre de lignes que <b>TA</b>.</td>
+<td>Données de variables à ajouter. Chaque variable doit avoir le même nombre de lignes que <b>TA</b>.</td>
 </tr>
 <tr>
 <td class="param-name">names</td>
@@ -51,7 +51,7 @@ TB = addvars(TA, X, 'After', varName)
 </tr>
 <tr>
 <td class="param-name">varName</td>
-<td>Variable de reference utilisee avec <b>Before</b> ou <b>After</b>.</td>
+<td>Variable de référence utilisée avec <b>Before</b> ou <b>After</b>.</td>
 </tr>
 </table>
 </div>
@@ -65,7 +65,7 @@ TB = addvars(TA, X, 'After', varName)
 </tr>
 <tr>
 <td class="param-name">TB</td>
-<td>Table ou timetable avec variables ajoutees.</td>
+<td>Table ou timetable avec variables ajoutées.</td>
 </tr>
 </table>
 </div>
@@ -73,16 +73,16 @@ TB = addvars(TA, X, 'After', varName)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>addvars</b> ajoute une ou plusieurs variables et met a jour <b>T.Properties.VariableNames</b>.</p>
-    <p>Les nouvelles variables sont ajoutees a la fin par defaut. Utilisez <b>Before</b> ou <b>After</b> pour choisir la position.</p>
-    <p>Pour une timetable, les temps des lignes et les proprietes de la timetable sont conserves.</p>
+    <p><b>addvars</b> ajoute une ou plusieurs variables et met à jour <b>T.Properties.VariableNames</b>.</p>
+    <p>Les nouvelles variables sont ajoutées à la fin par défaut. Utilisez <b>Before</b> ou <b>After</b> pour choisir la position.</p>
+    <p>Pour une timetable, les temps des lignes et les propriétés de la timetable sont conservés.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Ajouter une variable a la fin d'une table</div>
+<div class="example-title">Ajouter une variable à la fin d'une table</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">T = table([1; 2], 'VariableNames', {'A'});
 T = addvars(T, [3; 4], 'NewVariableNames', {'B'})</code></pre>

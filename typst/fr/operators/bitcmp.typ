@@ -22,7 +22,9 @@ Complément bit à bit.
 
 #strong[r \= bitcmp(A)]; renvoie le complément bit à bit de #strong[A];, la largeur étant donnée par la classe entière de #strong[A];.
 
- Lorsque #strong[A]; est un double, fournissez #strong[assumedtype]; (par exemple #strong['uint8'];) pour fixer la largeur en bits ; le résultat reste double.
+ Lorsque #strong[A]; est un double, ses valeurs sont lues comme #strong[uint64]; sauf si #strong[assumedtype]; (par exemple #strong['uint8'];) fixe une autre classe entière ; le résultat reste double.
+
+ Les entrées single et logiques ne sont pas acceptées.
 
 
 == Exemple

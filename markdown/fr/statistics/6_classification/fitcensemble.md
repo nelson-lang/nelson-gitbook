@@ -12,9 +12,9 @@ Ajuste un classifieur d'ensemble.
 ## 📄 Description
 
 
-<b>fitcensemble</b> cree un objet <b>ClassificationEnsemble</b> a partir de predicteurs numeriques <b>X</b> et d'etiquettes de classes <b>Y</b>. 
+<b>fitcensemble</b> crée un objet <b>ClassificationEnsemble</b> à partir de prédicteurs numériques <b>X</b> et d'étiquettes de classes <b>Y</b>. 
 
-L'implementation actuelle prend en charge les ensembles <b>Bag</b> d'apprenants arbre. Les arguments nom-valeur incluent <b>ClassNames</b>, <b>Method</b>, <b>Learners</b>, <b>NumLearningCycles</b>, <b>MaxNumSplits</b>, <b>MinLeafSize</b> et <b>MinParentSize</b>.
+L'implémentation actuelle prend en charge les ensembles <b>Bag</b> d'apprenants arbre. Les arguments nom-valeur incluent <b>ClassNames</b>, <b>Method</b>, <b>Learners</b>, <b>NumLearningCycles</b>, <b>MaxNumSplits</b>, <b>MinLeafSize</b> et <b>MinParentSize</b>.
 
 ## 💡 Exemple
 

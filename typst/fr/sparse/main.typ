@@ -11,20 +11,23 @@ Le module Type Sparse fournit des outils pour créer et manipuler des matrices c
 == Functions
 
 - #nlink(<sparse:IJV>)[IJV]: Retourne les triplets I,J,V d'une matrice sparse.
+- #nlink(<sparse:colperm>)[colperm]: Permutation de colonnes triée par nombre de non-zéros.
+- #nlink(<sparse:dmperm>)[dmperm]: Décomposition de Dulmage-Mendelsohn.
 - #nlink(<sparse:full>)[full]: Conversion de matrice sparse vers pleine.
 - #nlink(<sparse:nnz>)[nnz]: Retourne le nombre d'éléments non nuls.
-- #nlink(<sparse:nonzeros>)[nonzeros]: Elements non nuls d'une matrice.
+- #nlink(<sparse:nonzeros>)[nonzeros]: Éléments non nuls d'une matrice.
 - #nlink(<sparse:nzmax>)[nzmax]: Taille réservée pour les éléments non nuls.
-- #nlink(<sparse:spalloc>)[spalloc]: Cree une matrice sparse avec stockage reserve.
+- #nlink(<sparse:spalloc>)[spalloc]: Crée une matrice sparse avec stockage réserve.
 - #nlink(<sparse:sparse>)[sparse]: Définition de matrice sparse.
-- #nlink(<sparse:spaugment>)[spaugment]: Construit une matrice sparse augmentee pour les moindres carres.
-- #nlink(<sparse:spconvert>)[spconvert]: Convertit des donnees indexees en matrice sparse.
-- #nlink(<sparse:spdiags>)[spdiags]: Extrait ou cree les diagonales d'une matrice sparse.
+- #nlink(<sparse:spaugment>)[spaugment]: Construit une matrice sparse augmentée pour les moindres carrés.
+- #nlink(<sparse:spconvert>)[spconvert]: Convertit des données indexées en matrice sparse.
+- #nlink(<sparse:spdiags>)[spdiags]: Extrait ou crée les diagonales d'une matrice sparse.
 - #nlink(<sparse:speye>)[speye]: Matrice identité sparse.
-- #nlink(<sparse:spfun>)[spfun]: Applique une fonction aux elements non nuls d'une matrice sparse.
+- #nlink(<sparse:spfun>)[spfun]: Applique une fonction aux éléments non nuls d'une matrice sparse.
 - #nlink(<sparse:spones>)[spones]: Remplace les éléments non nuls d'une matrice sparse par des uns.
 - #nlink(<sparse:sprand>)[sprand]: Matrice sparse aléatoire à distribution uniforme.
 - #nlink(<sparse:sprandn>)[sprandn]: Matrice sparse aléatoire à distribution normale.
+- #nlink(<sparse:sprandsym>)[sprandsym]: Matrice creuse symétrique aléatoire.
 - #nlink(<sparse:sprank>)[sprank]: Rang structurel d'une matrice.
 - #nlink(<sparse:symrcm>)[symrcm]: Permutation Reverse Cuthill-McKee.
 
@@ -32,6 +35,10 @@ Le module Type Sparse fournit des outils pour créer et manipuler des matrices c
 #nested[
 #pagebreak(weak: true)
 #include "IJV.typ"
+#pagebreak(weak: true)
+#include "colperm.typ"
+#pagebreak(weak: true)
+#include "dmperm.typ"
 #pagebreak(weak: true)
 #include "full.typ"
 #pagebreak(weak: true)
@@ -60,6 +67,8 @@ Le module Type Sparse fournit des outils pour créer et manipuler des matrices c
 #include "sprand.typ"
 #pagebreak(weak: true)
 #include "sprandn.typ"
+#pagebreak(weak: true)
+#include "sprandsym.typ"
 #pagebreak(weak: true)
 #include "sprank.typ"
 #pagebreak(weak: true)

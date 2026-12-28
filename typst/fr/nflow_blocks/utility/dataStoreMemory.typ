@@ -1,19 +1,19 @@
 #import "../nelson_help.typ": *
 
-= dataStoreMemory <nflow_blocks:utility.dataStoreMemory>
+= DataStoreMemory <nflow_blocks:utility.DataStoreMemory>
 
 
-#block-icon(image("dataStoreMemory.svg"))
+#block-icon(image("DataStoreMemory.svg"))
 
-Declare une memoire scalaire nommee partagee dans tout le modele (valeur initiale).
+Déclare une mémoire nommée partagée sans fil dans son niveau et les niveaux inférieurs (valeur initiale).
 
 == Syntaxe
 
-- #raw("Type de bloc : dataStoreMemory");
+- #raw("Type de bloc : DataStoreMemory");
 
 == Argument d'entrée
 
-/ ports d entree: Aucun port d entree (ce bloc n en a aucun).
+/ ports d'entrée: Aucun port d entrée (ce bloc n en a aucun).
 
 == Argument de sortie
 
@@ -21,63 +21,65 @@ Declare une memoire scalaire nommee partagee dans tout le modele (valeur initial
 
 == Description
 
-Declare une memoire scalaire nommee partagee dans tout le modele (valeur initiale).
+Déclare une mémoire nommée partagée sans fil dans son niveau et les niveaux inférieurs (valeur initiale).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Utilitaires], 
-  [Type], [#raw("dataStoreMemory");], 
-  [Libelle], [Data Store Memory], 
+  [Bibliothèque], [Utilitaires], 
+  [Type], [#raw("DataStoreMemory");], 
+  [Libellé], [Data Store Memory], 
 )
   #strong[Description];
 
- Declare une memoire scalaire nommee (#raw("DataStoreName");) avec une #raw("InitialValue");, sans aucun fil. La memoire est ecrite par des blocs #raw("dataStoreWrite"); et lue par des blocs #raw("dataStoreRead"); referencant le meme nom, permettant une communication a l'echelle du modele sans lignes de routage. Le magasin est une map par thread re-initialisee a chaque run par l'INIT de ce bloc.
+ Déclare une mémoire nommée (#raw("DataStoreName");) avec une #raw("InitialValue");, sans aucun fil. La mémoire est écrite par des blocs #raw("DataStoreWrite"); et lue par des blocs #raw("DataStoreRead"); qui référencent le même nom.
 
- Natif seulement ; scalaire. Les lectures voient l'ecriture du pas precedent (latence d'un pas, comme un retard unitaire).
+ Portée : une mémoire est visible dans le niveau (modèle ou sous-système) où elle est placée et dans tous les niveaux inférieurs. Un #raw("DataStoreRead"); ou un #raw("DataStoreWrite"); utilise la mémoire de ce nom la plus proche en remontant la hiérarchie : une mémoire déclarée dans un sous-système masque une mémoire du même nom déclarée au-dessus. Deux mémoires du même nom dans le même niveau sont une erreur (#raw("dataStoreDuplicate");).
+
+ #raw("InitialValue"); est un nombre ou un vecteur : son nombre d'éléments fixe la largeur de la mémoire et de chacune de ses lectures et écritures. Une valeur qui n'est ni un nombre ni une liste de nombres est une erreur.
+
+ Toutes les écritures d'une mémoire s'exécutent avant toutes ses lectures dans le même pas : une lecture renvoie la valeur écrite dans ce pas.
 
  #strong[Ports];
 
- Ce bloc n'a aucun port d'entree.
+ Ce bloc n'a aucun port d'entrée.
 
  Ce bloc n'a aucun port de sortie.
 
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
+  table.header([Paramètre], [Valeur par défaut], ),
   [#raw("DataStoreName");], [A], 
   [#raw("InitialValue");], [0], 
 )
- #strong[Caracteristiques du bloc];
+ #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [dataStoreMemory], 
+  [Type de bloc], [DataStoreMemory], 
   [Famille], [Utilitaires], 
   [Taille rendue], [70 x 60], 
   [Phases], [INIT], 
-  [Etat interne ou historique], [non], 
-  [Type de donnees du signal], [valeurs numeriques double], 
+  [État interne ou historique], [non], 
+  [Type de données du signal], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- INIT : store\[DataStoreName\] \= InitialValue. Le bloc n'a pas de ports. #strong[Capacites etendues];
+- INIT : store\[mémoire\] \= InitialValue (scalaire ou vecteur). Le bloc n'a pas de ports. #strong[Capacités étendues];
 
- Execution native seulement (ce bloc n'est pas genere en code).
+ #strong[Sources d implémentation];
 
- #strong[Sources d implementation];
-
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust. Chaque mémoire devient un champ d'état #raw("ds_<nom>"); ; une mémoire déclarée dans un sous-système porte le chemin de son sous-système dans le nom du champ (par exemple #raw("ds_M_sub");), et une mémoire vectorielle donne un champ par élément (#raw("ds_V__e0");, #raw("ds_V__e1");, ...).
 
  
 
@@ -90,10 +92,10 @@ Declare une memoire scalaire nommee partagee dans tout le modele (valeur initial
 
 == Exemple
 
-Declarer la memoire 'M', y ecrire une rampe et la relire avec une latence d'un pas.
+Déclarer la mémoire 'M', y écrire une rampe et la relire dans le même pas.
 
 ``````matlab
-d.blocks={ struct('id','mem','type','dataStoreMemory','inputs',0,'outputs',0,'params',struct('DataStoreName','M','InitialValue',0)), struct('id','r','type','ramp','inputs',0,'outputs',1,'params',struct('slope',1)), struct('id','wr','type','dataStoreWrite','inputs',1,'outputs',0,'params',struct('DataStoreName','M')), struct('id','rd','type','dataStoreRead','inputs',0,'outputs',1,'params',struct('DataStoreName','M')), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','mem','type','DataStoreMemory','inputs',0,'outputs',0,'params',struct('DataStoreName','M','InitialValue',0)), struct('id','r','type','Ramp','inputs',0,'outputs',1,'params',struct('slope',1)), struct('id','wr','type','DataStoreWrite','inputs',1,'outputs',0,'params',struct('DataStoreName','M')), struct('id','rd','type','DataStoreRead','inputs',0,'outputs',1,'params',struct('DataStoreName','M')), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','r','to','wr','fromIndex',0,'toIndex',0), struct('from','rd','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=1.0; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -102,7 +104,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == Voir aussi
 
-#nlink(<nflow_blocks:utility.dataStoreWrite>)[dataStoreWrite];, #nlink(<nflow_blocks:utility.dataStoreRead>)[dataStoreRead];.
+#nlink(<nflow_blocks:utility.DataStoreWrite>)[DataStoreWrite];, #nlink(<nflow_blocks:utility.DataStoreRead>)[DataStoreRead];.
 
 == Historique
 
@@ -110,6 +112,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [portée par niveau (mémoire la plus proche en remontant la hiérarchie), erreur de nom en double, mémoires vectorielles],
 )
 
 // Auteur: Allan CORNET

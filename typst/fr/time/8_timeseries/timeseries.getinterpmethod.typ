@@ -2,7 +2,7 @@
 
 = timeseries.getinterpmethod <time:8_timeseries.timeseries.getinterpmethod>
 
-Renvoie le nom de la methode d'interpolation.
+Renvoie le nom de la méthode d'interpolation.
 
 == Syntaxe
 
@@ -10,15 +10,15 @@ Renvoie le nom de la methode d'interpolation.
 
 == Argument d'entrée
 
-/ ts: Objet timeseries en entree.
+/ ts: Objet timeseries en entrée.
 
 == Argument de sortie
 
-/ method: Nom de la methode d'interpolation.
+/ method: Nom de la méthode d'interpolation.
 
 == Description
 
-#strong[getinterpmethod]; Lit la methode d'interpolation stockee dans ts.DataInfo.Interpolation.
+#strong[getinterpmethod]; Lit la méthode d'interpolation stockée dans ts.DataInfo.Interpolation.
 
 
 == Exemple

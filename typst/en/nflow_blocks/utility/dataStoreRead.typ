@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= dataStoreRead <nflow_blocks:utility.dataStoreRead>
+= DataStoreRead <nflow_blocks:utility.DataStoreRead>
 
 
-#block-icon(image("dataStoreRead.svg"))
+#block-icon(image("DataStoreRead.svg"))
 
 Outputs the value of the named data store.
 
 == Syntax
 
-- #raw("Block type: dataStoreRead");
+- #raw("Block type: DataStoreRead");
 
 == Input argument
 
@@ -29,12 +29,14 @@ Outputs the value of the named data store.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Utility], 
-  [Type], [#raw("dataStoreRead");], 
+  [Type], [#raw("DataStoreRead");], 
   [Label], [Data Store Read], 
 )
   #strong[Description];
 
- Outputs the current value of the named memory #raw("DataStoreName"); (0 if the store was never declared or written). The read happens in the OUTPUT phase, so it returns the value written on the previous step. No input, one output. Native only; scalar.
+ Outputs the current value of the memory #raw("DataStoreName");: the nearest #raw("DataStoreMemory"); of that name in the level of the block or in a level above it. No memory found is an error (#raw("dataStoreNotFound");). The output has the width of the memory (scalar or vector).
+
+ Every write of the store runs before every read of it in the same step, so the read returns the value written in that step. No input, one output.
 
  #strong[Ports];
 
@@ -64,10 +66,10 @@ Outputs the value of the named data store.
 
 #table(
   columns: 2,
-  [Block type], [dataStoreRead], 
+  [Block type], [DataStoreRead], 
   [Family], [Utility], 
   [Rendered size], [70 x 60], 
-  [Phases], [OUTPUT], 
+  [Phases], [ALGEBRAIC], 
   [Internal state or history], [no], 
   [Signal data type], [double numeric values], 
 )
@@ -75,11 +77,9 @@ Outputs the value of the named data store.
 
  
 
-- OUTPUT: out \= store\[DataStoreName\] (0 if absent). #strong[Extended Capabilities];
+- ALGEBRAIC: out \= store\[memory\], after every write of that store. #strong[Extended Capabilities];
 
- Native runtime only (this block is not code-generated).
-
- Code generation: supported for C and Rust.
+ Code generation: supported for C and Rust (reads the state field of its memory).
 
  #strong[Implementation Sources];
 
@@ -94,16 +94,16 @@ Outputs the value of the named data store.
 
 == Example
 
-See the dataStoreMemory example, which reads 'M' back to a scope.
+See the DataStoreMemory example, which reads 'M' back to a scope.
 
 ``````matlab
-% See the dataStoreMemory example for a complete Memory/Write/Read wiring.
+% See the DataStoreMemory example for a complete Memory/Write/Read wiring.
 ``````
 
 
 == See also
 
-#nlink(<nflow_blocks:utility.dataStoreMemory>)[dataStoreMemory];, #nlink(<nflow_blocks:utility.dataStoreWrite>)[dataStoreWrite];.
+#nlink(<nflow_blocks:utility.DataStoreMemory>)[DataStoreMemory];, #nlink(<nflow_blocks:utility.DataStoreWrite>)[DataStoreWrite];.
 
 == History
 
@@ -111,6 +111,7 @@ See the dataStoreMemory example, which reads 'M' back to a scope.
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [nearest memory up the hierarchy, no memory found is an error, vector stores],
 )
 
 // Author: Allan CORNET

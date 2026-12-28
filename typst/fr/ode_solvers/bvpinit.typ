@@ -2,7 +2,7 @@
 
 = bvpinit <ode_solvers:bvpinit>
 
-Cree une estimation initiale BVP.
+Crée une estimation initiale BVP.
 
 == Syntaxe
 
@@ -11,22 +11,22 @@ Cree une estimation initiale BVP.
 
 == Description
 
-#strong[bvpinit]; cree le maillage initial, l'estimation d'etat et les parametres inconnus optionnels utilises par les solveurs BVP.
+#strong[bvpinit]; crée le maillage initial, l'estimation d'état et les paramètres inconnus optionnels utilisés par les solveurs BVP.
 
  
 
 #table(
   columns: 3,
-  [Entree], [Forme acceptee], [Role], 
-  [#strong[xinit];], [Vecteur de maillage croissant.], [Definit le premier maillage BVP.], 
-  [#strong[yinit];], [Vecteur constant, tableau sur le maillage ou handle de fonction.], [Definit l'estimation initiale de la solution.], 
-  [#strong[parameters];], [Vecteur optionnel.], [Estimation initiale des parametres inconnus.], 
-  [#strong[solinit];], [Structure.], [Entree pour #strong[bvp4c]; et #strong[bvp5c];.], 
+  [Entrée], [Forme acceptée], [Rôle], 
+  [#strong[xinit];], [Vecteur de maillage croissant.], [Définit le premier maillage BVP.], 
+  [#strong[yinit];], [Vecteur constant, tableau sur le maillage ou handle de fonction.], [Définit l'estimation initiale de la solution.], 
+  [#strong[parameters];], [Vecteur optionnel.], [Estimation initiale des paramètres inconnus.], 
+  [#strong[solinit];], [Structure.], [Entrée pour #strong[bvp4c]; et #strong[bvp5c];.], 
 )
 
 == Exemple
 
-Exemple complet des fonctionnalites DDE et BVP ajoutees.
+Exemple complet des fonctionnalités DDE et BVP ajoutées.
 
 ``````matlab
 rootPath = modulepath('ode_solvers', 'root');

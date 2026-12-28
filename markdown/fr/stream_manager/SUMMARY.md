@@ -28,3 +28,4 @@
   - [stdin](stdin.md)
   - [stdout](stdout.md)
   - [textscan](textscan.md)
+  - [writelines](writelines.md)

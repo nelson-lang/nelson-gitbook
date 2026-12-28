@@ -1,6 +1,6 @@
 # parquetread
 
-Lire des donnees de table depuis un fichier Parquet.
+Lire des données de table depuis un fichier Parquet.
 
 ## 📝 Syntaxe
 
@@ -9,8 +9,8 @@ Lire des donnees de table depuis un fichier Parquet.
 
 ## 📥 Argument d'entrée
 
-- filename - une chaine : fichier Parquet a lire.
-- Name, Value - arguments optionnels specifies sous forme de paires nom-valeur.
+- filename - une chaîne : fichier Parquet à lire.
+- Name, Value - arguments optionnels spécifiés sous forme de paires nom-valeur.
 
 ## 📤 Argument de sortie
 
@@ -23,9 +23,9 @@ Lire des donnees de table depuis un fichier Parquet.
 
 <b>T = parquetread(filename, Name, Value)</b> personnalise la lecture. Les noms pris en charge sont <b>OutputType</b>, <b>SelectedVariableNames</b>, <b>RowTimes</b>, <b>StartTime</b>, <b>SampleRate</b>, <b>TimeStep</b>, <b>RowGroups</b>, <b>RowFilter</b> et <b>VariableNamingRule</b>. 
 
-<b>OutputType</b> peut valoir <b>'table'</b> ou <b>'timetable'</b>. Pour creer une timetable, les temps de lignes peuvent etre fournis par <b>RowTimes</b>, generes avec <b>StartTime</b> et <b>SampleRate</b>, generes avec <b>StartTime</b> et <b>TimeStep</b>, ou pris depuis la premiere variable du fichier. 
+<b>OutputType</b> peut valoir <b>'table'</b> ou <b>'timetable'</b>. Pour créer une timetable, les temps de lignes peuvent être fournis par <b>RowTimes</b>, générés avec <b>StartTime</b> et <b>SampleRate</b>, générés avec <b>StartTime</b> et <b>TimeStep</b>, ou pris depuis la première variable du fichier. 
 
-<b>SelectedVariableNames</b> limite les variables retournees. <b>RowGroups</b> limite les groupes de lignes lus. <b>RowFilter</b> accepte un objet <b>nelson.io.RowFilter</b> et l'applique a la table retournee.
+<b>SelectedVariableNames</b> limite les variables retournées. <b>RowGroups</b> limite les groupes de lignes lus. <b>RowFilter</b> accepte un objet <b>nelson.io.RowFilter</b> et l'applique à la table retournée.
 
 ## 💡 Exemples
 

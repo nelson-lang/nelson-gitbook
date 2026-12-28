@@ -14,11 +14,11 @@ Objet graphique en anneau.
 
 == Argument d'entrée
 
-/ data: Vecteur numerique des valeurs des secteurs.
-/ names: Tableau de chaines, chaine de caracteres ou cellule de chaines utilisee comme noms des secteurs.
+/ data: Vecteur numérique des valeurs des secteurs.
+/ names: Tableau de chaînes, chaîne de caractères ou cellule de chaînes utilisée comme noms des secteurs.
 / fig: Figure parente.
-/ propertyName: Nom de propriete du graphique.
-/ propertyValue: Valeur assignee a la propriete nommee.
+/ propertyName: Nom de propriété du graphique.
+/ propertyValue: Valeur assignée à la propriété nommée.
 
 == Argument de sortie
 
@@ -26,11 +26,11 @@ Objet graphique en anneau.
 
 == Description
 
-#strong[donutchart(data)]; cree un objet graphique en anneau dans la figure courante.
+#strong[donutchart(data)]; crée un objet graphique en anneau dans la figure courante.
 
- #strong[InnerRadius]; controle le rayon du trou comme fraction du rayon externe. #strong[CenterLabel]; affiche un texte au centre de l'anneau.
+ #strong[InnerRadius]; contrôle le rayon du trou comme fraction du rayon externe. #strong[CenterLabel]; affiche un texte au centre de l'anneau.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.donutchart.properties>)[proprietes de donutchart]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.donutchart.properties>)[proprietes de donutchart]; pour la liste complète des propriétés.
 
 
 == Exemples
@@ -44,7 +44,7 @@ d = donutchart([4 3 2], ["A", "B", "C"], 'CenterLabel', '9');
 
 
 #align(center)[#image("donutchart_1.svg")]
-Rayon interne et couleurs personnalises.
+Rayon interne et couleurs personnalisés.
 
 ``````matlab
 figure('Color', [1 1 1]);

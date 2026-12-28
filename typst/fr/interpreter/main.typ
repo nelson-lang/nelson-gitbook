@@ -6,7 +6,7 @@ Le module Fonctions de l'interpréteur fournit les constructions de langage de b
 
  Il inclut des éléments essentiels tels que les boucles, les branchements conditionnels, la gestion des erreurs et les déclarations de fonctions.
 
- Le module propose également des outils pour analyser la syntaxe et la qualite du code, travailler avec les mots-clés et gérer les limites de récursion.
+ Le module propose également des outils pour analyser la syntaxe et la qualité du code, travailler avec les mots-clés et gérer les limites de récursion.
 
  Ensemble, ces fonctionnalités établissent la syntaxe et la sémantique fondamentales du langage Nelson, permettant aux utilisateurs d' écrire des programmes structurés, dynamiques et fiables.
 
@@ -16,9 +16,9 @@ Le module Fonctions de l'interpréteur fournit les constructions de langage de b
 - #nlink(<interpreter:abort>)[return]: arrêter l'évaluation.
 - #nlink(<interpreter:arguments>)[arguments]: bloc de validation des arguments de fonction.
 - #nlink(<interpreter:break>)[break]: sortir d'une boucle.
-- #nlink(<interpreter:checkcode>)[checkcode]: Analyse les fichiers source Nelson et signale les problemes de code.
+- #nlink(<interpreter:checkcode>)[checkcode]: Analyse les fichiers source Nelson et signale les problèmes de code.
 - #nlink(<interpreter:classdef>)[classdef]: Définition de classe
-- #nlink(<interpreter:classdef_tutorial>)[classdef tutorial]: Tutoriel classdef pas a pas.
+- #nlink(<interpreter:classdef_tutorial>)[classdef tutorial]: Tutoriel classdef pas à pas.
 - #nlink(<interpreter:codeAnalyzerRules>)[codeAnalyzerRules]: Identifiants des diagnostics de l'analyseur de code.
 - #nlink(<interpreter:codeIssues>)[codeIssues]: Collecte les diagnostics de l'analyseur de code Nelson sous forme de tables.
 - #nlink(<interpreter:comments>)[commentaires]: Ajouter des commentaires au code Nelson.
@@ -29,14 +29,14 @@ Le module Fonctions de l'interpréteur fournit les constructions de langage de b
 - #nlink(<interpreter:function>)[function]: déclaration de fonction.
 - #nlink(<interpreter:if>)[if]: instruction conditionnelle.
 - #nlink(<interpreter:ignore_outputs_function>)[tilde]: Ignore les sorties d'une fonction.
-- #nlink(<interpreter:isdeployed>)[isdeployed]: Indique si le code s'execute dans une application deployee.
+- #nlink(<interpreter:isdeployed>)[isdeployed]: Indique si le code s'exécute dans une application déployée.
 - #nlink(<interpreter:iskeyword>)[iskeyword]: Renvoie tous les mots-clés de Nelson.
 - #nlink(<interpreter:keyboard>)[keyboard]: Arrête l'exécution du script et entre en mode débogage.
 - #nlink(<interpreter:max_recursion_depth>)[max\_recursion\_depth]: Limite interne du nombre de fois qu'une fonction peut être appelée récursivement.
 - #nlink(<interpreter:name_value_syntax>)[nom\=valeur]: Nom\=valeur syntaxe pour les arguments nom\=valeur.
 - #nlink(<interpreter:nelson_format>)[nelson-format]: Formateur de source Nelson en ligne de commande.
 - #nlink(<interpreter:nelson_lint>)[nelson-lint]: Analyseur de code Nelson en ligne de commande.
-- #nlink(<interpreter:nelson_lsp>)[nelson-lsp]: Point d'entree Language Server Protocol pour les diagnostics de code Nelson.
+- #nlink(<interpreter:nelson_lsp>)[nelson-lsp]: Point d'entrée Language Server Protocol pour les diagnostics de code Nelson.
 - #nlink(<interpreter:numeric_types>)[numeric types]: À propos des types entiers et à virgule flottante.
 - #nlink(<interpreter:onCleanup>)[onCleanup]: Tâches de nettoyage à la fin de l'exécution d'une fonction
 - #nlink(<interpreter:parsefile>)[parsefile]: Analyser un fichier Nelson.

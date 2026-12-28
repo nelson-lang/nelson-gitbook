@@ -13,9 +13,9 @@ Rangs avec moyenne pour les ex aequo.
 
 == Description
 
-#strong[tiedrank]; calcule les rangs selon la premiere dimension et attribue le rang moyen aux valeurs ex aequo. Les valeurs #strong[NaN]; sont ignorees et gardent un rang #strong[NaN];.
+#strong[tiedrank]; calcule les rangs selon la première dimension et attribue le rang moyen aux valeurs ex aequo. Les valeurs #strong[NaN]; sont ignorées et gardent un rang #strong[NaN];.
 
- Lorsque #strong[kendall]; est vrai, #strong[tieadj]; contient les trois termes d'ajustement des ex aequo pour la correlation de rang de Kendall. Lorsque #strong[bidirectional]; est vrai, les rangs sont attribues depuis les deux extremites des donnees triees.
+ Lorsque #strong[kendall]; est vrai, #strong[tieadj]; contient les trois termes d'ajustement des ex aequo pour la corrélation de rang de Kendall. Lorsque #strong[bidirectional]; est vrai, les rangs sont attribues depuis les deux extrémités des données triées.
 
 
 == Exemple

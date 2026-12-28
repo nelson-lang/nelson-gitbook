@@ -42,6 +42,8 @@ Shell command execution.
 
  #strong[\[status, output\] \= system(command, '-echo')]; forces the output to the Command Window, even though it is also being assigned into a variable.
 
+ With at most one output argument, the output of #strong[system(command)]; is displayed. With #strong[\[status, output\]];, it is only returned.
+
  Callback functions cannot be called until#strong[system]; command is not finished.
 
  Nelson will convert characters to the encoding that your operating system shell accepts (ANSI on Windows by default, UTF-8 on others systems).

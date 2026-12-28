@@ -2,7 +2,7 @@
 
 = year <time:3_date_time_components.year>
 
-Extrait les annees de valeurs de date et heure.
+Extrait les années de valeurs de date et heure.
 
 == Syntaxe
 
@@ -10,17 +10,17 @@ Extrait les annees de valeurs de date et heure.
 
 == Argument d'entrée
 
-/ inputs: Valeurs datetime, numeros de date serie ou entrees compatibles date.
+/ inputs: Valeurs datetime, numéros de date série ou entrées compatibles date.
 
 == Argument de sortie
 
-/ output: Un tableau double d annees calendaires.
+/ output: Un tableau double d années calendaires.
 
 == Description
 
-Extrait les annees de valeurs de date et heure.
+Extrait les années de valeurs de date et heure.
 
- year utilise datevec pour les dates numeriques et la propriete dependante Year pour les entrees datetime.
+ year utilise datevec pour les dates numériques et la propriété dépendante Year pour les entrées datetime.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

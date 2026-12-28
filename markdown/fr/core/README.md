@@ -43,16 +43,16 @@ Il fournit aussi l'espace de noms **crypto** : hachages, HMAC, Ed25519 et X25519
 - [evalc](evalc.md) - Évalue une expression et capture la sortie.
 - [evalin](evalin.md) - Évalue une expression dans un espace de travail spécifié.
 - [execstr](execstr.md) - Exécute une chaîne comme commande.
-- [exist](exist.md) - Verifie l'existence d'une variable, fonction ou fichier.
+- [exist](exist.md) - Vérifie l'existence d'une variable, fonction ou fichier.
 - [exit](exit.md) - Quitte l'environnement Nelson.
 - [feature](feature.md) - Interroge les fonctionnalités disponibles.
 - [inputname](inputname.md) - Renvoie le nom d'une variable d'entrée d'une fonction.
-- [isMATLABReleaseOlderThan](isMATLABReleaseOlderThan.md) - Compare la version courante à une version MATLAB.
+- [isMATLABReleaseOlderThan](isMATLABReleaseOlderThan.md) - Compare la version courante à une version donnée.
 - [isstr](isstr.md) - Détermine si l'entrée est un tableau de caractères (obsolète).
 - [isunicodesupported](isunicodesupported.md) - Indique si Unicode est supporté.
 - [license](license.md) - Affiche les informations de licence.
 - [maxNumCompThreads](maxNumCompThreads.md) - Nombre maximal de threads de calcul.
-- [mfilename](mfilename.md) - Nom du fichier en cours d'execution.
+- [mfilename](mfilename.md) - Nom du fichier en cours d'exécution.
 - [namelengthmax](namelengthmax.md) - Longueur maximale des noms de variables.
 - [nargchk](nargchk.md) - Valide le nombre d'arguments d'entrée.
 - [nargin](nargin.md) - Nombre d'arguments d'entrée d'une fonction.

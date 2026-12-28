@@ -38,15 +38,15 @@ q = unwrap(p, tol, dim)
 </tr>
 <tr>
 <td class="param-name">p</td>
-<td>un vecteur ou une matrice reelle d'angles de phase en radians.</td>
+<td>un vecteur ou une matrice réelle d'angles de phase en radians.</td>
 </tr>
 <tr>
 <td class="param-name">tol</td>
-<td>tolerance de saut, pi par defaut. Un saut superieur a tol est corrige en ajoutant un multiple de 2*pi.</td>
+<td>tolérance de saut, pi par défaut. Un saut supérieur à tol est corrige en ajoutant un multiple de 2*pi.</td>
 </tr>
 <tr>
 <td class="param-name">dim</td>
-<td>dimension le long de laquelle operer ; par defaut la premiere dimension de taille differente de 1.</td>
+<td>dimension le long de laquelle opérer ; par défaut la première dimension de taille différente de 1.</td>
 </tr>
 </table>
 </div>
@@ -60,7 +60,7 @@ q = unwrap(p, tol, dim)
 </tr>
 <tr>
 <td class="param-name">q</td>
-<td>les angles de phase dont les sauts de plus de tol ont ete supprimes, de meme taille et classe que <b>p</b>.</td>
+<td>les angles de phase dont les sauts de plus de tol ont été supprimés, de même taille et classe que <b>p</b>.</td>
 </tr>
 </table>
 </div>
@@ -68,8 +68,8 @@ q = unwrap(p, tol, dim)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>unwrap</b> corrige les angles de phase en radians de <b>p</b> en ajoutant des multiples de 2*pi lorsque le saut entre elements consecutifs est superieur a <b>tol</b> (pi par defaut).</p>
-    <p>Pour une matrice, chaque colonne est traitee independamment sauf si une dimension est donnee.</p>
+    <p><b>unwrap</b> corrige les angles de phase en radians de <b>p</b> en ajoutant des multiples de 2*pi lorsque le saut entre éléments consécutifs est supérieur à <b>tol</b> (pi par défaut).</p>
+    <p>Pour une matrice, chaque colonne est traitée indépendamment sauf si une dimension est donnée.</p>
   </div>
 </div>
 <div class="section">

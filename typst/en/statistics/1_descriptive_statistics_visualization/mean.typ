@@ -13,11 +13,13 @@ Mean of array elements.
 - #raw("R = mean(M, 'all', t)");
 - #raw("R = mean(M, d, t, f)");
 - #raw("R = mean(M, 'all', t, f)");
+- #raw("R = mean(M, vecdim, t, f)");
 
 == Input argument
 
 / M: an array of double, single, integers, ...
 / d: dimension to operate along: positive integer scalar.
+/ vecdim: vector of positive integers: dimensions to operate along.
 / t: a string: 'default', 'double' or 'native'.
 / f: a string: 'includenan' or 'omitnan'.
 
@@ -36,6 +38,10 @@ Mean of array elements.
  #latex("\\bar{x} = \\frac{1}{n} \\sum_{i=1}^{n} x_i"); where
 
  #latex("n"); is the number of elements.
+
+ #strong[R \= mean(M, vecdim)]; averages over all the dimensions listed in vecdim: each result is the sum of the selected elements divided by their count. With #strong['omitnan'];, NaN values are left out of both. With #strong['native'];, an integer mean is computed in double and rounded once to the class of M.
+
+ For a logical M, #strong['native']; uses the logical sum, which saturates at true: the result is double, 1\/n where any selected element is true and 0 otherwise (for example, #strong[mean(logical(\[1 0 1 1\]), 'native')]; is 0.25). #strong['default']; and #strong['double']; return the true mean.
 
 
 == Used function(s)

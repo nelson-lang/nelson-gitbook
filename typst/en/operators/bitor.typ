@@ -23,6 +23,8 @@ Bit-wise OR
 
 #strong[C \= bitor(A, B)]; returns the bit-wise OR of #strong[A]; and#strong[B];.
 
+ Integer inputs must share the same class, or be combined with a double scalar holding a value of that class. Double and logical inputs must hold nonnegative whole values below 2^64, or values of #strong[assumedtype]; when it is given; the result is then double. Two logical inputs give a logical result. Single inputs are not supported.
+
 
 == Example
 

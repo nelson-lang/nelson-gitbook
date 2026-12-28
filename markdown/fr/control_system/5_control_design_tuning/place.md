@@ -29,7 +29,7 @@ Contrairement à <b>acker</b>, limitée aux systèmes mono-entrée, <b>place</b>
 
 Les pôles complexes désirés doivent être fournis par paires conjuguées. La multiplicité d'un pôle ne peut pas dépasser le rang de <b>B</b>. Pour des <b>A</b>, <b>B</b> et <b>p</b> réels, le gain <b>K</b> obtenu est réel. 
 
-L'algorithme est la méthode de mise à jour de rang un décrite dans J. Kautsky, N. K. Nichols et P. Van Dooren, "Robust pole assignment in linear state feedback", International Journal of Control, vol. 41, no. 5, pp. 1129-1155, 1985.
+L'algorithme est la méthode de mise à jour de rang un décrite dans J. Kautsky, N. K. Nichols et P. Van Dooren, "Robust pôle assignment in linear state feedback", International Journal of Control, vol. 41, no. 5, pp. 1129-1155, 1985.
 
 ## 📚 Bibliographie
 

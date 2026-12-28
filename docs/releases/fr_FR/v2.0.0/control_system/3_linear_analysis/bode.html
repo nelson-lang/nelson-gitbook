@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">bode</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Diagramme de Bode de la rÃƒÂ©ponse en frÃƒÂ©quence, donnÃƒÂ©es de magnitude et de phase.</div></div>
+<div class="section syntax-section"><div class="subtitle">Diagramme de Bode de la réponse en fréquence, données de magnitude et de phase.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -41,7 +41,7 @@ bode(H, w, lineSpec)
 </tr>
 <tr>
 <td class="param-name">H</td>
-<td>un modÃƒÂ¨le lti.</td>
+<td>un modèle lti.</td>
 </tr>
 <tr>
 <td class="param-name">wIn</td>
@@ -63,7 +63,7 @@ bode(H, w, lineSpec)
 </tr>
 <tr>
 <td class="param-name">magnitude</td>
-<td>Amplitude : taille 1 x 1 x k (SISO).</td>
+<td>Gain en valeur absolue : taille 1 x 1 x k (SISO). <b>20 * log10(magnitude)</b> donne des décibels.</td>
 </tr>
 <tr>
 <td class="param-name">phase</td>
@@ -114,6 +114,10 @@ bode(H,{1 10}, '-.')</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>magnitude est renvoyé en valeur absolue au lieu de décibels</td>
 </tr>
 </table>
 </div>

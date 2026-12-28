@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">open_system</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Ouvre l'éditeur nflow sur un modèle, un fichier modèle ou une archive SSP.</div></div>
+<div class="section syntax-section"><div class="subtitle">Ouvre l'éditeur nflow sur un modèle, un fichier modèle ou un fichier qu'un importeur convertit en modèle.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -46,7 +46,7 @@ open_system(file)
 </tr>
 <tr>
 <td class="param-name">file</td>
-<td>un vecteur de caractères : le chemin d'un fichier modèle <b>.nflow</b>, ou d'une archive <b>.ssp</b> (System Structure and Parameterization).</td>
+<td>un vecteur de caractères : le chemin d'un fichier modèle <b>.nflow</b>, ou d'un fichier d'un autre format dont l'extension a un importeur enregistré (voir <b>NFlow.registerImporter</b>), par exemple une archive <b>.ssp</b> (System Structure and Parameterization) ou une description <b>.ssd</b>.</td>
 </tr>
 </table>
 </div>
@@ -55,7 +55,7 @@ open_system(file)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p><b>open_system</b> ouvre l'éditeur nflow sur un modèle. Un modèle déjà chargé en mémoire (par nom ou par handle) est capturé dans un fichier puis ouvert ; un fichier <b>.nflow</b> est ouvert directement.</p>
-    <p>Lorsque l'argument est une archive <b>.ssp</b>, ce n'est pas un diagramme : elle est d'abord importée avec <b>NFlow.sspImport</b> (ses FMU de composants sont extraits, câblés par nom de connecteur et écrits dans un modèle <b>.nflow</b> exécutable) et le modèle obtenu est ouvert. Une composition SSP peut ainsi être ouverte dans l'éditeur en une seule étape.</p>
+    <p>Un fichier d'une autre extension n'est pas un diagramme : l'importeur enregistré pour son extension avec <b>NFlow.registerImporter</b> le convertit en modèle <b>.nflow</b>, écrit dans un dossier de <b>tempdir()</b> qui porte le nom du fichier, et ce modèle est ouvert. Le module <b>nflow_ssp</b> enregistre l'importeur des archives <b>.ssp</b> et des descriptions <b>.ssd</b> : il appelle <b>NFlow.ssp.import</b>, qui câble les composants par nom de connecteur dans un modèle exécutable. Une composition SSP peut ainsi être ouverte dans l'éditeur en une seule étape.</p>
     <p>L'éditeur travaille sur la capture avec laquelle il a été ouvert ; les modifications faites côté script pendant que la fenêtre est ouverte ne lui sont pas transmises en direct.</p>
   </div>
 </div>
@@ -65,8 +65,8 @@ open_system(file)
 <div class="example">
 <div class="example-title">Ouvrir une composition SSP dans l'éditeur</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
-<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">ssp = [modulepath('nflow_fmi', 'root'), '/examples/ControlledDrivetrain.ssp'];
-open_system(ssp);</code></pre>
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">ssd = [modulepath('nflow_fmi', 'root'), '/examples/ReferenceFmus.ssd'];
+open_system(ssd);</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div>
 </div>
@@ -75,7 +75,7 @@ open_system(ssp);</code></pre>
 <div class="section-title">
 <span class="syntax-icon">🔗</span>Voir aussi</div>
 <div>
-<a class="see-also-link" href="../nflow_engine/ssp.html">NFlow.sspInfo</a><a class="see-also-link" href="../nflow_engine/sim.html">sim</a>
+<a class="see-also-link" href="../nflow_engine/NFlow.registerImporter.html">NFlow.registerImporter</a><a class="see-also-link" href="../nflow_ssp/NFlow.ssp.import.html">NFlow.ssp.import</a><a class="see-also-link" href="../nflow_ssp/NFlow.ssp.info.html">NFlow.ssp.info</a><a class="see-also-link" href="../nflow_engine/sim.html">sim</a>
 </div>
 </div>
 <div class="section">
@@ -89,6 +89,14 @@ open_system(ssp);</code></pre>
 <tr>
 <td class="version">2.0.0</td>
 <td>open_system accepte une archive .ssp (importée puis ouverte)</td>
+</tr>
+<tr>
+<td class="version">2.1.0</td>
+<td>open_system accepte aussi une description .ssd (SSP 1.0 ou 2.0)</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>les fichiers d'autres formats passent par le registre d'importeurs (NFlow.registerImporter)</td>
 </tr>
 </table>
 </div>

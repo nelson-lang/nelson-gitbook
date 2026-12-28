@@ -24,6 +24,8 @@ Cubic spline interpolation.
 
 #strong[spline]; evaluates a not-a-knot cubic spline or returns its piecewise polynomial form.
 
+The sample points can be given in any order; they are sorted with their values. Points where #strong[x]; or #strong[y]; is NaN are ignored with a warning, and repeated sample points raise an error.
+
 
 == Example
 

@@ -2,7 +2,7 @@
 
 = characterListPattern <string:4_patterns.characterListPattern>
 
-Motif pour les caracteres enumeres.
+Motif pour les caractères énumérés.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Motif pour les caracteres enumeres.
 
 == Description
 
-#strong[characterListPattern]; Motif pour les caracteres enumeres.
+#strong[characterListPattern]; Motif pour les caractères énumérés.
 
 
 == Exemple

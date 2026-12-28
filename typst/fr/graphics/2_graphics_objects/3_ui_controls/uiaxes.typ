@@ -2,7 +2,7 @@
 
 = uiaxes <graphics:2_graphics_objects.3_ui_controls.uiaxes>
 
-Crée des axes pour les applications de style App Designer.
+Crée des axes pour les applications de style App Désigner.
 
 == Syntaxe
 

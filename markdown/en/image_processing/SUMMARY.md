@@ -1,6 +1,7 @@
 - [image_processing](README.md)
   - Image Basics
     - Image Types and Color
+      - [getrangefromclass](1_image_basics/1_image_types_color/getrangefromclass.md)
       - [hsv2rgb](1_image_basics/1_image_types_color/hsv2rgb.md)
       - [im2double](1_image_basics/1_image_types_color/im2double.md)
       - [im2gray](1_image_basics/1_image_types_color/im2gray.md)

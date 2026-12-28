@@ -1,0 +1,1320 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ManualSwitch</title>
+<link rel="stylesheet" href="../highlight.css">
+<link rel="stylesheet" href="../nelson_common.css">
+<script src="../nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">ManualSwitch</span></div></div>
+<div class="section" style="text-align:center;"><img src="./ManualSwitch.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<div class="section syntax-section"><div class="subtitle">Outputs one of two configured values from state.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntax</div>
+<pre class="syntax-block"><code class="language-matlab">Block type: ManualSwitch
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Output Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">output ports</td>
+<td>1 output port(s) declared.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>Outputs one of two configured values from state.</p>
+    <table border="1">
+      
+        <tr>
+          <td>Module</td>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nflow_blocks</code>
+          </td>
+        </tr>
+        <tr>
+          <td>Library</td>
+          <td>Utility blocks</td>
+        </tr>
+        <tr>
+          <td>Type</td>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ManualSwitch</code>
+          </td>
+        </tr>
+        <tr>
+          <td>Label</td>
+          <td>Toggle Switch</td>
+        </tr>
+      
+    </table>
+    
+    <p>
+      <b>Description</b>
+    </p>
+    <p>Two-state toggle source. The block has no inputs and a single output that</p>
+    <p>
+      <b>Ports</b>
+    </p>
+    <p>
+      <b>Input(s)</b>
+    </p>
+    <p>This block declares no input ports.</p>
+    <p>
+      <b>Output(s)</b>
+    </p>
+    <table border="1">
+      
+        <tr>
+          <th>Port</th>
+          <th>Role</th>
+          <th>Side</th>
+          <th>Position</th>
+        </tr>
+      
+      
+        <tr>
+          <td>Port_1</td>
+          <td>Numeric signal produced by the block.</td>
+          <td>right</td>
+          <td>x=80, y=25</td>
+        </tr>
+      
+    </table>
+    <p>
+      <b>Parameters</b>
+    </p>
+    <table border="1">
+      
+        <tr>
+          <th>Parameter</th>
+          <th>Default value</th>
+        </tr>
+      
+      
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">State</code>
+          </td>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">OnLabel</code>
+          </td>
+          <td>ON</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">OffLabel</code>
+          </td>
+          <td>OFF</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">OnValue</code>
+          </td>
+          <td>1</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">OffValue</code>
+          </td>
+          <td>0</td>
+        </tr>
+      
+    </table>
+    <p>
+      <b>Inspector Keys</b>
+    </p>
+    <p>These serialized keys are exposed by the block inspector.</p>
+    <ul>
+      <li>
+        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">State</code>
+      </li>
+      <li>
+        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">OnLabel</code>
+      </li>
+      <li>
+        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">OffLabel</code>
+      </li>
+      <li>
+        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">OnValue</code>
+      </li>
+      <li>
+        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">OffValue</code>
+      </li>
+    </ul>
+    <p>
+      <b>Block Characteristics</b>
+    </p>
+    <table border="1">
+      
+        <tr>
+          <td>Block type</td>
+          <td>ManualSwitch</td>
+        </tr>
+        <tr>
+          <td>Family</td>
+          <td>Utility blocks</td>
+        </tr>
+        <tr>
+          <td>Rendered size</td>
+          <td>80 x 50</td>
+        </tr>
+        <tr>
+          <td>Phases</td>
+          <td>OUTPUT</td>
+        </tr>
+        <tr>
+          <td>Direct feedthrough</td>
+          <td>see Algorithms</td>
+        </tr>
+        <tr>
+          <td>Internal state or history</td>
+          <td>yes</td>
+        </tr>
+        <tr>
+          <td>Signal data type</td>
+          <td>double numeric values</td>
+        </tr>
+      
+    </table>
+    <p>
+      <b>Algorithms</b>
+    </p>
+    <ul>
+      <li>OUTPUT block with no inputs.</li>
+      <li>Nonzero State outputs OnValue; zero State outputs OffValue.</li>
+      <li>OnLabel and OffLabel affect UI labels only.</li>
+    </ul>
+    <p>
+      <b>Equation or Rule</b>
+    </p>
+    <span class="math display">$$y = \begin{cases} OnValue, &amp; State \ne 0 \\ OffValue, &amp; State = 0 \end{cases}$$</span>
+    <p>
+      <b>Extended Capabilities</b>
+    </p>
+    <p>This page describes the native runtime behavior observed in the module C++ sources. Declared phases indicate when the simulation engine calls the block.</p>
+    <p>Code generation: supported for C and Rust.</p>
+    <p>
+      <b>Implementation Sources</b>
+    </p>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/utility/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
+  "id": "builtin.utility",
+  "title": "Utility",
+  "version": "1.0.0",
+  "format": "nflow-3",
+  "metadata": {
+    "author": "Allan CORNET",
+    "created": "2026-03-21",
+    "tool": "Nelson nflow"
+  },
+  "comment": "Utility blocks such as switches, comments, and subsystems",
+  "license": "LGPL-3.0",
+  "builtin": true,
+  "blocks": [
+    {
+      "type": "comment",
+      "label": "Comment",
+      "icon": "comment.svg",
+      "phases": [],
+      "width": 220,
+      "height": 120,
+      "inputs": [],
+      "outputs": [],
+      "defaultParams": {
+        "CommentText": "",
+        "ShowBorder": true
+      },
+      "paramSpecs": {
+        "CommentText": {
+          "kind": "string"
+        },
+        "ShowBorder": {
+          "kind": "boolean"
+        }
+      },
+      "render": {
+        "type": "comment",
+        "bodyClass": "nf-block"
+      }
+    },
+    {
+      "type": "Switch",
+      "label": "Switch",
+      "icon": "Switch.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 0,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 80,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Criteria": "u2 &gt;= Threshold",
+        "Threshold": 0
+      },
+      "paramSpecs": {
+        "Criteria": {
+          "kind": "enum",
+          "values": [
+            "u2 &gt;= Threshold",
+            "u2 &gt; Threshold",
+            "u2 ~= 0"
+          ]
+        },
+        "Threshold": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "math",
+        "bodyClass": "nf-block",
+        "mathGroupClass": "nf-switch-formula"
+      }
+    },
+    {
+      "type": "MultiPortSwitch",
+      "label": "Multiport Switch",
+      "icon": "MultiPortSwitch.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 40,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 20,
+          "y": 0,
+          "side": "top"
+        },
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 60,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 40,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "DataPortCount": 3
+      },
+      "paramSpecs": {
+        "DataPortCount": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/MultiPortSwitch.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 40,
+        "height": 90
+      }
+    },
+    {
+      "type": "ManualSwitch",
+      "label": "Toggle Switch",
+      "icon": "ManualSwitch.svg",
+      "phases": [
+        "OUTPUT"
+      ],
+      "width": 80,
+      "height": 50,
+      "inputs": [],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 25,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "State": 0,
+        "OnLabel": "ON",
+        "OffLabel": "OFF",
+        "OnValue": 1,
+        "OffValue": 0
+      },
+      "paramSpecs": {
+        "State": {
+          "kind": "expression"
+        },
+        "OnLabel": {
+          "kind": "string"
+        },
+        "OffLabel": {
+          "kind": "string"
+        },
+        "OnValue": {
+          "kind": "expression"
+        },
+        "OffValue": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "toggle"
+      }
+    },
+    {
+      "type": "SubSystem",
+      "icon": "SubSystem.svg",
+      "label": "Subsystem",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 120,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 120,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "name": "Subsystem",
+        "subsystem": null
+      },
+      "paramSpecs": {
+        "name": {
+          "kind": "string"
+        }
+      },
+      "render": {
+        "type": "math",
+        "bodyClass": "nf-block",
+        "mathGroupClass": "nf-subsystem-formula",
+        "formula": "\\mathsf{Sub}"
+      }
+    },
+    {
+      "type": "Mux",
+      "label": "Mux",
+      "icon": "Mux.svg",
+      "phases": [
+        "OUTPUT"
+      ],
+      "width": 8,
+      "height": 40,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 10,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 8,
+          "y": 20,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Inputs": 2
+      },
+      "paramSpecs": {
+        "Inputs": {
+          "kind": "expression"
+        }
+      }
+    },
+    {
+      "type": "Demux",
+      "label": "Demux",
+      "icon": "Demux.svg",
+      "phases": [
+        "OUTPUT"
+      ],
+      "width": 8,
+      "height": 40,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 8,
+          "y": 10,
+          "side": "right"
+        },
+        {
+          "x": 8,
+          "y": 30,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Outputs": 2
+      },
+      "paramSpecs": {
+        "Outputs": {
+          "kind": "expression"
+        }
+      }
+    },
+    {
+      "type": "DataTypeConversion",
+      "label": "Convert",
+      "icon": "DataTypeConversion.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 50,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 25,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 25,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "OutDataType": "double",
+        "SaturateOnOverflow": true,
+        "Rounding": "nearest"
+      },
+      "paramSpecs": {
+        "OutDataType": {
+          "kind": "enum",
+          "values": [
+            "double",
+            "single",
+            "float",
+            "int8",
+            "uint8",
+            "int16",
+            "uint16",
+            "int32",
+            "uint32",
+            "int64",
+            "uint64",
+            "boolean",
+            "logical",
+            "bool",
+            ""
+          ]
+        },
+        "SaturateOnOverflow": {
+          "kind": "boolean"
+        },
+        "Rounding": {
+          "kind": "enum",
+          "values": [
+            "nearest",
+            "floor",
+            "ceiling",
+            "ceil",
+            "zero",
+            "fix"
+          ]
+        }
+      }
+    },
+    {
+      "type": "InitialCondition",
+      "label": "IC",
+      "icon": "InitialCondition.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 50,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 25,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 25,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialValue": 0
+      },
+      "paramSpecs": {
+        "InitialValue": {
+          "kind": "expression"
+        }
+      }
+    },
+    {
+      "type": "DataStoreMemory",
+      "label": "Data Store Memory",
+      "icon": "DataStoreMemory.svg",
+      "phases": [
+        "INIT"
+      ],
+      "width": 70,
+      "height": 60,
+      "inputs": [],
+      "outputs": [],
+      "defaultParams": {
+        "DataStoreName": "A",
+        "InitialValue": 0
+      },
+      "paramSpecs": {
+        "DataStoreName": {
+          "kind": "string"
+        },
+        "InitialValue": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DataStoreMemory.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 70,
+        "height": 60
+      }
+    },
+    {
+      "type": "DataStoreWrite",
+      "label": "Data Store Write",
+      "icon": "DataStoreWrite.svg",
+      "phases": [
+        "INIT",
+        "UPDATE"
+      ],
+      "width": 70,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        }
+      ],
+      "outputs": [],
+      "defaultParams": {
+        "DataStoreName": "A"
+      },
+      "paramSpecs": {
+        "DataStoreName": {
+          "kind": "string"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DataStoreWrite.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 70,
+        "height": 60
+      }
+    },
+    {
+      "type": "DataStoreRead",
+      "label": "Data Store Read",
+      "icon": "DataStoreRead.svg",
+      "phases": [
+        "OUTPUT"
+      ],
+      "width": 70,
+      "height": 60,
+      "inputs": [],
+      "outputs": [
+        {
+          "x": 70,
+          "y": 30,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "DataStoreName": "A"
+      },
+      "paramSpecs": {
+        "DataStoreName": {
+          "kind": "string"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/DataStoreRead.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 70,
+        "height": 60
+      }
+    },
+    {
+      "type": "Selector",
+      "label": "Selector",
+      "icon": "Selector.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 50,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 25,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 25,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Indices": "1"
+      },
+      "paramSpecs": {
+        "Indices": {
+          "kind": "expression"
+        }
+      }
+    },
+    {
+      "type": "Reshape",
+      "label": "Reshape",
+      "icon": "Reshape.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 50,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 25,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 25,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "OutputDimensions": ""
+      },
+      "paramSpecs": {
+        "OutputDimensions": {
+          "kind": "expression"
+        }
+      }
+    },
+    {
+      "type": "Concatenate",
+      "label": "Concatenate",
+      "icon": "Concatenate.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 60,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 60,
+          "y": 30,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "ConcatenateDimension": 1
+      },
+      "paramSpecs": {
+        "ConcatenateDimension": {
+          "kind": "expression"
+        }
+      }
+    },
+    {
+      "type": "BusCreator",
+      "label": "Bus Creator",
+      "icon": "BusCreator.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 70,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 25,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 45,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 35,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "BusType": "",
+        "NonVirtual": false,
+        "MemberNames": []
+      },
+      "paramSpecs": {
+        "BusType": {
+          "kind": "string"
+        },
+        "NonVirtual": {
+          "kind": "boolean"
+        }
+      }
+    },
+    {
+      "type": "BusSelector",
+      "label": "Bus Selector",
+      "icon": "BusSelector.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 85,
+      "height": 70,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 35,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 85,
+          "y": 25,
+          "side": "right"
+        },
+        {
+          "x": 85,
+          "y": 45,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "SelectedSignals": [],
+        "OutputAsBus": false
+      },
+      "paramSpecs": {
+        "OutputAsBus": {
+          "kind": "boolean"
+        }
+      }
+    },
+    {
+      "type": "Merge",
+      "label": "Merge",
+      "icon": "Merge.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC"
+      ],
+      "width": 40,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 50,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 40,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialOutput": 0
+      },
+      "paramSpecs": {
+        "InitialOutput": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Merge.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 40,
+        "height": 80
+      }
+    },
+    {
+      "type": "Function-CallGenerator",
+      "label": "Function-Call Generator",
+      "icon": "Function-CallGenerator.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 60,
+      "inputs": [],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 30,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "NumberOfIterations": 1
+      },
+      "paramSpecs": {
+        "NumberOfIterations": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Function-CallGenerator.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 60
+      }
+    },
+    {
+      "type": "functionCallSplit",
+      "label": "Function-Call Split",
+      "icon": "functionCallSplit.svg",
+      "phases": [],
+      "width": 60,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 60,
+          "y": 30,
+          "side": "right"
+        },
+        {
+          "x": 60,
+          "y": 50,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "image",
+        "src": "exports/functionCallSplit.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 60,
+        "height": 80
+      }
+    },
+    {
+      "type": "iteratorNumber",
+      "label": "Iterator Number",
+      "icon": "iteratorNumber.svg",
+      "phases": [
+        "OUTPUT"
+      ],
+      "width": 70,
+      "height": 50,
+      "inputs": [],
+      "outputs": [
+        {
+          "x": 70,
+          "y": 25,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "image",
+        "src": "exports/iteratorNumber.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 70,
+        "height": 50
+      }
+    },
+    {
+      "type": "iteratorCondition",
+      "label": "Iterator Condition",
+      "icon": "iteratorCondition.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 70,
+      "height": 50,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 25,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 70,
+          "y": 25,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "image",
+        "src": "exports/iteratorCondition.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 70,
+        "height": 50
+      }
+    },
+    {
+      "type": "Width",
+      "label": "Width",
+      "icon": "Width.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 50,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 25,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 25,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {}
+    },
+    {
+      "type": "SignalConversion",
+      "label": "Signal Conversion",
+      "icon": "SignalConversion.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 50,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 25,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 25,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {}
+    },
+    {
+      "type": "Assignment",
+      "label": "Assignment",
+      "icon": "Assignment.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 30,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Indices": [
+          1
+        ]
+      },
+      "paramSpecs": {
+        "Indices": {
+          "kind": "expression"
+        }
+      }
+    },
+    {
+      "type": "BusAssignment",
+      "label": "Bus Assignment",
+      "icon": "BusAssignment.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 30,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "AssignedSignals": []
+      },
+      "paramSpecs": {}
+    }
+  ]
+}
+</code></pre></details>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/source/ManualSwitch.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+// Copyright (c) 2016-present Allan CORNET (Nelson)
+//=============================================================================
+// This file is part of Nelson.
+//=============================================================================
+// LICENCE_BLOCK_BEGIN
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// LICENCE_BLOCK_END
+//=============================================================================
+#include "SimEngineTypes.hpp"
+#include "BlockRegistry.hpp"
+#include "FieldNames.hpp"
+#include "NFlowBlockDescriptor.hpp"
+#include &lt;cmath&gt;
+#include &lt;algorithm&gt;
+#include "source_blocks.hpp"
+//=============================================================================
+bool
+Nelson::NFlow::handleToggleSwitch(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+{
+    if (phase != Phase::OUTPUT) {
+        return false;
+    }
+    nflow::BlockDescriptor bd(b, ctx.variables);
+    double state = bd.paramDouble(nflow::kState, 0.0);
+    double onVal = bd.paramDouble(nflow::kOnValue, 1.0);
+    double offVal = bd.paramDouble(nflow::kOffValue, 0.0);
+    setOutput(ctx, b.nid, (state != 0.0) ? onVal : offVal);
+    return false;
+}
+//=============================================================================
+Nelson::NFlow::BlockCodegenTemplate
+Nelson::NFlow::getCodeGenCToggleSwitch()
+{
+    BlockCodegenTemplate t;
+    t.step = "out_{id} = ({param:State:0.0} ? {param:OnValue:1.0} : {param:OffValue:0.0});";
+    return t;
+}
+//=============================================================================
+Nelson::NFlow::BlockCodegenTemplate
+Nelson::NFlow::getCodeGenRustToggleSwitch()
+{
+    BlockCodegenTemplate t;
+    t.step = "out_{id} = if {param:State:0.0} != 0.0_f64 { {param:OnValue:1.0} } else { "
+             "{param:OffValue:0.0} };";
+    return t;
+}
+//=============================================================================
+</code></pre></details>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>See Also</div>
+<div>
+<a class="see-also-link" href="../../nflow_blocks/utility/Switch.html">Switch</a><a class="see-also-link" href="../../nflow_blocks/source/Constant.html">Constant</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Version History</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">1.0.0</td>
+<td>initial version</td>
+</tr>
+</table>
+</div>
+<!--Author: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Edit this page on GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

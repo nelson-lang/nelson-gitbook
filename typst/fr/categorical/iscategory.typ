@@ -2,7 +2,7 @@
 
 = iscategory <categorical:iscategory>
 
-Determiner si des noms sont des categories.
+Déterminer si des noms sont des catégories.
 
 == Syntaxe
 
@@ -10,23 +10,23 @@ Determiner si des noms sont des categories.
 
 == Argument d'entrée
 
-/ A: Tableau categoriel d'entree.
-/ names: Nom de categorie, tableau de strings, tableau de cellules de chaines de caracteres ou pattern a tester.
+/ A: Tableau catégoriel d'entrée.
+/ names: Nom de catégorie, tableau de strings, tableau de cellules de chaînes de caractères ou pattern à tester.
 
 == Argument de sortie
 
-/ tf: Resultat logique de meme taille que #strong[names];, sauf pour un pattern ou le resultat est scalaire.
+/ tf: Résultat logique de même taille que #strong[names];, sauf pour un pattern ou le résultat est scalaire.
 
 == Description
 
-#strong[iscategory]; teste si les noms demandes sont presents dans la liste des categories de #strong[A];.
+#strong[iscategory]; teste si les noms demandes sont présents dans la liste des catégories de #strong[A];.
 
- Les elements non definis ne creent pas de categorie.
+ Les éléments non définis ne créent pas de catégorie.
 
 
 == Exemple
 
-Tester plusieurs noms de categories.
+Tester plusieurs noms de catégories.
 
 ``````matlab
 A = categorical({'red','blue'}); tf = iscategory(A, {'red','green'})

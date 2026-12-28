@@ -5,7 +5,7 @@
 
 #block-icon(image("PlanarSpring.svg"))
 
-Ressort lineaire 2D entre les points aux reperes a et b : F \= -c dr.
+Ressort linéaire 2D entre les points aux reperes a et b : F \= -c dr.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Ressort lineaire 2D entre les points aux reperes a et b : F \= -c dr.
 
 == Argument d'entrée
 
-/ broches physiques: 2 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Ressort lineaire 2D entre les points aux reperes a et b : F \= -c dr.
 
 == Description
 
-Composant acausal (Planaire (acausal)). Ressort lineaire 2D entre les points aux reperes a et b : F \= -c dr.
+Composant acausal (Planaire (acausal)). Ressort linéaire 2D entre les points aux reperes a et b : F \= -c dr.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Planaire (acausal)], 
+  [Bibliothèque], [Planaire (acausal)], 
   [Type], [#raw("PlanarSpring");], 
-  [Libelle], [PlanarSpring], 
-  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de reference #raw("dae"); (algebro-differentiel) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [PlanarSpring], 
+  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de référence #raw("dae"); (algébro-différentiel) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

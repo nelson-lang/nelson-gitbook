@@ -2,7 +2,7 @@
 
 = lognpdf <statistics:2_probability_distributions.lognpdf>
 
-Densite de probabilite lognormale
+Densité de probabilité lognormale
 
 == Syntaxe
 
@@ -12,17 +12,17 @@ Densite de probabilite lognormale
 
 == Argument d'entrée
 
-/ x: scalaire reel ou tableau : valeurs.
-/ mu: scalaire reel ou tableau : moyenne des valeurs logarithmiques. La valeur par defaut est 0.
-/ sigma: scalaire positif ou tableau : ecart-type des valeurs logarithmiques. La valeur par defaut est 1.
+/ x: scalaire réel ou tableau : valeurs.
+/ mu: scalaire réel ou tableau : moyenne des valeurs logarithmiques. La valeur par défaut est 0.
+/ sigma: scalaire positif ou tableau : écart-type des valeurs logarithmiques. La valeur par défaut est 1.
 
 == Argument de sortie
 
-/ y: tableau : valeurs de densite.
+/ y: tableau : valeurs de densité.
 
 == Description
 
-#strong[lognpdf]; evalue les densites lognormales element par element.
+#strong[lognpdf]; évalue les densités lognormales élément par élément.
 
 
 == Exemple

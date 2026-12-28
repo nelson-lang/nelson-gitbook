@@ -10,6 +10,7 @@
   - [dsearchn](dsearchn.md)
   - [ellipse1](ellipse1.md)
   - [griddata](griddata.md)
+  - [inpolygon](inpolygon.md)
   - [nsidedpoly](nsidedpoly.md)
   - [polyarea](polyarea.md)
   - [polyshape](polyshape.md)

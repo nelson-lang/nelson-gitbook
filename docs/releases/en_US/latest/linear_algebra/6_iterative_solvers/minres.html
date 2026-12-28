@@ -39,7 +39,7 @@ x = minres(A, b, tol, maxit, M1, M2, x0)
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>a sparse real or complex floating-point square symmetric or Hermitian matrix.</td>
+<td>a real or complex single or double square symmetric or Hermitian matrix, sparse or full, or a function handle returning <b>A*x</b>.</td>
 </tr>
 <tr>
 <td class="param-name">b</td>
@@ -157,6 +157,10 @@ M2 = diag([2 2 3]);
 <tr>
 <td class="version">2.0.0</td>
 <td>added single, complex single, preconditioner, initial guess, and breakdown coverage</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>A can be a full matrix or a function handle</td>
 </tr>
 </table>
 </div>

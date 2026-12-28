@@ -2,28 +2,28 @@
 
 = tutoriel objet edo <ode_solvers:7_ode_object_workflow_tutorial>
 
-Definir et resoudre des problemes EDO avec des objets.
+Définir et résoudre des problèmes EDO avec des objets.
 
 == Description
 
-La classe #strong[ode]; stocke une definition de probleme : equation, etat initial, parametres, evenements, matrice de masse, Jacobien et options de solveur.
+La classe #strong[ode]; stocke une définition de problème : équation, état initial, paramètres, événements, matrice de masse, Jacobien et options de solveur.
 
  
 
 #table(
   columns: 2,
-  [Propriete], [Role], 
-  [#strong[ODEFcn];, #strong[InitialValue];], [Definit l'equation differentielle et l'etat initial.], 
-  [#strong[Solver];, #strong[SolverOptions];], [Selectionne la methode d'integration et ses options.], 
-  [#strong[EventDefinition];, #strong[MassMatrix];, #strong[Jacobian];], [Ajoute evenements, matrice de masse ou jacobien.], 
-  [#strong[Sensitivity];, #strong[DelayDefinition];], [Ajoute sensibilites ou retards quand le workflow choisi le permet.], 
+  [Propriété], [Rôle], 
+  [#strong[ODEFcn];, #strong[InitialValue];], [Définit l'équation différentielle et l'état initial.], 
+  [#strong[Solver];, #strong[SolverOptions];], [Sélectionne la méthode d'intégration et ses options.], 
+  [#strong[EventDefinition];, #strong[MassMatrix];, #strong[Jacobian];], [Ajoute événements, matrice de masse ou jacobien.], 
+  [#strong[Sensitivity];, #strong[DelayDefinition];], [Ajoute sensibilités ou retards quand le workflow choisi le permet.], 
 )
- Appelez #strong[solve]; pour obtenir un objet resultat, ou #strong[solutionFcn]; pour obtenir une fonction d'interpolation et l'objet de resultat.
+ Appelez #strong[solve]; pour obtenir un objet résultat, ou #strong[solutionFcn]; pour obtenir une fonction d'interpolation et l'objet de résultat.
 
 
 == Exemples
 
-Creer un objet probleme reutilisable.
+Créer un objet problème reutilisable.
 
 ``````matlab
 problem = ode('ODEFcn', @(t,y,rate) -rate * y, ...

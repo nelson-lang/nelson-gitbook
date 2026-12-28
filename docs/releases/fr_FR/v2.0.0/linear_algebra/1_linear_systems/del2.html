@@ -38,11 +38,11 @@ L = del2(U, hx, hy)
 </tr>
 <tr>
 <td class="param-name">U</td>
-<td>Tableau d'entree : vecteur, matrice ou tableau multidimensionnel.</td>
+<td>Tableau d'entrée : vecteur, matrice ou tableau multidimensionnel.</td>
 </tr>
 <tr>
 <td class="param-name">h</td>
-<td>Espacement scalaire uniforme entre les points dans chaque direction, 1 (par defaut).</td>
+<td>Espacement scalaire uniforme entre les points dans chaque direction, 1 (par défaut).</td>
 </tr>
 <tr>
 <td class="param-name">hx, hy</td>
@@ -60,7 +60,7 @@ L = del2(U, hx, hy)
 </tr>
 <tr>
 <td class="param-name">L</td>
-<td>Laplacien discret, tableau de meme taille et de meme classe que U.</td>
+<td>Laplacien discret, tableau de même taille et de même classe que U.</td>
 </tr>
 </table>
 </div>
@@ -68,9 +68,9 @@ L = del2(U, hx, hy)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>del2(U)</b> retourne une approximation discrete du Laplacien de U divisee par 2*ndims(U).</p>
-    <p>Pour un element interieur d'une matrice, la valeur est la moyenne de ses quatre voisins moins l'element lui-meme : L(i,j) = (U(i-1,j) + U(i+1,j) + U(i,j-1) + U(i,j+1))/4 - U(i,j).</p>
-    <p>Sur les bords, une extrapolation par difference seconde est utilisee afin que L ait la meme taille que U.</p>
+    <p><b>del2(U)</b> retourne une approximation discrète du Laplacien de U divisée par 2*ndims(U).</p>
+    <p>Pour un élément intérieur d'une matrice, la valeur est la moyenne de ses quatre voisins moins l'élément lui-même : L(i,j) = (U(i-1,j) + U(i+1,j) + U(i,j-1) + U(i,j+1))/4 - U(i,j).</p>
+    <p>Sur les bords, une extrapolation par différence seconde est utilisée afin que L ait la même taille que U.</p>
     <p><b>del2(U, h)</b> utilise l'espacement uniforme h dans chaque direction, et <b>del2(U, hx, hy)</b> utilise l'espacement hx le long des colonnes et hy le long des lignes.</p>
   </div>
 </div>

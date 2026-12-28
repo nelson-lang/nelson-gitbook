@@ -44,7 +44,7 @@
 
  #strong[Author]; : auteur enregistré lorsque le codec sélectionné prend cette métadonnée en charge.
 
- PNG, JPEG et TIFF enregistrent #strong[Comment]; et #strong[Author]; ; GIF enregistre #strong[Comment];. Les autres codecs ignorent ces propriétés sans faire échouer l'écriture.
+ PNG, JPEG et TIFF enregistrent #strong[Comment]; et #strong[Author]; ; GIF enregistré #strong[Comment];. Les autres codecs ignorent ces propriétés sans faire échouer l'écriture.
 
  
 

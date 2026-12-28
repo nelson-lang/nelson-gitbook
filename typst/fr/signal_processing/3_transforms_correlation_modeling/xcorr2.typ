@@ -2,7 +2,7 @@
 
 = xcorr2 <signal_processing:3_transforms_correlation_modeling.xcorr2>
 
-CorrÃƒÂ©lation croisÃƒÂ©e 2-D.
+Corrélation croisée 2-D.
 
 == Syntaxe
 
@@ -16,11 +16,11 @@ CorrÃƒÂ©lation croisÃƒÂ©e 2-D.
 
 == Argument de sortie
 
-/ C: matrice de corrÃƒÂ©lation croisÃƒÂ©e 2-D ou d'autocorrÃƒÂ©lation
+/ C: matrice de corrélation croisée 2-D ou d'autocorrélation
 
 == Description
 
-#strong[xcorr2(A, B)]; calcule la corrÃƒÂ©lation croisÃƒÂ©e entre deux matrices, #strong[A]; et #strong[B];, en deux dimensions, sans mise ÃƒÂ  l'ÃƒÂ©chelle.
+#strong[xcorr2(A, B)]; calcule la corrélation croisée entre deux matrices, #strong[A]; et #strong[B];, en deux dimensions, sans mise à l'échelle.
 
 
 == Exemple

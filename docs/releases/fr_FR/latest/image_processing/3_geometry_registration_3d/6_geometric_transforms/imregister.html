@@ -41,11 +41,11 @@ registered = imregister(..., Name, Value)
 </tr>
 <tr>
 <td class="param-name">fixed</td>
-<td>Image fixe en niveaux de gris ou RGB, de meme taille que moving.</td>
+<td>Image fixe en niveaux de gris ou RGB, de même taille que moving.</td>
 </tr>
 <tr>
 <td class="param-name">transformType</td>
-<td>Type de transformation transmis a imregtform.</td>
+<td>Type de transformation transmis à imregtform.</td>
 </tr>
 <tr>
 <td class="param-name">optimizer</td>
@@ -53,7 +53,7 @@ registered = imregister(..., Name, Value)
 </tr>
 <tr>
 <td class="param-name">metric</td>
-<td>Structure de metrique ou nom de metrique.</td>
+<td>Structure de métrique ou nom de métrique.</td>
 </tr>
 </table>
 </div>
@@ -67,7 +67,7 @@ registered = imregister(..., Name, Value)
 </tr>
 <tr>
 <td class="param-name">registered</td>
-<td>Image mobile recalee, echantillonnee sur la grille de l'image fixe.</td>
+<td>Image mobile recalée, échantillonnée sur la grille de l'image fixe.</td>
 </tr>
 </table>
 </div>
@@ -75,14 +75,14 @@ registered = imregister(..., Name, Value)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>imregister estime une transformation 2-D avec imregtform et reechantillonne l'image mobile sur la grille de l'image fixe avec imwarp. Les methodes d'interpolation prises en charge sont nearest, linear, bilinear et cubic.</p>
+    <p>imregister estime une transformation 2-D avec imregtform et rééchantillonne l'image mobile sur la grille de l'image fixe avec imwarp. Les méthodes d'interpolation prises en charge sont nearest, linear, bilinear et cubic.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Recaler une image translatee</div>
+<div class="example-title">Recaler une image translatée</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">I=zeros(64,64); I(24:40,22:38)=1;
 J=imtranslate(I,[7 -5],'nearest');

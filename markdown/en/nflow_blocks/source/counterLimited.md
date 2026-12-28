@@ -1,14 +1,14 @@
-# counterLimited
+# CounterLimited
 
 
 <p align="center">
-<img src="counterLimited.svg" width="72"/>
+<img src="CounterLimited.svg" width="72"/>
 </p>
 Up-counter that wraps back to 0 once it reaches UpperLimit.
 
 ## 📝 Syntax
 
-- Block type: counterLimited
+- Block type: CounterLimited
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Up-counter that wraps back to 0 once it reaches UpperLimit.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Source | 
-| Type | <code>counterLimited</code> | 
+| Type | <code>CounterLimited</code> | 
 | Label | Counter Limited | 
 
   
@@ -60,7 +60,7 @@ This block has no input ports.
 
 | Field | Value |
 | --- | --- |
-| Block type | counterLimited | 
+| Block type | CounterLimited | 
 | Family | Source | 
 | Rendered size | 80 x 80 | 
 | Phases | INIT, OUTPUT, UPDATE | 
@@ -86,7 +86,7 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/source/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/source/counterLimited.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/source/CounterLimited.cpp`
 
 
 ## 💡 Example
@@ -94,7 +94,7 @@ Code generation: supported for C and Rust.
 A counter limited to 3 cycles 0,1,2,3,0,1,...
 
 ```matlab
-d.blocks={ struct('id','c','type','counterLimited','inputs',0,'outputs',1,'params',struct('UpperLimit',3)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','CounterLimited','inputs',0,'outputs',1,'params',struct('UpperLimit',3)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=1.0; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -103,7 +103,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 See also
 
-[counterFreeRunning](../../nflow_blocks/source/counterFreeRunning.md).
+[CounterFree-Running](../../nflow_blocks/source/CounterFree-Running.md).
 
 ## 🕔 History
 

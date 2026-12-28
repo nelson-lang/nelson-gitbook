@@ -16,15 +16,15 @@ Afficher un nuage de points regroupe par bins.
 
 <b>binscatter</b> compte les points dans des bins bidimensionnels et affiche les comptes avec un objet graphique natif binscatter. 
 
-<b>Values</b>, <b>XBinEdges</b> et <b>YBinEdges</b> sont des proprietes calculees en lecture seule. 
+<b>Values</b>, <b>XBinEdges</b> et <b>YBinEdges</b> sont des propriétés calculées en lecture seule. 
 
-Lorsque les axes sont zoomes, le chart recalcule des bins plus petits afin que la region visible conserve approximativement la densite de bins demandee. 
+Lorsque les axes sont zoomes, le chart recalcule des bins plus petits afin que la région visible conserve approximativement la densité de bins demandée. 
 
-Voir [proprietes de binscatter](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.binscatter.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de binscatter](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.binscatter.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemples
 
-Afficher une densite de points par bins.
+Afficher une densité de points par bins.
 
 ```matlab
 rng(0);
@@ -34,7 +34,7 @@ h = binscatter(x, y, [30 30]);
 h.FaceAlpha = 0.9;
 ```
 <img src="binscatter_1.svg" align="middle"/>
-Inspecter les valeurs et les bords de bins calcules.
+Inspecter les valeurs et les bords de bins calculés.
 
 ```matlab
 x = [0.1 0.2 0.8 1.2 1.8 1.9];

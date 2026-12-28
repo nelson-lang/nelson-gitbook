@@ -117,7 +117,7 @@ x = fmincon(problem)
     <p>Le chemin <b>trust-region-reflective</b> prend en charge les problèmes avec bornes et égalités linéaires, gradients utilisateur, matrices de hessien, callbacks de hessien ou callbacks de multiplication par le hessien, gradients conjugués tronqués projetés, préconditionnement diagonal ou bande et mises à jour du rayon de région de confiance. La structure <b>output</b> inclut des diagnostics de gradients conjugués comme <b>pcgflag</b>, <b>pcgresidual</b> et <b>trustregionradius</b>.</p>
     <p>Les modes d'affichage acceptés sont <b>off</b>, <b>none</b>, <b>final</b>, <b>final-detailed</b>, <b>notify</b>, <b>notify-detailed</b>, <b>iter</b> et <b>iter-detailed</b>. Avec <b>Diagnostics</b> à <b>on</b>, Nelson affiche un résumé des variables, fonctions, contraintes et de l'algorithme sélectionné avant la résolution.</p>
     <p>Les options par défaut dépendent de l'algorithme : <b>interior-point</b> utilise <b>MaxIterations</b> 1000, <b>MaxFunctionEvaluations</b> 3000, <b>StepTolerance</b> 1e-10 et <b>SubproblemAlgorithm</b> 'factorization' ; les autres algorithmes utilisent <b>MaxIterations</b> 400, <b>MaxFunctionEvaluations</b> '100*numberOfVariables' et <b>StepTolerance</b> 1e-6.</p>
-    <p>La sortie <b>exitflag</b> vaut 1 (optimalité du premier ordre atteinte), 2 (pas inférieur à StepTolerance), 3 (variation de l'objectif inférieure à FunctionTolerance, trust-region-reflective), 0 (limite d'itérations ou d'évaluations), -1 (arrêt par la fonction de sortie), -2 (aucun point faisable trouvé) ou -3 (objectif sous ObjectiveLimit).</p>
+    <p>La sortie <b>exitflag</b> vaut 1 (optimalité du premier ordre atteinte), 2 (pas inférieur à StepTolerance), 3 (variation de l'objectif inférieure à FunctionTolerance, trust-région-reflective), 0 (limite d'itérations ou d'évaluations), -1 (arrêt par la fonction de sortie), -2 (aucun point faisable trouvé) ou -3 (objectif sous ObjectiveLimit).</p>
   </div>
 </div>
 <div class="section">
@@ -147,7 +147,7 @@ b = 1;
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser une matrice de hessien avec trust-region-reflective.</div>
+<div class="example-title">Utiliser une matrice de hessien avec trust-région-reflective.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">function [f, g] = quadobj(x)
   f = (x(1) - 1)^2 + (x(2) - 2)^2;
@@ -160,7 +160,7 @@ opts = optimoptions('fmincon', 'Display', 'off', 'Algorithm', 'trust-region-refl
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser une fonction de multiplication par le hessien avec trust-region-reflective.</div>
+<div class="example-title">Utiliser une fonction de multiplication par le hessien avec trust-région-reflective.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">function [f, g] = quadobj(x)
   f = (x(1) - 1)^2 + (x(2) - 2)^2;

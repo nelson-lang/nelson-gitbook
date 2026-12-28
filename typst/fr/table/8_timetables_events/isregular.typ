@@ -2,7 +2,7 @@
 
 = isregular <table:8_timetables_events.isregular>
 
-Determiner si les temps de lignes sont regulierement espaces.
+Déterminer si les temps de lignes sont régulièrement espaces.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Determiner si les temps de lignes sont regulierement espaces.
 
 == Argument d'entrée
 
-/ TT: Timetable d'entree.
+/ TT: Timetable d'entrée.
 
 == Argument de sortie
 
@@ -18,7 +18,9 @@ Determiner si les temps de lignes sont regulierement espaces.
 
 == Description
 
-#strong[isregular]; renvoie vrai quand toutes les differences entre temps adjacents sont egales.
+#strong[isregular]; renvoie vrai quand toutes les différences entre temps adjacents sont égales.
+
+ L'unité peut aussi être 'endofmonth' (chaque date en fin de mois, à un nombre constant de mois d'écart) ou 'endofquarter' (chaque date en fin de trimestre, à un nombre constant de trimestres d'écart).
 
 
 == Exemple

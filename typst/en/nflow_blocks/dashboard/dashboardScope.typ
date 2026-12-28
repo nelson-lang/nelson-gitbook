@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= dashboardScope <nflow_blocks:dashboard.dashboardScope>
+= DashboardScope <nflow_blocks:dashboard.DashboardScope>
 
 
-#block-icon(image("dashboardScope.svg"))
+#block-icon(image("DashboardScope.svg"))
 
 Plots bound signals against simulation time on a multi-channel scope.
 
 == Syntax
 
-- #raw("Block type: dashboardScope");
+- #raw("Block type: DashboardScope");
 
 == Description
 
@@ -21,7 +21,7 @@ Plots bound signals against simulation time on a multi-channel scope.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Dashboard blocks], 
-  [Type], [#raw("dashboardScope");], 
+  [Type], [#raw("DashboardScope");], 
   [Label], [Dashboard Scope], 
 )
   #strong[Description];
@@ -89,7 +89,7 @@ Plots bound signals against simulation time on a multi-channel scope.
 
 #table(
   columns: 2,
-  [Block type], [dashboardScope], 
+  [Block type], [DashboardScope], 
   [Family], [Dashboard blocks], 
   [Rendered size], [230 x 165], 
   [Phases], [INIT, AFTER\_STEP], 
@@ -122,7 +122,7 @@ Plots bound signals against simulation time on a multi-channel scope.
 
 == See also
 
-#nlink(<nflow_blocks:dashboard.dashboardDisplay>)[dashboardDisplay];, #nlink(<nflow_blocks:dashboard.dashboardEdit>)[dashboardEdit];, #nlink(<nflow_blocks:dashboard.dashboardGauge>)[dashboardGauge];, #nlink(<nflow_blocks:dashboard.dashboardHalfGauge>)[dashboardHalfGauge];.
+#nlink(<nflow_blocks:dashboard.DashboardDisplay>)[DashboardDisplay];, #nlink(<nflow_blocks:dashboard.Edit>)[Edit];, #nlink(<nflow_blocks:dashboard.Gauge>)[Gauge];, #nlink(<nflow_blocks:dashboard.HalfGauge>)[HalfGauge];.
 
 == History
 

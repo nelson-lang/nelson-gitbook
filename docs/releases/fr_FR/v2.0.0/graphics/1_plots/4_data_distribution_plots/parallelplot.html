@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">parallelplot</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Affiche un graphique en coordonnees paralleles.</div></div>
+<div class="section syntax-section"><div class="subtitle">Affiche un graphique en coordonnées parallèles.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -36,15 +36,15 @@ h = parallelplot(...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>parallelplot</b> affiche les lignes d'une matrice numerique ou les variables numeriques d'une table sous forme de coordonnees paralleles.</p>
-    <p>L'objet retourne a le type <b>parallelplot</b>. Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.parallelplot.properties.html">proprietes de parallelplot</a> pour la liste complete des proprietes.</p>
+    <p><b>parallelplot</b> affiche les lignes d'une matrice numérique ou les variables numériques d'une table sous forme de coordonnées parallèles.</p>
+    <p>L'objet retourne à le type <b>parallelplot</b>. Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.parallelplot.properties.html">proprietes de parallelplot</a> pour la liste complète des propriétés.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Tracer les lignes d'une matrice en coordonnees paralleles.</div>
+<div class="example-title">Tracer les lignes d'une matrice en coordonnées parallèles.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">X = [1 10 100; 2 20 50; 3 30 0; 4 15 70];
 parallelplot(X, 'CoordinateTickLabels', {'A', 'B', 'C'});</code></pre>
@@ -53,7 +53,7 @@ parallelplot(X, 'CoordinateTickLabels', {'A', 'B', 'C'});</code></pre>
 <img src="./parallelplot_1.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Tracer des variables selectionnees dans une table et grouper les lignes par variable de table.</div>
+<div class="example-title">Tracer des variables sélectionnées dans une table et grouper les lignes par variable de table.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">T = table([1; 2; 3], [4; 5; 6], {'a'; 'a'; 'b'}, 'VariableNames', {'A', 'B', 'G'});
 parallelplot(T, 'CoordinateVariables', {'A', 'B'}, 'GroupVariable', 'G');</code></pre>

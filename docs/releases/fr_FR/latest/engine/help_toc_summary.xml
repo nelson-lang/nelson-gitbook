@@ -10,7 +10,7 @@
     <p>Il sert d'interface principale entre Nelson et le système d'exploitation sous-jacent pour configurer et contrôler le lancement du logiciel.</p>
   </chapter_description>
       <keyword name="argv" link="argv.html" description="Arguments de la ligne de commande de Nelson."/>
-      <keyword name="executable" link="executable.html" description="Executables pour demarrer le logiciel Nelson."/>
+      <keyword name="executable" link="executable.html" description="Exécutables pour démarrer le logiciel Nelson."/>
       <keyword name="finish" link="finish.html" description="Script de terminaison défini par l'utilisateur pour Nelson."/>
       <keyword name="getnelsonmode" link="getnelsonmode.html" description="Retourne le mode courant de Nelson."/>
       <keyword name="getwebmode" link="getwebmode.html" description="Renvoie le mode de lancement effectif de Nelson WebView."/>

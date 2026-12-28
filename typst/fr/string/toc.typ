@@ -1,7 +1,7 @@
 #import "nelson_help.typ": *
 
 - Type Chaîne
-  - Creation et conversion de texte
+  - Création et conversion de texte
     - #nlink(<string:1_create_convert_text.append>)[append]
     - #nlink(<string:1_create_convert_text.blanks>)[blanks]
     - #nlink(<string:1_create_convert_text.char>)[char]
@@ -20,7 +20,7 @@
     - #nlink(<string:1_create_convert_text.strcat>)[strcat]
     - #nlink(<string:1_create_convert_text.string>)[string]
     - #nlink(<string:1_create_convert_text.strings>)[strings]
-  - Proprietes du texte
+  - Propriétés du texte
     - #nlink(<string:2_text_properties.isStringScalar>)[isStringScalar]
     - #nlink(<string:2_text_properties.isletter>)[isletter]
     - #nlink(<string:2_text_properties.isspace>)[isspace]
@@ -63,13 +63,13 @@
     - #nlink(<string:4_patterns.whitespaceBoundary>)[whitespaceBoundary]
     - #nlink(<string:4_patterns.whitespacePattern>)[whitespacePattern]
     - #nlink(<string:4_patterns.wildcardPattern>)[wildcardPattern]
-  - Expressions regulieres
+  - Expressions régulières
     - #nlink(<string:5_regular_expressions.regexp>)[regexp]
     - #nlink(<string:5_regular_expressions.regexpPattern>)[regexpPattern]
     - #nlink(<string:5_regular_expressions.regexpi>)[regexpi]
     - #nlink(<string:5_regular_expressions.regexprep>)[regexprep]
     - #nlink(<string:5_regular_expressions.regexptranslate>)[regexptranslate]
-  - Joindre, separer et extraire
+  - Joindre, séparer et extraire
     - #nlink(<string:6_join_split_extract.extract>)[extract]
     - #nlink(<string:6_join_split_extract.extractAfter>)[extractAfter]
     - #nlink(<string:6_join_split_extract.extractBefore>)[extractBefore]
@@ -82,7 +82,7 @@
     - #nlink(<string:6_join_split_extract.strsplit>)[strsplit]
     - #nlink(<string:6_join_split_extract.strtok>)[strtok]
     - #nlink(<string:6_join_split_extract.strvcat>)[strvcat]
-  - Edition de texte
+  - Édition de texte
     - #nlink(<string:7_edit_text.deblank>)[deblank]
     - #nlink(<string:7_edit_text.insertAfter>)[insertAfter]
     - #nlink(<string:7_edit_text.insertBefore>)[insertBefore]

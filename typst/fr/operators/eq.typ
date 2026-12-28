@@ -24,7 +24,7 @@
 
  #strong[eq]; compare à la fois les parties réelles et imaginaires des tableaux numériques.
 
- Lorsque les entrees sont des tableaux sparse numeriques ou logiques, le resultat est un tableau sparse logique. Les operandes sparse single et single-complex sont pris en charge.
+ Lorsque les entrées sont des tableaux sparse numériques ou logiques, le résultat est un tableau sparse logique. Les opérandes sparse single et single-complex sont pris en charge.
 
 
 == Exemples
@@ -69,7 +69,7 @@ R = S == single([1 + 2i 5; 0 0])
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
-  [2.0.0], [operandes sparse single et single-complex pris en charge.],
+  [2.0.0], [opérandes sparse single et single-complex pris en charge.],
 )
 
 // Auteur: Allan CORNET

@@ -2,7 +2,7 @@
 
 = setenv <os_functions:setenv>
 
-Definir ou supprimer une variable d'environnement.
+Définir ou supprimer une variable d'environnement.
 
 == Syntaxe
 
@@ -11,12 +11,12 @@ Definir ou supprimer une variable d'environnement.
 
 == Argument d'entrée
 
-/ env\_name: une chaine : nom de la variable d'environnement.
-/ env\_value: une chaine : valeur de la variable d'environnement.
+/ env\_name: une chaîne : nom de la variable d'environnement.
+/ env\_value: une chaîne : valeur de la variable d'environnement.
 
 == Description
 
-#strong[setenv]; definit la valeur d'une variable d'environnement.
+#strong[setenv]; définit la valeur d'une variable d'environnement.
 
  #strong[setenv(env\_name)]; supprime la variable de l'environnement du processus courant.
 
@@ -45,7 +45,7 @@ getenv('MY_ENV_VAR')
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
-  [2.0.0], [suppression de variable d'environnement ajoutee],
+  [2.0.0], [suppression de variable d'environnement ajoutée],
 )
 
 // Auteur: Allan CORNET

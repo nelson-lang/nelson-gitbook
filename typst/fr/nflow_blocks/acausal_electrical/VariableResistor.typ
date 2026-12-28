@@ -5,7 +5,7 @@
 
 #block-icon(image("VariableResistor.svg"))
 
-Resistance dont la resistance R est definie par le signal d entree.
+Résistance dont la résistance R est définie par le signal d entrée.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Resistance dont la resistance R est definie par le signal d entree.
 
 == Argument d'entrée
 
-/ broches physiques: 2 broche(s) physique(s) non orientee(s) ; 1 entree(s) signal.
+/ broches physiques: 2 broche(s) physique(s) non orientée(s) ; 1 entrée(s) signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Resistance dont la resistance R est definie par le signal d entree.
 
 == Description
 
-Composant acausal (Electrique (acausal)). Resistance dont la resistance R est definie par le signal d entree.
+Composant acausal (Électrique (acausal)). Résistance dont la résistance R est définie par le signal d entrée.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Electrique (acausal)], 
+  [Bibliothèque], [Électrique (acausal)], 
   [Type], [#raw("VariableResistor");], 
-  [Libelle], [VariableResistor], 
-  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [VariableResistor], 
+  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

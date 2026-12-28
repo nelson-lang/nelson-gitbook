@@ -2,7 +2,7 @@
 
 = classdef tutorial <interpreter:classdef_tutorial>
 
-Tutoriel classdef pas a pas.
+Tutoriel classdef pas à pas.
 
 == Syntaxe
 
@@ -13,24 +13,24 @@ Tutoriel classdef pas a pas.
 
 == Description
 
-Un fichier #strong[classdef]; definit un modele de classe. Le fichier contient une seule definition de classe et son nom doit correspondre au nom de la classe.
+Un fichier #strong[classdef]; définit un modèle de classe. Le fichier contient une seule définition de classe et son nom doit correspondre au nom de la classe.
 
- Une definition de classe peut contenir des blocs #strong[properties];, #strong[methods];, #strong[events]; et #strong[enumeration];. Les proprietes stockent l'etat de l'objet. Les methodes implementent le comportement. Les evenements et les ecouteurs sont utiles pour les classes handle qui notifient d'autres parties du code.
+ Une définition de classe peut contenir des blocs #strong[properties];, #strong[methods];, #strong[events]; et #strong[enumeration];. Les propriétés stockent l'état de l'objet. Les méthodes implémentent le comportement. Les événements et les écouteurs sont utiles pour les classes handle qui notifient d'autres parties du code.
 
- Les classes valeur copient leurs donnees lors d'une affectation. Les classes handle heritent de #strong[handle]; et utilisent une semantique de reference: deux variables peuvent designer le meme objet.
+ Les classes valeur copient leurs données lors d'une affectation. Les classes handle héritent de #strong[handle]; et utilisent une sémantique de référence: deux variables peuvent désigner le même objet.
 
- Nelson fournit aussi des classes mixin legeres sous #strong[nelson.mixin];. #strong[nelson.mixin.Copyable]; ajoute une methode #strong[copy]; superficielle pour les classes handle. #strong[nelson.mixin.CustomDisplay]; redirige l'affichage scalaire vers une methode protegee #strong[displayScalarObject]; quand la classe la definit.
+ Nelson fournit aussi des classes mixin légères sous #strong[nelson.mixin];. #strong[nelson.mixin.Copyable]; ajoute une méthode #strong[copy]; superficielle pour les classes handle. #strong[nelson.mixin.CustomDisplay]; redirige l'affichage scalaire vers une méthode protégée #strong[displayScalarObject]; quand la classe la définit.
 
- Les declarations de proprietes peuvent inclure une valeur par defaut, une validation de taille et de type, et des fonctions de validation. Les methodes d'acces nommees #strong[get.PropertyName]; et #strong[set.PropertyName]; implementent l'acces calcule ou valide aux proprietes. Les proprietes #strong[Dependent]; ne sont pas stockees; les proprietes #strong[Transient]; ne sont pas persistees; les proprietes handle #strong[NonCopyable]; sont reinitialisees par le mixin de copie.
+ Les déclarations de propriétés peuvent inclure une valeur par défaut, une validation de taille et de type, et des fonctions de validation. Les méthodes d'accès nommées #strong[get.PropertyName]; et #strong[set.PropertyName]; implémentent l'accès calcule ou valide aux propriétés. Les propriétés #strong[Dependent]; ne sont pas stockées; les propriétés #strong[Transient]; ne sont pas persistées; les propriétés handle #strong[NonCopyable]; sont réinitialisées par le mixin de copie.
 
- La methode statique generee #strong[ClassName.empty(...)]; cree des tableaux vides types. L'expansion indexee initialise les elements manquants de classes valeur avec les valeurs par defaut et les elements manquants de classes handle avec des handles par defaut distincts.
+ La méthode statique générée #strong[ClassName.empty(...)]; crée des tableaux vides types. L'expansion indexée initialise les éléments manquants de classes valeur avec les valeurs par défaut et les éléments manquants de classes handle avec des handles par défaut distincts.
 
- #strong[saveObjectImpl]; et #strong[loadObjectImpl]; statique personnalisent la persistance. Pour les tableaux non vides, ces methodes s'executent element par element. Les tableaux vides conservent leur type et leur taille sans appeler les hooks scalaires, et les tableaux de handles sont verifies avant l'execution des hooks de sauvegarde afin de detecter les elements invalides.
+ #strong[saveObjectImpl]; et #strong[loadObjectImpl]; statique personnalisent la persistance. Pour les tableaux non vides, ces méthodes s'exécutent élément par élément. Les tableaux vides conservent leur type et leur taille sans appeler les hooks scalaires, et les tableaux de handles sont vérifiés avant l'exécution des hooks de sauvegarde afin de détecter les éléments invalides.
 
 
 == Exemples
 
-Creer une premiere classe valeur dans un fichier nomme MyClass.m.
+Créer une première classe valeur dans un fichier nomme MyClass.m.
 
 ``````matlab
 
@@ -53,7 +53,7 @@ disp(a.Value)
 
 ``````
 
-Utiliser un stockage prive et une propriete dependante.
+Utiliser un stockage privé et une propriété dépendante.
 
 ``````matlab
 
@@ -89,7 +89,7 @@ p.Age
 
 ``````
 
-Heriter d'une superclasse et appeler son constructeur et sa methode.
+Hériter d'une superclasse et appeler son constructeur et sa méthode.
 
 ``````matlab
 
@@ -136,7 +136,7 @@ c.start();
 
 ``````
 
-Utiliser la semantique de reference des handles.
+Utiliser la sémantique de référence des handles.
 
 ``````matlab
 
@@ -218,7 +218,7 @@ p
 #table(
   columns: 2,
   table.header([Version], [Description]),
-  [2.0.0], [tutoriel classdef ajoute],
+  [2.0.0], [tutoriel classdef ajouté],
 )
 
 // Auteur: Allan CORNET

@@ -41,7 +41,7 @@ filewrite([tempdir(), 'example_filewrite.txt'], str, 'native', 'windows-1251')
 
 ## 🔗 See also
 
-[fileread](../stream_manager/fileread.md).
+[fileread](../stream_manager/fileread.md), [writelines](../stream_manager/writelines.md).
 
 ## 🕔 History
 

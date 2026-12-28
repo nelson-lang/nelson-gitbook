@@ -1,6 +1,6 @@
 # are
 
-Solution d'equation algebrique de Riccati.
+Solution d'équation algébrique de Riccati.
 
 ## 📝 Syntaxe
 
@@ -8,9 +8,9 @@ Solution d'equation algebrique de Riccati.
 
 ## 📥 Argument d'entrée
 
-- A - matrice d'etat carree.
-- B - matrice symetrique non negative du terme quadratique.
-- C - matrice symetrique de ponderation d'etat.
+- A - matrice d'état carrée.
+- B - matrice symétrique non négative du terme quadratique.
+- C - matrice symétrique de pondération d'état.
 
 ## 📤 Argument de sortie
 
@@ -19,7 +19,7 @@ Solution d'equation algebrique de Riccati.
 ## 📄 Description
 
 
-<b>are</b> resout <b>A' \* X + X \* A - X \* B \* X + C = 0</b>.
+<b>are</b> résout <b>A' \* X + X \* A - X \* B \* X + C = 0</b>.
 
 ## 💡 Exemple
 

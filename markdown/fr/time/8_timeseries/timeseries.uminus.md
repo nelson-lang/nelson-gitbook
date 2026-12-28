@@ -1,6 +1,6 @@
 # timeseries.uminus
 
-Change le signe des donnees timeseries.
+Change le signe des données timeseries.
 
 ## 📝 Syntaxe
 
@@ -9,16 +9,16 @@ Change le signe des donnees timeseries.
 
 ## 📥 Argument d'entrée
 
-- ts - Objet timeseries en entree.
+- ts - Objet timeseries en entrée.
 
 ## 📤 Argument de sortie
 
-- tsOut - Objet timeseries de sortie dont le signe des donnees est change.
+- tsOut - Objet timeseries de sortie dont le signe des données est changé.
 
 ## 📄 Description
 
 
-<b>uminus</b> Change le signe de la propriete Data et preserve le temps et les metadonnees.
+<b>uminus</b> Change le signe de la propriété Data et préserve le temps et les métadonnées.
 
 ## 💡 Exemple
 

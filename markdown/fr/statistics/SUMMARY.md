@@ -16,6 +16,7 @@
     - [ksdensity](1_descriptive_statistics_visualization/ksdensity.md)
     - [kurtosis](1_descriptive_statistics_visualization/kurtosis.md)
     - [mad](1_descriptive_statistics_visualization/mad.md)
+    - [mape](1_descriptive_statistics_visualization/mape.md)
     - [mean](1_descriptive_statistics_visualization/mean.md)
     - [median](1_descriptive_statistics_visualization/median.md)
     - [mode](1_descriptive_statistics_visualization/mode.md)
@@ -32,6 +33,7 @@
     - [qqplot](1_descriptive_statistics_visualization/qqplot.md)
     - [quantile](1_descriptive_statistics_visualization/quantile.md)
     - [range](1_descriptive_statistics_visualization/range.md)
+    - [rmse](1_descriptive_statistics_visualization/rmse.md)
     - [skewness](1_descriptive_statistics_visualization/skewness.md)
     - [std](1_descriptive_statistics_visualization/std.md)
     - [tabulate](1_descriptive_statistics_visualization/tabulate.md)
@@ -40,7 +42,7 @@
     - [trimmean](1_descriptive_statistics_visualization/trimmean.md)
     - [var](1_descriptive_statistics_visualization/var.md)
     - [zscore](1_descriptive_statistics_visualization/zscore.md)
-  - Distributions de probabilites
+  - Distributions de probabilités
     - [betacdf](2_probability_distributions/betacdf.md)
     - [betafit](2_probability_distributions/betafit.md)
     - [betainv](2_probability_distributions/betainv.md)
@@ -162,7 +164,7 @@
     - [wblpdf](2_probability_distributions/wblpdf.md)
     - [wblrnd](2_probability_distributions/wblrnd.md)
     - [wblstat](2_probability_distributions/wblstat.md)
-  - Tests d hypotheses
+  - Tests d hypothèses
     - [adtest](3_hypothesis_tests/adtest.md)
     - [ansaribradley](3_hypothesis_tests/ansaribradley.md)
     - [chi2gof](3_hypothesis_tests/chi2gof.md)
@@ -186,7 +188,7 @@
   - ANOVA
     - [anova1](4_anova/anova1.md)
     - [anova2](4_anova/anova2.md)
-  - Regression
+  - Régression
     - [GeneralizedLinearModel](5_regression/GeneralizedLinearModel.md)
     - [LinearModel](5_regression/LinearModel.md)
     - [RegressionEnsemble](5_regression/RegressionEnsemble.md)
@@ -226,7 +228,7 @@
     - [fitcsvm](6_classification/fitcsvm.md)
     - [fitctree](6_classification/fitctree.md)
     - [grp2idx](6_classification/grp2idx.md)
-  - Regroupement et detection d anomalies
+  - Regroupement et détection d anomalies
     - [KDTreeSearcher](7_clustering_anomaly_detection/KDTreeSearcher.md)
     - [cluster](7_clustering_anomaly_detection/cluster.md)
     - [clusterdata](7_clustering_anomaly_detection/clusterdata.md)
@@ -255,7 +257,7 @@
     - [silhouette](7_clustering_anomaly_detection/silhouette.md)
     - [spectralcluster](7_clustering_anomaly_detection/spectralcluster.md)
     - [squareform](7_clustering_anomaly_detection/squareform.md)
-  - Reduction de dimension et selection de variables
+  - Réduction de dimension et sélection de variables
     - [cmdscale](8_dimension_reduction_feature_selection/cmdscale.md)
     - [factoran](8_dimension_reduction_feature_selection/factoran.md)
     - [mdscale](8_dimension_reduction_feature_selection/mdscale.md)
@@ -267,7 +269,7 @@
     - [relieff](8_dimension_reduction_feature_selection/relieff.md)
     - [rotatefactors](8_dimension_reduction_feature_selection/rotatefactors.md)
     - [sequentialfs](8_dimension_reduction_feature_selection/sequentialfs.md)
-  - Plans d experiences
+  - Plans d expériences
     - [candexch](9_design_of_experiments/candexch.md)
     - [candgen](9_design_of_experiments/candgen.md)
     - [cordexch](9_design_of_experiments/cordexch.md)

@@ -1,6 +1,6 @@
 # material
 
-Definit les proprietes de materiau.
+Définit les propriétés de matériau.
 
 ## 📝 Syntaxe
 
@@ -11,12 +11,12 @@ Definit les proprietes de materiau.
 ## 📥 Argument d'entrée
 
 - name - <b>default</b>, <b>shiny</b>, <b>dull</b> ou <b>metal</b>.
-- values - Quatre ou cinq coefficients de materiau.
+- values - Quatre ou cinq coefficients de matériau.
 
 ## 📄 Description
 
 
-<b>material</b> modifie les coefficients ambiant, diffus, speculaire, exposant et reflectance.
+<b>material</b> modifie les coefficients ambiant, diffus, spéculaire, exposant et reflectance.
 
 ## 💡 Exemple
 

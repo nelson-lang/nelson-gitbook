@@ -1,14 +1,14 @@
-# selector
+# Selector
 
 
 <p align="center">
-<img src="selector.svg" width="192"/>
+<img src="Selector.svg" width="192"/>
 </p>
 Selects elements from an input signal by one-based indices.
 
 ## 📝 Syntax
 
-- Block type: selector
+- Block type: Selector
 
 ## 📄 Description
 
@@ -26,5 +26,5 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/routing/selector.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/routing/Selector.cpp`
 

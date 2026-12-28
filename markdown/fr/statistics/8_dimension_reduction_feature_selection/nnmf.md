@@ -1,6 +1,6 @@
 # nnmf
 
-Factorisation de matrice non negative.
+Factorisation de matrice non négative.
 
 ## 📝 Syntaxe
 
@@ -11,11 +11,11 @@ Factorisation de matrice non negative.
 ## 📄 Description
 
 
-<b>nnmf</b> factorise la matrice non negative A en deux facteurs non negatifs W et H afin que W\*H approxime A. 
+<b>nnmf</b> factorise la matrice non négative A en deux facteurs non négatifs W et H afin que W\*H approxime A. 
 
-Les options nom-valeur supportees sont Algorithm, W0, H0, Options et Replicates. Algorithm peut etre als ou mult. La structure Options peut etre creee avec statset et supporte Display, MaxIter, TolFun et TolX. 
+Les options nom-valeur supportées sont Algorithm, W0, H0, Options et Replicates. Algorithm peut être als ou mult. La structure Options peut être créée avec statset et supporte Display, MaxIter, TolFun et TolX. 
 
-Les lignes de H sont normalisees a une longueur unitaire et les colonnes de W sont ordonnees par longueur decroissante. D est le residu quadratique moyen.
+Les lignes de H sont normalisées a une longueur unitaire et les colonnes de W sont ordonnées par longueur décroissante. D est le résidu quadratique moyen.
 
 ## 💡 Exemple
 

@@ -1,106 +1,108 @@
-# constant
+# Constant
 
 
 <p align="center">
-<img src="constant.svg" width="192"/>
+<img src="Constant.svg" width="192"/>
 </p>
-Produit une valeur numerique constante.
+Produit une valeur numérique constante.
 
 ## 📝 Syntaxe
 
-- Block type: constant
+- Block type: Constant
 
 ## 📤 Argument de sortie
 
-- output ports - 1 port(s) de sortie declare(s).
+- output ports - 1 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
 
-Produit une valeur numerique constante. 
+Produit une valeur numérique constante. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs sources | 
-| Type | <code>constant</code> | 
-| Libelle | Constant | 
+| Bibliothèque | Blocs sources | 
+| Type | <code>Constant</code> | 
+| Libellé | Constant | 
 
   
 
 <b>Description</b> 
 
-Produit une valeur numerique constante. 
+Produit une valeur numérique constante. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-Ce bloc ne declare aucune entree. 
+Ce bloc ne déclare aucune entrée. 
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | right | x=80, y=40 | 
+| Port\_1 | Signal numérique produit par le bloc. | right | x=80, y=40 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
-| <code>value</code> | 1 | 
+| <code>Value</code> | 1 | 
+| <code>OutDataType</code> | double | 
 
  
 
-<b>Cles de l inspecteur</b> 
+<b>Clés de l inspecteur</b> 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
-- <code>value</code> 
+- <code>Value</code> 
+- <code>OutDataType</code> 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | constant | 
+| Type de bloc | Constant | 
 | Famille | Blocs sources | 
 | Taille graphique | 80 x 80 | 
 | Phases | OUTPUT | 
-| Traversee directe | voir Algorithmes | 
-| Etat ou historique interne | non observe dans le code documente | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | voir Algorithmes | 
+| État ou historique interne | non observé dans le code documente | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- Bloc OUTPUT sans entree. 
-- value est resolu numeriquement et ecrit a chaque phase de sortie. 
+- Bloc OUTPUT sans entrée. 
+- Value est résolu numériquement et écrit à chaque phase de sortie. 
 
-<b>Equation ou regle</b> 
-$$y = value$$
+<b>Équation ou règle</b> 
+$$y = Value$$
  
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/source/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/source/constant.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/source/Constant.cpp`
 
 
 
 ## 🔗 Voir aussi
 
-[step](../../nflow_blocks/source/step.md), [ramp](../../nflow_blocks/source/ramp.md), [sine](../../nflow_blocks/source/sine.md).
+[Step](../../nflow_blocks/source/Step.md), [Ramp](../../nflow_blocks/source/Ramp.md), [Sin](../../nflow_blocks/source/Sin.md).
 
 ## 🕔 Historique
 

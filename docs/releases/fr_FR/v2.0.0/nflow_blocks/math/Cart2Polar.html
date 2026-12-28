@@ -1,0 +1,1233 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Cart2Polar</title>
+<link rel="stylesheet" href="../highlight.css">
+<link rel="stylesheet" href="../nelson_common.css">
+<script src="../nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">Cart2Polar</span></div></div>
+<div class="section" style="text-align:center;"><img src="./Cart2Polar.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<div class="section syntax-section"><div class="subtitle">Convertit des coordonnées cartésiennes en coordonnées polaires.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">Block type: Cart2Polar
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">x</td>
+<td>Coordonnée x.</td>
+</tr>
+<tr>
+<td class="param-name">y</td>
+<td>Coordonnée y.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">r</td>
+<td>Rayon sqrt(x^2 + y^2).</td>
+</tr>
+<tr>
+<td class="param-name">theta</td>
+<td>Angle atan2(y, x) en radians, dans [-pi, pi].</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>Convertit des coordonnées cartésiennes en coordonnées polaires.</p>
+    <table border="1">
+      
+        <tr>
+          <td>Module</td>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nflow_blocks</code>
+          </td>
+        </tr>
+        <tr>
+          <td>Bibliothèque</td>
+          <td>Blocs mathématiques</td>
+        </tr>
+        <tr>
+          <td>Type</td>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Cart2Polar</code>
+          </td>
+        </tr>
+        <tr>
+          <td>Libellé</td>
+          <td>Cartesian to Polar</td>
+        </tr>
+      
+    </table>
+    
+    <p>
+      <b>Description</b>
+    </p>
+    <p>Conversion élément par élément ; une entrée scalaire est étendue à la largeur de l’autre. Ni paramètre ni état.</p>
+    <p>
+      <b>Paramètres</b>
+    </p>
+    <p>Ce bloc n’a pas de paramètre.</p>
+    <p>
+      <b>Algorithmes</b>
+    </p>
+    <ul>
+      <li>r = sqrt(x^2 + y^2), theta = atan2(y, x), élément par élément.</li>
+    </ul>
+    <p>
+      <b>Équation ou règle</b>
+    </p>
+    <span class="math display">$$r = \sqrt{x^2 + y^2}, \quad \theta = \operatorname{atan2}(y, x)$$</span>
+    <p>
+      <b>Capacités étendues</b>
+    </p>
+    <p>Génération de code : prise en charge pour C et Rust.</p>
+    <p>
+      <b>Sources de l’implémentation</b>
+    </p>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/math/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
+  "id": "builtin.math",
+  "title": "Math",
+  "version": "1.0.0",
+  "format": "nflow-3",
+  "metadata": {
+    "author": "Allan CORNET",
+    "created": "2026-03-21",
+    "tool": "Nelson nflow"
+  },
+  "builtin": true,
+  "comment": "Basic math blocks",
+  "license": "LGPL-3.0",
+  "blocks": [
+    {
+      "type": "DotProduct",
+      "label": "Dot Product",
+      "icon": "DotProduct.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 50,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "image",
+        "src": "exports/DotProduct.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "crossProduct",
+      "label": "Cross Product",
+      "icon": "crossProduct.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 50,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "image",
+        "src": "exports/crossProduct.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Gain",
+      "label": "Gain",
+      "icon": "Gain.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Gain": 1
+      },
+      "paramSpecs": {
+        "Gain": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "math",
+        "formula": "{params.Gain}",
+        "mathGroupClass": "nf-gain-formula",
+        "textSize": "16px",
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "Sum",
+      "label": "Sum",
+      "icon": "Sum.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 20,
+      "height": 20,
+      "inputs": [
+        {
+          "x": -30,
+          "y": 10,
+          "side": "left",
+          "wireX": -10,
+          "wireY": 10
+        },
+        {
+          "x": 10,
+          "y": -30,
+          "side": "top",
+          "wireX": 10,
+          "wireY": -10
+        },
+        {
+          "x": 10,
+          "y": 50,
+          "side": "bottom",
+          "wireX": 10,
+          "wireY": 30
+        }
+      ],
+      "outputs": [
+        {
+          "x": 50,
+          "y": 10,
+          "side": "right",
+          "wireX": 30,
+          "wireY": 10
+        }
+      ],
+      "defaultParams": {
+        "Inputs": "+++"
+      },
+      "paramSpecs": {
+        "Inputs": {
+          "kind": "string",
+          "allowNumber": true
+        }
+      },
+      "render": {
+        "type": "math",
+        "formula": "\\oplus",
+        "mathGroupClass": "nf-sum-formula",
+        "textSize": "16px",
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "type": "Product",
+      "label": "Mult",
+      "icon": "Product.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 20,
+      "height": 20,
+      "inputs": [
+        {
+          "x": -30,
+          "y": 10,
+          "side": "left",
+          "wireX": -10,
+          "wireY": 10
+        },
+        {
+          "x": 10,
+          "y": -30,
+          "side": "top",
+          "wireX": 10,
+          "wireY": -10
+        },
+        {
+          "x": 10,
+          "y": 50,
+          "side": "bottom",
+          "wireX": 10,
+          "wireY": 30
+        }
+      ],
+      "outputs": [
+        {
+          "x": 50,
+          "y": 10,
+          "side": "right",
+          "wireX": 30,
+          "wireY": 10
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {
+        "Inputs": {
+          "kind": "string",
+          "allowNumber": true
+        },
+        "Multiplication": {
+          "kind": "enum",
+          "values": [
+            "Element-wise(.*)",
+            "Matrix(*)"
+          ]
+        }
+      },
+      "render": {
+        "type": "math",
+        "formula": "\\otimes",
+        "mathGroupClass": "nf-mult-formula",
+        "textSize": "16px",
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "type": "Abs",
+      "label": "Abs",
+      "icon": "Abs.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "math",
+        "formula": "|x|",
+        "mathGroupClass": "nf-abs-formula",
+        "textSize": "16px",
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Math",
+      "label": "Math Function",
+      "icon": "Math.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Function": "exp"
+      },
+      "paramSpecs": {
+        "Function": {
+          "kind": "enum",
+          "values": [
+            "exp",
+            "log",
+            "10^u",
+            "log10",
+            "magnitude^2",
+            "square",
+            "pow",
+            "conj",
+            "reciprocal",
+            "hypot",
+            "rem",
+            "mod"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Math.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Trigonometry",
+      "label": "Trigonometric Function",
+      "icon": "Trigonometry.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Function": "sin"
+      },
+      "paramSpecs": {
+        "Function": {
+          "kind": "enum",
+          "values": [
+            "sin",
+            "cos",
+            "tan",
+            "asin",
+            "acos",
+            "atan",
+            "sinh",
+            "cosh",
+            "tanh",
+            "asinh",
+            "acosh",
+            "atanh",
+            "atan2",
+            "sincos"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Trigonometry.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Rounding",
+      "label": "Rounding Function",
+      "icon": "Rounding.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Operator": "floor"
+      },
+      "paramSpecs": {
+        "Operator": {
+          "kind": "enum",
+          "values": [
+            "floor",
+            "ceil",
+            "round",
+            "fix"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Rounding.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Signum",
+      "label": "Sign",
+      "icon": "Signum.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "image",
+        "src": "exports/Signum.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Sqrt",
+      "label": "Sqrt",
+      "icon": "Sqrt.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Function": "sqrt"
+      },
+      "paramSpecs": {
+        "Function": {
+          "kind": "enum",
+          "values": [
+            "sqrt",
+            "signedSqrt",
+            "rSqrt"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Sqrt.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "UnaryMinus",
+      "label": "Negate",
+      "icon": "UnaryMinus.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "image",
+        "src": "exports/UnaryMinus.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Bias",
+      "label": "Bias",
+      "icon": "Bias.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Bias": 1
+      },
+      "paramSpecs": {
+        "Bias": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Bias.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "UnitConversion",
+      "label": "Unit Conversion",
+      "icon": "UnitConversion.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InputUnit": "m",
+        "OutputUnit": "mm"
+      },
+      "paramSpecs": {
+        "InputUnit": {
+          "kind": "string"
+        },
+        "OutputUnit": {
+          "kind": "string"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/UnitConversion.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "MinMax",
+      "label": "MinMax",
+      "icon": "MinMax.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Function": "min",
+        "Inputs": "1"
+      },
+      "paramSpecs": {
+        "Function": {
+          "kind": "enum",
+          "values": [
+            "min",
+            "max"
+          ]
+        },
+        "Inputs": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/MinMax.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "RealImagToComplex",
+      "label": "Re-Im to Complex",
+      "icon": "RealImagToComplex.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 60,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 60,
+          "y": 30,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {}
+    },
+    {
+      "type": "ComplexToRealImag",
+      "label": "Complex to Re-Im",
+      "icon": "ComplexToRealImag.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 60,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 60,
+          "y": 20,
+          "side": "right"
+        },
+        {
+          "x": 60,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {}
+    },
+    {
+      "type": "MagnitudeAngleToComplex",
+      "label": "Mag-Angle to Complex",
+      "icon": "MagnitudeAngleToComplex.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 60,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 60,
+          "y": 30,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {}
+    },
+    {
+      "type": "ComplexToMagnitudeAngle",
+      "label": "Complex to Mag-Angle",
+      "icon": "ComplexToMagnitudeAngle.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 60,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 60,
+          "y": 20,
+          "side": "right"
+        },
+        {
+          "x": 60,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {}
+    },
+    {
+      "type": "Polar2Cart",
+      "label": "Polar to Cartesian",
+      "icon": "Polar2Cart.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 60,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 60,
+          "y": 20,
+          "side": "right"
+        },
+        {
+          "x": 60,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {}
+    },
+    {
+      "type": "Cart2Polar",
+      "label": "Cartesian to Polar",
+      "icon": "Cart2Polar.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 60,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 60,
+          "y": 20,
+          "side": "right"
+        },
+        {
+          "x": 60,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {}
+    },
+    {
+      "type": "WrapToZero",
+      "label": "Wrap To Zero",
+      "icon": "WrapToZero.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Threshold": 255
+      },
+      "paramSpecs": {
+        "Threshold": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/WrapToZero.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Polyval",
+      "label": "Polynomial",
+      "icon": "Polyval.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Coefficients": [
+          1,
+          0,
+          0
+        ]
+      },
+      "paramSpecs": {
+        "Coefficients": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Polyval.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    }
+  ]
+}
+</code></pre></details>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/math/Cart2Polar.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+// Copyright (c) 2016-present Allan CORNET (Nelson)
+//=============================================================================
+// This file is part of Nelson.
+//=============================================================================
+// LICENCE_BLOCK_BEGIN
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// LICENCE_BLOCK_END
+//=============================================================================
+// Cart2Polar: the Cartesian coordinates x (port 0) and y (port 1)
+// become the polar coordinates r = sqrt(x^2 + y^2) (port 0) and
+// theta = atan2(y, x) (port 1), theta in [-pi, pi].
+// Direct feedthrough, element-wise; a scalar input applies to every element of
+// the other. The angle is in radians.
+//=============================================================================
+#include "SimEngineTypes.hpp"
+#include "BlockRegistry.hpp"
+#include "FieldNames.hpp"
+#include "NFlowBlockDescriptor.hpp"
+#include "math_blocks.hpp"
+#include &lt;algorithm&gt;
+#include &lt;cmath&gt;
+#include &lt;string&gt;
+//=============================================================================
+bool
+Nelson::NFlow::handleCart2Polar(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+{
+    if (phase != Phase::ALGEBRAIC) {
+        return false;
+    }
+    if (!hasInput(ctx, b.nid, 0) || !hasInput(ctx, b.nid, 1)) {
+        return false;
+    }
+    SigView in0 = getInputSig(ctx, b.nid, 0);
+    SigView in1 = getInputSig(ctx, b.nid, 1);
+    const int w = std::max(1, outputWidth(ctx, b.nid, 0));
+    double* y0 = outputSlice(ctx, b.nid, 0);
+    double* y1 = outputSlice(ctx, b.nid, 1);
+    bool changed = false;
+    for (int i = 0; i &lt; w; ++i) {
+        const double a = sigAt(in0, i);
+        const double c = sigAt(in1, i);
+        const double v0 = std::sqrt(a * a + c * c);
+        const double v1 = std::atan2(c, a);
+        changed = changed || y0[i] != v0 || y1[i] != v1;
+        y0[i] = v0;
+        y1[i] = v1;
+    }
+    return changed;
+}
+//=============================================================================
+Nelson::NFlow::BlockCodegenTemplate
+Nelson::NFlow::getCodeGenCCart2Polar()
+{
+    BlockCodegenTemplate t;
+    t.emitStep = [](const BlockCodegenArgs&amp; a) {
+        a.line("{");
+        a.line("    const double nf_a = " + a.in[0] + ";");
+        a.line("    const double nf_c = " + a.in[1] + ";");
+        a.line("    out_" + a.id + " = sqrt(nf_a * nf_a + nf_c * nf_c);");
+        a.line("    out_" + a.id + "_p1 = atan2(nf_c, nf_a);");
+        a.line("}");
+    };
+    return t;
+}
+//=============================================================================
+Nelson::NFlow::BlockCodegenTemplate
+Nelson::NFlow::getCodeGenRustCart2Polar()
+{
+    BlockCodegenTemplate t;
+    t.emitStep = [](const BlockCodegenArgs&amp; a) {
+        a.line("{");
+        a.line("    let nf_a: f64 = " + a.in[0] + ";");
+        a.line("    let nf_c: f64 = " + a.in[1] + ";");
+        a.line("    out_" + a.id + " = libm::sqrt(nf_a * nf_a + nf_c * nf_c);");
+        a.line("    out_" + a.id + "_p1 = libm::atan2(nf_c, nf_a);");
+        a.line("}");
+    };
+    return t;
+}
+//=============================================================================
+</code></pre></details>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../../nflow_blocks/math/Polar2Cart.html">Polar2Cart</a><a class="see-also-link" href="../../nflow_blocks/math/Trigonometry.html">Trigonometry</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>version initiale</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

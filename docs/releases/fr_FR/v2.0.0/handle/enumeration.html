@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">enumeration</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Renvoie les membres d'une classe d'enumeration classdef.</div></div>
+<div class="section syntax-section"><div class="subtitle">Renvoie les membres d'une classe d'énumération classdef.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -37,11 +37,11 @@ c = enumeration(className)
 </tr>
 <tr>
 <td class="param-name">obj</td>
-<td>un objet d'enumeration classdef</td>
+<td>un objet d'énumération classdef</td>
 </tr>
 <tr>
 <td class="param-name">className</td>
-<td>un nom de classe d'enumeration sous forme de chaine</td>
+<td>un nom de classe d'énumération sous forme de chaîne</td>
 </tr>
 </table>
 </div>
@@ -55,7 +55,7 @@ c = enumeration(className)
 </tr>
 <tr>
 <td class="param-name">c</td>
-<td>un tableau (cell) de chaines</td>
+<td>un tableau (cell) de chaînes</td>
 </tr>
 </table>
 </div>
@@ -64,16 +64,16 @@ c = enumeration(className)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>enumeration</b> renvoie les membres publics declares par une classe d'enumeration classdef.</p>
-    <p>Les membres d'enumeration peuvent etre lus avec <b>ClassName.MemberName</b>.</p>
-    <p>Les membres d'enumeration peuvent passer des arguments au constructeur ; les proprietes stockees initialisees par le constructeur sont copiees dans la valeur du membre.</p>
+      <b>enumeration</b> renvoie les membres publics déclarés par une classe d'énumération classdef.</p>
+    <p>Les membres d'énumération peuvent être lus avec <b>ClassName.MemberName</b>.</p>
+    <p>Les membres d'énumération peuvent passer des arguments au constructeur ; les propriétés stockées initialisées par le constructeur sont copiées dans la valeur du membre.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Lister les membres d'une enumeration.</div>
+<div class="example-title">Lister les membres d'une énumération.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">d = [tempdir(), 'nelson_help_enumeration/'];
 mkdir(d);
@@ -84,7 +84,7 @@ members = enumeration('NelsonHelpColor')</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser des arguments de constructeur dans les membres d'enumeration.</div>
+<div class="example-title">Utiliser des arguments de constructeur dans les membres d'énumération.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">d = [tempdir(), 'nelson_help_enumeration_ctor/'];
 if ~isdir(d)
@@ -115,7 +115,7 @@ high.Code</code></pre>
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>support des enumerations classdef ajoute</td>
+<td>support des enumerations classdef ajouté</td>
 </tr>
 </table>
 </div>

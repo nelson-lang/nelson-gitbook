@@ -1,6 +1,6 @@
 # asserts.nonNan
 
-Verifie qu'aucune entree numerique ne vaut NaN.
+Vérifie qu'aucune entrée numérique ne vaut NaN.
 
 ## 📝 Syntaxe
 
@@ -9,19 +9,19 @@ Verifie qu'aucune entree numerique ne vaut NaN.
 
 ## 📥 Argument d'entrée
 
-- value - Scalaire ou tableau numerique ou logique.
+- value - Scalaire ou tableau numérique ou logique.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsqu'aucune entree ne vaut NaN. 
+L'assertion réussit lorsqu'aucune entrée ne vaut NaN. 
 
-Les valeurs infinies sont autorisees par cette assertion.
+Les valeurs infinies sont autorisées par cette assertion.
 
 ## 💡 Exemples
 

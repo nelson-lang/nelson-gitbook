@@ -49,7 +49,7 @@ res = fread(fid, sz, precision, skip, arch)
 </tr>
 <tr>
 <td class="param-name">precision</td>
-<td>classe des valeurs à lire</td>
+<td>classe lue et classe renvoyée : 'source=&gt;sortie', '*source' (même classe) ou 'source' (renvoie des double). Par défaut : 'uint8' (valeurs double).</td>
 </tr>
 <tr>
 <td class="param-name">skip</td>
@@ -71,7 +71,7 @@ res = fread(fid, sz, precision, skip, arch)
 </tr>
 <tr>
 <td class="param-name">res</td>
-<td>un vecteur de nombres en virgule flottante ou entiers</td>
+<td>valeurs dans la classe de sortie : un vecteur colonne, ou un tableau m par n quand sz vaut [m,n] ou [m, Inf].</td>
 </tr>
 <tr>
 <td class="param-name">count</td>
@@ -92,6 +92,7 @@ res = fread(fid, sz, precision, skip, arch)
     <p>
       <b>ieee-le</b>, <b>l</b> : IEEE little endian.</p>
     <p>L'encodage des caractères utilise le paramètre <b>fopen</b>.</p>
+    <p>Sans '=&gt;' ni '*', les valeurs sont renvoyées en double : fread(fid, 'int16') lit des entiers de 2 octets et renvoie des double, fread(fid, 'char') renvoie les codes des caractères. Utilisez '*char', 'char=&gt;char' ou 'uint8=&gt;char' pour obtenir des caractères.</p>
   </div>
 </div>
 <div class="section">
@@ -137,6 +138,10 @@ fclose(fileID);</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>'source=&gt;sortie' lit la classe source, 'source' seule renvoie des double, les résultats sont des colonnes.</td>
 </tr>
 </table>
 </div>

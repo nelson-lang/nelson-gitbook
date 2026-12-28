@@ -57,15 +57,18 @@
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
-<div><p><b>load_system</b> charge un modèle nflow depuis un fichier .nflow sans ouvrir l'éditeur.</p></div>
+<div>
+<p><b>load_system</b> charge un modèle nflow depuis un fichier .nflow sans ouvrir l'éditeur.</p>
+<p>Un fichier d'un autre format dont l'extension a un importeur enregistré (voir <b>NFlow.registerImporter</b>), par exemple une archive <b>.ssp</b>, est d'abord converti en modèle <b>.nflow</b> dans un dossier de <b>tempdir()</b> ; ce modèle est chargé.</p>
+</div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">new_system('demo');
-add_block('nflow/source/sine', 'demo/Sine');
-add_block('nflow/math/gain', 'demo/Gain', 'Gain', 2);
+add_block('nflow/source/Sin', 'demo/Sine');
+add_block('nflow/math/Gain', 'demo/Gain', 'Gain', 2);
 add_line('demo', 'Sine/1', 'Gain/1');
 bdclose('demo');</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
@@ -75,7 +78,7 @@ bdclose('demo');</code></pre>
 <div class="section-title">
 <span class="syntax-icon">🔗</span>Voir aussi</div>
 <div>
-<a class="see-also-link" href="../nflow_engine/new_system.html">new_system</a><a class="see-also-link" href="../nflow_engine/add_block.html">add_block</a><a class="see-also-link" href="../nflow_engine/add_line.html">add_line</a><a class="see-also-link" href="../nflow_engine/set_param.html">set_param</a><a class="see-also-link" href="../nflow_engine/get_param.html">get_param</a><a class="see-also-link" href="../nflow_engine/save_system.html">save_system</a><a class="see-also-link" href="../nflow_engine/close_system.html">close_system</a>
+<a class="see-also-link" href="../nflow_engine/new_system.html">new_system</a><a class="see-also-link" href="../nflow_engine/NFlow.registerImporter.html">NFlow.registerImporter</a><a class="see-also-link" href="../nflow_engine/add_block.html">add_block</a><a class="see-also-link" href="../nflow_engine/add_line.html">add_line</a><a class="see-also-link" href="../nflow_engine/set_param.html">set_param</a><a class="see-also-link" href="../nflow_engine/get_param.html">get_param</a><a class="see-also-link" href="../nflow_engine/save_system.html">save_system</a><a class="see-also-link" href="../nflow_engine/close_system.html">close_system</a>
 </div>
 </div>
 <div class="section">
@@ -89,6 +92,10 @@ bdclose('demo');</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>les fichiers d'autres formats passent par le registre d'importeurs (NFlow.registerImporter)</td>
 </tr>
 </table>
 </div>

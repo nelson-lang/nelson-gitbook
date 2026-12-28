@@ -1,0 +1,170 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
+<head>
+<meta charset="UTF-8">
+<title>uigetpref</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">uigetpref</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Asks a question in a dialog box that can remember the answer.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntax</div>
+<pre class="syntax-block"><code class="language-matlab">pval = uigetpref(group, pref, title, question, pref_choices)
+pval = uigetpref(group, pref, title, question, pref_choices, Name, Value)
+[pval, tf] = uigetpref(...)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Input Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">group</td>
+<td>a character vector or scalar string: the group name. It must be a valid variable name.</td>
+</tr>
+<tr>
+<td class="param-name">pref</td>
+<td>a character vector or scalar string: the preference name. It must be a valid variable name.</td>
+</tr>
+<tr>
+<td class="param-name">title</td>
+<td>a character vector or scalar string: the title of the dialog box.</td>
+</tr>
+<tr>
+<td class="param-name">question</td>
+<td>a character vector, a string array or a cell array of character vectors: the question text. Several elements are shown on separate lines, and a '|' character also starts a new line.</td>
+</tr>
+<tr>
+<td class="param-name">pref_choices</td>
+<td>the buttons that answer the question. Either a string array or a cell array of character vectors with the button labels, a character vector with labels separated by '|' (for example 'Yes|No'), or a 2-by-N cell or string array whose first row holds the values to store and whose second row holds the matching button labels. Without a second row, the value of each button is its label.</td>
+</tr>
+<tr>
+<td class="param-name">'CheckboxState'</td>
+<td>initial state of the check box: a logical or numeric scalar, or 'on'/'off', 'true'/'false'. Default: unchecked.</td>
+</tr>
+<tr>
+<td class="param-name">'CheckboxString'</td>
+<td>a character vector: the check box label. Default: 'Do not show this dialog again.'</td>
+</tr>
+<tr>
+<td class="param-name">'ExtraOptions'</td>
+<td>a character vector, string array or cell array of character vectors: labels of additional buttons. Their answer is returned but never saved.</td>
+</tr>
+<tr>
+<td class="param-name">'DefaultButton'</td>
+<td>a character vector: the label of the default button, returned in lower case when the dialog is closed without a button. Default: the label of the first button.</td>
+</tr>
+<tr>
+<td class="param-name">'HelpString'</td>
+<td>a character vector: label of a help button. No help button is shown when it is empty (default).</td>
+</tr>
+<tr>
+<td class="param-name">'HelpFcn'</td>
+<td>the help button callback: a character vector evaluated as a command, a function handle called without input, or a cell array {fcn, arg1, ...}. Default: doc on 'HelpTopic'. Errors of the callback are ignored.</td>
+</tr>
+<tr>
+<td class="param-name">'HelpTopic'</td>
+<td>a character vector: the topic opened by the default help callback. Default: 'uigetpref'.</td>
+</tr>
+<tr>
+<td class="param-name">'DialogProps'</td>
+<td>a struct of figure properties for the dialog: accepted for compatibility, not used.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Output Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">pval</td>
+<td>the answer in lower case: the stored preference value, the value of the button clicked, or the label of the extra button clicked. A stored value that is not text is returned as it is.</td>
+</tr>
+<tr>
+<td class="param-name">tf</td>
+<td>a logical: true when the dialog box was shown, false when the stored value was returned without asking.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p><b>uigetpref</b> shows a question dialog with a set of buttons and a check box. When the user clicks one of the <b>pref_choices</b> buttons with the check box selected, the value of that button is saved in the preference <b>pref</b> of <b>group</b>. The next calls then return this value directly, without showing the dialog, and <b>tf</b> is <b>false</b>.</p>
+    <p>The value is saved as given in <b>pref_choices</b>, and <b>pval</b> is always returned in lower case, also when it comes from a saved answer.</p>
+    <p>The dialog is shown when the preference does not exist, or when its value is exactly the character vector <b>'ask'</b> (another case such as <b>'ASK'</b> is returned as a saved answer). A missing preference is first created with the value <b>'ask'</b>. Before the dialog opens, the preference is registered, so that <b>uisetpref('clearall')</b> can later reset it.</p>
+    <p>When the dialog is closed without clicking a button, <b>pval</b> is the default button label in lower case, and the initial check box state decides whether it is saved. Clicking an <b>ExtraOptions</b> button returns its label in lower case and saves nothing, even with the check box selected.</p>
+    <p>When <b>HelpString</b> is not empty, a help button is shown. Clicking it closes the dialog, runs <b>HelpFcn</b>, then shows the dialog again with the same check box state.</p>
+    <p>All inputs are checked before the saved answer is read, so an invalid call raises an error even when the dialog would not be shown, and leaves the preferences unchanged. Name-value arguments are case insensitive and must be given in pairs. An unknown name raises an error.</p>
+    <p>The dialog requires the graphical interface. In a build without it, an error is raised when the dialog must be shown. Use <b>getpref</b> or <b>setpref</b> to read or change the saved answer without a dialog.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Examples</div>
+<div class="example">
+<div class="example-title">Ask before closing, and let the user keep the answer.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">[answer, shown] = uigetpref('myToolboxDemo', 'closeConfirm', ...
+  'Close', {'Do you want to close the session?', 'Unsaved data will be lost.'}, ...
+  {'close', 'keep'; 'Close', 'Keep open'}, ...
+  'DefaultButton', 'Keep open', 'ExtraOptions', 'Cancel', ...
+  'HelpString', 'Help', 'HelpFcn', @() doc('uigetpref'))
+% Ask again on the next call
+setpref('myToolboxDemo', 'closeConfirm', 'ask');
+rmpref('myToolboxDemo');</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>See Also</div>
+<div>
+<a class="see-also-link" href="../preferences/uisetpref.html">uisetpref</a><a class="see-also-link" href="../preferences/getpref.html">getpref</a><a class="see-also-link" href="../preferences/setpref.html">setpref</a><a class="see-also-link" href="../gui/questdlg.html">questdlg</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Version History</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>initial version</td>
+</tr>
+</table>
+</div>
+<!--Author: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Edit this page on GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

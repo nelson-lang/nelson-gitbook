@@ -48,11 +48,11 @@ clear global variable_name_1 ... variable_name_N
 </tr>
 <tr>
 <td class="param-name">variable_name</td>
-<td>un vecteur de caracteres ou un scalaire string : nom de variable.</td>
+<td>un vecteur de caractères ou un scalaire string : nom de variable.</td>
 </tr>
 <tr>
 <td class="param-name">-regexp</td>
-<td>efface les variables de l'espace de travail courant dont le nom correspond a l'une des expressions regulieres.</td>
+<td>efface les variables de l'espace de travail courant dont le nom correspond à l'une des expressions régulières.</td>
 </tr>
 <tr>
 <td class="param-name">global</td>
@@ -76,7 +76,7 @@ clear global variable_name_1 ... variable_name_N
 </tr>
 <tr>
 <td class="param-name">classes</td>
-<td>efface les variables classdef vivantes, les metadonnees classdef et le cache des methodes de classe generees.</td>
+<td>efface les variables classdef vivantes, les métadonnées classdef et le cache des méthodes de classe générées.</td>
 </tr>
 <tr>
 <td class="param-name">function_name</td>
@@ -95,9 +95,11 @@ clear global variable_name_1 ... variable_name_N
     <p>Supprime des variables de l'espace de travail courant ou d'une portée spécifiée. Sans argument, supprime toutes les variables de l'espace de travail courant.</p>
     <p>À utiliser avec prudence : cette opération ne peut pas être annulée.</p>
     <p>
-      <b>clear('-regexp', ...)</b> efface les variables de l'espace de travail courant dont le nom correspond a l'une des expressions regulieres donnees.</p>
+      <b>clear('-regexp', ...)</b> efface les variables de l'espace de travail courant dont le nom correspond à l'une des expressions régulières données.</p>
     <p>
-      <b>clear classes</b> efface les variables classdef vivantes et recharge les definitions classdef depuis le disque lors de la prochaine utilisation.</p>
+      <b>clear classes</b> efface les variables classdef vivantes et recharge les définitions classdef depuis le disque lors de la prochaine utilisation.</p>
+    <p><b>clear</b> avec un nom contenant <b>*</b> ou <b>?</b> supprime toutes les variables correspondantes. Un nom qui ne correspond à rien est ignoré.</p>
+    <p><b>clear +pkg/name</b> relit la fonction de package pkg.name depuis le disque au prochain appel.</p>
   </div>
 </div>
 <div class="section">
@@ -112,7 +114,7 @@ exist('A', 'var')</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
 <div class="example">
-<div class="example-title">Effacer des variables avec une expression reguliere.</div>
+<div class="example-title">Effacer des variables avec une expression régulière.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">MonValue = 1;
 TueValue = 2;
@@ -123,7 +125,7 @@ who</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Recharger une definition classdef depuis le disque.</div>
+<div class="example-title">Recharger une définition classdef depuis le disque.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">clear classes
 d = [tempdir(), 'nelson_help_clear_classdef_fr/'];

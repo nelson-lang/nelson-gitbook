@@ -1,0 +1,878 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>block_names</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">block_names</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Correspondance entre les anciens et les nouveaux noms de types de blocs.</div></div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>Les types de blocs suivent les noms du standard de fait : le <b>BlockType</b> d'un bloc intégré, ou le type de masque sans espaces d'un bloc de bibliothèque. Les blocs du tableau de bord prennent le nom de leur page d'aide. Les blocs propres à NFlow gardent leur nom.</p>
+    <p>Il n'y a pas d'alias : un ancien nom est un type de bloc inconnu. <b>add_block</b>, <b>sim</b> et <b>NFlow.validate</b> donnent le nouveau nom. Les modèles du dépôt ont été convertis par l'outil de mise à niveau NFlow.</p>
+    <p>Plusieurs anciens types partageant un même type de bloc ont été fusionnés : le paramètre donné dans le tableau sélectionne l'ancien comportement.</p>
+    <p>Les anciens blocs d'étiquette ont été remplacés par les blocs From et Goto ; les ports d'un niveau de diagramme sont des blocs Inport et Outport, numérotés par leur paramètre Port.</p>
+    <table border="1">
+      
+        <tr>
+          <th>Ancien nom</th>
+          <th>Nom actuel</th>
+          <th>Paramètres</th>
+        </tr>
+      
+      
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">abs</code></td>
+          <td><a href="../nflow_blocks/math/Abs.html">Abs</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">and</code></td>
+          <td><a href="../nflow_blocks/logic/Logic.html">Logic</a></td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Operator = 'AND'</code> (fusionné)</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">assignment</code></td>
+          <td><a href="../nflow_blocks/utility/Assignment.html">Assignment</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">atan2</code></td>
+          <td><a href="../nflow_blocks/math/Trigonometry.html">Trigonometry</a></td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Function = 'atan2'</code> (fusionné)</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">backlash</code></td>
+          <td><a href="../nflow_blocks/nonlinear/Backlash.html">Backlash</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">bias</code></td>
+          <td><a href="../nflow_blocks/math/Bias.html">Bias</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">bitClear</code></td>
+          <td><a href="../nflow_blocks/logic/BitClear.html">BitClear</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">bitSet</code></td>
+          <td><a href="../nflow_blocks/logic/BitSet.html">BitSet</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">bitwiseOperator</code></td>
+          <td><a href="../nflow_blocks/logic/BitwiseOperator.html">BitwiseOperator</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">busAssignment</code></td>
+          <td><a href="../nflow_blocks/utility/BusAssignment.html">BusAssignment</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">busCreator</code></td>
+          <td><a href="../nflow_blocks/utility/BusCreator.html">BusCreator</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">busSelector</code></td>
+          <td><a href="../nflow_blocks/utility/BusSelector.html">BusSelector</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">clock</code></td>
+          <td><a href="../nflow_blocks/source/Clock.html">Clock</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">combinatorialLogic</code></td>
+          <td><a href="../nflow_blocks/logic/CombinatorialLogic.html">CombinatorialLogic</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">compareToConstant</code></td>
+          <td><a href="../nflow_blocks/logic/CompareToConstant.html">CompareToConstant</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">compareToZero</code></td>
+          <td><a href="../nflow_blocks/logic/CompareToZero.html">CompareToZero</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">complexToMagnitudeAngle</code></td>
+          <td><a href="../nflow_blocks/math/ComplexToMagnitudeAngle.html">ComplexToMagnitudeAngle</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">complexToRealImag</code></td>
+          <td><a href="../nflow_blocks/math/ComplexToRealImag.html">ComplexToRealImag</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">concatenate</code></td>
+          <td><a href="../nflow_blocks/utility/Concatenate.html">Concatenate</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">conjugate</code></td>
+          <td><a href="../nflow_blocks/math/Math.html">Math</a></td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Function = 'conj'</code> (fusionné)</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">constant</code></td>
+          <td><a href="../nflow_blocks/source/Constant.html">Constant</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">convert</code></td>
+          <td><a href="../nflow_blocks/utility/DataTypeConversion.html">DataTypeConversion</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">coulombViscousFriction</code></td>
+          <td><a href="../nflow_blocks/nonlinear/CoulombicandViscousFriction.html">CoulombicandViscousFriction</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">counterFreeRunning</code></td>
+          <td><a href="../nflow_blocks/source/CounterFree-Running.html">CounterFree-Running</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">counterLimited</code></td>
+          <td><a href="../nflow_blocks/source/CounterLimited.html">CounterLimited</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardCallbackButton</code></td>
+          <td><a href="../nflow_blocks/dashboard/CallbackButton.html">CallbackButton</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardCheckBox</code></td>
+          <td><a href="../nflow_blocks/dashboard/CheckBox.html">CheckBox</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardComboBox</code></td>
+          <td><a href="../nflow_blocks/dashboard/ComboBox.html">ComboBox</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardDisplay</code></td>
+          <td><a href="../nflow_blocks/dashboard/DashboardDisplay.html">DashboardDisplay</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardEdit</code></td>
+          <td><a href="../nflow_blocks/dashboard/Edit.html">Edit</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardGauge</code></td>
+          <td><a href="../nflow_blocks/dashboard/Gauge.html">Gauge</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardHalfGauge</code></td>
+          <td><a href="../nflow_blocks/dashboard/HalfGauge.html">HalfGauge</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardKnob</code></td>
+          <td><a href="../nflow_blocks/dashboard/Knob.html">Knob</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardLamp</code></td>
+          <td><a href="../nflow_blocks/dashboard/Lamp.html">Lamp</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardLinearGauge</code></td>
+          <td><a href="../nflow_blocks/dashboard/LinearGauge.html">LinearGauge</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardMultiStateImage</code></td>
+          <td><a href="../nflow_blocks/dashboard/MultiStateImage.html">MultiStateImage</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardPushButton</code></td>
+          <td><a href="../nflow_blocks/dashboard/PushButton.html">PushButton</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardQuarterGauge</code></td>
+          <td><a href="../nflow_blocks/dashboard/QuarterGauge.html">QuarterGauge</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardRadioButton</code></td>
+          <td><a href="../nflow_blocks/dashboard/RadioButton.html">RadioButton</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardRockerSwitch</code></td>
+          <td><a href="../nflow_blocks/dashboard/RockerSwitch.html">RockerSwitch</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardRotarySwitch</code></td>
+          <td><a href="../nflow_blocks/dashboard/RotarySwitch.html">RotarySwitch</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardScope</code></td>
+          <td><a href="../nflow_blocks/dashboard/DashboardScope.html">DashboardScope</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardSlider</code></td>
+          <td><a href="../nflow_blocks/dashboard/Slider.html">Slider</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardSliderSwitch</code></td>
+          <td><a href="../nflow_blocks/dashboard/SliderSwitch.html">SliderSwitch</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dashboardToggleSwitch</code></td>
+          <td><a href="../nflow_blocks/dashboard/ToggleSwitch.html">ToggleSwitch</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dataStoreMemory</code></td>
+          <td><a href="../nflow_blocks/utility/DataStoreMemory.html">DataStoreMemory</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dataStoreRead</code></td>
+          <td><a href="../nflow_blocks/utility/DataStoreRead.html">DataStoreRead</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dataStoreWrite</code></td>
+          <td><a href="../nflow_blocks/utility/DataStoreWrite.html">DataStoreWrite</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ddelay</code></td>
+          <td><a href="../nflow_blocks/discrete/Delay.html">Delay</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">deadZone</code></td>
+          <td><a href="../nflow_blocks/nonlinear/DeadZone.html">DeadZone</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">delay</code></td>
+          <td><a href="../nflow_blocks/continuous/TransportDelay.html">TransportDelay</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">demux</code></td>
+          <td><a href="../nflow_blocks/utility/Demux.html">Demux</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">derivative</code></td>
+          <td><a href="../nflow_blocks/continuous/Derivative.html">Derivative</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">detectChange</code></td>
+          <td><a href="../nflow_blocks/discrete/DetectChange.html">DetectChange</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">detectDecrease</code></td>
+          <td><a href="../nflow_blocks/discrete/DetectDecrease.html">DetectDecrease</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">detectIncrease</code></td>
+          <td><a href="../nflow_blocks/discrete/DetectIncrease.html">DetectIncrease</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">difference</code></td>
+          <td><a href="../nflow_blocks/discrete/Difference.html">Difference</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">directLookup</code></td>
+          <td><a href="../nflow_blocks/lookup/LookupNDDirect.html">LookupNDDirect</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">display</code></td>
+          <td><a href="../nflow_blocks/sink/Display.html">Display</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">divide</code></td>
+          <td><a href="../nflow_blocks/math/Product.html">Product</a></td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Inputs = '*/'</code> (fusionné)</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dotProduct</code></td>
+          <td><a href="../nflow_blocks/math/DotProduct.html">DotProduct</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dstateSpace</code></td>
+          <td><a href="../nflow_blocks/discrete/DiscreteStateSpace.html">DiscreteStateSpace</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dtf</code></td>
+          <td><a href="../nflow_blocks/discrete/DiscreteTransferFcn.html">DiscreteTransferFcn</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">enumeratedConstant</code></td>
+          <td><a href="../nflow_blocks/source/EnumeratedConstant.html">EnumeratedConstant</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">expression</code></td>
+          <td><a href="../nflow_blocks/userdefined/Fcn.html">Fcn</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">extractBits</code></td>
+          <td><a href="../nflow_blocks/logic/ExtractBits.html">ExtractBits</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">fallingEdge</code></td>
+          <td><a href="../nflow_blocks/discrete/DetectFallNegative.html">DetectFallNegative</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">fileSink</code></td>
+          <td><a href="../nflow_blocks/sink/ToFile.html">ToFile</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">fileSource</code></td>
+          <td><a href="../nflow_blocks/source/FromFile.html">FromFile</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">fromWorkspace</code></td>
+          <td><a href="../nflow_blocks/source/FromWorkspace.html">FromWorkspace</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">functionCallGenerator</code></td>
+          <td><a href="../nflow_blocks/utility/Function-CallGenerator.html">Function-CallGenerator</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">gain</code></td>
+          <td><a href="../nflow_blocks/math/Gain.html">Gain</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">hitCrossing</code></td>
+          <td><a href="../nflow_blocks/nonlinear/HitCross.html">HitCross</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">hysteresis</code></td>
+          <td><a href="../nflow_blocks/nonlinear/Relay.html">Relay</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">if</code></td>
+          <td><a href="../nflow_blocks/logic/If.html">If</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">initialCondition</code></td>
+          <td><a href="../nflow_blocks/utility/InitialCondition.html">InitialCondition</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">integrator</code></td>
+          <td><a href="../nflow_blocks/continuous/Integrator.html">Integrator</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">interpolationPrelookup</code></td>
+          <td><a href="../nflow_blocks/lookup/Interpolation_n-D.html">Interpolation_n-D</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">intervalTest</code></td>
+          <td><a href="../nflow_blocks/logic/IntervalTest.html">IntervalTest</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">intervalTestDynamic</code></td>
+          <td><a href="../nflow_blocks/logic/IntervalTestDynamic.html">IntervalTestDynamic</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">labelSink</code></td>
+          <td><a href="../nflow_blocks/sink/Goto.html">Goto</a></td>
+          <td>remplacé ; un port de son niveau devient <a href="../nflow_blocks/sink/Outport.html">Outport</a>
+</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">labelSource</code></td>
+          <td><a href="../nflow_blocks/source/From.html">From</a></td>
+          <td>remplacé ; un port de son niveau devient <a href="../nflow_blocks/source/Inport.html">Inport</a>
+</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">logicalOperator</code></td>
+          <td><a href="../nflow_blocks/logic/Logic.html">Logic</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">lookup1D</code></td>
+          <td><a href="../nflow_blocks/lookup/Lookup_n-D.html">Lookup_n-D</a></td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">NumberOfTableDimensions = '1'</code> (fusionné)</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">lookup2D</code></td>
+          <td><a href="../nflow_blocks/lookup/Lookup_n-D.html">Lookup_n-D</a></td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">NumberOfTableDimensions = '2'</code> (fusionné)</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">lookupDynamic</code></td>
+          <td><a href="../nflow_blocks/lookup/LookupTableDynamic.html">LookupTableDynamic</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">lookupND</code></td>
+          <td><a href="../nflow_blocks/lookup/Lookup_n-D.html">Lookup_n-D</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">magnitudeAngleToComplex</code></td>
+          <td><a href="../nflow_blocks/math/MagnitudeAngleToComplex.html">MagnitudeAngleToComplex</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">mathFunction</code></td>
+          <td><a href="../nflow_blocks/math/Math.html">Math</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">matmul</code></td>
+          <td><a href="../nflow_blocks/math/Product.html">Product</a></td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Inputs = '**'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Multiplication = 'Matrix(*)'</code> (fusionné)</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">max</code></td>
+          <td><a href="../nflow_blocks/math/MinMax.html">MinMax</a></td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Function = 'max'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Inputs = '2'</code> (fusionné)</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">merge</code></td>
+          <td><a href="../nflow_blocks/utility/Merge.html">Merge</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">min</code></td>
+          <td><a href="../nflow_blocks/math/MinMax.html">MinMax</a></td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Function = 'min'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Inputs = '2'</code> (fusionné)</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modelReference</code></td>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ModelReference</code></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">mult</code></td>
+          <td><a href="../nflow_blocks/math/Product.html">Product</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">multiportSwitch</code></td>
+          <td><a href="../nflow_blocks/utility/MultiPortSwitch.html">MultiPortSwitch</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">mux</code></td>
+          <td><a href="../nflow_blocks/utility/Mux.html">Mux</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">negate</code></td>
+          <td><a href="../nflow_blocks/math/UnaryMinus.html">UnaryMinus</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">noise</code></td>
+          <td><a href="../nflow_blocks/source/UniformRandomNumber.html">UniformRandomNumber</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">not</code></td>
+          <td><a href="../nflow_blocks/logic/Logic.html">Logic</a></td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Operator = 'NOT'</code> (fusionné)</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">or</code></td>
+          <td><a href="../nflow_blocks/logic/Logic.html">Logic</a></td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Operator = 'OR'</code> (fusionné)</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">pid</code></td>
+          <td><a href="../nflow_blocks/continuous/PID1dof.html">PID1dof</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">polynomial</code></td>
+          <td><a href="../nflow_blocks/math/Polyval.html">Polyval</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">prelookup</code></td>
+          <td><a href="../nflow_blocks/lookup/PreLookup.html">PreLookup</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">productOfElements</code></td>
+          <td><a href="../nflow_blocks/math/Product.html">Product</a></td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Inputs = '*'</code> (fusionné)</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">pulse</code></td>
+          <td><a href="../nflow_blocks/source/DiscretePulseGenerator.html">DiscretePulseGenerator</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">quantizer</code></td>
+          <td><a href="../nflow_blocks/nonlinear/Quantizer.html">Quantizer</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ramp</code></td>
+          <td><a href="../nflow_blocks/source/Ramp.html">Ramp</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">rate</code></td>
+          <td><a href="../nflow_blocks/nonlinear/RateLimiter.html">RateLimiter</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">rateTransition</code></td>
+          <td><a href="../nflow_blocks/discrete/RateTransition.html">RateTransition</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">realImagToComplex</code></td>
+          <td><a href="../nflow_blocks/math/RealImagToComplex.html">RealImagToComplex</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">relationalOperator</code></td>
+          <td><a href="../nflow_blocks/logic/RelationalOperator.html">RelationalOperator</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">repeatingSequenceInterpolated</code></td>
+          <td><a href="../nflow_blocks/source/RepeatingSequenceInterpolated.html">RepeatingSequenceInterpolated</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">repeatingSequenceStair</code></td>
+          <td><a href="../nflow_blocks/source/RepeatingSequenceStair.html">RepeatingSequenceStair</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">reshape</code></td>
+          <td><a href="../nflow_blocks/utility/Reshape.html">Reshape</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">risingEdge</code></td>
+          <td><a href="../nflow_blocks/discrete/DetectRisePositive.html">DetectRisePositive</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">roundingFunction</code></td>
+          <td><a href="../nflow_blocks/math/Rounding.html">Rounding</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">saturation</code></td>
+          <td><a href="../nflow_blocks/nonlinear/Saturate.html">Saturate</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">scope</code></td>
+          <td><a href="../nflow_blocks/sink/Scope.html">Scope</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">selector</code></td>
+          <td><a href="../nflow_blocks/utility/Selector.html">Selector</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">shiftArithmetic</code></td>
+          <td><a href="../nflow_blocks/logic/ArithShift.html">ArithShift</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">sign</code></td>
+          <td><a href="../nflow_blocks/math/Signum.html">Signum</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">signalConversion</code></td>
+          <td><a href="../nflow_blocks/utility/SignalConversion.html">SignalConversion</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">signalGenerator</code></td>
+          <td><a href="../nflow_blocks/source/SignalGenerator.html">SignalGenerator</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">sine</code></td>
+          <td><a href="../nflow_blocks/source/Sin.html">Sin</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">sqrt</code></td>
+          <td><a href="../nflow_blocks/math/Sqrt.html">Sqrt</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">stateSpace</code></td>
+          <td><a href="../nflow_blocks/continuous/StateSpace.html">StateSpace</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">step</code></td>
+          <td><a href="../nflow_blocks/source/Step.html">Step</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">stopSimulation</code></td>
+          <td><a href="../nflow_blocks/sink/Stop.html">Stop</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">subsystem</code></td>
+          <td><a href="../nflow_blocks/utility/SubSystem.html">SubSystem</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">sum</code></td>
+          <td><a href="../nflow_blocks/math/Sum.html">Sum</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">sumElements</code></td>
+          <td><a href="../nflow_blocks/math/Sum.html">Sum</a></td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Inputs = '+'</code> (fusionné)</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">switch</code></td>
+          <td><a href="../nflow_blocks/utility/Switch.html">Switch</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">switchCase</code></td>
+          <td><a href="../nflow_blocks/logic/SwitchCase.html">SwitchCase</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">terminator</code></td>
+          <td><a href="../nflow_blocks/sink/Terminator.html">Terminator</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">tf</code></td>
+          <td><a href="../nflow_blocks/continuous/TransferFcn.html">TransferFcn</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">toWorkspace</code></td>
+          <td><a href="../nflow_blocks/sink/ToWorkspace.html">ToWorkspace</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">toggleSwitch</code></td>
+          <td><a href="../nflow_blocks/utility/ManualSwitch.html">ManualSwitch</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">trigFunction</code></td>
+          <td><a href="../nflow_blocks/math/Trigonometry.html">Trigonometry</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">unitConversion</code></td>
+          <td><a href="../nflow_blocks/math/UnitConversion.html">UnitConversion</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">unitDelay</code></td>
+          <td><a href="../nflow_blocks/discrete/UnitDelay.html">UnitDelay</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">width</code></td>
+          <td><a href="../nflow_blocks/utility/Width.html">Width</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">wrapToZero</code></td>
+          <td><a href="../nflow_blocks/math/WrapToZero.html">WrapToZero</a></td>
+          <td>renommé</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">xor</code></td>
+          <td><a href="../nflow_blocks/logic/Logic.html">Logic</a></td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Operator = 'XOR'</code> (fusionné)</td>
+        </tr>
+        <tr>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">zoh</code></td>
+          <td><a href="../nflow_blocks/discrete/ZeroOrderHold.html">ZeroOrderHold</a></td>
+          <td>renommé</td>
+        </tr>
+      
+    </table>
+    <p><b>Noms et valeurs de paramètres</b></p>
+    <p>Les noms et valeurs de paramètres suivent aussi le standard de fait, sans alias : un ancien nom ou une ancienne valeur est refusé avant une simulation, avant une génération de code et par <b>NFlow.validate</b>, avec une erreur qui nomme celui ou celle attendu. Le Function de Trigonometry et de Sqrt, l'Operator de Rounding, le Function de MinMax ainsi que l'InterpMethod et l'ExtrapMethod de Lookup_n-D n'acceptent que les valeurs listées sur leurs pages.</p>
+    <table border="1">
+      
+        <tr>
+          <th>Bloc et paramètre</th>
+          <th>Anciennes valeurs</th>
+          <th>Valeurs actuelles</th>
+        </tr>
+      
+      
+        <tr>
+          <td>Switch <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Criteria</code>
+</td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'ge'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'gt'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'ne'</code>
+</td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'u2 &gt;= Threshold'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'u2 &gt; Threshold'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'u2 ~= 0'</code> (pour remplacer un ancien critère d'inégalité avec un Threshold non nul, soustrayez Threshold de l'entrée de commande)</td>
+        </tr>
+        <tr>
+          <td>RelationalOperator <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Operator</code>, CompareToConstant et CompareToZero <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">relop</code>
+</td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'ge'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'gt'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'le'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'lt'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'eq'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'ne'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'!='</code>
+</td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'&gt;='</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'&gt;'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'&lt;='</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'&lt;'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'=='</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'~='</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'~='</code>
+</td>
+        </tr>
+        <tr>
+          <td>Logic <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Operator</code>
+</td>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'XNOR'</code></td>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'NXOR'</code></td>
+        </tr>
+        <tr>
+          <td>Math <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Function</code>
+</td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'sin'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'cos'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'tan'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'asin'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'acos'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'atan'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'sinh'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'cosh'</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'tanh'</code>
+</td>
+          <td>bloc Trigonometry, même <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Function</code>
+</td>
+        </tr>
+        <tr>
+          <td>Math <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Function</code>
+</td>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'sqrt'</code></td>
+          <td>bloc Sqrt</td>
+        </tr>
+        <tr>
+          <td>Math <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Function</code>
+</td>
+          <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'sign'</code></td>
+          <td>bloc Signum</td>
+        </tr>
+        <tr>
+          <td>Relay</td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">uHigh</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">uLow</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">yHigh</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">yLow</code>
+</td>
+          <td>
+<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">OnSwitchValue</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">OffSwitchValue</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">OnOutputValue</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">OffOutputValue</code> (la conversion écrit OnSwitchValue 1 et OffSwitchValue -1 quand les anciens seuils n'étaient pas renseignés)</td>
+        </tr>
+      
+    </table>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div><a class="see-also-link" href="../nflow_engine/add_block.html">add_block</a></div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>version initiale</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

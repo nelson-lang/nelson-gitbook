@@ -1,6 +1,6 @@
 # hours
 
-Cree des durees depuis des heures ou convertit des durees en heures.
+Crée des durées depuis des heures ou convertit des durées en heures.
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Cree des durees depuis des heures ou convertit des durees en heures.
 
 ## 📥 Argument d'entrée
 
-- inputs - Nombres d heures numeriques ou tableaux duration.
+- inputs - Nombres d heures numériques ou tableaux duration.
 
 ## 📤 Argument de sortie
 
-- output - Un tableau duration pour une entree numerique, ou des nombres d heures double pour une entree duration.
+- output - Un tableau duration pour une entrée numérique, ou des nombres d heures double pour une entrée duration.
 
 ## 📄 Description
 
 
-Cree des durees depuis des heures ou convertit des durees en heures. 
+Crée des durées depuis des heures ou convertit des durées en heures. 
 
-hours est un outil de conversion de temps ecoule. Une entree numerique est stockee en secondes dans un objet duration avec format d affichage en heures. 
+hours est un outil de conversion de temps écoule. Une entrée numérique est stockée en secondes dans un objet duration avec format d affichage en heures. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

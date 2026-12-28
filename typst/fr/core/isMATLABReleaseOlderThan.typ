@@ -2,7 +2,7 @@
 
 = isMATLABReleaseOlderThan <core:isMATLABReleaseOlderThan>
 
-Compare la version courante à une version MATLAB.
+Compare la version courante à une version donnée.
 
 == Syntaxe
 

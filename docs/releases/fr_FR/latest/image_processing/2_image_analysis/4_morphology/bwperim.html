@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">bwperim</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Trouve les pixels de perimetre des objets binaires.</div></div>
+<div class="section syntax-section"><div class="subtitle">Trouve les pixels de périmètre des objets binaires.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -37,11 +37,11 @@ BW2 = bwperim(BW, conn)
 </tr>
 <tr>
 <td class="param-name">BW</td>
-<td>Image binaire d'entree. Les valeurs non nulles sont traitees comme true.</td>
+<td>Image binaire d'entrée. Les valeurs non nulles sont traitées comme true.</td>
 </tr>
 <tr>
 <td class="param-name">conn</td>
-<td>Connectivite, 4 ou 8.</td>
+<td>Connectivité, 4 ou 8.</td>
 </tr>
 </table>
 </div>
@@ -55,7 +55,7 @@ BW2 = bwperim(BW, conn)
 </tr>
 <tr>
 <td class="param-name">BW2</td>
-<td>Image logique contenant les pixels de perimetre.</td>
+<td>Image logique contenant les pixels de périmètre.</td>
 </tr>
 </table>
 </div>
@@ -63,14 +63,14 @@ BW2 = bwperim(BW, conn)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Trouve les pixels de perimetre des objets binaires. Les connectivites prises en charge sont 4 et 8.</p>
+    <p>Trouve les pixels de périmètre des objets binaires. Les connectivités prises en charge sont 4 et 8.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Trouver le perimetre d un objet</div>
+<div class="example-title">Trouver le périmètre d un objet</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">BW=false(64,64); BW(20:44,20:44)=true;
 P=bwperim(BW);

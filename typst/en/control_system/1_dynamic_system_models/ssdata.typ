@@ -8,6 +8,7 @@ Access state-space model data.
 
 - #raw("[A, B, C, D] = ssdata(sys)");
 - #raw("[A, B, C, D, Ts] = ssdata(sys)");
+- #raw("[A, B, C, D] = ssdata(sysa, k)");
 
 == Input argument
 
@@ -26,6 +27,8 @@ Access state-space model data.
 The function #strong[ssdata(sys)]; retrieves the matrix data #strong[A];, #strong[B];, #strong[C];, #strong[D]; from the state-space model (LTI array) represented by #strong[sys];.
 
  If #strong[sys]; is initially in the form of a transfer function or zero-pole-gain model (LTI array), it is automatically converted to the state-space representation before extracting the matrix data.
+
+ #strong[ssdata(sysa, k)]; returns the matrices of the model #strong[k]; of the array #strong[sysa];.
 
 
 == Example

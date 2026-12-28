@@ -55,6 +55,7 @@
     - #nlink(<signal_processing:4_digital_filters.filtord>)[filtord]
     - #nlink(<signal_processing:4_digital_filters.fir1>)[fir1]
     - #nlink(<signal_processing:4_digital_filters.fir2>)[fir2]
+    - #nlink(<signal_processing:4_digital_filters.freqspace>)[freqspace]
     - #nlink(<signal_processing:4_digital_filters.freqz>)[freqz]
     - #nlink(<signal_processing:4_digital_filters.grpdelay>)[grpdelay]
     - #nlink(<signal_processing:4_digital_filters.impz>)[impz]

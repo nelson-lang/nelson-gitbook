@@ -2,7 +2,7 @@
 
 = RegressionTree <statistics:5_regression.RegressionTree>
 
-Modele d'arbre de regression.
+Modèle d'arbre de régression.
 
 == Syntaxe
 
@@ -12,20 +12,20 @@ Modele d'arbre de regression.
 
 == Argument d'entrée
 
-/ X: matrice numerique : les lignes sont les observations et les colonnes sont les predicteurs.
-/ y: vecteur numerique : reponses, une valeur pour chaque ligne de X.
-/ Name, Value: arguments nom-valeur optionnels acceptes par la fonction d'ajustement correspondante.
+/ X: matrice numérique : les lignes sont les observations et les colonnes sont les prédicteurs.
+/ y: vecteur numérique : réponses, une valeur pour chaque ligne de X.
+/ Name, Value: arguments nom-valeur optionnels acceptés par la fonction d'ajustement correspondante.
 
 == Argument de sortie
 
-/ mdl: objet modele de regression renvoye par la fonction d'ajustement.
-/ yfit: reponses predites pour de nouvelles observations.
+/ mdl: objet modèle de régression renvoyé par la fonction d'ajustement.
+/ yfit: réponses prédites pour de nouvelles observations.
 
 == Description
 
-RegressionTree stocke un arbre de regression construit a partir de predicteurs et d'une reponse numerique.
+RegressionTree stocke un arbre de régression construit à partir de prédicteurs et d'une réponse numérique.
 
- Creez cet objet avec fitrtree. Utilisez predict pour estimer les reponses de nouvelles observations.
+ Créez cet objet avec fitrtree. Utilisez predict pour estimer les réponses de nouvelles observations.
 
 
 == Fonction(s) utilisée(s)
@@ -34,7 +34,7 @@ fitrtree predict
 
 == Exemple
 
-Entrainer un arbre de regression et predire deux reponses.
+Entraîner un arbre de régression et prédire deux réponses.
 
 ``````matlab
 X = [1 1; 2 1; 3 2; 4 3; 5 3; 6 4];

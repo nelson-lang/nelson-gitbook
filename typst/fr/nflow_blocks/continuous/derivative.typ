@@ -1,51 +1,51 @@
 #import "../nelson_help.typ": *
 
-= derivative <nflow_blocks:continuous.derivative>
+= Derivative <nflow_blocks:continuous.Derivative>
 
 
-#block-icon(image("derivative.svg"))
+#block-icon(image("Derivative.svg"))
 
-Estime la derivee temporelle d une entree.
+Estime la dérivée temporelle d une entrée.
 
 == Syntaxe
 
-- #raw("Block type: derivative");
+- #raw("Block type: Derivative");
 
 == Argument d'entrée
 
-/ input ports: 1 port(s) d entree declare(s).
+/ input ports: 1 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ output ports: 1 port(s) de sortie declare(s).
+/ output ports: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Estime la derivee temporelle d une entree.
+Estime la dérivée temporelle d une entrée.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs continus], 
-  [Type], [#raw("derivative");], 
-  [Libelle], [Derivative], 
+  [Bibliothèque], [Blocs continus], 
+  [Type], [#raw("Derivative");], 
+  [Libellé], [Derivative], 
 )
   #strong[Description];
 
- Estime la derivee temporelle d une entree.
+ Estime la dérivée temporelle d une entrée.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [left], [x\=0, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [left], [x\=0, y\=40], 
 )
  #strong[Sortie(s)];
 
@@ -53,42 +53,42 @@ Estime la derivee temporelle d une entree.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [right], [x\=80, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [right], [x\=80, y\=40], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
- Aucun parametre de bloc n est declare dans le manifest.
+ Aucun paramètre de bloc n est déclaré dans le manifest.
 
- #strong[Caracteristiques du bloc];
+ #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [derivative], 
+  [Type de bloc], [Derivative], 
   [Famille], [Blocs continus], 
   [Taille graphique], [80 x 80], 
   [Phases], [INIT, OUTPUT, UPDATE], 
-  [Traversee directe], [voir Algorithmes], 
-  [Etat ou historique interne], [oui], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [voir Algorithmes], 
+  [État ou historique interne], [oui], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- INIT efface l entree precedente et la sortie derivee.
-- OUTPUT emet la derivee memorisee. UPDATE calcule (u - precedent) \/ dt et stocke u.
-- Si dt n est pas positif, la mise a jour utilise 0. #strong[Equation ou regle];
+- INIT efface l entrée précédente et la sortie dérivée.
+- OUTPUT émet la dérivée mémorisée. UPDATE calcule (u - précédent) \/ dt et stocke u.
+- Si dt n est pas positif, la mise à jour utilise 0. #strong[Équation ou règle];
 
- #latex("y_k = \\frac{u_k - u_{k-1}}{dt}"); #strong[Capacites et limites];
+ #latex("y_k = \\frac{u_k - u_{k-1}}{dt}"); #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -96,12 +96,12 @@ Estime la derivee temporelle d une entree.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/continuous/derivative.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/continuous/Derivative.cpp", title: "Runtime")
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:continuous.integrator>)[integrator];, #nlink(<nflow_blocks:continuous.hpf>)[hpf];, #nlink(<nflow_blocks:continuous.lpf>)[lpf];.
+#nlink(<nflow_blocks:continuous.Integrator>)[Integrator];, #nlink(<nflow_blocks:continuous.hpf>)[hpf];, #nlink(<nflow_blocks:continuous.lpf>)[lpf];.
 
 == Historique
 

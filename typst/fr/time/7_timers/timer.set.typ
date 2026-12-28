@@ -2,7 +2,7 @@
 
 = timer.set <time:7_timers.timer.set>
 
-Definir les valeurs des proprietes de timer.
+Définir les valeurs des propriétés de timer.
 
 == Syntaxe
 
@@ -13,20 +13,20 @@ Definir les valeurs des proprietes de timer.
 == Argument d'entrée
 
 / t: Objet timer ou tableau d'objets timer.
-/ PropertyName: Nom d'une propriete de timer modifiable.
-/ PropertyValue: Nouvelle valeur de la propriete.
-/ values: Structure scalaire dont les champs sont des noms de proprietes de timer. Les champs en lecture seule sont ignores.
+/ PropertyName: Nom d'une propriété de timer modifiable.
+/ PropertyValue: Nouvelle valeur de la propriété.
+/ values: Structure scalaire dont les champs sont des noms de propriétés de timer. Les champs en lecture seule sont ignorés.
 
 == Description
 
-#strong[set]; modifie les proprietes de timer accessibles en ecriture. Ces proprietes incluent #strong[BusyMode];, #strong[ErrorFcn];, #strong[ExecutionMode];, #strong[Name];, #strong[ObjectVisibility];, #strong[Period];, #strong[StartDelay];, #strong[StartFcn];, #strong[StopFcn];, #strong[Tag];, #strong[TasksToExecute];, #strong[TimerFcn]; et #strong[UserData];.
+#strong[set]; modifie les propriétés de timer accessibles en écriture. Ces propriétés incluent #strong[BusyMode];, #strong[ErrorFcn];, #strong[ExecutionMode];, #strong[Name];, #strong[ObjectVisibility];, #strong[Period];, #strong[StartDelay];, #strong[StartFcn];, #strong[StopFcn];, #strong[Tag];, #strong[TasksToExecute];, #strong[TimerFcn]; et #strong[UserData];.
 
- Ne modifiez pas les proprietes de planification comme #strong[BusyMode];, #strong[ExecutionMode];, #strong[Period]; ou #strong[StartDelay]; pendant qu'un timer est en cours d'execution.
+ Ne modifiez pas les propriétés de planification comme #strong[BusyMode];, #strong[ExecutionMode];, #strong[Period]; ou #strong[StartDelay]; pendant qu'un timer est en cours d'exécution.
 
 
 == Exemples
 
-Configurer un timer avec des paires nom de propriete et valeur.
+Configurer un timer avec des paires nom de propriété et valeur.
 
 ``````matlab
 t = timer();
@@ -40,7 +40,7 @@ wait(t);
 delete(t);
 ``````
 
-Definir plusieurs proprietes depuis une structure.
+Définir plusieurs propriétés depuis une structure.
 
 ``````matlab
 t = timer('TimerFcn', @(src, event) disp('done'));

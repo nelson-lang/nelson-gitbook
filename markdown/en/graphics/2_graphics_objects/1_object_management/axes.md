@@ -26,7 +26,7 @@ Create cartesian axes.
 
 <b>axes</b> creates axes in the current figure and set it as the current axes. 
 
-<b>axes(cax)</b> set current axes. 
+<b>axes(cax)</b> set current axes. Its figure becomes the current figure and is made visible. This form returns no output. 
 
 Clicking on an axis automatically sets it as the current axes object. 
 

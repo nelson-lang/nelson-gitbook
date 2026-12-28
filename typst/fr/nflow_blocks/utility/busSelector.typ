@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= busSelector <nflow_blocks:utility.busSelector>
+= BusSelector <nflow_blocks:utility.BusSelector>
 
 Extrait des membres d’un bus par chemin.
 
 == Syntaxe
 
-- #raw("Block type: busSelector");
+- #raw("Block type: BusSelector");
 
 == Argument d'entrée
 
@@ -26,7 +26,7 @@ Extrait des membres d’un bus par chemin.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Blocs utilitaires], 
-  [Type], [#raw("busSelector");], 
+  [Type], [#raw("BusSelector");], 
   [Label], [Bus Selector], 
 )
  #strong[Description];
@@ -39,7 +39,7 @@ Extrait des membres d’un bus par chemin.
 
  #strong[Sources d’implémentation];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -47,12 +47,12 @@ Extrait des membres d’un bus par chemin.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/busSelector.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/BusSelector.cpp", title: "Runtime")
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:utility.busCreator>)[busCreator];, #nlink(<nflow_blocks:utility.demux>)[demux];.
+#nlink(<nflow_blocks:utility.BusCreator>)[BusCreator];, #nlink(<nflow_blocks:utility.Demux>)[Demux];.
 
 == Historique
 

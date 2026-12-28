@@ -5,7 +5,7 @@
 
 #block-icon(image("Force.svg"))
 
-Force externe sur une bride, pilotee par le signal d entree.
+Force externe sur une bride, pilotée par le signal d entrée.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Force externe sur une bride, pilotee par le signal d entree.
 
 == Argument d'entrée
 
-/ broches physiques: 1 broche(s) physique(s) non dirigee(s) ; 1 entree(s) de signal.
+/ broches physiques: 1 broche(s) physique(s) non dirigée(s) ; 1 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Force externe sur une bride, pilotee par le signal d entree.
 
 == Description
 
-Composant acausal (Translation (acausal)). Force externe sur une bride, pilotee par le signal d entree.
+Composant acausal (Translation (acausal)). Force externe sur une bride, pilotée par le signal d entrée.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Translation (acausal)], 
+  [Bibliothèque], [Translation (acausal)], 
   [Type], [#raw("Force");], 
-  [Libelle], [Force], 
-  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [Force], 
+  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

@@ -1,6 +1,6 @@
 # kurtosis
 
-Aplatissement d'un jeu de donnees.
+Aplatissement d'un jeu de données.
 
 ## 📝 Syntaxe
 
@@ -13,9 +13,9 @@ Aplatissement d'un jeu de donnees.
 ## 📄 Description
 
 
-<b>kurtosis</b> calcule l'aplatissement d'echantillon de donnees numeriques. Les valeurs <b>NaN</b> sont omises. 
+<b>kurtosis</b> calcule l'aplatissement d'échantillon de données numériques. Les valeurs <b>NaN</b> sont omises. 
 
-<b>flag</b> vaut 1 par defaut. Mettre <b>flag</b> a 0 applique la correction de biais.
+<b>flag</b> vaut 1 par défaut. Mettre <b>flag</b> a 0 applique la correction de biais.
 
 ## 💡 Exemple
 

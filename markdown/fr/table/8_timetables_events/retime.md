@@ -1,6 +1,6 @@
 # retime
 
-Ajuster les donnees d'une timetable a de nouveaux temps de lignes.
+Ajuster les données d'une timetable a de nouveaux temps de lignes.
 
 ## 📝 Syntaxe
 
@@ -12,23 +12,23 @@ Ajuster les donnees d'une timetable a de nouveaux temps de lignes.
 
 ## 📥 Argument d'entrée
 
-- TT1 - Timetable d'entree.
+- TT1 - Timetable d'entrée.
 - newTimes - Nouveaux temps datetime ou duration.
-- newTimeStep - Pas regulier nomme comme 'daily', 'hourly' ou 'secondly'.
-- method - Methode de remplissage, voisinage, interpolation ou agregation.
+- newTimeStep - Pas régulier nomme comme 'daily', 'hourly' ou 'secondly'.
+- method - Méthode de remplissage, voisinage, interpolation ou agregation.
 
 ## 📤 Argument de sortie
 
-- TT2 - Timetable retimee.
+- TT2 - Timetable retimée.
 
 ## 📄 Description
 
 
-<b>retime</b> renvoie une timetable dont les temps de lignes correspondent a <b>newTimes</b> ou a une grille reguliere. 
+<b>retime</b> renvoie une timetable dont les temps de lignes correspondent à <b>newTimes</b> ou a une grille régulière. 
 
-Les methodes de remplissage et de voisinage incluent fillwithmissing, fillwithconstant, nearest, previous et next. 
+Les méthodes de remplissage et de voisinage incluent fillwithmissing, fillwithconstant, nearest, previous et next. 
 
-Les methodes d'interpolation numerique incluent linear, spline, pchip et makima. Les methodes d'agregation incluent sum, mean, min, max, median, prod, count, firstvalue et lastvalue.
+Les méthodes d'interpolation numérique incluent linear, spline, pchip et makima. Les méthodes d'agregation incluent sum, mean, min, max, median, prod, count, firstvalue et lastvalue.
 
 ## 💡 Exemple
 

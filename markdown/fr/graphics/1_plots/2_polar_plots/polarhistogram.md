@@ -16,7 +16,7 @@ Affiche des angles sous forme d'histogramme polaire.
 
 ## 💡 Exemple
 
-Creer un histogramme polaire.
+Créer un histogramme polaire.
 
 ```matlab
 rng(0);

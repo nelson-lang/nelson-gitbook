@@ -13,21 +13,21 @@ Segmente une image depuis un masque initial de contour.
 
 == Argument d'entrée
 
-/ I: Image 2-D en niveaux de gris, RGB ou RGBA, reelle et finie. Les images couleur sont converties en luminance avant segmentation.
-/ mask: Masque initial de contour 2-D. Les masques numeriques sont convertis en valeurs logiques.
-/ iterations: Nombre entier positif ou nul d'iterations d'evolution. La valeur par defaut est 100.
-/ method: Methode de segmentation : 'chan-vese' ou 'edge'.
+/ I: Image 2-D en niveaux de gris, RGB ou RGBA, réelle et finie. Les images couleur sont converties en luminance avant segmentation.
+/ mask: Masque initial de contour 2-D. Les masques numériques sont convertis en valeurs logiques.
+/ iterations: Nombre entier positif ou nul d'itérations d'evolution. La valeur par défaut est 100.
+/ method: Méthode de segmentation : 'chan-vese' ou 'edge'.
 / Name, Value: Les options prises en charge sont 'Iterations', 'Method', 'SmoothFactor' et 'ContractionBias'.
 
 == Argument de sortie
 
-/ BW: Masque logique de la region segmentee.
+/ BW: Masque logique de la région segmentée.
 
 == Description
 
-Segmente une image 2-D reelle finie en faisant evoluer un masque initial binaire. Les images RGB et RGBA sont converties en luminance, et le canal alpha est ignore. La methode par defaut est chan-vese. La methode edge utilise le meme modele de regions avec un lissage pondere par les contours.
+Segmente une image 2-D réelle finie en faisant évoluer un masque initial binaire. Les images RGB et RGBA sont converties en luminance, et le canal alpha est ignoré. La méthode par défaut est chan-vese. La méthode edge utilise le même modèle de regions avec un lissage pondéré par les contours.
 
- Les options nom-valeur prises en charge sont #strong[Iterations];, #strong[Method];, #strong[SmoothFactor];, un scalaire fini non negatif, et #strong[ContractionBias];, un scalaire fini dans l intervalle \[-1, 1\]. Les valeurs par defaut sont 100, chan-vese, 1 et 0.
+ Les options nom-valeur prises en charge sont #strong[Iterations];, #strong[Method];, #strong[SmoothFactor];, un scalaire fini non négatif, et #strong[ContractionBias];, un scalaire fini dans l intervalle \[-1, 1\]. Les valeurs par défaut sont 100, chan-vese, 1 et 0.
 
 
 == Exemples

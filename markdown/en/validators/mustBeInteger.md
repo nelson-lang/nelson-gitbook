@@ -16,7 +16,9 @@ Checks that value is integer or raise an error.
 ## 📄 Description
 
 
-<b>mustBeInteger</b> checks that value is integer or raise an error.
+<b>mustBeInteger</b> checks that value is integer or raise an error. 
+
+The check uses <b>isfinite</b>, <b>floor</b> and <b>==</b>, so any type that implements them is accepted (char, duration, ...): there is no numeric, logical or real restriction. Empty values are accepted.
 
 ## 💡 Example
 
@@ -37,6 +39,7 @@ mustBeInteger(Inf)
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | any type that implements isfinite, floor and == is accepted. |
 
 <!--
 ## 👤 Author

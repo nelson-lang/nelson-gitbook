@@ -51,13 +51,13 @@ This block declares no output ports.
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>xMin</code> |  | 
-| <code>xMax</code> |  | 
-| <code>yMin</code> |  | 
-| <code>yMax</code> |  | 
+| <code>XMin</code> |  | 
+| <code>XMax</code> |  | 
+| <code>YMin</code> |  | 
+| <code>YMax</code> |  | 
 | <code>width</code> | 220 | 
 | <code>height</code> | 160 | 
-| <code>showTickLabels</code> | false | 
+| <code>ShowTickLabels</code> | false | 
 
  
 
@@ -65,13 +65,13 @@ This block declares no output ports.
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>xMin</code> 
-- <code>xMax</code> 
-- <code>yMin</code> 
-- <code>yMax</code> 
+- <code>XMin</code> 
+- <code>XMax</code> 
+- <code>YMin</code> 
+- <code>YMax</code> 
 - <code>width</code> 
 - <code>height</code> 
-- <code>showTickLabels</code> 
+- <code>ShowTickLabels</code> 
 
 <b>Block Characteristics</b> 
 
@@ -110,7 +110,7 @@ Code generation: supported for C and Rust.
 
 ## 🔗 See also
 
-[scope](../../nflow_blocks/sink/scope.md), [xyzScope](../../nflow_blocks/sink/xyzScope.md).
+[Scope](../../nflow_blocks/sink/Scope.md), [xyzScope](../../nflow_blocks/sink/xyzScope.md).
 
 ## 🕔 History
 

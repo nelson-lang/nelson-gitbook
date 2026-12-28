@@ -1,10 +1,10 @@
-# switchCase
+# SwitchCase
 
 Aiguille un contrôle entier vers l'une de plusieurs sorties d'action.
 
 ## 📝 Syntaxe
 
-- Type de bloc : switchCase
+- Type de bloc : SwitchCase
 
 ## 📥 Argument d'entrée
 
@@ -34,20 +34,20 @@ L'entrée scalaire est tronquée vers zéro en entier puis comparée à <code>Ca
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | switchCase | 
+| Type de bloc | SwitchCase | 
 | Famille | Blocs logiques | 
 | Phases | ALGEBRAIC | 
 
  
 
-<b>Capacites etendues</b> 
+<b>Capacités étendues</b> 
 
-Generation de code : prise en charge pour C et Rust.
+Génération de code : prise en charge pour C et Rust.
 
 
 ## 🔗 Voir aussi
 
-[if](../../nflow_blocks/logic/if.md), [merge](../../nflow_blocks/utility/merge.md).
+[If](../../nflow_blocks/logic/If.md), [Merge](../../nflow_blocks/utility/Merge.md).
 
 ## 🕔 Historique
 

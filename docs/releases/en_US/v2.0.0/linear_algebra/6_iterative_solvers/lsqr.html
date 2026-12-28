@@ -39,7 +39,7 @@ x = lsqr(A, b, tol, maxit, M1, M2, x0)
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>a sparse real or complex floating-point matrix.</td>
+<td>a real or complex single or double matrix, sparse or full, or a function handle: <b>afun(x, 'notransp')</b> returns <b>A*x</b> and <b>afun(x, 'transp')</b> returns <b>A'*x</b>.</td>
 </tr>
 <tr>
 <td class="param-name">b</td>
@@ -151,6 +151,10 @@ M2 = [1 0.5; 0 3];
 <tr>
 <td class="version">2.0.0</td>
 <td>added single, complex single, right-preconditioner, initial guess, and residual-history coverage</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>A can be a full matrix or a function handle</td>
 </tr>
 </table>
 </div>

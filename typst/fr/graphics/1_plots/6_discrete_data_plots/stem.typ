@@ -49,7 +49,7 @@ Un graphique #strong[stem]; en deux dimensions permet de visualiser des données
 
  Consultez #strong[LineSpec]; pour plus de détails sur la personnalisation de l'apparence du graphique stem.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.stem.properties>)[nelson.graphics.stem.properties]; pour les proprietes prises en charge de l'objet stem.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.stem.properties>)[nelson.graphics.stem.properties]; pour les propriétés prises en charge de l'objet stem.
 
 
 == Exemples

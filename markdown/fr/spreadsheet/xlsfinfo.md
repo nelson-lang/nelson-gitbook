@@ -9,18 +9,18 @@ Retourner les informations d'un fichier tableur Open XML.
 
 ## 📥 Argument d'entrée
 
-- filename - une chaine : nom de fichier .xlsx.
+- filename - une chaîne : nom de fichier .xlsx.
 
 ## 📤 Argument de sortie
 
-- status - chaine de statut du format, ou chaine vide si le fichier ne peut pas etre lu.
+- status - chaîne de statut du format, ou chaîne vide si le fichier ne peut pas être lu.
 - sheets - cellule contenant les noms de feuilles.
-- format - chaine de format.
+- format - chaîne de format.
 
 ## 📄 Description
 
 
-<b>xlsfinfo</b> retourne les metadonnees des fichiers .xlsx pris en charge par le backend Open XML.
+<b>xlsfinfo</b> retourne les métadonnées des fichiers .xlsx pris en charge par le backend Open XML.
 
 ## 💡 Exemple
 

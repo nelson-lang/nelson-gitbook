@@ -13,20 +13,20 @@ Filtrage d'aberrants par Hampel.
 
 == Argument d'entrée
 
-/ X: signal d'entree.
+/ X: signal d'entrée.
 / K: nombre de voisins de chaque cote.
-/ NSIGMA: seuil en ecarts types robustes.
+/ NSIGMA: seuil en écarts types robustes.
 
 == Argument de sortie
 
 / Y: signal filtre.
 / I: indices logiques des aberrants.
-/ XMEDIAN: valeurs medianes locales.
-/ XSIGMA: estimations locales d'ecart type robuste.
+/ XMEDIAN: valeurs médianes locales.
+/ XSIGMA: estimations locales d'écart type robuste.
 
 == Description
 
-#strong[hampel]; remplace les aberrants par la mediane locale.
+#strong[hampel]; remplace les aberrants par la médiane locale.
 
 
 == Exemple

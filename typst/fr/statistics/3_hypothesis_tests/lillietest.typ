@@ -13,9 +13,9 @@ Test d'adequation de Lilliefors.
 
 == Description
 
-#strong[lillietest]; effectue un test d'adequation bilateral de Lilliefors avec parametres estimes a partir de l'echantillon. Les observations #strong[NaN]; sont omises.
+#strong[lillietest]; effectue un test d'adequation bilateral de Lilliefors avec paramètres estimes à partir de l'échantillon. Les observations #strong[NaN]; sont omises.
 
- Les arguments nom-valeur incluent #strong[Alpha];, #strong[Distribution]; et #strong[MCTol];. Les distributions prises en charge sont normal, exponential et extreme value. #strong[MCTol]; est accepte pour la compatibilite de syntaxe; cette implementation utilise une approximation deterministe.
+ Les arguments nom-valeur incluent #strong[Alpha];, #strong[Distribution]; et #strong[MCTol];. Les distributions prises en charge sont normal, exponential et extrême value. #strong[MCTol]; est accepté pour la compatibilité de syntaxe; cette implémentation utilise une approximation déterministe.
 
 
 == Exemple

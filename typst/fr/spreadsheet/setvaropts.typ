@@ -2,7 +2,7 @@
 
 = setvaropts <spreadsheet:setvaropts>
 
-Definir les options d'importation des variables selectionnees.
+Définir les options d'importation des variables sélectionnées.
 
 == Syntaxe
 
@@ -11,19 +11,19 @@ Definir les options d'importation des variables selectionnees.
 
 == Argument d'entrée
 
-/ opts: un objet d'options d'importation (texte delimite ou feuille de calcul).
-/ selection: noms de variables (chaine de caracteres, tableau de chaines ou cellule) ou indices numeriques.
+/ opts: un objet d'options d'importation (texte délimite ou feuille de calcul).
+/ selection: noms de variables (chaîne de caractères, tableau de chaînes ou cellule) ou indices numériques.
 / Name, Value: options par variable comme 'Type', 'InputFormat', 'WhitespaceRule', 'EmptyFieldRule' ou 'FillValue'.
 
 == Argument de sortie
 
-/ opts: l'objet d'options d'importation mis a jour.
+/ opts: l'objet d'options d'importation mis à jour.
 
 == Description
 
-#strong[setvaropts]; definit les options d'importation par variable pour les variables selectionnees d'un objet d'options d'importation et retourne l'objet mis a jour.
+#strong[setvaropts]; définit les options d'importation par variable pour les variables sélectionnées d'un objet d'options d'importation et retourne l'objet mis à jour.
 
- La selection est validee par rapport aux noms de variables declares. Definir l'option 'Type' met aussi a jour l'entree correspondante de #strong[VariableTypes];.
+ La sélection est validée par rapport aux noms de variables déclarés. Définir l'option 'Type' met aussi à jour l'entrée correspondante de #strong[VariableTypes];.
 
 
 == Exemple

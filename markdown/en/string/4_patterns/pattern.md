@@ -9,7 +9,9 @@ Text pattern object.
 ## 📄 Description
 
 
-<b>pattern</b> Text pattern object.
+<b>pattern</b> Text pattern object. 
+
+Patterns can be stored in an array: <b>p(i)</b> reads elements, <b>p(i) = value</b> replaces them with a pattern or with text, and <b>p(i) = []</b> removes them.
 
 ## 💡 Example
 

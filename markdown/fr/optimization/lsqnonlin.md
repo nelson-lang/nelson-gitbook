@@ -24,7 +24,7 @@ Moindres carrés non linéaires.
 - resnorm - norme carrée du résidu sum(fun(x).^2).
 - residual - résidu en x, avec la forme retournée par fun.
 - exitflag - raison de l'arrêt : 1 (gradient sous la tolérance), 2 (pas inférieur à StepTolerance), 3 (variation du résidu inférieure à FunctionTolerance), 4 (direction de recherche inférieure à StepTolerance), 0 (limite d'itérations ou d'évaluations), -1 (arrêt par la fonction de sortie), -2 (bornes incohérentes).
-- output - structure avec les champs firstorderopt, iterations, funcCount, cgiterations, algorithm, stepsize, message, bestfeasible et constrviolation.
+- output - structure avec les champs firstorderopt, itérations, funcCount, cgiterations, algorithm, stepsize, message, bestfeasible et constrviolation.
 - lambda - structure des multiplicateurs de Lagrange avec les champs lower, upper, eqlin, ineqlin, eqnonlin et ineqnonlin.
 - jacobian - jacobienne finale, approchée ou fournie par l'utilisateur.
 

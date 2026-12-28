@@ -17,6 +17,7 @@
       <keyword name="dbstep" link="dbstep.html" description="Exécuter la ligne exécutable suivante lors du débogage."/>
       <keyword name="dbstop" link="dbstop.html" description="Définir des points d'arrêt pour le débogage."/>
       <keyword name="dbup" link="dbup.html" description=" Monter dans la pile d'appels en mode débogage."/>
+      <keyword name="debug adapter" link="debug_adapter.html" description="Deboguer des fichiers Nelson depuis un editeur via le Debug Adapter Protocol."/>
     </section>
   </toc>
 </help_summary>

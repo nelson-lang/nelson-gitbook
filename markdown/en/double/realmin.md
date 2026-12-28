@@ -7,6 +7,11 @@ Smallest positive floating-point number.
 - R = realmin()
 - R = realmin('double')
 - R = realmin('single')
+- R = realmin('like', p)
+
+## 📥 Input argument
+
+- p - an array whose class, complexity and sparsity are given to the result.
 
 ## 📤 Output argument
 
@@ -15,7 +20,9 @@ Smallest positive floating-point number.
 ## 📄 Description
 
 
-<b>realmin</b> returns smallest positive floating-point number.
+<b>realmin</b> returns smallest positive floating-point number. 
+
+<b>realmin('like', p)</b> returns the value for the class of <b>p</b>; a complex or sparse <b>p</b> gives a complex or sparse result.
 
 ## 💡 Example
 
@@ -37,6 +44,7 @@ realmin('single')
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.10.0   | initial version |
+| 2.0.0   | 'like' form added. |
 
 <!--
 ## 👤 Author

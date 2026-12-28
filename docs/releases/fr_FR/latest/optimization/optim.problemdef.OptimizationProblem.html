@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">optim.problemdef.OptimizationProblem</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Objet probleme d'optimisation.</div></div>
+<div class="section syntax-section"><div class="subtitle">Objet problème d'optimisation.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -42,11 +42,11 @@ prob = optimproblem(Name, Value)
 </tr>
 <tr>
 <td class="param-name">Constraints</td>
-<td>structure de contraintes d'optimisation nommees.</td>
+<td>structure de contraintes d'optimisation nommées.</td>
 </tr>
 <tr>
 <td class="param-name">Name, Value</td>
-<td>proprietes du probleme comme Objective, Description et ObjectiveSense.</td>
+<td>propriétés du problème comme Objective, Description et ObjectiveSense.</td>
 </tr>
 </table>
 </div>
@@ -60,11 +60,11 @@ prob = optimproblem(Name, Value)
 </tr>
 <tr>
 <td class="param-name">prob</td>
-<td>objet probleme d'optimisation.</td>
+<td>objet problème d'optimisation.</td>
 </tr>
 <tr>
 <td class="param-name">sol</td>
-<td>structure solution renvoyee par solve.</td>
+<td>structure solution renvoyée par solve.</td>
 </tr>
 <tr>
 <td class="param-name">fval</td>
@@ -77,14 +77,14 @@ prob = optimproblem(Name, Value)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>optim.problemdef.OptimizationProblem stocke un objectif, des contraintes, des variables, le sens de l'objectif et une description.</p>
-    <p>Utilisez optimproblem pour creer l'objet et solve pour calculer une solution.</p>
+    <p>Utilisez optimproblem pour créer l'objet et solve pour calculer une solution.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Creer et resoudre un petit probleme contraint.</div>
+<div class="example-title">Créer et résoudre un petit problème contraint.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">x = optimvar('x', 2, 1, 'LowerBound', 0);
 prob = optimproblem('Objective', (x(1) - 1)^2 + (x(2) - 2)^2);

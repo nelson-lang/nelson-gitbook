@@ -26,7 +26,22 @@
 <pre class="syntax-block"><code class="language-matlab">R = realmin()
 R = realmin('double')
 R = realmin('single')
+R = realmin('like', p)
 </code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Input Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">p</td>
+<td>an array whose class, complexity and sparsity are given to the result.</td>
+</tr>
+</table>
 </div>
 <div class="section">
 <div class="section-title">
@@ -48,6 +63,7 @@ R = realmin('single')
 <div>
     <p>
       <b>realmin</b> returns smallest positive floating-point number.</p>
+    <p><b>realmin('like', p)</b> returns the value for the class of <b>p</b>; a complex or sparse <b>p</b> gives a complex or sparse result.</p>
   </div>
 </div>
 <div class="section">
@@ -78,6 +94,10 @@ realmin('single')</code></pre>
 <tr>
 <td class="version">1.10.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>'like' form added.</td>
 </tr>
 </table>
 </div>

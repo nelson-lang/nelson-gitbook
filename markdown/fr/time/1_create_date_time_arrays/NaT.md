@@ -1,6 +1,6 @@
 # NaT
 
-Cree des valeurs datetime not-a-time.
+Crée des valeurs datetime not-a-time.
 
 ## 📝 Syntaxe
 
@@ -16,14 +16,14 @@ Cree des valeurs datetime not-a-time.
 
 ## 📤 Argument de sortie
 
-- output - Un tableau datetime dont les valeurs serie sont NaN.
+- output - Un tableau datetime dont les valeurs série sont NaN.
 
 ## 📄 Description
 
 
-Cree des valeurs datetime not-a-time. 
+Crée des valeurs datetime not-a-time. 
 
-NaT est le marqueur de valeur manquante pour les tableaux datetime. isnat renvoie true pour ces elements et les fonctions d affichage les montrent comme NaT. 
+NaT est le marqueur de valeur manquante pour les tableaux datetime. isnat renvoie true pour ces éléments et les fonctions d affichage les montrent comme NaT. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

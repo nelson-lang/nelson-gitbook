@@ -1,6 +1,6 @@
 # raylpdf
 
-Densite de probabilite Rayleigh
+Densité de probabilité Rayleigh
 
 ## 📝 Syntaxe
 
@@ -8,17 +8,17 @@ Densite de probabilite Rayleigh
 
 ## 📥 Argument d'entrée
 
-- x - scalaire reel ou tableau : valeurs.
-- b - scalaire positif ou tableau : parametre d'echelle.
+- x - scalaire réel ou tableau : valeurs.
+- b - scalaire positif ou tableau : paramètre d'échelle.
 
 ## 📤 Argument de sortie
 
-- y - tableau : valeurs de densite.
+- y - tableau : valeurs de densité.
 
 ## 📄 Description
 
 
-<b>raylpdf</b> evalue les densites Rayleigh element par element.
+<b>raylpdf</b> évalue les densités Rayleigh élément par élément.
 
 ## 💡 Exemple
 

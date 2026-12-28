@@ -13,19 +13,19 @@ Afficher des mots avec des tailles proportionnelles aux poids.
 ## 📄 Description
 
 
-<b>wordcloud</b> cree un graphique de nuage de mots dont les tailles de police dependent de poids numeriques ou de comptes de categories et retourne un objet graphique <b>wordcloud</b>. 
+<b>wordcloud</b> crée un graphique de nuage de mots dont les tailles de police dépendent de poids numériques ou de comptes de catégories et retourne un objet graphique <b>wordcloud</b>. 
 
-<b>wordcloud(tbl, wordvar, sizevar)</b> utilise la variable de table <b>wordvar</b> comme libelles et <b>sizevar</b> comme poids numeriques. 
+<b>wordcloud(tbl, wordvar, sizevar)</b> utilise la variable de table <b>wordvar</b> comme libellés et <b>sizevar</b> comme poids numériques. 
 
-L'objet retourne stocke les mots affiches dans <b>WordData</b> et leurs poids dans <b>SizeData</b>. 
+L'objet retourne stocke les mots affichés dans <b>WordData</b> et leurs poids dans <b>SizeData</b>. 
 
-La page [proprietes wordcloud](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.wordcloud.properties.md) liste les proprietes d'objet prises en charge. 
+La page [proprietes wordcloud](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.wordcloud.properties.md) liste les propriétés d'objet prises en charge. 
 
-Les proprietes prises en charge sont <b>MaxDisplayWords</b>, <b>Color</b>, <b>HighlightColor</b>, <b>Shape</b>, <b>LayoutNum</b>, <b>SizePower</b>, <b>FontName</b>, <b>TitleFontName</b>, <b>Box</b>, <b>Title</b>, <b>OuterPosition</b>, <b>InnerPosition</b>, <b>Position</b>, <b>Units</b> et <b>PositionConstraint</b>.
+Les propriétés prises en charge sont <b>MaxDisplayWords</b>, <b>Color</b>, <b>HighlightColor</b>, <b>Shape</b>, <b>LayoutNum</b>, <b>SizePower</b>, <b>FontName</b>, <b>TitleFontName</b>, <b>Box</b>, <b>Title</b>, <b>OuterPosition</b>, <b>InnerPosition</b>, <b>Position</b>, <b>Units</b> et <b>PositionConstraint</b>.
 
 ## 💡 Exemple
 
-Afficher des termes ponderes depuis une table.
+Afficher des termes pondérés depuis une table.
 
 ```matlab
 terms = {'solver'; 'matrix'; 'plot'; 'graphics'; 'signal'; 'model'; 'tests'; 'data'; 'script'; 'analysis'};

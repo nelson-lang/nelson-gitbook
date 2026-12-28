@@ -2,7 +2,7 @@
 
 = lsqcurvefit <optimization:lsqcurvefit>
 
-Ajustement de courbe par moindres carres.
+Ajustement de courbe par moindres carrés.
 
 == Syntaxe
 
@@ -11,14 +11,14 @@ Ajustement de courbe par moindres carres.
 
 == Argument d'entrée
 
-/ fun: Fonction modele.
+/ fun: Fonction modèle.
 / x0: Point initial.
-/ xdata: Donnees d'entree du modele.
-/ ydata: Donnees observees.
+/ xdata: Données d'entrée du modèle.
+/ ydata: Données observées.
 
 == Argument de sortie
 
-/ x: Parametres ajustes.
+/ x: Paramètres ajustés.
 
 == Description
 

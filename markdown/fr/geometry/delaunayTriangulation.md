@@ -16,7 +16,7 @@ Objet de triangulation de Delaunay
 ## 📄 Description
 
 
-<b>delaunayTriangulation</b> construit un objet de triangulation depuis des points et fournit des requetes geometriques associees.
+<b>delaunayTriangulation</b> construit un objet de triangulation depuis des points et fournit des requêtes géométriques associées.
 
 ## 💡 Exemple
 

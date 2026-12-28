@@ -2,7 +2,7 @@
 
 = timeseries.getqualitydesc <time:8_timeseries.timeseries.getqualitydesc>
 
-Renvoie les descriptions de qualite pour les codes de qualite.
+Renvoie les descriptions de qualité pour les codes de qualité.
 
 == Syntaxe
 
@@ -10,16 +10,16 @@ Renvoie les descriptions de qualite pour les codes de qualite.
 
 == Argument d'entrée
 
-/ ts: Objet timeseries en entree.
-/ codes: Codes de qualite a decrire.
+/ ts: Objet timeseries en entrée.
+/ codes: Codes de qualité à décrire.
 
 == Argument de sortie
 
-/ desc: Descriptions des codes de qualite.
+/ desc: Descriptions des codes de qualité.
 
 == Description
 
-#strong[getqualitydesc]; Recherche les descriptions des codes de qualite dans ts.QualityInfo.
+#strong[getqualitydesc]; Recherche les descriptions des codes de qualité dans ts.QualityInfo.
 
 
 == Exemple

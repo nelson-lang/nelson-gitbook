@@ -46,7 +46,9 @@ Objet qui associe des clés uniques à des valeurs.
 
  Suppression d'une entrée dans un dictionnaire :
 
- #strong[d(keys) \= \[\]]; : Cette commande supprime l'entrée associée à la clé spécifiée du dictionnaire.
+ #strong[d(keys) \= \[\]]; : Cette commande supprime l'entrée associée à la clé spécifiée du dictionnaire. Seul #strong[\[\]]; écrit dans la commande supprime une entrée : affecter une variable qui contient un tableau vide provoque une erreur.
+
+ Un vecteur de caractères est une seule valeur quand les valeurs sont des chaînes, des durées ou des dates. Pour les autres types, c'est une liste de caractères : #strong[d(key) \= '']; provoque une erreur, et #strong[d(key) \= 'a']; stocke le code du caractère dans un dictionnaire numérique.
 
  
 

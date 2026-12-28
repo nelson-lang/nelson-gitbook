@@ -11,6 +11,7 @@
   - [isunix](isunix.md)
   - [iswasm](iswasm.md)
   - [loadenv](loadenv.md)
+  - [nelson.os.Process](nelson.os.Process.md)
   - [searchenv](searchenv.md)
   - [setenv](setenv.md)
   - [system](system.md)

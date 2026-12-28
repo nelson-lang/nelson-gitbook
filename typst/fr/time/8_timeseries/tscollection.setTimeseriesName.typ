@@ -2,7 +2,7 @@
 
 = tscollection.setTimeseriesName <time:8_timeseries.tscollection.setTimeseriesName>
 
-Fonction pour objets de serie temporelle.
+Fonction pour objets de série temporelle.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Fonction pour objets de serie temporelle.
 
 == Description
 
-#strong[setTimeseriesName]; opere sur les objets timeseries ou tscollection.
+#strong[setTimeseriesName]; opère sur les objets timeseries ou tscollection.
 
 
 == Exemple

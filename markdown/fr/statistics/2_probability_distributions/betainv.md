@@ -1,6 +1,6 @@
 # betainv
 
-Fonction de repartition inverse beta
+Fonction de répartition inverse beta
 
 ## 📝 Syntaxe
 
@@ -8,18 +8,18 @@ Fonction de repartition inverse beta
 
 ## 📥 Argument d'entrée
 
-- p - tableau numerique reel de probabilites.
-- a - premier parametre de forme positif.
-- b - second parametre de forme positif.
+- p - tableau numérique réel de probabilités.
+- a - premier paramètre de forme positif.
+- b - second paramètre de forme positif.
 
 ## 📤 Argument de sortie
 
-- x - valeurs inverses de queue inferieure beta.
+- x - valeurs inversés de queue inférieure beta.
 
 ## 📄 Description
 
 
-<b>betainv</b> calcule les probabilites inverses de queue inferieure beta.
+<b>betainv</b> calcule les probabilités inversés de queue inférieure beta.
 
 ## 💡 Exemple
 

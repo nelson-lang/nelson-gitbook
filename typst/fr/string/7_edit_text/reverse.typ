@@ -2,7 +2,7 @@
 
 = reverse <string:7_edit_text.reverse>
 
-Inverse les caracteres du texte.
+Inverse les caractères du texte.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Inverse les caracteres du texte.
 
 == Description
 
-#strong[reverse]; Inverse les caracteres du texte.
+#strong[reverse]; Inverse les caractères du texte.
 
 
 == Exemple

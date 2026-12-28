@@ -37,7 +37,7 @@
 </tr>
 <tr>
 <td class="param-name">A (n x n)</td>
-<td>Represente la matrice de transition d'état du système. Elle décrit comment l'état interne du système évolue dans le temps.</td>
+<td>Représente la matrice de transition d'état du système. Elle décrit comment l'état interne du système évolue dans le temps.</td>
 </tr>
 <tr>
 <td class="param-name">B (n x m)</td>
@@ -67,11 +67,11 @@
 </tr>
 <tr>
 <td class="param-name">b</td>
-<td>Coefficients du numérateur de la fonction de transfert : vecteur ou matrice.</td>
+<td>Coefficients du numérateur de la fonction de transfert : une ligne par sortie, avec n + 1 colonnes (les zéros de tête sont conservés).</td>
 </tr>
 <tr>
 <td class="param-name">a</td>
-<td>Coefficients du dénominateur de la fonction de transfert : vecteur.</td>
+<td>Coefficients du dénominateur de la fonction de transfert : vecteur ligne de longueur n + 1, égal à 1 quand il n'y a pas d'état.</td>
 </tr>
 </table>
 </div>
@@ -80,6 +80,8 @@
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>Convertit les matrices d'état A, B, C, D en numérateur et dénominateur d'une fonction de transfert.</p>
+    <p>Chaque numérateur est construit à partir du gain et des zéros de sa voie : les coefficients structurellement nuls restent exactement nuls.</p>
+    <p>Quand <b>A</b> est vide, le système est un gain statique : <b>B</b> et <b>C</b> vides prennent leurs tailles depuis <b>D</b>, <b>b</b> vaut la colonne <b>D(:, ni)</b> et <b>a</b> vaut 1.</p>
   </div>
 </div>
 <div class="section">
@@ -97,6 +99,17 @@ D = eye(2);
 [b, a] = ss2tf(A, B, C, D, 2)</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
+<div class="example">
+<div class="example-title">Les numérateurs gardent leurs zéros de tête, une ligne par sortie.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = [0 1; -2 -3];
+B = [0; 1];
+C = [1 0; 0 1];
+D = [0; 0];
+[b, a] = ss2tf(A, B, C, D)</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
 </div>
 <div class="section">
 <div class="section-title">
@@ -116,6 +129,10 @@ D = eye(2);
 <tr>
 <td class="version">1.0.0</td>
 <td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>numérateurs exacts à partir des zéros de chaque voie, zéros de tête conservés, gain statique avec A vide.</td>
 </tr>
 </table>
 </div>

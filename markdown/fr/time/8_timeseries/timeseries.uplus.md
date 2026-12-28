@@ -9,11 +9,11 @@ Plus unaire pour les données d'un timeseries.
 
 ## 📥 Argument d'entrée
 
-- ts - Objet timeseries en entree.
+- ts - Objet timeseries en entrée.
 
 ## 📤 Argument de sortie
 
-- tsOut - Objet timeseries de sortie avec des donnees inchangees.
+- tsOut - Objet timeseries de sortie avec des données inchangées.
 
 ## 📄 Description
 

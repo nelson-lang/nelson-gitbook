@@ -8,3 +8,4 @@
   - [dbstep](dbstep.md)
   - [dbstop](dbstop.md)
   - [dbup](dbup.md)
+  - [debug adapter](debug_adapter.md)

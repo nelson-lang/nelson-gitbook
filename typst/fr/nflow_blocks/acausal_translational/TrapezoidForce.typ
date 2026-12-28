@@ -5,7 +5,7 @@
 
 #block-icon(image("TrapezoidForce.svg"))
 
-Force trapezoidale sur une bride (montee \/ maintien \/ descente en rampe continue).
+Force trapézoïdale sur une bride (montée \/ maintien \/ descente en rampe continue).
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Force trapezoidale sur une bride (montee \/ maintien \/ descente en rampe contin
 
 == Argument d'entrée
 
-/ broches physiques: 1 broche(s) physique(s) non dirigee(s) ; 0 entree(s) de signal.
+/ broches physiques: 1 broche(s) physique(s) non dirigée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Force trapezoidale sur une bride (montee \/ maintien \/ descente en rampe contin
 
 == Description
 
-Composant acausal (Translation (acausal)). Force trapezoidale sur une bride (montee \/ maintien \/ descente en rampe continue).
+Composant acausal (Translation (acausal)). Force trapézoïdale sur une bride (montée \/ maintien \/ descente en rampe continue).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Translation (acausal)], 
+  [Bibliothèque], [Translation (acausal)], 
   [Type], [#raw("TrapezoidForce");], 
-  [Libelle], [TrapezoidForce], 
-  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [TrapezoidForce], 
+  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

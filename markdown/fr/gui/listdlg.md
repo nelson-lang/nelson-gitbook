@@ -1,6 +1,6 @@
 # listdlg
 
-Ouvre une boite de dialogue de selection dans une liste.
+Ouvre une boîte de dialogue de sélection dans une liste.
 
 ## 📝 Syntaxe
 
@@ -21,7 +21,7 @@ listdlg displays selectable text entries and returns the selected indices.
 
 ## 💡 Exemples
 
-Apercu d une boite de selection dans une liste.
+Aperçu d une boîte de sélection dans une liste.
 
 ```matlab
 f = dialog('Name', 'List Selection', 'WindowStyle', 'normal', 'Position', [100 100 360 220]);
@@ -48,7 +48,7 @@ if ok, disp(selection); end
 
 | Version | 📄 Description     |
 | ------- | --------------- |
-| 2.0.0   | version aide API dialogue mise a jour. |
+| 2.0.0   | version aide API dialogue mise à jour. |
 
 <!--
 ## 👤 Auteur

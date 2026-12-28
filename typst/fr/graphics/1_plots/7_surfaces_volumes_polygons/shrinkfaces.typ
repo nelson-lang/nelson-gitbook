@@ -2,7 +2,7 @@
 
 = shrinkfaces <graphics:1_plots.7_surfaces_volumes_polygons.shrinkfaces>
 
-Reduire la taille des faces d'un patch.
+Réduire la taille des faces d'un patch.
 
 == Syntaxe
 
@@ -16,15 +16,15 @@ Reduire la taille des faces d'un patch.
 
 / p: Handle de patch.
 / fv: Structure avec les champs faces et vertices.
-/ sf: Facteur de reduction non negatif. La valeur par defaut est 0.3.
+/ sf: Facteur de réduction non négatif. La valeur par défaut est 0.3.
 
 == Argument de sortie
 
-/ nfv, newFaces, newVertices: Faces et sommets reduits avec des sommets non partages.
+/ nfv, newFaces, newVertices: Faces et sommets réduits avec des sommets non partagés.
 
 == Description
 
-#strong[shrinkfaces]; deplace chaque sommet de face vers le centre de sa face et cree des sommets non partages.
+#strong[shrinkfaces]; déplace chaque sommet de face vers le centre de sa face et crée des sommets non partagés.
 
 
 == Voir aussi

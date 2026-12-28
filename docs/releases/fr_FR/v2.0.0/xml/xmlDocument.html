@@ -1,0 +1,139 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>xmlDocument</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">xmlDocument</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Objet document XML retourné par xmlread.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">doc = xmlDocument(text)
+root = doc.getDocumentElement()
+nodes = doc.getElementsByTagName(tagName)
+txt = doc.getTextContent()
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">text</td>
+<td>un vecteur de caractères : le contenu XML du document.</td>
+</tr>
+<tr>
+<td class="param-name">tagName</td>
+<td>une chaîne : nom d'élément à rechercher, ou '*' pour tous les éléments.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">doc</td>
+<td>un objet xmlDocument.</td>
+</tr>
+<tr>
+<td class="param-name">root</td>
+<td>un objet xmlElement : l'élément racine, ou [] si le document n'en a pas.</td>
+</tr>
+<tr>
+<td class="param-name">nodes</td>
+<td>un objet xmlNodeList : les éléments trouvés, dans l'ordre du document.</td>
+</tr>
+<tr>
+<td class="param-name">txt</td>
+<td>un vecteur de caractères : tout le texte de l'élément racine et de ses descendants, mis bout à bout.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>
+      <b>xmlDocument</b> est la classe de l'objet retourné par <b>xmlread</b>. Il peut être passé à <b>xmlwrite</b> et à <b>xslt</b>, et il offre un petit accès en lecture seule au contenu, à la manière d'un document DOM.</p>
+    <p>L'objet conserve le contenu XML sous forme de texte dans sa propriété cachée <b>Text</b>. Le constructeur enregistré <b>text</b> sans le vérifier : un contenu XML mal formé ne provoque une erreur qu'à l'appel d'une méthode.</p>
+    <p>Méthodes :</p>
+    <ul>
+      <li>
+        <b>getDocumentElement</b> retourne l'élément racine sous forme d'<b>xmlElement</b>.</li>
+      <li>
+        <b>getElementsByTagName</b> retourne un <b>xmlNodeList</b> de tous les éléments portant le nom donné, élément racine compris.</li>
+      <li>
+        <b>getTextContent</b> retourne le texte de tout le document, sans les balises. Comme <b>xmlread</b> enregistre le document indenté, ce texte peut contenir les sauts de ligne et les espaces situés entre les éléments.</li>
+      <li>
+        <b>disp</b> et <b>display</b> affichent '[#document: null]'.</li>
+    </ul>
+    <p>Les éléments retournés sont des copies du contenu : ils ne modifient pas le document, et le document ne peut pas être modifié par leur intermédiaire.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Exemples</div>
+<div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">xml_filename = [tempdir(), 'xmlDocument_example.xml'];
+filewrite(xml_filename, '&lt;catalog&gt;&lt;book id="b1"&gt;Algebra&lt;/book&gt;&lt;book id="b2"&gt;Geometry&lt;/book&gt;&lt;/catalog&gt;');
+doc = xmlread(xml_filename)
+root = doc.getDocumentElement()
+books = doc.getElementsByTagName('book')
+txt = doc.getTextContent()
+delete(xml_filename);</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div></div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../xml/xmlElement.html">xmlElement</a><a class="see-also-link" href="../xml/xmlNodeList.html">xmlNodeList</a><a class="see-also-link" href="../xml/xmlread.html">xmlread</a><a class="see-also-link" href="../xml/xmlwrite.html">xmlwrite</a><a class="see-also-link" href="../xml/xslt.html">xslt</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>version initiale</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

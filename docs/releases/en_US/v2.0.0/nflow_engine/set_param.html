@@ -57,25 +57,200 @@
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
-<div><p><b>set_param</b> sets model or block parameters atomically.</p></div>
+<div>
+    <p><b>set_param</b> sets model or block parameters atomically: every name is checked before anything changes.</p>
+    <p><b>Model parameters.</b> <b>Name</b>, <b>StartTime</b>, <b>StopTime</b>, <b>SampleTime</b>, <b>AutoRoute</b>, <b>Locked</b>, <b>ScreenColor</b>, <b>Variables</b>, and the solver configuration below. <b>Dirty</b> and <b>FileName</b> are read-only.</p>
+    <p><b>Solver configuration</b> (de facto standard names, stored in the model file under the camelCase key in brackets):</p>
+    <ul>
+      <li>
+<b>Solver</b> [<b>solver</b>]: the solver name, see the table below. An unknown name is an error that lists the accepted names; <b>''</b> removes the field (default solver).</li>
+      <li>
+<b>SolverType</b> (not stored): <b>'Fixed-step'</b> or <b>'Variable-step'</b>, derived from <b>Solver</b>. Setting the type of the current solver changes nothing; setting the other type selects its default solver (<b>'auto'</b> for Fixed-step, <b>'ode45'</b> for Variable-step), which a following <b>Solver</b> pair refines.</li>
+      <li>
+<b>FixedStep</b> [<b>sampleTime</b>]: the base step of a fixed-step run, the same value as <b>SampleTime</b>. It is also the output interval of a variable-step run.</li>
+      <li>
+<b>RelTol</b> [<b>relTol</b>], <b>AbsTol</b> [<b>absTol</b>]: the tolerances of a variable-step solver (1e-6 and 1e-8 by default).</li>
+      <li>
+<b>MaxStep</b> [<b>maxStep</b>]: the largest step of a variable-step solver, 0 for unbounded.</li>
+      <li>
+<b>MinStep</b> [<b>minStep</b>]: the smallest step of a variable-step solver, 0 for the solver default. When the error control needs a smaller step, the run stops with an error.</li>
+      <li>
+<b>InitialStep</b> [<b>initialStep</b>]: the first step tried by a variable-step solver, 0 for the solver default.</li>
+      <li>
+<b>ZeroCrossControl</b> [<b>zeroCrossControl</b>]: <b>'UseLocalSettings'</b> (default) or <b>'EnableAll'</b> locate each zero crossing between two steps (NFlow blocks have no local setting, so both behave the same); <b>'DisableAll'</b> only detects a crossing at the next major step, where the event fires.</li>
+      <li>
+<b>MaxOrder</b> [<b>maxOrder</b>]: an integer from 1 to 5 (default 5), the highest order of the multistep stiff solvers (<b>variableStiff</b> / <b>cvodesBdf</b>, <b>ode15s</b>) and of the DAE solver.</li>
+      <li>
+<b>SolverJacobianMethodControl</b> [<b>solverJacobianMethodControl</b>]: <b>'auto'</b> (default), <b>'SparsePerturbation'</b> or <b>'FullPerturbation'</b>, the Jacobian of the implicit solvers (<b>ode1be</b>, <b>ode23s</b>, <b>ode23t</b>, <b>ode23tb</b>, <b>variableStiff</b>). 'SparsePerturbation' detects the sparsity pattern once and perturbs groups of independent states together (fewer model evaluations on a large sparse model); 'FullPerturbation' perturbs one state at a time. 'auto' is the full perturbation.</li>
+      <li>
+<b>MaxConsecutiveZCs</b> [<b>maxConsecutiveZCs</b>] (default 1000), <b>ConsecutiveZCsStepRelTol</b> [<b>consecutiveZCsStepRelTol</b>] (default 128 eps) and <b>MaxConsecutiveZCsMsg</b> [<b>maxConsecutiveZCsMsg</b>] (<b>'error'</b> by default, <b>'warning'</b> or <b>'none'</b>): crossings located closer than ConsecutiveZCsStepRelTol * max(1, |t|) to each other count as one sequence (a chattering model). When the sequence reaches MaxConsecutiveZCs, 'error' stops the run; 'warning' reports it once (<b>consecutiveZeroCrossings</b>) and 'none' says nothing: in both cases the location is suspended until the next output time and the solver integrates through.</li>
+      <li>
+<b>MaxConsecutiveMinStep</b> [<b>maxConsecutiveMinStep</b>]: an integer ≥ 1 (default 1), the number of consecutive steps at <b>MinStep</b> that still miss the tolerance before the run stops. With 1, the first one stops the run.</li>
+      <li>
+<b>EnableFixedStepZeroCrossing</b> [<b>enableFixedStepZeroCrossing</b>]: <b>'on'</b> (default) or <b>'off'</b>. 'on' locates the zero crossings inside a fixed step (ode1 to ode8, ode1be); 'off' detects them at the step only, as 'DisableAll'.</li>
+      <li>
+<b>OutputOption</b> [<b>outputOption</b>]: <b>'SpecifiedOutputTimes'</b> (default), <b>'RefineOutputTimes'</b> or <b>'AdditionalOutputTimes'</b>, with <b>OutputTimes</b> [<b>outputTimes</b>] (a vector of times, <b>'[]'</b> by default) and <b>Refine</b> [<b>refine</b>] (an integer, 1 by default). A variable-step run outputs at every FixedStep without OutputTimes; with 'SpecifiedOutputTimes' and OutputTimes, at the start time and at the OutputTimes only; with 'AdditionalOutputTimes', at the FixedStep grid and at the OutputTimes; 'RefineOutputTimes' adds Refine - 1 interpolated points inside each output interval. A fixed-step run keeps its grid.</li>
+    </ul>
+    <p>A value out of these ranges or choices is an error that names the parameter; <b>''</b> removes the key (default value), which <b>get_param</b> then returns.</p>
+    <p>The environment variable <b>NFLOW_STANDARD_SOLVER_DEFAULTS=1</b> (a development flag) uses the defaults of the de facto standard: RelTol 1e-3 and MaxStep = (StopTime - StartTime) / 50 for the variable-step solvers, EnableFixedStepZeroCrossing 'off', and the sparse Jacobian above 50 states when SolverJacobianMethodControl is 'auto'. A value stored in the model is kept.</p>
+    <p>The fixed-step solvers read <b>FixedStep</b> only; <b>RelTol</b>, <b>AbsTol</b>, <b>MaxStep</b>, <b>MinStep</b> and <b>InitialStep</b> apply to the variable-step solvers.</p>
+    <p><b>Solver names.</b> The NFlow names name their own implementation. The names of the de facto standard are accepted: those NFlow implements run as named, the others run the closest NFlow solver. A substitution is never silent: <b>sim</b> raises a <b>Nelson:nflow_engine:solverSubstituted</b> warning, the editor lists it in its diagnostics, and code generation reports a <b>solverSubstituted</b> warning. The name is stored as written, so a model keeps its de facto standard name.</p>
+    <table>
+      <tr>
+<th>Solver name</th>
+<th>Type</th>
+<th>Runs as</th>
+</tr>
+      <tr>
+<td>discrete, FixedStepDiscrete, auto (or absent)</td>
+<td>Fixed-step</td>
+<td>the default fixed-step loop</td>
+</tr>
+      <tr>
+<td>ode1</td>
+<td>Fixed-step</td>
+<td>forward Euler (order 1)</td>
+</tr>
+      <tr>
+<td>ode2</td>
+<td>Fixed-step</td>
+<td>Heun (order 2)</td>
+</tr>
+      <tr>
+<td>ode3</td>
+<td>Fixed-step</td>
+<td>Bogacki-Shampine (order 3)</td>
+</tr>
+      <tr>
+<td>ode4</td>
+<td>Fixed-step</td>
+<td>classical Runge-Kutta (order 4)</td>
+</tr>
+      <tr>
+<td>ode5</td>
+<td>Fixed-step</td>
+<td>Dormand-Prince (order 5)</td>
+</tr>
+      <tr>
+<td>ode8</td>
+<td>Fixed-step</td>
+<td>Dormand-Prince RK8(7)13M (order 8)</td>
+</tr>
+      <tr>
+<td>ode1be</td>
+<td>Fixed-step</td>
+<td>backward Euler (implicit, order 1), Newton iteration with a finite-difference Jacobian</td>
+</tr>
+      <tr>
+<td>ode23</td>
+<td>Variable-step</td>
+<td>Bogacki-Shampine 3(2) with error control</td>
+</tr>
+      <tr>
+<td>ode45</td>
+<td>Variable-step</td>
+<td>Dormand-Prince 5(4) with error control</td>
+</tr>
+      <tr>
+<td>ode23s</td>
+<td>Variable-step</td>
+<td>Rosenbrock 2(3) (stiff, one-step)</td>
+</tr>
+      <tr>
+<td>ode23t</td>
+<td>Variable-step</td>
+<td>trapezoidal rule with its free interpolant (moderately stiff)</td>
+</tr>
+      <tr>
+<td>ode23tb</td>
+<td>Variable-step</td>
+<td>TR-BDF2 (stiff, one-step)</td>
+</tr>
+      <tr>
+<td>VariableStepDiscrete</td>
+<td>Variable-step</td>
+<td>steps from one sample hit of the discrete blocks to the next (no step where no block runs)</td>
+</tr>
+      <tr>
+<td>variableNonstiff, cvodesAdams</td>
+<td>Variable-step</td>
+<td>Adams-Moulton method of CVODES</td>
+</tr>
+      <tr>
+<td>variableStiff, cvodesBdf</td>
+<td>Variable-step</td>
+<td>BDF method of CVODES</td>
+</tr>
+      <tr>
+<td>dae, idas</td>
+<td>Variable-step</td>
+<td>DAE solver IDAS</td>
+</tr>
+      <tr>
+<td>ode113</td>
+<td>Variable-step</td>
+<td>
+<b>substituted</b>: cvodesAdams</td>
+</tr>
+      <tr>
+<td>ode15s</td>
+<td>Variable-step</td>
+<td>
+<b>substituted</b>: cvodesBdf</td>
+</tr>
+      <tr>
+<td>daessc</td>
+<td>Variable-step</td>
+<td>
+<b>substituted</b>: idas</td>
+</tr>
+      <tr>
+<td>ode14x</td>
+<td>Fixed-step</td>
+<td>
+<b>substituted</b>: ode1be</td>
+</tr>
+    </table>
+    <p><b>Code generation</b> implements the fixed-step loop, <b>ode1</b> to <b>ode5</b>, <b>ode8</b>, <b>ode1be</b> (embedded Newton iteration), <b>ode23</b> and <b>ode45</b>, with the steps of the simulation. It refuses <b>ode23s</b>, <b>ode23t</b> and <b>ode23tb</b> (no lowering) and the CVODES / IDAS solvers with an explicit error, never another scheme.</p>
+  </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Examples</div>
 <div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">new_system('demo');
-add_block('nflow/source/sine', 'demo/Sine');
-add_block('nflow/math/gain', 'demo/Gain', 'Gain', 2);
+add_block('nflow/source/Sin', 'demo/Sine');
+add_block('nflow/math/Gain', 'demo/Gain', 'Gain', 2);
 add_line('demo', 'Sine/1', 'Gain/1');
 bdclose('demo');</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
+<div class="example">
+<div class="example-title">Solver configuration with de facto standard names</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">new_system('demo');
+add_block('nflow/continuous/Integrator', 'demo/I', 'InitialCondition', 1);
+add_block('nflow/math/Gain', 'demo/G', 'Gain', -1);
+add_block('nflow/sink/ToWorkspace', 'demo/Out', 'VariableName', 'y', 'SaveFormat', 'Array');
+add_line('demo', 'I/1', 'G/1');
+add_line('demo', 'G/1', 'I/1');
+add_line('demo', 'I/1', 'Out/1');
+set_param('demo', 'Solver', 'ode23', 'StopTime', 1, 'FixedStep', 0.1, 'RelTol', 1e-8);
+get_param('demo', 'SolverType')
+out = sim('demo');
+out.y(end) - exp(-1)
+set_param('demo', 'Solver', 'ode15s'); % runs as cvodesBdf, with a warning
+out = sim('demo');
+bdclose('demo');</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">🔗</span>See Also</div>
 <div>
-<a class="see-also-link" href="../nflow_engine/new_system.html">new_system</a><a class="see-also-link" href="../nflow_engine/add_block.html">add_block</a><a class="see-also-link" href="../nflow_engine/add_line.html">add_line</a><a class="see-also-link" href="../nflow_engine/get_param.html">get_param</a><a class="see-also-link" href="../nflow_engine/save_system.html">save_system</a><a class="see-also-link" href="../nflow_engine/close_system.html">close_system</a>
+<a class="see-also-link" href="../nflow_engine/nflow_build_model.html">nflow_build_model</a><a class="see-also-link" href="../nflow_engine/nflow_model_format.html">nflow_model_format</a><a class="see-also-link" href="../nflow_engine/new_system.html">new_system</a><a class="see-also-link" href="../nflow_engine/add_block.html">add_block</a><a class="see-also-link" href="../nflow_engine/add_line.html">add_line</a><a class="see-also-link" href="../nflow_engine/get_param.html">get_param</a><a class="see-also-link" href="../nflow_engine/save_system.html">save_system</a><a class="see-also-link" href="../nflow_engine/close_system.html">close_system</a>
 </div>
 </div>
 <div class="section">
@@ -89,6 +264,14 @@ bdclose('demo');</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">1.1.0</td>
+<td>Solver names of the de facto standard (ode2, ode3, ode5 and ode23 implemented, the other names substituted with a warning); SolverType, FixedStep, MinStep, InitialStep and ZeroCrossControl model parameters.</td>
+</tr>
+<tr>
+<td class="version">1.2.0</td>
+<td>ode8, ode1be, ode23s, ode23t, ode23tb and VariableStepDiscrete implemented (ode14x runs as ode1be); MaxOrder, SolverJacobianMethodControl, MaxConsecutiveZCs, ConsecutiveZCsStepRelTol, MaxConsecutiveZCsMsg, MaxConsecutiveMinStep, EnableFixedStepZeroCrossing, OutputOption, OutputTimes and Refine model parameters.</td>
 </tr>
 </table>
 </div>

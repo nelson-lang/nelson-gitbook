@@ -44,23 +44,23 @@ b = bar(...)
 </tr>
 <tr>
 <td class="param-name">X</td>
-<td>abscisses : scalaire, vecteur, tableau categorical, tableau de chaines ou cellule d'etiquettes.</td>
+<td>abscisses : scalaire, vecteur, tableau categorical, tableau de chaînes ou cellule d'étiquettes.</td>
 </tr>
 <tr>
 <td class="param-name">Y</td>
-<td>ordonnees : vecteur ou matrice.</td>
+<td>ordonnées : vecteur ou matrice.</td>
 </tr>
 <tr>
 <td class="param-name">width</td>
-<td>scalaire, 0.8 par defaut.</td>
+<td>scalaire, 0.8 par défaut.</td>
 </tr>
 <tr>
 <td class="param-name">color</td>
-<td>chaine scalaire ou vecteur ligne de caracteres : nom de couleur ou nom court de couleur.</td>
+<td>chaîne scalaire ou vecteur ligne de caractères : nom de couleur ou nom court de couleur.</td>
 </tr>
 <tr>
 <td class="param-name">propertyName</td>
-<td>chaine scalaire ou vecteur ligne de caracteres.</td>
+<td>chaîne scalaire ou vecteur ligne de caractères.</td>
 </tr>
 <tr>
 <td class="param-name">propertyValue</td>
@@ -90,12 +90,12 @@ b = bar(...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>bar(X, Y)</b> cree un diagramme en barres avec les positions X et les valeurs Y.</p>
-    <p>Lorsqu'un seul argument est fourni, <b>bar(Y)</b> genere les positions X de 1 au nombre de lignes de Y.</p>
-    <p>Vous pouvez specifier la largeur des barres. Une valeur de 1.0 fait toucher les barres voisines, tandis que la largeur par defaut vaut 0.8.</p>
-    <p>Lorsque Y est une matrice, <b>bar</b> cree des barres groupees par defaut. Utiliser <b>'stacked'</b> pour empiler les colonnes dans chaque groupe.</p>
-    <p>Lorsque X est un tableau categoriel, les barres sont placees dans l'ordre des categories (celui renvoye par <b>categories</b>), Y est reordonne en consequence, et les noms des categories servent d'etiquettes de graduation.</p>
-    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.bar.properties.html">proprietes de bar</a> pour la liste complete des proprietes.</p>
+    <p><b>bar(X, Y)</b> crée un diagramme en barres avec les positions X et les valeurs Y.</p>
+    <p>Lorsqu'un seul argument est fourni, <b>bar(Y)</b> génère les positions X de 1 au nombre de lignes de Y.</p>
+    <p>Vous pouvez spécifier la largeur des barres. Une valeur de 1.0 fait toucher les barres voisines, tandis que la largeur par défaut vaut 0.8.</p>
+    <p>Lorsque Y est une matrice, <b>bar</b> crée des barres groupées par défaut. Utiliser <b>'stacked'</b> pour empiler les colonnes dans chaque groupe.</p>
+    <p>Lorsque X est un tableau catégoriel, les barres sont placées dans l'ordre des catégories (celui renvoyé par <b>categories</b>), Y est réordonné en conséquence, et les noms des catégories servent d'étiquettes de graduation.</p>
+    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.bar.properties.html">proprietes de bar</a> pour la liste complète des propriétés.</p>
   </div>
 </div>
 <div class="section">
@@ -112,7 +112,7 @@ bar(y);</code></pre>
 <img src="./bar_1.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Diagramme avec des barres plus etroites.</div>
+<div class="example-title">Diagramme avec des barres plus étroites.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 y = [91 75 123.5 105 150 131 203 179 249 226 281.5];
@@ -133,7 +133,7 @@ bar(x, y, 'r');</code></pre>
 <img src="./bar_3.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Diagramme avec etiquettes de chaines.</div>
+<div class="example-title">Diagramme avec étiquettes de chaînes.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 x = ["Summer", "Spring", "Winter", "Autumn"];
@@ -144,7 +144,7 @@ bar(x, y);</code></pre>
 <img src="./bar_4.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Diagramme avec proprietes de face et de contour.</div>
+<div class="example-title">Diagramme avec propriétés de face et de contour.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 y = [91 75 123.5 105 150 131 203 179 249 226 281.5];
@@ -154,7 +154,7 @@ bar(y, 'FaceColor', [0 .5 .5], 'EdgeColor', [0 .9 .9], 'LineWidth', 1.5);</code>
 <img src="./bar_5.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Barres groupees.</div>
+<div class="example-title">Barres groupées.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 y = [1 2; 3 4; 5 6];
@@ -164,7 +164,7 @@ bar(y, 'grouped');</code></pre>
 <img src="./bar_6.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Barres empilees avec valeurs positives et negatives.</div>
+<div class="example-title">Barres empilées avec valeurs positives et négatives.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 y = [1 -2 3; -4 5 -6];
@@ -174,7 +174,7 @@ bar(y, 'stacked');</code></pre>
 <img src="./bar_7.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Barres empilees a une position scalaire.</div>
+<div class="example-title">Barres empilées a une position scalaire.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 x = 2020;
@@ -185,7 +185,7 @@ bar(x, y, "stacked");</code></pre>
 <img src="./bar_8.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Diagramme avec etiquettes categoriales.</div>
+<div class="example-title">Diagramme avec étiquettes catégoriales.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 X = categorical({'Small', 'Medium', 'Large', 'Extra Large'});
@@ -210,7 +210,7 @@ bar(tbl.Month, tbl.Sales);</code></pre>
 <img src="./bar_10.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Barres groupees depuis plusieurs variables de table.</div>
+<div class="example-title">Barres groupées depuis plusieurs variables de table.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 Month = ["April"; "May"; "June"; "July"; "August"];

@@ -1,6 +1,6 @@
 # lag
 
-Decaler les donnees d'une timetable par lignes.
+Décaler les données d'une timetable par lignes.
 
 ## 📝 Syntaxe
 
@@ -8,17 +8,17 @@ Decaler les donnees d'une timetable par lignes.
 
 ## 📥 Argument d'entrée
 
-- TT - Timetable d'entree.
-- n - Decalage entier en lignes.
+- TT - Timetable d'entrée.
+- n - Décalage entier en lignes.
 
 ## 📤 Argument de sortie
 
-- TT2 - Timetable decalee.
+- TT2 - Timetable décalée.
 
 ## 📄 Description
 
 
-<b>lag</b> decale les variables d'une timetable de <b>n</b> lignes en conservant les temps de lignes.
+<b>lag</b> décale les variables d'une timetable de <b>n</b> lignes en conservant les temps de lignes.
 
 ## 💡 Exemple
 

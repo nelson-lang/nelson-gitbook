@@ -29,6 +29,7 @@ X = randi(imax, sz)
 X = randi(imax, ..., typename)
 X = randi(imax, ..., 'like', p)
 X = randi([imin, imax], ...)
+X = randi(imax, ..., 'gpuArray')
 </code></pre>
 </div>
 <div class="section">
@@ -91,6 +92,7 @@ X = randi([imin, imax], ...)
     <p>X = randi(imax, ..., typename) returns an array of random integers of type typename.</p>
     <p>X = randi(imax, ..., 'like', p) returns an array of random integers like p (same type and complexity).</p>
     <p>X = randi([imin, imax], ...) returns random integers between imin and imax.</p>
+    <p>X = randi(imax, ..., 'gpuArray') returns the random integers as a <b>gpuArray</b>.</p>
   </div>
 </div>
 <div class="section">
@@ -140,6 +142,10 @@ X = randi(10, 3, 3, 'like', p)</code></pre>
 <tr>
 <td class="version">1.15.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>'gpuArray' typename added.</td>
 </tr>
 </table>
 </div>

@@ -1,6 +1,6 @@
 # tabulate
 
-Table de frequences.
+Table de fréquences.
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Table de frequences.
 
 <b>tabulate</b> renvoie les effectifs et pourcentages des valeurs uniques d'un vecteur. 
 
-Une entree numerique renvoie une matrice numerique. Les entrees texte, logiques et categorielles renvoient un tableau de cellules. Une entree numerique d'entiers positifs inclut les lignes de compte nul de 1 a la valeur maximale.
+Une entrée numérique renvoie une matrice numérique. Les entrées texte, logiques et catégorielles renvoient un tableau de cellules. Une entrée numérique d'entiers positifs inclut les lignes de compte nul de 1 a la valeur maximale.
 
 ## 💡 Exemple
 

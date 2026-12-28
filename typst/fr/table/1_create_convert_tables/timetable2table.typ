@@ -21,7 +21,7 @@ Convertir une timetable en table.
 
 #strong[timetable2table]; convertit une timetable en table.
 
- Lorsque #strong['ConvertRowTimes']; vaut vrai, les temps de lignes sont inseres comme premiere variable de la table.
+ Lorsque #strong['ConvertRowTimes']; vaut vrai, les temps de lignes sont insérés comme première variable de la table.
 
 
 == Exemple

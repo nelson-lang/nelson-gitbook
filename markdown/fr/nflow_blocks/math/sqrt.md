@@ -1,10 +1,10 @@
-# sqrt
+# Sqrt
 
 Famille de racines carrées de l’entrée.
 
 ## 📝 Syntaxe
 
-- Block type: sqrt
+- Block type: Sqrt
 
 ## 📥 Argument d'entrée
 
@@ -23,7 +23,7 @@ Famille de racines carrées de l’entrée.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Blocs math | 
-| Type | <code>sqrt</code> | 
+| Type | <code>Sqrt</code> | 
 | Label | Sqrt | 
 
  
@@ -44,18 +44,18 @@ La page décrit le comportement runtime natif observé dans les sources C++ du m
 
 <b>Sources d’implémentation</b> 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
 **Manifest:** `modules/nflow_blocks/libraries/math/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/math/sqrt.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/math/Sqrt.cpp`
 
 
 
 ## 🔗 Voir aussi
 
-[abs](../../nflow_blocks/math/abs.md), [sign](../../nflow_blocks/math/sign.md).
+[Abs](../../nflow_blocks/math/Abs.md), [Signum](../../nflow_blocks/math/Signum.md).
 
 ## 🕔 Historique
 

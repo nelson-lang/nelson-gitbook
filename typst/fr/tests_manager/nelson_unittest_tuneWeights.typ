@@ -2,7 +2,7 @@
 
 = nelson.unittest.tuneWeights <tests_manager:nelson_unittest_tuneWeights>
 
-Calibrer les poids de planification avec les durees mesurees.
+Calibrer les poids de planification avec les durées mesurées.
 
 == Syntaxe
 
@@ -12,37 +12,37 @@ Calibrer les poids de planification avec les durees mesurees.
 
 == Argument d'entrée
 
-/ results: TestRunResult retourne par nelson.unittest.run.
-/ targets: nom de module, dossier, fichier, tableau de cellules de cibles, TestSuite ou TestPlan. Les cibles sont executees une fois pour mesurer leurs durees.
-/ Apply: scalaire logique. La valeur par defaut est false. Avec true, les tags \<--WEIGHT N--\> sont ajoutes, modifies ou supprimes dans les fichiers mesures.
-/ MaxWeight: entier positif limitant les poids generes. La valeur par defaut est 64.
-/ Name, Value: les autres options sont transmises a nelson.unittest.run quand des cibles sont fournies.
+/ results: TestRunResult retourné par nelson.unittest.run.
+/ targets: nom de module, dossier, fichier, tableau de cellules de cibles, TestSuite ou TestPlan. Les cibles sont exécutées une fois pour mesurer leurs durées.
+/ Apply: scalaire logique. La valeur par défaut est false. Avec true, les tags \<--WEIGHT N--\> sont ajoutés, modifiés ou supprimés dans les fichiers mesures.
+/ MaxWeight: entier positif limitant les poids générés. La valeur par défaut est 64.
+/ Name, Value: les autres options sont transmises à nelson.unittest.run quand des cibles sont fournies.
 
 == Argument de sortie
 
-/ proposal: structure WeightTuningResult contenant fichiers mesures, durees, anciens et nouveaux poids, actions et resume.
-/ results: TestRunResult utilise pour la calibration.
+/ proposal: structure WeightTuningResult contenant fichiers mesures, durées, anciens et nouveaux poids, actions et résume.
+/ results: TestRunResult utilisé pour la calibration.
 
 == Description
 
-#strong[nelson.unittest.tuneWeights]; calcule des poids statiques de planification depuis les durees mesurees. Aucun cache de durees n'est cree ou consulte.
+#strong[nelson.unittest.tuneWeights]; calcule des poids statiques de planification depuis les durées mesurées. Aucun cache de durées n'est créé ou consulte.
 
- Le comportement par defaut est une simulation. Les fichiers sources sont modifies uniquement avec #strong[Apply]; egal a true.
+ Le comportement par défaut est une simulation. Les fichiers sources sont modifiés uniquement avec #strong[Apply]; égal à true.
 
- Seuls les tests reussis et les benches termines sont eligibles. Les echecs, skips, timeouts, resultats manquants et fichiers supprimes sont ignores.
+ Seuls les tests réussis et les benches terminés sont éligibles. Les échecs, skips, timeouts, résultats manquants et fichiers supprimés sont ignorés.
 
- Les durees sont normalisees separement pour chaque module et pour les categories test et bench. La duree mediane correspond au poids 1. Les durees superieures sont quantifiees en puissances de deux et limitees par #strong[MaxWeight];. Cette quantification evite les modifications dues a de petites variations.
+ Les durées sont normalisées séparément pour chaque module et pour les catégories test et bench. La durée médiane correspond au poids 1. Les durées supérieures sont quantifiées en puissances de deux et limitées par #strong[MaxWeight];. Cette quantification évite les modifications dues a de petites variations.
 
- Le poids genere 1 est implicite : un tag de poids existant est supprime. Les autres poids ajoutent ou remplacent un seul tag d'entete tout en conservant le style de fin de ligne.
+ Le poids génère 1 est implicite : un tag de poids existant est supprimé. Les autres poids ajoutent ou remplacent un seul tag d'en-tête tout en conservant le style de fin de ligne.
 
- Fournir des cibles les execute une fois avant de produire la proposition. Ce run de calibration prepare les executions suivantes ; l'utiliser comme prepass obligatoire executerait les memes tests deux fois.
+ Fournir des cibles les exécute une fois avant de produire la proposition. Ce run de calibration prépare les exécutions suivantes ; l'utiliser comme prepass obligatoire executerait les mêmes tests deux fois.
 
- Si les tags de reutilisation sont aussi calibres, les appliquer d'abord. La calibration des poids doit utiliser un nouveau run effectue avec la configuration finale de reutilisation des processus.
+ Si les tags de réutilisation sont aussi calibrés, les appliquer d'abord. La calibration des poids doit utiliser un nouveau run effectue avec la configuration finale de réutilisation des processus.
 
 
 == Exemples
 
-Verifier puis appliquer une proposition issue d'un run existant.
+Vérifier puis appliquer une proposition issue d'un run existant.
 
 ``````matlab
 
@@ -52,7 +52,7 @@ proposal = nelson.unittest.tuneWeights(results, 'Apply', true);
 
 ``````
 
-Calibrer les poids des tests d'un module, verifier la proposition, puis appliquer les memes mesures sans nouveau run.
+Calibrer les poids des tests d'un module, vérifier la proposition, puis appliquer les mêmes mesures sans nouveau run.
 
 ``````matlab
 

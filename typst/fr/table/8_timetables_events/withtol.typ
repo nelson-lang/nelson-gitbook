@@ -2,7 +2,7 @@
 
 = withtol <table:8_timetables_events.withtol>
 
-Tolerance temporelle pour l'indexation des lignes d'une timetable.
+Tolérance temporelle pour l'indexation des lignes d'une timetable.
 
 == Syntaxe
 
@@ -19,11 +19,11 @@ Tolerance temporelle pour l'indexation des lignes d'une timetable.
 
 == Description
 
-#strong[withtol]; cree un indice de lignes qui selectionne les lignes d'une timetable dont les instants sont a moins de #strong[tol]; des instants de #strong[rowTimes]; (bornes incluses). Les lignes sont listees instant par instant, dans l'ordre de #strong[rowTimes];.
+#strong[withtol]; crée un indice de lignes qui sélectionne les lignes d'une timetable dont les instants sont à moins de #strong[tol]; des instants de #strong[rowTimes]; (bornes incluses). Les lignes sont listées instant par instant, dans l'ordre de #strong[rowTimes];.
 
  Il s'utilise dans #strong[TT(S, vars)];, #strong[TT{S, vars}];, #strong[TT.name(S)];, ainsi que dans les affectations et suppressions.
 
- La tolerance doit etre inferieure a la moitie du plus petit intervalle entre instants distincts de #strong[rowTimes];, pour qu'aucune ligne ne soit selectionnee deux fois. Les instants doivent avoir le meme type que les instants de la timetable.
+ La tolérance doit être inférieure à la moitié du plus petit intervalle entre instants distincts de #strong[rowTimes];, pour qu'aucune ligne ne soit sélectionnée deux fois. Les instants doivent avoir le même type que les instants de la timetable.
 
 
 == Exemple

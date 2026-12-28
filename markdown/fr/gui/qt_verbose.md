@@ -1,6 +1,6 @@
 # qt\_verbose
 
-Afficher/masquer les messages de dÃ©bogage Qt.
+Afficher/masquer les messages de débogage Qt.
 
 ## 📝 Syntaxe
 
@@ -19,9 +19,9 @@ Afficher/masquer les messages de dÃ©bogage Qt.
 ## 📄 Description
 
 
-<b>qt\_verbose</b> affiche ou masque les messages de dÃ©bogage Qt. 
+<b>qt\_verbose</b> affiche ou masque les messages de débogage Qt. 
 
-Cette fonction est utile pour dÃ©boguer Qt et Qml.
+Cette fonction est utile pour déboguer Qt et Qml.
 
 ## 💡 Exemple
 

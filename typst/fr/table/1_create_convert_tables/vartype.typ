@@ -2,7 +2,7 @@
 
 = vartype <table:1_create_convert_tables.vartype>
 
-Selectionne des variables de table par type.
+Sélectionne des variables de table par type.
 
 == Syntaxe
 
@@ -10,15 +10,15 @@ Selectionne des variables de table par type.
 
 == Argument d'entrée
 
-/ typeName: Nom de classe utilise pour selectionner les variables.
+/ typeName: Nom de classe utilisé pour sélectionner les variables.
 
 == Argument de sortie
 
-/ S: Selecteur de type de variable.
+/ S: Sélecteur de type de variable.
 
 == Description
 
-#strong[vartype]; cree un selecteur utilisable par des fonctions de table comme #strong[varfun]; et #strong[convertvars];.
+#strong[vartype]; crée un sélecteur utilisable par des fonctions de table comme #strong[varfun]; et #strong[convertvars];.
 
 
 == Exemple

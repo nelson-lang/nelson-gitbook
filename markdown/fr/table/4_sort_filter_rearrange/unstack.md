@@ -1,6 +1,6 @@
 # unstack
 
-Deplie des lignes en variables de table.
+Déplie des lignes en variables de table.
 
 ## 📝 Syntaxe
 
@@ -8,18 +8,18 @@ Deplie des lignes en variables de table.
 
 ## 📥 Argument d'entrée
 
-- S - Table empilee.
-- dataVar - Nom de la variable de donnees.
+- S - Table empilée.
+- dataVar - Nom de la variable de données.
 - indicatorVar - Nom de la variable indicatrice.
 
 ## 📤 Argument de sortie
 
-- U - Table depliee.
+- U - Table dépliée.
 
 ## 📄 Description
 
 
-<b>unstack</b> cree des variables a partir des valeurs d'une variable indicatrice.
+<b>unstack</b> crée des variables à partir des valeurs d'une variable indicatrice.
 
 ## 💡 Exemple
 

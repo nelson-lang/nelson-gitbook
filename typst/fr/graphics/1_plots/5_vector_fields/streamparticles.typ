@@ -15,14 +15,14 @@ Afficher des marqueurs de particules le long de chemins de courant.
 
 == Argument d'entrée
 
-/ vertices: Tableau de cellules d'ensembles de coordonnees de lignes de courant, avec deux ou trois colonnes.
-/ lineHandle: Objet line existant a reutiliser pour les marqueurs de particules.
-/ n: Nombre de marqueurs de particules a echantillonner sur chaque ligne de courant.
-/ name, value: Les proprietes prises en charge incluent Marker, MarkerEdgeColor, MarkerFaceColor, Animate, FrameRate et ParticleAlignment.
+/ vertices: Tableau de cellules d'ensembles de coordonnées de lignes de courant, avec deux ou trois colonnes.
+/ lineHandle: Objet line existant a réutiliser pour les marqueurs de particules.
+/ n: Nombre de marqueurs de particules a échantillonner sur chaque ligne de courant.
+/ name, value: Les propriétés prises en charge incluent Marker, MarkerEdgeColor, MarkerFaceColor, Animate, FrameRate et ParticleAlignment.
 
 == Description
 
-#strong[streamparticles]; affiche des marqueurs aux positions echantillonnees depuis des sommets de lignes de courant pre-calcules.
+#strong[streamparticles]; affiche des marqueurs aux positions échantillonnées depuis des sommets de lignes de courant pre-calculés.
 
 
 == Exemples
@@ -36,7 +36,7 @@ streamparticles(vertices);
 
 
 #align(center)[#image("streamparticles_1.svg")]
-Afficher des particules depuis des sommets de lignes de courant pre-calcules.
+Afficher des particules depuis des sommets de lignes de courant pre-calculés.
 
 ``````matlab
 vertices = {[0 0; 0.5 0.2; 1 0.5; 1.5 0.8]};

@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">colorbar</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Ajoute une echelle de couleurs aux axes.</div></div>
+<div class="section syntax-section"><div class="subtitle">Ajoute une échelle de couleurs aux axes.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -46,11 +46,11 @@ c = colorbar(...)
 </tr>
 <tr>
 <td class="param-name">location</td>
-<td>Emplacement de la barre de couleur : 'eastoutside', 'westoutside', 'northoutside', 'southoutside', 'east', 'west', 'north', 'south' ou 'manual'. Les valeurs 'horizontal' et 'vertical' sont acceptees comme alias de compatibilite de 'southoutside' et 'eastoutside'.</td>
+<td>Emplacement de la barre de couleur : 'eastoutside', 'westoutside', 'northoutside', 'southoutside', 'east', 'west', 'north', 'south' ou 'manual'. Les valeurs 'horizontal' et 'vertical' sont acceptées comme alias de compatibilité de 'southoutside' et 'eastoutside'.</td>
 </tr>
 <tr>
 <td class="param-name">target</td>
-<td>Axes auxquels appartient l'echelle de couleurs. Si la cible est omise, les axes courants sont utilises.</td>
+<td>Axes auxquels appartient l'échelle de couleurs. Si la cible est omise, les axes courants sont utilisés.</td>
 </tr>
 <tr>
 <td class="param-name">c</td>
@@ -58,11 +58,11 @@ c = colorbar(...)
 </tr>
 <tr>
 <td class="param-name">propertyName, propertyValue</td>
-<td>Paires nom-valeur appliquees aux proprietes de la barre de couleur lors de sa creation.</td>
+<td>Paires nom-valeur appliquées aux propriétés de la barre de couleur lors de sa création.</td>
 </tr>
 <tr>
 <td class="param-name">'off', 'delete', 'hide'</td>
-<td>Supprime la barre de couleur associee aux axes courants, aux axes specifies ou a la barre de couleur specifiee.</td>
+<td>Supprime la barre de couleur associée aux axes courants, aux axes spécifiés ou a la barre de couleur spécifiée.</td>
 </tr>
 </table>
 </div>
@@ -84,12 +84,13 @@ c = colorbar(...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>colorbar</b> ajoute une echelle de couleurs a un graphique. La barre de couleur est un objet graphique rattache a la figure et associe a des axes.</p>
-    <p>L'emplacement par defaut est <b>eastoutside</b>. Les emplacements externes reservent de la place pres des axes. Les emplacements internes dessinent la barre de couleur dans la zone des axes. Affecter la propriete <b>Position</b> passe <b>Location</b> a <b>manual</b>.</p>
-    <p>La propriete <b>Location</b> accepte aussi <b>layout</b> pour les dispositions en tuiles. Utilisez <b>colorbar(ax, 'Location', 'layout')</b> puis affectez <b>c.Layout.Tile</b> avec un numero de tuile ou avec 'east', 'west', 'north' ou 'south'. La forme positionnelle <b>colorbar(ax, 'layout')</b> n'est pas acceptee.</p>
-    <p>Les proprietes visuelles importantes incluent <b>Box</b>, <b>Color</b>, <b>Direction</b>, <b>FontAngle</b>, <b>FontName</b>, <b>FontSize</b>, <b>FontWeight</b>, <b>Limits</b>, <b>LineWidth</b>, <b>AxisLocation</b>, <b>TickDirection</b>, <b>TickLabelInterpreter</b>, <b>TickLabels</b>, <b>TickLength</b>, <b>Ticks</b>, <b>Units</b>, <b>Visible</b> et <b>Label</b>.</p>
-    <p>Les valeurs automatiques de <b>Limits</b>, <b>Ticks</b> et <b>TickLabels</b> sont mises a jour depuis les limites de couleur et la palette des axes associes. Affecter <b>Limits</b>, <b>Ticks</b>, <b>TickLabels</b>, <b>AxisLocation</b> ou <b>Position</b> passe la propriete de mode correspondante en manuel lorsque c'est approprie.</p>
-    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.colorbar.properties.html">proprietes de colorbar</a> pour la liste complete des proprietes.</p>
+    <p><b>colorbar</b> ajoute une échelle de couleurs a un graphique. La barre de couleur est un objet graphique rattache a la figure et associe à des axes.</p>
+    <p>L'emplacement par défaut est <b>eastoutside</b>. Les emplacements externes reservent de la place près des axes. Les emplacements internes dessinent la barre de couleur dans la zone des axes. Affecter la propriété <b>Position</b> passe <b>Location</b> a <b>manual</b>.</p>
+    <p>Chaque appel crée une nouvelle barre de couleur. Elle remplace la barre de couleur des mêmes axes au même emplacement ; les barres de couleur de ces axes aux autres emplacements restent.</p>
+    <p>La propriété <b>Location</b> accepte aussi <b>layout</b> pour les dispositions en tuiles. Utilisez <b>colorbar(ax, 'Location', 'layout')</b> puis affectez <b>c.Layout.Tile</b> avec un numéro de tuile ou avec 'east', 'west', 'north' ou 'south'. La forme positionnelle <b>colorbar(ax, 'layout')</b> n'est pas acceptée.</p>
+    <p>Les propriétés visuelles importantes incluent <b>Box</b>, <b>Color</b>, <b>Direction</b>, <b>FontAngle</b>, <b>FontName</b>, <b>FontSize</b>, <b>FontWeight</b>, <b>Limits</b>, <b>LineWidth</b>, <b>AxisLocation</b>, <b>TickDirection</b>, <b>TickLabelInterpreter</b>, <b>TickLabels</b>, <b>TickLength</b>, <b>Ticks</b>, <b>Units</b>, <b>Visible</b> et <b>Label</b>.</p>
+    <p>Les valeurs automatiques de <b>Limits</b>, <b>Ticks</b> et <b>TickLabels</b> sont mises à jour depuis les limites de couleur et la palette des axes associés. Affecter <b>Limits</b>, <b>Ticks</b>, <b>TickLabels</b>, <b>AxisLocation</b> ou <b>Position</b> passe la propriété de mode correspondante en manuel lorsque c'est approprié.</p>
+    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.colorbar.properties.html">proprietes de colorbar</a> pour la liste complète des propriétés.</p>
   </div>
 </div>
 <div class="section">
@@ -118,7 +119,7 @@ colorbar('southoutside');</code></pre>
 <img src="./colorbar_2.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Personnaliser les graduations, leurs textes et le libelle de la barre.</div>
+<div class="example-title">Personnaliser les graduations, leurs textes et le libellé de la barre.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">figure();
 imagesc(peaks);
@@ -188,7 +189,7 @@ end</code></pre>
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>reimplementation comme objet graphique colorbar natif</td>
+<td>réimplémentation comme objet graphique colorbar natif</td>
 </tr>
 </table>
 </div>

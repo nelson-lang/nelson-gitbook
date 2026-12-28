@@ -13,23 +13,23 @@ Produits tensoriels entre deux tableaux.
 
 == Argument d'entrée
 
-/ A, B: tableaux numeriques.
-/ dimA, dimB: vecteurs listant les dimensions de A et de B a contracter. size(A, dimA(k)) doit etre egal a size(B, dimB(k)).
+/ A, B: tableaux numériques.
+/ dimA, dimB: vecteurs listant les dimensions de A et de B a contracter. size(A, dimA(k)) doit être égal à size(B, dimB(k)).
 / value: nombre de dimensions de A, utilise pour prendre en compte les dimensions singleton finales.
 
 == Argument de sortie
 
-/ C: produit tensoriel. Ses dimensions sont les dimensions non contractees de A suivies des dimensions non contractees de B.
+/ C: produit tensoriel. Ses dimensions sont les dimensions non contractées de A suivies des dimensions non contractées de B.
 
 == Description
 
-#strong[tensorprod(A, B)]; retourne le produit exterieur de A et de B, un tableau de taille \[size(A) size(B)\].
+#strong[tensorprod(A, B)]; retourne le produit extérieur de A et de B, un tableau de taille \[size(A) size(B)\].
 
  #strong[tensorprod(A, B, dimA, dimB)]; contracte (somme les produits sur) les dimensions dimA de A avec les dimensions dimB de B. Pour des matrices, #strong[tensorprod(A, B, 2, 1)]; est le produit matriciel A\*B.
 
- #strong[tensorprod(A, B, 'all')]; contracte toutes les dimensions et retourne le produit interieur complet ; A et B doivent avoir la meme taille.
+ #strong[tensorprod(A, B, 'all')]; contracte toutes les dimensions et retourne le produit intérieur complet ; A et B doivent avoir la même taille.
 
- #strong['NumDimensionsA']; precise le nombre de dimensions de A afin de pouvoir contracter les dimensions singleton finales.
+ #strong['NumDimensionsA']; précise le nombre de dimensions de A afin de pouvoir contracter les dimensions singleton finales.
 
 
 == Exemple

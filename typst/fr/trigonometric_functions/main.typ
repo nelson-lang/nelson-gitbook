@@ -1,12 +1,12 @@
 #import "nelson_help.typ": *
 
-= Fonctions trigonometriques
+= Fonctions trigonométriques
 
-Le module Fonctions trigonometriques fournit les fonctions de base pour les calculs trigonometriques dans Nelson.
+Le module Fonctions trigonométriques fournit les fonctions de base pour les calculs trigonométriques dans Nelson.
 
- Il inclut sinus, cosinus, tangente, leurs inverses et leurs variantes hyperboliques. Les fonctions acceptent des angles en degres ou en radians selon l'interface appelee.
+ Il inclut sinus, cosinus, tangente, leurs inversés et leurs variantes hyperboliques. Les fonctions acceptent des angles en degrés ou en radians selon l'interface appelée.
 
- Il fournit aussi les conversions entre degres et radians.
+ Il fournit aussi les conversions entre degrés et radians.
 
 == Functions
 
@@ -61,10 +61,10 @@ Le module Fonctions trigonometriques fournit les fonctions de base pour les calc
 - #nlink(<trigonometric_functions:tand>)[tand]: Calcule la tangente en degrés pour chaque élément de x.
 - #nlink(<trigonometric_functions:tanh>)[tanh]: Calcule la tangente hyperbolique en radians pour chaque élément de x.
 - #nlink(<trigonometric_functions:tanm>)[tanm]: Calcule la tangente matricielle d'une matrice carrée.
-- #nlink(<trigonometric_functions:wrapTo180>)[wrapTo180]: Ramene un angle en degres dans \[-180, 180\].
-- #nlink(<trigonometric_functions:wrapTo2Pi>)[wrapTo2Pi]: Ramene un angle en radians dans \[0, 2\*pi\].
-- #nlink(<trigonometric_functions:wrapTo360>)[wrapTo360]: Ramene un angle en degres dans \[0, 360\].
-- #nlink(<trigonometric_functions:wrapToPi>)[wrapToPi]: Ramene un angle en radians dans \[-pi, pi\].
+- #nlink(<trigonometric_functions:wrapTo180>)[wrapTo180]: Ramène un angle en degrés dans \[-180, 180\].
+- #nlink(<trigonometric_functions:wrapTo2Pi>)[wrapTo2Pi]: Ramène un angle en radians dans \[0, 2\*pi\].
+- #nlink(<trigonometric_functions:wrapTo360>)[wrapTo360]: Ramène un angle en degrés dans \[0, 360\].
+- #nlink(<trigonometric_functions:wrapToPi>)[wrapToPi]: Ramène un angle en radians dans \[-pi, pi\].
 
 
 #nested[

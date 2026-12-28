@@ -21,7 +21,7 @@ Minimum mobile.
 
 == Description
 
-#strong[movmin]; calcule les valeurs minimales sur une fenetre mobile centree.
+#strong[movmin]; calcule les valeurs minimales sur une fenêtre mobile centrée.
 
 
 == Exemple

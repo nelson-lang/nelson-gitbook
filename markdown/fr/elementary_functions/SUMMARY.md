@@ -1,5 +1,5 @@
 - [elementary_functions](README.md)
-  - Creation et forme des tableaux
+  - Création et forme des tableaux
     - [blkdiag](1_array_creation_shape/blkdiag.md)
     - [deal](1_array_creation_shape/deal.md)
     - [linspace](1_array_creation_shape/linspace.md)
@@ -10,7 +10,7 @@
     - [repmat](1_array_creation_shape/repmat.md)
     - [reshape](1_array_creation_shape/reshape.md)
     - [squeeze](1_array_creation_shape/squeeze.md)
-  - Mathematiques elementaires
+  - Mathématiques élémentaires
     - [abs](2_elementary_math/abs.md)
     - [bsxfun](2_elementary_math/bsxfun.md)
     - [ceil](2_elementary_math/ceil.md)
@@ -67,7 +67,7 @@
     - [num2hex](5_base_conversions/num2hex.md)
     - [swapbytes](5_base_conversions/swapbytes.md)
     - [typecast](5_base_conversions/typecast.md)
-  - Generation de matrices
+  - Génération de matrices
     - [bernsteinMatrix](6_matrix_generation/bernsteinMatrix.md)
     - [gallery](6_matrix_generation/gallery.md)
     - [hadamard](6_matrix_generation/hadamard.md)
@@ -95,6 +95,7 @@
     - [ind2sub](7_indexing_dimensions/ind2sub.md)
     - [ipermute](7_indexing_dimensions/ipermute.md)
     - [isapprox](7_indexing_dimensions/isapprox.md)
+    - [isapproxnorm](7_indexing_dimensions/isapproxnorm.md)
     - [iscolumn](7_indexing_dimensions/iscolumn.md)
     - [isdiag](7_indexing_dimensions/isdiag.md)
     - [isequal](7_indexing_dimensions/isequal.md)

@@ -37,7 +37,7 @@
 </tr>
 <tr>
 <td class="param-name">filename</td>
-<td>une chaine de caracteres : un nom de fichier source existant.</td>
+<td>une chaîne de caractères : un nom de fichier source existant.</td>
 </tr>
 <tr>
 <td class="param-name">opts</td>
@@ -55,7 +55,7 @@
 </tr>
 <tr>
 <td class="param-name">Var1, Var2, ..., VarN</td>
-<td>les colonnes du fichier, chacune retournee comme une variable distincte.</td>
+<td>les colonnes du fichier, chacune retournée comme une variable distincte.</td>
 </tr>
 </table>
 </div>
@@ -64,12 +64,12 @@
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>[Var1, Var2, ..., VarN] = readvars(filename)</b> cree des variables en important les donnees orientees colonnes d'un fichier texte ou tableur.</p>
-    <p>Chaque colonne du fichier est retournee comme une variable de sortie distincte. Les colonnes de texte sont retournees sous forme de tableau de cellules de vecteurs de caracteres, et les colonnes numeriques sous forme de vecteur colonne de type <b>double</b>, selon les memes conventions que <b>readtable</b>. Utilisez l'option nom-valeur <b>'TextType'</b> avec la valeur <b>'string'</b> pour retourner les colonnes de texte sous forme de tableau <b>string</b>.</p>
-    <p>Les options nom-valeur acceptees par <b>readtable</b>, comme <b>'Range'</b>, sont transmises. L'utilisation de <b>'Range'</b> restreint les colonnes et les lignes retournees comme variables.</p>
-    <p>Si moins de variables de sortie sont demandees que le nombre de colonnes du fichier, seules les premieres colonnes sont retournees. Demander plus de variables de sortie qu'il n'y a de colonnes provoque une erreur.</p>
+      <b>[Var1, Var2, ..., VarN] = readvars(filename)</b> crée des variables en important les données orientées colonnes d'un fichier texte ou tableur.</p>
+    <p>Chaque colonne du fichier est retournée comme une variable de sortie distincte. Les colonnes de texte sont retournées sous forme de tableau de cellules de vecteurs de caractères, et les colonnes numériques sous forme de vecteur colonne de type <b>double</b>, selon les mêmes conventions que <b>readtable</b>. Utilisez l'option nom-valeur <b>'TextType'</b> avec la valeur <b>'string'</b> pour retourner les colonnes de texte sous forme de tableau <b>string</b>.</p>
+    <p>Les options nom-valeur acceptées par <b>readtable</b>, comme <b>'Range'</b>, sont transmises. L'utilisation de <b>'Range'</b> restreint les colonnes et les lignes retournées comme variables.</p>
+    <p>Si moins de variables de sortie sont demandées que le nombre de colonnes du fichier, seules les premières colonnes sont retournées. Demander plus de variables de sortie qu'il n'y a de colonnes provoque une erreur.</p>
     <p>
-      <b>[Var1, Var2, ..., VarN] = readvars(filename, opts)</b> utilise les parametres definis dans l'objet d'options d'import <b>opts</b>. Tout argument supplementaire est transmis a <b>readtable</b>.</p>
+      <b>[Var1, Var2, ..., VarN] = readvars(filename, opts)</b> utilise les paramètres définis dans l'objet d'options d'import <b>opts</b>. Tout argument supplémentaire est transmis à <b>readtable</b>.</p>
   </div>
 </div>
 <div class="section">

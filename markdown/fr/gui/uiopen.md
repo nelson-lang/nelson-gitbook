@@ -1,6 +1,6 @@
 # uiopen
 
-Charge un fichier selectionne depuis une boite de dialogue.
+Charge un fichier sélectionne depuis une boîte de dialogue.
 
 ## 📝 Syntaxe
 
@@ -15,11 +15,13 @@ Charge un fichier selectionne depuis une boite de dialogue.
 ## 📄 Description
 
 
-uiopen asks for a file and loads it into the caller workspace using the existing load behavior.
+uiopen asks for a file and loads it into the caller workspace using the existing load behavior. 
+
+Un fichier <b>.m</b> s'ouvre dans l'éditeur. Un modèle <b>.nflow</b>, ou un fichier dont l'extension a un importeur de modèle enregistré avec <b>NFlow.registerImporter</b> (par exemple une archive <b>.ssp</b>), s'ouvre dans l'éditeur nflow par <b>open\_system</b>. Les autres formats de fichiers modèles (<b>.slx</b>, <b>.mdl</b>) sans importeur sont refusés avec une erreur.
 
 ## 💡 Exemples
 
-Apercu d une boite d ouverture de fichier.
+Aperçu d une boîte d ouverture de fichier.
 
 ```matlab
 f = dialog('Name', 'Open file', 'WindowStyle', 'normal', 'Position', [100 100 420 250]);
@@ -44,7 +46,8 @@ uiopen()
 
 | Version | 📄 Description     |
 | ------- | --------------- |
-| 2.0.0   | version aide API dialogue mise a jour. |
+| 2.0.0   | version aide API dialogue mise à jour. |
+| 2.0.0   | les modèles .nflow et les fichiers des importeurs de modèles enregistrés s'ouvrent par open_system. |
 
 <!--
 ## 👤 Auteur

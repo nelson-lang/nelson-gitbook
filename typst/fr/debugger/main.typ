@@ -19,6 +19,7 @@ Le module Débogueur de Nelson fournit des fonctions pour inspecter et analyser 
 - #nlink(<debugger:dbstep>)[dbstep]: Exécuter la ligne exécutable suivante lors du débogage.
 - #nlink(<debugger:dbstop>)[dbstop]: Définir des points d'arrêt pour le débogage.
 - #nlink(<debugger:dbup>)[dbup]: Monter dans la pile d'appels en mode débogage.
+- #nlink(<debugger:debug_adapter>)[debug adapter]: Deboguer des fichiers Nelson depuis un editeur via le Debug Adapter Protocol.
 
 
 #nested[
@@ -40,4 +41,6 @@ Le module Débogueur de Nelson fournit des fonctions pour inspecter et analyser 
 #include "dbstop.typ"
 #pagebreak(weak: true)
 #include "dbup.typ"
+#pagebreak(weak: true)
+#include "debug_adapter.typ"
 ]

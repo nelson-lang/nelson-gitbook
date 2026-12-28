@@ -2,7 +2,7 @@
 
 = filtfilt <signal_processing:4_digital_filters.filtfilt>
 
-Filtrage numÃ©rique aller-retour.
+Filtrage numérique aller-retour.
 
 == Syntaxe
 
@@ -11,15 +11,15 @@ Filtrage numÃ©rique aller-retour.
 == Argument d'entrée
 
 / B, A: coefficients du filtre.
-/ X: signal d'entrÃ©e.
+/ X: signal d'entrée.
 
 == Argument de sortie
 
-/ Y: signal filtrÃ©.
+/ Y: signal filtré.
 
 == Description
 
-#strong[filtfilt]; filtre vers l'avant, inverse le rÃ©sultat, filtre Ã  nouveau, puis rÃ©inverse.
+#strong[filtfilt]; filtre vers l'avant, inverse le résultat, filtre à nouveau, puis réinverse.
 
 
 == Exemple

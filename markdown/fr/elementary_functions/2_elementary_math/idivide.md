@@ -1,6 +1,6 @@
 # idivide
 
-Division entiere avec option d'arrondi.
+Division entière avec option d'arrondi.
 
 ## 📝 Syntaxe
 
@@ -9,19 +9,19 @@ Division entiere avec option d'arrondi.
 
 ## 📥 Argument d'entrée
 
-- A, B - tableaux entiers (au moins un doit appartenir a une classe entiere).
-- opt - regle d'arrondi : 'fix' (defaut), 'round', 'floor' ou 'ceil'.
+- A, B - tableaux entiers (au moins un doit appartenir a une classe entière).
+- opt - règle d'arrondi : 'fix' (défaut), 'round', 'floor' ou 'ceil'.
 
 ## 📤 Argument de sortie
 
-- C - resultat de la division entiere.
+- C - résultat de la division entière.
 
 ## 📄 Description
 
 
-<b>idivide(A, B)</b> divise <b>A</b> par <b>B</b> et arrondit le resultat vers zero (<b>'fix'</b>), en conservant la classe entiere des entrees. 
+<b>idivide(A, B)</b> divise <b>A</b> par <b>B</b> et arrondit le résultat vers zéro (<b>'fix'</b>), en conservant la classe entière des entrées. 
 
-Utilisez <b>opt</b> pour choisir une autre regle d'arrondi : <b>'round'</b>, <b>'floor'</b> ou <b>'ceil'</b>.
+Utilisez <b>opt</b> pour choisir une autre règle d'arrondi : <b>'round'</b>, <b>'floor'</b> ou <b>'ceil'</b>.
 
 ## 💡 Exemple
 

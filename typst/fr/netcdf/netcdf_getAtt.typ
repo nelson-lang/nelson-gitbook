@@ -10,20 +10,20 @@ Retourne un attribut netCDF.
 
 == Argument d'entrée
 
-/ ncid: Identifiant numerique d'un fichier ou groupe netCDF ouvert.
-/ varid: Identifiant numerique d'une variable netCDF.
+/ ncid: Identifiant numérique d'un fichier ou groupe netCDF ouvert.
+/ varid: Identifiant numérique d'une variable netCDF.
 / attname: Nom de l'attribut netCDF.
 / attvalue: Attribute value.
 
 == Argument de sortie
 
-/ attvalue: Valeur retournee par la syntaxe indiquee ci-dessus.
+/ attvalue: Valeur retournée par la syntaxe indiquée ci-dessus.
 
 == Description
 
-netcdf.getAtt expose une operation bas niveau de la bibliotheque netCDF.
+netcdf.getAtt expose une opération bas niveau de la bibliothèque netCDF.
 
- Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+ Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 
 == Exemple

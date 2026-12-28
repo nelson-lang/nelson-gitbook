@@ -2,7 +2,7 @@
 
 = fitensemble <statistics:5_regression.fitensemble>
 
-Ajuste un modele d'ensemble avec la syntaxe historique.
+Ajuste un modèle d'ensemble avec la syntaxe historique.
 
 == Syntaxe
 
@@ -11,7 +11,7 @@ Ajuste un modele d'ensemble avec la syntaxe historique.
 
 == Description
 
-#strong[fitensemble]; redirige la syntaxe historique vers #strong[fitrensemble]; ou #strong[fitcensemble];. Utilisez #strong[Type]; pour choisir regression ou classification.
+#strong[fitensemble]; redirige la syntaxe historique vers #strong[fitrensemble]; ou #strong[fitcensemble];. Utilisez #strong[Type]; pour choisir régression ou classification.
 
 
 == Exemple

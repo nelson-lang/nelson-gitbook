@@ -1,14 +1,14 @@
-# quantizer
+# Quantizer
 
 
 <p align="center">
-<img src="quantizer.svg" width="72"/>
+<img src="Quantizer.svg" width="72"/>
 </p>
 Rounds the input to the nearest interval.
 
 ## 📝 Syntax
 
-- Block type: quantizer
+- Block type: Quantizer
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Rounds the input to the nearest interval.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Nonlinear blocks | 
-| Type | <code>quantizer</code> | 
+| Type | <code>Quantizer</code> | 
 | Label | Quantizer | 
 
   
@@ -58,7 +58,7 @@ Rounds the input to the nearest multiple of a configured interval.
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>interval</code> | 1 | 
+| <code>QuantizationInterval</code> | 1 | 
 
  
 
@@ -66,13 +66,13 @@ Rounds the input to the nearest multiple of a configured interval.
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>interval</code> 
+- <code>QuantizationInterval</code> 
 
 <b>Block Characteristics</b> 
 
 | Field | Value |
 | --- | --- |
-| Block type | quantizer | 
+| Block type | Quantizer | 
 | Family | Nonlinear blocks | 
 | Rendered size | 80 x 80 | 
 | Phases | ALGEBRAIC | 
@@ -85,10 +85,10 @@ These serialized keys are exposed by the block inspector.
 <b>Algorithms</b> 
 
 - Algebraic block. Requires input 1. 
-- interval is converted to abs(interval); values below 1e-12 are replaced by 1. 
+- QuantizationInterval is converted to abs(QuantizationInterval); values below 1e-12 are replaced by 1. 
 
 <b>Equation or Rule</b> 
-$$y = interval\,\operatorname{round}\left(\frac{u}{interval}\right)$$
+$$y = QuantizationInterval\,\operatorname{round}\left(\frac{u}{QuantizationInterval}\right)$$
  
 
 <b>Extended Capabilities</b> 
@@ -102,13 +102,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/nonlinear/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/nonlinear/quantizer.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/nonlinear/Quantizer.cpp`
 
 
 
 ## 🔗 See also
 
-[rate](../../nflow_blocks/nonlinear/rate.md), [saturation](../../nflow_blocks/nonlinear/saturation.md).
+[RateLimiter](../../nflow_blocks/nonlinear/RateLimiter.md), [Saturate](../../nflow_blocks/nonlinear/Saturate.md).
 
 ## 🕔 History
 

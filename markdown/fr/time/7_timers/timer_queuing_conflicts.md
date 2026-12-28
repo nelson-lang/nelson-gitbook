@@ -1,25 +1,25 @@
 # Conflits de file de timers
 
-Controler le comportement lorsque des callbacks de timer sont encore en file quand un timer a cadence fixe se declenche a nouveau.
+Contrôler le comportement lorsque des callbacks de timer sont encore en file quand un timer a cadence fixe se déclenche à nouveau.
 
 ## 📄 Description
 
 
-L'execution des callbacks de timer est serialisee par l'evaluateur. Un timer a cadence fixe peut se declencher a nouveau alors qu'un callback <b>TimerFcn</b> precedent est encore en file ou en cours. La propriete <b>BusyMode</b> controle la resolution de ce conflit par Nelson. 
+L'exécution des callbacks de timer est sérialisée par l'évaluateur. Un timer a cadence fixe peut se declencher à nouveau alors qu'un callback <b>TimerFcn</b> précédent est encore en file ou en cours. La propriété <b>BusyMode</b> contrôle la résolution de ce conflit par Nelson. 
 
 | BusyMode | Comportement | 
 | --- | --- | 
-| drop | Conserve au plus un callback en attente pour le timer. Les declenchements supplementaires sont ignores. | 
-| queue | Met chaque declenchement en file. Le timer peut continuer a executer des callbacks apres le passage des heures de declenchement prevues. | 
-| error | Arrete le timer et execute **ErrorFcn**, puis **StopFcn** si ces callbacks sont definis. | 
+| drop | Conserve au plus un callback en attente pour le timer. Les déclenchements supplémentaires sont ignorés. | 
+| queue | Met chaque déclenchement en file. Le timer peut continuer à exécuter des callbacks après le passage des heures de déclenchement prévues. | 
+| error | Arrête le timer et exécute **ErrorFcn**, puis **StopFcn** si ces callbacks sont définis. | 
 
  
 
-<b>BusyMode</b> s'applique a l'execution <b>fixedRate</b>. Pour <b>fixedDelay</b> et <b>fixedSpacing</b>, le declenchement suivant est planifie apres la fin du callback, donc les callbacks ne s'accumulent pas de la meme maniere.
+<b>BusyMode</b> s'applique à l'exécution <b>fixedRate</b>. Pour <b>fixedDelay</b> et <b>fixedSpacing</b>, le déclenchement suivant est planifie après la fin du callback, donc les callbacks ne s'accumulent pas de la même manière.
 
 ## 💡 Exemples
 
-Utiliser le mode queue lorsque chaque declenchement planifie doit etre conserve.
+Utiliser le mode queue lorsque chaque déclenchement planifie doit être conservé.
 
 ```matlab
 t = timer('ExecutionMode', 'fixedRate', ...
@@ -32,7 +32,7 @@ wait(t);
 get(t, 'TasksExecuted')
 delete(t);
 ```
-Utiliser le mode error pour arreter le timer lorsque la file de callbacks ne suit pas.
+Utiliser le mode error pour arrêter le timer lorsque la file de callbacks ne suit pas.
 
 ```matlab
 t = timer('ExecutionMode', 'fixedRate', ...

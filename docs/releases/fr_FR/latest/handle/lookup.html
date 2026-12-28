@@ -37,11 +37,11 @@
 </tr>
 <tr>
 <td class="param-name">obj</td>
-<td>objet qui implemente la recherche de valeur par cle.</td>
+<td>objet qui implémente la recherche de valeur par clé.</td>
 </tr>
 <tr>
 <td class="param-name">key</td>
-<td>cle a rechercher.</td>
+<td>clé à rechercher.</td>
 </tr>
 </table>
 </div>
@@ -55,11 +55,11 @@
 </tr>
 <tr>
 <td class="param-name">value</td>
-<td>valeur associee a la cle.</td>
+<td>valeur associée à la clé.</td>
 </tr>
 <tr>
 <td class="param-name">found</td>
-<td>valeur logique indiquant si la recherche a reussi, lorsque l'implementation de l'objet la renvoie.</td>
+<td>valeur logique indiquant si la recherche a réussi, lorsque l'implémentation de l'objet la renvoie.</td>
 </tr>
 </table>
 </div>
@@ -68,14 +68,14 @@
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>lookup delegue la recherche de valeur au type de l'objet passe en premier argument.</p>
-    <p>Si le premier argument n'implemente pas la recherche, Nelson signale que la fonction n'est pas implementee pour ce type.</p>
+    <p>Si le premier argument n'implémente pas la recherche, Nelson signale que la fonction n'est pas implémentée pour ce type.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Rechercher une valeur dans un dictionnaire via la fonction generique.</div>
+<div class="example-title">Rechercher une valeur dans un dictionnaire via la fonction générique.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">d = dictionary(["one" "two"], [1 2]);
 value = lookup(d, "two")</code></pre>

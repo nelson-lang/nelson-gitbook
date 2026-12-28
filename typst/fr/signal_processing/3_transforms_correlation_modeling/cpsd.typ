@@ -2,7 +2,7 @@
 
 = cpsd <signal_processing:3_transforms_correlation_modeling.cpsd>
 
-Estimation de densite spectrale croisee.
+Estimation de densité spectrale croisée.
 
 == Syntaxe
 
@@ -12,21 +12,21 @@ Estimation de densite spectrale croisee.
 
 == Argument d'entrée
 
-/ X, Y: signaux d'entree.
-/ window: fenetre d'analyse.
-/ noverlap: nombre d'echantillons de recouvrement.
+/ X, Y: signaux d'entrée.
+/ window: fenêtre d'analyse.
+/ noverlap: nombre d'échantillons de recouvrement.
 / nfft: longueur de FFT.
-/ fs: frequence d'echantillonnage.
+/ fs: fréquence d'échantillonnage.
 / FREQRANGE: #raw("'onesided'");, #raw("'twosided'");, #raw("'centered'");, #raw("'half'"); ou #raw("'whole'");.
 
 == Argument de sortie
 
-/ Pxy: estimation de densite spectrale croisee.
-/ F: vecteur de frequences.
+/ Pxy: estimation de densité spectrale croisée.
+/ F: vecteur de fréquences.
 
 == Description
 
-#strong[cpsd]; estime une densite spectrale croisee en moyennant des segments recouvrants.
+#strong[cpsd]; estime une densité spectrale croisée en moyennant des segments recouvrants.
 
 
 == Exemple

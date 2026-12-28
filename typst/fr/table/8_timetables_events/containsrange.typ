@@ -2,7 +2,7 @@
 
 = containsrange <table:8_timetables_events.containsrange>
 
-Determiner si les temps de lignes contiennent une plage.
+Déterminer si les temps de lignes contiennent une plage.
 
 == Syntaxe
 
@@ -10,17 +10,17 @@ Determiner si les temps de lignes contiennent une plage.
 
 == Argument d'entrée
 
-/ TT: Timetable d'entree.
-/ timeSpec: Specification de plage de temps.
+/ TT: Timetable d'entrée.
+/ timeSpec: Spécification de plage de temps.
 
 == Argument de sortie
 
 / tf: Scalaire logique.
-/ tfRow: Selecteur logique de lignes.
+/ tfRow: Sélecteur logique de lignes.
 
 == Description
 
-#strong[containsrange]; teste si les temps de lignes couvrent la plage de temps specifiee.
+#strong[containsrange]; teste si les temps de lignes couvrent la plage de temps spécifiée.
 
 
 == Exemple

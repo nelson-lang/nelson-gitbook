@@ -1,6 +1,6 @@
 # isdst
 
-Teste si des valeurs datetime avec fuseau sont en heure d ete.
+Teste si des valeurs datetime avec fuseau sont en heure d été.
 
 ## 📝 Syntaxe
 
@@ -8,7 +8,7 @@ Teste si des valeurs datetime avec fuseau sont en heure d ete.
 
 ## 📥 Argument d'entrée
 
-- inputs - Un tableau datetime avec propriete TimeZone.
+- inputs - Un tableau datetime avec propriété TimeZone.
 
 ## 📤 Argument de sortie
 
@@ -17,9 +17,9 @@ Teste si des valeurs datetime avec fuseau sont en heure d ete.
 ## 📄 Description
 
 
-Teste si des valeurs datetime avec fuseau sont en heure d ete. 
+Teste si des valeurs datetime avec fuseau sont en heure d été. 
 
-isdst utilise les regles timezone embarquees pour les fuseaux nommes. Les decalages fixes n ont pas de transitions d heure d ete. 
+isdst utilise les règles timezone embarquées pour les fuseaux nommés. Les décalages fixes n ont pas de transitions d heure d été. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

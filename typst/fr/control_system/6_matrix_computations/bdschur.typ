@@ -21,7 +21,7 @@ Factorisation de Schur en blocs diagonaux.
 
 == Description
 
-#strong[\[T, B\] \= bdschur(A, CONDMAX)]; calcule une matrice de transformation #strong[T];, où#strong[B \= T \\ A \* T]; donne une matrice diagonale par blocs, chaque bloc étant une matrice de Schur quasi triangulaire supérieure, assurant la diagonalisation de la matrice A tout en préservant certaines propriétés structurelles.
+#strong[\[T, B\] \= bdschur(A, CONDMAX)]; calcule une matrice de transformation #strong[T];, où#strong[B \= T \\ A \* T]; donne une matrice diagonale par blocs, chaque bloc étant une matrice de Schur quasi triangulaire supérieure, assurant la diagonalisation de la matrice À tout en préservant certaines propriétés structurelles.
 
 
 == Fonction(s) utilisée(s)

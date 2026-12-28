@@ -2,7 +2,7 @@
 
 = parquetread <parquet:parquetread>
 
-Lire des donnees de table depuis un fichier Parquet.
+Lire des données de table depuis un fichier Parquet.
 
 == Syntaxe
 
@@ -11,8 +11,8 @@ Lire des donnees de table depuis un fichier Parquet.
 
 == Argument d'entrée
 
-/ filename: une chaine : fichier Parquet a lire.
-/ Name, Value: arguments optionnels specifies sous forme de paires nom-valeur.
+/ filename: une chaîne : fichier Parquet à lire.
+/ Name, Value: arguments optionnels spécifiés sous forme de paires nom-valeur.
 
 == Argument de sortie
 
@@ -24,9 +24,9 @@ Lire des donnees de table depuis un fichier Parquet.
 
  #strong[T \= parquetread(filename, Name, Value)]; personnalise la lecture. Les noms pris en charge sont #strong[OutputType];, #strong[SelectedVariableNames];, #strong[RowTimes];, #strong[StartTime];, #strong[SampleRate];, #strong[TimeStep];, #strong[RowGroups];, #strong[RowFilter]; et #strong[VariableNamingRule];.
 
- #strong[OutputType]; peut valoir #strong['table']; ou #strong['timetable'];. Pour creer une timetable, les temps de lignes peuvent etre fournis par #strong[RowTimes];, generes avec #strong[StartTime]; et #strong[SampleRate];, generes avec #strong[StartTime]; et #strong[TimeStep];, ou pris depuis la premiere variable du fichier.
+ #strong[OutputType]; peut valoir #strong['table']; ou #strong['timetable'];. Pour créer une timetable, les temps de lignes peuvent être fournis par #strong[RowTimes];, générés avec #strong[StartTime]; et #strong[SampleRate];, générés avec #strong[StartTime]; et #strong[TimeStep];, ou pris depuis la première variable du fichier.
 
- #strong[SelectedVariableNames]; limite les variables retournees. #strong[RowGroups]; limite les groupes de lignes lus. #strong[RowFilter]; accepte un objet #strong[nelson.io.RowFilter]; et l'applique a la table retournee.
+ #strong[SelectedVariableNames]; limite les variables retournées. #strong[RowGroups]; limite les groupes de lignes lus. #strong[RowFilter]; accepte un objet #strong[nelson.io.RowFilter]; et l'applique à la table retournée.
 
 
 == Exemples

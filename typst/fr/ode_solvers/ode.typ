@@ -2,7 +2,7 @@
 
 = ode <ode_solvers:ode>
 
-Interface objet pour problemes EDO.
+Interface objet pour problèmes EDO.
 
 == Syntaxe
 
@@ -13,29 +13,29 @@ Interface objet pour problemes EDO.
 
 == Description
 
-#strong[ode]; stocke un probleme differentiel et les reglages utilises par #strong[solve]; et #strong[solutionFcn];.
+#strong[ode]; stocke un problème différentiel et les réglages utilisés par #strong[solve]; et #strong[solutionFcn];.
 
  
 
 #table(
   columns: 2,
-  [Appel], [Role], 
-  [#strong[solve(problem, tfinal)];], [Integre de #strong[InitialTime]; a #strong[tfinal];.], 
-  [#strong[solve(problem, t0, tfinal)];], [Integre depuis #strong[t0];; ce temps de depart remplace #strong[InitialTime]; pour cet appel.], 
-  [#strong[solutionFcn(problem, tfinal)];], [Retourne une fonction d'interpolation et l'objet resultat correspondant.], 
+  [Appel], [Rôle], 
+  [#strong[solve(problem, tfinal)];], [Intègre de #strong[InitialTime]; a #strong[tfinal];.], 
+  [#strong[solve(problem, t0, tfinal)];], [Intègre depuis #strong[t0];; ce temps de départ remplacé #strong[InitialTime]; pour cet appel.], 
+  [#strong[solutionFcn(problem, tfinal)];], [Retourne une fonction d'interpolation et l'objet résultat correspondant.], 
 )
- Principales proprietes de l'objet:
+ Principales propriétés de l'objet:
 
  
 
 #table(
   columns: 3,
-  [Propriete], [Valeurs acceptees], [Effet], 
-  [#strong[EquationType];], [#strong['standard'];, #strong['fullyimplicit'];], [#strong['standard']; utilise #strong[ODEFcn(t,y)];. #strong['fullyimplicit']; utilise des residus #strong[ODEFcn(t,y,yp)];.], 
-  [#strong[Solver];], [#strong['auto'];, #strong['autoswitch'];, #strong['nonstiff'];, #strong['stiff'];, noms de solveurs], [Selectionne la methode d'integration. #strong['auto']; choisit selon le type de probleme. #strong['autoswitch']; peut redemarrer avec une methode raide quand une raideur est detectee.], 
-  [#strong[SolverOptions];], [Objet d'options correspondant au solveur], [Stocke les tolerances, la fonction de sortie, les bornes de pas et les reglages propres au solveur.], 
-  [#strong[Parameters];], [Vecteur numerique ou tableau de cellules], [Passe apres les arguments standards aux callbacks d'equation, d'evenement, de sortie et de reponse d'evenement. Un tableau de cellules est developpe en un argument par cellule.], 
-  [#strong[SeparateComplexParts];], [#strong['off'];, #strong['on'];], [Avec #strong['on'];, les etats complexes sont integres via parties reelles et imaginaires separees, tandis que les resultats retournent a la forme complexe d'origine.], 
+  [Propriété], [Valeurs acceptées], [Effet], 
+  [#strong[EquationType];], [#strong['standard'];, #strong['fullyimplicit'];], [#strong['standard']; utilise #strong[ODEFcn(t,y)];. #strong['fullyimplicit']; utilise des résidus #strong[ODEFcn(t,y,yp)];.], 
+  [#strong[Solver];], [#strong['auto'];, #strong['autoswitch'];, #strong['nonstiff'];, #strong['stiff'];, noms de solveurs], [Sélectionne la méthode d'intégration. #strong['auto']; choisit selon le type de problème. #strong['autoswitch']; peut redémarrer avec une méthode raide quand une raideur est détectée.], 
+  [#strong[SolverOptions];], [Objet d'options correspondant au solveur], [Stocke les tolérances, la fonction de sortie, les bornes de pas et les réglages propres au solveur.], 
+  [#strong[Parameters];], [Vecteur numérique ou tableau de cellules], [Passe après les arguments standards aux callbacks d'équation, d'événement, de sortie et de réponse d'événement. Un tableau de cellules est developpe en un argument par cellule.], 
+  [#strong[SeparateComplexParts];], [#strong['off'];, #strong['on'];], [Avec #strong['on'];, les états complexes sont intégrés via parties réelles et imaginaires séparées, tandis que les résultats retournent a la forme complexe d'origine.], 
 )
  Familles de solveurs:
 
@@ -44,10 +44,10 @@ Interface objet pour problemes EDO.
 #table(
   columns: 3,
   [Famille], [Valeurs de solveur], [Notes], 
-  [Non raide], [#strong['ode23'];, #strong['ode45'];, #strong['ode78'];, #strong['ode89'];, #strong['ode113'];], [Pour les problemes explicites lisses.], 
+  [Non raide], [#strong['ode23'];, #strong['ode45'];, #strong['ode78'];, #strong['ode89'];, #strong['ode113'];], [Pour les problèmes explicites lisses.], 
   [Raide ou matrice de masse], [#strong['ode15s'];, #strong['ode23s'];, #strong['ode23t'];, #strong['ode23tb'];], [Pour les modes rapides amortis, les matrices de masse ou les jacobiens utiles.], 
   [Totalement implicite], [#strong['ode15i'];, #strong['idas'];], [#strong['idas']; est disponible seulement quand Nelson est construit avec le backend optionnel SUNDIALS.], 
-  [Backend optionnel], [#strong['cvodesnonstiff'];, #strong['cvodesstiff'];, #strong['idas'];], [#strong[NELSON\_SUNDIALS\_RUNTIME]; peut valoir #strong[OFF]; pour forcer le fallback interne ou #strong[ON]; pour autoriser le backend quand il est compile.], 
+  [Backend optionnel], [#strong['cvodesnonstiff'];, #strong['cvodesstiff'];, #strong['idas'];], [#strong[NELSON\_SUNDIALS\_RUNTIME]; peut valoir #strong[OFF]; pour forcer le fallback interne ou #strong[ON]; pour autoriser le backend quand il est compilé.], 
 )
 
 == Exemples
@@ -67,7 +67,7 @@ f = solutionFcn(problem, 1);
 yhalf = f(0.5)
 ``````
 
-Resoudre un probleme residuel totalement implicite.
+Résoudre un problème résiduel totalement implicite.
 
 ``````matlab
 problem = ode('EquationType', 'fullyimplicit', ...
@@ -77,7 +77,7 @@ problem = ode('EquationType', 'fullyimplicit', ...
 result = solve(problem, 1)
 ``````
 
-Passer des parametres supplementaires a une fonction de probleme.
+Passer des paramètres supplémentaires a une fonction de problème.
 
 ``````matlab
 problem = ode('ODEFcn', @(t,y,a) a .* y, ...
@@ -86,7 +86,7 @@ problem = ode('ODEFcn', @(t,y,a) a .* y, ...
 result = solve(problem, 0, 1)
 ``````
 
-Resoudre un probleme en separant les parties complexes en interne.
+Résoudre un problème en separant les parties complexes en interne.
 
 ``````matlab
 problem = ode('ODEFcn', @(t,y) y .* t + 2 * 1i, ...

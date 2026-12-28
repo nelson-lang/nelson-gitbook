@@ -16,24 +16,30 @@
 </head>
 <body>
 <img src="banner_nelson_small.png" alt="Nelson banner" style="display:block;margin:16px auto;max-width:50%;height:auto;" onerror="this.style.display='none';"><a href="../summary.html" style="position:fixed;top:18px;right:18px;z-index:1000;text-decoration:none;"><button style="background:#1976d2;color:#fff;border:none;padding:8px 14px;font-size:1.3em;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,0.07);cursor:pointer;transition:background 0.2s;display:flex;align-items:center;justify-content:center;width:44px;height:44px;"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="section">
-<div class="section-title">Analyse de donnees</div>
+<div class="section-title">Analyse de données</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Le module Analyse de donnees fournit des outils pour effectuer des operations numeriques et des analyses basees sur des tableaux dans Nelson.</p>
-    <p>Il prend en charge les operations cumulatives, le tri, l'agregation, la convolution et l'identification des valeurs uniques ou manquantes.</p>
-    <p>Ce module couvre le traitement, le resume et l'exploration de jeux de donnees sous forme de tableaux.</p>
+    <p>Le module Analyse de données fournit des outils pour effectuer des opérations numériques et des analyses basées sur des tableaux dans Nelson.</p>
+    <p>Il prend en charge les opérations cumulatives, le tri, l'agregation, la convolution et l'identification des valeurs uniques ou manquantes.</p>
+    <p>Ce module couvre le traitement, le résume et l'exploration de jeux de données sous forme de tableaux.</p>
   </div>
 <ul class="toc-list">
 <li class="toc-entry">
 <a class="toc-link" href="accumarray.html" target="contentFrame">accumarray</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Construit un tableau par accumulation.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="allbetween.html" target="contentFrame">allbetween</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Determine si tous les elements sont compris entre des bornes.</div>
+<a class="toc-link" href="allbetween.html" target="contentFrame">allbetween</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Détermine si tous les éléments sont compris entre des bornes.</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="allunique.html" target="contentFrame">allunique</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Teste si toutes les valeurs sont distinctes.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="anymissing.html" target="contentFrame">anymissing</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Teste la présence de valeurs manquantes.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="bounds.html" target="contentFrame">bounds</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Plus petits et plus grands elements d'un tableau.</div>
+<a class="toc-link" href="anynan.html" target="contentFrame">anynan</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Teste si un tableau contient des valeurs NaN.</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="bounds.html" target="contentFrame">bounds</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Plus petits et plus grands éléments d'un tableau.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="conv.html" target="contentFrame">conv</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convolution et multiplication de polynômes.</div>
@@ -42,10 +48,13 @@
 <a class="toc-link" href="conv2.html" target="contentFrame">conv2</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convolution 2D.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="cummax.html" target="contentFrame">cummax</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Maximum cumulatif des elements d'un tableau.</div>
+<a class="toc-link" href="convn.html" target="contentFrame">convn</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convolution N-D.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="cummin.html" target="contentFrame">cummin</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Minimum cumulatif des elements d'un tableau.</div>
+<a class="toc-link" href="cummax.html" target="contentFrame">cummax</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Maximum cumulatif des éléments d'un tableau.</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="cummin.html" target="contentFrame">cummin</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Minimum cumulatif des éléments d'un tableau.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="cumprod.html" target="contentFrame">cumprod</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Produit cumulatif des éléments d'un tableau.</div>
@@ -57,7 +66,7 @@
 <a class="toc-link" href="detrend.html" target="contentFrame">detrend</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Retire une tendance polynomiale.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="discretize.html" target="contentFrame">discretize</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Regrouper des donnees numeriques en intervalles.</div>
+<a class="toc-link" href="discretize.html" target="contentFrame">discretize</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Regrouper des données numériques en intervalles.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="fillmissing.html" target="contentFrame">fillmissing</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Remplit les valeurs manquantes.</div>
@@ -75,7 +84,7 @@
 <a class="toc-link" href="intersect.html" target="contentFrame">intersect</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Intersection ensembliste de deux tableaux.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="isbetween.html" target="contentFrame">isbetween</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Determine les elements compris entre des bornes inferieure et superieure.</div>
+<a class="toc-link" href="isbetween.html" target="contentFrame">isbetween</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Détermine les éléments compris entre des bornes inférieure et supérieure.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="islocalmax.html" target="contentFrame">islocalmax</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Détecte les maxima locaux des données.</div>
@@ -93,13 +102,16 @@
 <a class="toc-link" href="issorted.html" target="contentFrame">issorted</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Détermine si un tableau est trié.</div>
 </li>
 <li class="toc-entry">
+<a class="toc-link" href="isuniform.html" target="contentFrame">isuniform</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Teste si un vecteur est régulièrement espacé.</div>
+</li>
+<li class="toc-entry">
 <a class="toc-link" href="max.html" target="contentFrame">max</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Valeurs maximales d'un tableau.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="min.html" target="contentFrame">min</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Valeurs minimales d'un tableau.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="movmad.html" target="contentFrame">movmad</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Ecart absolu median mobile.</div>
+<a class="toc-link" href="movmad.html" target="contentFrame">movmad</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Écart absolu median mobile.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="movmax.html" target="contentFrame">movmax</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Maximum mobile.</div>
@@ -108,7 +120,7 @@
 <a class="toc-link" href="movmean.html" target="contentFrame">movmean</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Moyenne mobile.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="movmedian.html" target="contentFrame">movmedian</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Mediane mobile.</div>
+<a class="toc-link" href="movmedian.html" target="contentFrame">movmedian</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Médiane mobile.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="movmin.html" target="contentFrame">movmin</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Minimum mobile.</div>
@@ -117,7 +129,7 @@
 <a class="toc-link" href="movprod.html" target="contentFrame">movprod</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Produit mobile.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="movstd.html" target="contentFrame">movstd</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Ecart type mobile.</div>
+<a class="toc-link" href="movstd.html" target="contentFrame">movstd</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Écart type mobile.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="movsum.html" target="contentFrame">movsum</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Somme mobile.</div>
@@ -129,22 +141,28 @@
 <a class="toc-link" href="normalize.html" target="contentFrame">normalize</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Normalise les données</div>
 </li>
 <li class="toc-entry">
+<a class="toc-link" href="numunique.html" target="contentFrame">numunique</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Nombre de valeurs distinctes.</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="paddata.html" target="contentFrame">paddata</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Complète des données jusqu'à une longueur donnée.</div>
+</li>
+<li class="toc-entry">
 <a class="toc-link" href="prod.html" target="contentFrame">prod</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Produit des éléments d'un tableau.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="rescale.html" target="contentFrame">rescale</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Met à l'échelle les éléments dans un intervalle fixé.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="rmmissing.html" target="contentFrame">rmmissing</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Supprime les donnees manquantes.</div>
+<a class="toc-link" href="rmmissing.html" target="contentFrame">rmmissing</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Supprime les données manquantes.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="setdiff.html" target="contentFrame">setdiff</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Difference ensembliste de deux tableaux.</div>
+<a class="toc-link" href="setdiff.html" target="contentFrame">setdiff</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Différence ensembliste de deux tableaux.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="setxor.html" target="contentFrame">setxor</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Ou exclusif ensembliste de deux tableaux.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="smoothdata.html" target="contentFrame">smoothdata</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Lisse des donnees bruitees.</div>
+<a class="toc-link" href="smoothdata.html" target="contentFrame">smoothdata</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Lisse des données bruitées.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="sort.html" target="contentFrame">sort</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Trier les éléments d'un tableau (algorithme de tri rapide).</div>
@@ -162,7 +180,10 @@
 <a class="toc-link" href="sum.html" target="contentFrame">sum</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Somme des éléments d'un tableau.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="summary.html" target="contentFrame">summary</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Resumer les variables de table ou les valeurs categorielles.</div>
+<a class="toc-link" href="summary.html" target="contentFrame">summary</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Resumer les variables de table ou les valeurs catégorielles.</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="trimdata.html" target="contentFrame">trimdata</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Tronque des données à une longueur donnée.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="union.html" target="contentFrame">union</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Union ensembliste de deux tableaux.</div>

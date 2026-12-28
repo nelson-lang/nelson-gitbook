@@ -5,21 +5,21 @@ Interpoler et prolonger des solutions EDO.
 ## 📄 Description
 
 
-Appelez un solveur avec une sortie pour obtenir une structure de solution. Cette structure stocke les pas internes acceptes; les sorties tableau comme <b>[t, y]</b> utilisent les points demandes ou raffines. Utilisez <b>deval</b> pour evaluer cette structure a d'autres instants. 
+Appelez un solveur avec une sortie pour obtenir une structure de solution. Cette structure stocke les pas internes acceptés; les sorties tableau comme <b>[t, y]</b> utilisent les points demandes ou raffines. Utilisez <b>deval</b> pour évaluer cette structure a d'autres instants. 
 
-| Tache | Appel | Notes | 
+| Tâche | Appel | Notes | 
 | --- | --- | --- | 
 | Interpoler | **deval(sol, tq)** | Les points doivent rester dans l'intervalle de solution. | 
-| Obtenir les derivees | **[y, yp] = deval(sol, tq)** | La derivee suit la meme disposition en colonnes que **y**. | 
-| Continuer | **odextend(sol, odefun, tfinal)** | Construit une nouvelle structure sur l'intervalle etendu. | 
+| Obtenir les dérivées | **[y, yp] = deval(sol, tq)** | La dérivée suit la même disposition en colonnes que **y**. | 
+| Continuer | **odextend(sol, odefun, tfinal)** | Construit une nouvelle structure sur l'intervalle étendu. | 
 
  
 
-Utilisez <b>odextend</b> pour continuer une integration depuis l'etat final tout en conservant les metadonnees et les evenements.
+Utilisez <b>odextend</b> pour continuer une intégration depuis l'état final tout en conservant les métadonnées et les événements.
 
 ## 💡 Exemples
 
-Evaluer une solution a des points demandes.
+Évaluer une solution a des points demandes.
 
 ```matlab
 sol = ode45(@(t,y) -y, [0 1], 1);

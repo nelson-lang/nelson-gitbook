@@ -2,7 +2,7 @@
 
 = bvp4c <ode_solvers:bvp4c>
 
-Resout des problemes aux limites par collocation d'ordre quatre.
+Résout des problèmes aux limites par collocation d'ordre quatre.
 
 == Syntaxe
 
@@ -11,24 +11,24 @@ Resout des problemes aux limites par collocation d'ordre quatre.
 
 == Description
 
-#strong[bvp4c]; resout des problemes aux limites du premier ordre depuis un maillage et une estimation initiale produits par #strong[bvpinit];.
+#strong[bvp4c]; résout des problèmes aux limites du premier ordre depuis un maillage et une estimation initiale produits par #strong[bvpinit];.
 
  
 
 #table(
   columns: 2,
-  [Element], [Details], 
-  [Forme du probleme], [Systeme du premier ordre #strong[y' \= f(x,y)]; avec conditions aux limites #strong[bcfun(ya,yb)];.], 
-  [Initialisation], [#strong[bvpinit]; fournit le maillage initial, l estimation de solution et les parametres inconnus optionnels.], 
-  [Methode], [Collocation d ordre quatre.], 
+  [Élément], [Détails], 
+  [Forme du problème], [Système du premier ordre #strong[y' \= f(x,y)]; avec conditions aux limites #strong[bcfun(ya,yb)];.], 
+  [Initialisation], [#strong[bvpinit]; fournit le maillage initial, l estimation de solution et les paramètres inconnus optionnels.], 
+  [Méthode], [Collocation d ordre quatre.], 
   [Solution], [Structure #strong[sol]; avec #strong[x];, #strong[y];, #strong[yp];, #strong[parameters]; et #strong[stats];.], 
 )
- Les options creees avec #strong[bvpset]; peuvent fournir #strong[FJacobian];, #strong[BCJacobian];, #strong[Vectorized]; et #strong[SingularTerm];. Quand les deux callbacks de jacobien sont fournis, l'iteration de Newton les utilise a la place des differences finies. Les stats de solution incluent #strong[niterations];, #strong[nmeshpoints];, #strong[residualNorm];, #strong[residualRms];, #strong[nrefinements];, #strong[maxDefect];, #strong[rmsDefect]; et, quand disponible, #strong[nfevals];.
+ Les options créées avec #strong[bvpset]; peuvent fournir #strong[FJacobian];, #strong[BCJacobian];, #strong[Vectorized]; et #strong[SingularTerm];. Quand les deux callbacks de jacobien sont fournis, l'itération de Newton les utilise à la place des différences finies. Les stats de solution incluent #strong[niterations];, #strong[nmeshpoints];, #strong[residualNorm];, #strong[residualRms];, #strong[nrefinements];, #strong[maxDefect];, #strong[rmsDefect]; et, quand disponible, #strong[nfevals];.
 
 
 == Exemple
 
-Exemple complet des fonctionnalites DDE et BVP ajoutees.
+Exemple complet des fonctionnalités DDE et BVP ajoutées.
 
 ``````matlab
 rootPath = modulepath('ode_solvers', 'root');

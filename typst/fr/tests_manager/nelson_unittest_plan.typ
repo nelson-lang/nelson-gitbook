@@ -2,7 +2,7 @@
 
 = nelson.unittest.plan <tests_manager:nelson_unittest_plan>
 
-Creer un plan d'execution pour une suite de tests.
+Créer un plan d'exécution pour une suite de tests.
 
 == Syntaxe
 
@@ -11,7 +11,7 @@ Creer un plan d'execution pour une suite de tests.
 
 == Argument d'entrée
 
-/ suite: TestSuite retournee par nelson.unittest.discover ou nelson.unittest.select.
+/ suite: TestSuite retournée par nelson.unittest.discover ou nelson.unittest.select, ou cibles acceptées par nelson.unittest.discover (nom de module, fichier, dossier ou tableau de cellules de ceux-ci).
 / Name, Value: options de planification : Workers, ShardIndex, ShardCount, Shuffle, Seed et options de ressources.
 
 == Argument de sortie
@@ -20,9 +20,9 @@ Creer un plan d'execution pour une suite de tests.
 
 == Description
 
-#strong[nelson.unittest.plan]; prepare les cas selectionnes pour l'execution.
+#strong[nelson.unittest.plan]; prépare les cas sélectionnés pour l'exécution.
 
- Les benchs et les tests qui exigent une execution sequentielle sont separes des tests parallelisables.
+ Les benchs et les tests qui exigent une exécution séquentielle sont séparés des tests parallelisables.
 
 
 == Exemple

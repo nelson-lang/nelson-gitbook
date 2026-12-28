@@ -1,123 +1,125 @@
-# compareToConstant
+# CompareToConstant
 
 
 <p align="center">
-<img src="compareToConstant.svg" width="192"/>
+<img src="CompareToConstant.svg" width="192"/>
 </p>
-Compare une entree a un seuil constant.
+Compare une entrée à une constante.
 
 ## 📝 Syntaxe
 
-- Block type: compareToConstant
+- Block type: CompareToConstant
 
 ## 📥 Argument d'entrée
 
-- input ports - 1 port(s) d entree declare(s).
+- input ports - 1 port(s) d entrée déclare(s).
 
 ## 📤 Argument de sortie
 
-- output ports - 1 port(s) de sortie declare(s).
+- output ports - 1 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
 
-Compare une entree a un seuil constant. 
+Compare une entrée à une constante. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs logiques | 
-| Type | <code>compareToConstant</code> | 
-| Libelle | Compare Const | 
+| Bibliothèque | Blocs logiques | 
+| Type | <code>CompareToConstant</code> | 
+| Libellé | Compare Const | 
 
   
 
 <b>Description</b> 
 
-Compare une entree a un seuil constant. 
+Compare le signal d'entrée à la constante <code>const</code> et produit 1 quand <code>u relop const</code> est vrai, sinon 0. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique lu par le bloc. | left | x=0, y=40 | 
+| Port\_1 | Signal numérique lu par le bloc. | left | x=0, y=40 | 
 
  
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | right | x=100, y=40 | 
+| Port\_1 | Signal numérique produit par le bloc. | right | x=100, y=40 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
-| <code>operator</code> | ge | 
-| <code>threshold</code> | 0 | 
+| <code>relop</code> | >= | 
+| <code>const</code> | 0 | 
 
  
 
-<b>Cles de l inspecteur</b> 
+<b>Clés de l inspecteur</b> 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
-- <code>operator</code> 
-- <code>threshold</code> 
+- <code>relop</code> 
+- <code>const</code> 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | compareToConstant | 
+| Type de bloc | CompareToConstant | 
 | Famille | Blocs logiques | 
 | Taille graphique | 100 x 80 | 
 | Phases | ALGEBRAIC | 
-| Traversee directe | oui | 
-| Etat ou historique interne | non observe dans le code documente | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | oui | 
+| État ou historique interne | non observé dans le code documente | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- Bloc algebrique. Le premier port d entree est requis. 
-- Les operateurs pris en charge sont ge, gt et ne; les valeurs inconnues reviennent a ge. 
-- threshold est resolu numeriquement. 
+- Bloc algébrique. Le premier port d entrée est requis. 
+- <code>relop</code> vaut <code>==</code>, <code>~=</code>, <code><</code>, <code><=</code>, <code>>=</code> et <code>></code> ; <code>~=</code> est l'inégalité. 
+- Toute autre valeur est refusée avant une simulation, avant une génération de code et par NFlow.validate, avec une erreur qui nomme la valeur attendue (voir block\_names). 
+- <code>const</code> est résolu numériquement. 
 
-<b>Equation ou regle</b> 
-$$y = \operatorname{compare}(u,\,threshold,\,operator)$$
+<b>Équation ou règle</b> 
+$$y = \begin{cases} 1, & u \;\mathrm{relop}\; \mathrm{const} \\ 0, & \mathrm{sinon} \end{cases} \qquad \mathrm{relop} \in \{=\!=,\; \neq,\; <,\; \le,\; \ge,\; >\}$$
  
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/logic/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/logic/compareToConstant.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/logic/CompareToConstant.cpp`
 
 
 
 ## 🔗 Voir aussi
 
-[compareToZero](../../nflow_blocks/logic/compareToZero.md), [relationalOperator](../../nflow_blocks/logic/relationalOperator.md).
+[CompareToZero](../../nflow_blocks/logic/CompareToZero.md), [RelationalOperator](../../nflow_blocks/logic/RelationalOperator.md).
 
 ## 🕔 Historique
 
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | valeurs de paramètres du standard de fait : ==, ~=, <, <=, >=, > |
 
 <!--
 ## 👤 Auteur

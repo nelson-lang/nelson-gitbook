@@ -11,18 +11,18 @@ Grille rectangulaire dans un espace à N dimensions
 
 == Argument d'entrée
 
-/ x1, x2, â€¦ , xn: vecteur : vecteurs de grille passés comme arguments séparés.
+/ x1, x2, … , xn: vecteur : vecteurs de grille passés comme arguments séparés.
 / xg: vecteur : vecteur de grille pour toutes les dimensions.
 
 == Argument de sortie
 
-/ X1, X2, â€¦ , Xn: tableau : représentation complète de la grille.
+/ X1, X2, … , Xn: tableau : représentation complète de la grille.
 
 == Description
 
-#strong[\[X1, X2, â€¦ , Xn\] \= ndgrid(x1, x2, â€¦ , xn)]; génère une grille complète à n dimensions en répliquant chaque vecteur de grille.
+#strong[\[X1, X2, … , Xn\] \= ndgrid(x1, x2, … , xn)]; génère une grille complète à n dimensions en répliquant chaque vecteur de grille.
 
- #strong[\[X1, X2, â€¦ , Xn\] \= ndgrid(xg)]; Dans ce cas, l'unique vecteur de grille#strong[xg]; est utilisé pour toutes les dimensions. Le nombre d'arguments de sortie détermine la dimensionnalité n de la grille résultante.
+ #strong[\[X1, X2, … , Xn\] \= ndgrid(xg)]; Dans ce cas, l'unique vecteur de grille#strong[xg]; est utilisé pour toutes les dimensions. Le nombre d'arguments de sortie détermine la dimensionnalité n de la grille résultante.
 
 
 == Exemples

@@ -2,7 +2,7 @@
 
 = timeseries.addsample <time:8_timeseries.timeseries.addsample>
 
-Ajoute un echantillon a un objet timeseries.
+Ajoute un échantillon a un objet timeseries.
 
 == Syntaxe
 
@@ -11,18 +11,18 @@ Ajoute un echantillon a un objet timeseries.
 
 == Argument d'entrée
 
-/ ts: Objet timeseries en entree.
-/ t: Temps d'echantillon a ajouter.
-/ x: Donnees d'echantillon a ajouter.
-/ q: Valeur de qualite optionnelle.
+/ ts: Objet timeseries en entrée.
+/ t: Temps d'échantillon à ajouter.
+/ x: Données d'échantillon à ajouter.
+/ q: Valeur de qualité optionnelle.
 
 == Argument de sortie
 
-/ tsOut: Objet timeseries en sortie avec l'echantillon ajoute.
+/ tsOut: Objet timeseries en sortie avec l'échantillon ajouté.
 
 == Description
 
-#strong[addsample]; Ajoute un echantillon avec des paires nom-valeur. L'ordre des echantillons existants est preserve par l'operation d'ajout.
+#strong[addsample]; Ajoute un échantillon avec des paires nom-valeur. L'ordre des échantillons existants est préservé par l'opération d'ajout.
 
 
 == Exemple

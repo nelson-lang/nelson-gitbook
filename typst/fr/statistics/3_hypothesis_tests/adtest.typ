@@ -15,7 +15,7 @@ Test d'adequation d'Anderson-Darling.
 
 #strong[adtest]; effectue un test d'adequation d'Anderson-Darling. Les observations #strong[NaN]; sont omises.
 
- Les arguments nom-valeur incluent #strong[Distribution];, #strong[Alpha];, #strong[MCTol]; et #strong[Asymptotic];. Les familles de distributions prises en charge sont norm, exp, ev, logn et weibull. #strong[MCTol]; est accepte pour la compatibilite de syntaxe; cette implementation utilise une approximation deterministe.
+ Les arguments nom-valeur incluent #strong[Distribution];, #strong[Alpha];, #strong[MCTol]; et #strong[Asymptotic];. Les familles de distributions prises en charge sont norm, exp, ev, logn et weibull. #strong[MCTol]; est accepté pour la compatibilité de syntaxe; cette implémentation utilise une approximation déterministe.
 
 
 == Exemple

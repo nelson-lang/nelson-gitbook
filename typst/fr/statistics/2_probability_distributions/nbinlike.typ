@@ -2,7 +2,7 @@
 
 = nbinlike <statistics:2_probability_distributions.nbinlike>
 
-Oppose de la log-vraisemblance binomiale negative
+Oppose de la log-vraisemblance binomiale négative
 
 == Syntaxe
 
@@ -11,10 +11,10 @@ Oppose de la log-vraisemblance binomiale negative
 
 == Argument d'entrée
 
-/ params: vecteur a deux elements contenant r et p.
-/ x: tableau reel non vide d'entiers finis positifs ou nuls : echecs observes.
-/ censoring: tableau contenant les valeurs 0 ou 1. La valeur par defaut est un tableau de zeros.
-/ freq: tableau fini positif ou nul de frequences d'observation. La valeur par defaut est un tableau de uns.
+/ params: vecteur à deux éléments contenant r et p.
+/ x: tableau réel non vide d'entiers finis positifs ou nuls : échecs observes.
+/ censoring: tableau contenant les valeurs 0 ou 1. La valeur par défaut est un tableau de zéros.
+/ freq: tableau fini positif ou nul de fréquences d'observation. La valeur par défaut est un tableau de uns.
 
 == Argument de sortie
 
@@ -23,7 +23,7 @@ Oppose de la log-vraisemblance binomiale negative
 
 == Description
 
-#strong[nbinlike]; retourne l'oppose de la log-vraisemblance pour des donnees de loi binomiale negative et l'estimation de covariance asymptotique.
+#strong[nbinlike]; retourne l'oppose de la log-vraisemblance pour des données de loi binomiale négative et l'estimation de covariance asymptotique.
 
 
 == Exemple

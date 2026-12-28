@@ -1,6 +1,6 @@
 # reallog
 
-Logarithme naturel avec resultat reel uniquement.
+Logarithme naturel avec résultat réel uniquement.
 
 ## 📝 Syntaxe
 
@@ -17,7 +17,7 @@ Logarithme naturel avec resultat reel uniquement.
 ## 📄 Description
 
 
-<b>reallog</b> calcule log(X) et renvoie une erreur si une entree ou le resultat est complexe.
+<b>reallog</b> calcule log(X) et renvoie une erreur si une entrée ou le résultat est complexe.
 
 ## 💡 Exemple
 

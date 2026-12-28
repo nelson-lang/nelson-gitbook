@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">yticklabels</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Definir ou interroger les etiquettes des graduations de l'axe y.</div></div>
+<div class="section syntax-section"><div class="subtitle">Définir ou interroger les étiquettes des graduations de l'axe y.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -42,11 +42,11 @@ labels = yticklabels(ax)
 </tr>
 <tr>
 <td class="param-name">labels</td>
-<td>tableau de chaines, cellule de vecteurs de caracteres, ou vecteur de caracteres utilise comme etiquettes de graduations de l'axe y.</td>
+<td>tableau de chaînes, cellule de vecteurs de caractères, ou vecteur de caractères utilisé comme étiquettes de graduations de l'axe y.</td>
 </tr>
 <tr>
 <td class="param-name">ax</td>
-<td>objet axes cible. S'il est omis, les axes courants sont utilises.</td>
+<td>objet axes cible. S'il est omis, les axes courants sont utilisés.</td>
 </tr>
 </table>
 </div>
@@ -60,11 +60,11 @@ labels = yticklabels(ax)
 </tr>
 <tr>
 <td class="param-name">labels</td>
-<td>etiquettes courantes des graduations de l'axe y.</td>
+<td>étiquettes courantes des graduations de l'axe y.</td>
 </tr>
 <tr>
 <td class="param-name">mode</td>
-<td>mode courant des etiquettes de l'axe y : 'auto' ou 'manual'.</td>
+<td>mode courant des étiquettes de l'axe y : 'auto' ou 'manual'.</td>
 </tr>
 </table>
 </div>
@@ -72,15 +72,15 @@ labels = yticklabels(ax)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>yticklabels</b> definit ou interroge la propriete <b>YTickLabel</b> des axes.</p>
-    <p>Affecter des etiquettes passe <b>YTickLabelMode</b> a <b>manual</b>. Utiliser <b>yticklabels('auto')</b> pour revenir aux etiquettes automatiques.</p>
+    <p><b>yticklabels</b> définit ou interroge la propriété <b>YTickLabel</b> des axes.</p>
+    <p>Affecter des étiquettes passe <b>YTickLabelMode</b> a <b>manual</b>. Utiliser <b>yticklabels('auto')</b> pour revenir aux étiquettes automatiques.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Definir les etiquettes de l'axe y pour un diagramme en barres horizontales.</div>
+<div class="example-title">Définir les étiquettes de l'axe y pour un diagramme en barres horizontales.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 barh([10 20 30 41]);
@@ -90,7 +90,7 @@ yticklabels({'April', 'May', 'June', 'July'});</code></pre>
 <img src="./yticklabels_1.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Definir des etiquettes sur des axes specifies et interroger le mode.</div>
+<div class="example-title">Définir des étiquettes sur des axes spécifiés et interroger le mode.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 ax = axes('Parent', f);

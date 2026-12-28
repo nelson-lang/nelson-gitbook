@@ -1,6 +1,6 @@
 # poisscdf
 
-Fonction de repartition de Poisson
+Fonction de répartition de Poisson
 
 ## 📝 Syntaxe
 
@@ -9,17 +9,17 @@ Fonction de repartition de Poisson
 
 ## 📥 Argument d'entrée
 
-- x - tableau numerique reel.
-- lambda - parametre de taux non negatif.
+- x - tableau numérique réel.
+- lambda - paramètre de taux non négatif.
 
 ## 📤 Argument de sortie
 
-- p - probabilites cumulees ou de queue superieure.
+- p - probabilités cumulées ou de queue supérieure.
 
 ## 📄 Description
 
 
-<b>poisscdf</b> calcule par defaut les probabilites de queue inferieure de Poisson et les probabilites de queue superieure avec <b>'upper'</b>.
+<b>poisscdf</b> calculé par défaut les probabilités de queue inférieure de Poisson et les probabilités de queue supérieure avec <b>'upper'</b>.
 
 ## 💡 Exemple
 

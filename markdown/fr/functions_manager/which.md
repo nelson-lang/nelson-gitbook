@@ -6,6 +6,7 @@ Localise les fonctions et intégrées.
 
 - which(function\_name)
 - p = which(function\_name)
+- p = which('file>local\_function')
 - c = which(function\_name, '-all')
 - m = which(function\_name, '-module')
 
@@ -22,7 +23,9 @@ Localise les fonctions et intégrées.
 ## 📄 Description
 
 
-<b>which</b> retourne le chemin d'une fonction ou d'une intégrée.
+<b>which</b> retourne le chemin d'une fonction ou d'une intégrée. 
+
+<b>which('file>local\_function')</b> retourne le chemin du fichier qui définit cette fonction locale, ou une chaîne vide si le fichier n'a pas de fonction locale de ce nom. C'est la forme utilisée par <b>dbstop</b>, <b>dbstatus</b> et l'affichage de la pile d'appels.
 
 ## 💡 Exemple
 
@@ -46,6 +49,7 @@ m = which('cos', '-module')
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
+| 2.0.0   | forme file>local_function. |
 
 <!--
 ## 👤 Auteur

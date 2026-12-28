@@ -2,7 +2,7 @@
 
 = parallelplot <graphics:1_plots.4_data_distribution_plots.parallelplot>
 
-Affiche un graphique en coordonnees paralleles.
+Affiche un graphique en coordonnées parallèles.
 
 == Syntaxe
 
@@ -16,14 +16,14 @@ Affiche un graphique en coordonnees paralleles.
 
 == Description
 
-#strong[parallelplot]; affiche les lignes d'une matrice numerique ou les variables numeriques d'une table sous forme de coordonnees paralleles.
+#strong[parallelplot]; affiche les lignes d'une matrice numérique ou les variables numériques d'une table sous forme de coordonnées parallèles.
 
- L'objet retourne a le type #strong[parallelplot];. Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.parallelplot.properties>)[proprietes de parallelplot]; pour la liste complete des proprietes.
+ L'objet retourne à le type #strong[parallelplot];. Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.parallelplot.properties>)[proprietes de parallelplot]; pour la liste complète des propriétés.
 
 
 == Exemples
 
-Tracer les lignes d'une matrice en coordonnees paralleles.
+Tracer les lignes d'une matrice en coordonnées parallèles.
 
 ``````matlab
 X = [1 10 100; 2 20 50; 3 30 0; 4 15 70];
@@ -32,7 +32,7 @@ parallelplot(X, 'CoordinateTickLabels', {'A', 'B', 'C'});
 
 
 #align(center)[#image("parallelplot_1.svg")]
-Tracer des variables selectionnees dans une table et grouper les lignes par variable de table.
+Tracer des variables sélectionnées dans une table et grouper les lignes par variable de table.
 
 ``````matlab
 T = table([1; 2; 3], [4; 5; 6], {'a'; 'a'; 'b'}, 'VariableNames', {'A', 'B', 'G'});

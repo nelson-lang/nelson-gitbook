@@ -37,10 +37,11 @@ Par défaut, Nelson ne détecte pas automatiquement un compilateur C/C++ sous Wi
 - [dlsym](dlsym.md) - Charge un symbole C/Fortran depuis une bibliothèque dynamique
 - [dlsym_delete](dlsym_delete.md) - Supprime l'objet dlsym
 - [dlsym_used](dlsym_used.md) - Renvoie la liste des handles dlsym actuellement utilisés
+- [dltarget](dltarget.md) - Retourne l'architecture ciblée par les outils de liaison dynamique.
 - [findcmake](findcmake.md) - Trouver le chemin de CMake
 - [getdynlibext](getdynlibext.md) - Renvoie l'extension des bibliothèques dynamiques
 - [havecompiler](havecompiler.md) - Détecter si un compilateur C/C++ est configuré
-- [isNull](isNull.md) - Determiner si un pointeur de bibliotheque est nul.
+- [isNull](isNull.md) - Déterminer si un pointeur de bibliothèque est nul.
 - [libpointer](libpointer.md) - Crée un objet pointeur C utilisable dans Nelson
 - [libpointer_delete](libpointer_delete.md) - Supprime l'objet libpointer
 - [libpointer_isNull](libpointer_isNull.md) - Vérifie si un handle libpointer pointe vers NULL

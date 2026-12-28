@@ -5,7 +5,7 @@
 
 #block-icon(image("PlanarVelocitySensor.svg"))
 
-Vitesse absolue du point du repere a selon l axe choisi (x, y) ou la vitesse angulaire (omega).
+Vitesse absolue du point du repère a selon l axe choisi (x, y) ou la vitesse angulaire (omega).
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Vitesse absolue du point du repere a selon l axe choisi (x, y) ou la vitesse ang
 
 == Argument d'entrée
 
-/ broches physiques: 1 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 1 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Vitesse absolue du point du repere a selon l axe choisi (x, y) ou la vitesse ang
 
 == Description
 
-Composant acausal (Planaire (acausal)). Vitesse absolue du point du repere a selon l axe choisi (x, y) ou la vitesse angulaire (omega).
+Composant acausal (Planaire (acausal)). Vitesse absolue du point du repère a selon l axe choisi (x, y) ou la vitesse angulaire (omega).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Planaire (acausal)], 
+  [Bibliothèque], [Planaire (acausal)], 
   [Type], [#raw("PlanarVelocitySensor");], 
-  [Libelle], [PlanarVelocitySensor], 
-  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de reference #raw("dae"); (algebro-differentiel) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [PlanarVelocitySensor], 
+  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de référence #raw("dae"); (algébro-différentiel) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

@@ -12,33 +12,33 @@
       <keyword name="nflow_tutorial_first_model" link="1_nflow_tutorial_first_model.html" description="Tutoriel 1 sur 3 : construire, câbler et exécuter un premier modèle nflow."/>
       <keyword name="nflow_tutorial_continuous" link="2_nflow_tutorial_continuous.html" description="Tutoriel 2 sur 3 : simuler un système continu et choisir un solveur."/>
       <keyword name="nflow_tutorial_dashboard" link="3_nflow_tutorial_dashboard.html" description="Tutoriel 3 sur 3 : ajouter des commandes dashboard interactives et exécuter en temps réel."/>
-      <keyword name="nflow" link="nflow.html" description="Lance l'editeur nflow, eventuellement sur un fichier modele."/>
+      <keyword name="nflow" link="nflow.html" description="Lance l'éditeur nflow, éventuellement sur un fichier modèle."/>
       <keyword name="nflow_dashboard" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs."/>
-      <keyword name="block:dashboardScope" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardDisplay" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardEdit" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardGauge" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardHalfGauge" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardKnob" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardLamp" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardLinearGauge" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardMultiStateImage" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardPushButton" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardQuarterGauge" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardRadioButton" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardRockerSwitch" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardRotarySwitch" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardSlider" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardSliderSwitch" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardToggleSwitch" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardCallbackButton" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardCheckBox" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
-      <keyword name="block:dashboardComboBox" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:DashboardScope" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:DashboardDisplay" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:Edit" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:Gauge" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:HalfGauge" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:Knob" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:Lamp" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:LinearGauge" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:MultiStateImage" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:PushButton" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:QuarterGauge" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:RadioButton" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:RockerSwitch" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:RotarySwitch" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:Slider" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:SliderSwitch" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:ToggleSwitch" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:CallbackButton" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:CheckBox" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
+      <keyword name="block:ComboBox" link="nflow_dashboard.html" description="Surveiller et régler les simulations NFlow avec des blocs Dashboard interactifs." alias="true"/>
       <keyword name="nflow_multirate" link="nflow_multirate.html" description="Exécuter des blocs à des cadences différentes (multi-rate)."/>
-      <keyword name="nflow_solvers" link="nflow_solvers.html" description="Choisir comment un diagramme est integre (choix du solveur)."/>
+      <keyword name="nflow_solvers" link="nflow_solvers.html" description="Choisir comment un diagramme est intégré (choix du solveur)."/>
       <keyword name="nflow_wire_editing" link="nflow_wire_editing.html" description="Routage et édition des fils dans l'éditeur nflow."/>
       <keyword name="nflow_workspace" link="nflow_workspace.html" description="Utiliser l'espace de travail de l'éditeur nflow."/>
-      <keyword name="open_system" link="open_system.html" description="Ouvre l'éditeur nflow sur un modèle, un fichier modèle ou une archive SSP."/>
+      <keyword name="open_system" link="open_system.html" description="Ouvre l'éditeur nflow sur un modèle, un fichier modèle ou un fichier qu'un importeur convertit en modèle."/>
     </section>
   </toc>
 </help_summary>

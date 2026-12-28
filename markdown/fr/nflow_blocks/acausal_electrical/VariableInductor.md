@@ -4,7 +4,7 @@
 <p align="center">
 <img src="VariableInductor.svg" width="192"/>
 </p>
-Bobine dont l inductance L est definie par un signal (formulation exacte en flux phi).
+Bobine dont l inductance L est définie par un signal (formulation exacte en flux phi).
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Bobine dont l inductance L est definie par un signal (formulation exacte en flux
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 2 broche(s) physique(s) non orientee(s) ; 1 entree(s) signal.
+- broches physiques - 2 broche(s) physique(s) non orientée(s) ; 1 entrée(s) signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ Bobine dont l inductance L est definie par un signal (formulation exacte en flux
 ## 📄 Description
 
 
-Composant acausal (Electrique (acausal)). Bobine dont l inductance L est definie par un signal (formulation exacte en flux phi). 
+Composant acausal (Électrique (acausal)). Bobine dont l inductance L est définie par un signal (formulation exacte en flux phi). 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Electrique (acausal) | 
+| Bibliothèque | Électrique (acausal) | 
 | Type | <code>VariableInductor</code> | 
-| Libelle | VariableInductor | 
-| Solveur | Abaisse vers <code>physicalIsland</code>. Solveur de reference <code>dae</code> (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | VariableInductor | 
+| Solveur | Abaisse vers <code>physicalIsland</code>. Solveur de référence <code>dae</code> (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_electrical/library.json`
  

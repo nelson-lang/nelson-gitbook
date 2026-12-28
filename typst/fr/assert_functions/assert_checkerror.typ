@@ -12,22 +12,22 @@ Nom historique de asserts.checkerror.
 
 == Argument d'entrée
 
-/ command: Commande texte evaluee dans le contexte courant.
+/ command: Commande texte évaluée dans le contexte courant.
 / expectedMessage: Message d'erreur complet attendu.
 / expectedIdentifier: Identifiant d'erreur attendu optionnel.
 
 == Argument de sortie
 
 / res: true si l'erreur attendue est produite, false sinon.
-/ msg: Message d'echec de l'assertion, vide en cas de succes.
+/ msg: Message d'échec de l'assertion, vide en cas de succès.
 
 == Description
 
-#strong[assert\_checkerror]; est conservee pour compatibilite.
+#strong[assert\_checkerror]; est conservée pour compatibilité.
 
- Pour la documentation complete, utiliser #nlink(<assert_functions:asserts.checkerror>)[asserts.checkerror];.
+ Pour la documentation complète, utiliser #nlink(<assert_functions:asserts.checkerror>)[asserts.checkerror];.
 
- Utiliser #nlink(<assert_functions:asserts.throws>)[asserts.throws]; lorsque seule une sous-chaine du message doit correspondre.
+ Utiliser #nlink(<assert_functions:asserts.throws>)[asserts.throws]; lorsque seule une sous-chaîne du message doit correspondre.
 
 
 == Exemples
@@ -55,7 +55,7 @@ asserts.checkerror('cos', 'Not enough input arguments.');
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
-  [2.0.0], [documentee comme nom historique de asserts.checkerror],
+  [2.0.0], [documentée comme nom historique de asserts.checkerror],
 )
 
 // Auteur: Allan CORNET

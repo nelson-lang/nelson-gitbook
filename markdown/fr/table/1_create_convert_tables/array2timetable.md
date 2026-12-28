@@ -1,6 +1,6 @@
 # array2timetable
 
-Convertir un tableau homogene en timetable.
+Convertir un tableau homogène en timetable.
 
 ## 📝 Syntaxe
 
@@ -8,7 +8,7 @@ Convertir un tableau homogene en timetable.
 
 ## 📥 Argument d'entrée
 
-- A - Tableau d'entree.
+- A - Tableau d'entrée.
 - rowTimes - Vecteur datetime ou duration.
 
 ## 📤 Argument de sortie

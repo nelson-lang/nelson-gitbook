@@ -2,7 +2,7 @@
 
 = geofit <statistics:2_probability_distributions.geofit>
 
-Estimation de probabilite geometrique
+Estimation de probabilité géométrique
 
 == Syntaxe
 
@@ -11,17 +11,17 @@ Estimation de probabilite geometrique
 
 == Argument d'entrée
 
-/ x: vecteur ou matrice reel non vide d'entiers finis positifs ou nuls : nombres d'echecs avant succes.
-/ alpha: scalaire dans l'intervalle \[0, 1\] : niveau de signification. La valeur par defaut est 0.05.
+/ x: vecteur ou matrice réel non vide d'entiers finis positifs ou nuls : nombres d'échecs avant succès.
+/ alpha: scalaire dans l'intervalle \[0, 1\] : niveau de signification. La valeur par défaut est 0.05.
 
 == Argument de sortie
 
-/ pHat: tableau : estimations de probabilite de succes.
+/ pHat: tableau : estimations de probabilité de succès.
 / pCI: tableau : intervalles de confiance des estimations.
 
 == Description
 
-#strong[geofit]; estime la probabilite de succes de la loi geometrique.
+#strong[geofit]; estime la probabilité de succès de la loi géométrique.
 
 
 == Exemple

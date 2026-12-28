@@ -1,6 +1,6 @@
 # rowfilter
 
-Creer une expression de filtre de lignes.
+Créer une expression de filtre de lignes.
 
 ## 📝 Syntaxe
 
@@ -10,9 +10,9 @@ Creer une expression de filtre de lignes.
 
 ## 📥 Argument d'entrée
 
-- names - noms de variables specifies comme tableau de chaines ou cellule de vecteurs de caracteres.
-- T - une table ou timetable dont les noms de variables sont utilises par le filtre.
-- info - un objet <b>nelson.io.parquet.ParquetInfo</b> dont les noms de variables sont utilises par le filtre.
+- names - noms de variables spécifiés comme tableau de chaînes ou cellule de vecteurs de caractères.
+- T - une table ou timetable dont les noms de variables sont utilisés par le filtre.
+- info - un objet <b>nelson.io.parquet.ParquetInfo</b> dont les noms de variables sont utilisés par le filtre.
 
 ## 📤 Argument de sortie
 
@@ -21,11 +21,11 @@ Creer une expression de filtre de lignes.
 ## 📄 Description
 
 
-<b>rowfilter</b> cree un objet filtre qui expose les noms de variables avec la notation par point. 
+<b>rowfilter</b> crée un objet filtre qui expose les noms de variables avec la notation par point. 
 
-Utilisez les operateurs relationnels <b>></b>, <b>>=</b>, <b><</b>, <b><=</b>, <b>==</b> et <b>~=</b> pour creer des comparaisons. Utilisez les operateurs logiques <b>&</b>, <b>\|</b> et <b>~</b> pour combiner les expressions. 
+Utilisez les opérateurs relationnels <b>></b>, <b>>=</b>, <b><</b>, <b><=</b>, <b>==</b> et <b>~=</b> pour créer des comparaisons. Utilisez les opérateurs logiques <b>&</b>, <b>\|</b> et <b>~</b> pour combiner les expressions. 
 
-L'objet obtenu peut etre passe a <b>parquetread</b> ou <b>parquetDatastore</b> avec la paire nom-valeur <b>RowFilter</b>. Il peut aussi etre applique directement a une table avec <b>rf.apply(T)</b>.
+L'objet obtenu peut être passé à <b>parquetread</b> ou <b>parquetDatastore</b> avec la paire nom-valeur <b>RowFilter</b>. Il peut aussi être appliqué directement a une table avec <b>rf.apply(T)</b>.
 
 ## 💡 Exemples
 

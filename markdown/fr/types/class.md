@@ -1,6 +1,6 @@
 # class
 
-Renvoie le nom de classe d'une variable ou cree un objet nomme ancien style.
+Renvoie le nom de classe d'une variable ou crée un objet nomme ancien style.
 
 ## 📝 Syntaxe
 
@@ -11,11 +11,11 @@ Renvoie le nom de classe d'une variable ou cree un objet nomme ancien style.
 
 - var - une variable
 - st - une structure
-- className - un nom de classe sous forme de chaine
+- className - un nom de classe sous forme de chaîne
 
 ## 📤 Argument de sortie
 
-- name - une chaine
+- name - une chaîne
 - obj - un objet ancien style de type <b>className</b> base sur la structure <b>st</b>
 
 ## 📄 Description
@@ -23,21 +23,21 @@ Renvoie le nom de classe d'une variable ou cree un objet nomme ancien style.
 
 <b>class(var)</b> renvoie le nom de classe de <b>var</b>. 
 
-Pour les tableaux sparse, <b>class</b> renvoie la classe de valeur stockee, par exemple <b>double</b> ou <b>logical</b>. Utiliser <b>issparse</b> pour tester le stockage sparse. 
+Pour les tableaux sparse, <b>class</b> renvoie la classe de valeur stockée, par exemple <b>double</b> ou <b>logical</b>. Utiliser <b>issparse</b> pour tester le stockage sparse. 
 
-Pour les objets classdef valeur et handle, <b>class</b> renvoie le nom de la classe classdef, avec le paquet si necessaire. 
+Pour les objets classdef valeur et handle, <b>class</b> renvoie le nom de la classe classdef, avec le paquet si nécessaire. 
 
-<b>class(st, className)</b> conserve la creation d'objets Nelson ancien style et reste independant des definitions classdef.
+<b>class(st, className)</b> conserve la création d'objets Nelson ancien style et reste independant des définitions classdef.
 
 ## 💡 Exemples
 
-Renvoie le nom d'une classe integree.
+Renvoie le nom d'une classe intégrée.
 
 ```matlab
 A = 3;
 name = class(A)
 ```
-Renvoie la classe de valeur stockee d'un tableau sparse.
+Renvoie la classe de valeur stockée d'un tableau sparse.
 
 ```matlab
 S = sparse([2 0 3]);
@@ -71,7 +71,7 @@ delete(h)
 | ------- | --------------- |
 | 1.0.0   | version initiale |
 | 2.0.0   | comportement des objets classdef valeur et handle documente |
-| 2.0.0   | les tableaux sparse indiquent leur classe de valeur stockee |
+| 2.0.0   | les tableaux sparse indiquent leur classe de valeur stockée |
 
 <!--
 ## 👤 Auteur

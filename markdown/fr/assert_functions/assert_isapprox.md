@@ -13,29 +13,29 @@ Nom historique de asserts.isapprox.
 
 ## 📥 Argument d'entrée
 
-- computed - Valeur numerique calculee.
-- expected - Valeur numerique attendue.
-- precision - Tolerance relative optionnelle.
-- absolute\_tolerance - Tolerance absolue optionnelle.
-- message - Message d'echec personnalise optionnel.
+- computed - Valeur numérique calculée.
+- expected - Valeur numérique attendue.
+- precision - Tolérance relative optionnelle.
+- absolute\_tolerance - Tolérance absolue optionnelle.
+- message - Message d'échec personnalisé optionnel.
 
 ## 📤 Argument de sortie
 
-- res - true si les valeurs sont approximativement egales, false sinon.
-- msg - Message d'echec de l'assertion, vide en cas de succes.
+- res - true si les valeurs sont approximativement égales, false sinon.
+- msg - Message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-<b>assert\_isapprox</b> est conservee pour compatibilite. 
+<b>assert\_isapprox</b> est conservée pour compatibilité. 
 
 La tolérance absolue s'applique aux tableaux numériques creux et pleins, y compris aux zéros implicites, selon les mêmes règles que asserts.isapprox. 
 
-Pour la documentation complete, utiliser [asserts.isapprox](../assert_functions/asserts.isapprox.md).
+Pour la documentation complète, utiliser [asserts.isapprox](../assert_functions/asserts.isapprox.md).
 
 ## Fonction(s) utilisée(s)
 
-isapprox
+isapproxnorm
 
 ## 💡 Exemples
 
@@ -53,14 +53,14 @@ asserts.isapprox(1, 1 + 1e-8, 0, 1e-7);
 
 ## 🔗 Voir aussi
 
-[asserts.isapprox](../assert_functions/asserts.isapprox.md), [isapprox](../elementary_functions/7_indexing_dimensions/isapprox.md).
+[asserts.isapprox](../assert_functions/asserts.isapprox.md), [isapproxnorm](../elementary_functions/7_indexing_dimensions/isapproxnorm.md).
 
 ## 🕔 Historique
 
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
-| 2.0.0   | documentee comme nom historique de asserts.isapprox |
+| 2.0.0   | documentée comme nom historique de asserts.isapprox |
 
 <!--
 ## 👤 Auteur

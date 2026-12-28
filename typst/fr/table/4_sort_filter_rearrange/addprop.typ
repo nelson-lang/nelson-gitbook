@@ -2,7 +2,7 @@
 
 = addprop <table:4_sort_filter_rearrange.addprop>
 
-Ajoute une propriete personnalisee a une table.
+Ajoute une propriété personnalisée a une table.
 
 == Syntaxe
 
@@ -10,22 +10,22 @@ Ajoute une propriete personnalisee a une table.
 
 == Argument d'entrée
 
-/ TA: Table d'entree.
-/ name: Nom de la propriete personnalisee.
-/ type: Type de propriete personnalisee : #strong['table']; ou #strong['variable'];.
+/ TA: Table d'entrée.
+/ name: Nom de la propriété personnalisée.
+/ type: Type de propriété personnalisée : #strong['table']; ou #strong['variable'];.
 
 == Argument de sortie
 
-/ TB: Table avec propriete personnalisee ajoutee.
+/ TB: Table avec propriété personnalisée ajoutée.
 
 == Description
 
-#strong[addprop]; ajoute une propriete personnalisee dans #strong[T.Properties.CustomProperties];. Le type suit les proprietes personnalisees de table: #strong['table']; ou #strong['variable'];.
+#strong[addprop]; ajoute une propriété personnalisée dans #strong[T.Properties.CustomProperties];. Le type suit les propriétés personnalisées de table: #strong['table']; ou #strong['variable'];.
 
 
 == Exemple
 
-Ajouter une propriete personnalisee
+Ajouter une propriété personnalisée
 
 ``````matlab
 T = table([1; 2], 'VariableNames', {'A'});

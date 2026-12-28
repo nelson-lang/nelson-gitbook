@@ -12,13 +12,13 @@ Calculer les sommets de lignes de courant 3-D depuis un champ vectoriel.
 
 == Description
 
-#strong[stream3]; suit un champ vectoriel 3-D depuis chaque point de depart et rend les sommets par lesquels il est passe. Rien n'est trace : passer le resultat a #strong[streamline]; pour le voir.
+#strong[stream3]; suit un champ vectoriel 3-D depuis chaque point de départ et rend les sommets par lesquels il est passé. Rien n'est tracé : passer le résultat a #strong[streamline]; pour le voir.
 
- Le resultat est un tableau de cellules avec une entree par point de depart, chacune un tableau N-by-3 de coordonnees #strong[\[x, y, z\]]; dont la premiere ligne est le point de depart lui-meme. Un point de depart hors du champ donne une entree vide ; un point de depart que le champ ne deplace pas garde son unique sommet.
+ Le résultat est un tableau de cellules avec une entrée par point de départ, chacune un tableau N-by-3 de coordonnées #strong[\[x, y, z\]]; dont la première ligne est le point de départ lui-même. Un point de départ hors du champ donne une entrée vide ; un point de départ que le champ ne déplace pas garde son unique sommet.
 
- Sans #strong[X];, #strong[Y]; ni #strong[Z]; le champ est indexe a partir de 1.
+ Sans #strong[X];, #strong[Y]; ni #strong[Z]; le champ est indexé à partir de 1.
 
- L'entree optionnelle #strong[options]; vaut #strong[\[stepsize\]]; ou #strong[\[stepsize, maxvert\]];. #strong[stepsize]; se compte en cellules de grille et vaut 0.1 par defaut. #strong[maxvert]; est le nombre maximal de sommets a produire, point de depart compris, et vaut 500 par defaut.
+ L'entrée optionnelle #strong[options]; vaut #strong[\[stepsize\]]; ou #strong[\[stepsize, maxvert\]];. #strong[stepsize]; se compte en cellules de grille et vaut 0.1 par défaut. #strong[maxvert]; est le nombre maximal de sommets à produire, point de départ compris, et vaut 500 par défaut.
 
 
 == Exemple

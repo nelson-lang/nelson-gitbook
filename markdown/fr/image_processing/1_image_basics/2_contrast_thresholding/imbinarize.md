@@ -13,11 +13,11 @@ Binarise une image avec un seuil.
 
 ## 📥 Argument d'entrée
 
-- I - Image d'entree.
-- T - Seuil numerique. Il peut etre scalaire ou de meme taille que I.
-- method - Methode de binarisation : 'global' ou 'adaptive'.
-- 'Sensitivity' - Sensibilite transmise au seuillage adaptatif.
-- 'ForegroundPolarity' - Polarite du premier plan pour le seuillage adaptatif : 'bright' ou 'dark'.
+- I - Image d'entrée.
+- T - Seuil numérique. Il peut être scalaire ou de même taille que I.
+- method - Méthode de binarisation : 'global' ou 'adaptive'.
+- 'Sensitivity' - Sensibilité transmise au seuillage adaptatif.
+- 'ForegroundPolarity' - Polarité du premier plan pour le seuillage adaptatif : 'bright' ou 'dark'.
 
 ## 📤 Argument de sortie
 
@@ -26,7 +26,7 @@ Binarise une image avec un seuil.
 ## 📄 Description
 
 
-Binarise une image avec un seuil. La methode globale utilise graythresh quand aucun seuil n est fourni. Un seuil numerique peut etre scalaire ou de meme taille que l entree. La methode adaptive utilise adaptthresh et prend en charge une polarite de premier plan bright ou dark.
+Binarise une image avec un seuil. La méthode globale utilise graythresh quand aucun seuil n est fourni. Un seuil numérique peut être scalaire ou de même taille que l entrée. La méthode adaptive utilise adaptthresh et prend en charge une polarité de premier plan bright ou dark.
 
 ## 💡 Exemples
 

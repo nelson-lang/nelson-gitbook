@@ -13,14 +13,14 @@ Afficher un swarm chart 2-D.
 
 == Description
 
-#strong[swarmchart]; affiche les points avec un objet scatter. L'objet retourne conserve les donnees #strong[XData]; et #strong[YData]; originales et utilise les proprietes de jitter de scatter pour les positions x affichees.
+#strong[swarmchart]; affiche les points avec un objet scatter. L'objet retourne conserve les données #strong[XData]; et #strong[YData]; originales et utilise les propriétés de jitter de scatter pour les positions x affichées.
 
- Les proprietes prises en charge sont #strong[XJitter];, #strong[XJitterWidth]; et #strong[ColorVariable];. Les autres arguments sont transmis a #strong[scatter];.
+ Les propriétés prises en charge sont #strong[XJitter];, #strong[XJitterWidth]; et #strong[ColorVariable];. Les autres arguments sont transmis à #strong[scatter];.
 
 
 == Exemple
 
-Afficher des observations groupees.
+Afficher des observations groupées.
 
 ``````matlab
 swarmchart([1 1 1 2 2 2], [4 5 3 7 6 8], 'filled');

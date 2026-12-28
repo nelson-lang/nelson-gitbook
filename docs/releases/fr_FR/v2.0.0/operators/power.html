@@ -66,12 +66,12 @@ C = A .^ B
     <p>
       <b>C = power(A, B)</b> effectue une opération de puissance élément par élément : A .^ B.</p>
     <p>
-      Les entrees sparse single et sparse single complexes sont prises en charge quand l'exposant
-      est scalaire ou compatible en taille. Les zeros implicites du sparse restent implicites pour
+      Les entrées sparse single et sparse single complexes sont prises en charge quand l'exposant
+      est scalaire ou compatible en taille. Les zéros implicites du sparse restent implicites pour
       les exposants qui conservent une valeur nulle.</p>
     <p>
-      Si un exposant rend les zeros implicites non nuls, par exemple l'exposant 0 ou un exposant
-      negatif, Nelson materialise les entrees correspondantes du motif sparse.</p>
+      Si un exposant rend les zéros implicites non nuls, par exemple l'exposant 0 ou un exposant
+      négatif, Nelson matérialise les entrées correspondantes du motif sparse.</p>
   </div>
 </div>
 <div class="section">
@@ -83,7 +83,7 @@ C = A .^ B
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
 <div class="example">
-<div class="example-title">Puissance element par element sur une matrice sparse single.</div>
+<div class="example-title">Puissance élément par élément sur une matrice sparse single.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">S = sparse(single([1 0; 2 3]));
 C = S .^ single(2)</code></pre>
@@ -110,7 +110,7 @@ C = S .^ single(2)</code></pre>
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>prise en charge des entrees sparse single et sparse single complexes.</td>
+<td>prise en charge des entrées sparse single et sparse single complexes.</td>
 </tr>
 </table>
 </div>

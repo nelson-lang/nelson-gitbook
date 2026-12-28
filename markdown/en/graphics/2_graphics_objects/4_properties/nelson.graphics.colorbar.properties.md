@@ -15,7 +15,8 @@ This page documents the visible properties returned by <b>properties</b> for a <
 | **Direction** | updates rendered output on the next graphics refresh. | Type: text scalar or character row vector. Supported values: 'normal', 'reverse'. | 
 | **FontAngle** | updates rendered output on the next graphics refresh. | Type: text scalar or character row vector. Supported values: 'normal', 'italic'. | 
 | **FontName** | updates rendered output on the next graphics refresh. | Type: text scalar or character row vector. Supported values: a system font name or 'FixedWidth'. | 
-| **FontSize** | recomputes geometry, limits, or layout. | Type: finite numeric scalar. Supported values: finite scalar value. | 
+| **FontSize** | recomputes geometry, limits, or layout. In 'auto' FontSizeMode it is 0.9 times the FontSize of the peer axes and follows it. | Type: finite numeric scalar. Supported values: finite scalar value. Setting it switches FontSizeMode to 'manual'. | 
+| **FontSizeMode** | 'auto' recomputes FontSize from the peer axes FontSize. | Type: text scalar or character row vector. Supported values: 'auto' (default), 'manual'. | 
 | **FontWeight** | updates rendered output on the next graphics refresh. | Type: text scalar or character row vector. Supported values: 'normal', 'bold'. | 
 | **Limits** | recomputes geometry, limits, or layout. | Type: finite numeric vector. Supported values: two finite increasing values [min max]. | 
 | **LimitsMode** | 'auto' lets Nelson recompute the paired property; 'manual' preserves the assigned value. | Type: text scalar or character row vector. Supported values: 'auto', 'manual'. | 

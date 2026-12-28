@@ -2,7 +2,7 @@
 
 = notify <handle:notify>
 
-Notifie les ecouteurs d'un evenement classdef.
+Notifie les écouteurs d'un événement classdef.
 
 == Syntaxe
 
@@ -12,19 +12,19 @@ Notifie les ecouteurs d'un evenement classdef.
 == Argument d'entrée
 
 / obj: un objet handle classdef
-/ eventName: un nom d'evenement sous forme de chaine
-/ eventData: donnees d'evenement optionnelles transmises aux callbacks
+/ eventName: un nom d'événement sous forme de chaîne
+/ eventData: données d'événement optionnelles transmises aux callbacks
 
 == Description
 
-#strong[notify]; execute les callbacks enregistres pour un evenement d'objet handle classdef.
+#strong[notify]; exécute les callbacks enregistrés pour un événement d'objet handle classdef.
 
- Les callbacks recoivent l'objet source et les donnees d'evenement fournies.
+ Les callbacks reçoivent l'objet source et les données d'événement fournies.
 
 
 == Exemple
 
-Notifier les ecouteurs d'un evenement.
+Notifier les écouteurs d'un événement.
 
 ``````matlab
 d = [tempdir(), 'nelson_help_notify/'];
@@ -48,7 +48,7 @@ delete(counter)
 #table(
   columns: 2,
   table.header([Version], [Description]),
-  [2.0.0], [support de notification d'evenements classdef ajoute],
+  [2.0.0], [support de notification d'événements classdef ajouté],
 )
 
 // Auteur: Allan CORNET

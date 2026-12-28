@@ -2,7 +2,7 @@
 
 = getpoints <graphics:1_plots.8_animation.getpoints>
 
-Retourner les points d'une ligne animee.
+Retourner les points d'une ligne animée.
 
 == Syntaxe
 
@@ -15,13 +15,13 @@ Retourner les points d'une ligne animee.
 
 == Argument de sortie
 
-/ x, y, z: coordonnees stockees.
+/ x, y, z: coordonnées stockées.
 
 == Description
 
-#strong[getpoints]; retourne uniquement les coordonnees stockees dans la ligne animee.
+#strong[getpoints]; retourne uniquement les coordonnées stockées dans la ligne animée.
 
- Les lignes deux dimensions stockent et retournent des coordonnees z nulles lorsqu'une troisieme sortie est demandee.
+ Les lignes deux dimensions stockent et retournent des coordonnées z nulles lorsqu'une troisième sortie est demandée.
 
 
 == Exemple

@@ -1,6 +1,6 @@
 # timeseries.gettsafteratevent
 
-Renvoie les echantillons au temps d'un evenement ou apres.
+Renvoie les échantillons au temps d'un événement ou après.
 
 ## 📝 Syntaxe
 
@@ -8,17 +8,17 @@ Renvoie les echantillons au temps d'un evenement ou apres.
 
 ## 📥 Argument d'entrée
 
-- ts - Objet timeseries en entree.
-- eventName - Nom d'un evenement dans ts.Events.
+- ts - Objet timeseries en entrée.
+- eventName - Nom d'un événement dans ts.Events.
 
 ## 📤 Argument de sortie
 
-- tsOut - Objet timeseries en sortie contenant les echantillons selectionnes.
+- tsOut - Objet timeseries en sortie contenant les échantillons sélectionnés.
 
 ## 📄 Description
 
 
-<b>gettsafteratevent</b> Recherche l'evenement nomme et conserve les echantillons dont le temps est superieur ou egal au temps de l'evenement.
+<b>gettsafteratevent</b> Recherche l'événement nommé et conserve les échantillons dont le temps est supérieur ou égal au temps de l'événement.
 
 ## 💡 Exemple
 

@@ -32,9 +32,11 @@ If <b>values</b> is scalar and several keys are provided, the scalar value is as
 
 When keys are provided as logical, int8, uint8, int16, or uint16 arrays, the inferred key type is <b>double</b>. 
 
-Values are accessed with parenthesis indexing, for example <b>m('name')</b>. Assigning <b>m(key) = value</b> inserts a new entry or replaces an existing value. The <b>remove</b> method deletes entries. 
+Values are accessed with parenthesis indexing, for example <b>m('name')</b>. Assigning <b>m(key) = value</b> inserts a new entry or replaces an existing value. The <b>remove</b> method deletes entries. An empty value is accepted only when the value type is <b>any</b>, or <b>char</b> for empty text. 
 
-The <b>keys</b> and <b>values</b> methods return cell arrays. The <b>isKey</b> method checks whether keys are present and accepts a scalar key or a cell array of keys.
+The <b>keys</b> and <b>values</b> methods return cell arrays. The <b>isKey</b> method checks whether keys are present and accepts a scalar key or a cell array of keys. 
+
+The value of a key cannot be indexed directly: <b>m(key)(2)</b> and <b>m.values{1}</b> raise an error. Store the value in a variable first.
 
 ## 💡 Examples
 

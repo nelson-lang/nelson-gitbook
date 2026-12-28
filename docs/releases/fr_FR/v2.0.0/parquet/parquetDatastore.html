@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">parquetDatastore</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Creer un datastore pour un ou plusieurs fichiers Parquet.</div></div>
+<div class="section syntax-section"><div class="subtitle">Créer un datastore pour un ou plusieurs fichiers Parquet.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -37,11 +37,11 @@ pds = parquetDatastore(location, Name, Value)
 </tr>
 <tr>
 <td class="param-name">location</td>
-<td>un nom de fichier, un dossier, un motif avec jokers, un tableau de chaines ou une cellule de vecteurs de caracteres.</td>
+<td>un nom de fichier, un dossier, un motif avec jokers, un tableau de chaînes ou une cellule de vecteurs de caractères.</td>
 </tr>
 <tr>
 <td class="param-name">Name, Value</td>
-<td>arguments optionnels specifies sous forme de paires nom-valeur.</td>
+<td>arguments optionnels spécifiés sous forme de paires nom-valeur.</td>
 </tr>
 </table>
 </div>
@@ -63,10 +63,10 @@ pds = parquetDatastore(location, Name, Value)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>pds = parquetDatastore(location)</b> cree un datastore qui lit les fichiers Parquet locaux de l'emplacement indique.</p>
-    <p>Lorsque <b>location</b> est un dossier, les fichiers qui se terminent par <b>.parquet</b> dans ce dossier sont selectionnes. Les motifs avec jokers peuvent selectionner plusieurs fichiers.</p>
+    <p><b>pds = parquetDatastore(location)</b> crée un datastore qui lit les fichiers Parquet locaux de l'emplacement indiqué.</p>
+    <p>Lorsque <b>location</b> est un dossier, les fichiers qui se terminent par <b>.parquet</b> dans ce dossier sont sélectionnés. Les motifs avec jokers peuvent sélectionner plusieurs fichiers.</p>
     <p>Les paires nom-valeur prises en charge sont <b>ReadSize</b>, <b>SelectedVariableNames</b>, <b>OutputType</b>, <b>RowTimes</b>, <b>RowFilter</b> et <b>VariableNamingRule</b>.</p>
-    <p>Le datastore lit un fichier a la fois. Utilisez <b>hasdata</b>, <b>read</b>, <b>readall</b>, <b>preview</b> et <b>reset</b> pour parcourir les donnees.</p>
+    <p>Le datastore lit un fichier à la fois. Utilisez <b>hasdata</b>, <b>read</b>, <b>readall</b>, <b>preview</b> et <b>reset</b> pour parcourir les données.</p>
   </div>
 </div>
 <div class="section">

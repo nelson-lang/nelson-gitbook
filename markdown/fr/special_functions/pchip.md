@@ -9,23 +9,23 @@ Interpolation polynomiale cubique de Hermite par morceaux (PCHIP).
 
 ## 📥 Argument d'entrée
 
-- x - Points d'echantillonnage, strictement croissants.
-- y - Valeurs d'echantillonnage.
-- xq - Points de requete.
+- x - Points d'échantillonnage, strictement croissants.
+- y - Valeurs d'échantillonnage.
+- xq - Points de requête.
 
 ## 📤 Argument de sortie
 
-- yq - Valeurs interpolees.
+- yq - Valeurs interpolées.
 - pp - Structure polynomiale par morceaux.
 
 ## 📄 Description
 
 
-<b>pchip</b> est une fonction de commodite pour l'interpolation cubique de Hermite par morceaux en une dimension, qui preserve la forme des donnees : l'interpolant conserve la monotonie et ne depasse pas les valeurs. 
+<b>pchip</b> est une fonction de commodité pour l'interpolation cubique de Hermite par morceaux en une dimension, qui préserve la forme des données : l'interpolant conserve la monotonie et ne dépasse pas les valeurs. 
 
-Avec trois entrees, <b>pchip(x, y, xq)</b> est equivalent a <b>interp1(x, y, xq, 'pchip')</b>. 
+Avec trois entrées, <b>pchip(x, y, xq)</b> est équivalent à <b>interp1(x, y, xq, 'pchip')</b>. 
 
-Avec deux entrees, elle retourne une structure polynomiale par morceaux evaluable avec <b>ppval</b>.
+Avec deux entrées, elle retourne une structure polynomiale par morceaux evaluable avec <b>ppval</b>.
 
 ## 💡 Exemples
 

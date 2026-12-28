@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= dotProduct <nflow_blocks:math.dotProduct>
+= DotProduct <nflow_blocks:math.DotProduct>
 
-Produit scalaire de deux vecteurs d entree.
+Produit scalaire de deux vecteurs d entrée.
 
 == Syntaxe
 
-- #raw("Block type: dotProduct");
+- #raw("Block type: DotProduct");
 
 == Argument d'entrée
 
@@ -18,7 +18,7 @@ Produit scalaire de deux vecteurs d entree.
 
 == Description
 
-Produit scalaire de deux vecteurs d entree.
+Produit scalaire de deux vecteurs d entrée.
 
  
 
@@ -26,18 +26,18 @@ Produit scalaire de deux vecteurs d entree.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Blocs math], 
-  [Type], [#raw("dotProduct");], 
+  [Type], [#raw("DotProduct");], 
   [Label], [Dot Product], 
 )
  #strong[Description];
 
- Calcule la somme sur i de a\[i\]\*b\[i\] pour les deux vecteurs d entree et produit le resultat scalaire.
+ Calcule la somme sur i de a\[i\]\*b\[i\] pour les deux vecteurs d entrée et produit le résultat scalaire.
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -50,7 +50,7 @@ Produit scalaire de deux vecteurs d entree.
 
 == Voir aussi
 
-#nlink(<nflow_blocks:math.sum>)[sum];.
+#nlink(<nflow_blocks:math.Sum>)[Sum];.
 
 == Historique
 

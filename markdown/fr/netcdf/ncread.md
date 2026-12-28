@@ -1,6 +1,6 @@
 # ncread
 
-Lit les donnees d'une variable netCDF.
+Lit les données d'une variable netCDF.
 
 ## 📝 Syntaxe
 
@@ -10,22 +10,22 @@ Lit les donnees d'une variable netCDF.
 
 ## 📥 Argument d'entrée
 
-- filename - Chemin du fichier netCDF a creer, ouvrir ou modifier.
+- filename - Chemin du fichier netCDF à créer, ouvrir ou modifier.
 - varname - Nom de la variable netCDF.
-- start - Position de depart. Les fonctions haut niveau utilisent une indexation Nelson a base un; les fonctions bas niveau suivent les conventions netCDF.
-- count - Nombre d'elements a lire ou a ecrire dans chaque dimension.
-- stride - Pas de lecture ou d'ecriture dans chaque dimension.
+- start - Position de départ. Les fonctions haut niveau utilisent une indexation Nelson a base un; les fonctions bas niveau suivent les conventions netCDF.
+- count - Nombre d'éléments à lire ou à écrire dans chaque dimension.
+- stride - Pas de lecture ou d'écriture dans chaque dimension.
 
 ## 📤 Argument de sortie
 
-- data - Donnees lues depuis la variable ou l'attribut netCDF.
+- data - Données lues depuis la variable ou l'attribut netCDF.
 
 ## 📄 Description
 
 
-ncread lit les donnees d'une variable depuis une source netCDF. 
+ncread lit les données d'une variable depuis une source netCDF. 
 
-Les arguments optionnels start, count et stride permettent de lire un sous-ensemble des donnees.
+Les arguments optionnels start, count et stride permettent de lire un sous-ensemble des données.
 
 ## 💡 Exemple
 

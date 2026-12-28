@@ -1,0 +1,927 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Assertion</title>
+<link rel="stylesheet" href="../highlight.css">
+<link rel="stylesheet" href="../nelson_common.css">
+<script src="../nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">Assertion</span></div></div>
+<div class="section" style="text-align:center;"><img src="./Assertion.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<div class="section syntax-section"><div class="subtitle">Vérifie que son entrée est non nulle à chaque pas.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">Block type: Assertion
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">u</td>
+<td>Signal à vérifier (scalaire ou vecteur, numérique ou booléen).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">output ports</td>
+<td>Aucun port de sortie (ce bloc n’en a pas).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>Vérifie que son entrée est non nulle à chaque pas.</p>
+    <table border="1">
+      
+        <tr>
+          <td>Module</td>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nflow_blocks</code>
+          </td>
+        </tr>
+        <tr>
+          <td>Bibliothèque</td>
+          <td>Blocs récepteurs</td>
+        </tr>
+        <tr>
+          <td>Type</td>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Assertion</code>
+          </td>
+        </tr>
+        <tr>
+          <td>Libellé</td>
+          <td>Assertion</td>
+        </tr>
+      
+    </table>
+    
+    <p>
+      <b>Description</b>
+    </p>
+    <p>Après chaque pas majeur, le bloc vérifie chaque élément de son entrée. Un élément nul est une assertion en échec, signalée avec le bloc et l’instant du pas.</p>
+    <p>Avec StopWhenAssertionFail activé (par défaut), la simulation s’arrête à ce pas et sim lève une erreur qui nomme le bloc et l’instant. Désactivé, la simulation continue et sim émet un avertissement (un par bloc, pour le premier échec).</p>
+    <p>Le code généré met à 1 l’indicateur nflow_assertion_failed de l’état, et avec StopWhenAssertionFail activé aussi nflow_stop_requested, qui termine la boucle du main généré.</p>
+    <p>
+      <b>Paramètres</b>
+    </p>
+    <table border="1">
+      
+        <tr>
+          <th>Paramètre</th>
+          <th>Valeur par défaut</th>
+          <th>Description</th>
+        </tr>
+      
+      
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Enabled</code>
+          </td>
+          <td>on</td>
+          <td>off : le bloc ne vérifie rien.</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">StopWhenAssertionFail</code>
+          </td>
+          <td>on</td>
+          <td>on : une assertion en échec arrête la simulation avec une erreur ; off : un avertissement.</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">AssertionFailFcn</code>
+          </td>
+          <td>(vide)</td>
+          <td>Non pris en charge : une fonction de rappel non vide est une erreur.</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">SampleTime</code>
+          </td>
+          <td>-1</td>
+          <td>Seul -1 (hérité) est pris en charge.</td>
+        </tr>
+      
+    </table>
+    <p>
+      <b>Algorithmes</b>
+    </p>
+    <ul>
+      <li>AFTER_STEP : si Enabled et any(u == 0), l’assertion échoue à l’instant t.</li>
+    </ul>
+    <p>
+      <b>Capacités étendues</b>
+    </p>
+    <p>Génération de code : prise en charge pour C et Rust.</p>
+    <p>
+      <b>Sources de l’implémentation</b>
+    </p>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/sink/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
+  "id": "builtin.sink",
+  "title": "Sinks",
+  "version": "1.0.0",
+  "format": "nflow-3",
+  "metadata": {
+    "author": "Allan CORNET",
+    "created": "2026-03-21",
+    "tool": "Nelson nflow"
+  },
+  "comment": "Blocks for visualizing or exporting simulation results",
+  "license": "LGPL-3.0",
+  "builtin": true,
+  "blocks": [
+    {
+      "type": "Scope",
+      "label": "Scope",
+      "icon": "Scope.svg",
+      "phases": [
+        "INIT",
+        "AFTER_STEP"
+      ],
+      "width": 220,
+      "height": 160,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 80,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 120,
+          "side": "left"
+        }
+      ],
+      "outputs": [],
+      "defaultParams": {
+        "TMin": "",
+        "TMax": "",
+        "YMin": "",
+        "YMax": "",
+        "width": 220,
+        "height": 160,
+        "ShowTickLabels": false
+      },
+      "paramSpecs": {
+        "TMin": {
+          "kind": "expression"
+        },
+        "TMax": {
+          "kind": "expression"
+        },
+        "YMin": {
+          "kind": "expression"
+        },
+        "YMax": {
+          "kind": "expression"
+        },
+        "width": {
+          "kind": "expression"
+        },
+        "height": {
+          "kind": "expression"
+        },
+        "ShowTickLabels": {
+          "kind": "boolean"
+        }
+      },
+      "render": {
+        "type": "plot",
+        "path": "M{axisX} {axisTop} L{axisX} {axisY} L{axisRight-2} {axisY}"
+      }
+    },
+    {
+      "type": "xyScope",
+      "icon": "xyScope.svg",
+      "label": "XY Scope",
+      "phases": [
+        "INIT",
+        "AFTER_STEP"
+      ],
+      "width": 220,
+      "height": 160,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 50,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 110,
+          "side": "left"
+        }
+      ],
+      "outputs": [],
+      "defaultParams": {
+        "XMin": "",
+        "XMax": "",
+        "YMin": "",
+        "YMax": "",
+        "width": 220,
+        "height": 160,
+        "ShowTickLabels": false
+      },
+      "paramSpecs": {
+        "XMin": {
+          "kind": "expression"
+        },
+        "XMax": {
+          "kind": "expression"
+        },
+        "YMin": {
+          "kind": "expression"
+        },
+        "YMax": {
+          "kind": "expression"
+        },
+        "width": {
+          "kind": "expression"
+        },
+        "height": {
+          "kind": "expression"
+        },
+        "ShowTickLabels": {
+          "kind": "boolean"
+        }
+      },
+      "render": {
+        "type": "plot",
+        "path": "M{axisX} {axisY} L{axisRight-2} {axisTop+8}"
+      }
+    },
+    {
+      "type": "xyzScope",
+      "label": "XYZ Scope",
+      "icon": "xyzScope.svg",
+      "phases": [
+        "INIT",
+        "AFTER_STEP"
+      ],
+      "width": 220,
+      "height": 180,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 50,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 90,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 130,
+          "side": "left"
+        }
+      ],
+      "outputs": [],
+      "defaultParams": {
+        "XMin": "",
+        "XMax": "",
+        "YMin": "",
+        "YMax": "",
+        "ZMin": "",
+        "ZMax": "",
+        "width": 220,
+        "height": 180,
+        "RotationX": 30,
+        "RotationY": 45
+      },
+      "paramSpecs": {
+        "XMin": {
+          "kind": "expression"
+        },
+        "XMax": {
+          "kind": "expression"
+        },
+        "YMin": {
+          "kind": "expression"
+        },
+        "YMax": {
+          "kind": "expression"
+        },
+        "ZMin": {
+          "kind": "expression"
+        },
+        "ZMax": {
+          "kind": "expression"
+        },
+        "width": {
+          "kind": "expression"
+        },
+        "height": {
+          "kind": "expression"
+        },
+        "RotationX": {
+          "kind": "expression"
+        },
+        "RotationY": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "plot",
+        "path": "M{axisX} {axisY} L{axisRight-2} {axisY-20}"
+      }
+    },
+    {
+      "type": "ToFile",
+      "icon": "ToFile.svg",
+      "label": "Output File",
+      "phases": [],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [],
+      "defaultParams": {
+        "FileName": "output.csv"
+      },
+      "paramSpecs": {
+        "FileName": {
+          "kind": "string"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "ToFile.svg"
+      }
+    },
+    {
+      "type": "Goto",
+      "icon": "Goto.svg",
+      "label": "Goto",
+      "phases": [],
+      "width": 40,
+      "height": 40,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        }
+      ],
+      "outputs": [],
+      "defaultParams": {
+        "GotoTag": "A",
+        "ShowNode": true
+      },
+      "paramSpecs": {
+        "GotoTag": {
+          "kind": "string"
+        },
+        "ShowNode": {
+          "kind": "boolean"
+        }
+      },
+      "render": {
+        "type": "math",
+        "bodyClass": "nf-block",
+        "mathGroupClass": "nf-label-sink-formula",
+        "formula": "{params.GotoTag}"
+      }
+    },
+    {
+      "type": "Outport",
+      "label": "Out",
+      "icon": "Outport.svg",
+      "phases": [],
+      "width": 40,
+      "height": 24,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 12,
+          "side": "left"
+        }
+      ],
+      "outputs": [],
+      "defaultParams": {
+        "Port": 1,
+        "PortDimensions": -1,
+        "OutDataTypeStr": "Inherit: auto",
+        "SampleTime": -1,
+        "Unit": "inherit",
+        "InitialOutput": "[]",
+        "OutputWhenDisabled": "held"
+      },
+      "paramSpecs": {
+        "Port": {
+          "kind": "expression"
+        },
+        "PortDimensions": {
+          "kind": "expression"
+        },
+        "OutDataTypeStr": {
+          "kind": "string"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        },
+        "Unit": {
+          "kind": "string"
+        },
+        "InitialOutput": {
+          "kind": "expression"
+        },
+        "OutputWhenDisabled": {
+          "kind": "enum",
+          "values": [
+            "held",
+            "reset"
+          ]
+        }
+      },
+      "render": {
+        "type": "math",
+        "bodyClass": "nf-block",
+        "mathGroupClass": "nf-port-formula",
+        "formula": "{params.Port}"
+      }
+    },
+    {
+      "type": "Display",
+      "icon": "Display.svg",
+      "label": "Display",
+      "phases": [
+        "INIT",
+        "AFTER_STEP"
+      ],
+      "width": 120,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        }
+      ],
+      "outputs": [],
+      "defaultParams": {
+        "Label": "Display",
+        "Format": "short",
+        "Decimation": 1,
+        "Floating": false
+      },
+      "paramSpecs": {
+        "Label": {
+          "kind": "string"
+        },
+        "Format": {
+          "kind": "enum",
+          "values": [
+            "short",
+            "long",
+            "short_e",
+            "long_e",
+            "bank",
+            "hex",
+            "binary",
+            "decimal",
+            "octal"
+          ]
+        },
+        "Decimation": {
+          "kind": "expression"
+        },
+        "Floating": {
+          "kind": "boolean"
+        }
+      },
+      "render": {
+        "type": "math",
+        "bodyClass": "nf-block",
+        "mathGroupClass": "nf-display-formula",
+        "formula": "\\mathsf{Disp}"
+      }
+    },
+    {
+      "type": "ToWorkspace",
+      "label": "To Workspace",
+      "icon": "ToWorkspace.svg",
+      "phases": [
+        "INIT",
+        "AFTER_STEP"
+      ],
+      "width": 80,
+      "height": 48,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 24,
+          "side": "left"
+        }
+      ],
+      "outputs": [],
+      "defaultParams": {
+        "VariableName": "simout",
+        "MaxDataPoints": "inf",
+        "Decimation": 1,
+        "SaveFormat": "Structure With Time",
+        "SampleTime": "-1"
+      },
+      "paramSpecs": {
+        "VariableName": {
+          "kind": "string"
+        },
+        "MaxDataPoints": {
+          "kind": "expression"
+        },
+        "Decimation": {
+          "kind": "expression"
+        },
+        "SaveFormat": {
+          "kind": "enum",
+          "values": [
+            "Structure With Time",
+            "Structure",
+            "Array"
+          ]
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "math",
+        "formula": "\\mathtt{{params.VariableName}}",
+        "textSize": 14
+      }
+    },
+    {
+      "type": "Terminator",
+      "label": "Terminator",
+      "icon": "Terminator.svg",
+      "phases": [],
+      "width": 40,
+      "height": 40,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        }
+      ],
+      "outputs": [],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "image",
+        "src": "exports/Terminator.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 40,
+        "height": 40
+      }
+    },
+    {
+      "type": "Stop",
+      "label": "Stop",
+      "icon": "Stop.svg",
+      "phases": [
+        "AFTER_STEP"
+      ],
+      "width": 40,
+      "height": 40,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        }
+      ],
+      "outputs": [],
+      "defaultParams": {},
+      "paramSpecs": {}
+    },
+    {
+      "type": "Assertion",
+      "label": "Assertion",
+      "icon": "Assertion.svg",
+      "phases": [
+        "INIT",
+        "AFTER_STEP"
+      ],
+      "width": 60,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        }
+      ],
+      "outputs": [],
+      "defaultParams": {
+        "Enabled": true,
+        "StopWhenAssertionFail": true
+      },
+      "paramSpecs": {
+        "Enabled": {
+          "kind": "boolean"
+        },
+        "StopWhenAssertionFail": {
+          "kind": "boolean"
+        }
+      }
+    }
+  ]
+}
+</code></pre></details>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/sink/Assertion.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+// Copyright (c) 2016-present Allan CORNET (Nelson)
+//=============================================================================
+// This file is part of Nelson.
+//=============================================================================
+// LICENCE_BLOCK_BEGIN
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// LICENCE_BLOCK_END
+//=============================================================================
+// Assertion: a sink that checks, at the end of every step, that no element of
+// its input is zero (false).
+//   Enabled 'off': the block does nothing, as if it were absent;
+//   StopWhenAssertionFail 'on' (default): a zero input stops the run with an
+//     error naming the block and the time;
+//   StopWhenAssertionFail 'off': a zero input is a warning of the run (listed
+//     in the result, once per block with the first time and the count) and the
+//     run goes on.
+// AssertionFailFcn (a callback of the de facto standard) is not supported: a
+// nonempty text is an error. SampleTime must be -1 (inherited) when given.
+//
+// Generated code: a zero input raises the shared state flag
+// nflow_assertion_failed and, with StopWhenAssertionFail on, the shared
+// nflow_stop_requested flag of the Stop block (the generated run stops after
+// the step).
+//=============================================================================
+#include "SimEngineTypes.hpp"
+#include "BlockRegistry.hpp"
+#include "FieldNames.hpp"
+#include "NFlowBlockDescriptor.hpp"
+#include "NFlowCodegenLang.hpp"
+#include "sink_blocks.hpp"
+#include &lt;cstdio&gt;
+#include &lt;string&gt;
+//=============================================================================
+namespace {
+//=============================================================================
+struct AssertionConfig
+{
+    bool enabled = true;
+    bool stop = true;
+};
+//=============================================================================
+// A checkbox: true / false, 1 / 0 or 'on' / 'off'; anything else sets `error`.
+bool
+assertionCheckbox(const nflow::json&amp; params, const char* key, bool fallback, std::string&amp; error)
+{
+    if (!params.is_object() || !params.contains(key) || params[key].is_null()) {
+        return fallback;
+    }
+    const nflow::json&amp; v = params[key];
+    if (v.is_boolean()) {
+        return v.get&lt;bool&gt;();
+    }
+    if (v.is_number() &amp;&amp; (v.get&lt;double&gt;() == 0.0 || v.get&lt;double&gt;() == 1.0)) {
+        return v.get&lt;double&gt;() != 0.0;
+    }
+    if (v.is_string()) {
+        const std::string s = v.get&lt;std::string&gt;();
+        if (s == "on" || s == "true") {
+            return true;
+        }
+        if (s == "off" || s == "false") {
+            return false;
+        }
+    }
+    if (error.empty()) {
+        error = std::string("parameter '") + key + "' is " + v.dump() + "; expected 'on' or 'off'";
+    }
+    return fallback;
+}
+//=============================================================================
+AssertionConfig
+readAssertionConfig(const nflow::BlockDescriptor&amp; bd, std::string&amp; error)
+{
+    AssertionConfig c;
+    const nflow::json&amp; params = bd.raw()[nflow::kParams];
+    c.enabled = assertionCheckbox(params, "Enabled", true, error);
+    c.stop = assertionCheckbox(params, "StopWhenAssertionFail", true, error);
+    if (error.empty() &amp;&amp; params.is_object() &amp;&amp; params.contains("AssertionFailFcn")) {
+        const nflow::json&amp; f = params["AssertionFailFcn"];
+        if (!(f.is_null() || (f.is_string() &amp;&amp; f.get&lt;std::string&gt;().empty()))) {
+            error = "AssertionFailFcn is not supported; leave it empty";
+        }
+    }
+    if (error.empty() &amp;&amp; params.is_object() &amp;&amp; params.contains(nflow::kTs)) {
+        const double ts = bd.paramDouble(nflow::kTs, -1.0);
+        if (ts != -1.0) {
+            error = "SampleTime " + params[nflow::kTs].dump()
+                + " is not supported; the block checks its input at every step (-1)";
+        }
+    }
+    return c;
+}
+//=============================================================================
+std::string
+timeText(double t)
+{
+    char buffer[32];
+    std::snprintf(buffer, sizeof(buffer), "%.10g", t);
+    return buffer;
+}
+//=============================================================================
+} // namespace
+//=============================================================================
+bool
+Nelson::NFlow::handleAssertion(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+{
+    if (phase != Phase::INIT &amp;&amp; phase != Phase::AFTER_STEP) {
+        return false;
+    }
+    nflow::BlockDescriptor bd(b, ctx.variables);
+    std::string error;
+    const AssertionConfig c = readAssertionConfig(bd, error);
+    if (phase == Phase::INIT) {
+        if (!error.empty() &amp;&amp; ctx.diag != nullptr) {
+            SimDiagnostic d;
+            d.code = "invalid_parameter";
+            d.blockId = b.id;
+            d.message = "block '" + b.id + "' (" + b.type + "): " + error;
+            d.time = ctx.t;
+            ctx.diag-&gt;fail(d);
+        }
+        return false;
+    }
+    if (!error.empty() || !c.enabled || !hasInput(ctx, b.nid, 0)) {
+        return false;
+    }
+    SigView u = getInputSig(ctx, b.nid, 0);
+    const int w = u.width &gt; 0 ? u.width : 1;
+    bool failed = false;
+    for (int i = 0; i &lt; w; ++i) {
+        if (sigAt(u, i, 0.0) == 0.0) {
+            failed = true;
+            break;
+        }
+    }
+    if (!failed || ctx.diag == nullptr) {
+        return false;
+    }
+    SimDiagnostic d;
+    d.code = "assertionFailed";
+    d.blockId = b.id;
+    d.time = ctx.t;
+    d.message = "block '" + b.id + "' (Assertion): assertion failed at t = " + timeText(ctx.t);
+    if (c.stop) {
+        ctx.diag-&gt;fail(d);
+        ctx.stopRequested = true;
+    } else {
+        ctx.diag-&gt;warn(d);
+    }
+    return false;
+}
+//=============================================================================
+namespace {
+//=============================================================================
+Nelson::NFlow::BlockCodegenTemplate
+assertionTemplate(Nelson::NFlow::CodegenLang L)
+{
+    using namespace Nelson::NFlow;
+    BlockCodegenTemplate t;
+    t.emitState = [L](const BlockCodegenStateArgs&amp; a) {
+        // Shared with the Stop block: one declaration however many blocks raise
+        // it. Declared for every Assertion (the generated main() reads the stop
+        // flag whenever the model holds one).
+        const char* flags[] = { "nflow_assertion_failed", "nflow_stop_requested" };
+        for (const char* flag : flags) {
+            if (!a.once(flag)) {
+                continue;
+            }
+            if (L.rust) {
+                a.declState(std::string("    pub ") + flag + ": f64,");
+                a.addInit(std::string("    s.") + flag + " = 0.0;");
+            } else {
+                a.declState(std::string("double ") + flag + ";");
+                a.addInit(std::string("  s-&gt;") + flag + " = 0.0;");
+            }
+        }
+    };
+    t.emitStep = [L](const BlockCodegenArgs&amp; a) {
+        nflow::BlockDescriptor bd(*a.block, *a.variables);
+        std::string error;
+        const AssertionConfig c = readAssertionConfig(bd, error);
+        if (!error.empty()) {
+            std::string text = "block '" + a.id + "': " + error;
+            std::string escaped;
+            for (char ch : text) {
+                if (ch == '"' || ch == '\\') {
+                    escaped += '\\';
+                }
+                escaped += ch;
+            }
+            a.line(L.rust ? "compile_error!(\"" + escaped + "\");" : "#error \"" + escaped + "\"");
+            return;
+        }
+        a.line("out_" + a.id + " = " + a.in[0] + ";");
+        if (!c.enabled) {
+            return;
+        }
+        std::string raise = L.sref("nflow_assertion_failed") + " = 1.0;";
+        if (c.stop) {
+            raise += " " + L.sref("nflow_stop_requested") + " = 1.0;";
+        }
+        a.line(L.rust ? "if " + a.in[0] + " == 0.0 { " + raise + " }"
+                      : "if (" + a.in[0] + " == 0.0) { " + raise + " }");
+    };
+    return t;
+}
+//=============================================================================
+} // namespace
+//=============================================================================
+Nelson::NFlow::BlockCodegenTemplate
+Nelson::NFlow::getCodeGenCAssertion()
+{
+    return assertionTemplate({ false });
+}
+//=============================================================================
+Nelson::NFlow::BlockCodegenTemplate
+Nelson::NFlow::getCodeGenRustAssertion()
+{
+    return assertionTemplate({ true });
+}
+//=============================================================================
+</code></pre></details>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div><a class="see-also-link" href="../../nflow_blocks/sink/Stop.html">Stop</a></div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>version initiale</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

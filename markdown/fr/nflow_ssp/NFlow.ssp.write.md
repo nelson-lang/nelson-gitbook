@@ -1,0 +1,101 @@
+# NFlow.ssp.write
+
+Écrit un paquet SSP 1.0 ou 2.0 (.ssp) ou une description de structure de système (.ssd).
+
+## 📝 Syntaxe
+
+- NFlow.ssp.write(filename, ssp)
+- NFlow.ssp.write(filename, ssp, 'SSPVersion', version)
+- NFlow.ssp.write(filename, ssp, 'SSPVersion', '1.0', 'Tolerant', true)
+- NFlow.ssp.write(filename, ssp, 'Resources', {file, pathInPackage})
+- diagnostics = NFlow.ssp.write(filename, ssp, 'DryRun', true)
+- diagnostics = NFlow.ssp.write(...)
+
+## 📥 Argument d'entrée
+
+- filename - une chaîne scalaire ou un vecteur de caractères : le paquet <b>.ssp</b> ou le fichier <b>.ssd</b> à écrire.
+- ssp - une structure retournée par <b>NFlow.ssp.read</b>, ou son champ <b>ssd</b>.
+- 'SSPVersion' - <b>'1.0'</b> ou <b>'2.0'</b>. Par défaut : la version de <b>ssp</b>, <b>'2.0'</b> si elle est inconnue.
+- 'Tolerant' - <b>false</b> (par défaut) : refuse d'écrire un contenu SSP 2.0 que SSP 1.0 ne sait pas représenter. <b>true</b> : le convertit ou l'abandonne et l'enregistre dans le fichier.
+- 'Validate' - <b>true</b> (par défaut) : valide le fichier écrit avec <b>NFlow.ssp.validate</b>.
+- 'Resources' - une cellule N-par-2 {fichier, cheminDansLePaquet} : fichiers ajoutés au paquet (modèles des composants, contenu de <b>extra/</b>).
+- 'DryRun' - <b>false</b> (par défaut). <b>true</b> : convertit en mémoire, n'écrit rien et retourne les diagnostics ; les problèmes de conversion sont retournés comme entrées <b>'error'</b> au lieu de lever une erreur.
+
+## 📤 Argument de sortie
+
+- diagnostics - tableau de structures {level, code, message, where} : les conversions faites (<b>'info'</b>), le contenu abandonné en mode tolérant (<b>'warning'</b>) et, avec <b>'DryRun'</b>, le contenu qui bloque une conversion stricte (<b>'error'</b>).
+
+## 📄 Description
+
+
+<b>NFlow.ssp.write</b> écrit une structure lue par <b>NFlow.ssp.read</b> sous forme de paquet ou de description SSP. Chaque document de la structure de système est d'abord généré en mémoire : la description racine, les valeurs de paramètres externes (<b>.ssv</b>), les correspondances de paramètres (<b>.ssm</b>), les dictionnaires de signaux (<b>.ssb</b>) et les descriptions imbriquées. Pour un paquet, les fichiers du paquet d'origine (modèles des composants et autres ressources) sont copiés, les documents générés sont ajoutés et l'ensemble est compressé. 
+
+<b>Même version.</b> Écrite dans sa propre version, une description garde son contenu : éléments, attributs, annotations, métadonnées et extensions propriétaires sont réécrits, les nombres gardent leur texte d'origine et les éléments suivent l'ordre du schéma. 
+
+<b>De SSP 2.0 vers SSP 1.0.</b> Certaines constructions SSP 2.0 ont un équivalent SSP 1.0 et sont converties : <b>Float64</b>/<b>Float32</b> deviennent <b>Real</b>, les types entiers jusqu'à 32 bits deviennent <b>Integer</b>, les natures de connecteur <b>structuralParameter</b> et <b>unspecified</b> deviennent <b>parameter</b> et <b>inout</b>, un unique élément <b>Value</b> devient un attribut <b>value</b>. Les éléments <b>MetaData</b> et <b>Signature</b> sont déplacés. D'autres constructions n'ont pas d'équivalent SSP 1.0 : tableaux (<b>Dimension</b>), horloges, natures de connecteur <b>constant</b> et <b>local</b>, composants sans source, connexions indexées, valeurs 64 bits hors de la plage 32 bits. En mode strict (par défaut), <b>NFlow.ssp.write</b> lève alors une erreur et n'écrit rien ; avec <b>'Tolerant', true</b>, elles sont abandonnées, avec les connexions qui les utilisaient, et un avertissement liste chacune d'elles. 
+
+Tout ce qui est converti, déplacé ou abandonné est enregistré dans une <b>Annotation</b> de type <b>org.nelson.nflow</b> à la racine de la description SSP 1.0. Quand ce fichier est réécrit en SSP 2.0, l'enregistrement est rejoué et le contenu SSP 2.0 d'origine revient. 
+
+<b>De SSP 1.0 vers SSP 2.0.</b> Les attributs de version sont mis à jour ; un contenu SSP 1.0 est un contenu SSP 2.0 valide. 
+
+Un fichier référencé hors du paquet (chemin commençant par <b>..</b>) n'est pas réécrit et est signalé par un avertissement.
+
+## 📚 Bibliographie
+
+Standard System Structure and Parameterization, projet SSP de la Modelica Association, versions 1.0 et 2.0.
+
+## 💡 Exemples
+
+Écrire une description SSP 2.0 en SSP 1.0, puis la restaurer
+
+```matlab
+f = [tempname(), '.ssd'];
+txt = ['<ssd:SystemStructureDescription version="2.0" name="demo"', ...
+  ' xmlns:ssd="http://ssp-standard.org/SSP1/SystemStructureDescription"', ...
+  ' xmlns:ssc="http://ssp-standard.org/SSP1/SystemStructureCommon">', ...
+  '<ssd:System name="top"><ssd:Connectors>', ...
+  '<ssd:Connector name="u" kind="input"><ssc:Float64/></ssd:Connector>', ...
+  '<ssd:Connector name="n" kind="structuralParameter"><ssc:Int16/></ssd:Connector>', ...
+  '</ssd:Connectors></ssd:System></ssd:SystemStructureDescription>'];
+fid = fopen(f, 'wt'); fwrite(fid, txt); fclose(fid);
+f10 = [tempname(), '.ssd'];
+d = NFlow.ssp.write(f10, NFlow.ssp.read(f), 'SSPVersion', '1.0');
+{d.message}'
+f20 = [tempname(), '.ssd'];
+NFlow.ssp.write(f20, NFlow.ssp.read(f10), 'SSPVersion', '2.0');
+s = NFlow.ssp.read(f20);
+s.ssd.system.connectors(2).kind
+delete(f); delete(f10); delete(f20);
+```
+Vérifier si une description peut être écrite en SSP 1.0
+
+```matlab
+f = [tempname(), '.ssd'];
+txt = ['<ssd:SystemStructureDescription version="2.0" name="demo"', ...
+  ' xmlns:ssd="http://ssp-standard.org/SSP1/SystemStructureDescription"', ...
+  ' xmlns:ssc="http://ssp-standard.org/SSP1/SystemStructureCommon">', ...
+  '<ssd:System name="top"><ssd:Connectors>', ...
+  '<ssd:Connector name="v" kind="output"><ssc:Float64/><ssc:Dimension size="3"/></ssd:Connector>', ...
+  '</ssd:Connectors></ssd:System></ssd:SystemStructureDescription>'];
+fid = fopen(f, 'wt'); fwrite(fid, txt); fclose(fid);
+d = NFlow.ssp.write([tempname(), '.ssd'], NFlow.ssp.read(f), 'SSPVersion', '1.0', 'DryRun', true);
+d(strcmp({d.level}, 'error')).message
+delete(f);
+```
+
+
+## 🔗 Voir aussi
+
+[NFlow.ssp.read](../nflow_ssp/NFlow.ssp.read.md), [NFlow.ssp.validate](../nflow_ssp/NFlow.ssp.validate.md).
+
+## 🕔 Historique
+
+| Version | 📄 Description     |
+| ------- | --------------- |
+| 1.0.0   | version initiale |
+
+<!--
+## 👤 Auteur
+
+Allan CORNET
+-->

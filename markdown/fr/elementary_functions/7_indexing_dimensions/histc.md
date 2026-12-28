@@ -10,19 +10,19 @@ Comptage d'histogramme avec bornes explicites.
 
 ## 📥 Argument d'entrée
 
-- X - Tableau numerique ou logique.
-- edges - Vecteur numerique de bornes.
+- X - Tableau numérique ou logique.
+- edges - Vecteur numérique de bornes.
 - dim - Dimension de travail.
 
 ## 📤 Argument de sortie
 
 - N - Comptages pour chaque intervalle.
-- bin - Indice de classe pour chaque element de X.
+- bin - Indice de classe pour chaque élément de X.
 
 ## 📄 Description
 
 
-<b>histc</b> compte les valeurs dans les classes definies par <b>edges</b>. Les valeurs egales a la derniere borne sont comptees dans la derniere classe.
+<b>histc</b> compte les valeurs dans les classes définies par <b>edges</b>. Les valeurs égales à la dernière borne sont comptées dans la dernière classe.
 
 ## 💡 Exemple
 

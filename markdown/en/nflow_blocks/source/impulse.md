@@ -50,8 +50,8 @@ This block declares no input ports.
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>time</code> | 0 | 
-| <code>amp</code> | 1 | 
+| <code>Time</code> | 0 | 
+| <code>Amplitude</code> | 1 | 
 
  
 
@@ -59,8 +59,8 @@ This block declares no input ports.
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>time</code> 
-- <code>amp</code> 
+- <code>Time</code> 
+- <code>Amplitude</code> 
 
 <b>Block Characteristics</b> 
 
@@ -79,10 +79,10 @@ These serialized keys are exposed by the block inspector.
 <b>Algorithms</b> 
 
 - OUTPUT block with no inputs. 
-- The output is amp when abs(t - time) <= dt / 2, otherwise 0. 
+- The output is Amplitude when abs(t - Time) <= dt / 2, otherwise 0. 
 
 <b>Equation or Rule</b> 
-$$y = \begin{cases} amp, & t \approx time \\ 0, & \mathrm{otherwise} \end{cases}$$
+$$y = \begin{cases} Amplitude, & t \approx Time \\ 0, & \mathrm{otherwise} \end{cases}$$
  
 
 <b>Extended Capabilities</b> 
@@ -102,7 +102,7 @@ Code generation: supported for C and Rust.
 
 ## 🔗 See also
 
-[step](../../nflow_blocks/source/step.md), [constant](../../nflow_blocks/source/constant.md).
+[Step](../../nflow_blocks/source/Step.md), [Constant](../../nflow_blocks/source/Constant.md).
 
 ## 🕔 History
 

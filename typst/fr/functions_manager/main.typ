@@ -22,10 +22,12 @@ Le gestionnaire de fonctions fournit des outils pour gérer et interagir avec le
 - #nlink(<functions_manager:localfunctions>)[localfunctions]: Retourne les handles des fonctions locales du fichier courant.
 - #nlink(<functions_manager:macroargs>)[macroargs]: Retourne les noms des variables d'une fonction.
 - #nlink(<functions_manager:path>)[path]: Modifie ou affiche le chemin de chargement de Nelson.
+- #nlink(<functions_manager:pathdef>)[pathdef]: Chemin de recherche enregistré par savepath.
 - #nlink(<functions_manager:private_functions>)[private functions]: Fonctions privées.
 - #nlink(<functions_manager:rehash>)[rehash]: Réinitialise le cache des répertoires du chemin de recherche de Nelson.
 - #nlink(<functions_manager:restoredefaultpath>)[restoredefaultpath]: Restaure le chemin de Nelson à son état initial au démarrage.
 - #nlink(<functions_manager:rmpath>)[rmpath]: Supprime un répertoire du chemin de recherche.
+- #nlink(<functions_manager:savepath>)[savepath]: Enregistre le chemin de recherche pour les prochaines sessions.
 - #nlink(<functions_manager:userpath>)[userpath]: Affiche ou modifie le répertoire par défaut des fonctions utilisateur.
 - #nlink(<functions_manager:what>)[what]: Obtient la liste des fonctions intégrées et macros de Nelson.
 - #nlink(<functions_manager:which>)[which]: Localise les fonctions et intégrées.
@@ -57,6 +59,8 @@ Le gestionnaire de fonctions fournit des outils pour gérer et interagir avec le
 #pagebreak(weak: true)
 #include "path.typ"
 #pagebreak(weak: true)
+#include "pathdef.typ"
+#pagebreak(weak: true)
 #include "private_functions.typ"
 #pagebreak(weak: true)
 #include "rehash.typ"
@@ -64,6 +68,8 @@ Le gestionnaire de fonctions fournit des outils pour gérer et interagir avec le
 #include "restoredefaultpath.typ"
 #pagebreak(weak: true)
 #include "rmpath.typ"
+#pagebreak(weak: true)
+#include "savepath.typ"
 #pagebreak(weak: true)
 #include "userpath.typ"
 #pagebreak(weak: true)

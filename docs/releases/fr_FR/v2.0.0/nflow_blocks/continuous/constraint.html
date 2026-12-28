@@ -20,7 +20,7 @@
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">constraint</span></div></div>
 <div class="section" style="text-align:center;"><img src="./constraint.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
-<div class="section syntax-section"><div class="subtitle">Etat algebrique (differentiel-algebrique) resolu par le solveur DAE.</div></div>
+<div class="section syntax-section"><div class="subtitle">État algébrique (différentiel-algébrique) résolu par le solveur DAE.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -36,8 +36,8 @@
 <th>Description</th>
 </tr>
 <tr>
-<td class="param-name">ports d entree</td>
-<td>1 port d entree : le residu de contrainte g.</td>
+<td class="param-name">ports d'entrée</td>
+<td>1 port d entrée : le résidu de contrainte g.</td>
 </tr>
 </table>
 </div>
@@ -51,7 +51,7 @@
 </tr>
 <tr>
 <td class="param-name">ports de sortie</td>
-<td>1 port de sortie : l etat algebrique z.</td>
+<td>1 port de sortie : l état algébrique z.</td>
 </tr>
 </table>
 </div>
@@ -59,7 +59,7 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Etat algebrique (differentiel-algebrique) resolu par le solveur DAE.</p>
+    <p>État algébrique (différentiel-algébrique) résolu par le solveur DAE.</p>
     <table border="1">
       
         <tr>
@@ -69,7 +69,7 @@
           </td>
         </tr>
         <tr>
-          <td>Bibliotheque</td>
+          <td>Bibliothèque</td>
           <td>Blocs continus</td>
         </tr>
         <tr>
@@ -79,7 +79,7 @@
           </td>
         </tr>
         <tr>
-          <td>Etiquette</td>
+          <td>Étiquette</td>
           <td>Constraint</td>
         </tr>
       
@@ -88,19 +88,19 @@
     <p>
       <b>Description</b>
     </p>
-    <p>Le bloc Constraint introduit un etat <b>algebrique</b> <b>z</b> (sa sortie). Il n a pas de derivee propre ; le solveur DAE ajuste <b>z</b> pour annuler le signal d entree <b>g</b>. Cablez le diagramme pour que l entree calcule le residu de contrainte <b>g(z, x) = 0</b> (typiquement en utilisant la sortie z du bloc), et le solveur maintient le systeme sur cette variete.</p>
-    <p>Ce bloc n a de sens que sous le solveur differentiel-algebrique : mettez le <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">solver</code> du modele a <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dae</code>. Sous un autre solveur, ou en code C / Rust genere, il est rejete avec un message clair (pas de lowering explicite pour un systeme differentiel-algebrique).</p>
+    <p>Le bloc Constraint introduit un état <b>algebrique</b> <b>z</b> (sa sortie). Il n a pas de dérivée propre ; le solveur DAE ajusté <b>z</b> pour annuler le signal d entrée <b>g</b>. Cablez le diagramme pour que l entrée calcule le résidu de contrainte <b>g(z, x) = 0</b> (typiquement en utilisant la sortie z du bloc), et le solveur maintient le système sur cette variété.</p>
+    <p>Ce bloc n a de sens que sous le solveur différentiel-algébrique : mettez le <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">solver</code> du modèle a <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dae</code>. Sous un autre solveur, ou en code C / Rust génère, il est rejeté avec un message clair (pas de lowering explicite pour un système différentiel-algébrique).</p>
     <p>
       <b>Ports</b>
     </p>
     <p>
-      <b>Entree(s)</b>
+      <b>Entrée(s)</b>
     </p>
     <table border="1">
       
         <tr>
           <th>Port</th>
-          <th>Role</th>
+          <th>Rôle</th>
           <th>Cote</th>
           <th>Position</th>
         </tr>
@@ -108,7 +108,7 @@
       
         <tr>
           <td>Port_1</td>
-          <td>Le residu de contrainte g, annule par le solveur.</td>
+          <td>Le résidu de contrainte g, annulé par le solveur.</td>
           <td>gauche</td>
           <td>x=0, y=40</td>
         </tr>
@@ -121,7 +121,7 @@
       
         <tr>
           <th>Port</th>
-          <th>Role</th>
+          <th>Rôle</th>
           <th>Cote</th>
           <th>Position</th>
         </tr>
@@ -129,20 +129,20 @@
       
         <tr>
           <td>Port_1</td>
-          <td>L etat algebrique z determine par le solveur.</td>
+          <td>L état algébrique z déterminé par le solveur.</td>
           <td>droite</td>
           <td>x=80, y=40</td>
         </tr>
       
     </table>
     <p>
-      <b>Parametres</b>
+      <b>Paramètres</b>
     </p>
     <table border="1">
       
         <tr>
-          <th>Parametre</th>
-          <th>Valeur par defaut</th>
+          <th>Paramètre</th>
+          <th>Valeur par défaut</th>
         </tr>
       
       
@@ -154,9 +154,9 @@
         </tr>
       
     </table>
-    <p>La condition initiale n est qu une estimation de depart pour z ; le solveur la raffine vers une valeur coherente avec IDACalcIC.</p>
+    <p>La condition initiale n est qu une estimation de départ pour z ; le solveur la raffine vers une valeur cohérente avec IDACalcIC.</p>
     <p>
-      <b>Caracteristiques du bloc</b>
+      <b>Caractéristiques du bloc</b>
     </p>
     <table border="1">
       
@@ -177,27 +177,27 @@
           <td>INIT, OUTPUT, DERIVATIVE</td>
         </tr>
         <tr>
-          <td>Etat interne ou historique</td>
-          <td>un etat algebrique (masse-0)</td>
+          <td>État interne ou historique</td>
+          <td>un état algébrique (masse-0)</td>
         </tr>
         <tr>
-          <td>Type de donnees du signal</td>
-          <td>valeurs numeriques double</td>
+          <td>Type de données du signal</td>
+          <td>valeurs numériques double</td>
         </tr>
       
     </table>
     <p>
-      <b>Equation ou regle</b>
+      <b>Équation ou règle</b>
     </p>
     <span class="math display">$$0 = g(z, x),\qquad y = z$$</span>
     <p>
-      <b>Sources d implementation</b>
+      <b>Sources d implémentation</b>
     </p>
     <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/continuous/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
   "id": "builtin.continuous",
   "title": "Continuous",
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-03-21",
@@ -208,9 +208,9 @@
   "builtin": true,
   "blocks": [
     {
-      "type": "integrator",
+      "type": "Integrator",
       "label": "Integrator",
-      "icon": "integrator.svg",
+      "icon": "Integrator.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -239,6 +239,34 @@
         "LowerSaturationLimit": "-inf",
         "UpperSaturationLimit": "inf"
       },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        },
+        "ExternalReset": {
+          "kind": "enum",
+          "values": [
+            "none",
+            "rising",
+            "falling",
+            "either",
+            "level"
+          ]
+        },
+        "InitialConditionSource": {
+          "kind": "enum",
+          "values": [
+            "internal",
+            "external"
+          ]
+        },
+        "LowerSaturationLimit": {
+          "kind": "expression"
+        },
+        "UpperSaturationLimit": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "useRectElement": true,
@@ -248,9 +276,9 @@
       }
     },
     {
-      "type": "tf",
+      "type": "TransferFcn",
       "label": "Transfer Fn",
-      "icon": "tf.svg",
+      "icon": "TransferFcn.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -282,6 +310,14 @@
           1
         ]
       },
+      "paramSpecs": {
+        "Numerator": {
+          "kind": "expression"
+        },
+        "Denominator": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "bodyClass": "nf-block",
@@ -290,9 +326,9 @@
       }
     },
     {
-      "type": "delay",
+      "type": "TransportDelay",
       "label": "Delay",
-      "icon": "delay.svg",
+      "icon": "TransportDelay.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -317,6 +353,11 @@
       "defaultParams": {
         "DelayTime": 1
       },
+      "paramSpecs": {
+        "DelayTime": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "bodyClass": "nf-block",
@@ -325,9 +366,9 @@
       }
     },
     {
-      "type": "stateSpace",
+      "type": "StateSpace",
       "label": "State-Space",
-      "icon": "stateSpace.svg",
+      "icon": "StateSpace.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -355,6 +396,23 @@
         "C": 1,
         "D": 1,
         "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "A": {
+          "kind": "expression"
+        },
+        "B": {
+          "kind": "expression"
+        },
+        "C": {
+          "kind": "expression"
+        },
+        "D": {
+          "kind": "expression"
+        },
+        "InitialCondition": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "math",
@@ -392,6 +450,11 @@
       "defaultParams": {
         "Cutoff": 1
       },
+      "paramSpecs": {
+        "Cutoff": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "src": "lpf.svg",
         "type": "image"
@@ -425,15 +488,20 @@
       "defaultParams": {
         "Cutoff": 1
       },
+      "paramSpecs": {
+        "Cutoff": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "src": "hpf.svg",
         "type": "image"
       }
     },
     {
-      "type": "derivative",
+      "type": "Derivative",
       "label": "Derivative",
-      "icon": "derivative.svg",
+      "icon": "Derivative.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -456,6 +524,7 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "render": {
         "type": "math",
         "useRectElement": true,
@@ -465,13 +534,15 @@
       }
     },
     {
-      "type": "pid",
+      "type": "PID1dof",
       "label": "PID",
-      "icon": "pid.svg",
+      "icon": "PID1dof.svg",
       "phases": [
         "INIT",
         "OUTPUT",
-        "UPDATE"
+        "ALGEBRAIC",
+        "UPDATE",
+        "DERIVATIVE"
       ],
       "width": 80,
       "height": 80,
@@ -490,12 +561,106 @@
         }
       ],
       "defaultParams": {
+        "Controller": "PID",
+        "Form": "Parallel",
+        "TimeDomain": "Continuous-time",
+        "SampleTime": -1,
+        "IntegratorMethod": "Forward Euler",
+        "FilterMethod": "Forward Euler",
         "P": 1,
         "I": 1,
         "D": 0,
-        "N": 0,
+        "N": 100,
+        "InitialConditionForIntegrator": 0,
+        "InitialConditionForFilter": 0,
+        "LimitOutput": false,
+        "UpperSaturationLimit": "inf",
         "LowerSaturationLimit": "-inf",
-        "UpperSaturationLimit": "inf"
+        "AntiWindupMode": "none",
+        "Kb": 1
+      },
+      "paramSpecs": {
+        "Controller": {
+          "kind": "enum",
+          "values": [
+            "PID",
+            "PI",
+            "PD",
+            "P",
+            "I"
+          ]
+        },
+        "Form": {
+          "kind": "enum",
+          "values": [
+            "Parallel",
+            "Ideal"
+          ]
+        },
+        "TimeDomain": {
+          "kind": "enum",
+          "values": [
+            "Continuous-time",
+            "Discrete-time"
+          ]
+        },
+        "SampleTime": {
+          "kind": "expression"
+        },
+        "IntegratorMethod": {
+          "kind": "enum",
+          "values": [
+            "Forward Euler",
+            "Backward Euler",
+            "Trapezoidal"
+          ]
+        },
+        "FilterMethod": {
+          "kind": "enum",
+          "values": [
+            "Forward Euler",
+            "Backward Euler",
+            "Trapezoidal"
+          ]
+        },
+        "P": {
+          "kind": "expression"
+        },
+        "I": {
+          "kind": "expression"
+        },
+        "D": {
+          "kind": "expression"
+        },
+        "N": {
+          "kind": "expression"
+        },
+        "InitialConditionForIntegrator": {
+          "kind": "expression"
+        },
+        "InitialConditionForFilter": {
+          "kind": "expression"
+        },
+        "LimitOutput": {
+          "kind": "boolean"
+        },
+        "UpperSaturationLimit": {
+          "kind": "expression"
+        },
+        "LowerSaturationLimit": {
+          "kind": "expression"
+        },
+        "AntiWindupMode": {
+          "kind": "enum",
+          "values": [
+            "none",
+            "back-calculation",
+            "clamping"
+          ]
+        },
+        "Kb": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "math",
@@ -532,11 +697,74 @@
       "defaultParams": {
         "InitialCondition": 0
       },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "bodyClass": "nf-block",
         "mathGroupClass": "nf-constraint-formula",
         "formula": "g=0"
+      }
+    },
+    {
+      "type": "ZeroPole",
+      "label": "Zero-Pole",
+      "icon": "ZeroPole.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Zeros": [
+          1
+        ],
+        "Poles": [
+          0,
+          -1
+        ],
+        "Gain": 1
+      },
+      "paramSpecs": {
+        "Zeros": {
+          "kind": "expression"
+        },
+        "Poles": {
+          "kind": "expression"
+        },
+        "Gain": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/ZeroPole.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
       }
     }
   ]
@@ -607,7 +835,7 @@ namespace NFlow {
 <div class="section-title">
 <span class="syntax-icon">🔗</span>Voir aussi</div>
 <div>
-<a class="see-also-link" href="../../nflow_blocks/continuous/integrator.html">integrator</a><a class="see-also-link" href="../../nflow_blocks/continuous/stateSpace.html">stateSpace</a>
+<a class="see-also-link" href="../../nflow_blocks/continuous/Integrator.html">Integrator</a><a class="see-also-link" href="../../nflow_blocks/continuous/StateSpace.html">StateSpace</a>
 </div>
 </div>
 <div class="section">

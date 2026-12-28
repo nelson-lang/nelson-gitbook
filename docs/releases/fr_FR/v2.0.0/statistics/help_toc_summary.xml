@@ -4,205 +4,207 @@
     <module>statistics</module>
     <section name="Statistiques">
       <chapter_description>
-    <p>Le module Statistiques fournit des outils pour analyser et resumer des donnees dans Nelson.</p>
-    <p>Il comprend des fonctions pour calculer des mesures de tendance centrale, de variabilite, de correlation et des distributions de probabilites.</p>
-    <p>Le module prend egalement en charge des structures avancees de synthese de donnees pour une estimation precise des quantiles, permettant une analyse statistique robuste et l'interpretation des jeux de donnees.</p>
+    <p>Le module Statistiques fournit des outils pour analyser et resumer des données dans Nelson.</p>
+    <p>Il comprend des fonctions pour calculer des mesures de tendance centrale, de variabilité, de corrélation et des distributions de probabilités.</p>
+    <p>Le module prend également en charge des structures avancées de synthèse de données pour une estimation précise des quantiles, permettant une analyse statistique robuste et l'interprétation des jeux de données.</p>
   </chapter_description>
       <section name="Statistiques descriptives et visualisation">
         <chapter_description>
-    <p>Fonctions pour resumer, explorer, classer et visualiser des donnees statistiques.</p>
+    <p>Fonctions pour resumer, explorer, classer et visualiser des données statistiques.</p>
   </chapter_description>
         <keyword name="bootci" link="1_descriptive_statistics_visualization/bootci.html" description="Intervalle de confiance bootstrap."/>
-        <keyword name="bootstrp" link="1_descriptive_statistics_visualization/bootstrp.html" description="Echantillonnage bootstrap."/>
-        <keyword name="corr" link="1_descriptive_statistics_visualization/corr.html" description="Correlation lineaire ou de rang."/>
+        <keyword name="bootstrp" link="1_descriptive_statistics_visualization/bootstrp.html" description="Échantillonnage bootstrap."/>
+        <keyword name="corr" link="1_descriptive_statistics_visualization/corr.html" description="Corrélation linéaire ou de rang."/>
         <keyword name="corrcoef" link="1_descriptive_statistics_visualization/corrcoef.html" description="Coefficients de corrélation"/>
         <keyword name="cov" link="1_descriptive_statistics_visualization/cov.html" description="Covariance"/>
-        <keyword name="crosstab" link="1_descriptive_statistics_visualization/crosstab.html" description="Tableau croise."/>
-        <keyword name="ecdf" link="1_descriptive_statistics_visualization/ecdf.html" description="Fonction de repartition empirique."/>
-        <keyword name="geomean" link="1_descriptive_statistics_visualization/geomean.html" description="Moyenne geometrique d'un jeu de donnees."/>
-        <keyword name="harmmean" link="1_descriptive_statistics_visualization/harmmean.html" description="Moyenne harmonique d'un jeu de donnees."/>
+        <keyword name="crosstab" link="1_descriptive_statistics_visualization/crosstab.html" description="Tableau croisé."/>
+        <keyword name="ecdf" link="1_descriptive_statistics_visualization/ecdf.html" description="Fonction de répartition empirique."/>
+        <keyword name="geomean" link="1_descriptive_statistics_visualization/geomean.html" description="Moyenne géométrique d'un jeu de données."/>
+        <keyword name="harmmean" link="1_descriptive_statistics_visualization/harmmean.html" description="Moyenne harmonique d'un jeu de données."/>
         <keyword name="hist" link="1_descriptive_statistics_visualization/hist.html" description="Comptage des classes d'un histogramme."/>
-        <keyword name="histfit" link="1_descriptive_statistics_visualization/histfit.html" description="Histogramme avec courbe de distribution ajustee."/>
+        <keyword name="histfit" link="1_descriptive_statistics_visualization/histfit.html" description="Histogramme avec courbe de distribution ajustée."/>
         <keyword name="iqr" link="1_descriptive_statistics_visualization/iqr.html" description="Écart interquartile."/>
         <keyword name="jackknife" link="1_descriptive_statistics_visualization/jackknife.html" description="Statistiques jackknife."/>
         <keyword name="ksdensity" link="1_descriptive_statistics_visualization/ksdensity.html" description="Estimation par lissage a noyau."/>
-        <keyword name="kurtosis" link="1_descriptive_statistics_visualization/kurtosis.html" description="Aplatissement d'un jeu de donnees."/>
-        <keyword name="mad" link="1_descriptive_statistics_visualization/mad.html" description="Ecart absolu moyen ou median."/>
+        <keyword name="kurtosis" link="1_descriptive_statistics_visualization/kurtosis.html" description="Aplatissement d'un jeu de données."/>
+        <keyword name="mad" link="1_descriptive_statistics_visualization/mad.html" description="Écart absolu moyen ou median."/>
+        <keyword name="mape" link="1_descriptive_statistics_visualization/mape.html" description="Erreur absolue moyenne en pourcentage."/>
         <keyword name="mean" link="1_descriptive_statistics_visualization/mean.html" description="Moyenne des éléments d'un tableau."/>
-        <keyword name="median" link="1_descriptive_statistics_visualization/median.html" description="Valeur mediane des elements d'un tableau."/>
-        <keyword name="mode" link="1_descriptive_statistics_visualization/mode.html" description="Valeurs les plus frequentes."/>
-        <keyword name="moment" link="1_descriptive_statistics_visualization/moment.html" description="Moment centre d'un jeu de donnees."/>
+        <keyword name="median" link="1_descriptive_statistics_visualization/median.html" description="Valeur médiane des éléments d'un tableau."/>
+        <keyword name="mode" link="1_descriptive_statistics_visualization/mode.html" description="Valeurs les plus fréquentes."/>
+        <keyword name="moment" link="1_descriptive_statistics_visualization/moment.html" description="Moment centre d'un jeu de données."/>
         <keyword name="nanmax" link="1_descriptive_statistics_visualization/nanmax.html" description="Maximum, en ignorant les valeurs NaN."/>
         <keyword name="nanmean" link="1_descriptive_statistics_visualization/nanmean.html" description="Moyenne en ignorant les valeurs NaN."/>
-        <keyword name="nanmedian" link="1_descriptive_statistics_visualization/nanmedian.html" description="Mediane en ignorant les valeurs NaN."/>
+        <keyword name="nanmedian" link="1_descriptive_statistics_visualization/nanmedian.html" description="Médiane en ignorant les valeurs NaN."/>
         <keyword name="nanmin" link="1_descriptive_statistics_visualization/nanmin.html" description="Minimum, en ignorant les valeurs NaN."/>
-        <keyword name="nanstd" link="1_descriptive_statistics_visualization/nanstd.html" description="Ecart type en ignorant les valeurs NaN."/>
+        <keyword name="nanstd" link="1_descriptive_statistics_visualization/nanstd.html" description="Écart type en ignorant les valeurs NaN."/>
         <keyword name="nansum" link="1_descriptive_statistics_visualization/nansum.html" description="Somme, en ignorant les valeurs NaN."/>
         <keyword name="nanvar" link="1_descriptive_statistics_visualization/nanvar.html" description="Variance en ignorant les valeurs NaN."/>
         <keyword name="prctile" link="1_descriptive_statistics_visualization/prctile.html" description="Percentiles d'un jeu de données."/>
-        <keyword name="probplot" link="1_descriptive_statistics_visualization/probplot.html" description="Trace de probabilite."/>
+        <keyword name="probplot" link="1_descriptive_statistics_visualization/probplot.html" description="Trace de probabilité."/>
         <keyword name="qqplot" link="1_descriptive_statistics_visualization/qqplot.html" description="Trace quantile-quantile."/>
         <keyword name="quantile" link="1_descriptive_statistics_visualization/quantile.html" description="Quantiles d'un jeu de données."/>
         <keyword name="range" link="1_descriptive_statistics_visualization/range.html" description="Étendue des valeurs"/>
-        <keyword name="skewness" link="1_descriptive_statistics_visualization/skewness.html" description="Asymetrie d'un jeu de donnees."/>
+        <keyword name="rmse" link="1_descriptive_statistics_visualization/rmse.html" description="Erreur quadratique moyenne."/>
+        <keyword name="skewness" link="1_descriptive_statistics_visualization/skewness.html" description="Asymétrie d'un jeu de données."/>
         <keyword name="std" link="1_descriptive_statistics_visualization/std.html" description="Écart type"/>
-        <keyword name="tabulate" link="1_descriptive_statistics_visualization/tabulate.html" description="Table de frequences."/>
+        <keyword name="tabulate" link="1_descriptive_statistics_visualization/tabulate.html" description="Table de fréquences."/>
         <keyword name="tdigest" link="1_descriptive_statistics_visualization/tdigest.html" description="Structure de données t-digest pour une estimation précise des quantiles avec paramètres de compression configurables"/>
         <keyword name="tiedrank" link="1_descriptive_statistics_visualization/tiedrank.html" description="Rangs avec moyenne pour les ex aequo."/>
-        <keyword name="trimmean" link="1_descriptive_statistics_visualization/trimmean.html" description="Moyenne apres suppression des valeurs extremes."/>
+        <keyword name="trimmean" link="1_descriptive_statistics_visualization/trimmean.html" description="Moyenne après suppression des valeurs extrêmes."/>
         <keyword name="var" link="1_descriptive_statistics_visualization/var.html" description="Variance"/>
         <keyword name="zscore" link="1_descriptive_statistics_visualization/zscore.html" description="Scores z standardises."/>
       </section>
-      <section name="Distributions de probabilites">
+      <section name="Distributions de probabilités">
         <chapter_description>
-    <p>Fonctions de distribution pour densite, probabilite cumulee, probabilite inverse, ajustement, vraisemblance, tirage aleatoire et statistiques de synthese.</p>
+    <p>Fonctions de distribution pour densité, probabilité cumulée, probabilité inverse, ajustement, vraisemblance, tirage aléatoire et statistiques de synthèse.</p>
   </chapter_description>
-        <keyword name="betacdf" link="2_probability_distributions/betacdf.html" description="Fonction de repartition beta"/>
-        <keyword name="betafit" link="2_probability_distributions/betafit.html" description="Estimation des parametres beta"/>
-        <keyword name="betainv" link="2_probability_distributions/betainv.html" description="Fonction de repartition inverse beta"/>
+        <keyword name="betacdf" link="2_probability_distributions/betacdf.html" description="Fonction de répartition beta"/>
+        <keyword name="betafit" link="2_probability_distributions/betafit.html" description="Estimation des paramètres beta"/>
+        <keyword name="betainv" link="2_probability_distributions/betainv.html" description="Fonction de répartition inverse beta"/>
         <keyword name="betalike" link="2_probability_distributions/betalike.html" description="Oppose de la log-vraisemblance beta"/>
-        <keyword name="betapdf" link="2_probability_distributions/betapdf.html" description="Densite de probabilite beta"/>
-        <keyword name="betarnd" link="2_probability_distributions/betarnd.html" description="Nombres aleatoires beta"/>
+        <keyword name="betapdf" link="2_probability_distributions/betapdf.html" description="Densité de probabilité beta"/>
+        <keyword name="betarnd" link="2_probability_distributions/betarnd.html" description="Nombres aléatoires beta"/>
         <keyword name="betastat" link="2_probability_distributions/betastat.html" description="Moyenne et variance beta"/>
-        <keyword name="binocdf" link="2_probability_distributions/binocdf.html" description="Fonction de repartition binomiale"/>
-        <keyword name="binofit" link="2_probability_distributions/binofit.html" description="Estimation de probabilite binomiale"/>
-        <keyword name="binoinv" link="2_probability_distributions/binoinv.html" description="Fonction de repartition inverse binomiale"/>
+        <keyword name="binocdf" link="2_probability_distributions/binocdf.html" description="Fonction de répartition binomiale"/>
+        <keyword name="binofit" link="2_probability_distributions/binofit.html" description="Estimation de probabilité binomiale"/>
+        <keyword name="binoinv" link="2_probability_distributions/binoinv.html" description="Fonction de répartition inverse binomiale"/>
         <keyword name="binolike" link="2_probability_distributions/binolike.html" description="Oppose de la log-vraisemblance binomiale"/>
         <keyword name="binopdf" link="2_probability_distributions/binopdf.html" description="Fonction de masse binomiale"/>
-        <keyword name="binornd" link="2_probability_distributions/binornd.html" description="Nombres aleatoires binomiaux"/>
+        <keyword name="binornd" link="2_probability_distributions/binornd.html" description="Nombres aléatoires binomiaux"/>
         <keyword name="binostat" link="2_probability_distributions/binostat.html" description="Moyenne et variance binomiales"/>
-        <keyword name="chi2cdf" link="2_probability_distributions/chi2cdf.html" description="Fonction de repartition chi-square"/>
-        <keyword name="chi2inv" link="2_probability_distributions/chi2inv.html" description="Inverse de la fonction de repartition chi-square"/>
-        <keyword name="chi2pdf" link="2_probability_distributions/chi2pdf.html" description="Densite de probabilite chi-square"/>
-        <keyword name="chi2rnd" link="2_probability_distributions/chi2rnd.html" description="Nombres aleatoires khi deux"/>
+        <keyword name="chi2cdf" link="2_probability_distributions/chi2cdf.html" description="Fonction de répartition chi-square"/>
+        <keyword name="chi2inv" link="2_probability_distributions/chi2inv.html" description="Inverse de la fonction de répartition chi-square"/>
+        <keyword name="chi2pdf" link="2_probability_distributions/chi2pdf.html" description="Densité de probabilité chi-square"/>
+        <keyword name="chi2rnd" link="2_probability_distributions/chi2rnd.html" description="Nombres aléatoires khi deux"/>
         <keyword name="chi2stat" link="2_probability_distributions/chi2stat.html" description="Moyenne et variance du khi deux"/>
-        <keyword name="evcdf" link="2_probability_distributions/evcdf.html" description="Fonction de repartition de la loi extreme value"/>
-        <keyword name="evfit" link="2_probability_distributions/evfit.html" description="Estimation des parametres de la loi extreme value"/>
-        <keyword name="evinv" link="2_probability_distributions/evinv.html" description="Inverse de la fonction de repartition de la loi extreme value"/>
-        <keyword name="evlike" link="2_probability_distributions/evlike.html" description="Oppose de la log-vraisemblance de la loi extreme value"/>
-        <keyword name="evpdf" link="2_probability_distributions/evpdf.html" description="Fonction de densite de la loi extreme value"/>
-        <keyword name="evrnd" link="2_probability_distributions/evrnd.html" description="Nombres aleatoires de loi extreme value"/>
-        <keyword name="evstat" link="2_probability_distributions/evstat.html" description="Moyenne et variance de la loi extreme value"/>
-        <keyword name="expcdf" link="2_probability_distributions/expcdf.html" description="Fonction de repartition exponentielle"/>
+        <keyword name="evcdf" link="2_probability_distributions/evcdf.html" description="Fonction de répartition de la loi extrême value"/>
+        <keyword name="evfit" link="2_probability_distributions/evfit.html" description="Estimation des paramètres de la loi extrême value"/>
+        <keyword name="evinv" link="2_probability_distributions/evinv.html" description="Inverse de la fonction de répartition de la loi extrême value"/>
+        <keyword name="evlike" link="2_probability_distributions/evlike.html" description="Oppose de la log-vraisemblance de la loi extrême value"/>
+        <keyword name="evpdf" link="2_probability_distributions/evpdf.html" description="Fonction de densité de la loi extrême value"/>
+        <keyword name="evrnd" link="2_probability_distributions/evrnd.html" description="Nombres aléatoires de loi extrême value"/>
+        <keyword name="evstat" link="2_probability_distributions/evstat.html" description="Moyenne et variance de la loi extrême value"/>
+        <keyword name="expcdf" link="2_probability_distributions/expcdf.html" description="Fonction de répartition exponentielle"/>
         <keyword name="expfit" link="2_probability_distributions/expfit.html" description="Estimation de la moyenne exponentielle"/>
-        <keyword name="expinv" link="2_probability_distributions/expinv.html" description="Fonction de repartition inverse exponentielle"/>
+        <keyword name="expinv" link="2_probability_distributions/expinv.html" description="Fonction de répartition inverse exponentielle"/>
         <keyword name="explike" link="2_probability_distributions/explike.html" description="Oppose de la log-vraisemblance exponentielle"/>
-        <keyword name="exppdf" link="2_probability_distributions/exppdf.html" description="Densite de probabilite exponentielle"/>
-        <keyword name="exprnd" link="2_probability_distributions/exprnd.html" description="Nombres aleatoires exponentiels"/>
+        <keyword name="exppdf" link="2_probability_distributions/exppdf.html" description="Densité de probabilité exponentielle"/>
+        <keyword name="exprnd" link="2_probability_distributions/exprnd.html" description="Nombres aléatoires exponentiels"/>
         <keyword name="expstat" link="2_probability_distributions/expstat.html" description="Moyenne et variance exponentielles"/>
-        <keyword name="fcdf" link="2_probability_distributions/fcdf.html" description="Fonction de repartition F"/>
-        <keyword name="finv" link="2_probability_distributions/finv.html" description="Fonction de repartition inverse F"/>
-        <keyword name="fpdf" link="2_probability_distributions/fpdf.html" description="Densite de probabilite F"/>
-        <keyword name="frnd" link="2_probability_distributions/frnd.html" description="Nombres aleatoires F"/>
+        <keyword name="fcdf" link="2_probability_distributions/fcdf.html" description="Fonction de répartition F"/>
+        <keyword name="finv" link="2_probability_distributions/finv.html" description="Fonction de répartition inverse F"/>
+        <keyword name="fpdf" link="2_probability_distributions/fpdf.html" description="Densité de probabilité F"/>
+        <keyword name="frnd" link="2_probability_distributions/frnd.html" description="Nombres aléatoires F"/>
         <keyword name="fstat" link="2_probability_distributions/fstat.html" description="Moyenne et variance F"/>
-        <keyword name="gamcdf" link="2_probability_distributions/gamcdf.html" description="Fonction de repartition gamma"/>
-        <keyword name="gamfit" link="2_probability_distributions/gamfit.html" description="Estimations des parametres gamma"/>
-        <keyword name="gaminv" link="2_probability_distributions/gaminv.html" description="Fonction de repartition inverse gamma"/>
-        <keyword name="gamlike" link="2_probability_distributions/gamlike.html" description="Log-vraisemblance negative gamma"/>
-        <keyword name="gampdf" link="2_probability_distributions/gampdf.html" description="Densite de probabilite gamma"/>
-        <keyword name="gamrnd" link="2_probability_distributions/gamrnd.html" description="Nombres aleatoires gamma"/>
+        <keyword name="gamcdf" link="2_probability_distributions/gamcdf.html" description="Fonction de répartition gamma"/>
+        <keyword name="gamfit" link="2_probability_distributions/gamfit.html" description="Estimations des paramètres gamma"/>
+        <keyword name="gaminv" link="2_probability_distributions/gaminv.html" description="Fonction de répartition inverse gamma"/>
+        <keyword name="gamlike" link="2_probability_distributions/gamlike.html" description="Log-vraisemblance négative gamma"/>
+        <keyword name="gampdf" link="2_probability_distributions/gampdf.html" description="Densité de probabilité gamma"/>
+        <keyword name="gamrnd" link="2_probability_distributions/gamrnd.html" description="Nombres aléatoires gamma"/>
         <keyword name="gamstat" link="2_probability_distributions/gamstat.html" description="Moyenne et variance gamma"/>
-        <keyword name="geocdf" link="2_probability_distributions/geocdf.html" description="Fonction de repartition geometrique"/>
-        <keyword name="geofit" link="2_probability_distributions/geofit.html" description="Estimation de probabilite geometrique"/>
-        <keyword name="geoinv" link="2_probability_distributions/geoinv.html" description="Inverse de la fonction de repartition geometrique"/>
-        <keyword name="geolike" link="2_probability_distributions/geolike.html" description="Oppose de la log-vraisemblance geometrique"/>
-        <keyword name="geopdf" link="2_probability_distributions/geopdf.html" description="Probabilite de la loi geometrique"/>
-        <keyword name="geornd" link="2_probability_distributions/geornd.html" description="Nombres aleatoires geometriques"/>
-        <keyword name="geostat" link="2_probability_distributions/geostat.html" description="Moyenne et variance geometriques"/>
-        <keyword name="gevcdf" link="2_probability_distributions/gevcdf.html" description="Fonction de repartition de loi extreme generalisee"/>
-        <keyword name="gevfit" link="2_probability_distributions/gevfit.html" description="Estimation des parametres de la loi extreme generalisee"/>
-        <keyword name="gevinv" link="2_probability_distributions/gevinv.html" description="Inverse de repartition de loi extreme generalisee"/>
-        <keyword name="gevlike" link="2_probability_distributions/gevlike.html" description="Oppose de la log-vraisemblance de la loi extreme generalisee"/>
-        <keyword name="gevpdf" link="2_probability_distributions/gevpdf.html" description="Densite de probabilite de loi extreme generalisee"/>
-        <keyword name="gevrnd" link="2_probability_distributions/gevrnd.html" description="Nombres aleatoires de loi extreme generalisee"/>
-        <keyword name="gevstat" link="2_probability_distributions/gevstat.html" description="Moyenne et variance de loi extreme generalisee"/>
-        <keyword name="logncdf" link="2_probability_distributions/logncdf.html" description="Fonction de repartition lognormale"/>
-        <keyword name="lognfit" link="2_probability_distributions/lognfit.html" description="Estimations des parametres lognormaux"/>
-        <keyword name="logninv" link="2_probability_distributions/logninv.html" description="Inverse de repartition lognormale"/>
-        <keyword name="lognlike" link="2_probability_distributions/lognlike.html" description="Log-vraisemblance negative lognormale"/>
-        <keyword name="lognpdf" link="2_probability_distributions/lognpdf.html" description="Densite de probabilite lognormale"/>
-        <keyword name="lognrnd" link="2_probability_distributions/lognrnd.html" description="Nombres aleatoires lognormaux"/>
+        <keyword name="geocdf" link="2_probability_distributions/geocdf.html" description="Fonction de répartition géométrique"/>
+        <keyword name="geofit" link="2_probability_distributions/geofit.html" description="Estimation de probabilité géométrique"/>
+        <keyword name="geoinv" link="2_probability_distributions/geoinv.html" description="Inverse de la fonction de répartition géométrique"/>
+        <keyword name="geolike" link="2_probability_distributions/geolike.html" description="Oppose de la log-vraisemblance géométrique"/>
+        <keyword name="geopdf" link="2_probability_distributions/geopdf.html" description="Probabilité de la loi géométrique"/>
+        <keyword name="geornd" link="2_probability_distributions/geornd.html" description="Nombres aléatoires géométriques"/>
+        <keyword name="geostat" link="2_probability_distributions/geostat.html" description="Moyenne et variance géométriques"/>
+        <keyword name="gevcdf" link="2_probability_distributions/gevcdf.html" description="Fonction de répartition de loi extrême généralisée"/>
+        <keyword name="gevfit" link="2_probability_distributions/gevfit.html" description="Estimation des paramètres de la loi extrême généralisée"/>
+        <keyword name="gevinv" link="2_probability_distributions/gevinv.html" description="Inverse de répartition de loi extrême généralisée"/>
+        <keyword name="gevlike" link="2_probability_distributions/gevlike.html" description="Oppose de la log-vraisemblance de la loi extrême généralisée"/>
+        <keyword name="gevpdf" link="2_probability_distributions/gevpdf.html" description="Densité de probabilité de loi extrême généralisée"/>
+        <keyword name="gevrnd" link="2_probability_distributions/gevrnd.html" description="Nombres aléatoires de loi extrême généralisée"/>
+        <keyword name="gevstat" link="2_probability_distributions/gevstat.html" description="Moyenne et variance de loi extrême généralisée"/>
+        <keyword name="logncdf" link="2_probability_distributions/logncdf.html" description="Fonction de répartition lognormale"/>
+        <keyword name="lognfit" link="2_probability_distributions/lognfit.html" description="Estimations des paramètres lognormaux"/>
+        <keyword name="logninv" link="2_probability_distributions/logninv.html" description="Inverse de répartition lognormale"/>
+        <keyword name="lognlike" link="2_probability_distributions/lognlike.html" description="Log-vraisemblance négative lognormale"/>
+        <keyword name="lognpdf" link="2_probability_distributions/lognpdf.html" description="Densité de probabilité lognormale"/>
+        <keyword name="lognrnd" link="2_probability_distributions/lognrnd.html" description="Nombres aléatoires lognormaux"/>
         <keyword name="lognstat" link="2_probability_distributions/lognstat.html" description="Moyenne et variance lognormales"/>
-        <keyword name="nbincdf" link="2_probability_distributions/nbincdf.html" description="Fonction de repartition binomiale negative"/>
-        <keyword name="nbinfit" link="2_probability_distributions/nbinfit.html" description="Estimation des parametres binomiaux negatifs"/>
-        <keyword name="nbininv" link="2_probability_distributions/nbininv.html" description="Inverse de repartition binomiale negative"/>
-        <keyword name="nbinlike" link="2_probability_distributions/nbinlike.html" description="Oppose de la log-vraisemblance binomiale negative"/>
-        <keyword name="nbinpdf" link="2_probability_distributions/nbinpdf.html" description="Probabilites binomiales negatives"/>
-        <keyword name="nbinrnd" link="2_probability_distributions/nbinrnd.html" description="Nombres aleatoires binomiaux negatifs"/>
-        <keyword name="nbinstat" link="2_probability_distributions/nbinstat.html" description="Moyenne et variance binomiales negatives"/>
-        <keyword name="normcdf" link="2_probability_distributions/normcdf.html" description="Fonction de repartition normale"/>
-        <keyword name="normfit" link="2_probability_distributions/normfit.html" description="Estimation de la moyenne et de l'ecart type normaux"/>
-        <keyword name="norminv" link="2_probability_distributions/norminv.html" description="Inverse de la fonction de repartition normale"/>
+        <keyword name="nbincdf" link="2_probability_distributions/nbincdf.html" description="Fonction de répartition binomiale négative"/>
+        <keyword name="nbinfit" link="2_probability_distributions/nbinfit.html" description="Estimation des paramètres binomiaux négatifs"/>
+        <keyword name="nbininv" link="2_probability_distributions/nbininv.html" description="Inverse de répartition binomiale négative"/>
+        <keyword name="nbinlike" link="2_probability_distributions/nbinlike.html" description="Oppose de la log-vraisemblance binomiale négative"/>
+        <keyword name="nbinpdf" link="2_probability_distributions/nbinpdf.html" description="Probabilités binomiales négatives"/>
+        <keyword name="nbinrnd" link="2_probability_distributions/nbinrnd.html" description="Nombres aléatoires binomiaux négatifs"/>
+        <keyword name="nbinstat" link="2_probability_distributions/nbinstat.html" description="Moyenne et variance binomiales négatives"/>
+        <keyword name="normcdf" link="2_probability_distributions/normcdf.html" description="Fonction de répartition normale"/>
+        <keyword name="normfit" link="2_probability_distributions/normfit.html" description="Estimation de la moyenne et de l'écart type normaux"/>
+        <keyword name="norminv" link="2_probability_distributions/norminv.html" description="Inverse de la fonction de répartition normale"/>
         <keyword name="normlike" link="2_probability_distributions/normlike.html" description="Oppose de la log-vraisemblance normale"/>
         <keyword name="normpdf" link="2_probability_distributions/normpdf.html" description="Densité de probabilité normale"/>
-        <keyword name="normrnd" link="2_probability_distributions/normrnd.html" description="Nombres aleatoires normaux"/>
+        <keyword name="normrnd" link="2_probability_distributions/normrnd.html" description="Nombres aléatoires normaux"/>
         <keyword name="normstat" link="2_probability_distributions/normstat.html" description="Moyenne et variance normales"/>
-        <keyword name="poisscdf" link="2_probability_distributions/poisscdf.html" description="Fonction de repartition de Poisson"/>
+        <keyword name="poisscdf" link="2_probability_distributions/poisscdf.html" description="Fonction de répartition de Poisson"/>
         <keyword name="poissfit" link="2_probability_distributions/poissfit.html" description="Estimation du taux de Poisson"/>
-        <keyword name="poissinv" link="2_probability_distributions/poissinv.html" description="Fonction de repartition inverse de Poisson"/>
+        <keyword name="poissinv" link="2_probability_distributions/poissinv.html" description="Fonction de répartition inverse de Poisson"/>
         <keyword name="poisslike" link="2_probability_distributions/poisslike.html" description="Oppose de la log-vraisemblance de Poisson"/>
         <keyword name="poisspdf" link="2_probability_distributions/poisspdf.html" description="Fonction de masse de Poisson"/>
-        <keyword name="poissrnd" link="2_probability_distributions/poissrnd.html" description="Nombres aleatoires de Poisson"/>
+        <keyword name="poissrnd" link="2_probability_distributions/poissrnd.html" description="Nombres aléatoires de Poisson"/>
         <keyword name="poissstat" link="2_probability_distributions/poissstat.html" description="Moyenne et variance Poisson"/>
-        <keyword name="randsample" link="2_probability_distributions/randsample.html" description="Echantillon aleatoire depuis une population."/>
-        <keyword name="raylcdf" link="2_probability_distributions/raylcdf.html" description="Fonction de repartition Rayleigh"/>
-        <keyword name="raylfit" link="2_probability_distributions/raylfit.html" description="Estimation de l'echelle Rayleigh"/>
-        <keyword name="raylinv" link="2_probability_distributions/raylinv.html" description="Inverse de repartition Rayleigh"/>
-        <keyword name="rayllike" link="2_probability_distributions/rayllike.html" description="Log-vraisemblance negative Rayleigh"/>
-        <keyword name="raylpdf" link="2_probability_distributions/raylpdf.html" description="Densite de probabilite Rayleigh"/>
-        <keyword name="raylrnd" link="2_probability_distributions/raylrnd.html" description="Nombres aleatoires Rayleigh"/>
+        <keyword name="randsample" link="2_probability_distributions/randsample.html" description="Échantillon aléatoire depuis une population."/>
+        <keyword name="raylcdf" link="2_probability_distributions/raylcdf.html" description="Fonction de répartition Rayleigh"/>
+        <keyword name="raylfit" link="2_probability_distributions/raylfit.html" description="Estimation de l'échelle Rayleigh"/>
+        <keyword name="raylinv" link="2_probability_distributions/raylinv.html" description="Inverse de répartition Rayleigh"/>
+        <keyword name="rayllike" link="2_probability_distributions/rayllike.html" description="Log-vraisemblance négative Rayleigh"/>
+        <keyword name="raylpdf" link="2_probability_distributions/raylpdf.html" description="Densité de probabilité Rayleigh"/>
+        <keyword name="raylrnd" link="2_probability_distributions/raylrnd.html" description="Nombres aléatoires Rayleigh"/>
         <keyword name="raylstat" link="2_probability_distributions/raylstat.html" description="Moyenne et variance Rayleigh"/>
-        <keyword name="tcdf" link="2_probability_distributions/tcdf.html" description="Fonction de repartition de Student t"/>
-        <keyword name="tinv" link="2_probability_distributions/tinv.html" description="Fonction de repartition inverse de Student t"/>
-        <keyword name="tpdf" link="2_probability_distributions/tpdf.html" description="Densite de probabilite de Student t"/>
-        <keyword name="trnd" link="2_probability_distributions/trnd.html" description="Nombres aleatoires Student t"/>
+        <keyword name="tcdf" link="2_probability_distributions/tcdf.html" description="Fonction de répartition de Student t"/>
+        <keyword name="tinv" link="2_probability_distributions/tinv.html" description="Fonction de répartition inverse de Student t"/>
+        <keyword name="tpdf" link="2_probability_distributions/tpdf.html" description="Densité de probabilité de Student t"/>
+        <keyword name="trnd" link="2_probability_distributions/trnd.html" description="Nombres aléatoires Student t"/>
         <keyword name="tstat" link="2_probability_distributions/tstat.html" description="Moyenne et variance Student t"/>
-        <keyword name="unidcdf" link="2_probability_distributions/unidcdf.html" description="Fonction de repartition uniforme discrete"/>
+        <keyword name="unidcdf" link="2_probability_distributions/unidcdf.html" description="Fonction de répartition uniforme discrète"/>
         <keyword name="unidfit" link="2_probability_distributions/unidfit.html" description="Estimation du maximum uniforme discret"/>
-        <keyword name="unidinv" link="2_probability_distributions/unidinv.html" description="Inverse de repartition uniforme discrete"/>
-        <keyword name="unidlike" link="2_probability_distributions/unidlike.html" description="Oppose de la log-vraisemblance uniforme discrete"/>
-        <keyword name="unidpdf" link="2_probability_distributions/unidpdf.html" description="Probabilites de loi uniforme discrete"/>
-        <keyword name="unidrnd" link="2_probability_distributions/unidrnd.html" description="Nombres aleatoires uniformes discrets"/>
-        <keyword name="unidstat" link="2_probability_distributions/unidstat.html" description="Moyenne et variance uniformes discretes"/>
-        <keyword name="unifcdf" link="2_probability_distributions/unifcdf.html" description="Fonction de repartition uniforme continue"/>
-        <keyword name="unifinv" link="2_probability_distributions/unifinv.html" description="Fonction de repartition inverse uniforme continue"/>
-        <keyword name="unifit" link="2_probability_distributions/unifit.html" description="Estimations des parametres uniformes continus"/>
+        <keyword name="unidinv" link="2_probability_distributions/unidinv.html" description="Inverse de répartition uniforme discrète"/>
+        <keyword name="unidlike" link="2_probability_distributions/unidlike.html" description="Oppose de la log-vraisemblance uniforme discrète"/>
+        <keyword name="unidpdf" link="2_probability_distributions/unidpdf.html" description="Probabilités de loi uniforme discrète"/>
+        <keyword name="unidrnd" link="2_probability_distributions/unidrnd.html" description="Nombres aléatoires uniformes discrets"/>
+        <keyword name="unidstat" link="2_probability_distributions/unidstat.html" description="Moyenne et variance uniformes discrètes"/>
+        <keyword name="unifcdf" link="2_probability_distributions/unifcdf.html" description="Fonction de répartition uniforme continue"/>
+        <keyword name="unifinv" link="2_probability_distributions/unifinv.html" description="Fonction de répartition inverse uniforme continue"/>
+        <keyword name="unifit" link="2_probability_distributions/unifit.html" description="Estimations des paramètres uniformes continus"/>
         <keyword name="uniflike" link="2_probability_distributions/uniflike.html" description="Oppose de la log-vraisemblance uniforme continue"/>
-        <keyword name="unifpdf" link="2_probability_distributions/unifpdf.html" description="Densite de probabilite uniforme continue"/>
-        <keyword name="unifrnd" link="2_probability_distributions/unifrnd.html" description="Nombres aleatoires uniformes continus"/>
+        <keyword name="unifpdf" link="2_probability_distributions/unifpdf.html" description="Densité de probabilité uniforme continue"/>
+        <keyword name="unifrnd" link="2_probability_distributions/unifrnd.html" description="Nombres aléatoires uniformes continus"/>
         <keyword name="unifstat" link="2_probability_distributions/unifstat.html" description="Moyenne et variance uniformes continues"/>
-        <keyword name="wblcdf" link="2_probability_distributions/wblcdf.html" description="Fonction de repartition Weibull"/>
-        <keyword name="wblfit" link="2_probability_distributions/wblfit.html" description="Estimation des parametres de la loi Weibull"/>
-        <keyword name="wblinv" link="2_probability_distributions/wblinv.html" description="Inverse de la fonction de repartition Weibull"/>
+        <keyword name="wblcdf" link="2_probability_distributions/wblcdf.html" description="Fonction de répartition Weibull"/>
+        <keyword name="wblfit" link="2_probability_distributions/wblfit.html" description="Estimation des paramètres de la loi Weibull"/>
+        <keyword name="wblinv" link="2_probability_distributions/wblinv.html" description="Inverse de la fonction de répartition Weibull"/>
         <keyword name="wbllike" link="2_probability_distributions/wbllike.html" description="Oppose de la log-vraisemblance de la loi Weibull"/>
-        <keyword name="wblpdf" link="2_probability_distributions/wblpdf.html" description="Densite de probabilite Weibull"/>
-        <keyword name="wblrnd" link="2_probability_distributions/wblrnd.html" description="Nombres aleatoires Weibull"/>
+        <keyword name="wblpdf" link="2_probability_distributions/wblpdf.html" description="Densité de probabilité Weibull"/>
+        <keyword name="wblrnd" link="2_probability_distributions/wblrnd.html" description="Nombres aléatoires Weibull"/>
         <keyword name="wblstat" link="2_probability_distributions/wblstat.html" description="Moyenne et variance Weibull"/>
       </section>
-      <section name="Tests d hypotheses">
+      <section name="Tests d hypothèses">
         <chapter_description>
-    <p>Tests statistiques pour ajustement de distribution, position, variance, rangs, independance et comparaisons.</p>
+    <p>Tests statistiques pour ajustement de distribution, position, variance, rangs, indépendance et comparaisons.</p>
   </chapter_description>
         <keyword name="adtest" link="3_hypothesis_tests/adtest.html" description="Test d'adequation d'Anderson-Darling."/>
-        <keyword name="ansaribradley" link="3_hypothesis_tests/ansaribradley.html" description="Test d'Ansari-Bradley pour dispersion egale."/>
-        <keyword name="chi2gof" link="3_hypothesis_tests/chi2gof.html" description="Test d'adequation du chi-carre."/>
+        <keyword name="ansaribradley" link="3_hypothesis_tests/ansaribradley.html" description="Test d'Ansari-Bradley pour dispersion égale."/>
+        <keyword name="chi2gof" link="3_hypothesis_tests/chi2gof.html" description="Test d'adequation du chi-carré."/>
         <keyword name="fishertest" link="3_hypothesis_tests/fishertest.html" description="Test exact de Fisher pour un tableau 2 par 2."/>
-        <keyword name="friedman" link="3_hypothesis_tests/friedman.html" description="Test de Friedman pour donnees en blocs."/>
-        <keyword name="fsrftest" link="3_hypothesis_tests/fsrftest.html" description="Classement des predicteurs avec des tests F de regression univaries."/>
-        <keyword name="jbtest" link="3_hypothesis_tests/jbtest.html" description="Test de normalite de Jarque-Bera."/>
+        <keyword name="friedman" link="3_hypothesis_tests/friedman.html" description="Test de Friedman pour données en blocs."/>
+        <keyword name="fsrftest" link="3_hypothesis_tests/fsrftest.html" description="Classement des prédicteurs avec des tests F de régression univaries."/>
+        <keyword name="jbtest" link="3_hypothesis_tests/jbtest.html" description="Test de normalité de Jarque-Bera."/>
         <keyword name="kruskalwallis" link="3_hypothesis_tests/kruskalwallis.html" description="Analyse de variance de Kruskal-Wallis par rangs."/>
-        <keyword name="kstest" link="3_hypothesis_tests/kstest.html" description="Test de Kolmogorov-Smirnov a un echantillon"/>
-        <keyword name="kstest2" link="3_hypothesis_tests/kstest2.html" description="Test de Kolmogorov-Smirnov a deux echantillons"/>
+        <keyword name="kstest" link="3_hypothesis_tests/kstest.html" description="Test de Kolmogorov-Smirnov a un échantillon"/>
+        <keyword name="kstest2" link="3_hypothesis_tests/kstest2.html" description="Test de Kolmogorov-Smirnov a deux échantillons"/>
         <keyword name="lillietest" link="3_hypothesis_tests/lillietest.html" description="Test d'adequation de Lilliefors."/>
         <keyword name="ranksum" link="3_hypothesis_tests/ranksum.html" description="Test de somme des rangs de Wilcoxon."/>
         <keyword name="runstest" link="3_hypothesis_tests/runstest.html" description="Test des runs pour le hasard."/>
         <keyword name="signrank" link="3_hypothesis_tests/signrank.html" description="Test des rangs signes de Wilcoxon."/>
         <keyword name="signtest" link="3_hypothesis_tests/signtest.html" description="Test des signes."/>
-        <keyword name="ttest" link="3_hypothesis_tests/ttest.html" description="Test t a un echantillon ou apparie"/>
-        <keyword name="ttest2" link="3_hypothesis_tests/ttest2.html" description="Test t a deux echantillons"/>
+        <keyword name="ttest" link="3_hypothesis_tests/ttest.html" description="Test t a un échantillon ou apparie"/>
+        <keyword name="ttest2" link="3_hypothesis_tests/ttest2.html" description="Test t a deux échantillons"/>
         <keyword name="vartest" link="3_hypothesis_tests/vartest.html" description="Test du chi-square pour une variance"/>
-        <keyword name="vartest2" link="3_hypothesis_tests/vartest2.html" description="Test F pour egalite des variances"/>
-        <keyword name="ztest" link="3_hypothesis_tests/ztest.html" description="Test z pour une moyenne avec ecart type connu"/>
+        <keyword name="vartest2" link="3_hypothesis_tests/vartest2.html" description="Test F pour égalité des variances"/>
+        <keyword name="ztest" link="3_hypothesis_tests/ztest.html" description="Test z pour une moyenne avec écart type connu"/>
       </section>
       <section name="ANOVA">
         <chapter_description>
@@ -211,114 +213,114 @@
         <keyword name="anova1" link="4_anova/anova1.html" description="Analyse de variance a un facteur."/>
         <keyword name="anova2" link="4_anova/anova2.html" description="Analyse de variance a deux facteurs."/>
       </section>
-      <section name="Regression">
+      <section name="Régression">
         <chapter_description>
-    <p>Fonctions de regression, correlation et prediction supervisee.</p>
+    <p>Fonctions de régression, corrélation et prédiction supervisée.</p>
   </chapter_description>
-        <keyword name="GeneralizedLinearModel" link="5_regression/GeneralizedLinearModel.html" description="Modele de regression lineaire generalisee."/>
-        <keyword name="LinearModel" link="5_regression/LinearModel.html" description="Modele de regression lineaire."/>
-        <keyword name="RegressionEnsemble" link="5_regression/RegressionEnsemble.html" description="Modele d'ensemble pour la regression."/>
-        <keyword name="RegressionSVM" link="5_regression/RegressionSVM.html" description="Modele de regression par machine a vecteurs de support."/>
-        <keyword name="RegressionTree" link="5_regression/RegressionTree.html" description="Modele d'arbre de regression."/>
-        <keyword name="canoncorr" link="5_regression/canoncorr.html" description="Analyse de correlation canonique."/>
-        <keyword name="compact" link="5_regression/compact.html" description="Retourne un modele predictif compact."/>
-        <keyword name="fitensemble" link="5_regression/fitensemble.html" description="Ajuste un modele d'ensemble avec la syntaxe historique."/>
-        <keyword name="fitglm" link="5_regression/fitglm.html" description="Ajuste un modele de regression lineaire generalise."/>
-        <keyword name="fitlm" link="5_regression/fitlm.html" description="Ajuste un modele de regression lineaire."/>
-        <keyword name="fitrensemble" link="5_regression/fitrensemble.html" description="Ajuste un modele de regression d'ensemble."/>
-        <keyword name="fitrknn" link="5_regression/fitrknn.html" description="Ajuste un modele de regression par k plus proches voisins."/>
-        <keyword name="fitrsvm" link="5_regression/fitrsvm.html" description="Ajuste un modele de regression par machine a vecteurs de support."/>
-        <keyword name="fitrtree" link="5_regression/fitrtree.html" description="Ajuste un arbre de regression."/>
-        <keyword name="lasso" link="5_regression/lasso.html" description="Regularisation lasso et elastic net pour modeles lineaires."/>
-        <keyword name="partialcorr" link="5_regression/partialcorr.html" description="Coefficients de correlation partielle lineaire ou de rang."/>
-        <keyword name="partialcorri" link="5_regression/partialcorri.html" description="Coefficients de correlation partielle ajustes sur des variables internes."/>
+        <keyword name="GeneralizedLinearModel" link="5_regression/GeneralizedLinearModel.html" description="Modèle de régression linéaire généralisée."/>
+        <keyword name="LinearModel" link="5_regression/LinearModel.html" description="Modèle de régression linéaire."/>
+        <keyword name="RegressionEnsemble" link="5_regression/RegressionEnsemble.html" description="Modèle d'ensemble pour la régression."/>
+        <keyword name="RegressionSVM" link="5_regression/RegressionSVM.html" description="Modèle de régression par machine a vecteurs de support."/>
+        <keyword name="RegressionTree" link="5_regression/RegressionTree.html" description="Modèle d'arbre de régression."/>
+        <keyword name="canoncorr" link="5_regression/canoncorr.html" description="Analyse de corrélation canonique."/>
+        <keyword name="compact" link="5_regression/compact.html" description="Retourne un modèle predictif compact."/>
+        <keyword name="fitensemble" link="5_regression/fitensemble.html" description="Ajuste un modèle d'ensemble avec la syntaxe historique."/>
+        <keyword name="fitglm" link="5_regression/fitglm.html" description="Ajuste un modèle de régression linéaire generalise."/>
+        <keyword name="fitlm" link="5_regression/fitlm.html" description="Ajuste un modèle de régression linéaire."/>
+        <keyword name="fitrensemble" link="5_regression/fitrensemble.html" description="Ajuste un modèle de régression d'ensemble."/>
+        <keyword name="fitrknn" link="5_regression/fitrknn.html" description="Ajuste un modèle de régression par k plus proches voisins."/>
+        <keyword name="fitrsvm" link="5_regression/fitrsvm.html" description="Ajuste un modèle de régression par machine a vecteurs de support."/>
+        <keyword name="fitrtree" link="5_regression/fitrtree.html" description="Ajuste un arbre de régression."/>
+        <keyword name="lasso" link="5_regression/lasso.html" description="Régularisation lasso et elastic net pour modèles linéaires."/>
+        <keyword name="partialcorr" link="5_regression/partialcorr.html" description="Coefficients de corrélation partielle linéaire ou de rang."/>
+        <keyword name="partialcorri" link="5_regression/partialcorri.html" description="Coefficients de corrélation partielle ajustés sur des variables internes."/>
         <keyword name="predict" link="5_regression/predict.html" description="Prédire des réponses ou des étiquettes de classe à partir d'un modèle ajusté."/>
-        <keyword name="regress" link="5_regression/regress.html" description="Regression lineaire multiple."/>
-        <keyword name="regstats" link="5_regression/regstats.html" description="Statistiques de diagnostic de regression."/>
-        <keyword name="ridge" link="5_regression/ridge.html" description="Regression ridge."/>
-        <keyword name="robustfit" link="5_regression/robustfit.html" description="Regression lineaire robuste."/>
+        <keyword name="regress" link="5_regression/regress.html" description="Régression linéaire multiple."/>
+        <keyword name="regstats" link="5_regression/regstats.html" description="Statistiques de diagnostic de régression."/>
+        <keyword name="ridge" link="5_regression/ridge.html" description="Régression ridge."/>
+        <keyword name="robustfit" link="5_regression/robustfit.html" description="Régression linéaire robuste."/>
       </section>
       <section name="Classification">
         <chapter_description>
-    <p>Fonctions de modeles de classification et aides pour donnees groupees.</p>
+    <p>Fonctions de modèles de classification et aides pour données groupées.</p>
   </chapter_description>
-        <keyword name="ClassificationDiscriminant" link="6_classification/ClassificationDiscriminant.html" description="Modele de classification par analyse discriminante."/>
-        <keyword name="ClassificationECOC" link="6_classification/ClassificationECOC.html" description="Modele de classification par codes correcteurs d'erreurs."/>
-        <keyword name="ClassificationEnsemble" link="6_classification/ClassificationEnsemble.html" description="Modele d'ensemble pour la classification."/>
-        <keyword name="ClassificationKNN" link="6_classification/ClassificationKNN.html" description="Modele de classification par k plus proches voisins."/>
-        <keyword name="ClassificationNaiveBayes" link="6_classification/ClassificationNaiveBayes.html" description="Modele de classification naive Bayes."/>
-        <keyword name="ClassificationSVM" link="6_classification/ClassificationSVM.html" description="Modele de classification par machine a vecteurs de support."/>
-        <keyword name="ClassificationTree" link="6_classification/ClassificationTree.html" description="Modele d'arbre de classification."/>
-        <keyword name="dummyvar" link="6_classification/dummyvar.html" description="Cree des variables indicatrices depuis des variables de groupe."/>
+        <keyword name="ClassificationDiscriminant" link="6_classification/ClassificationDiscriminant.html" description="Modèle de classification par analyse discriminante."/>
+        <keyword name="ClassificationECOC" link="6_classification/ClassificationECOC.html" description="Modèle de classification par codes correcteurs d'erreurs."/>
+        <keyword name="ClassificationEnsemble" link="6_classification/ClassificationEnsemble.html" description="Modèle d'ensemble pour la classification."/>
+        <keyword name="ClassificationKNN" link="6_classification/ClassificationKNN.html" description="Modèle de classification par k plus proches voisins."/>
+        <keyword name="ClassificationNaiveBayes" link="6_classification/ClassificationNaiveBayes.html" description="Modèle de classification naive Bayes."/>
+        <keyword name="ClassificationSVM" link="6_classification/ClassificationSVM.html" description="Modèle de classification par machine a vecteurs de support."/>
+        <keyword name="ClassificationTree" link="6_classification/ClassificationTree.html" description="Modèle d'arbre de classification."/>
+        <keyword name="dummyvar" link="6_classification/dummyvar.html" description="Crée des variables indicatrices depuis des variables de groupe."/>
         <keyword name="fitcdiscr" link="6_classification/fitcdiscr.html" description="Ajuste un classifieur par analyse discriminante."/>
         <keyword name="fitcecoc" link="6_classification/fitcecoc.html" description="Ajuste un classifieur multiclasses par codes correcteurs d'erreurs."/>
         <keyword name="fitcensemble" link="6_classification/fitcensemble.html" description="Ajuste un classifieur d'ensemble."/>
         <keyword name="fitcknn" link="6_classification/fitcknn.html" description="Ajuste un classifieur par k plus proches voisins."/>
         <keyword name="fitcnb" link="6_classification/fitcnb.html" description="Ajuste un classifieur naive Bayes."/>
         <keyword name="fitcsvm" link="6_classification/fitcsvm.html" description="Ajuste un classifieur binaire par machine a vecteurs de support."/>
-        <keyword name="fitctree" link="6_classification/fitctree.html" description="Ajuste un arbre de decision de classification."/>
-        <keyword name="grp2idx" link="6_classification/grp2idx.html" description="Cree un vecteur d'indices depuis une variable de groupe."/>
+        <keyword name="fitctree" link="6_classification/fitctree.html" description="Ajuste un arbre de décision de classification."/>
+        <keyword name="grp2idx" link="6_classification/grp2idx.html" description="Crée un vecteur d'indices depuis une variable de groupe."/>
       </section>
-      <section name="Regroupement et detection d anomalies">
+      <section name="Regroupement et détection d anomalies">
         <chapter_description>
-    <p>Fonctions d apprentissage non supervise, recherche de plus proches voisins, gestion des valeurs aberrantes et modeles de sequences.</p>
+    <p>Fonctions d apprentissage non supervise, recherche de plus proches voisins, gestion des valeurs aberrantes et modèles de séquences.</p>
   </chapter_description>
         <keyword name="KDTreeSearcher" link="7_clustering_anomaly_detection/KDTreeSearcher.html" description="Objet de recherche de plus proches voisins."/>
-        <keyword name="cluster" link="7_clustering_anomaly_detection/cluster.html" description="Construire des classes depuis un arbre hierarchique."/>
-        <keyword name="clusterdata" link="7_clustering_anomaly_detection/clusterdata.html" description="Regrouper les observations depuis les donnees."/>
-        <keyword name="dbscan" link="7_clustering_anomaly_detection/dbscan.html" description="Regroupement spatial fonde sur la densite."/>
-        <keyword name="dendrogram" link="7_clustering_anomaly_detection/dendrogram.html" description="Trace d'un dendrogramme pour un arbre de classification hierarchique."/>
-        <keyword name="evalclusters" link="7_clustering_anomaly_detection/evalclusters.html" description="Evaluer des solutions de clustering."/>
-        <keyword name="filloutliers" link="7_clustering_anomaly_detection/filloutliers.html" description="Detecte et remplace les valeurs aberrantes dans des donnees numeriques."/>
-        <keyword name="fitgmdist" link="7_clustering_anomaly_detection/fitgmdist.html" description="Ajuster une distribution de melange gaussien."/>
-        <keyword name="gmdistribution" link="7_clustering_anomaly_detection/gmdistribution.html" description="Distribution de melange gaussien."/>
-        <keyword name="grpstats" link="7_clustering_anomaly_detection/grpstats.html" description="Statistiques de synthese par groupe."/>
-        <keyword name="hmmdecode" link="7_clustering_anomaly_detection/hmmdecode.html" description="Probabilites posterieures des etats d'un modele de Markov cache discret."/>
-        <keyword name="hmmestimate" link="7_clustering_anomaly_detection/hmmestimate.html" description="Estime les probabilites d'un modele de Markov cache discret avec etats connus."/>
-        <keyword name="hmmgenerate" link="7_clustering_anomaly_detection/hmmgenerate.html" description="Genere une sequence de Markov cachee discrete."/>
-        <keyword name="hmmtrain" link="7_clustering_anomaly_detection/hmmtrain.html" description="Entraine un modele de Markov cache discret."/>
-        <keyword name="hmmviterbi" link="7_clustering_anomaly_detection/hmmviterbi.html" description="Chemin d'etats le plus probable pour un modele de Markov cache discret."/>
-        <keyword name="isoutlier" link="7_clustering_anomaly_detection/isoutlier.html" description="Detecte les valeurs aberrantes dans des donnees numeriques."/>
+        <keyword name="cluster" link="7_clustering_anomaly_detection/cluster.html" description="Construire des classes depuis un arbre hiérarchique."/>
+        <keyword name="clusterdata" link="7_clustering_anomaly_detection/clusterdata.html" description="Regrouper les observations depuis les données."/>
+        <keyword name="dbscan" link="7_clustering_anomaly_detection/dbscan.html" description="Regroupement spatial fonde sur la densité."/>
+        <keyword name="dendrogram" link="7_clustering_anomaly_detection/dendrogram.html" description="Trace d'un dendrogramme pour un arbre de classification hiérarchique."/>
+        <keyword name="evalclusters" link="7_clustering_anomaly_detection/evalclusters.html" description="Évaluer des solutions de clustering."/>
+        <keyword name="filloutliers" link="7_clustering_anomaly_detection/filloutliers.html" description="Détecte et remplace les valeurs aberrantes dans des données numériques."/>
+        <keyword name="fitgmdist" link="7_clustering_anomaly_detection/fitgmdist.html" description="Ajuster une distribution de mélange gaussien."/>
+        <keyword name="gmdistribution" link="7_clustering_anomaly_detection/gmdistribution.html" description="Distribution de mélange gaussien."/>
+        <keyword name="grpstats" link="7_clustering_anomaly_detection/grpstats.html" description="Statistiques de synthèse par groupe."/>
+        <keyword name="hmmdecode" link="7_clustering_anomaly_detection/hmmdecode.html" description="Probabilités posterieures des états d'un modèle de Markov cache discret."/>
+        <keyword name="hmmestimate" link="7_clustering_anomaly_detection/hmmestimate.html" description="Estime les probabilités d'un modèle de Markov cache discret avec états connus."/>
+        <keyword name="hmmgenerate" link="7_clustering_anomaly_detection/hmmgenerate.html" description="Génère une séquence de Markov cachée discrète."/>
+        <keyword name="hmmtrain" link="7_clustering_anomaly_detection/hmmtrain.html" description="Entraîne un modèle de Markov cache discret."/>
+        <keyword name="hmmviterbi" link="7_clustering_anomaly_detection/hmmviterbi.html" description="Chemin d'états le plus probable pour un modèle de Markov cache discret."/>
+        <keyword name="isoutlier" link="7_clustering_anomaly_detection/isoutlier.html" description="Détecte les valeurs aberrantes dans des données numériques."/>
         <keyword name="kmeans" link="7_clustering_anomaly_detection/kmeans.html" description="Classification k-means."/>
-        <keyword name="kmedoids" link="7_clustering_anomaly_detection/kmedoids.html" description="Partitionner des donnees en groupes avec des medoides."/>
+        <keyword name="kmedoids" link="7_clustering_anomaly_detection/kmedoids.html" description="Partitionner des données en groupes avec des médoïdes."/>
         <keyword name="knnsearch" link="7_clustering_anomaly_detection/knnsearch.html" description="Trouver les k plus proches voisins."/>
-        <keyword name="linkage" link="7_clustering_anomaly_detection/linkage.html" description="Arbre de classification hierarchique ascendante."/>
-        <keyword name="mahal" link="7_clustering_anomaly_detection/mahal.html" description="Distance de Mahalanobis au carre vers des echantillons de reference."/>
+        <keyword name="linkage" link="7_clustering_anomaly_detection/linkage.html" description="Arbre de classification hiérarchique ascendante."/>
+        <keyword name="mahal" link="7_clustering_anomaly_detection/mahal.html" description="Distance de Mahalanobis au carré vers des échantillons de référence."/>
         <keyword name="pdist" link="7_clustering_anomaly_detection/pdist.html" description="Distances deux a deux entre observations."/>
         <keyword name="pdist2" link="7_clustering_anomaly_detection/pdist2.html" description="Distances deux a deux entre deux ensembles d'observations."/>
-        <keyword name="rangesearch" link="7_clustering_anomaly_detection/rangesearch.html" description="Trouver tous les voisins dans une distance donnee."/>
-        <keyword name="rmoutliers" link="7_clustering_anomaly_detection/rmoutliers.html" description="Detecte et supprime les valeurs aberrantes de donnees numeriques."/>
-        <keyword name="silhouette" link="7_clustering_anomaly_detection/silhouette.html" description="Valeurs silhouette pour des donnees groupees."/>
+        <keyword name="rangesearch" link="7_clustering_anomaly_detection/rangesearch.html" description="Trouver tous les voisins dans une distance donnée."/>
+        <keyword name="rmoutliers" link="7_clustering_anomaly_detection/rmoutliers.html" description="Détecte et supprime les valeurs aberrantes de données numériques."/>
+        <keyword name="silhouette" link="7_clustering_anomaly_detection/silhouette.html" description="Valeurs silhouette pour des données groupées."/>
         <keyword name="spectralcluster" link="7_clustering_anomaly_detection/spectralcluster.html" description="Clustering spectral."/>
-        <keyword name="squareform" link="7_clustering_anomaly_detection/squareform.html" description="Convertir entre vecteur de distances condense et matrice carree de distances."/>
+        <keyword name="squareform" link="7_clustering_anomaly_detection/squareform.html" description="Convertir entre vecteur de distances condense et matrice carrée de distances."/>
       </section>
-      <section name="Reduction de dimension et selection de variables">
+      <section name="Réduction de dimension et sélection de variables">
         <chapter_description>
-    <p>Fonctions de reduction de dimension, analyse factorielle, classement de variables et representations de faible rang.</p>
+    <p>Fonctions de réduction de dimension, analyse factorielle, classement de variables et représentations de faible rang.</p>
   </chapter_description>
         <keyword name="cmdscale" link="8_dimension_reduction_feature_selection/cmdscale.html" description="Positionnement multidimensionnel classique."/>
         <keyword name="factoran" link="8_dimension_reduction_feature_selection/factoran.html" description="Analyse factorielle."/>
         <keyword name="mdscale" link="8_dimension_reduction_feature_selection/mdscale.html" description="Positionnement multidimensionnel non classique."/>
-        <keyword name="nnmf" link="8_dimension_reduction_feature_selection/nnmf.html" description="Factorisation de matrice non negative."/>
-        <keyword name="pca" link="8_dimension_reduction_feature_selection/pca.html" description="Analyse en composantes principales de donnees brutes."/>
+        <keyword name="nnmf" link="8_dimension_reduction_feature_selection/nnmf.html" description="Factorisation de matrice non négative."/>
+        <keyword name="pca" link="8_dimension_reduction_feature_selection/pca.html" description="Analyse en composantes principales de données brutes."/>
         <keyword name="pcacov" link="8_dimension_reduction_feature_selection/pcacov.html" description="Analyse en composantes principales sur une matrice de covariance."/>
-        <keyword name="pcares" link="8_dimension_reduction_feature_selection/pcares.html" description="Residus d'une analyse en composantes principales."/>
+        <keyword name="pcares" link="8_dimension_reduction_feature_selection/pcares.html" description="Résidus d'une analyse en composantes principales."/>
         <keyword name="ppca" link="8_dimension_reduction_feature_selection/ppca.html" description="Analyse en composantes principales probabiliste."/>
-        <keyword name="relieff" link="8_dimension_reduction_feature_selection/relieff.html" description="Classement d'importance des predicteurs avec ReliefF."/>
+        <keyword name="relieff" link="8_dimension_reduction_feature_selection/relieff.html" description="Classement d'importance des prédicteurs avec ReliefF."/>
         <keyword name="rotatefactors" link="8_dimension_reduction_feature_selection/rotatefactors.html" description="Rotation de charges factorielles."/>
-        <keyword name="sequentialfs" link="8_dimension_reduction_feature_selection/sequentialfs.html" description="Selection sequentielle de variables avec un critere utilisateur."/>
+        <keyword name="sequentialfs" link="8_dimension_reduction_feature_selection/sequentialfs.html" description="Sélection séquentielle de variables avec un critère utilisateur."/>
       </section>
-      <section name="Plans d experiences">
+      <section name="Plans d expériences">
         <chapter_description>
-    <p>Fonctions pour plans d experiences et configuration de modeles.</p>
+    <p>Fonctions pour plans d expériences et configuration de modèles.</p>
   </chapter_description>
-        <keyword name="candexch" link="9_design_of_experiments/candexch.html" description="Selection D-optimale de lignes depuis un ensemble candidat."/>
-        <keyword name="candgen" link="9_design_of_experiments/candgen.html" description="Generer un ensemble candidat pour les plans."/>
-        <keyword name="cordexch" link="9_design_of_experiments/cordexch.html" description="Plan D-optimal avec une interface de type echange de coordonnees."/>
+        <keyword name="candexch" link="9_design_of_experiments/candexch.html" description="Sélection D-optimale de lignes depuis un ensemble candidat."/>
+        <keyword name="candgen" link="9_design_of_experiments/candgen.html" description="Générer un ensemble candidat pour les plans."/>
+        <keyword name="cordexch" link="9_design_of_experiments/cordexch.html" description="Plan D-optimal avec une interface de type échange de coordonnées."/>
         <keyword name="daugment" link="9_design_of_experiments/daugment.html" description="Augmenter un plan D-optimal."/>
-        <keyword name="rowexch" link="9_design_of_experiments/rowexch.html" description="Plan D-optimal par echange de lignes."/>
-        <keyword name="statget" link="9_design_of_experiments/statget.html" description="Acceder aux valeurs de champs dans les structures d'options statistiques."/>
-        <keyword name="statset" link="9_design_of_experiments/statset.html" description="Creer ou modifier des structures d'options statistiques."/>
+        <keyword name="rowexch" link="9_design_of_experiments/rowexch.html" description="Plan D-optimal par échange de lignes."/>
+        <keyword name="statget" link="9_design_of_experiments/statget.html" description="Accéder aux valeurs de champs dans les structures d'options statistiques."/>
+        <keyword name="statset" link="9_design_of_experiments/statset.html" description="Créer ou modifier des structures d'options statistiques."/>
         <keyword name="x2fx" link="9_design_of_experiments/x2fx.html" description="Convertir des facteurs en matrice de plan."/>
       </section>
     </section>

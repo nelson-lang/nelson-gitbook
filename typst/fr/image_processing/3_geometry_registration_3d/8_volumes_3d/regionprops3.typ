@@ -2,7 +2,7 @@
 
 = regionprops3 <image_processing:3_geometry_registration_3d.8_volumes_3d.regionprops3>
 
-Mesurer les proprietes de regions de volumes 3-D
+Mesurer les propriétés de regions de volumes 3-D
 
 == Syntaxe
 
@@ -13,24 +13,24 @@ Mesurer les proprietes de regions de volumes 3-D
 
 == Argument d'entrée
 
-/ regions: Volume logique 3-D, volume de labels entiers non negatifs 3-D, ou structure de composantes connexes issue de bwconncomp.
-/ V: Volume d'intensite optionnel de meme taille que regions.
-/ properties: Noms de proprietes, 'basic', 'all', ou tableau de cellules de noms de proprietes.
+/ regions: Volume logique 3-D, volume de labels entiers non négatifs 3-D, ou structure de composantes connexes issue de bwconncomp.
+/ V: Volume d'intensité optionnel de même taille que regions.
+/ properties: Noms de propriétés, 'basic', 'all', ou tableau de cellules de noms de propriétés.
 
 == Argument de sortie
 
-/ stats: Tableau de structures contenant un element par region.
+/ stats: Tableau de structures contenant un élément par région.
 
 == Description
 
-#strong[regionprops3]; mesure les regions connexes de volumes 3-D. Les proprietes geometriques prises en charge incluent Volume, Centroid, BoundingBox, VoxelIdxList, VoxelList, Image, SubarrayIdx, Extent et EquivDiameter.
+#strong[regionprops3]; mesure les regions connexes de volumes 3-D. Les propriétés géométriques prises en charge incluent Volume, Centroid, BoundingBox, VoxelIdxList, VoxelList, Image, SubarrayIdx, Extent et EquivDiameter.
 
- Lorsqu'un volume d'intensite est fourni, les proprietes d'intensite prises en charge incluent MeanIntensity, MinIntensity, MaxIntensity, VoxelValues et WeightedCentroid.
+ Lorsqu'un volume d'intensité est fourni, les propriétés d'intensité prises en charge incluent MeanIntensity, MinIntensity, MaxIntensity, VoxelValues et WeightedCentroid.
 
 
 == Exemple
 
-Mesurer des objets dans un volume synthetique et afficher une tranche labelisee.
+Mesurer des objets dans un volume synthetique et afficher une tranche labellisée.
 
 ``````matlab
 [X, Y, Z] = meshgrid(1:48, 1:48, 1:20);

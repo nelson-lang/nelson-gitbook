@@ -2,7 +2,7 @@
 
 = isenv <os_functions:isenv>
 
-Determine si une variable d'environnement existe.
+Détermine si une variable d'environnement existe.
 
 == Syntaxe
 
@@ -10,17 +10,17 @@ Determine si une variable d'environnement existe.
 
 == Argument d'entrée
 
-/ env\_name: chaine scalaire, vecteur de caracteres, tableau de chaines, tableau de cellules de vecteurs de caracteres : nom de la variable d'environnement.
+/ env\_name: chaîne scalaire, vecteur de caractères, tableau de chaînes, tableau de cellules de vecteurs de caractères : nom de la variable d'environnement.
 
 == Argument de sortie
 
-/ tf: logique : true si la variable d'environnement est definie, false sinon.
+/ tf: logique : true si la variable d'environnement est définie, false sinon.
 
 == Description
 
-#strong[isenv]; renvoie #strong[true]; si la variable d'environnement #strong[env\_name]; est definie dans l'environnement du processus courant, meme si sa valeur est vide.
+#strong[isenv]; renvoie #strong[true]; si la variable d'environnement #strong[env\_name]; est définie dans l'environnement du processus courant, même si sa valeur est vide.
 
- Si #strong[env\_name]; est un tableau de chaines ou un tableau de cellules non scalaire, alors #strong[tf]; a les memes dimensions que #strong[env\_name];.
+ Si #strong[env\_name]; est un tableau de chaînes ou un tableau de cellules non scalaire, alors #strong[tf]; a les mêmes dimensions que #strong[env\_name];.
 
 
 == Exemple

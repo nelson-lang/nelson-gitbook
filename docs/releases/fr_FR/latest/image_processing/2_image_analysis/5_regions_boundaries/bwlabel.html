@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">bwlabel</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Etiquette les composants connexes d une image binaire.</div></div>
+<div class="section syntax-section"><div class="subtitle">Étiquette les composants connexes d une image binaire.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -38,11 +38,11 @@ L = bwlabel(BW, conn)
 </tr>
 <tr>
 <td class="param-name">BW</td>
-<td>Image binaire d'entree. Les valeurs non nulles sont traitees comme true.</td>
+<td>Image binaire d'entrée. Les valeurs non nulles sont traitées comme true.</td>
 </tr>
 <tr>
 <td class="param-name">conn</td>
-<td>Connectivite transmise a bwconncomp.</td>
+<td>Connectivité transmise à bwconncomp.</td>
 </tr>
 </table>
 </div>
@@ -56,7 +56,7 @@ L = bwlabel(BW, conn)
 </tr>
 <tr>
 <td class="param-name">L</td>
-<td>Matrice d'etiquettes avec une etiquette positive par composante connexe.</td>
+<td>Matrice d'étiquettes avec une étiquette positive par composante connexe.</td>
 </tr>
 <tr>
 <td class="param-name">num</td>
@@ -68,14 +68,14 @@ L = bwlabel(BW, conn)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Etiquette les composants connexes d une image binaire.</p>
+    <p>Étiquette les composants connexes d une image binaire.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Etiqueter les composants connexes</div>
+<div class="example-title">Étiqueter les composants connexes</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">BW=false(64,64); BW(8:20,8:20)=true; BW(36:52,32:48)=true;
 L=bwlabel(BW);

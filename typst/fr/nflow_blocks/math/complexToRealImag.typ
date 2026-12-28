@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= complexToRealImag <nflow_blocks:math.complexToRealImag>
+= ComplexToRealImag <nflow_blocks:math.ComplexToRealImag>
 
 Sépare un signal complexe en sorties réelle et imaginaire.
 
 == Syntaxe
 
-- #raw("Block type: complexToRealImag");
+- #raw("Block type: ComplexToRealImag");
 
 == Argument d'entrée
 
@@ -26,7 +26,7 @@ Sépare un signal complexe en sorties réelle et imaginaire.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Blocs math], 
-  [Type], [#raw("complexToRealImag");], 
+  [Type], [#raw("ComplexToRealImag");], 
   [Label], [Complex to Re-Im], 
 )
  #strong[Description];
@@ -37,7 +37,7 @@ Sépare un signal complexe en sorties réelle et imaginaire.
 
  #strong[Sources d’implémentation];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -50,7 +50,7 @@ Sépare un signal complexe en sorties réelle et imaginaire.
 
 == Voir aussi
 
-#nlink(<nflow_blocks:math.realImagToComplex>)[realImagToComplex];, #nlink(<nflow_blocks:math.complexToMagnitudeAngle>)[complexToMagnitudeAngle];.
+#nlink(<nflow_blocks:math.RealImagToComplex>)[RealImagToComplex];, #nlink(<nflow_blocks:math.ComplexToMagnitudeAngle>)[ComplexToMagnitudeAngle];.
 
 == Historique
 

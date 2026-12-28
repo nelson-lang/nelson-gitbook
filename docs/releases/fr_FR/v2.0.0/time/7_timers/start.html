@@ -21,7 +21,7 @@
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title">
 <span class="keyword-title">start</span>, <span class="keyword-alias">timer.start</span>
 </div></div>
-<div class="section syntax-section"><div class="subtitle">Demarrer un objet timer.</div></div>
+<div class="section syntax-section"><div class="subtitle">Démarrer un objet timer.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -46,15 +46,15 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>start</b> demarre le timer en utilisant ses proprietes <b>StartDelay</b>, <b>ExecutionMode</b>, <b>Period</b> et <b>TasksToExecute</b>. Le timer doit avoir une propriete <b>TimerFcn</b> non vide.</p>
-    <p><b>start</b> retourne immediatement apres la planification du timer. Utilisez <b>wait</b> lorsque la sequence de commandes courante doit bloquer jusqu'a la fin du timer.</p>
+    <p><b>start</b> démarre le timer en utilisant ses propriétés <b>StartDelay</b>, <b>ExecutionMode</b>, <b>Period</b> et <b>TasksToExecute</b>. Le timer doit avoir une propriété <b>TimerFcn</b> non vide.</p>
+    <p><b>start</b> retourne immédiatement après la planification du timer. Utilisez <b>wait</b> lorsque la séquence de commandes courante doit bloquer jusqu'à la fin du timer.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Demarrer un timer a execution unique.</div>
+<div class="example-title">Démarrer un timer a exécution unique.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">t = timer('StartDelay', 0.1, ...
   'TimerFcn', @(src, event) disp('started and fired'));
@@ -65,7 +65,7 @@ delete(t);</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Demarrer un timer repete.</div>
+<div class="example-title">Démarrer un timer répète.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">t = timer('ExecutionMode', 'fixedSpacing', ...
   'Period', 0.05, ...

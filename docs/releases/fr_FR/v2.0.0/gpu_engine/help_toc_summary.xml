@@ -4,18 +4,26 @@
     <module>gpu_engine</module>
     <section name="Calcul GPU">
       <chapter_description>
-    <p>Le module GPU engine exécute des calculs sur tableaux sur le GPU via WebGPU (Dawn), de façon portable sous Windows, Linux et macOS, sans dépendance propriétaire à CUDA.</p>
+    <p>Le module GPU engine exécute des calculs sur tableaux sur le GPU via WebGPU (Dawn), de façon portable sous Windows, Linux et macOS, sans dépendance à une pile GPU propriétaire.</p>
     <p>Les tableaux sont transférés vers le périphérique avec <b>gpuArray</b> et ramenés vers l'hôte avec <b>gather</b>. Les opérateurs et de nombreuses fonctions sont surchargés afin que les expressions sur un <b>gpuArray</b> s'exécutent sur le périphérique et conservent leur résultat résident sur celui-ci.</p>
     <p>Les tableaux du périphérique sont stockés en simple précision (WebGPU n'a pas encore de type de calcul double) ; les données réelles, logiques et complexes sont prises en charge. Utilisez <b>canUseGPU</b> pour vérifier la disponibilité et <b>gpuDevice</b> pour inspecter le périphérique sélectionné.</p>
-    <p>De nombreuses fonctions sont prises en charge sur un <b>gpuArray</b> : les opérateurs, les fonctions mathématiques élément par élément (y compris l'arrondi et les fonctions hyperboliques / trigonométriques inverses), les réductions et balayages (<b>sum</b>, <b>prod</b>, <b>mean</b>, <b>var</b>, <b>std</b>, <b>cumsum</b>, <b>cumprod</b>, <b>sort</b>, <b>find</b>), les fonctions d'extraction complexe, les fonctions de forme et de prédicat, ainsi que les constructeurs <b>zeros</b>/<b>ones</b>/<b>rand</b>/<b>randn</b> via les formes <b>'gpuArray'</b> / <b>'like'</b>. Appelez <b>gpuArrayFunctions</b> pour la liste exacte et toujours à jour.</p>
+    <p>De nombreuses fonctions sont prises en charge sur un <b>gpuArray</b> : les opérateurs, les fonctions mathématiques élément par élément (y compris l'arrondi et les fonctions hyperboliques / trigonométriques inversés), les réductions et balayages (<b>sum</b>, <b>prod</b>, <b>mean</b>, <b>var</b>, <b>std</b>, <b>cumsum</b>, <b>cumprod</b>, <b>sort</b>, <b>find</b>), les fonctions d'extraction complexe, les fonctions de forme et de prédicat, ainsi que les constructeurs <b>zeros</b>/<b>ones</b>/<b>rand</b>/<b>randn</b> via les formes <b>'gpuArray'</b> / <b>'like'</b>. Appelez <b>gpuArrayFunctions</b> pour la liste exacte et toujours à jour.</p>
   </chapter_description>
       <keyword name="canUseGPU" link="canUseGPU.html" description="Indique si un GPU compatible est disponible."/>
+      <keyword name="classUnderlying" link="classUnderlying.html" description="Classe des données d'un gpuArray."/>
+      <keyword name="existsOnGPU" link="existsOnGPU.html" description="Vérifie qu'une valeur est un gpuArray présent sur le périphérique."/>
       <keyword name="gather" link="gather.html" description="Transfère un gpuArray vers l'espace de travail hôte."/>
       <keyword name="gpuArray" link="gpuArray.html" description="Copie un tableau vers le périphérique GPU."/>
       <keyword name="gpuArrayFunctions" link="gpuArrayFunctions.html" description="Liste les fonctions prenant en charge gpuArray."/>
       <keyword name="gpuDevice" link="gpuDevice.html" description="Interroge le périphérique GPU sélectionné."/>
       <keyword name="gpuDeviceCount" link="gpuDeviceCount.html" description="Nombre de périphériques GPU compatibles."/>
+      <keyword name="gpuDeviceTable" link="gpuDeviceTable.html" description="Décrit les périphériques GPU dans une table."/>
+      <keyword name="gpurng" link="gpurng.html" description="Contrôle les nombres aléatoires tirés sur le GPU."/>
+      <keyword name="gputimeit" link="gputimeit.html" description="Chronomètre une fonction exécutée sur le GPU."/>
+      <keyword name="isaUnderlying" link="isaUnderlying.html" description="Teste la classe des données d'un gpuArray."/>
       <keyword name="isgpuarray" link="isgpuarray.html" description="Indique si une valeur est un gpuArray."/>
+      <keyword name="pagefun" link="pagefun.html" description="Applique une fonction à chaque page d'entrées gpuArray."/>
+      <keyword name="parallel.gpu.WGSLKernel" link="parallel.gpu.WGSLKernel.html" description="Un noyau de calcul écrit en WGSL, exécuté sur des arguments gpuArray."/>
     </section>
   </toc>
 </help_summary>

@@ -5,7 +5,7 @@
 
 #block-icon(image("PlanarWorld.svg"))
 
-Monde inertiel avec gravite uniforme (bas \= -y) ; fournit un repere fixe a l origine.
+Monde inertiel avec gravité uniforme (bas \= -y) ; fournit un repère fixe a l origine.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Monde inertiel avec gravite uniforme (bas \= -y) ; fournit un repere fixe a l or
 
 == Argument d'entrée
 
-/ broches physiques: 1 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 1 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Monde inertiel avec gravite uniforme (bas \= -y) ; fournit un repere fixe a l or
 
 == Description
 
-Composant acausal (Planaire (acausal)). Monde inertiel avec gravite uniforme (bas \= -y) ; fournit un repere fixe a l origine.
+Composant acausal (Planaire (acausal)). Monde inertiel avec gravité uniforme (bas \= -y) ; fournit un repère fixe a l origine.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Planaire (acausal)], 
+  [Bibliothèque], [Planaire (acausal)], 
   [Type], [#raw("PlanarWorld");], 
-  [Libelle], [PlanarWorld], 
-  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de reference #raw("dae"); (algebro-differentiel) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [PlanarWorld], 
+  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de référence #raw("dae"); (algébro-différentiel) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

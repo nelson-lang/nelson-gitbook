@@ -1,122 +1,124 @@
-# relationalOperator
+# RelationalOperator
 
 
 <p align="center">
-<img src="relationalOperator.svg" width="192"/>
+<img src="RelationalOperator.svg" width="192"/>
 </p>
-Compare deux signaux d entree.
+Compare deux signaux d entrée.
 
 ## 📝 Syntaxe
 
-- Block type: relationalOperator
+- Block type: RelationalOperator
 
 ## 📥 Argument d'entrée
 
-- input ports - 2 port(s) d entree declare(s).
+- input ports - 2 port(s) d entrée déclare(s).
 
 ## 📤 Argument de sortie
 
-- output ports - 1 port(s) de sortie declare(s).
+- output ports - 1 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
 
-Compare deux signaux d entree. 
+Compare deux signaux d entrée. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs logiques | 
-| Type | <code>relationalOperator</code> | 
-| Libelle | Relational | 
+| Bibliothèque | Blocs logiques | 
+| Type | <code>RelationalOperator</code> | 
+| Libellé | Relational | 
 
   
 
 <b>Description</b> 
 
-Compare deux signaux d entree. 
+Compare deux signaux d'entrée et produit 1 quand <code>u1 Operator u2</code> est vrai, sinon 0. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique lu par le bloc. | left | x=0, y=30 | 
-| Port\_2 | Signal numerique lu par le bloc. | left | x=0, y=50 | 
+| Port\_1 | Signal numérique lu par le bloc. | left | x=0, y=30 | 
+| Port\_2 | Signal numérique lu par le bloc. | left | x=0, y=50 | 
 
  
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | right | x=100, y=40 | 
+| Port\_1 | Signal numérique produit par le bloc. | right | x=100, y=40 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
-| <code>operator</code> | ge | 
+| <code>Operator</code> | >= | 
 
  
 
-<b>Cles de l inspecteur</b> 
+<b>Clés de l inspecteur</b> 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
-- <code>operator</code> 
+- <code>Operator</code> 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | relationalOperator | 
+| Type de bloc | RelationalOperator | 
 | Famille | Blocs logiques | 
 | Taille graphique | 100 x 80 | 
 | Phases | ALGEBRAIC | 
-| Traversee directe | oui | 
-| Etat ou historique interne | non observe dans le code documente | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | oui | 
+| État ou historique interne | non observé dans le code documente | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- Bloc algebrique. L entree 1 est requise. 
-- Les operateurs pris en charge sont ge, gt et ne; les valeurs inconnues reviennent a ge. 
-- L entree 2 vaut 0 par defaut si elle est deconnectee. 
+- Bloc algébrique. L entrée 1 est requise. 
+- <code>Operator</code> vaut <code>==</code>, <code>~=</code>, <code><</code>, <code><=</code>, <code>>=</code> et <code>></code> ; <code>~=</code> est l'inégalité. 
+- Toute autre valeur est refusée avant une simulation, avant une génération de code et par NFlow.validate, avec une erreur qui nomme la valeur attendue (voir block\_names). 
+- L entrée 2 vaut 0 par défaut si elle est déconnectée. 
 
-<b>Equation ou regle</b> 
-$$y = \operatorname{compare}(u_1,\,u_2,\,operator)$$
+<b>Équation ou règle</b> 
+$$y = \begin{cases} 1, & u_1 \;\mathrm{Operator}\; u_2 \\ 0, & \mathrm{sinon} \end{cases} \qquad \mathrm{Operator} \in \{=\!=,\; \neq,\; <,\; \le,\; \ge,\; >\}$$
  
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/logic/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/logic/relationalOperator.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/logic/RelationalOperator.cpp`
 
 
 
 ## 🔗 Voir aussi
 
-[compareToConstant](../../nflow_blocks/logic/compareToConstant.md), [compareToZero](../../nflow_blocks/logic/compareToZero.md), [switch](../../nflow_blocks/utility/switch.md).
+[CompareToConstant](../../nflow_blocks/logic/CompareToConstant.md), [CompareToZero](../../nflow_blocks/logic/CompareToZero.md), [Switch](../../nflow_blocks/utility/Switch.md).
 
 ## 🕔 Historique
 
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | valeurs de paramètres du standard de fait : ==, ~=, <, <=, >=, > |
 
 <!--
 ## 👤 Auteur

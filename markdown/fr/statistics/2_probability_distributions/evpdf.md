@@ -1,6 +1,6 @@
 # evpdf
 
-Fonction de densite de la loi extreme value
+Fonction de densité de la loi extrême value
 
 ## 📝 Syntaxe
 
@@ -10,18 +10,18 @@ Fonction de densite de la loi extreme value
 
 ## 📥 Argument d'entrée
 
-- x - scalaire ou tableau reel : valeurs.
-- mu - scalaire ou tableau reel : parametre de position. La valeur par defaut est 0.
-- sigma - scalaire ou tableau positif : parametre d'echelle. La valeur par defaut est 1.
+- x - scalaire ou tableau réel : valeurs.
+- mu - scalaire ou tableau réel : paramètre de position. La valeur par défaut est 0.
+- sigma - scalaire ou tableau positif : paramètre d'échelle. La valeur par défaut est 1.
 
 ## 📤 Argument de sortie
 
-- y - tableau : valeurs de densite.
+- y - tableau : valeurs de densité.
 
 ## 📄 Description
 
 
-<b>evpdf</b> evalue element par element la densite de la loi extreme value.
+<b>evpdf</b> évalue élément par élément la densité de la loi extrême value.
 
 ## 💡 Exemple
 

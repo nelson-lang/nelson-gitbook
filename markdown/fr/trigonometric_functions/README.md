@@ -1,14 +1,14 @@
-# Fonctions trigonometriques
+# Fonctions trigonométriques
 
 
     
-Le module Fonctions trigonometriques fournit les fonctions de base pour les calculs trigonometriques dans Nelson.
+Le module Fonctions trigonométriques fournit les fonctions de base pour les calculs trigonométriques dans Nelson.
 
     
-Il inclut sinus, cosinus, tangente, leurs inverses et leurs variantes hyperboliques. Les fonctions acceptent des angles en degres ou en radians selon l'interface appelee.
+Il inclut sinus, cosinus, tangente, leurs inversés et leurs variantes hyperboliques. Les fonctions acceptent des angles en degrés ou en radians selon l'interface appelée.
 
     
-Il fournit aussi les conversions entre degres et radians.
+Il fournit aussi les conversions entre degrés et radians.
 
   
 
@@ -65,8 +65,8 @@ Il fournit aussi les conversions entre degres et radians.
 - [tand](tand.md) - Calcule la tangente en degrés pour chaque élément de x.
 - [tanh](tanh.md) - Calcule la tangente hyperbolique en radians pour chaque élément de x.
 - [tanm](tanm.md) - Calcule la tangente matricielle d'une matrice carrée.
-- [wrapTo180](wrapTo180.md) - Ramene un angle en degres dans [-180, 180].
-- [wrapTo2Pi](wrapTo2Pi.md) - Ramene un angle en radians dans [0, 2*pi].
-- [wrapTo360](wrapTo360.md) - Ramene un angle en degres dans [0, 360].
-- [wrapToPi](wrapToPi.md) - Ramene un angle en radians dans [-pi, pi].
+- [wrapTo180](wrapTo180.md) - Ramène un angle en degrés dans [-180, 180].
+- [wrapTo2Pi](wrapTo2Pi.md) - Ramène un angle en radians dans [0, 2*pi].
+- [wrapTo360](wrapTo360.md) - Ramène un angle en degrés dans [0, 360].
+- [wrapToPi](wrapToPi.md) - Ramène un angle en radians dans [-pi, pi].
 

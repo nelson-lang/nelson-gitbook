@@ -4,7 +4,7 @@
 <p align="center">
 <img src="PlanarVelocitySensor.svg" width="72"/>
 </p>
-Vitesse absolue du point du repere a selon l axe choisi (x, y) ou la vitesse angulaire (omega).
+Vitesse absolue du point du repère a selon l axe choisi (x, y) ou la vitesse angulaire (omega).
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Vitesse absolue du point du repere a selon l axe choisi (x, y) ou la vitesse ang
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 1 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+- broches physiques - 1 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ Vitesse absolue du point du repere a selon l axe choisi (x, y) ou la vitesse ang
 ## 📄 Description
 
 
-Composant acausal (Planaire (acausal)). Vitesse absolue du point du repere a selon l axe choisi (x, y) ou la vitesse angulaire (omega). 
+Composant acausal (Planaire (acausal)). Vitesse absolue du point du repère a selon l axe choisi (x, y) ou la vitesse angulaire (omega). 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Planaire (acausal) | 
+| Bibliothèque | Planaire (acausal) | 
 | Type | <code>PlanarVelocitySensor</code> | 
-| Libelle | PlanarVelocitySensor | 
-| Solveur | Abaisse vers <code>planarMechanicalIsland</code>. Solveur de reference <code>dae</code> (algebro-differentiel) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | PlanarVelocitySensor | 
+| Solveur | Abaisse vers <code>planarMechanicalIsland</code>. Solveur de référence <code>dae</code> (algébro-différentiel) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_planar/library.json`
  

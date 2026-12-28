@@ -1,6 +1,6 @@
 # nanstd
 
-Ecart type en ignorant les valeurs NaN.
+Écart type en ignorant les valeurs NaN.
 
 ## 📝 Syntaxe
 
@@ -13,9 +13,9 @@ Ecart type en ignorant les valeurs NaN.
 ## 📄 Description
 
 
-<b>nanstd</b> calcule l'ecart type apres suppression des valeurs <b>NaN</b> dans chaque tranche traitee. 
+<b>nanstd</b> calcule l'écart type après suppression des valeurs <b>NaN</b> dans chaque tranche traitée. 
 
-<b>flag</b> vaut <b>0</b> pour la normalisation echantillon et <b>1</b> pour la normalisation population.
+<b>flag</b> vaut <b>0</b> pour la normalisation échantillon et <b>1</b> pour la normalisation population.
 
 ## 💡 Exemple
 

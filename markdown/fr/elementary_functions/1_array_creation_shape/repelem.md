@@ -1,6 +1,6 @@
 # repelem
 
-Repete les elements d'un tableau.
+Répète les éléments d'un tableau.
 
 ## 📝 Syntaxe
 
@@ -12,21 +12,21 @@ Repete les elements d'un tableau.
 
 - V - vecteur.
 - A - matrice.
-- n - nombre de repetitions : entier scalaire.
-- r, c - nombres de repetitions : entier scalaire ou vecteur.
+- n - nombre de répétitions : entier scalaire.
+- r, c - nombres de répétitions : entier scalaire ou vecteur.
 
 ## 📤 Argument de sortie
 
-- B - resultat : vecteur ou matrice.
+- B - résultat : vecteur ou matrice.
 
 ## 📄 Description
 
 
-<b>repelem(V, n)</b> repete chaque element du vecteur <b>V</b> <b>n</b> fois. 
+<b>repelem(V, n)</b> répète chaque élément du vecteur <b>V</b> <b>n</b> fois. 
 
-<b>repelem(V, r)</b> utilise un vecteur <b>r</b> pour repeter l'element <b>V(i)</b> exactement <b>r(i)</b> fois. 
+<b>repelem(V, r)</b> utilise un vecteur <b>r</b> pour répéter l'élément <b>V(i)</b> exactement <b>r(i)</b> fois. 
 
-<b>repelem(A, r, c)</b> repete les lignes de la matrice <b>r</b> fois et les colonnes <b>c</b> fois.
+<b>repelem(A, r, c)</b> répète les lignes de la matrice <b>r</b> fois et les colonnes <b>c</b> fois.
 
 ## 💡 Exemple
 

@@ -1,6 +1,6 @@
 # regexprep
 
-Remplace du texte avec une expression reguliere.
+Remplace du texte avec une expression régulière.
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Remplace du texte avec une expression reguliere.
 
 ## 📥 Argument d'entrée
 
-- str - texte d'entree.
-- expression - expression reguliere.
-- replace - texte de remplacement. Les jetons $1 et $& sont acceptes.
+- str - texte d'entrée.
+- expression - expression régulière.
+- replace - texte de remplacement. Les jetons $1 et $& sont acceptés.
 
 ## 📤 Argument de sortie
 
-- newStr - texte apres remplacement.
+- newStr - texte après remplacement.
 
 ## 📄 Description
 
 
-<b>regexprep</b> remplace les occurrences trouvees par une expression reguliere.
+<b>regexprep</b> remplace les occurrences trouvées par une expression régulière.
 
 ## 💡 Exemple
 

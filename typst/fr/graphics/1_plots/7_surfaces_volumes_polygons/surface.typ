@@ -46,7 +46,7 @@ Tracé de surface primitif.
 
  En résumé, les fonctions #strong[surf]; et#strong[surface]; sont utilisées pour des tracés de surface 3D, mais#strong[surf]; est utilisée pour une surface définie par une fonction de deux variables ou par un ensemble de points de données dispersés, tandis que #strong[surface]; est utilisée pour une surface définie par une matrice de données, et la taille de Z doit correspondre à celle de X et Y.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.surface.properties>)[proprietes de surface]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.surface.properties>)[proprietes de surface]; pour la liste complète des propriétés.
 
 
 == Exemple

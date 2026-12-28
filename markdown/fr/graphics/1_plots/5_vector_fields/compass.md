@@ -1,6 +1,6 @@
 # compass
 
-Afficher des fleches depuis l'origine sur une grille polaire.
+Afficher des flèches depuis l'origine sur une grille polaire.
 
 ## 📝 Syntaxe
 
@@ -14,24 +14,24 @@ Afficher des fleches depuis l'origine sur une grille polaire.
 ## 📄 Description
 
 
-<b>compass</b> trace des fleches partant de l'origine vers les points cartesiens definis par les composantes fournies, sur une grille polaire. 
+<b>compass</b> trace des flèches partant de l'origine vers les points cartésiens définis par les composantes fournies, sur une grille polaire. 
 
-Avec une seule entree complexe <b>Z</b>, les parties reelles sont les composantes horizontales et les parties imaginaires les composantes verticales; cela equivaut a <b>compass(real(Z), imag(Z))</b>. 
+Avec une seule entrée complexe <b>Z</b>, les parties réelles sont les composantes horizontales et les parties imaginaires les composantes verticales; cela équivaut à <b>compass(real(Z), imag(Z))</b>. 
 
-Avec deux entrees reelles <b>U</b> et <b>V</b>, chaque couple (U, V) est un point cartesien et la fleche va de l'origine vers ce point. Lorsque <b>U</b> et <b>V</b> sont des matrices, une fleche est tracee pour chaque element. 
+Avec deux entrées réelles <b>U</b> et <b>V</b>, chaque couple (U, V) est un point cartésien et la flèche va de l'origine vers ce point. Lorsque <b>U</b> et <b>V</b> sont des matrices, une flèche est tracée pour chaque élément. 
 
-Chaque vecteur est trace comme un objet <b>Line</b> compose d'une hampe partant de l'origine et d'une pointe de fleche a deux segments, sur une grille polaire de reference. <b>h = compass(...)</b> retourne un vecteur colonne d'objets <b>Line</b>, un par vecteur.
+Chaque vecteur est tracé comme un objet <b>Line</b> compose d'une hampe partant de l'origine et d'une pointe de flèche a deux segments, sur une grille polaire de référence. <b>h = compass(...)</b> retourne un vecteur colonne d'objets <b>Line</b>, un par vecteur.
 
 ## 💡 Exemples
 
-Afficher des fleches depuis des valeurs complexes.
+Afficher des flèches depuis des valeurs complexes.
 
 ```matlab
 Z = [1 + 2i, 2 - 1i, -1 + 1i];
 compass(Z);
 ```
 <img src="compass_1.svg" align="middle"/>
-Utiliser des composantes cartesiennes avec un style et des proprietes de ligne.
+Utiliser des composantes cartésiennes avec un style et des propriétés de ligne.
 
 ```matlab
 U = [1 3 2];

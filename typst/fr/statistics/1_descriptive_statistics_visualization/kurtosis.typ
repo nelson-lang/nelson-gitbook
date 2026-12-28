@@ -2,7 +2,7 @@
 
 = kurtosis <statistics:1_descriptive_statistics_visualization.kurtosis>
 
-Aplatissement d'un jeu de donnees.
+Aplatissement d'un jeu de données.
 
 == Syntaxe
 
@@ -14,9 +14,9 @@ Aplatissement d'un jeu de donnees.
 
 == Description
 
-#strong[kurtosis]; calcule l'aplatissement d'echantillon de donnees numeriques. Les valeurs #strong[NaN]; sont omises.
+#strong[kurtosis]; calcule l'aplatissement d'échantillon de données numériques. Les valeurs #strong[NaN]; sont omises.
 
- #strong[flag]; vaut 1 par defaut. Mettre #strong[flag]; a 0 applique la correction de biais.
+ #strong[flag]; vaut 1 par défaut. Mettre #strong[flag]; a 0 applique la correction de biais.
 
 
 == Exemple

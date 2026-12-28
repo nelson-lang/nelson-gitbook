@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">yyaxis</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Cree ou selectionne un axe avec deux axes y.</div></div>
+<div class="section syntax-section"><div class="subtitle">Crée ou sélectionne un axe avec deux axes y.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -39,11 +39,11 @@ yyaxis(ax, 'right')
 </tr>
 <tr>
 <td class="param-name">'left'</td>
-<td>Active le cote gauche. Les nouveaux traces sont ajoutes a l'axe y de gauche.</td>
+<td>Active le cote gauche. Les nouveaux traces sont ajoutés à l'axe y de gauche.</td>
 </tr>
 <tr>
 <td class="param-name">'right'</td>
-<td>Active le cote droit. Les nouveaux traces sont ajoutes a l'axe y de droite.</td>
+<td>Active le cote droit. Les nouveaux traces sont ajoutés à l'axe y de droite.</td>
 </tr>
 <tr>
 <td class="param-name">ax</td>
@@ -55,21 +55,21 @@ yyaxis(ax, 'right')
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>yyaxis</b> cree un graphique avec deux axes y et selectionne le cote
+    <p><b>yyaxis</b> crée un graphique avec deux axes y et sélectionne le cote
     actif. Si l'axe courant n'a pas encore deux axes y, un second est
-    ajoute ; s'il n'y a pas d'axe courant, il est cree.</p>
-    <p>Les deux cotes partagent le meme axe x mais chacun possede ses propres
-    limites, couleur, echelle, direction, graduations, etiquette et enfants.
-    Les proprietes dont le nom commence par <b>Y</b> (comme <b>YLim</b>,
+    ajouté ; s'il n'y a pas d'axe courant, il est créé.</p>
+    <p>Les deux cotes partagent le même axe x mais chacun possède ses propres
+    limites, couleur, échelle, direction, graduations, étiquette et enfants.
+    Les propriétés dont le nom commence par <b>Y</b> (comme <b>YLim</b>,
     <b>YColor</b> ou <b>YLabel</b>) s'appliquent uniquement au cote actif.
     Interrogez <b>YAxisLocation</b> pour savoir quel cote est actif.</p>
-    <p>Par defaut, la regle de gauche utilise la premiere couleur du
-    <b>ColorOrder</b> de l'axe et la regle de droite la deuxieme
+    <p>Par défaut, la règle de gauche utilise la première couleur du
+    <b>ColorOrder</b> de l'axe et la règle de droite la deuxième
     couleur.</p>
-    <p>Les deux regles sont aussi disponibles comme objets via la propriete
-    <b>YAxis</b> de l'axe : <b>YAxis(1)</b> est la regle de gauche et
-    <b>YAxis(2)</b> la regle de droite, quel que soit le cote actif.</p>
-    <p><b>cla reset</b> supprime le second axe y et revient a un seul axe
+    <p>Les deux règles sont aussi disponibles comme objets via la propriété
+    <b>YAxis</b> de l'axe : <b>YAxis(1)</b> est la règle de gauche et
+    <b>YAxis(2)</b> la règle de droite, quel que soit le cote actif.</p>
+    <p><b>cla reset</b> supprime le second axe y et revient à un seul axe
     y.</p>
   </div>
 </div>

@@ -1,6 +1,6 @@
 # enumeration
 
-Renvoie les membres d'une classe d'enumeration classdef.
+Renvoie les membres d'une classe d'énumération classdef.
 
 ## 📝 Syntaxe
 
@@ -9,25 +9,25 @@ Renvoie les membres d'une classe d'enumeration classdef.
 
 ## 📥 Argument d'entrée
 
-- obj - un objet d'enumeration classdef
-- className - un nom de classe d'enumeration sous forme de chaine
+- obj - un objet d'énumération classdef
+- className - un nom de classe d'énumération sous forme de chaîne
 
 ## 📤 Argument de sortie
 
-- c - un tableau (cell) de chaines
+- c - un tableau (cell) de chaînes
 
 ## 📄 Description
 
 
-<b>enumeration</b> renvoie les membres publics declares par une classe d'enumeration classdef. 
+<b>enumeration</b> renvoie les membres publics déclarés par une classe d'énumération classdef. 
 
-Les membres d'enumeration peuvent etre lus avec <b>ClassName.MemberName</b>. 
+Les membres d'énumération peuvent être lus avec <b>ClassName.MemberName</b>. 
 
-Les membres d'enumeration peuvent passer des arguments au constructeur ; les proprietes stockees initialisees par le constructeur sont copiees dans la valeur du membre.
+Les membres d'énumération peuvent passer des arguments au constructeur ; les propriétés stockées initialisées par le constructeur sont copiées dans la valeur du membre.
 
 ## 💡 Exemples
 
-Lister les membres d'une enumeration.
+Lister les membres d'une énumération.
 
 ```matlab
 d = [tempdir(), 'nelson_help_enumeration/'];
@@ -36,7 +36,7 @@ filewrite([d, '/NelsonHelpColor.m'], ["classdef NelsonHelpColor"; "  enumeration
 addpath(d);
 members = enumeration('NelsonHelpColor')
 ```
-Utiliser des arguments de constructeur dans les membres d'enumeration.
+Utiliser des arguments de constructeur dans les membres d'énumération.
 
 ```matlab
 d = [tempdir(), 'nelson_help_enumeration_ctor/'];
@@ -58,7 +58,7 @@ high.Code
 
 | Version | 📄 Description     |
 | ------- | --------------- |
-| 2.0.0   | support des enumerations classdef ajoute |
+| 2.0.0   | support des enumerations classdef ajouté |
 
 <!--
 ## 👤 Auteur

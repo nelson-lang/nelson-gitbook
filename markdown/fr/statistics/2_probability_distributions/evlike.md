@@ -1,6 +1,6 @@
 # evlike
 
-Oppose de la log-vraisemblance de la loi extreme value
+Oppose de la log-vraisemblance de la loi extrême value
 
 ## 📝 Syntaxe
 
@@ -9,20 +9,20 @@ Oppose de la log-vraisemblance de la loi extreme value
 
 ## 📥 Argument d'entrée
 
-- params - vecteur a deux elements : parametres de position et d'echelle.
-- x - tableau reel non vide : donnees d'echantillon.
-- censoring - tableau contenant des valeurs 0 ou 1 : indicateurs de censure a droite.
-- freq - tableau de valeurs finies non negatives : frequences d'observation.
+- params - vecteur à deux éléments : paramètres de position et d'échelle.
+- x - tableau réel non vide : données d'échantillon.
+- censoring - tableau contenant des valeurs 0 ou 1 : indicateurs de censure à droite.
+- freq - tableau de valeurs finies non négatives : fréquences d'observation.
 
 ## 📤 Argument de sortie
 
 - nlogL - scalaire : oppose de la log-vraisemblance.
-- avar - tableau 2-par-2 : matrice de covariance approchee.
+- avar - tableau 2-par-2 : matrice de covariance approchée.
 
 ## 📄 Description
 
 
-<b>evlike</b> evalue l'oppose de la log-vraisemblance de la loi extreme value.
+<b>evlike</b> évalue l'oppose de la log-vraisemblance de la loi extrême value.
 
 ## 💡 Exemple
 

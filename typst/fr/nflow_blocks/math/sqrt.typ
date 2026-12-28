@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= sqrt <nflow_blocks:math.sqrt>
+= Sqrt <nflow_blocks:math.Sqrt>
 
 Famille de racines carrées de l’entrée.
 
 == Syntaxe
 
-- #raw("Block type: sqrt");
+- #raw("Block type: Sqrt");
 
 == Argument d'entrée
 
@@ -26,7 +26,7 @@ Famille de racines carrées de l’entrée.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Blocs math], 
-  [Type], [#raw("sqrt");], 
+  [Type], [#raw("Sqrt");], 
   [Label], [Sqrt], 
 )
  #strong[Description];
@@ -45,7 +45,7 @@ Famille de racines carrées de l’entrée.
 
  #strong[Sources d’implémentation];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -53,12 +53,12 @@ Famille de racines carrées de l’entrée.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/math/sqrt.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/math/Sqrt.cpp", title: "Runtime")
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:math.abs>)[abs];, #nlink(<nflow_blocks:math.sign>)[sign];.
+#nlink(<nflow_blocks:math.Abs>)[Abs];, #nlink(<nflow_blocks:math.Signum>)[Signum];.
 
 == Historique
 

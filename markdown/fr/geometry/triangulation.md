@@ -13,11 +13,11 @@ Objet de triangulation
 ## 📄 Description
 
 
-<b>triangulation</b> stocke des points et une liste de connectivite et fournit des requetes topologiques.
+<b>triangulation</b> stocke des points et une liste de connectivité et fournit des requêtes topologiques.
 
 ## 💡 Exemple
 
-Creer une triangulation et localiser un point.
+Créer une triangulation et localiser un point.
 
 ```matlab
 P = [0 0; 1 0; 1 1; 0 1];

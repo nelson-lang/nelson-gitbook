@@ -2,7 +2,7 @@
 
 = interp2 <special_functions:interp2>
 
-Interpolation de donnees grillees 2-D au format meshgrid
+Interpolation de données grillées 2-D au format meshgrid
 
 == Syntaxe
 
@@ -16,24 +16,24 @@ Interpolation de donnees grillees 2-D au format meshgrid
 == Argument d'entrée
 
 / X, Y: Points de grille : vecteurs ou tableaux meshgrid.
-/ V: Valeurs : matrice reelle ou complexe.
-/ Xq, Yq: Points de requete.
+/ V: Valeurs : matrice réelle ou complexe.
+/ Xq, Yq: Points de requête.
 / method: 'linear', 'nearest', 'cubic', 'makima' ou 'spline'.
-/ extrapval: Valeur scalaire retournee hors du domaine.
+/ extrapval: Valeur scalaire retournée hors du domaine.
 
 == Argument de sortie
 
-/ Vq: Valeurs interpolees. Avec des vecteurs de requete d'orientations mixtes, les lignes suivent Yq et les colonnes Xq.
+/ Vq: Valeurs interpolées. Avec des vecteurs de requête d'orientations mixtes, les lignes suivent Yq et les colonnes Xq.
 
 == Description
 
-#strong[interp2]; interpole des donnees grillees 2-D avec les conventions meshgrid. La grille par defaut est X\=1:size(V,2), Y\=1:size(V,1).
+#strong[interp2]; interpole des données grillées 2-D avec les conventions meshgrid. La grille par défaut est X\=1:size(V,2), Y\=1:size(V,1).
 
- #strong[interp2(V)]; raffine la grille une fois. #strong[interp2(V,k)]; insere 2^k-1 points interpoles entre les echantillons; k\=0 retourne V.
+ #strong[interp2(V)]; raffine la grille une fois. #strong[interp2(V,k)]; insère 2^k-1 points interpolés entre les échantillons; k\=0 retourne V.
 
- Les vecteurs de grille doivent etre strictement monotones. Les valeurs complexes sont interpolees en separant parties reelle et imaginaire. Sans extrapval, les requetes hors domaine retournent NaN pour linear, nearest et cubic; makima et spline extrapolent par defaut.
+ Les vecteurs de grille doivent être strictement monotones. Les valeurs complexes sont interpolées en separant parties réelle et imaginaire. Sans extrapval, les requêtes hors domaine retournent NaN pour linear, nearest et cubic; makima et spline extrapolent par défaut.
 
- Les methodes cubiques N-D utilisent un stencil natif tensoriel a quatre points, avec repli lineaire sur les dimensions qui ont moins de quatre echantillons.
+ Les méthodes cubiques N-D utilisent un stencil natif tensoriel a quatre points, avec repli linéaire sur les dimensions qui ont moins de quatre échantillons.
 
 
 == Exemples

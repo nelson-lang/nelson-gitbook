@@ -1,100 +1,102 @@
 #import "../nelson_help.typ": *
 
-= display <nflow_blocks:sink.display>
+= Display <nflow_blocks:sink.Display>
 
 
-#block-icon(image("display.svg"))
+#block-icon(image("Display.svg"))
 
-Stocke la derniere valeur d entree pour affichage.
+Stocke la dernière valeur d entrée pour affichage.
 
 == Syntaxe
 
-- #raw("Block type: display");
+- #raw("Block type: Display");
 
 == Argument d'entrée
 
-/ input ports: 1 port(s) d entree declare(s).
+/ input ports: 1 port(s) d entrée déclare(s).
 
 == Description
 
-Stocke la derniere valeur d entree pour affichage.
+Stocke la dernière valeur d entrée pour affichage.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs puits], 
-  [Type], [#raw("display");], 
-  [Libelle], [Display], 
+  [Bibliothèque], [Blocs puits], 
+  [Type], [#raw("Display");], 
+  [Libellé], [Display], 
 )
   #strong[Description];
 
- Stocke la derniere valeur d entree pour affichage.
+ Stocke la dernière valeur d entrée pour affichage.
+
+ Un signal chaîne est affiché sous forme de texte.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [left], [x\=0, y\=30], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [left], [x\=0, y\=30], 
 )
  #strong[Sortie(s)];
 
- Ce bloc ne declare aucune sortie.
+ Ce bloc ne déclare aucune sortie.
 
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
-  [#raw("label");], [Display], 
-  [#raw("format");], [short], 
-  [#raw("decimation");], [1], 
-  [#raw("floatingDisplay");], [false], 
+  table.header([Paramètre], [Valeur par défaut], ),
+  [#raw("Label");], [Display], 
+  [#raw("Format");], [short], 
+  [#raw("Decimation");], [1], 
+  [#raw("Floating");], [false], 
 )
- #strong[Cles de l inspecteur];
+ #strong[Clés de l inspecteur];
 
- Ces cles serialisees sont exposees par l inspecteur du bloc.
+ Ces clés sérialisées sont exposées par l inspecteur du bloc.
 
  
 
-- #raw("label");
-- #raw("format");
-- #raw("decimation");
-- #raw("floatingDisplay"); #strong[Caracteristiques du bloc];
+- #raw("Label");
+- #raw("Format");
+- #raw("Decimation");
+- #raw("Floating"); #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [display], 
+  [Type de bloc], [Display], 
   [Famille], [Blocs puits], 
   [Taille graphique], [120 x 60], 
   [Phases], [INIT, AFTER\_STEP], 
-  [Traversee directe], [voir Algorithmes], 
-  [Etat ou historique interne], [oui], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [voir Algorithmes], 
+  [État ou historique interne], [oui], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- INIT efface le scalaire memorise.
-- AFTER\_STEP echantillonne l entree 1 selon decimation; les valeurs sous 1 valent 1.
-- Le bloc n a pas de port de sortie. #strong[Capacites et limites];
+- INIT efface le scalaire mémorise.
+- AFTER\_STEP échantillonne l entrée 1 selon décimation; les valeurs sous 1 valent 1.
+- Le bloc n a pas de port de sortie. #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -102,12 +104,12 @@ Stocke la derniere valeur d entree pour affichage.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/sink/display.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/sink/Display.cpp", title: "Runtime")
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:sink.scope>)[scope];, #nlink(<nflow_blocks:sink.terminator>)[terminator];, #nlink(<nflow_blocks:sink.fileSink>)[fileSink];.
+#nlink(<nflow_blocks:sink.Scope>)[Scope];, #nlink(<nflow_blocks:sink.Terminator>)[Terminator];, #nlink(<nflow_blocks:sink.ToFile>)[ToFile];.
 
 == Historique
 

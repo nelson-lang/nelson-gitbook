@@ -58,6 +58,8 @@ Générateur de nombres aléatoires.
 
  #strong[rng(s)]; restaure les paramètres du générateur de nombres aléatoires à partir d'une structure précédente renvoyée par#strong[s \= rng];.
 
+ Après une ancienne syntaxe telle que rand('state', k) ou randn('seed', k), le champ Type de s vaut 'Legacy' et State contient les états séparés de rand et randn. rng(seed) et rng('shuffle') échouent alors : utilisez d'abord rng('default') ou rng(seed, generator).
+
  
 
  Générateurs disponibles :
@@ -69,7 +71,7 @@ Générateur de nombres aléatoires.
   [Valeur], [Nom du générateur], [Mot-clé du générateur], 
   ["twister"], [Mersenne Twister], [mt19937ar], 
   ["simdTwister"], [SIMD-Oriented Fast Mersenne Twister], [dsfmt19937], 
-  ["combRecursive"], [Combined Multiple Recursive], [mrg32k3a], 
+  ["combRecursive"], [Combined Multiple Récursive], [mrg32k3a], 
   ["multFibonacci"], [Multiplicative Lagged Fibonacci], [mlfg6331\_64], 
   ["philox"], [Philox 4x32 generator with 10 rounds], [philox4x32\_10], 
   ["pcg"], [Générateur congruentiel permuté 64 bits avec double xor-shift et multiplication], [pcg64dxsm], 

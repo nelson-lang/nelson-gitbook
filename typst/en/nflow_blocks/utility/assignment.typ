@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= assignment <nflow_blocks:utility.assignment>
+= Assignment <nflow_blocks:utility.Assignment>
 
 
-#block-icon(image("assignment.svg"))
+#block-icon(image("Assignment.svg"))
 
 Writes elements into a signal: out \= base with out\[Indices\] \= values.
 
 == Syntax
 
-- #raw("Block type: assignment");
+- #raw("Block type: Assignment");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Writes elements into a signal: out \= base with out\[Indices\] \= values.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Utility], 
-  [Type], [#raw("assignment");], 
+  [Type], [#raw("Assignment");], 
   [Label], [Assignment], 
 )
   #strong[Description];
@@ -72,7 +72,7 @@ Writes elements into a signal: out \= base with out\[Indices\] \= values.
 
 #table(
   columns: 2,
-  [Block type], [assignment], 
+  [Block type], [Assignment], 
   [Family], [Utility], 
   [Rendered size], [90 x 60], 
   [Phases], [ALGEBRAIC], 
@@ -97,7 +97,7 @@ Writes elements into a signal: out \= base with out\[Indices\] \= values.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/assignment.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/Assignment.cpp", title: "Runtime")
 
 
 == Example
@@ -105,7 +105,7 @@ Writes elements into a signal: out \= base with out\[Indices\] \= values.
 base \[1 2 3 4\], values \[90 70\], Indices \[2 4\] -\> \[1 90 3 70\].
 
 ``````matlab
-d.blocks={ struct('id','b','type','constant','inputs',0,'outputs',1,'params',struct('Value',[1 2 3 4])), struct('id','v','type','constant','inputs',0,'outputs',1,'params',struct('Value',[90 70])), struct('id','a','type','assignment','inputs',2,'outputs',1,'params',struct('Indices',[2 4])), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','b','type','Constant','inputs',0,'outputs',1,'params',struct('Value',[1 2 3 4])), struct('id','v','type','Constant','inputs',0,'outputs',1,'params',struct('Value',[90 70])), struct('id','a','type','Assignment','inputs',2,'outputs',1,'params',struct('Indices',[2 4])), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','b','to','a','fromIndex',0,'toIndex',0), struct('from','v','to','a','fromIndex',0,'toIndex',1), struct('from','a','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.1; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -114,7 +114,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == See also
 
-#nlink(<nflow_blocks:utility.selector>)[selector];, #nlink(<nflow_blocks:utility.reshape>)[reshape];.
+#nlink(<nflow_blocks:utility.Selector>)[Selector];, #nlink(<nflow_blocks:utility.Reshape>)[Reshape];.
 
 == History
 

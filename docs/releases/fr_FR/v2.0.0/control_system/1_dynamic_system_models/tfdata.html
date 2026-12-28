@@ -25,6 +25,7 @@
 <span class="syntax-icon">📝</span>Syntaxe</div>
 <pre class="syntax-block"><code class="language-matlab">[numerator, denominator] = tfdata(sys)
 [numerator, denominator, Ts] = tfdata(sys)
+[numerator, denominator] = tfdata(sys, 'v')
 sys = tf(numerator, denominator)
 sys = tf(numerator, denominator, Ts)
 </code></pre>
@@ -53,11 +54,11 @@ sys = tf(numerator, denominator, Ts)
 </tr>
 <tr>
 <td class="param-name">numerator</td>
-<td>coefficients du polynôme : un vecteur ligne ou un tableau de cellules de vecteurs ligne.</td>
+<td>tableau de cellules de vecteurs ligne, un par voie, ou un vecteur ligne avec <b>'v'</b> et une entrée et une sortie.</td>
 </tr>
 <tr>
 <td class="param-name">denominator</td>
-<td>coefficients du polynôme : un vecteur ligne ou un tableau de cellules de vecteurs ligne.</td>
+<td>tableau de cellules de vecteurs ligne, un par voie, ou un vecteur ligne avec <b>'v'</b> et une entrée et une sortie.</td>
 </tr>
 <tr>
 <td class="param-name">Ts</td>
@@ -70,6 +71,7 @@ sys = tf(numerator, denominator, Ts)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>La fonction <b>tfdata(sys)</b> récupère les coefficients du numérateur et du dénominateur ainsi que le temps d'échantillonnage (si présent) du modèle de fonction de transfert.</p>
+    <p>Les coefficients sont des tableaux de cellules, avec une ligne par sortie et une colonne par entrée. <b>tfdata(sys, 'v')</b> renvoie des vecteurs ligne pour un modèle à une entrée et une sortie.</p>
   </div>
 </div>
 <div class="section">
@@ -79,14 +81,17 @@ sys = tf(numerator, denominator, Ts)
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">numerator = 10;
 denominator = [20, 33, 44];
 sys = tf(numerator, denominator)
-[num, den] = tfdata(sys)</code></pre>
+[num, den] = tfdata(sys)
+[num, den] = tfdata(sys, 'v')</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">🔗</span>Voir aussi</div>
-<div><a class="see-also-link" href="../../control_system/1_dynamic_system_models/tf.html">tf</a></div>
+<div>
+<a class="see-also-link" href="../../control_system/1_dynamic_system_models/tf.html">tf</a><a class="see-also-link" href="../../control_system/1_dynamic_system_models/zpkdata.html">zpkdata</a>
+</div>
 </div>
 <div class="section">
 <div class="section-title">

@@ -28,6 +28,12 @@ Modèle en espace d'état.
 
 Crée un modèle d'état continu à partir des matrices A, B, C et D, acceptant des matrices réelles ou complexes.
 
+ #strong[sys(:, j) \= \[\]]; retire les entrées #strong[j]; et #strong[sys(i, :) \= \[\]]; retire les sorties #strong[i];. Un indice est un nombre, un tableau logique ou un nom de voie. Le membre de droite doit être écrit #strong[\[\]]; : une variable vide provoque une erreur.
+
+ Quand un modèle à retards est utilisé dans #strong[feedback];, dans une somme ou dans un produit, les retards qui ne peuvent pas être déplacés vers les entrées ou les sorties sont placés dans #strong[sys.InternalDelay];. #strong[sys.IODelay]; lit ou définit le retard entre chaque entrée et chaque sortie.
+
+ #strong[step]; et #strong[lsim]; simulent les modèles à retards internes. #strong[impulse]; et #strong[isstable]; ne les prennent pas en charge en temps continu.
+
 
 == Exemples
 

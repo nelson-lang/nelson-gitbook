@@ -14,23 +14,23 @@ Analyseur de code Nelson en ligne de commande.
 
 #strong[nelson-lint]; analyse les fichiers et dossiers source Nelson depuis la ligne de commande.
 
- #strong[--format]; selectionne une sortie texte, JSON ou SARIF.
+ #strong[--format]; sélectionne une sortie texte, JSON ou SARIF.
 
  #strong[--config]; charge un fichier de configuration JSON version 2.
 
- #strong[--include-subfolders]; active l'analyse recursive des dossiers.
+ #strong[--include-subfolders]; active l'analyse récursive des dossiers.
 
- #strong[--fail-on]; selectionne la severite minimale qui produit le code retour #strong[1];. #strong[--deny warnings]; reste un alias de #strong[--fail-on warning];.
+ #strong[--fail-on]; sélectionne la sévérité minimale qui produit le code retour #strong[1];. #strong[--deny warnings]; reste un alias de #strong[--fail-on warning];.
 
- #strong[--stdin]; analyse le texte source depuis l'entree standard. Utiliser #strong[--stdin-filename]; pour choisir le nom de fichier des diagnostics.
+ #strong[--stdin]; analyse le texte source depuis l'entrée standard. Utiliser #strong[--stdin-filename]; pour choisir le nom de fichier des diagnostics.
 
- #strong[--quiet]; supprime la sortie standard, et #strong[--output]; ecrit les diagnostics dans un fichier.
+ #strong[--quiet]; supprime la sortie standard, et #strong[--output]; écrit les diagnostics dans un fichier.
 
- #strong[--fix]; applique les edits de texte surs et non superposes portes par les diagnostics, puis analyse de nouveau les fichiers avant de signaler les diagnostics restants. Les corrections sures incluent le nettoyage des espaces et les autres corrections de l'analyseur dont les plages sont exactes.
+ #strong[--fix]; applique les edits de texte sûrs et non superposés portes par les diagnostics, puis analyse de nouveau les fichiers avant de signaler les diagnostics restants. Les corrections sures incluent le nettoyage des espaces et les autres corrections de l'analyseur dont les plages sont exactes.
 
- #strong[--fix-dry-run]; et #strong[--diff]; affichent les edits surs sans modifier les fichiers.
+ #strong[--fix-dry-run]; et #strong[--diff]; affichent les edits sûrs sans modifier les fichiers.
 
- Le code retour #strong[0]; signifie qu'aucun diagnostic ne reste, #strong[1]; signifie que des diagnostics restent, et #strong[2]; signifie une erreur d'usage, d'entree ou interne.
+ Le code retour #strong[0]; signifie qu'aucun diagnostic ne reste, #strong[1]; signifie que des diagnostics restent, et #strong[2]; signifie une erreur d'usage, d'entrée ou interne.
 
 
 == Fonction(s) utilisée(s)
@@ -39,7 +39,7 @@ codeAnalyzerRules
 
 == Exemple
 
-Lancer l'analyse recursive avec correction activee.
+Lancer l'analyse récursive avec correction activée.
 
 ``````matlab
 nelson-lint --include-subfolders true --fix --config nelson-lint.json modules/interpreter/functions

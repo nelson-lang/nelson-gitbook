@@ -25,6 +25,8 @@
 <span class="syntax-icon">📝</span>Syntax</div>
 <pre class="syntax-block"><code class="language-matlab">mustBeNonSparse(var)
 mustBeNonSparse(var, argPosition)
+mustBeNonsparse(var)
+mustBeNonsparse(var, argPosition)
 C++: void mustBeNonSparse(const ArrayOfVector&amp; args, int argPosition)
 </code></pre>
 </div>
@@ -52,6 +54,8 @@ C++: void mustBeNonSparse(const ArrayOfVector&amp; args, int argPosition)
 <div>
     <p>
       <b>mustBeNonSparse</b> checks that value is not sparse or raise an error.</p>
+    <p>
+      <b>mustBeNonsparse</b> is another spelling of <b>mustBeNonSparse</b>: both names call the same function and raise the same error.</p>
   </div>
 </div>
 <div class="section">
@@ -80,6 +84,10 @@ mustBeNonSparse(sparse(3))</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>lower case spelling mustBeNonsparse added</td>
 </tr>
 </table>
 </div>

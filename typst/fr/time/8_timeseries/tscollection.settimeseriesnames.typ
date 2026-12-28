@@ -2,7 +2,7 @@
 
 = tscollection.settimeseriesnames <time:8_timeseries.tscollection.settimeseriesnames>
 
-Fonction pour objets de serie temporelle.
+Fonction pour objets de série temporelle.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Fonction pour objets de serie temporelle.
 
 == Description
 
-#strong[settimeseriesnames]; opere sur les objets timeseries ou tscollection.
+#strong[settimeseriesnames]; opère sur les objets timeseries ou tscollection.
 
 
 == Exemple

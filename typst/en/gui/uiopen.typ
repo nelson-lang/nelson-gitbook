@@ -18,6 +18,8 @@ Loads a file selected from a dialog box.
 
 uiopen asks for a file and loads it into the caller workspace using the existing load behavior.
 
+ An #strong[.m]; file opens in the editor. An #strong[.nflow]; model, or a file whose extension has a model importer registered with #strong[NFlow.registerImporter]; (for example an #strong[.ssp]; archive), opens in the nflow editor through #strong[open\_system];. Other model file formats (#strong[.slx];, #strong[.mdl];) without an importer are refused with an error.
+
 
 == Examples
 
@@ -50,6 +52,7 @@ uiopen()
   columns: 2,
   table.header([Version], [Description]),
   [2.0.0], [Updated dialog API help.],
+  [2.0.0], [.nflow models and the files of registered model importers open through open\_system.],
 )
 
 // Author: Allan CORNET

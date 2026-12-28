@@ -8,6 +8,9 @@
   </chapter_description>
       <keyword name="readstruct" link="readstruct.html" description="Lire des données XML comme structure"/>
       <keyword name="writestruct" link="writestruct.html" description="Écrire une structure comme XML"/>
+      <keyword name="xmlDocument" link="xmlDocument.html" description="Objet document XML retourné par xmlread."/>
+      <keyword name="xmlElement" link="xmlElement.html" description="Objet élément XML d'un xmlDocument."/>
+      <keyword name="xmlNodeList" link="xmlNodeList.html" description="Liste d'éléments XML retournée par getElementsByTagName."/>
       <keyword name="xmlchecker" link="xmlchecker.html" description="Vérifie un fichier XML par rapport à un XSD."/>
       <keyword name="xmlprettyprint" link="xmlprettyprint.html" description="formate un fichier XML."/>
       <keyword name="xmlread" link="xmlread.html" description="Lire un fichier XML comme objet document"/>

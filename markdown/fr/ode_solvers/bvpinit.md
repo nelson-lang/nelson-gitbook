@@ -1,6 +1,6 @@
 # bvpinit
 
-Cree une estimation initiale BVP.
+Crée une estimation initiale BVP.
 
 ## 📝 Syntaxe
 
@@ -10,20 +10,20 @@ Cree une estimation initiale BVP.
 ## 📄 Description
 
 
-<b>bvpinit</b> cree le maillage initial, l'estimation d'etat et les parametres inconnus optionnels utilises par les solveurs BVP. 
+<b>bvpinit</b> crée le maillage initial, l'estimation d'état et les paramètres inconnus optionnels utilisés par les solveurs BVP. 
 
-| Entree | Forme acceptee | Role | 
+| Entrée | Forme acceptée | Rôle | 
 | --- | --- | --- | 
-| **xinit** | Vecteur de maillage croissant. | Definit le premier maillage BVP. | 
-| **yinit** | Vecteur constant, tableau sur le maillage ou handle de fonction. | Definit l'estimation initiale de la solution. | 
-| **parameters** | Vecteur optionnel. | Estimation initiale des parametres inconnus. | 
-| **solinit** | Structure. | Entree pour **bvp4c** et **bvp5c**. | 
+| **xinit** | Vecteur de maillage croissant. | Définit le premier maillage BVP. | 
+| **yinit** | Vecteur constant, tableau sur le maillage ou handle de fonction. | Définit l'estimation initiale de la solution. | 
+| **parameters** | Vecteur optionnel. | Estimation initiale des paramètres inconnus. | 
+| **solinit** | Structure. | Entrée pour **bvp4c** et **bvp5c**. | 
 
 
 
 ## 💡 Exemple
 
-Exemple complet des fonctionnalites DDE et BVP ajoutees.
+Exemple complet des fonctionnalités DDE et BVP ajoutées.
 
 ```matlab
 rootPath = modulepath('ode_solvers', 'root');

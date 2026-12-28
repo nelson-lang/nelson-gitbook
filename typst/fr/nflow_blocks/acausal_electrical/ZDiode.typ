@@ -13,7 +13,7 @@ Diode Zener : conduction directe de Shockley plus claquage inverse a -Vz.
 
 == Argument d'entrée
 
-/ broches physiques: 2 broche(s) physique(s) non orientee(s) ; 0 entree(s) signal.
+/ broches physiques: 2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Diode Zener : conduction directe de Shockley plus claquage inverse a -Vz.
 
 == Description
 
-Composant acausal (Electrique (acausal)). Diode Zener : conduction directe de Shockley plus claquage inverse a -Vz.
+Composant acausal (Électrique (acausal)). Diode Zener : conduction directe de Shockley plus claquage inverse a -Vz.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Electrique (acausal)], 
+  [Bibliothèque], [Électrique (acausal)], 
   [Type], [#raw("ZDiode");], 
-  [Libelle], [ZDiode], 
-  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [ZDiode], 
+  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

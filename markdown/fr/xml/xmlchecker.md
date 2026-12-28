@@ -14,14 +14,14 @@ Vérifie un fichier XML par rapport à un XSD.
 
 ## 📤 Argument de sortie
 
-- state - un logique : vrai si le document est valide, faux sinon.
+- state - un logique : vrai si le document est validé, faux sinon.
 - errors\_detected - une cellule de chaînes : erreurs détectées.
 - warnings\_detected - une cellule de chaînes : avertissements détectés.
 
 ## 📄 Description
 
 
-<b>xmlchecker</b> est un outil pour vérifier qu'un fichier XML est valide par rapport à un fichier XSD.
+<b>xmlchecker</b> est un outil pour vérifier qu'un fichier XML est validé par rapport à un fichier XSD.
 
 ## 💡 Exemple
 

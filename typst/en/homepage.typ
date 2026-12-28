@@ -140,7 +140,7 @@ Nelson follows the array-oriented conventions used by established numerical comp
 - #strong[JSON, XML, HDF5]; (default #raw(".nh5"); workspace format), #strong[MAT-file];, #strong[#raw(".xlsx");];, #strong[NetCDF];, and #strong[Parquet];.
 - #strong[Foreign Function Interface (FFI)];: build and load C/Fortran code on the fly.
 - #strong[MEX C API]; and #strong[Nelson Engine API]; compatibility.
-- #strong[Julia]; and #strong[Python]; interfacing, #strong[RESTful API];, #strong[inter-process communication];, #strong[QML engine];, and #strong[COM]; components on Windows.
+- #strong[Julia]; and #strong[Python]; interfacing, #strong[RESTful API];, #strong[inter-process communication];, and #strong[QML engine];.
 
 === Help, Testing, and Profiling
 
@@ -154,7 +154,6 @@ Nelson follows the array-oriented conventions used by established numerical comp
 
 - #strong[Website];: #link("https://nelson-lang.github.io/nelson-website/")[https:\/\/nelson-lang.github.io/nelson-website/];
 - #strong[Source code and issues];: #link("https://github.com/nelson-lang/nelson")[https:\/\/github.com/nelson-lang/nelson];
-- #strong[Nelson Cloud];: use Nelson from a web browser with #link("https://www.npmjs.com/package/nelson-cloud")[Nelson Cloud];.
 - #strong[Nelson Modules Manager (nmm)];: install and manage extensions for Nelson.
 - #strong[Module skeletons]; to extend Nelson:
   - #link("https://github.com/nelson-lang/module_skeleton")[Template with Macros and Builtins];.

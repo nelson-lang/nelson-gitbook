@@ -12,6 +12,7 @@ The Constructors module provides tools for creating fundamental numeric values, 
 
 - #nlink(<constructors_functions:Inf>)[Inf]: Infinity
 - #nlink(<constructors_functions:NaN>)[NaN]: Creates an Not-a-Number
+- #nlink(<constructors_functions:createArray>)[createArray]: Create an array filled with a value.
 - #nlink(<constructors_functions:diag>)[diag]: Get diagonal elements of matrix or create diagonal matrix.
 - #nlink(<constructors_functions:eps>)[eps]: Creates an epsilon (machine precision)
 - #nlink(<constructors_functions:eye>)[eye]: Creates an identity matrix.
@@ -27,6 +28,8 @@ The Constructors module provides tools for creating fundamental numeric values, 
 #include "Inf.typ"
 #pagebreak(weak: true)
 #include "NaN.typ"
+#pagebreak(weak: true)
+#include "createArray.typ"
 #pagebreak(weak: true)
 #include "diag.typ"
 #pagebreak(weak: true)

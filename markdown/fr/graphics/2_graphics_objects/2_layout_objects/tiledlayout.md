@@ -15,7 +15,7 @@ Créer une disposition en mosaïque.
 - m - Nombre de lignes de tuiles : entier positif.
 - n - Nombre de colonnes de tuiles : entier positif.
 - arrangement - 'flow', 'vertical' ou 'horizontal' : mode de disposition automatique.
-- parent - Poignée de la figure parente.
+- parent - Conteneur parent : objet figure, uipanel, uitab ou TiledChartLayout.
 - propertyName - Nom de la propriété : 'TileSpacing', 'Padding', 'TileIndexing' ou autre propriété de disposition.
 - propertyValue - Valeur de la propriété correspondant au nom de la propriété.
 
@@ -34,9 +34,11 @@ Créer une disposition en mosaïque.
 
 <b>tiledlayout('flow')</b> crée une disposition qui ajuste automatiquement la grille au fur et à mesure que des axes sont ajoutés. <b>tiledlayout('vertical')</b> empile les axes de haut en bas, et <b>tiledlayout('horizontal')</b> les empile de gauche à droite. 
 
+<b>tiledlayout(parent, ...)</b> crée la disposition dans la figure, le panneau ou l'onglet <b>parent</b>, dont elle remplace les axes et les dispositions en tuiles. Les tuiles sont placées dans la zone de contenu de ce conteneur. La forme nom-valeur <b>tiledlayout(..., 'Parent', parent)</b> est équivalente. Un parent TiledChartLayout donne une disposition imbriquée. 
+
 Utilisez <b>nexttile</b> pour créer des axes dans la disposition. 
 
-Voir [proprietes de tiledlayout](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.tiledlayout.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de tiledlayout](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.tiledlayout.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemple
 

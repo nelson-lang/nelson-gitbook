@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= reshape <nflow_blocks:utility.reshape>
+= Reshape <nflow_blocks:utility.Reshape>
 
 
-#block-icon(image("reshape.svg"))
+#block-icon(image("Reshape.svg"))
 
 Changes signal dimensions without changing element values.
 
 == Syntax
 
-- #raw("Block type: reshape");
+- #raw("Block type: Reshape");
 
 == Description
 
@@ -29,5 +29,5 @@ The #strong[Reshape]; block preserves element order and assigns the dimensions s
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/reshape.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/Reshape.cpp", title: "Runtime")
 

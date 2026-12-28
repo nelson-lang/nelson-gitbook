@@ -43,6 +43,10 @@ Valeurs maximales d'un tableau.
 
  Si #strong[A]; est un nombre complexe alors #strong[M \= max(A)]; renverra le nombre complexe ayant la plus grande magnitude.
 
+ Si #strong[A]; est un tableau de caractères, #strong[max]; renvoie des valeurs de type double. Un tableau de caractères n'est pas accepté comme deuxième entrée #strong[B];.
+
+ Si #strong[A]; ou #strong[B]; est creux, #strong[C \= max(A, B)]; est creux.
+
 
 == Exemple
 

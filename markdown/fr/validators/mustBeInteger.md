@@ -16,7 +16,9 @@ Vérifie que la valeur est entière ou renvoie une erreur.
 ## 📄 Description
 
 
-<b>mustBeInteger</b> vérifie que la valeur est entière ou renvoie une erreur.
+<b>mustBeInteger</b> vérifie que la valeur est entière ou renvoie une erreur. 
+
+Le contrôle utilisé <b>isfinite</b>, <b>floor</b> et <b>==</b> : tout type qui les implémente est accepté (char, duration, ...), sans restriction numérique, logique ou réelle. Les valeurs vides sont acceptées.
 
 ## 💡 Exemple
 
@@ -37,6 +39,7 @@ mustBeInteger(Inf)
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
+| 2.0.0   | tout type qui implémente isfinite, floor et == est accepté. |
 
 <!--
 ## 👤 Auteur

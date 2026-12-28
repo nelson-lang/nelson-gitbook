@@ -8,7 +8,7 @@ Permutation Reverse Cuthill-McKee.
 
 ## 📥 Argument d'entrée
 
-- S - une matrice carree sparse ou pleine a virgule flottante ou logique.
+- S - une matrice carrée sparse ou pleine a virgule flottante ou logique.
 
 ## 📤 Argument de sortie
 
@@ -17,13 +17,13 @@ Permutation Reverse Cuthill-McKee.
 ## 📄 Description
 
 
-<b>symrcm</b> retourne une permutation Reverse Cuthill-McKee calculee a partir du motif non nul symetrise de <b>S</b>. 
+<b>symrcm</b> retourne une permutation Reverse Cuthill-McKee calculée à partir du motif non nul symetrise de <b>S</b>. 
 
-La permutation peut reduire la largeur de bande avant des factorisations sparse ou des solveurs iteratifs. 
+La permutation peut réduire la largeur de bande avant des factorisations sparse ou des solveurs itératifs. 
 
-Les matrices carrees double, single, logiques, double complexes et single complexes sont prises en charge, en representation pleine ou sparse. Pour une entree sparse, les valeurs nulles stockees sont ignorees lors de la construction du graphe. 
+Les matrices carrées double, single, logiques, double complexes et single complexes sont prises en charge, en représentation pleine ou sparse. Pour une entrée sparse, les valeurs nulles stockées sont ignorées lors de la construction du graphe. 
 
-La permutation retournee est un vecteur ligne d'indices bases sur un. L'expression <b>S(p,p)</b> reordonne les lignes et les colonnes de maniere coherente.
+La permutation retournée est un vecteur ligne d'indices bases sur un. L'expression <b>S(p,p)</b> réordonne les lignes et les colonnes de manière cohérente.
 
 ## 💡 Exemples
 

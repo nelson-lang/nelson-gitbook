@@ -1,6 +1,6 @@
 # rowexch
 
-Plan D-optimal par echange de lignes.
+Plan D-optimal par échange de lignes.
 
 ## 📝 Syntaxe
 
@@ -10,7 +10,7 @@ Plan D-optimal par echange de lignes.
 ## 📄 Description
 
 
-<b>rowexch</b> genere des candidats avec candgen et selectionne un sous-ensemble D-optimal avec candexch.
+<b>rowexch</b> génère des candidats avec candgen et sélectionne un sous-ensemble D-optimal avec candexch.
 
 ## Fonction(s) utilisée(s)
 
@@ -23,7 +23,7 @@ Plan D-optimal par echange de lignes.
 
 ## 💡 Exemples
 
-Creer un plan D-optimal de trois essais depuis des lignes candidates.
+Créer un plan D-optimal de trois essais depuis des lignes candidates.
 
 ```matlab
 rng(5);

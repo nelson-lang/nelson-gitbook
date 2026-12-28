@@ -1,6 +1,6 @@
 # rangesearch
 
-Trouver tous les voisins dans une distance donnee.
+Trouver tous les voisins dans une distance donnée.
 
 ## 📝 Syntaxe
 
@@ -11,7 +11,7 @@ Trouver tous les voisins dans une distance donnee.
 ## 📄 Description
 
 
-<b>rangesearch</b> trouve toutes les lignes de <b>X</b> dont la distance a chaque ligne de requete de <b>Y</b> n'est pas superieure a <b>r</b>. 
+<b>rangesearch</b> trouve toutes les lignes de <b>X</b> dont la distance à chaque ligne de requête de <b>Y</b> n'est pas supérieure à <b>r</b>. 
 
 La recherche est exhaustive et native. Les sorties sont des tableaux de cellules colonnes. Les options prises en charge incluent Distance, NSMethod, SortIndices, P, Scale, Cov, BucketSize et CacheSize.
 

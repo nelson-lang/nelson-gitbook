@@ -90,6 +90,7 @@ fids = fopen('all')
     <p>
       <b>fopen</b> opens a file in Nelson.</p>
     <p>functions fprintf, fgetl, fgets, fread, and fwrite use character encoding for subsequent read and write operations.</p>
+    <p>File identifiers on ZIP entries, tar entries, gzip data and Zstandard data come from <b>nelson.io.zip.fopen</b>, <b>nelson.io.tar.fopen</b> (or the <b>fopen</b> method of <b>nelson.io.TarArchive</b>), <b>nelson.io.gzip.fopen</b> and <b>nelson.io.zstd.fopen</b>; the same file functions apply to them.</p>
   </div>
 </div>
 <div class="section">
@@ -114,7 +115,7 @@ F = fopen(filename, 'wt', 'n', 'windows-1251');
 W = fwrite(F, TEXT_REF, 'char')
 fclose(F);
 F = fopen(filename, 'rt', 'n', 'windows-1251');
-TXT_READ = fread(F, '*char')
+TXT_READ = fread(F, '*char')'
 fclose(F);</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div>
@@ -124,7 +125,7 @@ fclose(F);</code></pre>
 <div class="section-title">
 <span class="syntax-icon">🔗</span>See Also</div>
 <div>
-<a class="see-also-link" href="../stream_manager/fclose.html">fclose</a><a class="see-also-link" href="../stream_manager/feof.html">feof</a>
+<a class="see-also-link" href="../stream_manager/fclose.html">fclose</a><a class="see-also-link" href="../stream_manager/feof.html">feof</a><a class="see-also-link" href="../file_archiver/nelson_io_zip.html">nelson.io.zip</a><a class="see-also-link" href="../file_archiver/nelson_io_zstd.html">nelson.io.zstd</a><a class="see-also-link" href="../file_archiver/nelson_io_gzip.html">nelson.io.gzip</a><a class="see-also-link" href="../file_archiver/nelson_io_tar.html">nelson.io.tar</a>
 </div>
 </div>
 <div class="section">
@@ -138,6 +139,10 @@ fclose(F);</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>file identifiers on ZIP entries, tar entries, gzip and Zstandard data</td>
 </tr>
 </table>
 </div>

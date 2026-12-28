@@ -2,7 +2,7 @@
 
 = ecdf <statistics:1_descriptive_statistics_visualization.ecdf>
 
-Fonction de repartition empirique.
+Fonction de répartition empirique.
 
 == Syntaxe
 
@@ -14,7 +14,7 @@ Fonction de repartition empirique.
 
 == Description
 
-#strong[ecdf]; calcule les valeurs empiriques de distribution a partir d'un echantillon.
+#strong[ecdf]; calcule les valeurs empiriques de distribution à partir d'un échantillon.
 
  Les arguments nom-valeur incluent Function, Censoring, Frequency, Alpha et Bounds. Les types de fonction pris en charge sont cdf, survivor et cumhazard. Bounds peut valoir on ou off pour le trace.
 

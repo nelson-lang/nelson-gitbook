@@ -1,6 +1,6 @@
 # crosstab
 
-Tableau croise.
+Tableau croisé.
 
 ## 📝 Syntaxe
 
@@ -16,7 +16,7 @@ Tableau croise.
 
 <b>crosstab</b> compte les combinaisons de valeurs de variables de regroupement. 
 
-Le format de sortie par defaut est une matrice numerique. Les formats pris en charge sont matrix, table et stacked-table. La statistique du chi-square et la p-value sont renvoyees pour les matrices de compte bidimensionnelles.
+Le format de sortie par défaut est une matrice numérique. Les formats pris en charge sont matrix, table et stacked-table. La statistique du chi-square et la p-value sont renvoyées pour les matrices de compte bidimensionnelles.
 
 ## 💡 Exemple
 

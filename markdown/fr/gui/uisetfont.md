@@ -1,6 +1,6 @@
 # uisetfont
 
-Ouvre une boite de dialogue de selection de police.
+Ouvre une boîte de dialogue de sélection de police.
 
 ## 📝 Syntaxe
 
@@ -23,7 +23,7 @@ uisetfont returns font properties selected by the user.
 
 ## 💡 Exemples
 
-Apercu d une boite de selection de police.
+Aperçu d une boîte de sélection de police.
 
 ```matlab
 f = dialog('Name', 'Choose font', 'WindowStyle', 'normal', 'Position', [100 100 420 230]);
@@ -51,7 +51,7 @@ if ~isequal(s, 0), disp(s.FontSize); end
 
 | Version | 📄 Description     |
 | ------- | --------------- |
-| 2.0.0   | version aide API dialogue mise a jour. |
+| 2.0.0   | version aide API dialogue mise à jour. |
 
 <!--
 ## 👤 Auteur

@@ -4,7 +4,7 @@
 <p align="center">
 <img src="PlanarWorld.svg" width="72"/>
 </p>
-Monde inertiel avec gravite uniforme (bas = -y) ; fournit un repere fixe a l origine.
+Monde inertiel avec gravité uniforme (bas = -y) ; fournit un repère fixe a l origine.
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Monde inertiel avec gravite uniforme (bas = -y) ; fournit un repere fixe a l ori
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 1 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+- broches physiques - 1 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ Monde inertiel avec gravite uniforme (bas = -y) ; fournit un repere fixe a l ori
 ## 📄 Description
 
 
-Composant acausal (Planaire (acausal)). Monde inertiel avec gravite uniforme (bas = -y) ; fournit un repere fixe a l origine. 
+Composant acausal (Planaire (acausal)). Monde inertiel avec gravité uniforme (bas = -y) ; fournit un repère fixe a l origine. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Planaire (acausal) | 
+| Bibliothèque | Planaire (acausal) | 
 | Type | <code>PlanarWorld</code> | 
-| Libelle | PlanarWorld | 
-| Solveur | Abaisse vers <code>planarMechanicalIsland</code>. Solveur de reference <code>dae</code> (algebro-differentiel) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | PlanarWorld | 
+| Solveur | Abaisse vers <code>planarMechanicalIsland</code>. Solveur de référence <code>dae</code> (algébro-différentiel) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_planar/library.json`
  

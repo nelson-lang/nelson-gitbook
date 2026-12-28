@@ -1,14 +1,14 @@
-# dashboardScope
+# DashboardScope
 
 
 <p align="center">
-<img src="dashboardScope.svg" width="72"/>
+<img src="DashboardScope.svg" width="72"/>
 </p>
 Plots bound signals against simulation time on a multi-channel scope.
 
 ## 📝 Syntax
 
-- Block type: dashboardScope
+- Block type: DashboardScope
 
 ## 📄 Description
 
@@ -19,7 +19,7 @@ Plots bound signals against simulation time on a multi-channel scope.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Dashboard blocks | 
-| Type | <code>dashboardScope</code> | 
+| Type | <code>DashboardScope</code> | 
 | Label | Dashboard Scope | 
 
   
@@ -86,7 +86,7 @@ These serialized keys are exposed by the block inspector.
 
 | Field | Value |
 | --- | --- |
-| Block type | dashboardScope | 
+| Block type | DashboardScope | 
 | Family | Dashboard blocks | 
 | Rendered size | 230 x 165 | 
 | Phases | INIT, AFTER\_STEP | 
@@ -119,7 +119,7 @@ Code generation: supported for C and Rust.
 
 ## 🔗 See also
 
-[dashboardDisplay](../../nflow_blocks/dashboard/dashboardDisplay.md), [dashboardEdit](../../nflow_blocks/dashboard/dashboardEdit.md), [dashboardGauge](../../nflow_blocks/dashboard/dashboardGauge.md), [dashboardHalfGauge](../../nflow_blocks/dashboard/dashboardHalfGauge.md).
+[DashboardDisplay](../../nflow_blocks/dashboard/DashboardDisplay.md), [Edit](../../nflow_blocks/dashboard/Edit.md), [Gauge](../../nflow_blocks/dashboard/Gauge.md), [HalfGauge](../../nflow_blocks/dashboard/HalfGauge.md).
 
 ## 🕔 History
 

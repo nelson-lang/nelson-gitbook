@@ -30,7 +30,9 @@ Open a file in Nelson.
 
 <b>fopen</b> opens a file in Nelson. 
 
-functions fprintf, fgetl, fgets, fread, and fwrite use character encoding for subsequent read and write operations.
+functions fprintf, fgetl, fgets, fread, and fwrite use character encoding for subsequent read and write operations. 
+
+File identifiers on ZIP entries, tar entries, gzip data and Zstandard data come from <b>nelson.io.zip.fopen</b>, <b>nelson.io.tar.fopen</b> (or the <b>fopen</b> method of <b>nelson.io.TarArchive</b>), <b>nelson.io.gzip.fopen</b> and <b>nelson.io.zstd.fopen</b>; the same file functions apply to them.
 
 ## 💡 Examples
 
@@ -57,20 +59,21 @@ F = fopen(filename, 'wt', 'n', 'windows-1251');
 W = fwrite(F, TEXT_REF, 'char')
 fclose(F);
 F = fopen(filename, 'rt', 'n', 'windows-1251');
-TXT_READ = fread(F, '*char')
+TXT_READ = fread(F, '*char')'
 fclose(F);
 ```
 
 
 ## 🔗 See also
 
-[fclose](../stream_manager/fclose.md), [feof](../stream_manager/feof.md).
+[fclose](../stream_manager/fclose.md), [feof](../stream_manager/feof.md), [nelson.io.zip](../file_archiver/nelson_io_zip.md), [nelson.io.zstd](../file_archiver/nelson_io_zstd.md), [nelson.io.gzip](../file_archiver/nelson_io_gzip.md), [nelson.io.tar](../file_archiver/nelson_io_tar.md).
 
 ## 🕔 History
 
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | file identifiers on ZIP entries, tar entries, gzip and Zstandard data |
 
 <!--
 ## 👤 Author

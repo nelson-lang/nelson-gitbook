@@ -84,6 +84,7 @@ S = readlines(filename, Name, Value)
     <p>By default, a line ends with a line feed, a carriage return or a carriage return followed by a line feed. When the file ends with a line terminator, the last element of <b>S</b> is an empty string. An empty file returns a 1-by-1 empty string.</p>
     <p>With <b>EmptyLineRule</b> set to 'skip', empty lines are removed. With 'error', an error is raised on the first empty line, giving its row. In both cases, the empty text after a final line terminator is ignored.</p>
     <p>A UTF-8 byte order mark at the beginning of the file is not returned.</p>
+    <p>Names and values of the options are case-insensitive and may be shortened when the prefix is unique.</p>
   </div>
 </div>
 <div class="section">
@@ -105,7 +106,7 @@ S = readlines(filename, 'WhitespaceRule', 'trim')</code></pre>
 <div class="section-title">
 <span class="syntax-icon">🔗</span>See Also</div>
 <div>
-<a class="see-also-link" href="../stream_manager/fileread.html">fileread</a><a class="see-also-link" href="../stream_manager/fgetl.html">fgetl</a><a class="see-also-link" href="../stream_manager/filewrite.html">filewrite</a>
+<a class="see-also-link" href="../stream_manager/fileread.html">fileread</a><a class="see-also-link" href="../stream_manager/fgetl.html">fgetl</a><a class="see-also-link" href="../stream_manager/filewrite.html">filewrite</a><a class="see-also-link" href="../stream_manager/writelines.html">writelines</a>
 </div>
 </div>
 <div class="section">

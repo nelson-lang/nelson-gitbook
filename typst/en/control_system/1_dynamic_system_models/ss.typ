@@ -30,6 +30,12 @@ Creates a continuous-time state-space model using matrices A, B, C, and D, allow
 
  This model is represented as #strong[sys \= ss(A, B, C, D)];.
 
+ #strong[sys(:, j) \= \[\]]; removes the inputs #strong[j]; and #strong[sys(i, :) \= \[\]]; removes the outputs #strong[i];. An index is a number, a logical array, or a channel name. The right side must be written #strong[\[\]];: an empty variable raises an error.
+
+ When a model with time delays is used in #strong[feedback];, in a sum, or in a product, the delays that cannot be moved to the inputs or outputs are stored in #strong[sys.InternalDelay];. #strong[sys.IODelay]; reads or sets the delay between each input and each output.
+
+ #strong[step]; and #strong[lsim]; simulate models with internal delays. #strong[impulse]; and #strong[isstable]; do not support them in continuous time.
+
 
 == Examples
 

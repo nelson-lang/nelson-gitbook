@@ -1,6 +1,6 @@
 # fitctree
 
-Ajuste un arbre de decision de classification.
+Ajuste un arbre de décision de classification.
 
 ## 📝 Syntaxe
 
@@ -12,9 +12,9 @@ Ajuste un arbre de decision de classification.
 ## 📄 Description
 
 
-<b>fitctree</b> cree un objet <b>ClassificationTree</b> a partir des predicteurs numeriques <b>X</b> et des etiquettes de classe <b>Y</b>. 
+<b>fitctree</b> crée un objet <b>ClassificationTree</b> à partir des prédicteurs numériques <b>X</b> et des étiquettes de classe <b>Y</b>. 
 
-Les arguments nom-valeur incluent <b>ClassNames</b>, <b>Prior</b>, <b>SplitCriterion</b>, <b>MaxNumSplits</b>, <b>MinLeafSize</b> et <b>MinParentSize</b>. Les predicteurs numeriques sont separes par tests binaires de seuil. La prediction retourne les scores de classe des feuilles.
+Les arguments nom-valeur incluent <b>ClassNames</b>, <b>Prior</b>, <b>SplitCriterion</b>, <b>MaxNumSplits</b>, <b>MinLeafSize</b> et <b>MinParentSize</b>. Les prédicteurs numériques sont séparés par tests binaires de seuil. La prédiction retourne les scores de classe des feuilles.
 
 ## 💡 Exemple
 

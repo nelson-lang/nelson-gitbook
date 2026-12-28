@@ -1,6 +1,6 @@
 # nanmedian
 
-Mediane en ignorant les valeurs NaN.
+Médiane en ignorant les valeurs NaN.
 
 ## 📝 Syntaxe
 
@@ -12,9 +12,9 @@ Mediane en ignorant les valeurs NaN.
 ## 📄 Description
 
 
-<b>nanmedian</b> calcule la mediane apres suppression des valeurs <b>NaN</b> dans chaque tranche traitee. 
+<b>nanmedian</b> calcule la médiane après suppression des valeurs <b>NaN</b> dans chaque tranche traitée. 
 
-La dimension par defaut est la premiere dimension non singleton.
+La dimension par défaut est la première dimension non singleton.
 
 ## 💡 Exemple
 

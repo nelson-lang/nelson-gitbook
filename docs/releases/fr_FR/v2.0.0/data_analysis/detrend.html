@@ -39,19 +39,19 @@ y = detrend(x, n, bp)
 </tr>
 <tr>
 <td class="param-name">x</td>
-<td>un vecteur ou une matrice reelle. Pour une matrice, chaque colonne est traitee independamment.</td>
+<td>un vecteur ou une matrice réelle. Pour une matrice, chaque colonne est traitée indépendamment.</td>
 </tr>
 <tr>
 <td class="param-name">n</td>
-<td>ordre de la tendance : 0 retire la moyenne, 1 (defaut) retire la droite de meilleur ajustement.</td>
+<td>ordre de la tendance : 0 retire la moyenne, 1 (défaut) retire la droite de meilleur ajustement.</td>
 </tr>
 <tr>
 <td class="param-name">method</td>
-<td>'constant' (equivalent a 0) ou 'linear' (equivalent a 1).</td>
+<td>'constant' (équivalent à 0) ou 'linear' (équivalent à 1).</td>
 </tr>
 <tr>
 <td class="param-name">bp</td>
-<td>points de rupture donnes comme indices de lignes, produisant une tendance lineaire par morceaux continue.</td>
+<td>points de rupture donnés comme indices de lignes, produisant une tendance linéaire par morceaux continue.</td>
 </tr>
 </table>
 </div>
@@ -65,7 +65,7 @@ y = detrend(x, n, bp)
 </tr>
 <tr>
 <td class="param-name">y</td>
-<td>les donnees privees de la tendance, de meme taille et classe que <b>x</b>.</td>
+<td>les données privées de la tendance, de même taille et classe que <b>x</b>.</td>
 </tr>
 </table>
 </div>
@@ -73,9 +73,9 @@ y = detrend(x, n, bp)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>detrend</b> retire une tendance polynomiale de faible degre par un ajustement aux moindres carres et retourne le residu.</p>
-    <p>Par defaut la fonction retire une tendance lineaire. Avec <b>n</b> egal a 0 (ou la methode <b>'constant'</b>) elle retire seulement la moyenne. Les points de rupture produisent une tendance lineaire par morceaux continue aux indices de lignes donnes.</p>
-    <p>Une entree vecteur ligne retourne un vecteur ligne ; une entree vecteur colonne retourne un vecteur colonne.</p>
+    <p><b>detrend</b> retire une tendance polynomiale de faible degré par un ajustement aux moindres carrés et retourne le résidu.</p>
+    <p>Par défaut la fonction retire une tendance linéaire. Avec <b>n</b> égal à 0 (ou la méthode <b>'constant'</b>) elle retire seulement la moyenne. Les points de rupture produisent une tendance linéaire par morceaux continue aux indices de lignes donnés.</p>
+    <p>Une entrée vecteur ligne retourne un vecteur ligne ; une entrée vecteur colonne retourne un vecteur colonne.</p>
   </div>
 </div>
 <div class="section">

@@ -4,7 +4,7 @@
 <p align="center">
 <img src="PrescribedTemperature.svg" width="192"/>
 </p>
-Frontiere de temperature pilotee par le signal d entree.
+Frontière de température pilotée par le signal d entrée.
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Frontiere de temperature pilotee par le signal d entree.
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 1 broche(s) physique(s) non orientee(s) ; 1 entree(s) de signal.
+- broches physiques - 1 broche(s) physique(s) non orientée(s) ; 1 entrée(s) de signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ Frontiere de temperature pilotee par le signal d entree.
 ## 📄 Description
 
 
-Composant acausal (Thermique (acausal)). Frontiere de temperature pilotee par le signal d entree. 
+Composant acausal (Thermique (acausal)). Frontière de température pilotée par le signal d entrée. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Thermique (acausal) | 
+| Bibliothèque | Thermique (acausal) | 
 | Type | <code>PrescribedTemperature</code> | 
-| Libelle | PrescribedTemperature | 
-| Solveur | Abaisse vers <code>physicalIsland</code>. Solveur de reference <code>dae</code> (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | PrescribedTemperature | 
+| Solveur | Abaisse vers <code>physicalIsland</code>. Solveur de référence <code>dae</code> (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_thermal/library.json`
  

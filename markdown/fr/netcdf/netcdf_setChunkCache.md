@@ -1,6 +1,6 @@
 # netcdf.setChunkCache
 
-Definit les reglages par defaut du cache de blocs netCDF.
+Définit les réglages par défaut du cache de blocs netCDF.
 
 ## 📝 Syntaxe
 
@@ -8,9 +8,9 @@ Definit les reglages par defaut du cache de blocs netCDF.
 
 ## 📥 Argument d'entrée
 
-- size - Taille numerique utilisee par l'operation netCDF.
-- nelems - Nombre d'elements du cache netCDF.
-- preemption - Valeur de priorite du cache netCDF.
+- size - Taille numérique utilisée par l'opération netCDF.
+- nelems - Nombre d'éléments du cache netCDF.
+- preemption - Valeur de priorité du cache netCDF.
 
 ## 📤 Argument de sortie
 
@@ -19,9 +19,9 @@ Definit les reglages par defaut du cache de blocs netCDF.
 ## 📄 Description
 
 
-netcdf.setChunkCache expose une operation bas niveau de la bibliotheque netCDF. 
+netcdf.setChunkCache expose une opération bas niveau de la bibliothèque netCDF. 
 
-Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 ## 💡 Exemple
 

@@ -37,10 +37,10 @@ h = contourslice(...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>contourslice</b> calcule des lignes de contour sur les coupes demandees et retourne un vecteur colonne d'objets patch.</p>
-    <p>L'entree <b>levels</b> peut etre un nombre scalaire de niveaux de contour ou un vecteur de valeurs de contour. Une valeur de coupe egale a <b>NaN</b> selectionne toutes les coupes dans cette direction.</p>
-    <p>Lorsque <b>XI</b>, <b>YI</b> et <b>ZI</b> sont des matrices, les contours sont traces sur la surface definie par ces matrices.</p>
-    <p>L'entree optionnelle <b>method</b> peut valoir <b>'nearest'</b>, <b>'linear'</b> ou <b>'cubic'</b>. La methode par defaut pour les coupes alignees sur les axes est <b>'nearest'</b>; la methode par defaut pour les coupes de surface est <b>'linear'</b>.</p>
+    <p><b>contourslice</b> calcule des lignes de contour sur les coupes demandées et retourne un vecteur colonne d'objets patch.</p>
+    <p>L'entrée <b>levels</b> peut être un nombre scalaire de niveaux de contour ou un vecteur de valeurs de contour. Une valeur de coupe égale à <b>NaN</b> sélectionne toutes les coupes dans cette direction.</p>
+    <p>Lorsque <b>XI</b>, <b>YI</b> et <b>ZI</b> sont des matrices, les contours sont tracés sur la surface définie par ces matrices.</p>
+    <p>L'entrée optionnelle <b>method</b> peut valoir <b>'nearest'</b>, <b>'linear'</b> ou <b>'cubic'</b>. La méthode par défaut pour les coupes alignées sur les axes est <b>'nearest'</b>; la méthode par défaut pour les coupes de surface est <b>'linear'</b>.</p>
   </div>
 </div>
 <div class="section">
@@ -62,7 +62,7 @@ grid on;</code></pre>
 <img src="./contourslice_1.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Specifier les niveaux de contour et ajouter une barre de couleurs.</div>
+<div class="example-title">Spécifier les niveaux de contour et ajouter une barre de couleurs.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">[X, Y, Z] = meshgrid(-2:.2:2);
 V = X .* exp(-X.^2 - Y.^2 - Z.^2);

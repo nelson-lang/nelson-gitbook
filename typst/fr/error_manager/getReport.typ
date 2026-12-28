@@ -17,13 +17,13 @@ Obtient le rapport MException.
 
 == Argument de sortie
 
-/ report: une chaine : rapport formate de l'exception.
+/ report: une chaîne : rapport formate de l'exception.
 
 == Description
 
-#strong[getReport]; renvoie un rapport formate pour un objet MException.
+#strong[getReport]; renvoie un rapport formaté pour un objet MException.
 
- Le rapport #strong[basic]; contient le message de l'exception. Le rapport #strong[extended]; inclut des informations de diagnostic supplementaires lorsqu'elles sont disponibles.
+ Le rapport #strong[basic]; contient le message de l'exception. Le rapport #strong[extended]; inclut des informations de diagnostic supplémentaires lorsqu'elles sont disponibles.
 
 
 == Exemple

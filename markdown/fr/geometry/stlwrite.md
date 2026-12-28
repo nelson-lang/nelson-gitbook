@@ -1,6 +1,6 @@
 # stlwrite
 
-Creer un fichier STL depuis une triangulation
+Créer un fichier STL depuis une triangulation
 
 ## 📝 Syntaxe
 
@@ -11,13 +11,13 @@ Creer un fichier STL depuis une triangulation
 ## 📄 Description
 
 
-<b>stlwrite</b> ecrit un objet <b>triangulation</b> dans un fichier STL binaire par defaut. 
+<b>stlwrite</b> écrit un objet <b>triangulation</b> dans un fichier STL binaire par défaut. 
 
-<b>fileformat</b> peut valoir <b>'binary'</b> ou <b>'text'</b>. Utiliser <b>'Attribute'</b> avec les fichiers binaires pour ecrire une valeur <b>uint16</b> par triangle. Utiliser <b>'SolidIndex'</b> avec les fichiers texte pour grouper les triangles dans des sections solides.
+<b>fileformat</b> peut valoir <b>'binary'</b> ou <b>'text'</b>. Utiliser <b>'Attribute'</b> avec les fichiers binaires pour écrire une valeur <b>uint16</b> par triangle. Utiliser <b>'SolidIndex'</b> avec les fichiers texte pour grouper les triangles dans des sections solides.
 
 ## 💡 Exemple
 
-Ecrire un fichier STL texte.
+Écrire un fichier STL texte.
 
 ```matlab
 P = [0 0; 1 0; 0 1];

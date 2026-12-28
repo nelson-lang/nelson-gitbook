@@ -1,6 +1,6 @@
 # asserts.squareMatrix
 
-Verifie qu'une valeur est une matrice carree.
+Vérifie qu'une valeur est une matrice carrée.
 
 ## 📝 Syntaxe
 
@@ -9,19 +9,19 @@ Verifie qu'une valeur est une matrice carree.
 
 ## 📥 Argument d'entrée
 
-- value - Valeur a tester.
+- value - Valeur à tester.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsque value a deux dimensions matricielles egales. 
+L'assertion réussit lorsque value a deux dimensions matricielles égales. 
 
-Les diagnostics indiquent la classe et les dimensions calculees.
+Les diagnostics indiquent la classe et les dimensions calculées.
 
 ## 💡 Exemples
 

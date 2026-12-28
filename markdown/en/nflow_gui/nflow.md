@@ -23,7 +23,11 @@ Launch the nflow editor, optionally on a model file.
 
 <b>nflow</b> is the low-level launcher. For opening a model already loaded in memory (by name or handle), or an <b>.ssp</b> archive, use <b>open\_system</b>, which resolves those inputs and then opens the editor. 
 
-The editor works on the model it was opened with; script-side mutations made while the window is open are not streamed live to it.
+The editor works on the model it was opened with; script-side mutations made while the window is open are not streamed live to it. 
+
+To size a constant, gain, or annotation to its text, right-click the block and choose <b>Fit Block to Content</b>. The change preserves attached connections and can be undone or redone. 
+
+Supported blocks and data types depend on the operation and the selected simulation or code-generation target. Check the block help for restrictions before using a model with another tool.
 
 ## 💡 Example
 

@@ -1,6 +1,6 @@
 # betacdf
 
-Fonction de repartition beta
+Fonction de répartition beta
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Fonction de repartition beta
 
 ## 📥 Argument d'entrée
 
-- x - tableau numerique reel.
-- a - premier parametre de forme positif.
-- b - second parametre de forme positif.
+- x - tableau numérique réel.
+- a - premier paramètre de forme positif.
+- b - second paramètre de forme positif.
 
 ## 📤 Argument de sortie
 
-- p - probabilites cumulees ou de queue superieure.
+- p - probabilités cumulées ou de queue supérieure.
 
 ## 📄 Description
 
 
-<b>betacdf</b> calcule par defaut les probabilites de queue inferieure beta et les probabilites de queue superieure avec <b>'upper'</b>.
+<b>betacdf</b> calculé par défaut les probabilités de queue inférieure beta et les probabilités de queue supérieure avec <b>'upper'</b>.
 
 ## 💡 Exemple
 

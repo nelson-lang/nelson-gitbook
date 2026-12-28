@@ -36,6 +36,10 @@ Contour 3D plot of matrix
 
  To specify the x and y coordinates for Z values, use #strong[contour3(X,Y,Z)];.
 
+ The axes keep their limits tight to the data: #strong[XLimitMethod];, #strong[YLimitMethod]; and #strong[ZLimitMethod]; are set to #strong[tight];, and the limits span the grid of the data, not only the lines drawn.
+
+ With #strong[ShowText]; set to #strong['on'];, the labels take their places from the lines seen from above and float at the height of their level: a view changes where they show, not how many there are.
+
 
 == Example
 

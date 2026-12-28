@@ -26,7 +26,9 @@
 <pre class="syntax-block"><code class="language-matlab">s = svds(A)
 s = svds(A, k)
 s = svds(A, k, which)
-[U, S, V] = svds(...)
+s = svds(A, k, sigma)
+s = svds(A, k, sigma, Name, Value)
+[U, S, V, flag] = svds(...)
 </code></pre>
 </div>
 <div class="section">
@@ -39,15 +41,23 @@ s = svds(A, k, which)
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>a sparse double, single, complex double, or complex single matrix.</td>
+<td>a full or sparse double, single, complex double, or complex single matrix.</td>
 </tr>
 <tr>
 <td class="param-name">k</td>
-<td>a positive integer smaller than the smaller matrix dimension. Default is 6.</td>
+<td>a nonnegative integer. Default is min(6, min(size(A))); larger values are reduced to min(size(A)).</td>
 </tr>
 <tr>
 <td class="param-name">which</td>
 <td>a string: 'largest' or 'lm' for largest singular values, 'smallest' or 'sm' for smallest singular values.</td>
+</tr>
+<tr>
+<td class="param-name">sigma</td>
+<td>a real scalar: the singular values closest to <b>sigma</b> are returned.</td>
+</tr>
+<tr>
+<td class="param-name">Name, Value</td>
+<td>optional name-value pairs, case-insensitive: 'LeftStartVector' (nonzero finite vector of length size(A, 1)) and 'RightStartVector' (nonzero finite vector of length size(A, 2)), initial vectors of the iteration, random by default; they must be real when <b>A</b> is real, and a single precision vector selects the single precision default tolerance. 'Tolerance' (convergence tolerance of ARPACK, nonnegative real scalar, default 1e-10, or 1e-5 for single precision inputs; 0 selects the machine precision), 'MaxIterations' (positive integer, maximum number of ARPACK restart iterations, default 100), and 'SubspaceDimension' (number of Lanczos basis vectors, default max(3*k, 15) limited to min(size(A)); it must be between k + 2 and min(size(A))).</td>
 </tr>
 </table>
 </div>
@@ -75,6 +85,10 @@ s = svds(A, k, which)
 <td class="param-name">V</td>
 <td>dense matrix whose columns are the selected right singular vectors.</td>
 </tr>
+<tr>
+<td class="param-name">flag</td>
+<td>0 when all requested singular values converged, 1 otherwise.</td>
+</tr>
 </table>
 </div>
 <div class="section">
@@ -90,7 +104,13 @@ s = svds(A, k, which)
     <p>
       When the optional ARPACK backend is not available, <b>svds</b> uses a dense fallback for small sparse matrices. Larger sparse matrices still require ARPACK to avoid excessive memory use.</p>
     <p>
+      When ARPACK reaches its iteration limit before all requested singular values converge, <b>svds</b> returns the converged ones and sets the others (and their singular vectors) to NaN. Without the <b>flag</b> output, a warning <b>Nelson:svds:notAllConverged</b> reports how many converged.</p>
+    <p>
+      Increasing <b>MaxIterations</b> or <b>SubspaceDimension</b> usually helps <b>svds</b> converge; a larger subspace needs more memory per iteration. A larger <b>Tolerance</b> converges in fewer iterations but returns less accurate values. For a matrix with at least as many rows as columns, <b>RightStartVector</b> is used, otherwise <b>LeftStartVector</b>; when only the other one is given, it is multiplied by <b>A</b> (or its conjugate transpose) to get a start vector. Fixed start vectors make the results reproducible. Name-value pairs can follow <b>A</b>, <b>k</b> or <b>sigma</b>. The options are always checked, but only the ARPACK backend uses them: full matrices and the dense decompositions ignore them.</p>
+    <p>
       Sparse single and sparse single-complex inputs are accepted. The selected singular-value problem is computed through the double-precision sparse backend, and dense outputs are converted back to single or single-complex when applicable.</p>
+    <p>Full matrices are decomposed directly. Sparse matrices use the iterative solver when <b>k</b> is smaller than the smaller dimension, and the dense decomposition otherwise.</p>
+    <p>With 'smallest' or a numeric <b>sigma</b>, the selected singular values are still returned in decreasing order.</p>
   </div>
 </div>
 <div class="section">
@@ -110,6 +130,16 @@ s = svds(A, 2)</code></pre>
 <div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = sparse(single([1 + 1i 0 0; 0 2i 0; 3 0 0; 0 4 0; 0 0 5i]));
 s = svds(A, 2)</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div></div>
+<div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = sparse(diag(1:1000));
+[U, S, V, flag] = svds(A, 3, 'MaxIterations', 1);
+diag(S)
+flag
+[U, S, V, flag] = svds(A, 3, 'SubspaceDimension', 40, 'MaxIterations', 500);
+diag(S)
+flag</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
 </div>
@@ -135,6 +165,18 @@ s = svds(A, 2)</code></pre>
 <tr>
 <td class="version">2.0.0</td>
 <td>sparse single and sparse single-complex inputs supported through the sparse double-precision backend.</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>full matrices, numeric sigma, flag output and k up to min(size(A)) supported.</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>singular values that did not converge are returned as NaN with a warning instead of an error.</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>'LeftStartVector', 'RightStartVector', 'Tolerance', 'MaxIterations' and 'SubspaceDimension' name-value options added.</td>
 </tr>
 </table>
 </div>

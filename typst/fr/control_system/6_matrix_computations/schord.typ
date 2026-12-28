@@ -2,7 +2,7 @@
 
 = schord <control_system:6_matrix_computations.schord>
 
-Ordonne une decomposition de Schur.
+Ordonne une décomposition de Schur.
 
 == Syntaxe
 
@@ -11,17 +11,17 @@ Ordonne une decomposition de Schur.
 == Argument d'entrée
 
 / Qi: matrice de vecteurs de Schur orthogonale ou unitaire.
-/ Ti: matrice de Schur triangulaire superieure.
-/ index: cles d'ordre pour les entrees diagonales.
+/ Ti: matrice de Schur triangulaire supérieure.
+/ index: clés d'ordre pour les entrées diagonales.
 
 == Argument de sortie
 
-/ Qo: matrice de vecteurs de Schur ordonnee.
-/ To: matrice de Schur ordonnee.
+/ Qo: matrice de vecteurs de Schur ordonnée.
+/ To: matrice de Schur ordonnée.
 
 == Description
 
-#strong[schord]; applique des rotations unitaires adjacentes pour ordonner une decomposition de Schur selon les valeurs croissantes de #strong[index];.
+#strong[schord]; applique des rotations unitaires adjacentes pour ordonner une décomposition de Schur selon les valeurs croissantes de #strong[index];.
 
 
 == Exemple

@@ -1,6 +1,6 @@
 # normfit
 
-Estimation de la moyenne et de l'ecart type normaux
+Estimation de la moyenne et de l'écart type normaux
 
 ## 📝 Syntaxe
 
@@ -11,23 +11,23 @@ Estimation de la moyenne et de l'ecart type normaux
 
 ## 📥 Argument d'entrée
 
-- x - vecteur ou matrice reel non vide de valeurs finies : donnees observees.
-- alpha - scalaire dans l'intervalle [0, 1] : niveau de signification. La valeur par defaut est 0.05.
-- censoring - tableau contenant des valeurs 0 ou 1 : indicateurs de censure a droite.
-- freq - tableau de valeurs finies positives ou nulles : frequences d'observation.
-- options - structure creee par statset. MaxIter et TolX controlent l'optimisation avec donnees censurees.
+- x - vecteur ou matrice réel non vide de valeurs finies : données observées.
+- alpha - scalaire dans l'intervalle [0, 1] : niveau de signification. La valeur par défaut est 0.05.
+- censoring - tableau contenant des valeurs 0 ou 1 : indicateurs de censure à droite.
+- freq - tableau de valeurs finies positives ou nulles : fréquences d'observation.
+- options - structure créée par statset. MaxIter et TolX contrôlent l'optimisation avec données censurées.
 
 ## 📤 Argument de sortie
 
 - muhat - tableau : estimations de moyenne.
-- sigmahat - tableau : estimations d'ecart type.
+- sigmahat - tableau : estimations d'écart type.
 - muci - tableau : intervalles de confiance des estimations de moyenne.
-- sigmaci - tableau : intervalles de confiance des estimations d'ecart type.
+- sigmaci - tableau : intervalles de confiance des estimations d'écart type.
 
 ## 📄 Description
 
 
-<b>normfit</b> estime les parametres de moyenne et d'ecart type de la loi normale.
+<b>normfit</b> estime les paramètres de moyenne et d'écart type de la loi normale.
 
 ## 💡 Exemple
 

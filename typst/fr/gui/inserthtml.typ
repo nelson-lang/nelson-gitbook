@@ -2,7 +2,7 @@
 
 = inserthtml <gui:inserthtml>
 
-InsÃ¨re du HTML dans la console GUI.
+Insère du HTML dans la console GUI.
 
 == Syntaxe
 
@@ -14,7 +14,7 @@ InsÃ¨re du HTML dans la console GUI.
 
 == Description
 
-#strong[inserthtml]; insÃ¨re du code HTML dans la console GUI.
+#strong[inserthtml]; insère du code HTML dans la console GUI.
 
 
 == Exemple

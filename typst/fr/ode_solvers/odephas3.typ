@@ -10,18 +10,18 @@ Fonction de sortie EDO pour portrait de phase 3D.
 
 == Description
 
-#strong[odephas3]; trace les trois premieres composantes de la solution comme trajectoire de phase en trois dimensions pendant l'execution d'un solveur EDO.
+#strong[odephas3]; trace les trois premières composantes de la solution comme trajectoire de phase en trois dimensions pendant l'exécution d'un solveur EDO.
 
  
 
 #table(
   columns: 3,
-  [Flag], [Moment d'appel], [Valeur retournee], 
-  [#strong['init'];], [Avant le debut des sorties d'integration.], [#strong[0]; ou #strong[false]; pour continuer.], 
-  [#strong[''];], [Aux points de sortie acceptes.], [#strong[0]; ou #strong[false]; pour continuer; #strong[1]; ou #strong[true]; arrete l'integration.], 
-  [#strong['done'];], [Apres la fin de l'integration.], [La valeur retournee est ignoree.], 
+  [Flag], [Moment d'appel], [Valeur retournée], 
+  [#strong['init'];], [Avant le début des sorties d'intégration.], [#strong[0]; ou #strong[false]; pour continuer.], 
+  [#strong[''];], [Aux points de sortie acceptés.], [#strong[0]; ou #strong[false]; pour continuer; #strong[1]; ou #strong[true]; arrête l'intégration.], 
+  [#strong['done'];], [Après la fin de l'intégration.], [La valeur retournée est ignorée.], 
 )
- La fonction accepte le protocole de callback de sortie avec #strong[flag]; egal a #strong['init'];, #strong['']; ou #strong['done'];. Elle retourne #strong[0]; pour poursuivre l'integration.
+ La fonction accepte le protocole de callback de sortie avec #strong[flag]; égal à #strong['init'];, #strong['']; ou #strong['done'];. Elle retourne #strong[0]; pour poursuivre l'intégration.
 
 
 == Voir aussi

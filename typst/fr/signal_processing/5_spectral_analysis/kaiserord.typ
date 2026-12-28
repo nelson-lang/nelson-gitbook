@@ -2,7 +2,7 @@
 
 = kaiserord <signal_processing:5_spectral_analysis.kaiserord>
 
-Parametres de conception FIR par fenetre de Kaiser.
+Paramètres de conception FIR par fenêtre de Kaiser.
 
 == Syntaxe
 
@@ -11,21 +11,21 @@ Parametres de conception FIR par fenetre de Kaiser.
 
 == Argument d'entrée
 
-/ F: frequences limites de bandes.
-/ A: amplitudes desirees.
-/ DEV: ecarts autorises.
-/ Fs: frequence d'echantillonnage.
+/ F: fréquences limites de bandes.
+/ A: amplitudes désirées.
+/ DEV: écarts autorisés.
+/ Fs: fréquence d'échantillonnage.
 
 == Argument de sortie
 
 / N: ordre estime du filtre.
-/ Wn: frequence de coupure.
-/ beta: parametre beta de Kaiser.
-/ ftype: chaine de type de filtre.
+/ Wn: fréquence de coupure.
+/ beta: paramètre beta de Kaiser.
+/ ftype: chaîne de type de filtre.
 
 == Description
 
-#strong[kaiserord]; estime des parametres FIR utilisables avec #strong[fir1]; et #strong[kaiser];.
+#strong[kaiserord]; estime des paramètres FIR utilisables avec #strong[fir1]; et #strong[kaiser];.
 
 
 == Exemple

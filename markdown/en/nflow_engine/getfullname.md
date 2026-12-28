@@ -29,7 +29,7 @@ An unknown handle raises an error.
 
 ```matlab
 new_system('demo');
-add_block('nflow/math/gain', 'demo/Gain');
+add_block('nflow/math/Gain', 'demo/Gain');
 h = getNFlowBlockHandle('demo/Gain');
 path = getfullname(h)
 bdclose('demo');

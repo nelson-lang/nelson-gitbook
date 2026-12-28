@@ -2,7 +2,7 @@
 
 = ode23t <ode_solvers:ode23t>
 
-Entree de solveur EDO moderement raide.
+Entrée de solveur EDO moderement raide.
 
 == Syntaxe
 
@@ -16,11 +16,11 @@ Entree de solveur EDO moderement raide.
 
 #table(
   columns: 2,
-  [Element], [Details], 
-  [Forme du probleme], [#strong[y' \= f(t,y)];, avec valeur initiale #strong[y0];.], 
-  [Entrees], [#strong[odefun];, #strong[tspan];, #strong[y0];, et options creees avec #strong[odeset];.], 
+  [Élément], [Détails], 
+  [Forme du problème], [#strong[y' \= f(t,y)];, avec valeur initiale #strong[y0];.], 
+  [Entrées], [#strong[odefun];, #strong[tspan];, #strong[y0];, et options créées avec #strong[odeset];.], 
   [Sorties], [#strong[\[t,y\]]; pour les tableaux ou #strong[sol]; pour une structure compatible avec #strong[deval]; et #strong[odextend];.], 
-  [Evenements], [Les options #strong[Events]; renseignent #strong[te];, #strong[ye]; et #strong[ie]; ou les champs #strong[xe];, #strong[ye]; et #strong[ie]; de la structure.], 
+  [Événements], [Les options #strong[Events]; renseignent #strong[te];, #strong[ye]; et #strong[ie]; ou les champs #strong[xe];, #strong[ye]; et #strong[ie]; de la structure.], 
 )
 
 == Exemple

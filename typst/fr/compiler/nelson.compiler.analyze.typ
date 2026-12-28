@@ -2,7 +2,7 @@
 
 = nelson.compiler.analyze <compiler:nelson.compiler.analyze>
 
-Examiner les dependances sans produire d'executable.
+Examiner les dépendances sans produire d'exécutable.
 
 == Syntaxe
 
@@ -15,19 +15,19 @@ Examiner les dependances sans produire d'executable.
 
 == Argument de sortie
 
-/ plan: Structure scalaire decrivant dependances resolues, diagnostics et besoins du runtime.
+/ plan: Structure scalaire décrivant dépendances résolues, diagnostics et besoins du runtime.
 
 == Description
 
-Cette fonction est equivalente a #strong[ncc(options, '--explain-link')];. Elle lit les sources, les ressources incluses et le catalogue des fonctions chargees. Elle n'execute pas le point d'entree, ne cree pas le dossier de sortie, ne construit pas d'executable et ne copie pas de runtime.
+Cette fonction est équivalente à #strong[ncc(options, '--explain-link')];. Elle lit les sources, les ressources incluses et le catalogue des fonctions chargées. Elle n'exécute pas le point d'entrée, ne crée pas le dossier de sortie, ne construit pas d'exécutable et ne copie pas de runtime.
 
- #strong[plan.complete]; indique si l'analyse s'est terminee sans dependance non resolue. Examiner les diagnostics lorsque cette valeur est false. Un plan statique complet ne prouve pas que tous les appels dynamiques et chemins de ressources possibles sont couverts.
+ #strong[plan.complete]; indique si l'analyse s'est terminée sans dépendance non résolue. Examiner les diagnostics lorsque cette valeur est false. Un plan statique complet ne prouve pas que tous les appels dynamiques et chemins de ressources possibles sont couverts.
 
- #strong[plan.runtime]; decrit les besoins du runtime ; #strong[plan.runtime.modules]; liste les modules selectionnes. plan.noConsole et plan.executableVersion refletent la configuration du lanceur. Les autres champs decrivent les fonctions et ressources resolues, les exclusions et les raisons d'inclusion.
+ #strong[plan.runtime]; décrit les besoins du runtime ; #strong[plan.runtime.modules]; liste les modules sélectionnés. plan.noConsole et plan.executableVersion refletent la configuration du lanceur. Les autres champs décrivent les fonctions et ressources résolues, les exclusions et les raisons d'inclusion.
 
- Utiliser AdditionalFiles pour les chemins calcules dynamiquement et examiner les diagnostics avant construction. L'analyse reflete les fichiers et l'environnement courants. Elle ne fige pas les entrees : build effectue une nouvelle analyse.
+ Utiliser AdditionalFiles pour les chemins calculés dynamiquement et examiner les diagnostics avant construction. L'analyse reflète les fichiers et l'environnement courants. Elle ne fige pas les entrées : build effectue une nouvelle analyse.
 
- Sans sortie, le plan est affiche. Avec une sortie, la structure peut etre examinee ou convertie avec jsonencode. Le rapport peut contenir des chemins absolus de la machine de construction.
+ Sans sortie, le plan est affiché. Avec une sortie, la structure peut être examinée ou convertie avec jsonencode. Le rapport peut contenir des chemins absolus de la machine de construction.
 
 
 == Exemple

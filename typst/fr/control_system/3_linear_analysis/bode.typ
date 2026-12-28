@@ -2,7 +2,7 @@
 
 = bode <control_system:3_linear_analysis.bode>
 
-Diagramme de Bode de la rÃƒÂ©ponse en frÃƒÂ©quence, donnÃƒÂ©es de magnitude et de phase.
+Diagramme de Bode de la réponse en fréquence, données de magnitude et de phase.
 
 == Syntaxe
 
@@ -15,13 +15,13 @@ Diagramme de Bode de la rÃƒÂ©ponse en frÃƒÂ©quence, donnÃƒÂ©es de ma
 
 == Argument d'entrée
 
-/ H: un modÃƒÂ¨le lti.
+/ H: un modèle lti.
 / wIn: une cellule {wmin, wmax} ou un vecteur \[wmin:wmax\].
 / lineSpec: Style de ligne, marqueur et couleur.
 
 == Argument de sortie
 
-/ magnitude: Amplitude : taille 1 x 1 x k (SISO).
+/ magnitude: Gain en valeur absolue : taille 1 x 1 x k (SISO). #strong[20 \* log10(magnitude)]; donne des décibels.
 / phase: Phase: size 1 x 1 x k (SISO).
 / w: Frequencies: a vector: 1 x k.
 
@@ -54,6 +54,7 @@ bode(H,{1 10}, '-.')
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
+  [2.0.0], [magnitude est renvoyé en valeur absolue au lieu de décibels],
 )
 
 // Auteur: Allan CORNET

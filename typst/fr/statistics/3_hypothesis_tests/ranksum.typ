@@ -12,9 +12,9 @@ Test de somme des rangs de Wilcoxon.
 
 == Description
 
-#strong[ranksum]; effectue un test de somme des rangs a deux echantillons. Les observations #strong[NaN]; sont omises dans chaque vecteur d'entree.
+#strong[ranksum]; effectue un test de somme des rangs a deux échantillons. Les observations #strong[NaN]; sont omises dans chaque vecteur d'entrée.
 
- Les arguments nom-valeur incluent #strong[Alpha];, #strong[Tail]; et #strong[Method];. Les queues prises en charge sont both, right et left. Les methodes prises en charge sont auto, exact et approximate.
+ Les arguments nom-valeur incluent #strong[Alpha];, #strong[Tail]; et #strong[Method];. Les queues prises en charge sont both, right et left. Les méthodes prises en charge sont auto, exact et approximate.
 
 
 == Exemple

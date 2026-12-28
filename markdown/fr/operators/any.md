@@ -23,7 +23,7 @@ Vérifie si au moins un élément d'une matrice satisfait une condition.
 
 <b>any</b> renvoie vrai si au moins un élément d'une matrice satisfait une condition. 
 
-Les matrices sparse single et sparse single complexes sont prises en charge. Les zeros implicites du sparse participent au test logique comme des valeurs nulles.
+Les matrices sparse single et sparse single complexes sont prises en charge. Les zéros implicites du sparse participent au test logique comme des valeurs nulles.
 
 ## 💡 Exemples
 

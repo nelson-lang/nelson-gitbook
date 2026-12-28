@@ -26,6 +26,10 @@ Launch the nflow editor, optionally on a model file.
 
  The editor works on the model it was opened with; script-side mutations made while the window is open are not streamed live to it.
 
+ To size a constant, gain, or annotation to its text, right-click the block and choose #strong[Fit Block to Content];. The change preserves attached connections and can be undone or redone.
+
+ Supported blocks and data types depend on the operation and the selected simulation or code-generation target. Check the block help for restrictions before using a model with another tool.
+
 
 == Example
 

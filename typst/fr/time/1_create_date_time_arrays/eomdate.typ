@@ -2,7 +2,7 @@
 
 = eomdate <time:1_create_date_time_arrays.eomdate>
 
-Renvoie le numero de date serie du dernier jour d un mois.
+Renvoie le numéro de date série du dernier jour d un mois.
 
 == Syntaxe
 
@@ -10,17 +10,17 @@ Renvoie le numero de date serie du dernier jour d un mois.
 
 == Argument d'entrée
 
-/ inputs: Nombres d annees et de mois. Les tableaux sont supportes lorsque les tailles sont compatibles avec datenum et eomday.
+/ inputs: Nombres d années et de mois. Les tableaux sont supportés lorsque les tailles sont compatibles avec datenum et eomday.
 
 == Argument de sortie
 
-/ output: Un numero de date serie pour la fin de chaque mois demande.
+/ output: Un numéro de date série pour la fin de chaque mois demandé.
 
 == Description
 
-Renvoie le numero de date serie du dernier jour d un mois.
+Renvoie le numéro de date série du dernier jour d un mois.
 
- eomdate combine eomday avec datenum et renvoie des dates plutot que des numeros de jours.
+ eomdate combine eomday avec datenum et renvoie des dates plutôt que des numéros de jours.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

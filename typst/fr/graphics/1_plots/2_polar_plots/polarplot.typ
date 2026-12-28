@@ -2,7 +2,7 @@
 
 = polarplot <graphics:1_plots.2_polar_plots.polarplot>
 
-Trace des donnees en coordonnees polaires.
+Trace des données en coordonnées polaires.
 
 == Syntaxe
 
@@ -16,11 +16,11 @@ Trace des donnees en coordonnees polaires.
 == Argument d'entrée
 
 / theta: Angles en radians : vecteur ou matrice.
-/ rho: Coordonnees radiales : vecteur ou matrice numerique reel.
-/ LineSpec: Style de ligne, marqueur et\/ou couleur : vecteur de caracteres ou chaine scalaire.
-/ propertyName: Nom de propriete de ligne : chaine scalaire ou vecteur ligne de caracteres.
-/ propertyValue: Valeur affectee a la propriete de ligne precedente.
-/ ax: Axes polaires cible ou objet axes. Un axes classique est initialise comme axes polaire.
+/ rho: Coordonnées radiales : vecteur ou matrice numérique réel.
+/ LineSpec: Style de ligne, marqueur et\/ou couleur : vecteur de caractères ou chaîne scalaire.
+/ propertyName: Nom de propriété de ligne : chaîne scalaire ou vecteur ligne de caractères.
+/ propertyValue: Valeur affectée à la propriété de ligne précédente.
+/ ax: Axes polaires cible ou objet axes. Un axes classique est initialisé comme axes polaire.
 
 == Argument de sortie
 
@@ -28,22 +28,22 @@ Trace des donnees en coordonnees polaires.
 
 == Description
 
-#strong[polarplot(theta, rho)]; trace les valeurs de rayon #strong[rho]; aux angles #strong[theta];. Les angles de donnees sont exprimes en radians.
+#strong[polarplot(theta, rho)]; trace les valeurs de rayon #strong[rho]; aux angles #strong[theta];. Les angles de données sont exprimés en radians.
 
- #strong[polarplot(rho)]; trace #strong[rho]; avec des angles regulierement espaces de 0 a 2\*pi. Si #strong[rho]; est complexe, #strong[angle(rho)]; est utilise pour les angles et #strong[abs(rho)]; pour les rayons.
+ #strong[polarplot(rho)]; trace #strong[rho]; avec des angles régulièrement espaces de 0 a 2\*pi. Si #strong[rho]; est complexe, #strong[angle(rho)]; est utilisé pour les angles et #strong[abs(rho)]; pour les rayons.
 
- Si #strong[rho]; est une matrice, chaque colonne est tracee comme une ligne separee. Un vecteur #strong[theta]; peut etre combine avec une matrice #strong[rho]; quand sa longueur correspond a une dimension de #strong[rho];.
+ Si #strong[rho]; est une matrice, chaque colonne est tracée comme une ligne séparée. Un vecteur #strong[theta]; peut être combiné avec une matrice #strong[rho]; quand sa longueur correspond à une dimension de #strong[rho];.
 
- Les objets ligne retournes conservent les echantillons polaires dans leurs proprietes #strong[ThetaData]; et #strong[RData];. Les donnees cartesiennes #strong[XData]; et #strong[YData]; sont gerees par le rendu polaire.
+ Les objets ligne retournés conservent les échantillons polaires dans leurs propriétés #strong[ThetaData]; et #strong[RData];. Les données cartésiennes #strong[XData]; et #strong[YData]; sont gérées par le rendu polaire.
 
- Les fonctions de limites et de graduations angulaires utilisent les degres : #strong[thetalim];, #strong[thetaticks]; et #strong[thetaticklabels];.
+ Les fonctions de limites et de graduations angulaires utilisent les degrés : #strong[thetalim];, #strong[thetaticks]; et #strong[thetaticklabels];.
 
- Quand aucun axes polaire n'est courant, #strong[polarplot]; en cree un. Si un axes classique est fourni, il est initialise comme axes polaire.
+ Quand aucun axes polaire n'est courant, #strong[polarplot]; en crée un. Si un axes classique est fourni, il est initialisé comme axes polaire.
 
 
 == Exemples
 
-Tracer une courbe polaire avec une specification de ligne.
+Tracer une courbe polaire avec une spécification de ligne.
 
 ``````matlab
 
@@ -55,7 +55,7 @@ polarplot(theta, rho, 'r-', 'LineWidth', 2);
 
 
 #align(center)[#image("polarplot_1.svg")]
-Tracer plusieurs colonnes de rayons sur le meme axes polaire.
+Tracer plusieurs colonnes de rayons sur le même axes polaire.
 
 ``````matlab
 

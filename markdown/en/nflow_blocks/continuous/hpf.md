@@ -58,7 +58,7 @@ A first-order high-pass filter. Passes high-frequency components and attenuates 
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>cutoff</code> | 1 | 
+| <code>Cutoff</code> | 1 | 
 
  
 
@@ -66,7 +66,7 @@ A first-order high-pass filter. Passes high-frequency components and attenuates 
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>cutoff</code> 
+- <code>Cutoff</code> 
 
 <b>Block Characteristics</b> 
 
@@ -86,7 +86,7 @@ These serialized keys are exposed by the block inspector.
 
 - INIT clears stored output and previous raw input. 
 - OUTPUT emits the stored output. UPDATE applies the discrete high-pass update. 
-- If cutoff is not positive, output is forced to 0. 
+- If Cutoff is not positive, output is forced to 0. 
 
 <b>Equation or Rule</b> 
 $$y_k = \alpha\,(y_{k-1} + u_k - u_{k-1})$$
@@ -109,7 +109,7 @@ Code generation: supported for C and Rust.
 
 ## 🔗 See also
 
-[lpf](../../nflow_blocks/continuous/lpf.md), [derivative](../../nflow_blocks/continuous/derivative.md).
+[lpf](../../nflow_blocks/continuous/lpf.md), [Derivative](../../nflow_blocks/continuous/Derivative.md).
 
 ## 🕔 History
 

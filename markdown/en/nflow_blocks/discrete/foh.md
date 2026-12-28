@@ -58,7 +58,7 @@ First-Order Hold: performs linear interpolation between sample instants for disc
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>ts</code> | 0.1 | 
+| <code>SampleTime</code> | 0.1 | 
 
  
 
@@ -66,7 +66,7 @@ First-Order Hold: performs linear interpolation between sample instants for disc
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>ts</code> 
+- <code>SampleTime</code> 
 
 <b>Block Characteristics</b> 
 
@@ -85,8 +85,8 @@ These serialized keys are exposed by the block inspector.
 <b>Algorithms</b> 
 
 - INIT clears previous/current samples and schedules sampling. 
-- OUTPUT emits the interpolated held output. UPDATE samples input at ts. 
-- ts is clamped to at least 0.001. 
+- OUTPUT emits the interpolated held output. UPDATE samples input at SampleTime. 
+- SampleTime : -1 (inherited) and 0 (continuous) sample at the base step, inf (constant) samples once then holds; there is no lower bound. 
 
 <b>Equation or Rule</b> 
 
@@ -109,7 +109,7 @@ Code generation: supported for C and Rust.
 
 ## 🔗 See also
 
-[zoh](../../nflow_blocks/discrete/zoh.md), [unitDelay](../../nflow_blocks/discrete/unitDelay.md).
+[ZeroOrderHold](../../nflow_blocks/discrete/ZeroOrderHold.md), [UnitDelay](../../nflow_blocks/discrete/UnitDelay.md).
 
 ## 🕔 History
 

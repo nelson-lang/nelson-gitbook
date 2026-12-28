@@ -13,9 +13,9 @@ Retourne les handles des fonctions locales du fichier courant.
 ## 📄 Description
 
 
-<b>localfunctions</b> retourne un tableau de cellules de handles vers les fonctions locales definies dans le fichier courant. 
+<b>localfunctions</b> retourne un tableau de cellules de handles vers les fonctions locales définies dans le fichier courant. 
 
-Si le contexte courant n'est pas un fichier avec des fonctions locales, le resultat est un tableau de cellules vide.
+Si le contexte courant n'est pas un fichier avec des fonctions locales, le résultat est un tableau de cellules vide.
 
 ## 💡 Exemples
 

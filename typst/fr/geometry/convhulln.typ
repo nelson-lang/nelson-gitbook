@@ -14,12 +14,12 @@ Enveloppe convexe en N dimensions
 
 #strong[convhulln]; calcule les facettes de l'enveloppe convexe de la matrice de points #strong[P];.
 
- Les lignes de #strong[K]; contiennent des indices de points a partir de un.
+ Les lignes de #strong[K]; contiennent des indices de points à partir de un.
 
 
 == Exemple
 
-Enveloppe convexe d'un carre.
+Enveloppe convexe d'un carré.
 
 ``````matlab
 P = [0 0; 1 0; 1 1; 0 1];

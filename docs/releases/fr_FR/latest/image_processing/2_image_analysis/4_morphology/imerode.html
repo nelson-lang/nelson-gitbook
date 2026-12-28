@@ -36,11 +36,11 @@
 </tr>
 <tr>
 <td class="param-name">I</td>
-<td>Image binaire ou en niveaux de gris d'entree, ou volume 3-D.</td>
+<td>Image binaire ou en niveaux de gris d'entrée, ou volume 3-D.</td>
 </tr>
 <tr>
 <td class="param-name">SE</td>
-<td>Structure d'element structurant ou voisinage logique.</td>
+<td>Structure d'élément structurant ou voisinage logique.</td>
 </tr>
 </table>
 </div>
@@ -62,14 +62,14 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Erode une image binaire ou en niveaux de gris. Avec un element structurant 3-D, imerode erode un volume 3-D.</p>
+    <p>Erode une image binaire ou en niveaux de gris. Avec un élément structurant 3-D, imerode erode un volume 3-D.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Eroder une image binaire</div>
+<div class="example-title">Éroder une image binaire</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">BW=false(64,64); BW(20:44,20:44)=true;
 J=imerode(BW,strel('disk',5));

@@ -2,7 +2,7 @@
 
 = bounds <data_analysis:bounds>
 
-Plus petits et plus grands elements d'un tableau.
+Plus petits et plus grands éléments d'un tableau.
 
 == Syntaxe
 
@@ -23,7 +23,7 @@ Plus petits et plus grands elements d'un tableau.
 
 == Description
 
-#strong[bounds]; renvoie les plus petits et les plus grands elements de A selon la dimension choisie.
+#strong[bounds]; renvoie les plus petits et les plus grands éléments de A selon la dimension choisie.
 
 
 == Exemple

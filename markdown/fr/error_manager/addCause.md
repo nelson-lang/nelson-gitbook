@@ -10,18 +10,18 @@ Ajoute une cause a MException.
 ## 📥 Argument d'entrée
 
 - ME - un objet MException scalaire.
-- causeException - un objet MException scalaire a ajouter comme cause.
+- causeException - un objet MException scalaire à ajouter comme cause.
 
 ## 📤 Argument de sortie
 
-- ME - un nouvel objet MException contenant la cause supplementaire.
+- ME - un nouvel objet MException contenant la cause supplémentaire.
 
 ## 📄 Description
 
 
-<b>addCause</b> renvoie un nouvel objet MException avec <b>causeException</b> ajoutee a la propriete <b>cause</b>. 
+<b>addCause</b> renvoie un nouvel objet MException avec <b>causeException</b> ajoutée à la propriété <b>cause</b>. 
 
-L'objet MException original n'est pas modifie.
+L'objet MException original n'est pas modifié.
 
 ## 💡 Exemples
 

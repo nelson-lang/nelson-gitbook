@@ -27,7 +27,7 @@ Create cartesian axes.
 
 #strong[axes]; creates axes in the current figure and set it as the current axes.
 
- #strong[axes(cax)]; set current axes.
+ #strong[axes(cax)]; set current axes. Its figure becomes the current figure and is made visible. This form returns no output.
 
  Clicking on an axis automatically sets it as the current axes object.
 

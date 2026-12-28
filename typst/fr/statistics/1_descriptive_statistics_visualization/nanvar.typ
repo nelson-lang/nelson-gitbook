@@ -14,9 +14,9 @@ Variance en ignorant les valeurs NaN.
 
 == Description
 
-#strong[nanvar]; calcule la variance apres suppression des valeurs #strong[NaN]; dans chaque tranche traitee.
+#strong[nanvar]; calcule la variance après suppression des valeurs #strong[NaN]; dans chaque tranche traitée.
 
- #strong[w]; peut valoir #strong[0];, #strong[1];, etre vide pour le comportement par defaut, ou etre un vecteur de poids non negatifs pour une dimension scalaire.
+ #strong[w]; peut valoir #strong[0];, #strong[1];, être vide pour le comportement par défaut, ou être un vecteur de poids non négatifs pour une dimension scalaire.
 
 
 == Exemple

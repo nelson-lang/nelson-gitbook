@@ -15,9 +15,9 @@ Afficher un maillage avec des contours en dessous.
 ## 📄 Description
 
 
-<b>meshc</b> affiche un maillage et des lignes de contour projetees a la base du maillage. 
+<b>meshc</b> affiche un maillage et des lignes de contour projetées a la base du maillage. 
 
-La valeur retournee est un vecteur graphique a deux elements contenant l'objet surface puis l'objet contour.
+La valeur retournée est un vecteur graphique a deux éléments contenant l'objet surface puis l'objet contour.
 
 ## 💡 Exemples
 
@@ -27,7 +27,7 @@ Maillage avec contours.
 meshc(peaks(30));
 ```
 <img src="meshc_1.svg" align="middle"/>
-Utiliser des donnees de couleur separees et des axes parents.
+Utiliser des données de couleur séparées et des axes parents.
 
 ```matlab
 f = figure();

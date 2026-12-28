@@ -18,7 +18,9 @@ Comparaison de chaînes.
 ## 📄 Description
 
 
-<b>strcmp</b> compare deux chaînes.
+<b>strcmp</b> compare deux chaînes. 
+
+Deux tableaux de caractères sont égaux quand ils ont la même taille et les mêmes caractères, tableaux vides compris : <b>strcmp('', char(zeros(1, 0)))</b> est faux. Une chaîne (string) ou un élément de cellule est comparé par son texte seul.
 
 ## 💡 Exemple
 
@@ -47,6 +49,7 @@ strcmp(C, 'C')
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
+| 2.0.0   | Tableaux de caractères comparés avec leur taille, chaque caractère compris. |
 
 <!--
 ## 👤 Auteur

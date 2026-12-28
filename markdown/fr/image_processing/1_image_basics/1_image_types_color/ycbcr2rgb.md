@@ -12,12 +12,12 @@ Convertit des valeurs couleur YCbCr en valeurs RGB.
 
 ## 📤 Argument de sortie
 
-- RGB - Image ou colormap RGB. Les entrees uint8, uint16 et single conservent leur classe ; les autres entrees renvoient double.
+- RGB - Image ou colormap RGB. Les entrées uint8, uint16 et single conservent leur classe ; les autres entrées renvoient double.
 
 ## 📄 Description
 
 
-Convertit des valeurs couleur YCbCr en valeurs RGB. Les entrees peuvent etre des images m-by-n-by-3 ou des colormaps double c-by-3 avec des valeurs dans l intervalle [0, 1].
+Convertit des valeurs couleur YCbCr en valeurs RGB. Les entrées peuvent être des images m-by-n-by-3 ou des colormaps double c-by-3 avec des valeurs dans l intervalle [0, 1].
 
 ## 💡 Exemple
 

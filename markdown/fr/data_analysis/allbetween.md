@@ -1,6 +1,6 @@
 # allbetween
 
-Determine si tous les elements sont compris entre des bornes.
+Détermine si tous les éléments sont compris entre des bornes.
 
 ## 📝 Syntaxe
 
@@ -11,7 +11,7 @@ Determine si tous les elements sont compris entre des bornes.
 ## 📥 Argument d'entrée
 
 - A - tableau ou table.
-- lower, upper - bornes inferieure et superieure.
+- lower, upper - bornes inférieure et supérieure.
 - intervalType - 'closed', 'open', 'openleft', 'openright', 'closedleft' ou 'closedright'.
 
 ## 📤 Argument de sortie
@@ -21,7 +21,7 @@ Determine si tous les elements sont compris entre des bornes.
 ## 📄 Description
 
 
-<b>allbetween</b> renvoie true si chaque element selectionne de <b>A</b> est dans l'intervalle defini par <b>lower</b> et <b>upper</b>.
+<b>allbetween</b> renvoie true si chaque élément sélectionne de <b>A</b> est dans l'intervalle défini par <b>lower</b> et <b>upper</b>.
 
 ## 💡 Exemples
 

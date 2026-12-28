@@ -2,7 +2,7 @@
 
 = shading <graphics:3_labels_styling.2_color_styling.shading>
 
-Definit le mode d'ombrage des surfaces et patchs.
+Définit le mode d'ombrage des surfaces et patchs.
 
 == Syntaxe
 

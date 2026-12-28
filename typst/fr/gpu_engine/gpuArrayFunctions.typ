@@ -7,37 +7,35 @@ Liste les fonctions prenant en charge gpuArray.
 == Syntaxe
 
 - #raw("c = gpuArrayFunctions()");
+- #raw("[c, onHost] = gpuArrayFunctions()");
 - #raw("gpuArrayFunctions()");
 
 == Argument de sortie
 
-/ c: un cellule colonne de vecteurs de caractères : les noms triés des fonctions surchargées pour #strong[gpuArray];.
+/ c: une cellule colonne de vecteurs de caractères : les noms triés des fonctions qui acceptent un #strong[gpuArray];.
+/ onHost: une colonne logique de la taille de #strong[c]; : vrai pour les fonctions qui rapatrient leurs arguments #strong[gpuArray]; et s'exécutent sur l'hôte.
 
 == Description
 
-#strong[c \= gpuArrayFunctions()]; renvoie la liste des fonctions et opérateurs qui s'exécutent sur un #strong[gpuArray];. Appeler #strong[gpuArrayFunctions()]; sans argument de sortie affiche la liste.
+#strong[c \= gpuArrayFunctions()]; renvoie la liste des fonctions et opérateurs qui acceptent un #strong[gpuArray];. Appeler #strong[gpuArrayFunctions()]; sans argument de sortie affiche la liste.
 
- La liste est dérivée des opérations réellement enregistrées par le module #strong[gpu\_engine]; (à la fois les builtins du périphérique et les surcharges de méthode), elle reflète donc toujours la version courante. Elle regroupe, entre autres :
+ La liste réunit les opérations enregistrées par le module #strong[gpu\_engine]; (builtins du périphérique et méthodes #strong[\@gpuArray];) et les fonctions génériques dont le code s'exécute sans changement sur des #strong[gpuArray]; ; elle suit donc la version courante. La plupart des fonctions calculent sur le périphérique ; quelques-unes, comme les tracés, les sorties texte, les valeurs propres complexes ou les résultats creux, rapatrient les données et s'exécutent sur l'hôte : la seconde sortie #strong[onHost]; les indique. Quand un tel appel déplace au moins 1 Mio entre l'hôte et le périphérique, un avertissement (#strong[Nelson:gpuArray:hostFallback];) le signale, une fois par fonction et par session. Elle regroupe, entre autres :
 
- #strong[Opérateurs]; : plus, minus, times, rdivide, ldivide, power, mtimes, uminus, transpose, ctranspose, eq, ne, lt, le, gt, ge, and, or, xor, not.
+ #strong[Opérateurs]; : plus, minus, times, rdivide, ldivide, power, mtimes, mldivide, mrdivide, mpower, uminus, transpose, ctranspose, eq, ne, lt, le, gt, ge, and, or, xor, not.
 
- #strong[Mathématiques élément par élément]; : abs, sqrt, exp, expm1, log, log1p, log2, log10, pow2, sin, cos, tan, sec, csc, cot, asin, acos, atan, asec, acsc, acot, atan2, hypot, sinh, cosh, tanh, sech, csch, coth, asinh, acosh, atanh, deg2rad, rad2deg, floor, ceil, round, fix, sign, mod, rem.
+ #strong[Mathématiques élément par élément]; : abs, sqrt, exp, log, les fonctions trigonométriques et hyperboliques et leurs inversés, floor, ceil, round, fix, sign, mod, rem, gamma, gammaln, gammainc, gammaincinv, betainc, betaincinv, erf, erfinv, psi, expint, legendre, besselj, bessely, besseli, besselk.
 
- #strong[Bit à bit]; (entier) : bitand, bitor, bitxor, bitshift.
+ #strong[Bit à bit]; (entier) : bitand, bitor, bitxor, bitshift, bitcmp, bitget, bitset.
 
- #strong[Réductions et balayages]; : sum, prod, mean, var, std, any, all, cumsum, cumprod, cummax, cummin, sort, find, dot, norm.
+ #strong[Réductions, balayages et statistiques]; : sum, prod, mean, var, std, rms, median, mode, quantile, prctile, iqr, bounds, cov, corrcoef, cumsum, cumprod, cummax, cummin, les statistiques glissantes, normalize, rescale, rmse, mape.
 
- #strong[Algèbre linéaire]; : mtimes et, sur le périphérique lorsque c'est possible, dot et les normes vectorielles ; les factorisations (mldivide, inv, lu, qr, eig, svd), les fonctions matricielles (expm, logm, sqrtm) et fft\/ifft retombent sur l'hôte.
+ #strong[Algèbre linéaire]; : lu, chol, qr, svd, eig (symétrique), det, inv, pinv, rank, null, orth, linsolve, lsqminnorm, lscov, gsvd, expm, logm, sqrtm, les fonctions page par page (pagemtimes, pagemldivide, pagemrdivide, pagesvd, pagepinv, pageinv), et les solveurs itératifs pcg, gmres, bicg, bicgstab, cgs, qmr, lsqr, tfqmr.
 
- #strong[Complexe]; : real, imag, conj, angle, isreal (floor\/ceil\/round\/fix\/sign et les prédicats NaN\/Inf acceptent aussi le complexe).
+ #strong[Signal et interpolation]; : fft, ifft, conv, conv2, convn, filter, filter2, xcorr, interp1, interp2, interp3, interpn, spline, pchip, makima, polyfit, polyval, trapz, cumtrapz.
 
- #strong[Forme]; : reshape, transpose, ctranspose, flip, fliplr, flipud, rot90, circshift, repmat, squeeze, diff, triu, tril, diag, kron, trace, cross, horzcat, vertcat, cat.
+ #strong[Forme, ensembles et outils de données]; : reshape, permute, flip, circshift, repmat, cat, sort, sortrows, unique, ismember, union, intersect, setdiff, find, trimdata, paddata, fillmissing, rmmissing, ismissing, anynan, numunique, isuniform.
 
- #strong[Statistiques d'ordre et fonctions ensemblistes]; : median, mode, prctile, histcounts, unique, ismember, sortrows, issorted, nonzeros, gradient (évaluées sur l'hôte, ré-encapsulées en gpuArray).
-
- #strong[Prédicats et dimensions]; : isnan, isinf, isfinite, isreal, isempty, isscalar, isvector, ismatrix, isrow, iscolumn, isnumeric, isfloat, isinteger, islogical, length, nnz, underlyingType, isUnderlyingType.
-
- #strong[Constructeurs]; : zeros, ones, eye, nan, inf, true, false, rand, randn (via les formes #strong['gpuArray']; \/ #strong['like'];), et linspace \/ colon à partir d'une borne gpuArray.
+ #strong[Constructeurs]; : zéros, ones, eye, nan, inf, true, false, rand, randn, createArray (via les formes #strong['gpuArray']; \/ #strong['like'];), et linspace \/ colon à partir d'une borne gpuArray.
 
  Les données sont transférées avec #strong[gpuArray]; et #strong[gather]; ; utilisez #strong[arrayfun]; pour exécuter une expression élément par élément fusionnée sur le périphérique.
 
@@ -61,6 +59,7 @@ gpuArrayFunctions()
   columns: 2,
   table.header([Version], [Description]),
   [2.0.0], [version initiale],
+  [2.0.0], [la liste inclut aussi les fonctions génériques qui acceptent des gpuArray],
 )
 
 // Auteur: Allan CORNET

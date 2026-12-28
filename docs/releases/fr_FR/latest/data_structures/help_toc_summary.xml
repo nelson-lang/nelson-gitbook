@@ -15,21 +15,21 @@
       <keyword name="celldisp" link="celldisp.html" description="Afficher le contenu d'un tableau cellulaire."/>
       <keyword name="cellfun" link="cellfun.html" description="Évalue une fonction sur un tableau cellulaire."/>
       <keyword name="cellstr" link="cellstr.html" description="Convertit en tableau cellulaire de chaînes de caractères."/>
-      <keyword name="fieldnames" link="fieldnames.html" description="Renvoie les noms des champs d'une structure ou les proprietes publiques classdef."/>
+      <keyword name="fieldnames" link="fieldnames.html" description="Renvoie les noms des champs d'une structure ou les propriétés publiques classdef."/>
       <keyword name="getfield" link="getfield.html" description="Renvoie la valeur d'un champ dans un struct."/>
       <keyword name="iscellstr" link="iscellstr.html" description="Renvoie si une variable est un tableau cellulaire de chaînes."/>
       <keyword name="isfield" link="isfield.html" description="Vérifie si un nom de champ existe dans une structure."/>
-      <keyword name="mat2cell" link="mat2cell.html" description="Decoupe un tableau en tableau de cellules."/>
+      <keyword name="mat2cell" link="mat2cell.html" description="Découpe un tableau en tableau de cellules."/>
       <keyword name="namedargs2cell" link="namedargs2cell.html" description="Convertit une structure contenant des paires nom-valeur en un tableau cellulaire."/>
       <keyword name="num2cell" link="num2cell.html" description="Convertir un tableau en tableau cellulaire avec des cellules de tailles cohérentes."/>
       <keyword name="orderfields" link="orderfields.html" description="Réorganiser les champs d'un tableau de structures."/>
       <keyword name="renameStructField" link="renameStructField.html" description="Renommer les noms de champs d'un struct ou d'un tableau de structs."/>
       <keyword name="rmfield" link="rmfield.html" description="Supprimer des champs d'une structure."/>
       <keyword name="setfield" link="setfield.html" description="Définir le contenu d'un champ de structure."/>
-      <keyword name="struct" link="struct.html" description="Cree une structure ou convertit un objet en structure."/>
+      <keyword name="struct" link="struct.html" description="Crée une structure ou convertit un objet en structure."/>
       <keyword name="struct2array" link="struct2array.html" description="Concatène les valeurs des champs d'une structure en un tableau."/>
       <keyword name="struct2cell" link="struct2cell.html" description="Créer un tableau cellulaire à partir d'une structure."/>
-      <keyword name="structfun" link="structfun.html" description="Applique une fonction a chaque champ d'une structure scalaire."/>
+      <keyword name="structfun" link="structfun.html" description="Applique une fonction à chaque champ d'une structure scalaire."/>
     </section>
   </toc>
 </help_summary>

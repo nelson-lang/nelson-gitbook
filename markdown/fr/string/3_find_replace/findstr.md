@@ -1,6 +1,6 @@
 # findstr
 
-Recherche un vecteur de caracteres dans un autre.
+Recherche un vecteur de caractères dans un autre.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Recherche un vecteur de caracteres dans un autre.
 ## 📄 Description
 
 
-<b>findstr</b> Recherche un vecteur de caracteres dans un autre.
+<b>findstr</b> Recherche un vecteur de caractères dans un autre.
 
 ## 💡 Exemple
 

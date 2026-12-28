@@ -18,9 +18,9 @@ Informations sur l'exception MException.
 
 == Argument d'entrée
 
-/ identifier: une chaine : identifiant d'erreur.
-/ message: une chaine de caracteres.
-/ format: une chaine utilisee pour formater le message d'erreur.
+/ identifier: une chaîne : identifiant d'erreur.
+/ message: une chaîne de caractères.
+/ format: une chaîne utilisée pour formater le message d'erreur.
 / causeException: un objet MException scalaire.
 / correction: un objet nelson.lang.correction.
 / type: 'basic' ou 'extended'.
@@ -28,25 +28,27 @@ Informations sur l'exception MException.
 == Argument de sortie
 
 / ME: un objet MException.
-/ report: une chaine : rapport formate de l'exception.
+/ report: une chaîne : rapport formate de l'exception.
 
 == Description
 
-Tout code Nelson qui detecte une erreur et leve une exception construit un objet MException.
+Tout code Nelson qui détecte une erreur et lève une exception construit un objet MException.
 
- L'identifiant inclut un ou plusieurs champs composants et un champ mnemonique (exemple : 'nelson:matrix:empty').
+ L'identifiant inclut un ou plusieurs champs composants et un champ mnémonique (exemple : 'nelson:matrix:empty').
 
- #strong[MException]; est une classe integree. Elle possede les proprietes en lecture seule #strong[identifier];, #strong[message];, #strong[cause];, #strong[stack]; et #strong[Correction];.
+ #strong[MException]; est une classe intégrée. Elle possède les propriétés en lecture seule #strong[identifier];, #strong[message];, #strong[cause];, #strong[stack]; et #strong[Correction];.
 
- #strong[ME \= MException(identifier, format, A, ...)]; formate le message avec les memes regles que #strong[sprintf];.
+ #strong[ME \= MException(identifier, format, A, ...)]; formate le message avec les mêmes règles que #strong[sprintf];.
 
- #strong[addCause]; renvoie un nouvel objet MException avec une cause supplementaire.
+ #strong[addCause]; renvoie un nouvel objet MException avec une cause supplémentaire.
 
  #strong[addCorrection]; renvoie un nouvel objet MException avec un objet de correction. Les objets de correction Nelson sont dans le paquet #strong[nelson.lang.correction];.
 
  #strong[getReport]; renvoie un rapport formate de l'exception.
 
- #strong[MException.last]; renvoie la derniere exception non interceptee enregistree par l'evaluateur. #strong[MException.last('reset')]; l'efface.
+ #strong[MException.last]; renvoie la dernière exception non interceptée enregistrée par l'évaluateur. #strong[MException.last('reset')]; l'efface.
+
+ Les objets MException peuvent être rangés dans un tableau : #strong[ME(i) \= value]; remplace des éléments par un objet MException, et #strong[ME(i) \= \[\]]; les supprime.
 
 
 == Exemples

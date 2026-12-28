@@ -1,14 +1,14 @@
-# initialCondition
+# InitialCondition
 
 
 <p align="center">
-<img src="initialCondition.svg" width="72"/>
+<img src="InitialCondition.svg" width="72"/>
 </p>
 Forces the output to InitialValue at the first step, then passes the input.
 
 ## 📝 Syntax
 
-- Block type: initialCondition
+- Block type: InitialCondition
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Forces the output to InitialValue at the first step, then passes the input.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Utility | 
-| Type | <code>initialCondition</code> | 
+| Type | <code>InitialCondition</code> | 
 | Label | IC | 
 
   
@@ -66,7 +66,7 @@ Emits the parameter <code>InitialValue</code> at simulation time 0 and passes th
 
 | Field | Value |
 | --- | --- |
-| Block type | initialCondition | 
+| Block type | InitialCondition | 
 | Family | Utility | 
 | Rendered size | 90 x 50 | 
 | Phases | ALGEBRAIC | 
@@ -92,7 +92,7 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/routing/initialCondition.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/routing/InitialCondition.cpp`
 
 
 ## 💡 Example
@@ -100,7 +100,7 @@ Code generation: supported for C and Rust.
 Break an algebraic loop by seeding the first sample to 5.
 
 ```matlab
-d.blocks={ struct('id','r','type','ramp','inputs',0,'outputs',1,'params',struct('slope',1)), struct('id','ic','type','initialCondition','inputs',1,'outputs',1,'params',struct('InitialValue',5)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','r','type','Ramp','inputs',0,'outputs',1,'params',struct('slope',1)), struct('id','ic','type','InitialCondition','inputs',1,'outputs',1,'params',struct('InitialValue',5)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','r','to','ic','fromIndex',0,'toIndex',0), struct('from','ic','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.5; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -109,7 +109,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 See also
 
-[unitDelay](../../nflow_blocks/discrete/unitDelay.md), [dataStoreMemory](../../nflow_blocks/utility/dataStoreMemory.md).
+[UnitDelay](../../nflow_blocks/discrete/UnitDelay.md), [DataStoreMemory](../../nflow_blocks/utility/DataStoreMemory.md).
 
 ## 🕔 History
 

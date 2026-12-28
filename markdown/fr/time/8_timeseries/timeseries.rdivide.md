@@ -1,6 +1,6 @@
 # timeseries.rdivide
 
-Division droite element par element des donnees timeseries.
+Division droite élément par élément des données timeseries.
 
 ## 📝 Syntaxe
 
@@ -14,12 +14,12 @@ Division droite element par element des donnees timeseries.
 
 ## 📤 Argument de sortie
 
-- tsOut - Objet timeseries resultant.
+- tsOut - Objet timeseries résultant.
 
 ## 📄 Description
 
 
-<b>rdivide</b> Divise les valeurs de donnees element par element et preserve l'axe temporel d'une entree timeseries.
+<b>rdivide</b> Divise les valeurs de données élément par élément et préserve l'axe temporel d'une entrée timeseries.
 
 ## 💡 Exemple
 

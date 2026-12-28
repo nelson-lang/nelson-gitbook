@@ -1,6 +1,6 @@
 # wblcdf
 
-Fonction de repartition Weibull
+Fonction de répartition Weibull
 
 ## 📝 Syntaxe
 
@@ -11,19 +11,19 @@ Fonction de repartition Weibull
 
 ## 📥 Argument d'entrée
 
-- x - scalaire reel ou tableau : valeurs.
-- a - scalaire positif ou tableau : parametre d'echelle. La valeur par defaut est 1.
-- b - scalaire positif ou tableau : parametre de forme. La valeur par defaut est 1.
-- 'upper' - option pour retourner la probabilite de queue superieure.
+- x - scalaire réel ou tableau : valeurs.
+- a - scalaire positif ou tableau : paramètre d'échelle. La valeur par défaut est 1.
+- b - scalaire positif ou tableau : paramètre de forme. La valeur par défaut est 1.
+- 'upper' - option pour retourner la probabilité de queue supérieure.
 
 ## 📤 Argument de sortie
 
-- p - tableau : valeurs de probabilite.
+- p - tableau : valeurs de probabilité.
 
 ## 📄 Description
 
 
-<b>wblcdf</b> evalue les probabilites cumulees Weibull element par element.
+<b>wblcdf</b> évalue les probabilités cumulées Weibull élément par élément.
 
 ## 💡 Exemple
 

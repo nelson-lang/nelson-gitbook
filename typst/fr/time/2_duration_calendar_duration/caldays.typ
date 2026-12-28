@@ -2,7 +2,7 @@
 
 = caldays <time:2_duration_calendar_duration.caldays>
 
-Cree des durees calendaires contenant des jours entiers.
+Crée des durées calendaires contenant des jours entiers.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Cree des durees calendaires contenant des jours entiers.
 
 == Argument d'entrée
 
-/ inputs: Nombres numeriques de jours.
+/ inputs: Nombres numériques de jours.
 
 == Argument de sortie
 
@@ -18,9 +18,9 @@ Cree des durees calendaires contenant des jours entiers.
 
 == Description
 
-Cree des durees calendaires contenant des jours entiers.
+Crée des durées calendaires contenant des jours entiers.
 
- caldays stocke les valeurs dans le composant jours de calendarDuration. Pour des durees fixes de 24 heures ecoulees, utilisez days.
+ caldays stocke les valeurs dans le composant jours de calendarDuration. Pour des durées fixes de 24 heures écoulées, utilisez days.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

@@ -2,7 +2,7 @@
 
 = imcomplement <image_processing:1_image_basics.2_contrast_thresholding.imcomplement>
 
-Calcule le complement des valeurs d une image.
+Calcule le complément des valeurs d une image.
 
 == Syntaxe
 
@@ -10,20 +10,20 @@ Calcule le complement des valeurs d une image.
 
 == Argument d'entrée
 
-/ I: Image d'entree.
+/ I: Image d'entrée.
 
 == Argument de sortie
 
-/ J: Image complementee avec la meme classe que I.
+/ J: Image complémentée avec la même classe que I.
 
 == Description
 
-Calcule le complement des valeurs d une image. Les valeurs logiques sont inversees. Les images entieres non signees sont complementees sur toute la plage de leur classe. Les images entieres signees conservent leur classe et sont complementees sur la plage signee.
+Calcule le complément des valeurs d une image. Les valeurs logiques sont inversées. Les images entières non signées sont complémentées sur toute la plage de leur classe. Les images entières signées conservent leur classe et sont complémentées sur la plage signée.
 
 
 == Exemples
 
-Calculer le complement d une image
+Calculer le complément d une image
 
 ``````matlab
 I=repmat(linspace(0,1,96),64,1);
@@ -34,7 +34,7 @@ subplot(1,2,2); imagesc(J); g=linspace(0,1,64)'; colormap([g g g]); title('Compl
 
 
 #align(center)[#image("imcomplement_1.png")]
-Complementer des valeurs entieres signees
+Complementer des valeurs entières signées
 
 ``````matlab
 J = imcomplement(int16([-32768 0 32767]))

@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= compareToZero <nflow_blocks:logic.compareToZero>
+= CompareToZero <nflow_blocks:logic.CompareToZero>
 
 
-#block-icon(image("compareToZero.svg"))
+#block-icon(image("CompareToZero.svg"))
 
 Compares one input to zero.
 
 == Syntax
 
-- #raw("Block type: compareToZero");
+- #raw("Block type: CompareToZero");
 
 == Input argument
 
@@ -29,12 +29,12 @@ Compares one input to zero.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Logic blocks], 
-  [Type], [#raw("compareToZero");], 
+  [Type], [#raw("CompareToZero");], 
   [Label], [Compare Zero], 
 )
   #strong[Description];
 
- Compares the input signal with zero and outputs 1 when the comparison is true, otherwise 0.
+ Compares the input signal with zero and outputs 1 when #raw("u relop 0"); is true, otherwise 0.
 
  #strong[Ports];
 
@@ -63,7 +63,7 @@ Compares one input to zero.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("operator");], [ne], 
+  [#raw("relop");], [\~\=], 
 )
  #strong[Inspector Keys];
 
@@ -71,13 +71,13 @@ Compares one input to zero.
 
  
 
-- #raw("operator"); #strong[Block Characteristics];
+- #raw("relop"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [compareToZero], 
+  [Block type], [CompareToZero], 
   [Family], [Logic blocks], 
   [Rendered size], [100 x 80], 
   [Phases], [ALGEBRAIC], 
@@ -90,9 +90,10 @@ Compares one input to zero.
  
 
 - Algebraic block. Requires the first input port.
-- Supported operators are ge, gt, and ne; unknown values fall back to ge. #strong[Equation or Rule];
+- #raw("relop"); is one of #raw("==");, #raw("~=");, #raw("<");, #raw("<=");, #raw(">="); and #raw(">");; #raw("~="); is the inequality.
+- Any other value is refused before a simulation, before a code generation and by NFlow.validate, with an error that names the expected value (see block\_names). #strong[Equation or Rule];
 
- #latex("y = \\operatorname{compare}(u,\\,0,\\,operator)"); #strong[Extended Capabilities];
+ #latex("y = \\begin{cases} 1, & u \\;\\mathrm{relop}\\; 0 \\\\ 0, & \\mathrm{otherwise} \\end{cases} \\qquad \\mathrm{relop} \\in \\{=\\!=,\\; \\neq,\\; <,\\; \\le,\\; \\ge,\\; >\\}"); #strong[Extended Capabilities];
 
  This page describes the native runtime behavior observed in the module C++ sources. Declared phases indicate when the simulation engine calls the block.
 
@@ -106,12 +107,12 @@ Compares one input to zero.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/logic/compareToZero.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/logic/CompareToZero.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:logic.compareToConstant>)[compareToConstant];, #nlink(<nflow_blocks:logic.relationalOperator>)[relationalOperator];.
+#nlink(<nflow_blocks:logic.CompareToConstant>)[CompareToConstant];, #nlink(<nflow_blocks:logic.RelationalOperator>)[RelationalOperator];.
 
 == History
 
@@ -119,6 +120,7 @@ Compares one input to zero.
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [parameter values of the de facto standard: \=\=, \~\=, \<, \<\=, \>\=, \>],
 )
 
 // Author: Allan CORNET

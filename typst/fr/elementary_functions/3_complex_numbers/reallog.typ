@@ -2,7 +2,7 @@
 
 = reallog <elementary_functions:3_complex_numbers.reallog>
 
-Logarithme naturel avec resultat reel uniquement.
+Logarithme naturel avec résultat réel uniquement.
 
 == Syntaxe
 
@@ -18,7 +18,7 @@ Logarithme naturel avec resultat reel uniquement.
 
 == Description
 
-#strong[reallog]; calcule log(X) et renvoie une erreur si une entree ou le resultat est complexe.
+#strong[reallog]; calcule log(X) et renvoie une erreur si une entrée ou le résultat est complexe.
 
 
 == Exemple

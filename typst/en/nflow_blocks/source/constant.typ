@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= constant <nflow_blocks:source.constant>
+= Constant <nflow_blocks:source.Constant>
 
 
-#block-icon(image("constant.svg"))
+#block-icon(image("Constant.svg"))
 
 Outputs a constant numeric value.
 
 == Syntax
 
-- #raw("Block type: constant");
+- #raw("Block type: Constant");
 
 == Output argument
 
@@ -25,7 +25,7 @@ Outputs a constant numeric value.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Source blocks], 
-  [Type], [#raw("constant");], 
+  [Type], [#raw("Constant");], 
   [Label], [Constant], 
 )
   #strong[Description];
@@ -54,7 +54,8 @@ Outputs a constant numeric value.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("value");], [1], 
+  [#raw("Value");], [1], 
+  [#raw("OutDataType");], [double], 
 )
  #strong[Inspector Keys];
 
@@ -62,13 +63,14 @@ Outputs a constant numeric value.
 
  
 
-- #raw("value"); #strong[Block Characteristics];
+- #raw("Value");
+- #raw("OutDataType"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [constant], 
+  [Block type], [Constant], 
   [Family], [Source blocks], 
   [Rendered size], [80 x 80], 
   [Phases], [OUTPUT], 
@@ -81,9 +83,9 @@ Outputs a constant numeric value.
  
 
 - OUTPUT block with no inputs.
-- value is resolved numerically and written each output phase. #strong[Equation or Rule];
+- Value is resolved numerically and written each output phase. #strong[Equation or Rule];
 
- #latex("y = value"); #strong[Extended Capabilities];
+ #latex("y = Value"); #strong[Extended Capabilities];
 
  This page describes the native runtime behavior observed in the module C++ sources. Declared phases indicate when the simulation engine calls the block.
 
@@ -97,12 +99,12 @@ Outputs a constant numeric value.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/source/constant.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/source/Constant.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:source.step>)[step];, #nlink(<nflow_blocks:source.ramp>)[ramp];, #nlink(<nflow_blocks:source.sine>)[sine];.
+#nlink(<nflow_blocks:source.Step>)[Step];, #nlink(<nflow_blocks:source.Ramp>)[Ramp];, #nlink(<nflow_blocks:source.Sin>)[Sin];.
 
 == History
 

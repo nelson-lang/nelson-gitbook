@@ -1,6 +1,6 @@
 # ttest2
 
-Test t a deux echantillons
+Test t a deux échantillons
 
 ## 📝 Syntaxe
 
@@ -13,26 +13,26 @@ Test t a deux echantillons
 
 ## 📥 Argument d'entrée
 
-- x - tableau numerique reel : premier echantillon.
-- y - tableau numerique reel : second echantillon.
-- alpha - scalaire dans (0,1), 0.05 par defaut : niveau de signification.
+- x - tableau numérique réel : premier échantillon.
+- y - tableau numérique réel : second échantillon.
+- alpha - scalaire dans (0,1), 0.05 par défaut : niveau de signification.
 - tail - 'both', 'right' ou 'left'.
-- vartype - 'equal' par defaut ou 'unequal' pour le test de Welch.
+- vartype - 'equal' par défaut ou 'unequal' pour le test de Welch.
 - dim - entier positif : dimension de calcul.
 
 ## 📤 Argument de sortie
 
-- h - tableau logique : decision du test.
+- h - tableau logique : décision du test.
 - p - tableau : p-values.
-- ci - tableau a 2 lignes : intervalles de confiance de la difference moyenne.
+- ci - tableau a 2 lignes : intervalles de confiance de la différence moyenne.
 - stats - structure avec les champs tstat, df et sd.
 
 ## 📄 Description
 
 
-<b>ttest2</b> effectue un test t a deux echantillons le long de la premiere dimension non singleton sauf si <b>Dim</b> est specifie. 
+<b>ttest2</b> effectue un test t a deux échantillons le long de la première dimension non singleton sauf si <b>Dim</b> est spécifié. 
 
-Les valeurs NaN sont ignorees independamment dans chaque echantillon teste.
+Les valeurs NaN sont ignorées indépendamment dans chaque échantillon testé.
 
 ## 💡 Exemple
 

@@ -33,6 +33,8 @@ Display a 3-D vertical bar chart.
 
  Use #strong['grouped']; to group matrix columns at each row position and #strong['stacked']; to stack matrix columns at each row position.
 
+ The x limits and ticks follow the columns and the y ticks the rows; the y and z limits and the z ticks stay automatic, so they follow the data and the size of the axes.
+
 
 == Examples
 

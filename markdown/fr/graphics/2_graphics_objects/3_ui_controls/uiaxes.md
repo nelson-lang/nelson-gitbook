@@ -1,6 +1,6 @@
 # uiaxes
 
-Crée des axes pour les applications de style App Designer.
+Crée des axes pour les applications de style App Désigner.
 
 ## 📝 Syntaxe
 

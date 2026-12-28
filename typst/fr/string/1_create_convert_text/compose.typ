@@ -2,7 +2,7 @@
 
 = compose <string:1_create_convert_text.compose>
 
-Formate les donnees en plusieurs chaines.
+Formate les données en plusieurs chaînes.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Formate les donnees en plusieurs chaines.
 
 == Description
 
-#strong[compose]; Formate les donnees en plusieurs chaines.
+#strong[compose]; Formate les données en plusieurs chaînes.
 
 
 == Exemple

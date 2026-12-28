@@ -21,7 +21,7 @@ Un bloc <b>équation</b> contient une formule LaTeX et l'affiche en ligne, à c�
 
 <b>Cellules de code</b> 
 
-Une <b>cellule de code</b> contient du code Nelson. Sa marge de gauche a trois boutons d'exécution : exécuter cette cellule, exécuter jusqu'à cette cellule, et exécuter la section (une cellule de code avec le texte et les contrôles au-dessus, jusqu'au titre précédent). La barre d'outils ajoute <b>Run all</b> pour tout le document. 
+Une <b>cellule de code</b> contient du code Nelson. Sa marge de gauche a trois boutons d'exécution : exécuter cette cellule, exécuter jusqu'à cette cellule, et exécuter la section (une cellule de code avec le texte et les contrôles au-dessus, jusqu'au titre précédent). La barre d'outils ajouté <b>Run all</b> pour tout le document. 
 
 Quand vous modifiez une cellule, les cellules dont le résultat peut être périmé sont marquées. <b>Exécuter les périmées</b> ré-exécute seulement celles-ci et les cellules qui en dépendent, au lieu de tout le document. <b>Effacer</b> supprime toutes les sorties enregistrées. 
 
@@ -37,12 +37,12 @@ Un contrôle est lié à une variable de l'espace de travail. Quand vous déplac
 - <b>Champ numérique</b> - un nombre unique saisi ou incrémenté. 
 - <b>Liste déroulante</b> - une valeur choisie dans une liste. 
 - <b>Case à cocher</b> et <b>bouton d'état</b> - un logique vrai ou faux. 
-- <b>Champ texte</b> - un court texte ou nombre. 
+- <b>Champ texte</b> - un court texte, toujours affecté comme une chaîne. 
 - <b>Sélecteur de couleur</b> - une couleur, sous forme de triplet RVB. 
 - <b>Sélecteur de date</b> - une date, sous forme de texte. 
 - <b>Sélecteur de fichier</b> - un chemin de fichier. 
-- <b>Sélecteur de variable</b> - une variable existante du workspace, transmise sous un nouveau nom. 
-- <b>Bouton</b> - exécute les cellules à la demande, sans lier de variable. 
+- <b>Sélecteur de variable</b> - une variable existante du workspace, transmise sous un nouveau nom. Il est appliqué juste avant la cellule de code suivante, et peut donc choisir une variable créée par une cellule placée au-dessus. 
+- <b>Bouton</b> - exécute les cellules à la demande, sans lier de variable : tout le document ou seulement sa section. 
 
 Par exemple, un curseur nommé <b>Frequency</b> lié à la variable <code>frequency</code> fixe cette variable à chaque déplacement, et une cellule qui trace <code>sin(frequency * x)</code> se redessine aussitôt. 
 

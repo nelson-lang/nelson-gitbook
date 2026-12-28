@@ -1,6 +1,6 @@
 # fplot
 
-Trace une expression ou une fonction parametrique.
+Trace une expression ou une fonction paramétrique.
 
 ## 📝 Syntaxe
 
@@ -15,12 +15,12 @@ Trace une expression ou une fonction parametrique.
 
 ## 📥 Argument d'entrée
 
-- f - fonction evaluee sur les valeurs x.
-- xfun - fonction evaluee sur le parametre pour produire les donnees x.
-- yfun - fonction evaluee sur le parametre pour produire les donnees y.
-- lineSpec - specification de style, marqueur et couleur.
+- f - fonction évaluée sur les valeurs x.
+- xfun - fonction évaluée sur le paramètre pour produire les données x.
+- yfun - fonction évaluée sur le paramètre pour produire les données y.
+- lineSpec - spécification de style, marqueur et couleur.
 - propertyName - nom d'une [propriete de line](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.line.properties.md).
-- propertyValue - valeur d'une propriete de l'objet line.
+- propertyValue - valeur d'une propriété de l'objet line.
 - ax - objet axes cible.
 
 ## 📤 Argument de sortie
@@ -30,11 +30,11 @@ Trace une expression ou une fonction parametrique.
 ## 📄 Description
 
 
-<b>fplot</b> echantillonne des fonctions sur un intervalle fini et trace le resultat comme un objet graphique de fonction. L'intervalle par defaut est [-5 5]. 
+<b>fplot</b> échantillonne des fonctions sur un intervalle fini et trace le résultat comme un objet graphique de fonction. L'intervalle par défaut est [-5 5]. 
 
-Pour y = f(x), <b>fplot</b> retourne un objet <b>functionline</b>. Pour les courbes parametriques, il retourne un objet <b>parameterizedfunctionline</b>. 
+Pour y = f(x), <b>fplot</b> retourne un objet <b>functionline</b>. Pour les courbes paramétriques, il retourne un objet <b>parameterizedfunctionline</b>. 
 
-Voir [proprietes de functionline](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.functionline.properties.md) et [proprietes de parameterizedfunctionline](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.parameterizedfunctionline.properties.md) pour les listes completes des proprietes.
+Voir [proprietes de functionline](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.functionline.properties.md) et [proprietes de parameterizedfunctionline](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.parameterizedfunctionline.properties.md) pour les listes complètes des propriétés.
 
 ## 💡 Exemples
 

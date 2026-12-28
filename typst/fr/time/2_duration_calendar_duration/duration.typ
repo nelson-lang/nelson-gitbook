@@ -2,7 +2,7 @@
 
 = duration <time:2_duration_calendar_duration.duration>
 
-Cree des durees de temps ecoule.
+Crée des durées de temps écoule.
 
 == Syntaxe
 
@@ -14,21 +14,25 @@ Cree des durees de temps ecoule.
 
 == Argument d'entrée
 
-/ inputs: Heures, minutes, secondes, millisecondes optionnelles, texte de duree ou matrice numerique N par 3.
+/ inputs: Heures, minutes, secondes, millisecondes optionnelles, texte de durée ou matrice numérique N par 3.
 
 == Argument de sortie
 
-/ output: Un tableau duration contenant des secondes ecoulees et un format d affichage.
+/ output: Un tableau duration contenant des secondes écoulées et un format d affichage.
 
 == Description
 
-Cree des durees de temps ecoule.
+Crée des durées de temps écoule.
 
- Le constructeur accepte des composants numeriques et des textes separes par deux-points. Utilisez hours, minutes, seconds, milliseconds, days et years pour construire ou convertir par unite.
+ Le constructeur accepte des composants numériques et des textes séparés par deux-points. Utilisez hours, minutes, seconds, milliseconds, days et years pour construire ou convertir par unité.
 
- #strong[string]; renvoie le texte affiche de chaque element et #strong[\<missing\>]; pour une duree #strong[NaN]; ; l'affichage, #strong[char]; et #strong[cellstr]; conservent le texte NaN (#strong[cellstr(d, fmt)]; utilise le format #strong[fmt];). #strong[duration(missing)];, et l'affectation de #strong[missing]; dans un tableau duration, donnent #strong[NaN];.
+ #strong[string]; renvoie le texte affiche de chaque élément et #strong[\<missing\>]; pour une durée #strong[NaN]; ; l'affichage, #strong[char]; et #strong[cellstr]; conservent le texte NaN (#strong[cellstr(d, fmt)]; utilise le format #strong[fmt];). #strong[duration(missing)];, et l'affectation de #strong[missing]; dans un tableau duration, donnent #strong[NaN];.
 
- #strong[duration.empty(m, n, ...)]; renvoie un tableau duration vide. Une comparaison avec #strong[missing]; est fausse (#strong[\~\=]; est vraie), comme avec une duree #strong[NaN];.
+ #strong[duration.empty(m, n, ...)]; renvoie un tableau duration vide. Une comparaison avec #strong[missing]; est fausse (#strong[\~\=]; est vraie), comme avec une durée #strong[NaN];.
+
+ Un texte vide ou manquant donne #strong[NaN]; : #strong[d(2) \= '']; remplace l'élément par #strong[NaN];, et #strong[d(2) \= \[\]]; le supprime. Les textes #strong[NaN];, #strong[Inf]; et #strong[-Inf]; sont acceptés.
+
+ Un texte est converti par les comparaisons (#strong[d \=\= '00:00:02'];) et par #strong[isequal];, #strong[min];, #strong[max];, #strong[mod];, #strong[rem];, #strong[ismember]; et les fonctions d'ensembles. Dans un tableau de textes, un texte invalide donne #strong[NaN]; quand au moins un autre texte est valide. Une valeur #strong[double]; est un nombre de jours. Le pas par défaut de #strong[d1:d2]; est d'un jour.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

@@ -10,6 +10,7 @@ save workspace variables to .nh5 or .mat file
 - save(filename, '-mat', ...)
 - save(filename, '-nh5', ...)
 - save(filename, '-nocompression', ...)
+- save(filename, '-struct', s, field1, ..., fieldN)
 
 ## 📥 Input argument
 
@@ -26,7 +27,9 @@ save workspace variables to .nh5 or .mat file
 
 <b>save</b> save workspace variables to .nh5 or .mat file. 
 
-Classdef value objects and classdef handle objects can be saved when their class definition is available on the path when the file is loaded.
+Classdef value objects and classdef handle objects can be saved when their class definition is available on the path when the file is loaded. 
+
+<b>save(filename, '-struct', s, field1, ..., fieldN)</b> saves the fields of the scalar structure variable <b>s</b> as separate variables; without field names, every field is saved. Variable names given with <b>-struct</b> are field names.
 
 ## 💡 Examples
 
@@ -109,6 +112,7 @@ coordinates = [loaded.point.X, loaded.point.Y]
 | ------- | --------------- |
 | 1.0.0   | initial version |
 | 2.0.0   | classdef object save behavior documented |
+| 2.0.0   | '-struct' option added. |
 
 <!--
 ## 👤 Author

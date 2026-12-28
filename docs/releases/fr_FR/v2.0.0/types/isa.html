@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">isa</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Renvoie true si une variable a la classe ou le type demande.</div></div>
+<div class="section syntax-section"><div class="subtitle">Renvoie true si une variable a la classe ou le type demandé.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -40,7 +40,7 @@
 </tr>
 <tr>
 <td class="param-name">className</td>
-<td>un nom de classe ou de type sous forme de chaine</td>
+<td>un nom de classe ou de type sous forme de chaîne</td>
 </tr>
 </table>
 </div>
@@ -65,16 +65,16 @@
     <p>
       <b>isa</b> renvoie un logique 1 quand <b>var</b> est une instance de <b>className</b>, et 0 sinon.</p>
     <p>
-      <b>className</b> peut etre un nom de type Nelson comme <b>double</b>, <b>cell</b>, <b>numeric</b>, <b>float</b> ou <b>integer</b>.</p>
-    <p>Pour les objets classdef, <b>isa</b> accepte le nom de classe et les noms de superclasses supportes, y compris <b>handle</b> pour les classes handle.</p>
-    <p>Pour les tableaux sparse, <b>isa</b> teste la classe de valeur stockee, par exemple <b>double</b> ou <b>logical</b>. Utiliser <b>issparse</b> pour tester le stockage sparse.</p>
+      <b>className</b> peut être un nom de type Nelson comme <b>double</b>, <b>cell</b>, <b>numeric</b>, <b>float</b> ou <b>integer</b>.</p>
+    <p>Pour les objets classdef, <b>isa</b> accepte le nom de classe et les noms de superclasses supportés, y compris <b>handle</b> pour les classes handle.</p>
+    <p>Pour les tableaux sparse, <b>isa</b> teste la classe de valeur stockée, par exemple <b>double</b> ou <b>logical</b>. Utiliser <b>issparse</b> pour tester le stockage sparse.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Tester un type numerique.</div>
+<div class="example-title">Tester un type numérique.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = 3;
 res = isa(A, 'double')</code></pre>
@@ -82,7 +82,7 @@ res = isa(A, 'double')</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Tester la classe de valeur stockee d'un tableau sparse.</div>
+<div class="example-title">Tester la classe de valeur stockée d'un tableau sparse.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">S = sparse([2 0 3]);
 isDouble = isa(S, 'double')
@@ -131,7 +131,7 @@ delete(obj)</code></pre>
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>les tableaux sparse sont testes par classe de valeur stockee</td>
+<td>les tableaux sparse sont testés par classe de valeur stockée</td>
 </tr>
 </table>
 </div>

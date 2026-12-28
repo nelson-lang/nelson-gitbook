@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">bwmorph</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Applique des operations morphologiques aux images binaires.</div></div>
+<div class="section syntax-section"><div class="subtitle">Applique des opérations morphologiques aux images binaires.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -37,15 +37,15 @@ BW2 = bwmorph(BW, operation, n)
 </tr>
 <tr>
 <td class="param-name">BW</td>
-<td>Image binaire 2-D numerique ou logique. Les valeurs non nulles sont traitees comme true.</td>
+<td>Image binaire 2-D numérique ou logique. Les valeurs non nulles sont traitées comme true.</td>
 </tr>
 <tr>
 <td class="param-name">operation</td>
-<td>Nom d operation : 'clean', 'fill', 'majority', 'remove', 'endpoints', 'branchpoints', 'spur', 'bridge', 'thin', 'skel', 'dilate', 'erode', 'open', 'close', 'tophat' ou 'bothat'.</td>
+<td>Nom d opération : 'clean', 'fill', 'majority', 'remove', 'endpoints', 'branchpoints', 'spur', 'bridge', 'thin', 'skel', 'dilate', 'erode', 'open', 'close', 'tophat' ou 'bothat'.</td>
 </tr>
 <tr>
 <td class="param-name">n</td>
-<td>Nombre d iterations. Il doit etre un scalaire entier positif ou nul, ou Inf. La valeur par defaut est 1.</td>
+<td>Nombre d itérations. Il doit être un scalaire entier positif ou nul, ou Inf. La valeur par défaut est 1.</td>
 </tr>
 </table>
 </div>
@@ -59,7 +59,7 @@ BW2 = bwmorph(BW, operation, n)
 </tr>
 <tr>
 <td class="param-name">BW2</td>
-<td>Image logique apres application de l operation demandee.</td>
+<td>Image logique après application de l opération demandée.</td>
 </tr>
 </table>
 </div>
@@ -67,16 +67,16 @@ BW2 = bwmorph(BW, operation, n)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Applique des operations morphologiques binaires a une image 2-D.</p>
-    <p>Dilate, erode, open, close, tophat et bothat utilisent un voisinage carre 3-by-3.</p>
-    <p>Le nombre d iterations n peut etre un entier positif ou nul, ou Inf.</p>
+    <p>Applique des opérations morphologiques binaires a une image 2-D.</p>
+    <p>Dilate, erode, open, close, tophat et bothat utilisent un voisinage carré 3-by-3.</p>
+    <p>Le nombre d itérations n peut être un entier positif ou nul, ou Inf.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Supprimer des extremites dans une ligne binaire</div>
+<div class="example-title">Supprimer des extrémités dans une ligne binaire</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">BW=false(64,64); BW(32,12:52)=true; BW(20:32,32)=true;
 BW2=bwmorph(BW,'spur',4);

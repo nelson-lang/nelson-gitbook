@@ -1,6 +1,6 @@
 # poissrnd
 
-Nombres aleatoires de Poisson
+Nombres aléatoires de Poisson
 
 ## 📝 Syntaxe
 
@@ -10,17 +10,17 @@ Nombres aleatoires de Poisson
 
 ## 📥 Argument d'entrée
 
-- lambda - scalaire positif ou nul ou tableau : parametre de taux.
-- sz - scalaire, vecteur ou dimensions separees par des virgules : taille de la sortie.
+- lambda - scalaire positif ou nul ou tableau : paramètre de taux.
+- sz - scalaire, vecteur ou dimensions séparées par des virgules : taille de la sortie.
 
 ## 📤 Argument de sortie
 
-- r - tableau : valeurs aleatoires.
+- r - tableau : valeurs aléatoires.
 
 ## 📄 Description
 
 
-<b>poissrnd</b> genere des valeurs aleatoires de loi de Poisson.
+<b>poissrnd</b> génère des valeurs aléatoires de loi de Poisson.
 
 ## 💡 Exemple
 

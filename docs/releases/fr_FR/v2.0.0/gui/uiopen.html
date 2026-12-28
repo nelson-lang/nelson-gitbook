@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">uiopen</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Charge un fichier selectionne depuis une boite de dialogue.</div></div>
+<div class="section syntax-section"><div class="subtitle">Charge un fichier sélectionne depuis une boîte de dialogue.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -47,13 +47,14 @@ uiopen(filter, option)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>uiopen asks for a file and loads it into the caller workspace using the existing load behavior.</p>
+    <p>Un fichier <b>.m</b> s'ouvre dans l'éditeur. Un modèle <b>.nflow</b>, ou un fichier dont l'extension a un importeur de modèle enregistré avec <b>NFlow.registerImporter</b> (par exemple une archive <b>.ssp</b>), s'ouvre dans l'éditeur nflow par <b>open_system</b>. Les autres formats de fichiers modèles (<b>.slx</b>, <b>.mdl</b>) sans importeur sont refusés avec une erreur.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Apercu d une boite d ouverture de fichier.</div>
+<div class="example-title">Aperçu d une boîte d ouverture de fichier.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = dialog('Name', 'Open file', 'WindowStyle', 'normal', 'Position', [100 100 420 250]);
 uicontrol(f, 'Style', 'edit', 'String', pwd(), 'Position', [28 186 350 24]);
@@ -89,7 +90,11 @@ uicontrol(f, 'Style', 'pushbutton', 'String', 'Cancel', 'Position', [304 28 70 2
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>version aide API dialogue mise a jour.</td>
+<td>version aide API dialogue mise à jour.</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>les modèles .nflow et les fichiers des importeurs de modèles enregistrés s'ouvrent par open_system.</td>
 </tr>
 </table>
 </div>

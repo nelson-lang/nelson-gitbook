@@ -1,6 +1,6 @@
 # digitsPattern
 
-Motif pour les caracteres numeriques.
+Motif pour les caractères numériques.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Motif pour les caracteres numeriques.
 ## 📄 Description
 
 
-<b>digitsPattern</b> Motif pour les caracteres numeriques.
+<b>digitsPattern</b> Motif pour les caractères numériques.
 
 ## 💡 Exemple
 

@@ -29,7 +29,7 @@ Les blocs dashboard n'ont ni port d'entrée ni port de sortie. Chacun lit ou éc
 6. Sélectionnez le <b>Gauge</b>. Liez-le à un signal de la même façon et réglez ses limites.
  
 
-L'état sous le sélecteur de liaison indique si la liaison est valide ou pourquoi elle ne l'est pas. Les liaisons utilisent des identifiants de bloc stables : renommer ou déplacer un bloc ne les casse pas. Voir <b>nflow\_dashboard</b> pour toutes les commandes et tous les afficheurs, ainsi que pour les cibles de type signal, paramètre et variable. 
+L'état sous le sélecteur de liaison indique si la liaison est validé ou pourquoi elle ne l'est pas. Les liaisons utilisent des identifiants de bloc stables : renommer ou déplacer un bloc ne les casse pas. Voir <b>nflow\_dashboard</b> pour toutes les commandes et tous les afficheurs, ainsi que pour les cibles de type signal, paramètre et variable. 
 
 
 <img src="nflow_tutorial_dashboard_binding.png" width="280"/>

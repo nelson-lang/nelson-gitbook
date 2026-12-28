@@ -10,6 +10,7 @@ Random Integer.
 - X = randi(imax, ..., typename)
 - X = randi(imax, ..., 'like', p)
 - X = randi([imin, imax], ...)
+- X = randi(imax, ..., 'gpuArray')
 
 ## 📥 Input argument
 
@@ -39,7 +40,9 @@ X = randi(imax, ..., typename) returns an array of random integers of type typen
 
 X = randi(imax, ..., 'like', p) returns an array of random integers like p (same type and complexity). 
 
-X = randi([imin, imax], ...) returns random integers between imin and imax.
+X = randi([imin, imax], ...) returns random integers between imin and imax. 
+
+X = randi(imax, ..., 'gpuArray') returns the random integers as a <b>gpuArray</b>.
 
 ## 💡 Examples
 
@@ -97,6 +100,7 @@ X = randi([5, 15], 2, 3)
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.15.0   | initial version |
+| 2.0.0   | 'gpuArray' typename added. |
 
 <!--
 ## 👤 Author

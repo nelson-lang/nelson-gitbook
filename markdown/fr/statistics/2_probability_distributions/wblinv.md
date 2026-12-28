@@ -1,6 +1,6 @@
 # wblinv
 
-Inverse de la fonction de repartition Weibull
+Inverse de la fonction de répartition Weibull
 
 ## 📝 Syntaxe
 
@@ -10,18 +10,18 @@ Inverse de la fonction de repartition Weibull
 
 ## 📥 Argument d'entrée
 
-- p - scalaire reel ou tableau : valeurs de probabilite.
-- a - scalaire positif ou tableau : parametre d'echelle. La valeur par defaut est 1.
-- b - scalaire positif ou tableau : parametre de forme. La valeur par defaut est 1.
+- p - scalaire réel ou tableau : valeurs de probabilité.
+- a - scalaire positif ou tableau : paramètre d'échelle. La valeur par défaut est 1.
+- b - scalaire positif ou tableau : paramètre de forme. La valeur par défaut est 1.
 
 ## 📤 Argument de sortie
 
-- x - tableau : valeurs de probabilite inverse.
+- x - tableau : valeurs de probabilité inverse.
 
 ## 📄 Description
 
 
-<b>wblinv</b> evalue les probabilites cumulees inverses Weibull element par element.
+<b>wblinv</b> évalue les probabilités cumulées inversés Weibull élément par élément.
 
 ## 💡 Exemple
 

@@ -10,13 +10,13 @@ Annuler un objet annulable.
 
 == Argument d'entrée
 
-/ obj: objet prenant en charge l'annulation, par exemple un objet d'evaluation asynchrone.
+/ obj: objet prenant en charge l'annulation, par exemple un objet d'évaluation asynchrone.
 
 == Description
 
 cancel demande l'annulation d'un objet qui prend en charge un travail asynchrone. Le type de l'objet fournit le comportement concret.
 
- Si le premier argument n'implemente pas l'annulation, Nelson signale que la fonction n'est pas implementee pour ce type.
+ Si le premier argument n'implémente pas l'annulation, Nelson signale que la fonction n'est pas implémentée pour ce type.
 
 
 == Fonction(s) utilisée(s)
@@ -25,7 +25,7 @@ cancel
 
 == Exemple
 
-Annuler une evaluation asynchrone.
+Annuler une évaluation asynchrone.
 
 ``````matlab
 f = parfeval(@pause, 0, 10);

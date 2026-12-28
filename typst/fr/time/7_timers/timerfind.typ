@@ -2,7 +2,7 @@
 
 = timerfind <time:7_timers.timerfind>
 
-Trouver les objets timer visibles qui correspondent a des criteres de proprietes.
+Trouver les objets timer visibles qui correspondent à des critères de propriétés.
 
 == Syntaxe
 
@@ -13,19 +13,19 @@ Trouver les objets timer visibles qui correspondent a des criteres de proprietes
 
 == Argument d'entrée
 
-/ t: Tableau d'objets timer utilise comme source de recherche.
-/ PropertyName, PropertyValue: Criteres de proprietes. Les timers retournes doivent correspondre a toutes les valeurs demandees.
-/ values: Structure scalaire dont les champs contiennent les criteres de proprietes.
+/ t: Tableau d'objets timer utilisé comme source de recherche.
+/ PropertyName, PropertyValue: Critères de propriétés. Les timers retournés doivent correspondre à toutes les valeurs demandées.
+/ values: Structure scalaire dont les champs contiennent les critères de propriétés.
 
 == Argument de sortie
 
-/ out: Tableau d'objets timer correspondants dont la propriete #strong[ObjectVisibility]; vaut #strong[on];.
+/ out: Tableau d'objets timer correspondants dont la propriété #strong[ObjectVisibility]; vaut #strong[on];.
 
 == Description
 
-#strong[timerfind]; retourne les objets timer visibles qui correspondent a tous les criteres de proprietes specifies. Sans critere, elle retourne tous les timers visibles.
+#strong[timerfind]; retourne les objets timer visibles qui correspondent à tous les critères de propriétés spécifiés. Sans critère, elle retourne tous les timers visibles.
 
- Utilisez #strong[timerfindall]; pour inclure les timers dont la propriete #strong[ObjectVisibility]; vaut #strong[off];.
+ Utilisez #strong[timerfindall]; pour inclure les timers dont la propriété #strong[ObjectVisibility]; vaut #strong[off];.
 
 
 == Exemples

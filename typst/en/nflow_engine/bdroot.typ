@@ -27,7 +27,7 @@ Return the top-level model of a block path.
 
 ``````matlab
 new_system('demo');
-add_block('nflow/math/gain', 'demo/Gain');
+add_block('nflow/math/Gain', 'demo/Gain');
 root = bdroot('demo/Gain')
 bdclose('demo');
 ``````

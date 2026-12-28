@@ -47,7 +47,7 @@ k = 1;
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
-| 2.0.0   | exemple de documentation executable en CLI |
+| 2.0.0   | exemple de documentation exécutable en CLI |
 
 <!--
 ## 👤 Auteur

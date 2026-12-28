@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">errorbar</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Trace des donnees avec barres d'erreur.</div></div>
+<div class="section syntax-section"><div class="subtitle">Trace des données avec barres d'erreur.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -52,11 +52,11 @@ h = errorbar(...)
 </tr>
 <tr>
 <td class="param-name">E</td>
-<td>erreurs y symetriques.</td>
+<td>erreurs y symétriques.</td>
 </tr>
 <tr>
 <td class="param-name">YNEG</td>
-<td>erreurs y negatives.</td>
+<td>erreurs y négatives.</td>
 </tr>
 <tr>
 <td class="param-name">YPOS</td>
@@ -64,7 +64,7 @@ h = errorbar(...)
 </tr>
 <tr>
 <td class="param-name">XNEG</td>
-<td>erreurs x negatives.</td>
+<td>erreurs x négatives.</td>
 </tr>
 <tr>
 <td class="param-name">XPOS</td>
@@ -76,15 +76,15 @@ h = errorbar(...)
 </tr>
 <tr>
 <td class="param-name">lineSpec</td>
-<td>specification de style, marqueur et couleur.</td>
+<td>spécification de style, marqueur et couleur.</td>
 </tr>
 <tr>
 <td class="param-name">propertyName</td>
-<td>nom d'une propriete de l'objet errorbar.</td>
+<td>nom d'une propriété de l'objet errorbar.</td>
 </tr>
 <tr>
 <td class="param-name">propertyValue</td>
-<td>valeur d'une propriete de l'objet errorbar.</td>
+<td>valeur d'une propriété de l'objet errorbar.</td>
 </tr>
 <tr>
 <td class="param-name">ax</td>
@@ -102,7 +102,7 @@ h = errorbar(...)
 </tr>
 <tr>
 <td class="param-name">h</td>
-<td>objet graphique errorbar ou vecteur ligne d'objets errorbar pour des donnees matricielles.</td>
+<td>objet graphique errorbar ou vecteur ligne d'objets errorbar pour des données matricielles.</td>
 </tr>
 </table>
 </div>
@@ -110,16 +110,16 @@ h = errorbar(...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>errorbar</b> trace des donnees x et y avec des barres d'erreur verticales ou combinees x/y.</p>
-    <p>Les entrees vectorielles creent un objet errorbar. Les entrees matricielles creent un objet errorbar par colonne.</p>
-    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.errorbar.properties.html">proprietes de errorbar</a> pour la liste complete des proprietes.</p>
+    <p><b>errorbar</b> trace des données x et y avec des barres d'erreur verticales ou combinées x/y.</p>
+    <p>Les entrées vectorielles créent un objet errorbar. Les entrées matricielles créent un objet errorbar par colonne.</p>
+    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.errorbar.properties.html">proprietes de errorbar</a> pour la liste complète des propriétés.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Tracer des barres d'erreur verticales de meme longueur.</div>
+<div class="example-title">Tracer des barres d'erreur verticales de même longueur.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">x = 1:10:100;
 y = [20 30 45 40 60 65 80 75 95 90];
@@ -163,7 +163,7 @@ errorbar(x, y, err, 'both', 'o');</code></pre>
 <img src="./errorbar_4.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Controler les longueurs des barres dans toutes les directions.</div>
+<div class="example-title">Contrôler les longueurs des barres dans toutes les directions.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">x = 1:10:100;
 y = [20 30 45 40 60 65 80 75 95 90];

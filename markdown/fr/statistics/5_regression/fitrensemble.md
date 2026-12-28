@@ -1,6 +1,6 @@
 # fitrensemble
 
-Ajuste un modele de regression d'ensemble.
+Ajuste un modèle de régression d'ensemble.
 
 ## 📝 Syntaxe
 
@@ -11,9 +11,9 @@ Ajuste un modele de regression d'ensemble.
 ## 📄 Description
 
 
-<b>fitrensemble</b> cree un objet <b>RegressionEnsemble</b> a partir de predicteurs numeriques <b>X</b> et de la reponse numerique <b>Y</b>. 
+<b>fitrensemble</b> crée un objet <b>RegressionEnsemble</b> à partir de prédicteurs numériques <b>X</b> et de la réponse numérique <b>Y</b>. 
 
-L'implementation actuelle prend en charge les ensembles <b>Bag</b> et <b>LSBoost</b> d'apprenants arbre. Les arguments nom-valeur incluent <b>Method</b>, <b>Learners</b>, <b>NumLearningCycles</b>, <b>LearnRate</b>, <b>MaxNumSplits</b>, <b>MinLeafSize</b>, <b>MinParentSize</b>, <b>PredictorNames</b> et <b>ResponseName</b>.
+L'implémentation actuelle prend en charge les ensembles <b>Bag</b> et <b>LSBoost</b> d'apprenants arbre. Les arguments nom-valeur incluent <b>Method</b>, <b>Learners</b>, <b>NumLearningCycles</b>, <b>LearnRate</b>, <b>MaxNumSplits</b>, <b>MinLeafSize</b>, <b>MinParentSize</b>, <b>PredictorNames</b> et <b>ResponseName</b>.
 
 ## 💡 Exemple
 

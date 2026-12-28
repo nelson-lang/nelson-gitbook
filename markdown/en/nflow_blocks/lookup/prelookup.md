@@ -1,14 +1,14 @@
-# prelookup
+# PreLookup
 
 
 <p align="center">
-<img src="prelookup.svg" width="72"/>
+<img src="PreLookup.svg" width="72"/>
 </p>
 Computes the interval index k and fraction f for a shared breakpoint search.
 
 ## 📝 Syntax
 
-- Block type: prelookup
+- Block type: PreLookup
 
 ## 📥 Input argument
 
@@ -27,14 +27,14 @@ Computes the interval index k and fraction f for a shared breakpoint search.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Lookup Tables | 
-| Type | <code>prelookup</code> | 
+| Type | <code>PreLookup</code> | 
 | Label | Prelookup | 
 
   
 
 <b>Description</b> 
 
-Given a scalar input <code>u</code> and the strictly increasing <code>BreakpointsForDimension1</code> vector, computes the interval index k with bp[k] <= u < bp[k+1] and the fraction f = (u - bp[k]) / (bp[k+1] - bp[k]). The output is the 2-element vector <code>[k, f]</code>, which one or more <code>interpolationPrelookup</code> blocks can reuse to interpolate several tables without repeating the interval search. 
+Given a scalar input <code>u</code> and the strictly increasing <code>BreakpointsForDimension1</code> vector, computes the interval index k with bp[k] <= u < bp[k+1] and the fraction f = (u - bp[k]) / (bp[k+1] - bp[k]). The output is the 2-element vector <code>[k, f]</code>, which one or more <code>Interpolation_n-D</code> blocks can reuse to interpolate several tables without repeating the interval search. 
 
 Out-of-range inputs are clipped: below the first breakpoint gives [0, 0]; at or above the last gives [N-2, 1]. Code generation is supported for C and Rust (the vector-expansion pass lowers the block into scalar helpers). 
 
@@ -68,7 +68,7 @@ Out-of-range inputs are clipped: below the first breakpoint gives [0, 0]; at or 
 
 | Field | Value |
 | --- | --- |
-| Block type | prelookup | 
+| Block type | PreLookup | 
 | Family | Lookup Tables | 
 | Rendered size | 90 x 80 | 
 | Phases | ALGEBRAIC | 
@@ -94,7 +94,7 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/lookup/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/lookup/prelookup.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/lookup/PreLookup.cpp`
 
 
 ## 💡 Example
@@ -102,7 +102,7 @@ Code generation: supported for C and Rust.
 Prelookup u = 2.5 over [0 1 2 3 4], then interpolate table [0 1 4 9 16] -> 6.5.
 
 ```matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',2.5)), struct('id','pl','type','prelookup','inputs',1,'outputs',1,'params',struct('BreakpointsForDimension1',[0 1 2 3 4])), struct('id','ip','type','interpolationPrelookup','inputs',1,'outputs',1,'params',struct('Table',[0 1 4 9 16])), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',2.5)), struct('id','pl','type','PreLookup','inputs',1,'outputs',1,'params',struct('BreakpointsForDimension1',[0 1 2 3 4])), struct('id','ip','type','Interpolation_n-D','inputs',1,'outputs',1,'params',struct('Table',[0 1 4 9 16])), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','pl','fromIndex',0,'toIndex',0), struct('from','pl','to','ip','fromIndex',0,'toIndex',0), struct('from','ip','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -111,7 +111,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 See also
 
-[interpolationPrelookup](../../nflow_blocks/lookup/interpolationPrelookup.md), [lookup1D](../../nflow_blocks/lookup/lookup1D.md).
+[Interpolation_n-D](../../nflow_blocks/lookup/Interpolation_n-D.md), [Lookup_n-D](../../nflow_blocks/lookup/Lookup_n-D.md).
 
 ## 🕔 History
 

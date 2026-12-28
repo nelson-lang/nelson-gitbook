@@ -2,7 +2,7 @@
 
 = worldToIntrinsic <image_processing:3_geometry_registration_3d.6_geometric_transforms.worldToIntrinsic>
 
-Convertit des coordonnees monde en coordonnees intrinseques.
+Convertit des coordonnées monde en coordonnées intrinseques.
 
 == Syntaxe
 
@@ -11,21 +11,21 @@ Convertit des coordonnees monde en coordonnees intrinseques.
 
 == Argument d'entrée
 
-/ R: Structure de reference spatiale 2-D ou 3-D creee par imref2d ou imref3d.
-/ xWorld, yWorld, zWorld: Coordonnees monde. La coordonnee Z est utilisee uniquement avec les references 3-D.
+/ R: Structure de référence spatiale 2-D ou 3-D créée par imref2d ou imref3d.
+/ xWorld, yWorld, zWorld: Coordonnées monde. La coordonnée Z est utilisée uniquement avec les références 3-D.
 
 == Argument de sortie
 
-/ xIntrinsic, yIntrinsic, zIntrinsic: Coordonnees intrinseques correspondant aux coordonnees monde.
+/ xIntrinsic, yIntrinsic, zIntrinsic: Coordonnées intrinseques correspondant aux coordonnées monde.
 
 == Description
 
-Convertit les coordonnees monde en coordonnees intrinseques. Les coordonnees hors limites sont extrapolees.
+Convertit les coordonnées monde en coordonnées intrinseques. Les coordonnées hors limites sont extrapolées.
 
 
 == Exemple
 
-Convertir des coordonnees monde 2-D
+Convertir des coordonnées monde 2-D
 
 ``````matlab
 R = imref2d([2 3], 2, 3);

@@ -2,7 +2,7 @@
 
 = ytickformat <graphics:3_labels_styling.1_axes_appearance.ytickformat>
 
-Definir ou obtenir le format des etiquettes de l'axe des y.
+Définir ou obtenir le format des étiquettes de l'axe des y.
 
 == Syntaxe
 
@@ -12,25 +12,25 @@ Definir ou obtenir le format des etiquettes de l'axe des y.
 
 == Argument d'entrée
 
-/ fmt: Specificateur de format : une conversion de type sprintf ou un mot-cle predefini.
-/ ax: Axes cibles. Par defaut, les axes courants.
+/ fmt: Spécificateur de format : une conversion de type sprintf ou un mot-clé prédéfini.
+/ ax: Axes cibles. Par défaut, les axes courants.
 
 == Argument de sortie
 
-/ fmt: Format courant des etiquettes.
+/ fmt: Format courant des étiquettes.
 
 == Description
 
-#strong[ytickformat]; definit ou obtient le format des etiquettes de l'axe des y des axes courants.
+#strong[ytickformat]; définit ou obtient le format des étiquettes de l'axe des y des axes courants.
 
- Le format s'applique aux etiquettes generees automatiquement.
+ Le format s'applique aux étiquettes générées automatiquement.
 
- Le format est une conversion de type sprintf (par exemple #strong[%.2f]; ou #strong[%g];) appliquee a chaque valeur numerique de graduation. Les mots-cles predefinis #strong[usd];, #strong[eur];, #strong[gbp];, #strong[jpy];, #strong[degrees]; et #strong[percentage]; sont egalement acceptes. Les etiquettes personnalisees definies avec yticklabels ont priorite sur le format.
+ Le format est une conversion de type sprintf (par exemple #strong[%.2f]; ou #strong[%g];) appliquée à chaque valeur numérique de graduation. Les mots-clés prédéfinis #strong[usd];, #strong[eur];, #strong[gbp];, #strong[jpy];, #strong[degrees]; et #strong[percentage]; sont également acceptés. Les étiquettes personnalisées définies avec yticklabels ont priorité sur le format.
 
 
 == Exemple
 
-Formater les etiquettes de l'axe des y.
+Formater les étiquettes de l'axe des y.
 
 ``````matlab
 

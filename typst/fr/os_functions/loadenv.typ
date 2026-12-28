@@ -11,7 +11,7 @@ Charger les variables d'environnement définies dans des fichiers .env ou des fi
 
 == Argument d'entrée
 
-/ filename: chaine de caractères: nom du fichier d'environnement.
+/ filename: chaîne de caractères: nom du fichier d'environnement.
 
 == Argument de sortie
 

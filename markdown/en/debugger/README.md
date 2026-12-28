@@ -23,4 +23,5 @@ Text editor debugging features integrate with these functions for interactive de
 - [dbstep](dbstep.md) - Execute next executable line during debugging.
 - [dbstop](dbstop.md) - Set breakpoints for debugging.
 - [dbup](dbup.md) - Move up the call stack in debug mode.
+- [debug adapter](debug_adapter.md) - Debug Nelson files from an editor over the Debug Adapter Protocol.
 

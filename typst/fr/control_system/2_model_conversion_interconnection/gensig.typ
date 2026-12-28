@@ -2,7 +2,7 @@
 
 = gensig <control_system:2_model_conversion_interconnection.gensig>
 
-GÃ©nÃ¨re des signaux de test (carrÃ©, impulsion, bruit, ...).
+Génère des signaux de test (carré, impulsion, bruit, ...).
 
 == Syntaxe
 
@@ -12,19 +12,19 @@ GÃ©nÃ¨re des signaux de test (carrÃ©, impulsion, bruit, ...).
 
 == Argument d'entrée
 
-/ type: Type de signal pÃ©riodique : 'sin', 'square', 'pulse'
-/ tau: Periode : scalaire positif
-/ Tf: DurÃ©e : scalaire positif ou 5\*tau (par dÃ©faut)
-/ Ts: scalaire positif ou tau\/64 (par dÃ©faut)
+/ type: Type de signal périodique : 'sin', 'square', 'pulse'
+/ tau: Période : scalaire positif
+/ Tf: Durée : scalaire positif ou 5\*tau (par défaut)
+/ Ts: scalaire positif ou tau\/64 (par défaut)
 
 == Argument de sortie
 
-/ u: Signal gÃ©nÃ©rÃ© : vecteur colonne.
+/ u: Signal généré : vecteur colonne.
 / t: Vecteur temps : vecteur colonne.
 
 == Description
 
-GÃ©nÃ¨re des signaux de test pÃ©riodiques ou non (par ex. carrÃ©, impulsion, bruit) pour la simulation de rÃ©ponses temporelles.
+Génère des signaux de test périodiques ou non (par ex. carré, impulsion, bruit) pour la simulation de réponses temporelles.
 
 
 == Exemple

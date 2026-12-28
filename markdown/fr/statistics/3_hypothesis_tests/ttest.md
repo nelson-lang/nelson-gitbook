@@ -1,6 +1,6 @@
 # ttest
 
-Test t a un echantillon ou apparie
+Test t a un échantillon ou apparie
 
 ## 📝 Syntaxe
 
@@ -11,26 +11,26 @@ Test t a un echantillon ou apparie
 
 ## 📥 Argument d'entrée
 
-- x - tableau reel : donnees d'echantillon.
-- m - scalaire reel, 0 par defaut : moyenne supposee.
-- y - tableau reel de meme taille que x : echantillon apparie.
-- alpha - scalaire dans (0,1), 0.05 par defaut : niveau de signification.
+- x - tableau réel : données d'échantillon.
+- m - scalaire réel, 0 par défaut : moyenne supposée.
+- y - tableau réel de même taille que x : échantillon apparie.
+- alpha - scalaire dans (0,1), 0.05 par défaut : niveau de signification.
 - tail - 'both', 'right' ou 'left'.
 - dim - entier positif : dimension de calcul.
 
 ## 📤 Argument de sortie
 
-- h - tableau logique : decision du test.
+- h - tableau logique : décision du test.
 - p - tableau : p-values.
-- ci - tableau a 2 lignes : intervalles de confiance de la difference moyenne.
+- ci - tableau a 2 lignes : intervalles de confiance de la différence moyenne.
 - stats - structure avec les champs tstat, df et sd.
 
 ## 📄 Description
 
 
-<b>ttest</b> effectue un test t le long de la premiere dimension non singleton sauf si <b>Dim</b> est specifie. 
+<b>ttest</b> effectue un test t le long de la première dimension non singleton sauf si <b>Dim</b> est spécifié. 
 
-Les valeurs NaN sont ignorees dans chaque tranche testee.
+Les valeurs NaN sont ignorées dans chaque tranche testée.
 
 ## 💡 Exemple
 

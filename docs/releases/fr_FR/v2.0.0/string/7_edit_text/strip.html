@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">strip</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Supprimer des caracteres en debut et fin de texte.</div></div>
+<div class="section syntax-section"><div class="subtitle">Supprimer des caractères en début et fin de texte.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -38,15 +38,15 @@ res = strip(str, side, stripCharacter)
 </tr>
 <tr>
 <td class="param-name">str</td>
-<td>tableau de caracteres, chaine scalaire, tableau de chaines ou cellule de vecteurs de caracteres.</td>
+<td>tableau de caractères, chaîne scalaire, tableau de chaînes ou cellule de vecteurs de caractères.</td>
 </tr>
 <tr>
 <td class="param-name">side</td>
-<td>selecteur de cote optionnel : leading, trailing, left, right ou both lorsque c'est pris en charge.</td>
+<td>sélecteur de cote optionnel : leading, trailing, left, right ou both lorsque c'est pris en charge.</td>
 </tr>
 <tr>
 <td class="param-name">stripCharacter</td>
-<td>caractere optionnel a supprimer a la place des blancs.</td>
+<td>caractère optionnel à supprimer à la place des blancs.</td>
 </tr>
 </table>
 </div>
@@ -60,7 +60,7 @@ res = strip(str, side, stripCharacter)
 </tr>
 <tr>
 <td class="param-name">res</td>
-<td>texte dont les caracteres selectionnes en debut ou fin ont ete supprimes.</td>
+<td>texte dont les caractères sélectionnés en début ou fin ont été supprimés.</td>
 </tr>
 </table>
 </div>
@@ -68,15 +68,15 @@ res = strip(str, side, stripCharacter)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>strip supprime par defaut les blancs en debut et fin de texte.</p>
-    <p>Des arguments optionnels peuvent selectionner un cote et le caractere a supprimer lorsque le module string le prend en charge.</p>
+    <p>strip supprimé par défaut les blancs en début et fin de texte.</p>
+    <p>Des arguments optionnels peuvent sélectionner un cote et le caractère à supprimer lorsque le module string le prend en charge.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Supprimer les blancs au debut et a la fin d'une chaine.</div>
+<div class="example-title">Supprimer les blancs au début et à la fin d'une chaîne.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">txt = strip("  Nel Son  ")</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>

@@ -2,7 +2,7 @@
 
 = convertTo <time:6_text_and_external_time_systems.convertTo>
 
-Convertit des valeurs datetime vers des representations numeriques choisies.
+Convertit des valeurs datetime vers des représentations numériques choisies.
 
 == Syntaxe
 
@@ -18,11 +18,11 @@ Convertit des valeurs datetime vers des representations numeriques choisies.
 
 == Argument de sortie
 
-/ output: Un tableau numerique correspondant a la representation demandee.
+/ output: Un tableau numérique correspondant a la représentation demandée.
 
 == Description
 
-Convertit des valeurs datetime vers des representations numeriques choisies.
+Convertit des valeurs datetime vers des représentations numériques choisies.
 
  convertTo regroupe les conversions datetime aussi disponibles via datenum, posixtime, juliandate, exceltime et yyyymmdd.
 

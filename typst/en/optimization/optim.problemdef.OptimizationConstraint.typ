@@ -24,6 +24,8 @@ optim.problemdef.OptimizationConstraint represents constraints built from optimi
 
  Constraints are attached to an OptimizationProblem through its Constraints property.
 
+ #strong[constr(i) \= \[\]]; removes elements of a constraint. The right side must be written #strong[\[\]];: an empty variable raises an error.
+
 
 == Used function(s)
 

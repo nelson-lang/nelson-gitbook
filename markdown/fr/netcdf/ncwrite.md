@@ -1,6 +1,6 @@
 # ncwrite
 
-Ecrit des donnees dans une variable netCDF.
+Écrit des données dans une variable netCDF.
 
 ## 📝 Syntaxe
 
@@ -10,11 +10,11 @@ Ecrit des donnees dans une variable netCDF.
 
 ## 📥 Argument d'entrée
 
-- filename - Chemin du fichier netCDF a creer, ouvrir ou modifier.
+- filename - Chemin du fichier netCDF à créer, ouvrir ou modifier.
 - varname - Nom de la variable netCDF.
-- data - Tableau Nelson a lire ou a ecrire.
-- start - Position de depart. Les fonctions haut niveau utilisent une indexation Nelson a base un; les fonctions bas niveau suivent les conventions netCDF.
-- stride - Pas de lecture ou d'ecriture dans chaque dimension.
+- data - Tableau Nelson à lire ou à écrire.
+- start - Position de départ. Les fonctions haut niveau utilisent une indexation Nelson a base un; les fonctions bas niveau suivent les conventions netCDF.
+- stride - Pas de lecture ou d'écriture dans chaque dimension.
 
 ## 📤 Argument de sortie
 
@@ -23,9 +23,9 @@ Ecrit des donnees dans une variable netCDF.
 ## 📄 Description
 
 
-ncwrite ecrit un tableau Nelson dans une variable netCDF existante. 
+ncwrite écrit un tableau Nelson dans une variable netCDF existante. 
 
-Les arguments optionnels permettent d'ecrire a partir d'une position precise dans la variable.
+Les arguments optionnels permettent d'écrire à partir d'une position précise dans la variable.
 
 ## 💡 Exemple
 

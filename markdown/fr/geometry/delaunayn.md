@@ -12,7 +12,7 @@ Triangulation de Delaunay en N dimensions
 
 <b>delaunayn</b> calcule une triangulation de Delaunay pour les points de <b>P</b>. 
 
-Les lignes de <b>T</b> contiennent des indices a partir de un dans <b>P</b>.
+Les lignes de <b>T</b> contiennent des indices à partir de un dans <b>P</b>.
 
 ## 💡 Exemple
 

@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= busCreator <nflow_blocks:utility.busCreator>
+= BusCreator <nflow_blocks:utility.BusCreator>
 
 Groups heterogeneous signals (or nested buses) into one bus.
 
 == Syntax
 
-- #raw("Block type: busCreator");
+- #raw("Block type: BusCreator");
 
 == Input argument
 
@@ -26,7 +26,7 @@ Groups heterogeneous signals (or nested buses) into one bus.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Utility blocks], 
-  [Type], [#raw("busCreator");], 
+  [Type], [#raw("BusCreator");], 
   [Label], [Bus Creator], 
 )
  #strong[Description];
@@ -35,7 +35,7 @@ Groups heterogeneous signals (or nested buses) into one bus.
 
  A named #raw("BusType"); (declared in the model-level #raw("busTypes"); array) validates the member layout; #raw("NonVirtual"); marks the bus for struct emission at the generated-code interface. Members keep their full descriptor: numeric type (including exact int64\/uint64), complexity and N-D shape.
 
- Bus members are extracted by path with the #raw("busSelector"); block; a bus wired to any other block is a compile-time error.
+ Bus members are extracted by path with the #raw("BusSelector"); block; a bus wired to any other block is a compile-time error.
 
  This page describes the native runtime behavior observed in the module C++ sources. Declared phases indicate when the simulation engine calls the block.
 
@@ -49,12 +49,12 @@ Groups heterogeneous signals (or nested buses) into one bus.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/busCreator.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/BusCreator.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:utility.busSelector>)[busSelector];, #nlink(<nflow_blocks:utility.mux>)[mux];, #nlink(<nflow_blocks:utility.subsystem>)[subsystem];.
+#nlink(<nflow_blocks:utility.BusSelector>)[BusSelector];, #nlink(<nflow_blocks:utility.Mux>)[Mux];, #nlink(<nflow_blocks:utility.SubSystem>)[SubSystem];.
 
 == History
 

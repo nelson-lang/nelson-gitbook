@@ -53,7 +53,7 @@ t = tiledlayout(..., propertyName, propertyValue)
 </tr>
 <tr>
 <td class="param-name">parent</td>
-<td>Parent figure handle.</td>
+<td>Parent container: figure, uipanel, uitab or TiledChartLayout object.</td>
 </tr>
 <tr>
 <td class="param-name">propertyName</td>
@@ -91,6 +91,8 @@ t = tiledlayout(..., propertyName, propertyValue)
       <b>tiledlayout(m, n)</b> creates a layout with m rows and n columns of tiles.</p>
     <p>
       <b>tiledlayout('flow')</b> creates a layout that automatically adjusts the grid as axes are added. <b>tiledlayout('vertical')</b> stacks axes from top to bottom, and <b>tiledlayout('horizontal')</b> stacks axes from left to right.</p>
+    <p>
+      <b>tiledlayout(parent, ...)</b> creates the layout in the figure, panel or tab <b>parent</b>, whose axes and tiled layouts it replaces. The tiles are placed in the content area of that container. The name-value form <b>tiledlayout(..., 'Parent', parent)</b> is equivalent. A TiledChartLayout parent makes a nested layout.</p>
     <p>Use <b>nexttile</b> to create axes within the layout.</p>
     <p>See <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.tiledlayout.properties.html">tiledlayout properties</a> for the complete property list.</p>
   </div>

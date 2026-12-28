@@ -1,6 +1,6 @@
 # partialcorri
 
-Coefficients de correlation partielle ajustes sur des variables internes.
+Coefficients de corrélation partielle ajustés sur des variables internes.
 
 ## 📝 Syntaxe
 
@@ -14,7 +14,7 @@ Coefficients de correlation partielle ajustes sur des variables internes.
 
 <b>partialcorri</b> calcule les correlations partielles entre chaque colonne de <b>Y</b> et chaque colonne de <b>X</b>, en ajustant sur les autres colonnes de <b>X</b>. 
 
-Quand <b>Z</b> est fourni, <b>X</b> et <b>Y</b> sont aussi controles par <b>Z</b>. Les options prises en charge sont <b>Type</b>, <b>Rows</b> et <b>Tail</b>.
+Quand <b>Z</b> est fourni, <b>X</b> et <b>Y</b> sont aussi contrôles par <b>Z</b>. Les options prises en charge sont <b>Type</b>, <b>Rows</b> et <b>Tail</b>.
 
 ## 💡 Exemple
 

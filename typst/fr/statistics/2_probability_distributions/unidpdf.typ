@@ -2,7 +2,7 @@
 
 = unidpdf <statistics:2_probability_distributions.unidpdf>
 
-Probabilites de loi uniforme discrete
+Probabilités de loi uniforme discrète
 
 == Syntaxe
 
@@ -10,16 +10,16 @@ Probabilites de loi uniforme discrete
 
 == Argument d'entrée
 
-/ x: tableau numerique reel.
+/ x: tableau numérique réel.
 / n: scalaire entier positif ou tableau : valeur maximale.
 
 == Argument de sortie
 
-/ y: probabilites.
+/ y: probabilités.
 
 == Description
 
-#strong[unidpdf]; calcule les probabilites de la loi uniforme discrete sur les entiers de 1 a #strong[n];.
+#strong[unidpdf]; calcule les probabilités de la loi uniforme discrète sur les entiers de 1 a #strong[n];.
 
 
 == Exemple

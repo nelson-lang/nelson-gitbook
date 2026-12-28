@@ -42,10 +42,249 @@ border-color: #333;
 <p>All notable changes to this project will be documented in this file.</p>
 <p>The format is based on <a href="https://keepachangelog.com/en/1.0.0/">Keep a Changelog</a>,
 and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semantic Versioning</a>.</p>
-<h2>2.0.0 - (UNRELEASED)</h2>
-<h3>Overview</h3>
-<p>Nelson 2.0 is a major release. It includes a faster language engine based on bytecode, object-oriented programming with <code>classdef</code>, NFlow (a visual block diagram editor with simulation and C/Rust code generation, first release 1.0.0-beta.1), a preview of the web desktop (including a WebAssembly build that runs in the browser), and many new data types, graphics functions, statistics functions, and developer tools.</p>
-<p>Existing scripts run faster. Larger projects can use packages, imports, nested and local functions, argument validation, and classes. Data analysis gains dates, tables, timetables, and categorical arrays.</p>
+<h2>2.0.0 - (2026-12-28)</h2>
+<p>Nelson 2.0 is a major release with improvements to the language, execution performance, scientific computing, and user interfaces.</p>
+<p>This release introduces object-oriented programming, packages, a bytecode engine, and a web version of Nelson. It also introduces NFlow, a block diagram editor for modeling, simulation, and code generation.</p>
+<h3>Added</h3>
+<h4>Language</h4>
+<ul>
+<li>Bytecode engine: faster execution of loops and recursive functions without changes to existing scripts.</li>
+<li>Object-oriented programming with <code>classdef</code>: value and handle classes, inheritance, enumerations, events and listeners, property validation, custom indexing, and save and load support.</li>
+<li>Packages and the <code>import</code> statement.</li>
+<li>Nested functions and local functions in scripts.</li>
+<li><code>arguments</code> blocks for input validation.</li>
+<li>Direct indexing of function results, such as <code>f().Field</code> and <code>f()(1)</code>.</li>
+</ul>
+<h4>Environment</h4>
+<ul>
+<li><code>license</code> supports the <code>'test'</code> and <code>'checkout'</code> options.</li>
+<li><code>savepath</code> saves the search path for future sessions, and <code>pathdef</code> returns the saved search path.</li>
+</ul>
+<h4>NFlow (1.0.0-beta.1)</h4>
+<ul>
+<li>Block diagram editor for continuous, discrete, and physical systems (electrical, mechanical, and thermal).</li>
+<li>Simulation from the editor or from scripts using <code>sim</code>, <code>linmod</code>, and <code>trim</code>.</li>
+<li>Fixed-step and adaptive solvers.</li>
+<li>Code generation for the <code>ode2</code>, <code>ode3</code>, <code>ode5</code>, <code>ode8</code>, <code>ode1be</code>, and <code>ode23</code> solvers, including simulation steps.</li>
+<li>C and Rust code generation.</li>
+<li>FMI 2.0, FMI 3.0, and SSP import and export.</li>
+<li>FMI 2.0 and FMI 3.0 example FMUs include Windows ARM64 libraries.</li>
+<li>The <code>nflow-3</code> model file format is frozen for this release.</li>
+</ul>
+<h4>Web (preview)</h4>
+<ul>
+<li>Web desktop with a Command Window, editor, workspace, and figures.</li>
+<li>The web desktop is available in a browser or through the <code>nelson-webview</code> application.</li>
+<li>WebAssembly build: Nelson runs directly in a browser without installation or a server.</li>
+</ul>
+<h4>Desktop and interactive tools</h4>
+<ul>
+<li>Integrated debugger on both Qt and web desktops, with breakpoints, step-by-step execution, and variable inspection.</li>
+<li>Notebooks (<code>.nlx</code>) combining code, results, and text.</li>
+<li>Gallery of animated demos.</li>
+<li>Documentation window.</li>
+<li><code>more</code> displays long output one page at a time in the terminal.</li>
+</ul>
+<h4>Data analysis</h4>
+<ul>
+<li><code>datetime</code>, <code>duration</code>, and <code>calendarDuration</code>, with time zone support and calendar arithmetic.</li>
+<li><code>table</code>, <code>timetable</code>, and <code>timeseries</code>, with joins, grouping, and missing data handling.</li>
+<li><code>categorical</code> arrays.</li>
+<li><code>containers.Map</code>.</li>
+<li>Statistics: distribution fitting, regression, hypothesis testing, clustering, and classification.</li>
+<li>2-D and 3-D image processing.</li>
+</ul>
+<h4>Scientific computing</h4>
+<ul>
+<li><code>qz</code>, <code>ordqz</code>, <code>ordschur</code>, and <code>ordeig</code> compute and reorder Schur and generalized Schur decompositions.</li>
+<li><code>decomposition</code> factorizes a matrix once to solve several linear systems.</li>
+<li><code>dmperm</code> returns the Dulmage-Mendelsohn decomposition of a matrix.</li>
+<li><code>eigs</code> and <code>svds</code> compute a few eigenvalues or singular values of sparse and full matrices.</li>
+<li><code>zpk</code> models, with several inputs and outputs, and <code>zpkdata</code>.</li>
+<li><code>dss</code>, <code>order</code>, <code>isproper</code>, <code>nmodels</code>, <code>isstable</code>, and <code>conj</code> for dynamic system models.</li>
+<li>Internal time delays in <code>ss</code> models, for example in a feedback loop with a delay, with <code>hasdelay</code>, <code>hasInternalDelay</code>, <code>totaldelay</code>, <code>absorbDelay</code>, <code>pade</code>, <code>getDelayModel</code>, and <code>setDelayModel</code>.</li>
+<li>Arrays of dynamic system models, with <code>stack</code> and <code>repsys</code>.</li>
+<li><code>allmargin</code>, the <code>foh</code>, <code>impulse</code>, <code>matched</code>, and <code>least-squares</code> methods of <code>c2d</code> with <code>c2dOptions</code>, and the <code>foh</code> and <code>matched</code> methods of <code>d2c</code>.</li>
+<li><code>frd</code> models made of frequency response data, with <code>frdata</code>, <code>interp</code>, <code>fselect</code>, <code>fdel</code>, <code>fcat</code>, <code>fnorm</code>, and <code>chgFreqUnit</code>.</li>
+<li><code>rss</code> and <code>drss</code> create random stable models.</li>
+<li>Ordinary differential equation solvers, including <code>ode45</code> and <code>ode15s</code>.</li>
+<li>Delay differential equation solver (<code>dde23</code>).</li>
+<li>Boundary value problem solver (<code>bvp4c</code>).</li>
+<li>Optimization functions: <code>fminsearch</code>, <code>fmincon</code>, <code>fsolve</code>, <code>linprog</code>, and <code>quadprog</code>.</li>
+<li>Problem-based optimization.</li>
+<li>Optional GPU computing with <code>gpuArray</code> on Windows, Linux, and macOS, without requiring a proprietary GPU computing stack.</li>
+<li>WebGPU support for <code>gpuArray</code>, including:
+<ul>
+<li>GPU execution of functions using <code>arrayfun</code>.</li>
+<li>Custom WGSL kernels with <code>parallel.gpu.WGSLKernel</code>.</li>
+<li>Mixed-radix FFT.</li>
+<li>Page-wise operations with <code>pagefun</code>.</li>
+<li>Sparse matrix operations: multiplication, addition, block operations, indexing, and concatenation.</li>
+<li>Sparse matrix creation using the <code>'like'</code> option.</li>
+<li>GPU iterative solvers: <code>pcg</code>, <code>bicgstab</code>, <code>cgs</code>, <code>bicg</code>, <code>qmr</code>, <code>gmres</code>, <code>minres</code>, <code>lsqr</code>, and <code>lsmr</code>.</li>
+</ul>
+</li>
+</ul>
+<h4>Graphics and user interfaces</h4>
+<ul>
+<li>Pie, donut, bubble, polar, and box charts, and <code>heatmap</code>.</li>
+<li><code>isosurface</code>, annotations, and lighting.</li>
+<li><code>uifigure</code> components: panels, tabs, grid layouts, sliders, gauges, tables, and trees.</li>
+<li><code>getpixelposition</code> and <code>setpixelposition</code> to get and set the position of figures, containers, controls, and axes in pixels, regardless of their <code>Units</code> property.</li>
+</ul>
+<h4>Interoperability</h4>
+<ul>
+<li>Reading and writing <code>.xlsx</code> files on all platforms.</li>
+<li>Optional NetCDF and Parquet support.</li>
+<li><code>readlines</code> and <code>writelines</code>.</li>
+<li>Partial loading and saving of MAT-files using <code>matfile</code>.</li>
+<li>Archive and compression support through <code>nelson.io.zip</code>, <code>nelson.io.zstd</code>, <code>nelson.io.gzip</code>, and <code>nelson.io.tar</code>:
+<ul>
+<li>Reading and writing ZIP and TAR archives.</li>
+<li>Support for Gzip and Zstandard compression.</li>
+<li>Direct access to archive entries and compressed data without extracting files.</li>
+<li>File identifiers with <code>fopen</code> for archive entries and compressed data.</li>
+<li>Password-protected ZIP archives with WinZip AES and traditional encryption.</li>
+<li>HTTP and HTTPS sources.</li>
+</ul>
+</li>
+<li>Python package to control Nelson from Python, with NumPy and pandas data conversion.</li>
+<li><code>nelson.os.Process</code> to run external programs with non-blocking standard input and output.</li>
+<li>Optional <code>compiler</code> module to build standalone applications and installers from <code>.m</code> files.</li>
+</ul>
+<h4>Artificial Intelligence</h4>
+<ul>
+<li>AI tools available under the <code>nelson.ai</code> namespace:
+<ul>
+<li><code>nelson.ai.ask</code>, <code>nelson.ai.options</code>, and <code>nelson.ai.models</code>: support for Ollama, OpenAI-compatible APIs, and Codex CLI.</li>
+<li><code>nelson.ai.agent</code>: agent execution loop.</li>
+<li><code>nelson.ai.skills</code>: skill management.</li>
+<li><code>nelson.ai.mcp.server</code>, <code>nelson.ai.mcp.info</code>, and <code>nelson.ai.mcp.call</code>: Model Context Protocol (MCP) server and in-process tools.</li>
+<li><code>nelson.ai.acp.connect</code>, <code>nelson.ai.acp.prompt</code>, and <code>nelson.ai.acp.close</code>: Agent Client Protocol (ACP) client using <code>nelson.os.Process</code>.</li>
+</ul>
+</li>
+</ul>
+<h4>Developer tools</h4>
+<ul>
+<li>Static code analysis with <code>checkcode</code> and <code>nelson-lint</code>.</li>
+<li>Language Server Protocol (LSP) support with <code>nelson-lsp</code>.</li>
+<li>Test reports with <code>nelson.unittest</code> in HTML, JSON, JUnit XML, and TAP13 formats.</li>
+<li><code>nmm</code>: dependency resolution, lockfiles, and package publishing.</li>
+</ul>
+<h3>Changed</h3>
+<h4>Breaking changes</h4>
+<ul>
+<li>The <code>end</code> keyword is required to close blocks.</li>
+<li>A function file must have the same name as its main function. A mismatch now raises an error.</li>
+<li><code>isapprox</code> now performs element-wise comparisons and accepts a tolerance level or the <code>AbsoluteTolerance</code> and <code>RelativeTolerance</code> options. The previous behavior is available through <code>isapproxnorm</code>.</li>
+<li>Deleting elements by assignment depends on what is written on the right side:
+<ul>
+<li><code>A(i) = []</code> deletes. An empty variable (<code>e = []; A(i) = e</code>) raises an error instead. This applies to all array types, including <code>table</code>, <code>dictionary</code>, <code>categorical</code>, and <code>gpuArray</code>.</li>
+<li><code>A(i) = []</code> also works on <code>tf</code> and <code>ss</code> models, and on <code>MException</code> arrays.</li>
+<li><code>A(i) = ''</code> also deletes in numeric, cell, structure, object, <code>MException</code>, and <code>gpuArray</code> arrays. Elsewhere <code>''</code> is a value: <code>&quot;&quot;</code> in a string array, <code>NaN</code> in a <code>duration</code> array, an error for a table variable or a numeric <code>dictionary</code>.</li>
+</ul>
+</li>
+<li><code>tf</code> and <code>ss</code> models:
+<ul>
+<li>Channel and state names and units are a column with one text per channel, empty when not set. <code>Notes</code>, <code>InputGroup</code>, <code>OutputGroup</code>, and delays have a fixed type and size.</li>
+<li>Combining models keeps a name, unit, or group only when both models agree. <code>UserData</code> and <code>Name</code> are no longer copied, and different time units raise an error.</li>
+<li><code>tfdata</code> returns cell arrays. <code>tfdata(sys, 'v')</code> returns vectors for a model with one input and one output.</li>
+<li>Time delays are used by <code>evalfr</code>, <code>freqresp</code>, and the display, which has a new layout.</li>
+<li><code>tf</code> coefficients of different lengths are completed at the end when the variable is <code>z^-1</code> or <code>q^-1</code>.</li>
+<li><code>c2d</code> and <code>d2c</code> scale the states differently with the <code>tustin</code> and <code>prewarp</code> methods. The response of the model is the same.</li>
+<li>The discrete-time <code>impulse</code> response is divided by the sample time.</li>
+<li><code>bode</code> and <code>bodeplot</code> return the gain as an absolute value instead of decibels.</li>
+<li><code>size(sys, 3)</code> is a number of models. Use <code>order</code> to get the number of states of an <code>ss</code> model.</li>
+</ul>
+</li>
+<li>A character assigned to a numeric <code>dictionary</code> is stored as its code: <code>d(key) = '5'</code> stores 53, <code>d(key) = &quot;5&quot;</code> stores 5.</li>
+</ul>
+<h4>Language</h4>
+<ul>
+<li>A function file on the path always takes precedence over a built-in function with the same name.</li>
+<li>A variable cleared after a <code>global</code> declaration is local again: the next assignment no longer changes the global variable.</li>
+<li><code>clear</code> accepts wildcards and package functions (<code>clear +pkg/name</code>), and ignores a name that matches nothing.</li>
+<li>A function file with a syntax error raises an error only when the function is called.</li>
+<li><code>{</code> and <code>[</code> followed only by new lines before the closing bracket give an empty cell or matrix.</li>
+<li><code>A(i, []) = B</code> with an empty variable <code>B</code> leaves <code>A</code> unchanged instead of raising an error. <code>A(i, []) = []</code> still raises an error.</li>
+<li><code>clear global</code> also removes the link of the current workspace: the next assignment creates a local variable.</li>
+<li><code>isglobal</code> returns true only for a variable declared global in the current workspace.</li>
+<li><code>ismethod</code> supports the classes defined by an <code>@class</code> folder and returns <code>false</code> for values without methods.</li>
+<li>Single quotes group the text of a command argument: <code>cd 'my folder'</code> works. An unterminated quote raises an error.</li>
+<li><code>subsasgn</code> accepts several indexing steps, as in <code>subsasgn(A, substruct('.', 'x', '()', {2}), 5)</code>.</li>
+<li><code>T.Var = value</code> accepts a value with another number of columns than the existing table variable.</li>
+</ul>
+<h4>Environment</h4>
+<ul>
+<li><code>system</code> displays the command output when at most one output is requested.</li>
+<li><code>diary(filename)</code> starts recording and no longer deletes an existing file.</li>
+<li>On Windows, <code>which</code> returns paths with the <code>\</code> separator.</li>
+<li><code>exist</code> finds a file on the path when its extension is given, as in <code>exist('cos.m')</code>, and returns 7 for a directory with the <code>'file'</code> category.</li>
+</ul>
+<h4>Performance and numerical computing</h4>
+<ul>
+<li>Improved performance of linear algebra operations (<code>\</code>, <code>/</code>, <code>lu</code>, <code>det</code>, and <code>chol</code>).</li>
+<li>More consistent handling of <code>NaN</code>, <code>Inf</code>, and edge cases in linear algebra operations.</li>
+<li>Consistent results across platforms for small matrices.</li>
+<li>Added the <code>'like'</code> option to existing functions, including <code>eps</code>, <code>realmax</code>, and <code>intmax</code>.</li>
+<li><code>interp1</code> supports unsorted sample points.</li>
+<li><code>ishermitian</code> supports real and complex sparse matrices.</li>
+<li><code>issymmetric</code> supports sparse matrices. The tolerance-based syntax <code>issymmetric(A, tol)</code> checks the difference between <code>A(i, j)</code> and <code>A(j, i)</code> in both directions.</li>
+<li><code>eig</code> with one output returns the correct eigenvalues of complex Hermitian matrices.</li>
+<li><code>rand</code> accepts the older <code>'state'</code>, <code>'seed'</code>, and <code>'twister'</code> syntaxes, and <code>randn</code> the <code>'state'</code> and <code>'seed'</code> ones, to set, read, and restore the generator state. They use the older generators, and <code>rand</code> and <code>randn</code> then have separate states until <code>rng('default')</code> or <code>rng(seed, generator)</code> is called.</li>
+<li><code>rem</code> and <code>mod</code> accept sparse arrays.</li>
+<li><code>^</code> and <code>.^</code> accept a sparse exponent with a full base and return a full result. A negative sparse base with a non-integer exponent gives a complex result instead of <code>NaN</code>.</li>
+<li><code>isequal</code>, <code>isequaln</code>, and <code>isequalto</code> ignore the zeros stored in sparse matrices.</li>
+</ul>
+<h4>File management</h4>
+<ul>
+<li>Added support for <code>save -struct</code>.</li>
+<li><code>filewrite</code> is approximately 6 times faster when writing large text files.</li>
+<li><code>sscanf</code> and <code>fscanf</code> stop at the first item that does not match the format: <code>sscanf('1.2.3', '%d.%d')</code> returns <code>[1; 2]</code>.</li>
+<li>On Windows, <code>mfilename</code> and <code>nfilename</code> return full paths with the <code>\</code> separator, as returned by <code>filesep</code>.</li>
+<li><code>load</code> reads sparse matrices saved with more allocated elements than stored elements.</li>
+</ul>
+<h4>MEX files</h4>
+<ul>
+<li>Fixed sparse matrices passed to MEX functions: <code>mxGetJc</code> now includes its last element (the number of nonzero elements), and a returned sparse matrix with fewer elements than its <code>nzmax</code> keeps its values. The zeros stored in a returned sparse matrix are kept.</li>
+<li><code>mex</code> supports <code>-L</code>, <code>-outdir</code>, <code>-largeArrayDims</code>, and <code>-lmwblas</code> (BLAS library of Nelson, declared in <code>blas.h</code>). <code>CFLAGS=</code> no longer raises an error.</li>
+<li><code>mex.h</code> includes <code>stdio.h</code> and <code>stdlib.h</code>.</li>
+<li><code>mxGetN</code> returns the product of all dimensions after the first one, <code>mxGetClassName</code> returns <code>double</code> or <code>logical</code> for sparse matrices, <code>mxIsClass</code> recognizes function handles, and <code>mxGetElementSize</code> counts both parts of interleaved complex values.</li>
+<li>MEX functions built with <code>-R2018a</code> receive full complex arrays with interleaved values, and <code>mxGetPr</code> works on real arrays.</li>
+<li><code>mxGetField</code> and <code>mxGetFieldByNumber</code> return the stored value instead of a copy: changes made in place are kept. They return <code>NULL</code> for a field that was never set, including in elements added by an assignment such as <code>s(3).y = 2</code>.</li>
+<li><code>mxGetProperty</code> and <code>mxSetProperty</code> support Nelson objects, such as the <code>identifier</code> of an <code>MException</code>.</li>
+<li>Function handles, <code>datetime</code>, <code>MException</code>, and other objects are no longer seen as structures (except objects of old-style classes, which have fields): <code>mxGetClassID</code> returns <code>mxFUNCTION_CLASS</code>, <code>mxOBJECT_CLASS</code>, or <code>mxOPAQUE_CLASS</code>.</li>
+<li>An error in the function called by <code>mexCallMATLAB</code> stops the MEX function and keeps its identifier. After <code>mexSetTrapFlag(1)</code>, <code>mexCallMATLAB</code> returns 1 instead.</li>
+<li><code>mexGetVariable</code>, <code>mexGetVariablePtr</code>, and <code>mexPutVariable</code> use the workspace of the calling function for <code>caller</code>, and support global variables.</li>
+<li>Added <code>mat.h</code> to read and write <code>.mat</code> files from MEX functions (<code>matOpen</code>, <code>matGetVariable</code>, <code>matPutVariable</code>, and others).</li>
+<li>Added <code>lapack.h</code> and <code>-lmwlapack</code> to call more than 900 LAPACK functions with 64-bit integers.</li>
+<li>Added <code>mexSetTrapFlag</code>, <code>mexGet</code>, <code>mexSet</code>, <code>mexIsGlobal</code>, <code>mxIsFromGlobalWS</code>, <code>mxCreateSharedDataCopy</code>, <code>mxUnshareArray</code>, and other older functions.</li>
+<li>An error in the code run by <code>mexEvalString</code> is displayed and makes it return 1 instead of stopping the MEX function.</li>
+</ul>
+<h4>Graphics and user interfaces</h4>
+<ul>
+<li><code>plot</code>, <code>surf</code>, <code>patch</code>, and <code>text</code> support <code>hgtransform</code> objects as parents.</li>
+<li><code>patch</code> no longer changes manually defined axes limits (<code>XLim</code>, <code>YLim</code>, and <code>ZLim</code>).</li>
+<li><code>xlim</code>, <code>ylim</code>, and <code>zlim</code> accept and return <code>datetime</code> limits on datetime axes.</li>
+<li><code>image</code>, <code>imagesc</code>, and <code>imshow</code> set manual axes limits to the image boundaries and leave axes unchanged when <code>hold</code> is enabled.</li>
+<li>The <code>'characters'</code> unit for figures, axes, and UI components now uses a 7 by 15 point cell.</li>
+<li><code>Position</code>, <code>InnerPosition</code>, and <code>OuterPosition</code> properties of figures, axes, charts, layouts, legends, colorbars, <code>uicontrol</code>, and UI components require four finite numeric values with non-negative width and height. The same validation applies to the <code>Position</code> property of <code>rectangle</code>.</li>
+<li><code>line</code> and <code>hggroup</code> no longer create an axes in the current figure when a parent is explicitly specified.</li>
+<li><code>drawnow</code>, <code>pause</code>, <code>figure</code>, <code>waitfor</code>, and the command prompt now process all pending graphics and timer callbacks instead of one callback per call.</li>
+</ul>
+<h3>Deprecated</h3>
+<ul>
+<li>The Qt desktop, the <code>qml_engine</code> module, and all Qt dependencies will be removed in Nelson 2.1.0. The Qt desktop will be replaced by the webview-based desktop.</li>
+</ul>
+<h3>Removed</h3>
+<ul>
+<li>COM support on Windows (<code>com_engine</code> module, available as an external module). Excel files are now handled by the native <code>.xlsx</code> functions.</li>
+<li>Nelson in the cloud (<code>sio_client</code> module), replaced by the web desktop and the WebAssembly build.</li>
+<li>Gateway generator (<code>nig</code> module, replaced by the external module <code>ngen</code>).</li>
+<li>Chocolatey and Scoop packaging scripts have been moved to a separate repository.</li>
+</ul>
+<h3>Acknowledgements</h3>
+<p>Special thanks to Serge Steer, Ramine Nikoukhah, Yann Debray, and Sylvain Corlay for their work and ideas, which have helped shape Nelson 2.0.0.</p>
 <h2>Previous changelog</h2>
 <p><a href="CHANGELOG-1.x.x.html">Changelog v1.x.x</a></p>
 <p><a href="CHANGELOG-0.7.x.html">Changelog v0.7.x</a></p>

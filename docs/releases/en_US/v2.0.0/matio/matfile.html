@@ -1,0 +1,185 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
+<head>
+<meta charset="UTF-8">
+<title>matfile</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">matfile</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Load and save parts of variables in a MAT-file.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntax</div>
+<pre class="syntax-block"><code class="language-matlab">m = matfile(filename)
+m = matfile(filename, 'Writable', isWritable)
+value = m.name
+value = m.name(i1, ..., iN)
+m.name = value
+m.name(i1, ..., iN) = value
+sz = size(m, name)
+[d1, ..., dN] = size(m, name)
+d = size(m, name, dim)
+names = who(m, pattern1, ..., patternN)
+info = whos(m, pattern1, ..., patternN)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Input Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">filename</td>
+<td>character vector or string scalar: MAT-file name. Without extension, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">.mat</code> is appended. A relative name is searched in the current folder, then on the search path.</td>
+</tr>
+<tr>
+<td class="param-name">isWritable</td>
+<td>logical scalar: enables or disables saving through the object. Default is <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">false</code> for an existing file and <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">true</code> for a new file.</td>
+</tr>
+<tr>
+<td class="param-name">i1, ..., iN</td>
+<td>one subscript per dimension: a positive integer, an increasing range with a constant step such as <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">10:2:50</code>, or <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">:</code>.</td>
+</tr>
+<tr>
+<td class="param-name">pattern1, ..., patternN</td>
+<td>variable names, with the <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">*</code> wildcard, or <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">'-regexp'</code> followed by regular expressions.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Output Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">m</td>
+<td>
+<b>nelson.io.MatFile</b> handle object connected to the file.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p><b>matfile</b> creates an object connected to a MAT-file. No data is read when the object is created. Variables of the file are accessed with the dot syntax, as fields of a structure.</p>
+    <p><b>m.name</b> loads the whole variable. <b>m.name(i1, ..., iN)</b> loads only the selected block. On Version 7.3 MAT-files, numeric and logical variables are read directly from the file, so a block of a large variable is read without loading the variable. Other classes, and files of older versions, load the whole variable before indexing it; older versions also emit the warning <b>Nelson:matfile:wholeVariableLoad</b>.</p>
+    <p><b>m.name = value</b> adds or replaces a variable. <b>m.name(i1, ..., iN) = value</b> changes a block. On Version 7.3 MAT-files, a block inside a numeric, char or logical variable is written in place. A block outside the current size grows the variable, filled with zeros. A new variable is created with the class of the assigned value. <b>m.name(i1, ..., iN) = []</b> deletes the selected elements.</p>
+    <p>When the file does not exist, it is created as a Version 7.3 MAT-file on the first assignment.</p>
+    <p>The object has one property, <b>Properties</b>, with two fields:</p>
+    <ul>
+      <li>
+<b>Properties.Source:</b> full path of the MAT-file (read-only).</li>
+      <li>
+<b>Properties.Writable:</b> logical scalar, whether assignments are allowed.</li>
+    </ul>
+    <p>Rules for subscripts:</p>
+    <ul>
+      <li>Give a subscript for every dimension: linear indexing is not supported.</li>
+      <li>Only <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">()</code> indexing is supported, with numeric subscripts. Ranges must increase with a constant step.</li>
+      <li>Using <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">end</code> in a subscript loads the whole variable. Use <b>size(m, name)</b> to get the size without loading data.</li>
+      <li>The assigned value must have the class of the variable, or another floating-point class for a floating-point variable, or another integer class for an integer variable. A complex value cannot be assigned into a real variable.</li>
+      <li>A block of a sparse variable can be read but not assigned.</li>
+      <li>String arrays, function handles and objects can be loaded or saved as a whole only.</li>
+    </ul>
+    <p><b>size</b>, <b>who</b> and <b>whos</b> inspect the file without loading the variables. Call them with function syntax, for example <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">size(m, 'x')</code>.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Examples</div>
+<div class="example">
+<div class="example-title">Save blocks of a variable, then load a part of it.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">filename = [tempname(), '.mat'];
+m = matfile(filename)
+m.savedVar(81:100, 81:100) = magic(20);
+[nrows, ncols] = size(m, 'savedVar')
+loadVar = m.savedVar(nrows - 19:nrows, 86:95)</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Mean of each column without loading the whole variable.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">filename = [tempname(), '.mat'];
+stocks = rand(1000, 4);
+savemat(filename, 'stocks', '-v7.3');
+m = matfile(filename);
+[nrows, ncols] = size(m, 'stocks');
+avgs = zeros(1, ncols);
+for k = 1:ncols
+  avgs(k) = mean(m.stocks(:, k));
+end
+avgs</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Enable write access to an existing file.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">filename = [tempname(), '.mat'];
+x = magic(4);
+savemat(filename, 'x', '-v7.3');
+m = matfile(filename);
+m.Properties.Writable = true;
+m.x(2, :) = [0 0 0 0];
+m.y = 'new variable';
+whos(m)</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>See Also</div>
+<div>
+<a class="see-also-link" href="../matio/loadmat.html">loadmat</a><a class="see-also-link" href="../matio/savemat.html">savemat</a><a class="see-also-link" href="../matio/whosmat.html">whosmat</a><a class="see-also-link" href="../matio/whomat.html">whomat</a><a class="see-also-link" href="../hdf5/nh5file.html">nh5file</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📚</span>Bibliography</div>
+<div>Thanks to MATIO library (http://sourceforge.net/projects/matio/).</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Version History</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>initial version</td>
+</tr>
+</table>
+</div>
+<!--Author: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Edit this page on GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

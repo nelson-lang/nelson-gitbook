@@ -26,6 +26,8 @@
 <pre class="syntax-block"><code class="language-matlab">c = calendarDuration(y, mo, d)
 c = calendarDuration(y, mo, d, h, mi, s)
 c = calendarDuration(x)
+c = calendarDuration(..., 'Format', fmt)
+c = calendarDuration(..., 'ArithmeticMethod', method)
 </code></pre>
 </div>
 <div class="section">
@@ -39,6 +41,10 @@ c = calendarDuration(x)
 <tr>
 <td class="param-name">inputs</td>
 <td>Calendar years, months, days, and optional time components, or numeric arrays.</td>
+</tr>
+<tr>
+<td class="param-name">fmt</td>
+<td>Display format: character vector or string scalar built from the letters 'yqmwdt' in that order (default 'ymdt').</td>
 </tr>
 </table>
 </div>
@@ -62,7 +68,10 @@ c = calendarDuration(x)
 <div>
     <p>Create calendar durations with month, day, and time components.</p>
     <p>Calendar durations preserve calendar semantics when added to datetimes. Month-based arithmetic clamps dates to month ends when needed.</p>
+    <p>The <b>Format</b> property selects the displayed units: 'y' years, 'q' quarters, 'm' months, 'w' weeks, 'd' days, 't' time. It must contain 'm', 'd' and 't'; a format without them is completed with a warning (for example 'ymd' becomes 'ymdt'). The default is 'ymdt', <b>calweeks</b> returns 'ymwdt' and <b>calquarters</b> returns 'qmdt'.</p>
+    <p>Concatenation and addition of calendar durations use every unit found in the operand formats.</p>
     <p>Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.</p>
+    <p><b>ArithmeticMethod</b> (set at creation, read-only) tells how months are added to a datetime: 'default' keeps the day of the month (clamped to the month end), 'endofmonth' keeps a month end at the month end and 'endofquarter' keeps a quarter end at the quarter end (30-Sep-2000 + 1 month gives 31-Oct-2000 with 'endofmonth'). Those two methods need whole months (multiples of 3 for 'endofquarter') without days or time, set the format to 'mdt' or 'qmdt' and are named in the display header. Operations keep the method of their operands when they share it, else use 'default'.</p>
   </div>
 </div>
 <div class="section">
@@ -73,6 +82,15 @@ c = calendarDuration(x)
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">c = calendarDuration(0, 1, 3)
 t = datetime(2024, 1, 31) + c</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Display format.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">c = calendarDuration(1, 5, 10, 'Format', 'yqmwdt')
+c.Format
+c.Format = 'mdt'</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div>
 </div>

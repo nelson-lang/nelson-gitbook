@@ -2,7 +2,7 @@
 
 = bvpget <ode_solvers:bvpget>
 
-Recupere une option BVP.
+Récupère une option BVP.
 
 == Syntaxe
 
@@ -11,20 +11,20 @@ Recupere une option BVP.
 
 == Description
 
-#strong[bvpget]; recupere une valeur d'une structure d'options BVP et retourne la valeur par defaut quand l'option est vide.
+#strong[bvpget]; récupère une valeur d'une structure d'options BVP et retourne la valeur par défaut quand l'option est vide.
 
  
 
 #table(
   columns: 2,
-  [Appel], [Role], 
-  [#strong[value \= \*get(options,name)];], [Retourne la valeur stockee pour #strong[name];.], 
+  [Appel], [Rôle], 
+  [#strong[value \= \*get(options,name)];], [Retourne la valeur stockée pour #strong[name];.], 
   [#strong[value \= \*get(options,name,default)];], [Retourne #strong[default]; si l option est absente ou vide.], 
 )
 
 == Exemple
 
-Exemple complet des fonctionnalites DDE et BVP ajoutees.
+Exemple complet des fonctionnalités DDE et BVP ajoutées.
 
 ``````matlab
 rootPath = modulepath('ode_solvers', 'root');

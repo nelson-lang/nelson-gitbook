@@ -11,7 +11,7 @@ Moyenne et variance normales
 == Argument d'entrée
 
 / mu: scalaire ou tableau : moyenne.
-/ sigma: scalaire non negatif ou tableau : ecart type.
+/ sigma: scalaire non négatif ou tableau : écart type.
 
 == Argument de sortie
 

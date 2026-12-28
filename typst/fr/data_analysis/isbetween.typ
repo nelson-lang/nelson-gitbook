@@ -2,7 +2,7 @@
 
 = isbetween <data_analysis:isbetween>
 
-Determine les elements compris entre des bornes inferieure et superieure.
+Détermine les éléments compris entre des bornes inférieure et supérieure.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Determine les elements compris entre des bornes inferieure et superieure.
 == Argument d'entrée
 
 / A: tableau ou table.
-/ lower, upper: bornes inferieure et superieure.
+/ lower, upper: bornes inférieure et supérieure.
 / intervalType: 'closed', 'open', 'openleft', 'openright', 'closedleft' ou 'closedright'.
 / name, value: Pour les tables, prend en charge 'DataVariables' et 'OutputFormat'.
 
@@ -23,7 +23,7 @@ Determine les elements compris entre des bornes inferieure et superieure.
 
 == Description
 
-#strong[isbetween]; renvoie true lorsque #strong[A]; est dans l'intervalle defini par #strong[lower]; et #strong[upper];. L'intervalle par defaut est ferme.
+#strong[isbetween]; renvoie true lorsque #strong[A]; est dans l'intervalle défini par #strong[lower]; et #strong[upper];. L'intervalle par défaut est fermé.
 
 
 == Exemples

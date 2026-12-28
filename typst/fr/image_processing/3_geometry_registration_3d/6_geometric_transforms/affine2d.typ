@@ -2,7 +2,7 @@
 
 = affine2d <image_processing:3_geometry_registration_3d.6_geometric_transforms.affine2d>
 
-Cree une structure de transformation affine 2-D.
+Crée une structure de transformation affine 2-D.
 
 == Syntaxe
 
@@ -11,7 +11,7 @@ Cree une structure de transformation affine 2-D.
 
 == Argument d'entrée
 
-/ T: Matrice affine 3-by-3 ou 2-by-3, finie et non singuliere, en convention vecteur ligne. La derniere colonne doit etre \[0; 0; 1\] apres expansion. Si elle est omise, la transformation identite est retournee.
+/ T: Matrice affine 3-by-3 ou 2-by-3, finie et non singulière, en convention vecteur ligne. La dernière colonne doit être \[0; 0; 1\] après expansion. Si elle est omise, la transformation identité est retournée.
 
 == Argument de sortie
 
@@ -19,7 +19,7 @@ Cree une structure de transformation affine 2-D.
 
 == Description
 
-Cree une structure de transformation affine 2-D contenant une matrice T en convention vecteur ligne. La structure peut etre passee a imwarp.
+Crée une structure de transformation affine 2-D contenant une matrice T en convention vecteur ligne. La structure peut être passée à imwarp.
 
 
 == Exemple

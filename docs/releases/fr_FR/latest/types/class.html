@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">class</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Renvoie le nom de classe d'une variable ou cree un objet nomme ancien style.</div></div>
+<div class="section syntax-section"><div class="subtitle">Renvoie le nom de classe d'une variable ou crée un objet nomme ancien style.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -45,7 +45,7 @@ obj = class(st, className)
 </tr>
 <tr>
 <td class="param-name">className</td>
-<td>un nom de classe sous forme de chaine</td>
+<td>un nom de classe sous forme de chaîne</td>
 </tr>
 </table>
 </div>
@@ -59,7 +59,7 @@ obj = class(st, className)
 </tr>
 <tr>
 <td class="param-name">name</td>
-<td>une chaine</td>
+<td>une chaîne</td>
 </tr>
 <tr>
 <td class="param-name">obj</td>
@@ -74,17 +74,17 @@ obj = class(st, className)
 <div>
     <p>
       <b>class(var)</b> renvoie le nom de classe de <b>var</b>.</p>
-    <p>Pour les tableaux sparse, <b>class</b> renvoie la classe de valeur stockee, par exemple <b>double</b> ou <b>logical</b>. Utiliser <b>issparse</b> pour tester le stockage sparse.</p>
-    <p>Pour les objets classdef valeur et handle, <b>class</b> renvoie le nom de la classe classdef, avec le paquet si necessaire.</p>
+    <p>Pour les tableaux sparse, <b>class</b> renvoie la classe de valeur stockée, par exemple <b>double</b> ou <b>logical</b>. Utiliser <b>issparse</b> pour tester le stockage sparse.</p>
+    <p>Pour les objets classdef valeur et handle, <b>class</b> renvoie le nom de la classe classdef, avec le paquet si nécessaire.</p>
     <p>
-      <b>class(st, className)</b> conserve la creation d'objets Nelson ancien style et reste independant des definitions classdef.</p>
+      <b>class(st, className)</b> conserve la création d'objets Nelson ancien style et reste independant des définitions classdef.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Renvoie le nom d'une classe integree.</div>
+<div class="example-title">Renvoie le nom d'une classe intégrée.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = 3;
 name = class(A)</code></pre>
@@ -92,7 +92,7 @@ name = class(A)</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Renvoie la classe de valeur stockee d'un tableau sparse.</div>
+<div class="example-title">Renvoie la classe de valeur stockée d'un tableau sparse.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">S = sparse([2 0 3]);
 name = class(S)
@@ -143,7 +143,7 @@ delete(h)</code></pre>
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>les tableaux sparse indiquent leur classe de valeur stockee</td>
+<td>les tableaux sparse indiquent leur classe de valeur stockée</td>
 </tr>
 </table>
 </div>

@@ -12,10 +12,10 @@ Calcule un seuil adaptatif d image.
 
 ## 📥 Argument d'entrée
 
-- I - Image d'entree.
-- sensitivity - Valeur scalaire de sensibilite. La valeur par defaut est 0.5.
-- 'ForegroundPolarity' - Polarite du premier plan, 'bright' ou 'dark'.
-- 'NeighborhoodSize' - Taille de voisinage a deux elements utilisee pour les statistiques locales.
+- I - Image d'entrée.
+- sensitivity - Valeur scalaire de sensibilité. La valeur par défaut est 0.5.
+- 'ForegroundPolarity' - Polarité du premier plan, 'bright' ou 'dark'.
+- 'NeighborhoodSize' - Taille de voisinage a deux éléments utilisée pour les statistiques locales.
 - 'Statistic' - Statistique locale : 'mean', 'gaussian' ou 'median'.
 
 ## 📤 Argument de sortie
@@ -25,7 +25,7 @@ Calcule un seuil adaptatif d image.
 ## 📄 Description
 
 
-Calcule une image de seuil local pour binarisation adaptative. Les polarites de premier plan prises en charge sont bright et dark. Les statistiques prises en charge sont mean, gaussian et median.
+Calcule une image de seuil local pour binarisation adaptative. Les polarités de premier plan prises en charge sont bright et dark. Les statistiques prises en charge sont mean, gaussian et median.
 
 ## 💡 Exemple
 

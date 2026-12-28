@@ -70,6 +70,8 @@ Y = diff(X, n, dim)
 <div>
     <p>If <b>X</b> is a vector of length <b>n</b>, result of <b>diff(X)</b> is a vector of first differences<b>X(2) - X(1), ..., X(n) - X(n-1)</b>.</p>
     <p>If <b>X</b> is a matrix, result of <b>diff(X)</b> is a matrix of column differences along the first non-singleton dimension.</p>
+    <p><b>diff(X, n)</b> applies <b>diff</b> <b>n</b> times along that dimension. When <b>n</b> is not lower than its length, the result is empty along it (other dimensions are kept). <b>diff(X, n, dim)</b> works along <b>dim</b>, which can be after the last dimension of <b>X</b> (its length is then 1).</p>
+    <p>For a datetime array, <b>diff</b> returns the elapsed time between consecutive elements as a duration array (a daylight saving time change is taken into account). For a duration array, the result keeps the display format of <b>X</b>.</p>
   </div>
 </div>
 <div class="section">
@@ -81,6 +83,14 @@ X = sin(x.^2);
 R = diff(X)</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
+<div class="example">
+<div class="example-title">Elapsed time between datetime values.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">t = datetime(2024, 10, 27, 0, 30, 0, 'TimeZone', 'Europe/Paris') + hours([0 1 2 4]);
+d = diff(t)</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
 </div>
 <div class="section">
 <div class="section-title">
@@ -100,6 +110,10 @@ R = diff(X)</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>datetime and duration inputs; an order not lower than the length gives an empty result along the dimension; any dimension after the last one.</td>
 </tr>
 </table>
 </div>

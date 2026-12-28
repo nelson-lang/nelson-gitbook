@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">spaugment</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Construit une matrice sparse augmentee pour les moindres carres.</div></div>
+<div class="section syntax-section"><div class="subtitle">Construit une matrice sparse augmentée pour les moindres carrés.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -37,11 +37,11 @@ S = spaugment(A, c)
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>matrice 2-D numerique ou logique non vide, sparse ou pleine.</td>
+<td>matrice 2-D numérique ou logique non vide, sparse ou pleine.</td>
 </tr>
 <tr>
 <td class="param-name">c</td>
-<td>facteur d'echelle du residu. Le premier element est utilise. La valeur par defaut est max(max(abs(A))) / 1000.</td>
+<td>facteur d'échelle du résidu. Le premier élément est utilisé. La valeur par défaut est max(max(abs(A))) / 1000.</td>
 </tr>
 </table>
 </div>
@@ -55,7 +55,7 @@ S = spaugment(A, c)
 </tr>
 <tr>
 <td class="param-name">S</td>
-<td>matrice sparse augmentee.</td>
+<td>matrice sparse augmentée.</td>
 </tr>
 </table>
 </div>
@@ -64,9 +64,9 @@ S = spaugment(A, c)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p><b>spaugment</b> construit la matrice sparse <b>[c * I, A; A', 0]</b>.</p>
-    <p>Cette matrice est utile pour reecrire des problemes sparse de moindres carres sous forme de systemes symetriques indefinis.</p>
-    <p>Les entrees double, single, logiques, double complexes et single complexes sont prises en charge. La sortie est sparse, et les entrees sparse numeriques single conservent la classe single.</p>
-    <p>Les valeurs nulles stockees dans <b>A</b> sparse sont ignorees par les operations sparse utilisees pour former la matrice augmentee.</p>
+    <p>Cette matrice est utile pour réécrire des problèmes sparse de moindres carrés sous forme de systèmes symétriques indéfinis.</p>
+    <p>Les entrées double, single, logiques, double complexes et single complexes sont prises en charge. La sortie est sparse, et les entrées sparse numériques single conservent la classe single.</p>
+    <p>Les valeurs nulles stockées dans <b>A</b> sparse sont ignorées par les opérations sparse utilisées pour former la matrice augmentée.</p>
   </div>
 </div>
 <div class="section">

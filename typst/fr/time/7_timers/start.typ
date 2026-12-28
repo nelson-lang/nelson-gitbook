@@ -2,7 +2,7 @@
 
 = start <time:7_timers.start>
 
-Demarrer un objet timer.
+Démarrer un objet timer.
 
 == Syntaxe
 
@@ -14,14 +14,14 @@ Demarrer un objet timer.
 
 == Description
 
-#strong[start]; demarre le timer en utilisant ses proprietes #strong[StartDelay];, #strong[ExecutionMode];, #strong[Period]; et #strong[TasksToExecute];. Le timer doit avoir une propriete #strong[TimerFcn]; non vide.
+#strong[start]; démarre le timer en utilisant ses propriétés #strong[StartDelay];, #strong[ExecutionMode];, #strong[Period]; et #strong[TasksToExecute];. Le timer doit avoir une propriété #strong[TimerFcn]; non vide.
 
- #strong[start]; retourne immediatement apres la planification du timer. Utilisez #strong[wait]; lorsque la sequence de commandes courante doit bloquer jusqu'a la fin du timer.
+ #strong[start]; retourne immédiatement après la planification du timer. Utilisez #strong[wait]; lorsque la séquence de commandes courante doit bloquer jusqu'à la fin du timer.
 
 
 == Exemples
 
-Demarrer un timer a execution unique.
+Démarrer un timer a exécution unique.
 
 ``````matlab
 t = timer('StartDelay', 0.1, ...
@@ -31,7 +31,7 @@ wait(t);
 delete(t);
 ``````
 
-Demarrer un timer repete.
+Démarrer un timer répète.
 
 ``````matlab
 t = timer('ExecutionMode', 'fixedSpacing', ...

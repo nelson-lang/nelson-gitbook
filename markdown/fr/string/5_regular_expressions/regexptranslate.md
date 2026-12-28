@@ -1,6 +1,6 @@
 # regexptranslate
 
-Traduit du texte en expression reguliere.
+Traduit du texte en expression régulière.
 
 ## 📝 Syntaxe
 
@@ -19,7 +19,7 @@ Traduit du texte en expression reguliere.
 ## 📄 Description
 
 
-<b>regexptranslate</b> echappe les caracteres speciaux ou traduit les jokers en syntaxe d'expression reguliere.
+<b>regexptranslate</b> échappe les caractères spéciaux ou traduit les jokers en syntaxe d'expression régulière.
 
 ## 💡 Exemple
 

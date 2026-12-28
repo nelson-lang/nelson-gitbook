@@ -11,26 +11,26 @@ Objet d'options pour le solveur CVODES Adams optionnel.
 
 == Description
 
-#strong[nelson.ode.options.CVODESNonstiff]; cree un objet d'options pour la valeur de solveur #strong['cvodesnonstiff']; utilisee par le workflow objet #strong[ode];.
+#strong[nelson.ode.options.CVODESNonstiff]; crée un objet d'options pour la valeur de solveur #strong['cvodesnonstiff']; utilisée par le workflow objet #strong[ode];.
 
  
 
 #table(
   columns: 3,
-  [Groupe d'options], [Noms], [Role], 
-  [Pas et tolerances], [#strong[InitialStep];, #strong[MaxStep];, #strong[MinStep];, #strong[RelTol];, #strong[AbsTol];, #strong[MaxOrder];], [Controle l'integration Adams adaptative.], 
-  [Sortie], [#strong[Refine];, #strong[OutputFcn];, #strong[OutputSelection];], [Choisit les points retournes et les callbacks de sortie optionnels.], 
-  [Algebre lineaire], [#strong[LinearSolver];, #strong[Preconditioner];], [Choisit le support dense, iteratif ou sparse disponible et le preconditionnement.], 
-  [Disponibilite], [#strong['cvodesnonstiff'];], [Utilise le backend Adams optionnel quand il est compile et active.], 
+  [Groupe d'options], [Noms], [Rôle], 
+  [Pas et tolérances], [#strong[InitialStep];, #strong[MaxStep];, #strong[MinStep];, #strong[RelTol];, #strong[AbsTol];, #strong[MaxOrder];], [Contrôle l'intégration Adams adaptative.], 
+  [Sortie], [#strong[Refine];, #strong[OutputFcn];, #strong[OutputSelection];], [Choisit les points retournés et les callbacks de sortie optionnels.], 
+  [Algèbre linéaire], [#strong[LinearSolver];, #strong[Preconditioner];], [Choisit le support dense, itératif ou sparse disponible et le preconditionnement.], 
+  [Disponibilité], [#strong['cvodesnonstiff'];], [Utilise le backend Adams optionnel quand il est compilé et active.], 
 )
- Cette valeur de solveur est disponible uniquement quand Nelson est construit avec le backend optionnel SUNDIALS. Elle utilise CVODES avec la methode Adams pour les problemes EDO standards non raides.
+ Cette valeur de solveur est disponible uniquement quand Nelson est construit avec le backend optionnel SUNDIALS. Elle utilise CVODES avec la méthode Adams pour les problèmes EDO standards non raides.
 
- Les options prises en charge incluent #strong[InitialStep];, #strong[MaxStep];, #strong[MinStep];, #strong[RelTol];, #strong[AbsTol];, #strong[Refine];, #strong[NormControl];, #strong[OutputFcn];, #strong[OutputSelection];, #strong[Vectorization];, #strong[MaxOrder];, #strong[LinearSolver]; et #strong[Preconditioner];. #strong[OutputFcn]; est appelee sur les points de sortie retournes par le backend. #strong[LinearSolver]; accepte les valeurs SUNDIALS denses, iteratives et directes creuses optionnelles quand la bibliotheque correspondante est disponible. #strong[Preconditioner]; accepte #strong['auto'];, #strong['none'];, #strong['jacobi'];, #strong['banded']; ou #strong['ilu0'];. Avec un #strong[JPattern]; creux, #strong['ilu0']; construit un preconditionneur LU incomplet creux compact sans workspace dense.
+ Les options prises en charge incluent #strong[InitialStep];, #strong[MaxStep];, #strong[MinStep];, #strong[RelTol];, #strong[AbsTol];, #strong[Refine];, #strong[NormControl];, #strong[OutputFcn];, #strong[OutputSelection];, #strong[Vectorization];, #strong[MaxOrder];, #strong[LinearSolver]; et #strong[Preconditioner];. #strong[OutputFcn]; est appelée sur les points de sortie retournés par le backend. #strong[LinearSolver]; accepte les valeurs SUNDIALS denses, iteratives et directes creuses optionnelles quand la bibliothèque correspondante est disponible. #strong[Preconditioner]; accepte #strong['auto'];, #strong['none'];, #strong['jacobi'];, #strong['banded']; ou #strong['ilu0'];. Avec un #strong[JPattern]; creux, #strong['ilu0']; construit un préconditionneur LU incomplet creux compact sans workspace dense.
 
 
 == Exemple
 
-Creer un probleme CVODES non raide.
+Créer un problème CVODES non raide.
 
 ``````matlab
 options = nelson.ode.options.CVODESNonstiff('RelTol', 1e-6);

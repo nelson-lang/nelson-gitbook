@@ -2,213 +2,215 @@
 
 = Statistiques
 
-Le module Statistiques fournit des outils pour analyser et resumer des donnees dans Nelson.
+Le module Statistiques fournit des outils pour analyser et resumer des données dans Nelson.
 
- Il comprend des fonctions pour calculer des mesures de tendance centrale, de variabilite, de correlation et des distributions de probabilites.
+ Il comprend des fonctions pour calculer des mesures de tendance centrale, de variabilité, de corrélation et des distributions de probabilités.
 
- Le module prend egalement en charge des structures avancees de synthese de donnees pour une estimation precise des quantiles, permettant une analyse statistique robuste et l'interpretation des jeux de donnees.
+ Le module prend également en charge des structures avancées de synthèse de données pour une estimation précise des quantiles, permettant une analyse statistique robuste et l'interprétation des jeux de données.
 
 == Statistiques descriptives et visualisation
 
-Fonctions pour resumer, explorer, classer et visualiser des donnees statistiques.
+Fonctions pour resumer, explorer, classer et visualiser des données statistiques.
 
 === Functions
 
 - #nlink(<statistics:1_descriptive_statistics_visualization.bootci>)[bootci]: Intervalle de confiance bootstrap.
-- #nlink(<statistics:1_descriptive_statistics_visualization.bootstrp>)[bootstrp]: Echantillonnage bootstrap.
-- #nlink(<statistics:1_descriptive_statistics_visualization.corr>)[corr]: Correlation lineaire ou de rang.
+- #nlink(<statistics:1_descriptive_statistics_visualization.bootstrp>)[bootstrp]: Échantillonnage bootstrap.
+- #nlink(<statistics:1_descriptive_statistics_visualization.corr>)[corr]: Corrélation linéaire ou de rang.
 - #nlink(<statistics:1_descriptive_statistics_visualization.corrcoef>)[corrcoef]: Coefficients de corrélation
 - #nlink(<statistics:1_descriptive_statistics_visualization.cov>)[cov]: Covariance
-- #nlink(<statistics:1_descriptive_statistics_visualization.crosstab>)[crosstab]: Tableau croise.
-- #nlink(<statistics:1_descriptive_statistics_visualization.ecdf>)[ecdf]: Fonction de repartition empirique.
-- #nlink(<statistics:1_descriptive_statistics_visualization.geomean>)[geomean]: Moyenne geometrique d'un jeu de donnees.
-- #nlink(<statistics:1_descriptive_statistics_visualization.harmmean>)[harmmean]: Moyenne harmonique d'un jeu de donnees.
+- #nlink(<statistics:1_descriptive_statistics_visualization.crosstab>)[crosstab]: Tableau croisé.
+- #nlink(<statistics:1_descriptive_statistics_visualization.ecdf>)[ecdf]: Fonction de répartition empirique.
+- #nlink(<statistics:1_descriptive_statistics_visualization.geomean>)[geomean]: Moyenne géométrique d'un jeu de données.
+- #nlink(<statistics:1_descriptive_statistics_visualization.harmmean>)[harmmean]: Moyenne harmonique d'un jeu de données.
 - #nlink(<statistics:1_descriptive_statistics_visualization.hist>)[hist]: Comptage des classes d'un histogramme.
-- #nlink(<statistics:1_descriptive_statistics_visualization.histfit>)[histfit]: Histogramme avec courbe de distribution ajustee.
+- #nlink(<statistics:1_descriptive_statistics_visualization.histfit>)[histfit]: Histogramme avec courbe de distribution ajustée.
 - #nlink(<statistics:1_descriptive_statistics_visualization.iqr>)[iqr]: Écart interquartile.
 - #nlink(<statistics:1_descriptive_statistics_visualization.jackknife>)[jackknife]: Statistiques jackknife.
 - #nlink(<statistics:1_descriptive_statistics_visualization.ksdensity>)[ksdensity]: Estimation par lissage a noyau.
-- #nlink(<statistics:1_descriptive_statistics_visualization.kurtosis>)[kurtosis]: Aplatissement d'un jeu de donnees.
-- #nlink(<statistics:1_descriptive_statistics_visualization.mad>)[mad]: Ecart absolu moyen ou median.
+- #nlink(<statistics:1_descriptive_statistics_visualization.kurtosis>)[kurtosis]: Aplatissement d'un jeu de données.
+- #nlink(<statistics:1_descriptive_statistics_visualization.mad>)[mad]: Écart absolu moyen ou median.
+- #nlink(<statistics:1_descriptive_statistics_visualization.mape>)[mape]: Erreur absolue moyenne en pourcentage.
 - #nlink(<statistics:1_descriptive_statistics_visualization.mean>)[mean]: Moyenne des éléments d'un tableau.
-- #nlink(<statistics:1_descriptive_statistics_visualization.median>)[median]: Valeur mediane des elements d'un tableau.
-- #nlink(<statistics:1_descriptive_statistics_visualization.mode>)[mode]: Valeurs les plus frequentes.
-- #nlink(<statistics:1_descriptive_statistics_visualization.moment>)[moment]: Moment centre d'un jeu de donnees.
+- #nlink(<statistics:1_descriptive_statistics_visualization.median>)[median]: Valeur médiane des éléments d'un tableau.
+- #nlink(<statistics:1_descriptive_statistics_visualization.mode>)[mode]: Valeurs les plus fréquentes.
+- #nlink(<statistics:1_descriptive_statistics_visualization.moment>)[moment]: Moment centre d'un jeu de données.
 - #nlink(<statistics:1_descriptive_statistics_visualization.nanmax>)[nanmax]: Maximum, en ignorant les valeurs NaN.
 - #nlink(<statistics:1_descriptive_statistics_visualization.nanmean>)[nanmean]: Moyenne en ignorant les valeurs NaN.
-- #nlink(<statistics:1_descriptive_statistics_visualization.nanmedian>)[nanmedian]: Mediane en ignorant les valeurs NaN.
+- #nlink(<statistics:1_descriptive_statistics_visualization.nanmedian>)[nanmedian]: Médiane en ignorant les valeurs NaN.
 - #nlink(<statistics:1_descriptive_statistics_visualization.nanmin>)[nanmin]: Minimum, en ignorant les valeurs NaN.
-- #nlink(<statistics:1_descriptive_statistics_visualization.nanstd>)[nanstd]: Ecart type en ignorant les valeurs NaN.
+- #nlink(<statistics:1_descriptive_statistics_visualization.nanstd>)[nanstd]: Écart type en ignorant les valeurs NaN.
 - #nlink(<statistics:1_descriptive_statistics_visualization.nansum>)[nansum]: Somme, en ignorant les valeurs NaN.
 - #nlink(<statistics:1_descriptive_statistics_visualization.nanvar>)[nanvar]: Variance en ignorant les valeurs NaN.
 - #nlink(<statistics:1_descriptive_statistics_visualization.prctile>)[prctile]: Percentiles d'un jeu de données.
-- #nlink(<statistics:1_descriptive_statistics_visualization.probplot>)[probplot]: Trace de probabilite.
+- #nlink(<statistics:1_descriptive_statistics_visualization.probplot>)[probplot]: Trace de probabilité.
 - #nlink(<statistics:1_descriptive_statistics_visualization.qqplot>)[qqplot]: Trace quantile-quantile.
 - #nlink(<statistics:1_descriptive_statistics_visualization.quantile>)[quantile]: Quantiles d'un jeu de données.
 - #nlink(<statistics:1_descriptive_statistics_visualization.range>)[range]: Étendue des valeurs
-- #nlink(<statistics:1_descriptive_statistics_visualization.skewness>)[skewness]: Asymetrie d'un jeu de donnees.
+- #nlink(<statistics:1_descriptive_statistics_visualization.rmse>)[rmse]: Erreur quadratique moyenne.
+- #nlink(<statistics:1_descriptive_statistics_visualization.skewness>)[skewness]: Asymétrie d'un jeu de données.
 - #nlink(<statistics:1_descriptive_statistics_visualization.std>)[std]: Écart type
-- #nlink(<statistics:1_descriptive_statistics_visualization.tabulate>)[tabulate]: Table de frequences.
+- #nlink(<statistics:1_descriptive_statistics_visualization.tabulate>)[tabulate]: Table de fréquences.
 - #nlink(<statistics:1_descriptive_statistics_visualization.tdigest>)[tdigest]: Structure de données t-digest pour une estimation précise des quantiles avec paramètres de compression configurables
 - #nlink(<statistics:1_descriptive_statistics_visualization.tiedrank>)[tiedrank]: Rangs avec moyenne pour les ex aequo.
-- #nlink(<statistics:1_descriptive_statistics_visualization.trimmean>)[trimmean]: Moyenne apres suppression des valeurs extremes.
+- #nlink(<statistics:1_descriptive_statistics_visualization.trimmean>)[trimmean]: Moyenne après suppression des valeurs extrêmes.
 - #nlink(<statistics:1_descriptive_statistics_visualization.var>)[var]: Variance
 - #nlink(<statistics:1_descriptive_statistics_visualization.zscore>)[zscore]: Scores z standardises.
 
-== Distributions de probabilites
+== Distributions de probabilités
 
-Fonctions de distribution pour densite, probabilite cumulee, probabilite inverse, ajustement, vraisemblance, tirage aleatoire et statistiques de synthese.
+Fonctions de distribution pour densité, probabilité cumulée, probabilité inverse, ajustement, vraisemblance, tirage aléatoire et statistiques de synthèse.
 
 === Functions
 
-- #nlink(<statistics:2_probability_distributions.betacdf>)[betacdf]: Fonction de repartition beta
-- #nlink(<statistics:2_probability_distributions.betafit>)[betafit]: Estimation des parametres beta
-- #nlink(<statistics:2_probability_distributions.betainv>)[betainv]: Fonction de repartition inverse beta
+- #nlink(<statistics:2_probability_distributions.betacdf>)[betacdf]: Fonction de répartition beta
+- #nlink(<statistics:2_probability_distributions.betafit>)[betafit]: Estimation des paramètres beta
+- #nlink(<statistics:2_probability_distributions.betainv>)[betainv]: Fonction de répartition inverse beta
 - #nlink(<statistics:2_probability_distributions.betalike>)[betalike]: Oppose de la log-vraisemblance beta
-- #nlink(<statistics:2_probability_distributions.betapdf>)[betapdf]: Densite de probabilite beta
-- #nlink(<statistics:2_probability_distributions.betarnd>)[betarnd]: Nombres aleatoires beta
+- #nlink(<statistics:2_probability_distributions.betapdf>)[betapdf]: Densité de probabilité beta
+- #nlink(<statistics:2_probability_distributions.betarnd>)[betarnd]: Nombres aléatoires beta
 - #nlink(<statistics:2_probability_distributions.betastat>)[betastat]: Moyenne et variance beta
-- #nlink(<statistics:2_probability_distributions.binocdf>)[binocdf]: Fonction de repartition binomiale
-- #nlink(<statistics:2_probability_distributions.binofit>)[binofit]: Estimation de probabilite binomiale
-- #nlink(<statistics:2_probability_distributions.binoinv>)[binoinv]: Fonction de repartition inverse binomiale
+- #nlink(<statistics:2_probability_distributions.binocdf>)[binocdf]: Fonction de répartition binomiale
+- #nlink(<statistics:2_probability_distributions.binofit>)[binofit]: Estimation de probabilité binomiale
+- #nlink(<statistics:2_probability_distributions.binoinv>)[binoinv]: Fonction de répartition inverse binomiale
 - #nlink(<statistics:2_probability_distributions.binolike>)[binolike]: Oppose de la log-vraisemblance binomiale
 - #nlink(<statistics:2_probability_distributions.binopdf>)[binopdf]: Fonction de masse binomiale
-- #nlink(<statistics:2_probability_distributions.binornd>)[binornd]: Nombres aleatoires binomiaux
+- #nlink(<statistics:2_probability_distributions.binornd>)[binornd]: Nombres aléatoires binomiaux
 - #nlink(<statistics:2_probability_distributions.binostat>)[binostat]: Moyenne et variance binomiales
-- #nlink(<statistics:2_probability_distributions.chi2cdf>)[chi2cdf]: Fonction de repartition chi-square
-- #nlink(<statistics:2_probability_distributions.chi2inv>)[chi2inv]: Inverse de la fonction de repartition chi-square
-- #nlink(<statistics:2_probability_distributions.chi2pdf>)[chi2pdf]: Densite de probabilite chi-square
-- #nlink(<statistics:2_probability_distributions.chi2rnd>)[chi2rnd]: Nombres aleatoires khi deux
+- #nlink(<statistics:2_probability_distributions.chi2cdf>)[chi2cdf]: Fonction de répartition chi-square
+- #nlink(<statistics:2_probability_distributions.chi2inv>)[chi2inv]: Inverse de la fonction de répartition chi-square
+- #nlink(<statistics:2_probability_distributions.chi2pdf>)[chi2pdf]: Densité de probabilité chi-square
+- #nlink(<statistics:2_probability_distributions.chi2rnd>)[chi2rnd]: Nombres aléatoires khi deux
 - #nlink(<statistics:2_probability_distributions.chi2stat>)[chi2stat]: Moyenne et variance du khi deux
-- #nlink(<statistics:2_probability_distributions.evcdf>)[evcdf]: Fonction de repartition de la loi extreme value
-- #nlink(<statistics:2_probability_distributions.evfit>)[evfit]: Estimation des parametres de la loi extreme value
-- #nlink(<statistics:2_probability_distributions.evinv>)[evinv]: Inverse de la fonction de repartition de la loi extreme value
-- #nlink(<statistics:2_probability_distributions.evlike>)[evlike]: Oppose de la log-vraisemblance de la loi extreme value
-- #nlink(<statistics:2_probability_distributions.evpdf>)[evpdf]: Fonction de densite de la loi extreme value
-- #nlink(<statistics:2_probability_distributions.evrnd>)[evrnd]: Nombres aleatoires de loi extreme value
-- #nlink(<statistics:2_probability_distributions.evstat>)[evstat]: Moyenne et variance de la loi extreme value
-- #nlink(<statistics:2_probability_distributions.expcdf>)[expcdf]: Fonction de repartition exponentielle
+- #nlink(<statistics:2_probability_distributions.evcdf>)[evcdf]: Fonction de répartition de la loi extrême value
+- #nlink(<statistics:2_probability_distributions.evfit>)[evfit]: Estimation des paramètres de la loi extrême value
+- #nlink(<statistics:2_probability_distributions.evinv>)[evinv]: Inverse de la fonction de répartition de la loi extrême value
+- #nlink(<statistics:2_probability_distributions.evlike>)[evlike]: Oppose de la log-vraisemblance de la loi extrême value
+- #nlink(<statistics:2_probability_distributions.evpdf>)[evpdf]: Fonction de densité de la loi extrême value
+- #nlink(<statistics:2_probability_distributions.evrnd>)[evrnd]: Nombres aléatoires de loi extrême value
+- #nlink(<statistics:2_probability_distributions.evstat>)[evstat]: Moyenne et variance de la loi extrême value
+- #nlink(<statistics:2_probability_distributions.expcdf>)[expcdf]: Fonction de répartition exponentielle
 - #nlink(<statistics:2_probability_distributions.expfit>)[expfit]: Estimation de la moyenne exponentielle
-- #nlink(<statistics:2_probability_distributions.expinv>)[expinv]: Fonction de repartition inverse exponentielle
+- #nlink(<statistics:2_probability_distributions.expinv>)[expinv]: Fonction de répartition inverse exponentielle
 - #nlink(<statistics:2_probability_distributions.explike>)[explike]: Oppose de la log-vraisemblance exponentielle
-- #nlink(<statistics:2_probability_distributions.exppdf>)[exppdf]: Densite de probabilite exponentielle
-- #nlink(<statistics:2_probability_distributions.exprnd>)[exprnd]: Nombres aleatoires exponentiels
+- #nlink(<statistics:2_probability_distributions.exppdf>)[exppdf]: Densité de probabilité exponentielle
+- #nlink(<statistics:2_probability_distributions.exprnd>)[exprnd]: Nombres aléatoires exponentiels
 - #nlink(<statistics:2_probability_distributions.expstat>)[expstat]: Moyenne et variance exponentielles
-- #nlink(<statistics:2_probability_distributions.fcdf>)[fcdf]: Fonction de repartition F
-- #nlink(<statistics:2_probability_distributions.finv>)[finv]: Fonction de repartition inverse F
-- #nlink(<statistics:2_probability_distributions.fpdf>)[fpdf]: Densite de probabilite F
-- #nlink(<statistics:2_probability_distributions.frnd>)[frnd]: Nombres aleatoires F
+- #nlink(<statistics:2_probability_distributions.fcdf>)[fcdf]: Fonction de répartition F
+- #nlink(<statistics:2_probability_distributions.finv>)[finv]: Fonction de répartition inverse F
+- #nlink(<statistics:2_probability_distributions.fpdf>)[fpdf]: Densité de probabilité F
+- #nlink(<statistics:2_probability_distributions.frnd>)[frnd]: Nombres aléatoires F
 - #nlink(<statistics:2_probability_distributions.fstat>)[fstat]: Moyenne et variance F
-- #nlink(<statistics:2_probability_distributions.gamcdf>)[gamcdf]: Fonction de repartition gamma
-- #nlink(<statistics:2_probability_distributions.gamfit>)[gamfit]: Estimations des parametres gamma
-- #nlink(<statistics:2_probability_distributions.gaminv>)[gaminv]: Fonction de repartition inverse gamma
-- #nlink(<statistics:2_probability_distributions.gamlike>)[gamlike]: Log-vraisemblance negative gamma
-- #nlink(<statistics:2_probability_distributions.gampdf>)[gampdf]: Densite de probabilite gamma
-- #nlink(<statistics:2_probability_distributions.gamrnd>)[gamrnd]: Nombres aleatoires gamma
+- #nlink(<statistics:2_probability_distributions.gamcdf>)[gamcdf]: Fonction de répartition gamma
+- #nlink(<statistics:2_probability_distributions.gamfit>)[gamfit]: Estimations des paramètres gamma
+- #nlink(<statistics:2_probability_distributions.gaminv>)[gaminv]: Fonction de répartition inverse gamma
+- #nlink(<statistics:2_probability_distributions.gamlike>)[gamlike]: Log-vraisemblance négative gamma
+- #nlink(<statistics:2_probability_distributions.gampdf>)[gampdf]: Densité de probabilité gamma
+- #nlink(<statistics:2_probability_distributions.gamrnd>)[gamrnd]: Nombres aléatoires gamma
 - #nlink(<statistics:2_probability_distributions.gamstat>)[gamstat]: Moyenne et variance gamma
-- #nlink(<statistics:2_probability_distributions.geocdf>)[geocdf]: Fonction de repartition geometrique
-- #nlink(<statistics:2_probability_distributions.geofit>)[geofit]: Estimation de probabilite geometrique
-- #nlink(<statistics:2_probability_distributions.geoinv>)[geoinv]: Inverse de la fonction de repartition geometrique
-- #nlink(<statistics:2_probability_distributions.geolike>)[geolike]: Oppose de la log-vraisemblance geometrique
-- #nlink(<statistics:2_probability_distributions.geopdf>)[geopdf]: Probabilite de la loi geometrique
-- #nlink(<statistics:2_probability_distributions.geornd>)[geornd]: Nombres aleatoires geometriques
-- #nlink(<statistics:2_probability_distributions.geostat>)[geostat]: Moyenne et variance geometriques
-- #nlink(<statistics:2_probability_distributions.gevcdf>)[gevcdf]: Fonction de repartition de loi extreme generalisee
-- #nlink(<statistics:2_probability_distributions.gevfit>)[gevfit]: Estimation des parametres de la loi extreme generalisee
-- #nlink(<statistics:2_probability_distributions.gevinv>)[gevinv]: Inverse de repartition de loi extreme generalisee
-- #nlink(<statistics:2_probability_distributions.gevlike>)[gevlike]: Oppose de la log-vraisemblance de la loi extreme generalisee
-- #nlink(<statistics:2_probability_distributions.gevpdf>)[gevpdf]: Densite de probabilite de loi extreme generalisee
-- #nlink(<statistics:2_probability_distributions.gevrnd>)[gevrnd]: Nombres aleatoires de loi extreme generalisee
-- #nlink(<statistics:2_probability_distributions.gevstat>)[gevstat]: Moyenne et variance de loi extreme generalisee
-- #nlink(<statistics:2_probability_distributions.logncdf>)[logncdf]: Fonction de repartition lognormale
-- #nlink(<statistics:2_probability_distributions.lognfit>)[lognfit]: Estimations des parametres lognormaux
-- #nlink(<statistics:2_probability_distributions.logninv>)[logninv]: Inverse de repartition lognormale
-- #nlink(<statistics:2_probability_distributions.lognlike>)[lognlike]: Log-vraisemblance negative lognormale
-- #nlink(<statistics:2_probability_distributions.lognpdf>)[lognpdf]: Densite de probabilite lognormale
-- #nlink(<statistics:2_probability_distributions.lognrnd>)[lognrnd]: Nombres aleatoires lognormaux
+- #nlink(<statistics:2_probability_distributions.geocdf>)[geocdf]: Fonction de répartition géométrique
+- #nlink(<statistics:2_probability_distributions.geofit>)[geofit]: Estimation de probabilité géométrique
+- #nlink(<statistics:2_probability_distributions.geoinv>)[geoinv]: Inverse de la fonction de répartition géométrique
+- #nlink(<statistics:2_probability_distributions.geolike>)[geolike]: Oppose de la log-vraisemblance géométrique
+- #nlink(<statistics:2_probability_distributions.geopdf>)[geopdf]: Probabilité de la loi géométrique
+- #nlink(<statistics:2_probability_distributions.geornd>)[geornd]: Nombres aléatoires géométriques
+- #nlink(<statistics:2_probability_distributions.geostat>)[geostat]: Moyenne et variance géométriques
+- #nlink(<statistics:2_probability_distributions.gevcdf>)[gevcdf]: Fonction de répartition de loi extrême généralisée
+- #nlink(<statistics:2_probability_distributions.gevfit>)[gevfit]: Estimation des paramètres de la loi extrême généralisée
+- #nlink(<statistics:2_probability_distributions.gevinv>)[gevinv]: Inverse de répartition de loi extrême généralisée
+- #nlink(<statistics:2_probability_distributions.gevlike>)[gevlike]: Oppose de la log-vraisemblance de la loi extrême généralisée
+- #nlink(<statistics:2_probability_distributions.gevpdf>)[gevpdf]: Densité de probabilité de loi extrême généralisée
+- #nlink(<statistics:2_probability_distributions.gevrnd>)[gevrnd]: Nombres aléatoires de loi extrême généralisée
+- #nlink(<statistics:2_probability_distributions.gevstat>)[gevstat]: Moyenne et variance de loi extrême généralisée
+- #nlink(<statistics:2_probability_distributions.logncdf>)[logncdf]: Fonction de répartition lognormale
+- #nlink(<statistics:2_probability_distributions.lognfit>)[lognfit]: Estimations des paramètres lognormaux
+- #nlink(<statistics:2_probability_distributions.logninv>)[logninv]: Inverse de répartition lognormale
+- #nlink(<statistics:2_probability_distributions.lognlike>)[lognlike]: Log-vraisemblance négative lognormale
+- #nlink(<statistics:2_probability_distributions.lognpdf>)[lognpdf]: Densité de probabilité lognormale
+- #nlink(<statistics:2_probability_distributions.lognrnd>)[lognrnd]: Nombres aléatoires lognormaux
 - #nlink(<statistics:2_probability_distributions.lognstat>)[lognstat]: Moyenne et variance lognormales
-- #nlink(<statistics:2_probability_distributions.nbincdf>)[nbincdf]: Fonction de repartition binomiale negative
-- #nlink(<statistics:2_probability_distributions.nbinfit>)[nbinfit]: Estimation des parametres binomiaux negatifs
-- #nlink(<statistics:2_probability_distributions.nbininv>)[nbininv]: Inverse de repartition binomiale negative
-- #nlink(<statistics:2_probability_distributions.nbinlike>)[nbinlike]: Oppose de la log-vraisemblance binomiale negative
-- #nlink(<statistics:2_probability_distributions.nbinpdf>)[nbinpdf]: Probabilites binomiales negatives
-- #nlink(<statistics:2_probability_distributions.nbinrnd>)[nbinrnd]: Nombres aleatoires binomiaux negatifs
-- #nlink(<statistics:2_probability_distributions.nbinstat>)[nbinstat]: Moyenne et variance binomiales negatives
-- #nlink(<statistics:2_probability_distributions.normcdf>)[normcdf]: Fonction de repartition normale
-- #nlink(<statistics:2_probability_distributions.normfit>)[normfit]: Estimation de la moyenne et de l'ecart type normaux
-- #nlink(<statistics:2_probability_distributions.norminv>)[norminv]: Inverse de la fonction de repartition normale
+- #nlink(<statistics:2_probability_distributions.nbincdf>)[nbincdf]: Fonction de répartition binomiale négative
+- #nlink(<statistics:2_probability_distributions.nbinfit>)[nbinfit]: Estimation des paramètres binomiaux négatifs
+- #nlink(<statistics:2_probability_distributions.nbininv>)[nbininv]: Inverse de répartition binomiale négative
+- #nlink(<statistics:2_probability_distributions.nbinlike>)[nbinlike]: Oppose de la log-vraisemblance binomiale négative
+- #nlink(<statistics:2_probability_distributions.nbinpdf>)[nbinpdf]: Probabilités binomiales négatives
+- #nlink(<statistics:2_probability_distributions.nbinrnd>)[nbinrnd]: Nombres aléatoires binomiaux négatifs
+- #nlink(<statistics:2_probability_distributions.nbinstat>)[nbinstat]: Moyenne et variance binomiales négatives
+- #nlink(<statistics:2_probability_distributions.normcdf>)[normcdf]: Fonction de répartition normale
+- #nlink(<statistics:2_probability_distributions.normfit>)[normfit]: Estimation de la moyenne et de l'écart type normaux
+- #nlink(<statistics:2_probability_distributions.norminv>)[norminv]: Inverse de la fonction de répartition normale
 - #nlink(<statistics:2_probability_distributions.normlike>)[normlike]: Oppose de la log-vraisemblance normale
 - #nlink(<statistics:2_probability_distributions.normpdf>)[normpdf]: Densité de probabilité normale
-- #nlink(<statistics:2_probability_distributions.normrnd>)[normrnd]: Nombres aleatoires normaux
+- #nlink(<statistics:2_probability_distributions.normrnd>)[normrnd]: Nombres aléatoires normaux
 - #nlink(<statistics:2_probability_distributions.normstat>)[normstat]: Moyenne et variance normales
-- #nlink(<statistics:2_probability_distributions.poisscdf>)[poisscdf]: Fonction de repartition de Poisson
+- #nlink(<statistics:2_probability_distributions.poisscdf>)[poisscdf]: Fonction de répartition de Poisson
 - #nlink(<statistics:2_probability_distributions.poissfit>)[poissfit]: Estimation du taux de Poisson
-- #nlink(<statistics:2_probability_distributions.poissinv>)[poissinv]: Fonction de repartition inverse de Poisson
+- #nlink(<statistics:2_probability_distributions.poissinv>)[poissinv]: Fonction de répartition inverse de Poisson
 - #nlink(<statistics:2_probability_distributions.poisslike>)[poisslike]: Oppose de la log-vraisemblance de Poisson
 - #nlink(<statistics:2_probability_distributions.poisspdf>)[poisspdf]: Fonction de masse de Poisson
-- #nlink(<statistics:2_probability_distributions.poissrnd>)[poissrnd]: Nombres aleatoires de Poisson
+- #nlink(<statistics:2_probability_distributions.poissrnd>)[poissrnd]: Nombres aléatoires de Poisson
 - #nlink(<statistics:2_probability_distributions.poissstat>)[poissstat]: Moyenne et variance Poisson
-- #nlink(<statistics:2_probability_distributions.randsample>)[randsample]: Echantillon aleatoire depuis une population.
-- #nlink(<statistics:2_probability_distributions.raylcdf>)[raylcdf]: Fonction de repartition Rayleigh
-- #nlink(<statistics:2_probability_distributions.raylfit>)[raylfit]: Estimation de l'echelle Rayleigh
-- #nlink(<statistics:2_probability_distributions.raylinv>)[raylinv]: Inverse de repartition Rayleigh
-- #nlink(<statistics:2_probability_distributions.rayllike>)[rayllike]: Log-vraisemblance negative Rayleigh
-- #nlink(<statistics:2_probability_distributions.raylpdf>)[raylpdf]: Densite de probabilite Rayleigh
-- #nlink(<statistics:2_probability_distributions.raylrnd>)[raylrnd]: Nombres aleatoires Rayleigh
+- #nlink(<statistics:2_probability_distributions.randsample>)[randsample]: Échantillon aléatoire depuis une population.
+- #nlink(<statistics:2_probability_distributions.raylcdf>)[raylcdf]: Fonction de répartition Rayleigh
+- #nlink(<statistics:2_probability_distributions.raylfit>)[raylfit]: Estimation de l'échelle Rayleigh
+- #nlink(<statistics:2_probability_distributions.raylinv>)[raylinv]: Inverse de répartition Rayleigh
+- #nlink(<statistics:2_probability_distributions.rayllike>)[rayllike]: Log-vraisemblance négative Rayleigh
+- #nlink(<statistics:2_probability_distributions.raylpdf>)[raylpdf]: Densité de probabilité Rayleigh
+- #nlink(<statistics:2_probability_distributions.raylrnd>)[raylrnd]: Nombres aléatoires Rayleigh
 - #nlink(<statistics:2_probability_distributions.raylstat>)[raylstat]: Moyenne et variance Rayleigh
-- #nlink(<statistics:2_probability_distributions.tcdf>)[tcdf]: Fonction de repartition de Student t
-- #nlink(<statistics:2_probability_distributions.tinv>)[tinv]: Fonction de repartition inverse de Student t
-- #nlink(<statistics:2_probability_distributions.tpdf>)[tpdf]: Densite de probabilite de Student t
-- #nlink(<statistics:2_probability_distributions.trnd>)[trnd]: Nombres aleatoires Student t
+- #nlink(<statistics:2_probability_distributions.tcdf>)[tcdf]: Fonction de répartition de Student t
+- #nlink(<statistics:2_probability_distributions.tinv>)[tinv]: Fonction de répartition inverse de Student t
+- #nlink(<statistics:2_probability_distributions.tpdf>)[tpdf]: Densité de probabilité de Student t
+- #nlink(<statistics:2_probability_distributions.trnd>)[trnd]: Nombres aléatoires Student t
 - #nlink(<statistics:2_probability_distributions.tstat>)[tstat]: Moyenne et variance Student t
-- #nlink(<statistics:2_probability_distributions.unidcdf>)[unidcdf]: Fonction de repartition uniforme discrete
+- #nlink(<statistics:2_probability_distributions.unidcdf>)[unidcdf]: Fonction de répartition uniforme discrète
 - #nlink(<statistics:2_probability_distributions.unidfit>)[unidfit]: Estimation du maximum uniforme discret
-- #nlink(<statistics:2_probability_distributions.unidinv>)[unidinv]: Inverse de repartition uniforme discrete
-- #nlink(<statistics:2_probability_distributions.unidlike>)[unidlike]: Oppose de la log-vraisemblance uniforme discrete
-- #nlink(<statistics:2_probability_distributions.unidpdf>)[unidpdf]: Probabilites de loi uniforme discrete
-- #nlink(<statistics:2_probability_distributions.unidrnd>)[unidrnd]: Nombres aleatoires uniformes discrets
-- #nlink(<statistics:2_probability_distributions.unidstat>)[unidstat]: Moyenne et variance uniformes discretes
-- #nlink(<statistics:2_probability_distributions.unifcdf>)[unifcdf]: Fonction de repartition uniforme continue
-- #nlink(<statistics:2_probability_distributions.unifinv>)[unifinv]: Fonction de repartition inverse uniforme continue
-- #nlink(<statistics:2_probability_distributions.unifit>)[unifit]: Estimations des parametres uniformes continus
+- #nlink(<statistics:2_probability_distributions.unidinv>)[unidinv]: Inverse de répartition uniforme discrète
+- #nlink(<statistics:2_probability_distributions.unidlike>)[unidlike]: Oppose de la log-vraisemblance uniforme discrète
+- #nlink(<statistics:2_probability_distributions.unidpdf>)[unidpdf]: Probabilités de loi uniforme discrète
+- #nlink(<statistics:2_probability_distributions.unidrnd>)[unidrnd]: Nombres aléatoires uniformes discrets
+- #nlink(<statistics:2_probability_distributions.unidstat>)[unidstat]: Moyenne et variance uniformes discrètes
+- #nlink(<statistics:2_probability_distributions.unifcdf>)[unifcdf]: Fonction de répartition uniforme continue
+- #nlink(<statistics:2_probability_distributions.unifinv>)[unifinv]: Fonction de répartition inverse uniforme continue
+- #nlink(<statistics:2_probability_distributions.unifit>)[unifit]: Estimations des paramètres uniformes continus
 - #nlink(<statistics:2_probability_distributions.uniflike>)[uniflike]: Oppose de la log-vraisemblance uniforme continue
-- #nlink(<statistics:2_probability_distributions.unifpdf>)[unifpdf]: Densite de probabilite uniforme continue
-- #nlink(<statistics:2_probability_distributions.unifrnd>)[unifrnd]: Nombres aleatoires uniformes continus
+- #nlink(<statistics:2_probability_distributions.unifpdf>)[unifpdf]: Densité de probabilité uniforme continue
+- #nlink(<statistics:2_probability_distributions.unifrnd>)[unifrnd]: Nombres aléatoires uniformes continus
 - #nlink(<statistics:2_probability_distributions.unifstat>)[unifstat]: Moyenne et variance uniformes continues
-- #nlink(<statistics:2_probability_distributions.wblcdf>)[wblcdf]: Fonction de repartition Weibull
-- #nlink(<statistics:2_probability_distributions.wblfit>)[wblfit]: Estimation des parametres de la loi Weibull
-- #nlink(<statistics:2_probability_distributions.wblinv>)[wblinv]: Inverse de la fonction de repartition Weibull
+- #nlink(<statistics:2_probability_distributions.wblcdf>)[wblcdf]: Fonction de répartition Weibull
+- #nlink(<statistics:2_probability_distributions.wblfit>)[wblfit]: Estimation des paramètres de la loi Weibull
+- #nlink(<statistics:2_probability_distributions.wblinv>)[wblinv]: Inverse de la fonction de répartition Weibull
 - #nlink(<statistics:2_probability_distributions.wbllike>)[wbllike]: Oppose de la log-vraisemblance de la loi Weibull
-- #nlink(<statistics:2_probability_distributions.wblpdf>)[wblpdf]: Densite de probabilite Weibull
-- #nlink(<statistics:2_probability_distributions.wblrnd>)[wblrnd]: Nombres aleatoires Weibull
+- #nlink(<statistics:2_probability_distributions.wblpdf>)[wblpdf]: Densité de probabilité Weibull
+- #nlink(<statistics:2_probability_distributions.wblrnd>)[wblrnd]: Nombres aléatoires Weibull
 - #nlink(<statistics:2_probability_distributions.wblstat>)[wblstat]: Moyenne et variance Weibull
 
-== Tests d hypotheses
+== Tests d hypothèses
 
-Tests statistiques pour ajustement de distribution, position, variance, rangs, independance et comparaisons.
+Tests statistiques pour ajustement de distribution, position, variance, rangs, indépendance et comparaisons.
 
 === Functions
 
 - #nlink(<statistics:3_hypothesis_tests.adtest>)[adtest]: Test d'adequation d'Anderson-Darling.
-- #nlink(<statistics:3_hypothesis_tests.ansaribradley>)[ansaribradley]: Test d'Ansari-Bradley pour dispersion egale.
-- #nlink(<statistics:3_hypothesis_tests.chi2gof>)[chi2gof]: Test d'adequation du chi-carre.
+- #nlink(<statistics:3_hypothesis_tests.ansaribradley>)[ansaribradley]: Test d'Ansari-Bradley pour dispersion égale.
+- #nlink(<statistics:3_hypothesis_tests.chi2gof>)[chi2gof]: Test d'adequation du chi-carré.
 - #nlink(<statistics:3_hypothesis_tests.fishertest>)[fishertest]: Test exact de Fisher pour un tableau 2 par 2.
-- #nlink(<statistics:3_hypothesis_tests.friedman>)[friedman]: Test de Friedman pour donnees en blocs.
-- #nlink(<statistics:3_hypothesis_tests.fsrftest>)[fsrftest]: Classement des predicteurs avec des tests F de regression univaries.
-- #nlink(<statistics:3_hypothesis_tests.jbtest>)[jbtest]: Test de normalite de Jarque-Bera.
+- #nlink(<statistics:3_hypothesis_tests.friedman>)[friedman]: Test de Friedman pour données en blocs.
+- #nlink(<statistics:3_hypothesis_tests.fsrftest>)[fsrftest]: Classement des prédicteurs avec des tests F de régression univaries.
+- #nlink(<statistics:3_hypothesis_tests.jbtest>)[jbtest]: Test de normalité de Jarque-Bera.
 - #nlink(<statistics:3_hypothesis_tests.kruskalwallis>)[kruskalwallis]: Analyse de variance de Kruskal-Wallis par rangs.
-- #nlink(<statistics:3_hypothesis_tests.kstest>)[kstest]: Test de Kolmogorov-Smirnov a un echantillon
-- #nlink(<statistics:3_hypothesis_tests.kstest2>)[kstest2]: Test de Kolmogorov-Smirnov a deux echantillons
+- #nlink(<statistics:3_hypothesis_tests.kstest>)[kstest]: Test de Kolmogorov-Smirnov a un échantillon
+- #nlink(<statistics:3_hypothesis_tests.kstest2>)[kstest2]: Test de Kolmogorov-Smirnov a deux échantillons
 - #nlink(<statistics:3_hypothesis_tests.lillietest>)[lillietest]: Test d'adequation de Lilliefors.
 - #nlink(<statistics:3_hypothesis_tests.ranksum>)[ranksum]: Test de somme des rangs de Wilcoxon.
 - #nlink(<statistics:3_hypothesis_tests.runstest>)[runstest]: Test des runs pour le hasard.
 - #nlink(<statistics:3_hypothesis_tests.signrank>)[signrank]: Test des rangs signes de Wilcoxon.
 - #nlink(<statistics:3_hypothesis_tests.signtest>)[signtest]: Test des signes.
-- #nlink(<statistics:3_hypothesis_tests.ttest>)[ttest]: Test t a un echantillon ou apparie
-- #nlink(<statistics:3_hypothesis_tests.ttest2>)[ttest2]: Test t a deux echantillons
+- #nlink(<statistics:3_hypothesis_tests.ttest>)[ttest]: Test t a un échantillon ou apparie
+- #nlink(<statistics:3_hypothesis_tests.ttest2>)[ttest2]: Test t a deux échantillons
 - #nlink(<statistics:3_hypothesis_tests.vartest>)[vartest]: Test du chi-square pour une variance
-- #nlink(<statistics:3_hypothesis_tests.vartest2>)[vartest2]: Test F pour egalite des variances
-- #nlink(<statistics:3_hypothesis_tests.ztest>)[ztest]: Test z pour une moyenne avec ecart type connu
+- #nlink(<statistics:3_hypothesis_tests.vartest2>)[vartest2]: Test F pour égalité des variances
+- #nlink(<statistics:3_hypothesis_tests.ztest>)[ztest]: Test z pour une moyenne avec écart type connu
 
 == ANOVA
 
@@ -219,124 +221,124 @@ Fonctions d analyse de variance.
 - #nlink(<statistics:4_anova.anova1>)[anova1]: Analyse de variance a un facteur.
 - #nlink(<statistics:4_anova.anova2>)[anova2]: Analyse de variance a deux facteurs.
 
-== Regression
+== Régression
 
-Fonctions de regression, correlation et prediction supervisee.
+Fonctions de régression, corrélation et prédiction supervisée.
 
 === Functions
 
-- #nlink(<statistics:5_regression.GeneralizedLinearModel>)[GeneralizedLinearModel]: Modele de regression lineaire generalisee.
-- #nlink(<statistics:5_regression.LinearModel>)[LinearModel]: Modele de regression lineaire.
-- #nlink(<statistics:5_regression.RegressionEnsemble>)[RegressionEnsemble]: Modele d'ensemble pour la regression.
-- #nlink(<statistics:5_regression.RegressionSVM>)[RegressionSVM]: Modele de regression par machine a vecteurs de support.
-- #nlink(<statistics:5_regression.RegressionTree>)[RegressionTree]: Modele d'arbre de regression.
-- #nlink(<statistics:5_regression.canoncorr>)[canoncorr]: Analyse de correlation canonique.
-- #nlink(<statistics:5_regression.compact>)[compact]: Retourne un modele predictif compact.
-- #nlink(<statistics:5_regression.fitensemble>)[fitensemble]: Ajuste un modele d'ensemble avec la syntaxe historique.
-- #nlink(<statistics:5_regression.fitglm>)[fitglm]: Ajuste un modele de regression lineaire generalise.
-- #nlink(<statistics:5_regression.fitlm>)[fitlm]: Ajuste un modele de regression lineaire.
-- #nlink(<statistics:5_regression.fitrensemble>)[fitrensemble]: Ajuste un modele de regression d'ensemble.
-- #nlink(<statistics:5_regression.fitrknn>)[fitrknn]: Ajuste un modele de regression par k plus proches voisins.
-- #nlink(<statistics:5_regression.fitrsvm>)[fitrsvm]: Ajuste un modele de regression par machine a vecteurs de support.
-- #nlink(<statistics:5_regression.fitrtree>)[fitrtree]: Ajuste un arbre de regression.
-- #nlink(<statistics:5_regression.lasso>)[lasso]: Regularisation lasso et elastic net pour modeles lineaires.
-- #nlink(<statistics:5_regression.partialcorr>)[partialcorr]: Coefficients de correlation partielle lineaire ou de rang.
-- #nlink(<statistics:5_regression.partialcorri>)[partialcorri]: Coefficients de correlation partielle ajustes sur des variables internes.
+- #nlink(<statistics:5_regression.GeneralizedLinearModel>)[GeneralizedLinearModel]: Modèle de régression linéaire généralisée.
+- #nlink(<statistics:5_regression.LinearModel>)[LinearModel]: Modèle de régression linéaire.
+- #nlink(<statistics:5_regression.RegressionEnsemble>)[RegressionEnsemble]: Modèle d'ensemble pour la régression.
+- #nlink(<statistics:5_regression.RegressionSVM>)[RegressionSVM]: Modèle de régression par machine a vecteurs de support.
+- #nlink(<statistics:5_regression.RegressionTree>)[RegressionTree]: Modèle d'arbre de régression.
+- #nlink(<statistics:5_regression.canoncorr>)[canoncorr]: Analyse de corrélation canonique.
+- #nlink(<statistics:5_regression.compact>)[compact]: Retourne un modèle predictif compact.
+- #nlink(<statistics:5_regression.fitensemble>)[fitensemble]: Ajuste un modèle d'ensemble avec la syntaxe historique.
+- #nlink(<statistics:5_regression.fitglm>)[fitglm]: Ajuste un modèle de régression linéaire generalise.
+- #nlink(<statistics:5_regression.fitlm>)[fitlm]: Ajuste un modèle de régression linéaire.
+- #nlink(<statistics:5_regression.fitrensemble>)[fitrensemble]: Ajuste un modèle de régression d'ensemble.
+- #nlink(<statistics:5_regression.fitrknn>)[fitrknn]: Ajuste un modèle de régression par k plus proches voisins.
+- #nlink(<statistics:5_regression.fitrsvm>)[fitrsvm]: Ajuste un modèle de régression par machine a vecteurs de support.
+- #nlink(<statistics:5_regression.fitrtree>)[fitrtree]: Ajuste un arbre de régression.
+- #nlink(<statistics:5_regression.lasso>)[lasso]: Régularisation lasso et elastic net pour modèles linéaires.
+- #nlink(<statistics:5_regression.partialcorr>)[partialcorr]: Coefficients de corrélation partielle linéaire ou de rang.
+- #nlink(<statistics:5_regression.partialcorri>)[partialcorri]: Coefficients de corrélation partielle ajustés sur des variables internes.
 - #nlink(<statistics:5_regression.predict>)[predict]: Prédire des réponses ou des étiquettes de classe à partir d'un modèle ajusté.
-- #nlink(<statistics:5_regression.regress>)[regress]: Regression lineaire multiple.
-- #nlink(<statistics:5_regression.regstats>)[regstats]: Statistiques de diagnostic de regression.
-- #nlink(<statistics:5_regression.ridge>)[ridge]: Regression ridge.
-- #nlink(<statistics:5_regression.robustfit>)[robustfit]: Regression lineaire robuste.
+- #nlink(<statistics:5_regression.regress>)[regress]: Régression linéaire multiple.
+- #nlink(<statistics:5_regression.regstats>)[regstats]: Statistiques de diagnostic de régression.
+- #nlink(<statistics:5_regression.ridge>)[ridge]: Régression ridge.
+- #nlink(<statistics:5_regression.robustfit>)[robustfit]: Régression linéaire robuste.
 
 == Classification
 
-Fonctions de modeles de classification et aides pour donnees groupees.
+Fonctions de modèles de classification et aides pour données groupées.
 
 === Functions
 
-- #nlink(<statistics:6_classification.ClassificationDiscriminant>)[ClassificationDiscriminant]: Modele de classification par analyse discriminante.
-- #nlink(<statistics:6_classification.ClassificationECOC>)[ClassificationECOC]: Modele de classification par codes correcteurs d'erreurs.
-- #nlink(<statistics:6_classification.ClassificationEnsemble>)[ClassificationEnsemble]: Modele d'ensemble pour la classification.
-- #nlink(<statistics:6_classification.ClassificationKNN>)[ClassificationKNN]: Modele de classification par k plus proches voisins.
-- #nlink(<statistics:6_classification.ClassificationNaiveBayes>)[ClassificationNaiveBayes]: Modele de classification naive Bayes.
-- #nlink(<statistics:6_classification.ClassificationSVM>)[ClassificationSVM]: Modele de classification par machine a vecteurs de support.
-- #nlink(<statistics:6_classification.ClassificationTree>)[ClassificationTree]: Modele d'arbre de classification.
-- #nlink(<statistics:6_classification.dummyvar>)[dummyvar]: Cree des variables indicatrices depuis des variables de groupe.
+- #nlink(<statistics:6_classification.ClassificationDiscriminant>)[ClassificationDiscriminant]: Modèle de classification par analyse discriminante.
+- #nlink(<statistics:6_classification.ClassificationECOC>)[ClassificationECOC]: Modèle de classification par codes correcteurs d'erreurs.
+- #nlink(<statistics:6_classification.ClassificationEnsemble>)[ClassificationEnsemble]: Modèle d'ensemble pour la classification.
+- #nlink(<statistics:6_classification.ClassificationKNN>)[ClassificationKNN]: Modèle de classification par k plus proches voisins.
+- #nlink(<statistics:6_classification.ClassificationNaiveBayes>)[ClassificationNaiveBayes]: Modèle de classification naive Bayes.
+- #nlink(<statistics:6_classification.ClassificationSVM>)[ClassificationSVM]: Modèle de classification par machine a vecteurs de support.
+- #nlink(<statistics:6_classification.ClassificationTree>)[ClassificationTree]: Modèle d'arbre de classification.
+- #nlink(<statistics:6_classification.dummyvar>)[dummyvar]: Crée des variables indicatrices depuis des variables de groupe.
 - #nlink(<statistics:6_classification.fitcdiscr>)[fitcdiscr]: Ajuste un classifieur par analyse discriminante.
 - #nlink(<statistics:6_classification.fitcecoc>)[fitcecoc]: Ajuste un classifieur multiclasses par codes correcteurs d'erreurs.
 - #nlink(<statistics:6_classification.fitcensemble>)[fitcensemble]: Ajuste un classifieur d'ensemble.
 - #nlink(<statistics:6_classification.fitcknn>)[fitcknn]: Ajuste un classifieur par k plus proches voisins.
 - #nlink(<statistics:6_classification.fitcnb>)[fitcnb]: Ajuste un classifieur naive Bayes.
 - #nlink(<statistics:6_classification.fitcsvm>)[fitcsvm]: Ajuste un classifieur binaire par machine a vecteurs de support.
-- #nlink(<statistics:6_classification.fitctree>)[fitctree]: Ajuste un arbre de decision de classification.
-- #nlink(<statistics:6_classification.grp2idx>)[grp2idx]: Cree un vecteur d'indices depuis une variable de groupe.
+- #nlink(<statistics:6_classification.fitctree>)[fitctree]: Ajuste un arbre de décision de classification.
+- #nlink(<statistics:6_classification.grp2idx>)[grp2idx]: Crée un vecteur d'indices depuis une variable de groupe.
 
-== Regroupement et detection d anomalies
+== Regroupement et détection d anomalies
 
-Fonctions d apprentissage non supervise, recherche de plus proches voisins, gestion des valeurs aberrantes et modeles de sequences.
+Fonctions d apprentissage non supervise, recherche de plus proches voisins, gestion des valeurs aberrantes et modèles de séquences.
 
 === Functions
 
 - #nlink(<statistics:7_clustering_anomaly_detection.KDTreeSearcher>)[KDTreeSearcher]: Objet de recherche de plus proches voisins.
-- #nlink(<statistics:7_clustering_anomaly_detection.cluster>)[cluster]: Construire des classes depuis un arbre hierarchique.
-- #nlink(<statistics:7_clustering_anomaly_detection.clusterdata>)[clusterdata]: Regrouper les observations depuis les donnees.
-- #nlink(<statistics:7_clustering_anomaly_detection.dbscan>)[dbscan]: Regroupement spatial fonde sur la densite.
-- #nlink(<statistics:7_clustering_anomaly_detection.dendrogram>)[dendrogram]: Trace d'un dendrogramme pour un arbre de classification hierarchique.
-- #nlink(<statistics:7_clustering_anomaly_detection.evalclusters>)[evalclusters]: Evaluer des solutions de clustering.
-- #nlink(<statistics:7_clustering_anomaly_detection.filloutliers>)[filloutliers]: Detecte et remplace les valeurs aberrantes dans des donnees numeriques.
-- #nlink(<statistics:7_clustering_anomaly_detection.fitgmdist>)[fitgmdist]: Ajuster une distribution de melange gaussien.
-- #nlink(<statistics:7_clustering_anomaly_detection.gmdistribution>)[gmdistribution]: Distribution de melange gaussien.
-- #nlink(<statistics:7_clustering_anomaly_detection.grpstats>)[grpstats]: Statistiques de synthese par groupe.
-- #nlink(<statistics:7_clustering_anomaly_detection.hmmdecode>)[hmmdecode]: Probabilites posterieures des etats d'un modele de Markov cache discret.
-- #nlink(<statistics:7_clustering_anomaly_detection.hmmestimate>)[hmmestimate]: Estime les probabilites d'un modele de Markov cache discret avec etats connus.
-- #nlink(<statistics:7_clustering_anomaly_detection.hmmgenerate>)[hmmgenerate]: Genere une sequence de Markov cachee discrete.
-- #nlink(<statistics:7_clustering_anomaly_detection.hmmtrain>)[hmmtrain]: Entraine un modele de Markov cache discret.
-- #nlink(<statistics:7_clustering_anomaly_detection.hmmviterbi>)[hmmviterbi]: Chemin d'etats le plus probable pour un modele de Markov cache discret.
-- #nlink(<statistics:7_clustering_anomaly_detection.isoutlier>)[isoutlier]: Detecte les valeurs aberrantes dans des donnees numeriques.
+- #nlink(<statistics:7_clustering_anomaly_detection.cluster>)[cluster]: Construire des classes depuis un arbre hiérarchique.
+- #nlink(<statistics:7_clustering_anomaly_detection.clusterdata>)[clusterdata]: Regrouper les observations depuis les données.
+- #nlink(<statistics:7_clustering_anomaly_detection.dbscan>)[dbscan]: Regroupement spatial fonde sur la densité.
+- #nlink(<statistics:7_clustering_anomaly_detection.dendrogram>)[dendrogram]: Trace d'un dendrogramme pour un arbre de classification hiérarchique.
+- #nlink(<statistics:7_clustering_anomaly_detection.evalclusters>)[evalclusters]: Évaluer des solutions de clustering.
+- #nlink(<statistics:7_clustering_anomaly_detection.filloutliers>)[filloutliers]: Détecte et remplace les valeurs aberrantes dans des données numériques.
+- #nlink(<statistics:7_clustering_anomaly_detection.fitgmdist>)[fitgmdist]: Ajuster une distribution de mélange gaussien.
+- #nlink(<statistics:7_clustering_anomaly_detection.gmdistribution>)[gmdistribution]: Distribution de mélange gaussien.
+- #nlink(<statistics:7_clustering_anomaly_detection.grpstats>)[grpstats]: Statistiques de synthèse par groupe.
+- #nlink(<statistics:7_clustering_anomaly_detection.hmmdecode>)[hmmdecode]: Probabilités posterieures des états d'un modèle de Markov cache discret.
+- #nlink(<statistics:7_clustering_anomaly_detection.hmmestimate>)[hmmestimate]: Estime les probabilités d'un modèle de Markov cache discret avec états connus.
+- #nlink(<statistics:7_clustering_anomaly_detection.hmmgenerate>)[hmmgenerate]: Génère une séquence de Markov cachée discrète.
+- #nlink(<statistics:7_clustering_anomaly_detection.hmmtrain>)[hmmtrain]: Entraîne un modèle de Markov cache discret.
+- #nlink(<statistics:7_clustering_anomaly_detection.hmmviterbi>)[hmmviterbi]: Chemin d'états le plus probable pour un modèle de Markov cache discret.
+- #nlink(<statistics:7_clustering_anomaly_detection.isoutlier>)[isoutlier]: Détecte les valeurs aberrantes dans des données numériques.
 - #nlink(<statistics:7_clustering_anomaly_detection.kmeans>)[kmeans]: Classification k-means.
-- #nlink(<statistics:7_clustering_anomaly_detection.kmedoids>)[kmedoids]: Partitionner des donnees en groupes avec des medoides.
+- #nlink(<statistics:7_clustering_anomaly_detection.kmedoids>)[kmedoids]: Partitionner des données en groupes avec des médoïdes.
 - #nlink(<statistics:7_clustering_anomaly_detection.knnsearch>)[knnsearch]: Trouver les k plus proches voisins.
-- #nlink(<statistics:7_clustering_anomaly_detection.linkage>)[linkage]: Arbre de classification hierarchique ascendante.
-- #nlink(<statistics:7_clustering_anomaly_detection.mahal>)[mahal]: Distance de Mahalanobis au carre vers des echantillons de reference.
+- #nlink(<statistics:7_clustering_anomaly_detection.linkage>)[linkage]: Arbre de classification hiérarchique ascendante.
+- #nlink(<statistics:7_clustering_anomaly_detection.mahal>)[mahal]: Distance de Mahalanobis au carré vers des échantillons de référence.
 - #nlink(<statistics:7_clustering_anomaly_detection.pdist>)[pdist]: Distances deux a deux entre observations.
 - #nlink(<statistics:7_clustering_anomaly_detection.pdist2>)[pdist2]: Distances deux a deux entre deux ensembles d'observations.
-- #nlink(<statistics:7_clustering_anomaly_detection.rangesearch>)[rangesearch]: Trouver tous les voisins dans une distance donnee.
-- #nlink(<statistics:7_clustering_anomaly_detection.rmoutliers>)[rmoutliers]: Detecte et supprime les valeurs aberrantes de donnees numeriques.
-- #nlink(<statistics:7_clustering_anomaly_detection.silhouette>)[silhouette]: Valeurs silhouette pour des donnees groupees.
+- #nlink(<statistics:7_clustering_anomaly_detection.rangesearch>)[rangesearch]: Trouver tous les voisins dans une distance donnée.
+- #nlink(<statistics:7_clustering_anomaly_detection.rmoutliers>)[rmoutliers]: Détecte et supprime les valeurs aberrantes de données numériques.
+- #nlink(<statistics:7_clustering_anomaly_detection.silhouette>)[silhouette]: Valeurs silhouette pour des données groupées.
 - #nlink(<statistics:7_clustering_anomaly_detection.spectralcluster>)[spectralcluster]: Clustering spectral.
-- #nlink(<statistics:7_clustering_anomaly_detection.squareform>)[squareform]: Convertir entre vecteur de distances condense et matrice carree de distances.
+- #nlink(<statistics:7_clustering_anomaly_detection.squareform>)[squareform]: Convertir entre vecteur de distances condense et matrice carrée de distances.
 
-== Reduction de dimension et selection de variables
+== Réduction de dimension et sélection de variables
 
-Fonctions de reduction de dimension, analyse factorielle, classement de variables et representations de faible rang.
+Fonctions de réduction de dimension, analyse factorielle, classement de variables et représentations de faible rang.
 
 === Functions
 
 - #nlink(<statistics:8_dimension_reduction_feature_selection.cmdscale>)[cmdscale]: Positionnement multidimensionnel classique.
 - #nlink(<statistics:8_dimension_reduction_feature_selection.factoran>)[factoran]: Analyse factorielle.
 - #nlink(<statistics:8_dimension_reduction_feature_selection.mdscale>)[mdscale]: Positionnement multidimensionnel non classique.
-- #nlink(<statistics:8_dimension_reduction_feature_selection.nnmf>)[nnmf]: Factorisation de matrice non negative.
-- #nlink(<statistics:8_dimension_reduction_feature_selection.pca>)[pca]: Analyse en composantes principales de donnees brutes.
+- #nlink(<statistics:8_dimension_reduction_feature_selection.nnmf>)[nnmf]: Factorisation de matrice non négative.
+- #nlink(<statistics:8_dimension_reduction_feature_selection.pca>)[pca]: Analyse en composantes principales de données brutes.
 - #nlink(<statistics:8_dimension_reduction_feature_selection.pcacov>)[pcacov]: Analyse en composantes principales sur une matrice de covariance.
-- #nlink(<statistics:8_dimension_reduction_feature_selection.pcares>)[pcares]: Residus d'une analyse en composantes principales.
+- #nlink(<statistics:8_dimension_reduction_feature_selection.pcares>)[pcares]: Résidus d'une analyse en composantes principales.
 - #nlink(<statistics:8_dimension_reduction_feature_selection.ppca>)[ppca]: Analyse en composantes principales probabiliste.
-- #nlink(<statistics:8_dimension_reduction_feature_selection.relieff>)[relieff]: Classement d'importance des predicteurs avec ReliefF.
+- #nlink(<statistics:8_dimension_reduction_feature_selection.relieff>)[relieff]: Classement d'importance des prédicteurs avec ReliefF.
 - #nlink(<statistics:8_dimension_reduction_feature_selection.rotatefactors>)[rotatefactors]: Rotation de charges factorielles.
-- #nlink(<statistics:8_dimension_reduction_feature_selection.sequentialfs>)[sequentialfs]: Selection sequentielle de variables avec un critere utilisateur.
+- #nlink(<statistics:8_dimension_reduction_feature_selection.sequentialfs>)[sequentialfs]: Sélection séquentielle de variables avec un critère utilisateur.
 
-== Plans d experiences
+== Plans d expériences
 
-Fonctions pour plans d experiences et configuration de modeles.
+Fonctions pour plans d expériences et configuration de modèles.
 
 === Functions
 
-- #nlink(<statistics:9_design_of_experiments.candexch>)[candexch]: Selection D-optimale de lignes depuis un ensemble candidat.
-- #nlink(<statistics:9_design_of_experiments.candgen>)[candgen]: Generer un ensemble candidat pour les plans.
-- #nlink(<statistics:9_design_of_experiments.cordexch>)[cordexch]: Plan D-optimal avec une interface de type echange de coordonnees.
+- #nlink(<statistics:9_design_of_experiments.candexch>)[candexch]: Sélection D-optimale de lignes depuis un ensemble candidat.
+- #nlink(<statistics:9_design_of_experiments.candgen>)[candgen]: Générer un ensemble candidat pour les plans.
+- #nlink(<statistics:9_design_of_experiments.cordexch>)[cordexch]: Plan D-optimal avec une interface de type échange de coordonnées.
 - #nlink(<statistics:9_design_of_experiments.daugment>)[daugment]: Augmenter un plan D-optimal.
-- #nlink(<statistics:9_design_of_experiments.rowexch>)[rowexch]: Plan D-optimal par echange de lignes.
-- #nlink(<statistics:9_design_of_experiments.statget>)[statget]: Acceder aux valeurs de champs dans les structures d'options statistiques.
-- #nlink(<statistics:9_design_of_experiments.statset>)[statset]: Creer ou modifier des structures d'options statistiques.
+- #nlink(<statistics:9_design_of_experiments.rowexch>)[rowexch]: Plan D-optimal par échange de lignes.
+- #nlink(<statistics:9_design_of_experiments.statget>)[statget]: Accéder aux valeurs de champs dans les structures d'options statistiques.
+- #nlink(<statistics:9_design_of_experiments.statset>)[statset]: Créer ou modifier des structures d'options statistiques.
 - #nlink(<statistics:9_design_of_experiments.x2fx>)[x2fx]: Convertir des facteurs en matrice de plan.
 
 
@@ -374,6 +376,8 @@ Fonctions pour plans d experiences et configuration de modeles.
 #pagebreak(weak: true)
 #include "1_descriptive_statistics_visualization/mad.typ"
 #pagebreak(weak: true)
+#include "1_descriptive_statistics_visualization/mape.typ"
+#pagebreak(weak: true)
 #include "1_descriptive_statistics_visualization/mean.typ"
 #pagebreak(weak: true)
 #include "1_descriptive_statistics_visualization/median.typ"
@@ -405,6 +409,8 @@ Fonctions pour plans d experiences et configuration de modeles.
 #include "1_descriptive_statistics_visualization/quantile.typ"
 #pagebreak(weak: true)
 #include "1_descriptive_statistics_visualization/range.typ"
+#pagebreak(weak: true)
+#include "1_descriptive_statistics_visualization/rmse.typ"
 #pagebreak(weak: true)
 #include "1_descriptive_statistics_visualization/skewness.typ"
 #pagebreak(weak: true)

@@ -4,7 +4,7 @@
 <p align="center">
 <img src="Pulley.svg" width="192"/>
 </p>
-Poulie ideale : s\_a = ratio s\_b (fusion structurelle ; ratio = rapport des rayons).
+Poulie idéale : s\_a = ratio s\_b (fusion structurelle ; ratio = rapport des rayons).
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Poulie ideale : s\_a = ratio s\_b (fusion structurelle ; ratio = rapport des ray
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 2 broche(s) physique(s) non dirigee(s) ; 0 entree(s) de signal.
+- broches physiques - 2 broche(s) physique(s) non dirigée(s) ; 0 entrée(s) de signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ Poulie ideale : s\_a = ratio s\_b (fusion structurelle ; ratio = rapport des ray
 ## 📄 Description
 
 
-Composant acausal (Translation (acausal)). Poulie ideale : s\_a = ratio s\_b (fusion structurelle ; ratio = rapport des rayons). 
+Composant acausal (Translation (acausal)). Poulie idéale : s\_a = ratio s\_b (fusion structurelle ; ratio = rapport des rayons). 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Translation (acausal) | 
+| Bibliothèque | Translation (acausal) | 
 | Type | <code>Pulley</code> | 
-| Libelle | Pulley | 
-| Solveur | Abaisse vers <code>mechanicalTranslationalIsland</code>. Solveur de reference <code>dae</code> (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | Pulley | 
+| Solveur | Abaisse vers <code>mechanicalTranslationalIsland</code>. Solveur de référence <code>dae</code> (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_translational/library.json`
  

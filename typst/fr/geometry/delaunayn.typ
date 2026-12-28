@@ -13,7 +13,7 @@ Triangulation de Delaunay en N dimensions
 
 #strong[delaunayn]; calcule une triangulation de Delaunay pour les points de #strong[P];.
 
- Les lignes de #strong[T]; contiennent des indices a partir de un dans #strong[P];.
+ Les lignes de #strong[T]; contiennent des indices à partir de un dans #strong[P];.
 
 
 == Exemple

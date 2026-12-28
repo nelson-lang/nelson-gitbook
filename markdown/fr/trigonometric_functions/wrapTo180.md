@@ -1,6 +1,6 @@
 # wrapTo180
 
-Ramene un angle en degres dans [-180, 180].
+Ramène un angle en degrés dans [-180, 180].
 
 ## 📝 Syntaxe
 
@@ -8,16 +8,16 @@ Ramene un angle en degres dans [-180, 180].
 
 ## 📥 Argument d'entrée
 
-- alpha - angle en degres : scalaire, vecteur ou matrice.
+- alpha - angle en degrés : scalaire, vecteur ou matrice.
 
 ## 📤 Argument de sortie
 
-- beta - angle ramene en degres, dans [-180, 180].
+- beta - angle ramène en degrés, dans [-180, 180].
 
 ## 📄 Description
 
 
-<b>wrapTo180(alpha)</b> ramene les angles en degres dans l'intervalle <b>[-180, 180]</b>. Les multiples positifs de 180 donnent 180, les multiples negatifs donnent -180.
+<b>wrapTo180(alpha)</b> ramène les angles en degrés dans l'intervalle <b>[-180, 180]</b>. Les multiples positifs de 180 donnent 180, les multiples négatifs donnent -180.
 
 ## 💡 Exemple
 

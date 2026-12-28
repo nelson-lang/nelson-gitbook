@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">timetable</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Creer une timetable a partir de variables et de temps de lignes.</div></div>
+<div class="section syntax-section"><div class="subtitle">Créer une timetable à partir de variables et de temps de lignes.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -38,7 +38,7 @@ TT = timetable('Size', sz, 'VariableTypes', types)
 </tr>
 <tr>
 <td class="param-name">rowTimes</td>
-<td>Vecteur datetime ou duration utilise comme temps de lignes.</td>
+<td>Vecteur datetime ou duration utilisé comme temps de lignes.</td>
 </tr>
 <tr>
 <td class="param-name">var1, ..., varN</td>
@@ -64,9 +64,10 @@ TT = timetable('Size', sz, 'VariableTypes', types)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>timetable</b> cree une timetable, un objet tabulaire dont les lignes sont identifiees par des temps.</p>
-    <p>Les temps de lignes peuvent etre fournis comme premier argument ou avec l'argument nom-valeur <b>'RowTimes'</b>.</p>
-    <p>Les noms de variables, noms de dimensions, description, donnees utilisateur et proprietes personnalisees sont stockes dans <b>TT.Properties</b>.</p>
+    <p><b>timetable</b> crée une timetable, un objet tabulaire dont les lignes sont identifiées par des temps.</p>
+    <p>Les temps de lignes peuvent être fournis comme premier argument ou avec l'argument nom-valeur <b>'RowTimes'</b>.</p>
+    <p>Les noms de variables, noms de dimensions, description, données utilisateur et propriétés personnalisées sont stockés dans <b>TT.Properties</b>.</p>
+    <p>Les temps de ligne peuvent aussi être des nombres réels <b>double</b> ou <b>single</b> (distance, profondeur, ...), donnés par l'argument nom-valeur <b>RowTimes</b>, ou produits par un <b>StartTime</b> ou un <b>TimeStep</b> numérique (<b>timetable(x, 'SampleRate', 100, 'StartTime', 1)</b> donne 1, 1.01, 1.02, ...). Un indice numérique reste une position de ligne : utilisez <b>labels</b> pour sélectionner les lignes par leurs temps de ligne numériques (<b>TT(labels(3), :)</b>). Le premier argument positionnel doit rester un vecteur datetime ou duration.</p>
   </div>
 </div>
 <div class="section">

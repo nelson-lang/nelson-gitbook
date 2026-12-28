@@ -40,7 +40,11 @@ If <b>A</b> is a matrix then <b>M = min(A)</b> is a row vector containing the mi
 
 If <b>A</b> is a vector then <b>M = min(A)</b> will return the minimum of <b>A</b>. 
 
-If <b>A</b> If A is complex number then <b>M = min(A)</b> will return founded complex number with the largest magnitude.
+If <b>A</b> If A is complex number then <b>M = min(A)</b> will return founded complex number with the largest magnitude. 
+
+If <b>A</b> is a character array, <b>min</b> returns double values. A character array is not accepted as second input <b>B</b>. 
+
+If <b>A</b> or <b>B</b> is sparse, <b>C = min(A, B)</b> is sparse.
 
 ## 💡 Example
 

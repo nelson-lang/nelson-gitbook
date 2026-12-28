@@ -8,35 +8,35 @@ Utiliser Nelson via MCP depuis un agent IA.
 
 #strong[mcpusage]; explique comment connecter un agent IA compatible MCP a Nelson.
 
- Nelson lance le serveur MCP avec #strong[mcpserver];. L'agent IA est le client MCP. Un fournisseur de modele local comme Ollama peut executer le modele de langage, mais Ollama lui-meme n'est pas le client MCP.
+ Nelson lance le serveur MCP avec #strong[nelson.ai.mcp.server];. L'agent IA est le client MCP. Un fournisseur de modèle local comme Ollama peut exécuter le modèle de langage, mais Ollama lui-même n'est pas le client MCP.
 
- L'executable recommande est #strong[nelson-adv-cli];, car il peut executer les commandes graphiques utilisees par #strong[create\_nelson\_plot]; tout en gardant la sortie standard reservee aux messages JSON-RPC MCP.
+ L'exécutable recommande est #strong[nelson-adv-cli];, car il peut exécuter les commandes graphiques utilisées par #strong[create\_nelson\_plot]; tout en gardant la sortie standard réservée aux messages JSON-RPC MCP.
 
- Declarer Nelson dans un client MCP est normalement une configuration a faire une seule fois. Refaire cette declaration seulement si le chemin de l'executable Nelson, le nom du serveur, la racine de workspace ou les options serveur changent.
+ Déclarer Nelson dans un client MCP est normalement une configuration à faire une seule fois. Refaire cette déclaration seulement si le chemin de l'exécutable Nelson, le nom du serveur, la racine de workspace ou les options serveur changent.
 
- Utiliser #strong[--workspace-root]; pour limiter les outils bases sur des fichiers a un dossier projet. Utiliser #strong[--allow-execution\=false]; pour desactiver les outils d'execution, et #strong[--allow-format\=false]; pour desactiver les outils de formatage.
+ Utiliser #strong[--workspace-root]; pour limiter les outils bases sur des fichiers a un dossier projet. Utiliser #strong[--allow-execution\=false]; pour désactiver les outils d'exécution, et #strong[--allow-format\=false]; pour désactiver les outils de formatage.
 
 
 == Exemples
 
-Demarrer le serveur MCP Nelson manuellement.
+Démarrer le serveur MCP Nelson manuellement.
 
 ``````matlab
 
-nelson-adv-cli --quiet --no-ipc --no-user-startup --no-user-modules -e "mcpserver('--workspace-root=D:/work/nelson-project --nelson-display-mode=adv-cli')"
+nelson-adv-cli --quiet --no-ipc --no-user-startup --no-user-modules -e "nelson.ai.mcp.server('--workspace-root=D:/work/nelson-project --nelson-display-mode=adv-cli')"
 
 ``````
 
-Declarer Nelson comme serveur MCP dans Codex.
+Déclarer Nelson comme serveur MCP dans Codex.
 
 ``````matlab
 
 # Executer cette commande une fois par configuration Codex. La relancer seulement pour changer la commande ou les options.
-codex mcp add nelson -- nelson-adv-cli --quiet --no-ipc --no-user-startup --no-user-modules -e "mcpserver('--workspace-root=D:/work/nelson-project --nelson-display-mode=adv-cli')"
+codex mcp add nelson -- nelson-adv-cli --quiet --no-ipc --no-user-startup --no-user-modules -e "nelson.ai.mcp.server('--workspace-root=D:/work/nelson-project --nelson-display-mode=adv-cli')"
 
 ``````
 
-Configuration client MCP generique avec un modele Ollama local.
+Configuration client MCP générique avec un modèle Ollama local.
 
 ``````matlab
 
@@ -55,7 +55,7 @@ Configuration client MCP generique avec un modele Ollama local.
         "--no-user-startup",
         "--no-user-modules",
         "-e",
-        "mcpserver('--workspace-root=D:/work/nelson-project --nelson-display-mode=adv-cli --max-output-characters=200000')"
+        "nelson.ai.mcp.server('--workspace-root=D:/work/nelson-project --nelson-display-mode=adv-cli --max-output-characters=200000')"
       ]
     }
   }
@@ -63,7 +63,7 @@ Configuration client MCP generique avec un modele Ollama local.
 
 ``````
 
-Premier prompt conseille pour un agent MCP.
+Premier prompt conseillé pour un agent MCP.
 
 ``````matlab
 
@@ -76,7 +76,7 @@ Pour creer un graphique, utilise create_nelson_plot et retourne le chemin PNG.
 
 ``````
 
-Outils MCP utiles exposes par Nelson.
+Outils MCP utiles exposés par Nelson.
 
 ``````matlab
 
@@ -96,7 +96,7 @@ create_nelson_plot        Execute du code graphique et retourne un chemin PNG.
 
 ``````
 
-Diagnostiquer les problemes MCP courants.
+Diagnostiquer les problèmes MCP courants.
 
 ``````matlab
 
@@ -108,7 +108,7 @@ Si le client ne liste pas les outils:
 
 Si le workspace ou les options ont change:
   Mettre a jour la declaration dans le client MCP.
-  Dans Codex, relancer codex mcp add avec les nouvelles options mcpserver.
+  Dans Codex, relancer codex mcp add avec les nouvelles options nelson.ai.mcp.server.
 
 Si les outils fichiers sont refuses:
   Verifier --workspace-root et utiliser des chemins dans ce dossier.
@@ -125,7 +125,7 @@ Si les reponses sont trop longues:
 
 == Voir aussi
 
-#nlink(<ai:mcpserver>)[mcpserver];, #nlink(<ai:mcpinfo>)[mcpinfo];.
+#nlink(<ai:nelson.ai.mcp.server>)[nelson.ai.mcp.server];, #nlink(<ai:nelson.ai.mcp.info>)[nelson.ai.mcp.info];.
 
 == Historique
 

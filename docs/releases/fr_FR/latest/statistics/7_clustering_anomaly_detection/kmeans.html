@@ -26,6 +26,7 @@
 <pre class="syntax-block"><code class="language-matlab">idx = kmeans(X, k)
 idx = kmeans(X, k, 'Distance', distance)
 idx = kmeans(X, k, 'Start', start)
+idx = kmeans(X, k, 'Engine', engine)
 [idx, C, sumd, D] = kmeans(...)
 </code></pre>
 </div>
@@ -39,19 +40,23 @@ idx = kmeans(X, k, 'Start', start)
 </tr>
 <tr>
 <td class="param-name">X</td>
-<td>matrice numerique reelle pleine. Les lignes sont les observations et les colonnes sont les variables.</td>
+<td>matrice numérique réelle pleine. Les lignes sont les observations et les colonnes sont les variables.</td>
 </tr>
 <tr>
 <td class="param-name">k</td>
-<td>entier positif indiquant le nombre de groupes. Utiliser [] uniquement lorsque Start est un tableau numerique.</td>
+<td>entier positif indiquant le nombre de groupes. Utiliser [] uniquement lorsque Start est un tableau numérique.</td>
 </tr>
 <tr>
 <td class="param-name">distance</td>
-<td>nom de distance : 'sqeuclidean', 'squaredeuclidean', 'cityblock', 'cosine', 'correlation' ou 'hamming'.</td>
+<td>nom de distance : 'sqeuclidean', 'squaredeuclidean', 'cityblock', 'cosine', 'corrélation' ou 'hamming'.</td>
 </tr>
 <tr>
 <td class="param-name">start</td>
-<td>choix des centroides initiaux : 'plus', 'sample', 'uniform', 'cluster', une matrice k-par-p ou un tableau k-par-p-par-r.</td>
+<td>choix des centroïdes initiaux : 'plus', 'sample', 'uniform', 'cluster', une matrice k-par-p ou un tableau k-par-p-par-r.</td>
+</tr>
+<tr>
+<td class="param-name">engine</td>
+<td>moteur d'affectation pour la distance euclidienne au carre : 'auto' (defaut), 'legacy', 'elkan' ou 'hamerly'. Il s'agit d'un choix de performance uniquement ; tous les moteurs renvoient le meme resultat. 'elkan' et 'hamerly' evitent des calculs de distance aux centroides grace a l'inegalite triangulaire et accelerent les grands jeux de donnees groupees. 'auto' choisit le moteur selon la taille du probleme. Les moteurs autres que 'legacy' s'appliquent uniquement a la distance euclidienne au carre.</td>
 </tr>
 </table>
 </div>
@@ -69,7 +74,7 @@ idx = kmeans(X, k, 'Start', start)
 </tr>
 <tr>
 <td class="param-name">C</td>
-<td>matrice k-par-p des centroides.</td>
+<td>matrice k-par-p des centroïdes.</td>
 </tr>
 <tr>
 <td class="param-name">sumd</td>
@@ -85,8 +90,13 @@ idx = kmeans(X, k, 'Start', start)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>kmeans</b> partitionne les observations en k groupes en affectant iterativement chaque observation au centroide le plus proche puis en recalculant les centroides.</p>
-    <p>Les initialisations aleatoires utilisent le generateur global de Nelson. Utiliser <b>rng</b> avant <b>kmeans</b>, ou transmettre <b>Options</b> cree avec <b>statset</b> et un <b>RandStream</b> dans <b>Streams</b>, pour obtenir une initialisation reproductible.</p>
+    <p><b>kmeans</b> partitionne les observations en k groupes en affectant itérativement chaque observation au centroide le plus proche puis en recalculant les centroïdes.</p>
+    <p>Les initialisations aléatoires utilisent le générateur global de Nelson. Utiliser <b>rng</b> avant <b>kmeans</b>, ou transmettre <b>Options</b> crée avec <b>statset</b> et un <b>RandStream</b> dans <b>Streams</b>, pour obtenir une initialisation reproductible.</p>
+    <p>Pour la distance euclidienne au carre, l'etape d'affectation peut utiliser l'un de trois moteurs, choisi par <b>Engine</b>. Les moteurs renvoient le meme partitionnement ; ils ne different que par le nombre de distances point vers centroide evaluees a chaque iteration.</p>
+    <p>Le moteur legacy calcule la distance de chaque observation a chaque centroide a chaque iteration, pour un cout proportionnel a n*k*p, ou n est le nombre d'observations, k le nombre de groupes et p le nombre de variables.</p>
+    <p>Les moteurs elkan et hamerly utilisent l'inegalite triangulaire pour eviter les distances qui ne peuvent pas changer une affectation. Pour chaque observation ils conservent une borne superieure sur la distance au centroide affecte et une ou plusieurs bornes inferieures sur la distance aux autres centroides. Quand les centroides se deplacent, les bornes sont decalees par le deplacement des centroides au lieu d'etre recalculees. Une observation garde son centroide sans aucun calcul de distance quand sa borne superieure est plus petite que la moitie de la distance de ce centroide au centroide le plus proche, ou plus petite que sa borne inferieure. Les distances exactes ne sont evaluees que lorsque ce test echoue, et seulement vers les centroides que les bornes ne permettent pas d'ecarter.</p>
+    <p>Le moteur elkan conserve une borne inferieure par centroide pour chaque observation. Il ecarte davantage de centroides, ce qui aide quand les groupes se chevauchent, mais la mise a jour des bornes coute une quantite proportionnelle a n*k par iteration. Le moteur hamerly conserve une seule borne inferieure par observation, la distance au deuxieme centroide le plus proche. Sa mise a jour coute une quantite proportionnelle a n, moins chere, mais un test qui echoue force un parcours complet de tous les centroides.</p>
+    <p>L'elagage devient efficace une fois que les observations se stabilisent dans des groupes, donc le gain apparait sur de grands jeux de donnees ayant une vraie structure de groupes. Sur des donnees petites ou sans structure le surcout de gestion n'est pas amorti et le moteur legacy est aussi rapide. Le reglage par defaut <b>auto</b> choisit elkan quand il y a au moins 2000 observations et au moins 4 groupes, et le moteur legacy sinon.</p>
   </div>
 </div>
 <div class="section">
@@ -101,7 +111,7 @@ idx = kmeans(X, k, 'Start', start)
 </div>
 </div>
 <div class="example">
-<div class="example-title">Tracer trois groupes et leurs centroides.</div>
+<div class="example-title">Tracer trois groupes et leurs centroïdes.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 X = [-2.0 -1.1;
@@ -130,7 +140,7 @@ ylabel('x2');</code></pre>
 <img src="./kmeans_1.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Tracer une initialisation aleatoire reproductible.</div>
+<div class="example-title">Tracer une initialisation aléatoire reproductible.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 rng(4);
@@ -152,7 +162,7 @@ ylabel('x2');</code></pre>
 <img src="./kmeans_2.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Tracer des groupes calcules avec la distance cityblock.</div>
+<div class="example-title">Tracer des groupes calculés avec la distance cityblock.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 X = [-3 -1;

@@ -1,6 +1,6 @@
 # asserts.containsAny
 
-Verifie qu'un texte contient au moins un motif attendu.
+Vérifie qu'un texte contient au moins un motif attendu.
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Verifie qu'un texte contient au moins un motif attendu.
 
 ## 📥 Argument d'entrée
 
-- text - Vecteur de caracteres ou scalaire string a tester.
-- patterns - Vecteur de caracteres, scalaire string, tableau de strings ou cellule de vecteurs de caracteres. Au moins un motif doit etre present.
+- text - Vecteur de caractères ou scalaire string à tester.
+- patterns - Vecteur de caractères, scalaire string, tableau de strings ou cellule de vecteurs de caractères. Au moins un motif doit être present.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsqu'au moins un motif est trouve dans text. 
+L'assertion réussit lorsqu'au moins un motif est trouvé dans text. 
 
 Utiliser asserts.containsAll lorsque chaque motif doit correspondre.
 

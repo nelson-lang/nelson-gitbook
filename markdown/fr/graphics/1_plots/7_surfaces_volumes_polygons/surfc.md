@@ -12,7 +12,7 @@ Afficher une surface avec des contours en dessous.
 ## 📄 Description
 
 
-<b>surfc</b> affiche une surface et des lignes de contour projetees a la base de la surface.
+<b>surfc</b> affiche une surface et des lignes de contour projetées a la base de la surface.
 
 ## 💡 Exemple
 

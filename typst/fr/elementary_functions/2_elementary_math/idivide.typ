@@ -2,7 +2,7 @@
 
 = idivide <elementary_functions:2_elementary_math.idivide>
 
-Division entiere avec option d'arrondi.
+Division entière avec option d'arrondi.
 
 == Syntaxe
 
@@ -11,18 +11,18 @@ Division entiere avec option d'arrondi.
 
 == Argument d'entrée
 
-/ A, B: tableaux entiers (au moins un doit appartenir a une classe entiere).
-/ opt: regle d'arrondi : 'fix' (defaut), 'round', 'floor' ou 'ceil'.
+/ A, B: tableaux entiers (au moins un doit appartenir a une classe entière).
+/ opt: règle d'arrondi : 'fix' (défaut), 'round', 'floor' ou 'ceil'.
 
 == Argument de sortie
 
-/ C: resultat de la division entiere.
+/ C: résultat de la division entière.
 
 == Description
 
-#strong[idivide(A, B)]; divise #strong[A]; par #strong[B]; et arrondit le resultat vers zero (#strong['fix'];), en conservant la classe entiere des entrees.
+#strong[idivide(A, B)]; divise #strong[A]; par #strong[B]; et arrondit le résultat vers zéro (#strong['fix'];), en conservant la classe entière des entrées.
 
- Utilisez #strong[opt]; pour choisir une autre regle d'arrondi : #strong['round'];, #strong['floor']; ou #strong['ceil'];.
+ Utilisez #strong[opt]; pour choisir une autre règle d'arrondi : #strong['round'];, #strong['floor']; ou #strong['ceil'];.
 
 
 == Exemple

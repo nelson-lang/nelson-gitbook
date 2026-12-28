@@ -2,7 +2,7 @@
 
 = clusterdata <statistics:7_clustering_anomaly_detection.clusterdata>
 
-Regrouper les observations depuis les donnees.
+Regrouper les observations depuis les données.
 
 == Syntaxe
 
@@ -13,9 +13,9 @@ Regrouper les observations depuis les donnees.
 
 == Description
 
-#strong[clusterdata]; regroupe les lignes de #strong[X]; en construisant un arbre hierarchique puis en le coupant en classes.
+#strong[clusterdata]; regroupe les lignes de #strong[X]; en construisant un arbre hiérarchique puis en le coupant en classes.
 
- Cette version prend en charge le critere distance avec MaxClust ou Cutoff. Les options Linkage et Distance sont transmises a #strong[linkage];.
+ Cette version prend en charge le critère distance avec MaxClust ou Cutoff. Les options Linkage et Distance sont transmises à #strong[linkage];.
 
 
 == Exemple

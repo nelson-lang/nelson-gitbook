@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= wrapToZero <nflow_blocks:math.wrapToZero>
+= WrapToZero <nflow_blocks:math.WrapToZero>
 
 
-#block-icon(image("wrapToZero.svg"))
+#block-icon(image("WrapToZero.svg"))
 
 Outputs 0 when the input reaches Threshold, else passes it through.
 
 == Syntax
 
-- #raw("Block type: wrapToZero");
+- #raw("Block type: WrapToZero");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Outputs 0 when the input reaches Threshold, else passes it through.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Math], 
-  [Type], [#raw("wrapToZero");], 
+  [Type], [#raw("WrapToZero");], 
   [Label], [Wrap To Zero], 
 )
   #strong[Description];
@@ -71,7 +71,7 @@ Outputs 0 when the input reaches Threshold, else passes it through.
 
 #table(
   columns: 2,
-  [Block type], [wrapToZero], 
+  [Block type], [WrapToZero], 
   [Family], [Math], 
   [Rendered size], [80 x 80], 
   [Phases], [ALGEBRAIC], 
@@ -96,7 +96,7 @@ Outputs 0 when the input reaches Threshold, else passes it through.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/math/wrapToZero.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/math/WrapToZero.cpp", title: "Runtime")
 
 
 == Example
@@ -104,7 +104,7 @@ Outputs 0 when the input reaches Threshold, else passes it through.
 With Threshold \= 5: input 7 wraps to 0, input 3 passes through.
 
 ``````matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',7)), struct('id','g','type','wrapToZero','inputs',1,'outputs',1,'params',struct('Threshold',5)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',7)), struct('id','g','type','WrapToZero','inputs',1,'outputs',1,'params',struct('Threshold',5)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','g','fromIndex',0,'toIndex',0), struct('from','g','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -113,7 +113,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == See also
 
-#nlink(<nflow_blocks:nonlinear.saturation>)[saturation];, #nlink(<nflow_blocks:nonlinear.deadZone>)[deadZone];.
+#nlink(<nflow_blocks:nonlinear.Saturate>)[Saturate];, #nlink(<nflow_blocks:nonlinear.DeadZone>)[DeadZone];.
 
 == History
 

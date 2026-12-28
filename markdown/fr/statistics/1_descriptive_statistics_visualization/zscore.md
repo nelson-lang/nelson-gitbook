@@ -14,9 +14,9 @@ Scores z standardises.
 ## 📄 Description
 
 
-<b>zscore</b> centre et reduit des donnees numeriques en soustrayant la moyenne puis en divisant par l'ecart type. 
+<b>zscore</b> centre et réduit des données numériques en soustrayant la moyenne puis en divisant par l'écart type. 
 
-<b>flag</b> vaut 0 pour l'ecart type d'echantillon et 1 pour l'ecart type de population. Les echantillons contenant <b>NaN</b> retournent des scores <b>NaN</b>. Les echantillons constants retournent des scores nuls.
+<b>flag</b> vaut 0 pour l'écart type d'échantillon et 1 pour l'écart type de population. Les échantillons contenant <b>NaN</b> retournent des scores <b>NaN</b>. Les échantillons constants retournent des scores nuls.
 
 ## 💡 Exemple
 

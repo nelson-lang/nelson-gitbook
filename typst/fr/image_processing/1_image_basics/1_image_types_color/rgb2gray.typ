@@ -16,16 +16,16 @@ Convertit une image RGB en niveaux de gris.
 
 == Argument de sortie
 
-/ I: Image en niveaux de gris avec la meme classe que l'entree RGB.
-/ graymap: Colormap grise de meme taille que map.
+/ I: Image en niveaux de gris avec la même classe que l'entrée RGB.
+/ graymap: Colormap grise de même taille que map.
 
 == Description
 
 Convertit une image RGB en niveaux de gris.
 
- Les images RGB peuvent etre des tableaux double, single ou entiers. Les images RGB logiques ne sont pas prises en charge.
+ Les images RGB peuvent être des tableaux double, single ou entiers. Les images RGB logiques ne sont pas prises en charge.
 
- Une colormap double non vide a trois colonnes est convertie en colormap grise de meme taille. Les valeurs de la colormap sont combinees directement et ne sont pas bornees.
+ Une colormap double non vide a trois colonnes est convertie en colormap grise de même taille. Les valeurs de la colormap sont combinées directement et ne sont pas bornées.
 
 
 == Exemple

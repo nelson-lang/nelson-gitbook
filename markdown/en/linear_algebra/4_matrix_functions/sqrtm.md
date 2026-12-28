@@ -17,7 +17,7 @@ Computes the matrix square root of a square matrix.
 ## 📄 Description
 
 
-<b>expm(x)</b> computes the matrix square root of x.
+<b>sqrtm(x)</b> computes the matrix square root of x.
 
 ## 💡 Example
 

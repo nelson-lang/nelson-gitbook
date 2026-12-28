@@ -1,6 +1,6 @@
 # tscollection.horzcat
 
-Fonction pour objets de serie temporelle.
+Fonction pour objets de série temporelle.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Fonction pour objets de serie temporelle.
 ## 📄 Description
 
 
-<b>horzcat</b> opere sur les objets timeseries, tscollection ou les metadonnees tsdata.
+<b>horzcat</b> opère sur les objets timeseries, tscollection ou les métadonnées tsdata.
 
 ## 💡 Exemple
 

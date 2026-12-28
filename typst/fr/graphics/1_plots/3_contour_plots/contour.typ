@@ -38,7 +38,9 @@ Tracé de contours d'une matrice
 
  Les matrices X et Y fournissent les coordonnées, tandis que Z contient les valeurs de hauteur pour générer le tracé de contours.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.contour.properties>)[proprietes de contour]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.contour.properties>)[proprietes de contour]; pour la liste complète des propriétés.
+
+ Les axes gardent des limites ajustées aux données : #strong[XLimitMethod];, #strong[YLimitMethod]; et #strong[ZLimitMethod]; valent #strong[tight];, et les limites couvrent la grille des données, pas seulement les lignes tracées.
 
 
 == Exemples
@@ -92,7 +94,7 @@ f = figure();
 
 
 #align(center)[#image("contour_nan.svg")]
-Lignes de contour avec etiquettes.
+Lignes de contour avec étiquettes.
 
 ``````matlab
 
@@ -116,7 +118,7 @@ clabel(C, h);
   table.header([Version], [Description]),
   [1.3.0], [version initiale],
   [1.7.0], [Ajout des callbacks CreateFcn, DeleteFcn.],
-  [--], [Ajout de la propriete BeingDeleted.],
+  [--], [Ajout de la propriété BeingDeleted.],
 )
 
 // Auteur: Allan CORNET

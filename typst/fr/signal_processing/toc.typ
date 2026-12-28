@@ -1,7 +1,7 @@
 #import "nelson_help.typ": *
 
 - Traitement du signal
-  - Generation et pretraitement des signaux
+  - Génération et prétraitement des signaux
     - #nlink(<signal_processing:1_signal_generation_preprocessing.chirp>)[chirp]
     - #nlink(<signal_processing:1_signal_generation_preprocessing.decimate>)[decimate]
     - #nlink(<signal_processing:1_signal_generation_preprocessing.downsample>)[downsample]
@@ -19,7 +19,7 @@
     - #nlink(<signal_processing:1_signal_generation_preprocessing.tripuls>)[tripuls]
     - #nlink(<signal_processing:1_signal_generation_preprocessing.upfirdn>)[upfirdn]
     - #nlink(<signal_processing:1_signal_generation_preprocessing.upsample>)[upsample]
-  - Mesures et extraction de caracteristiques
+  - Mesures et extraction de caractéristiques
     - #nlink(<signal_processing:2_measurements_feature_extraction.bandpower>)[bandpower]
     - #nlink(<signal_processing:2_measurements_feature_extraction.findpeaks>)[findpeaks]
     - #nlink(<signal_processing:2_measurements_feature_extraction.meanfreq>)[meanfreq]
@@ -28,7 +28,7 @@
     - #nlink(<signal_processing:2_measurements_feature_extraction.rms>)[rms]
     - #nlink(<signal_processing:2_measurements_feature_extraction.snr>)[snr]
     - #nlink(<signal_processing:2_measurements_feature_extraction.thd>)[thd]
-  - Transformees, correlation et modelisation
+  - Transformées, corrélation et modélisation
     - #nlink(<signal_processing:3_transforms_correlation_modeling.cconv>)[cconv]
     - #nlink(<signal_processing:3_transforms_correlation_modeling.cpsd>)[cpsd]
     - #nlink(<signal_processing:3_transforms_correlation_modeling.dct>)[dct]
@@ -40,7 +40,7 @@
     - #nlink(<signal_processing:3_transforms_correlation_modeling.xcorr>)[xcorr]
     - #nlink(<signal_processing:3_transforms_correlation_modeling.xcorr2>)[xcorr2]
     - #nlink(<signal_processing:3_transforms_correlation_modeling.xcov>)[xcov]
-  - Filtres numeriques
+  - Filtres numériques
     - #nlink(<signal_processing:4_digital_filters.butter>)[butter]
     - #nlink(<signal_processing:4_digital_filters.buttord>)[buttord]
     - #nlink(<signal_processing:4_digital_filters.cheb1ord>)[cheb1ord]
@@ -55,6 +55,7 @@
     - #nlink(<signal_processing:4_digital_filters.filtord>)[filtord]
     - #nlink(<signal_processing:4_digital_filters.fir1>)[fir1]
     - #nlink(<signal_processing:4_digital_filters.fir2>)[fir2]
+    - #nlink(<signal_processing:4_digital_filters.freqspace>)[freqspace]
     - #nlink(<signal_processing:4_digital_filters.freqz>)[freqz]
     - #nlink(<signal_processing:4_digital_filters.grpdelay>)[grpdelay]
     - #nlink(<signal_processing:4_digital_filters.impz>)[impz]
@@ -90,7 +91,7 @@
     - #nlink(<signal_processing:5_spectral_analysis.rectwin>)[rectwin]
     - #nlink(<signal_processing:5_spectral_analysis.triang>)[triang]
     - #nlink(<signal_processing:5_spectral_analysis.tukeywin>)[tukeywin]
-  - Analyse temps-frequence
+  - Analyse temps-fréquence
     - #nlink(<signal_processing:6_time_frequency_analysis.istft>)[istft]
     - #nlink(<signal_processing:6_time_frequency_analysis.spectrogram>)[spectrogram]
     - #nlink(<signal_processing:6_time_frequency_analysis.stft>)[stft]

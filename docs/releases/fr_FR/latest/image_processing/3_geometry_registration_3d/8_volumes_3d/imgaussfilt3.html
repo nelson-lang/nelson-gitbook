@@ -40,15 +40,15 @@ B = imgaussfilt3(__, 'FilterDomain', domain)
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>Volume 3-D numerique ou logique. Les volumes numeriques complexes sont filtres en appliquant le meme noyau separable aux parties reelle et imaginaire.</td>
+<td>Volume 3-D numérique ou logique. Les volumes numériques complexes sont filtrés en appliquant le même noyau separable aux parties réelle et imaginaire.</td>
 </tr>
 <tr>
 <td class="param-name">sigma</td>
-<td>Ecart-type du noyau gaussien. Il peut etre un scalaire positif ou un vecteur a trois elements. La valeur par defaut est 0.5.</td>
+<td>Écart-type du noyau gaussien. Il peut être un scalaire positif ou un vecteur à trois éléments. La valeur par défaut est 0.5.</td>
 </tr>
 <tr>
 <td class="param-name">'FilterSize'</td>
-<td>Scalaire impair positif ou vecteur a trois elements qui definit la taille du noyau. Par defaut, la taille est deduite de sigma.</td>
+<td>Scalaire impair positif ou vecteur à trois éléments qui définit la taille du noyau. Par défaut, la taille est déduite de sigma.</td>
 </tr>
 <tr>
 <td class="param-name">'Padding'</td>
@@ -56,7 +56,7 @@ B = imgaussfilt3(__, 'FilterDomain', domain)
 </tr>
 <tr>
 <td class="param-name">'FilterDomain'</td>
-<td>Accepte pour compatibilite. L'implementation courante utilise une convolution separable spatiale.</td>
+<td>Accepte pour compatibilité. L'implémentation courante utilise une convolution separable spatiale.</td>
 </tr>
 </table>
 </div>
@@ -70,7 +70,7 @@ B = imgaussfilt3(__, 'FilterDomain', domain)
 </tr>
 <tr>
 <td class="param-name">B</td>
-<td>Volume 3-D filtre, de meme taille que A.</td>
+<td>Volume 3-D filtre, de même taille que A.</td>
 </tr>
 </table>
 </div>
@@ -78,7 +78,7 @@ B = imgaussfilt3(__, 'FilterDomain', domain)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Filtre un volume 3-D numerique ou logique avec un noyau gaussien separable. Les volumes numeriques complexes sont pris en charge en filtrant de facon coherente les parties reelle et imaginaire. Sigma peut etre scalaire ou un vecteur a trois elements. Padding peut valoir replicate, symmetric, circular, ou une valeur scalaire finie.</p>
+    <p>Filtre un volume 3-D numérique ou logique avec un noyau gaussien separable. Les volumes numériques complexes sont pris en charge en filtrant de façon cohérente les parties réelle et imaginaire. Sigma peut être scalaire ou un vecteur à trois éléments. Padding peut valoir replicate, symmetric, circular, ou une valeur scalaire finie.</p>
   </div>
 </div>
 <div class="section">

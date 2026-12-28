@@ -16,9 +16,9 @@ Afficher un diagramme en barres verticales 3-D.
 
 ## 📥 Argument d'entrée
 
-- Y - Vecteur ou matrice numerique des hauteurs de barres.
+- Y - Vecteur ou matrice numérique des hauteurs de barres.
 - Z - positions des lignes de barres.
-- width - Largeur relative des barres. La valeur par defaut est 0.8.
+- width - Largeur relative des barres. La valeur par défaut est 0.8.
 - color - nom de couleur ou nom court de couleur pour les faces.
 
 ## 📤 Argument de sortie
@@ -28,13 +28,15 @@ Afficher un diagramme en barres verticales 3-D.
 ## 📄 Description
 
 
-<b>bar3</b> affiche les colonnes sous forme de cuboides 3-D. Les colonnes de la matrice sont placees selon x et les lignes selon y. 
+<b>bar3</b> affiche les colonnes sous forme de cuboides 3-D. Les colonnes de la matrice sont placées selon x et les lignes selon y. 
 
-Utiliser <b>'grouped'</b> pour grouper les colonnes de matrice a chaque position de ligne et <b>'stacked'</b> pour les empiler.
+Utiliser <b>'grouped'</b> pour grouper les colonnes de matrice à chaque position de ligne et <b>'stacked'</b> pour les empiler. 
+
+Les limites et graduations x suivent les colonnes et les graduations y les lignes ; les limites y et z et les graduations z restent automatiques et suivent donc les données et la taille des axes.
 
 ## 💡 Exemples
 
-Barres 3-D detachees depuis une matrice.
+Barres 3-D détachées depuis une matrice.
 
 ```matlab
 f = figure();
@@ -62,7 +64,7 @@ bar3(z, y);
 
 ```
 <img src="bar3_3.svg" align="middle"/>
-Barres 3-D groupees.
+Barres 3-D groupées.
 
 ```matlab
 f = figure();
@@ -71,7 +73,7 @@ bar3(y, 'grouped');
 
 ```
 <img src="bar3_4.svg" align="middle"/>
-Barres 3-D empilees avec valeurs positives et negatives.
+Barres 3-D empilées avec valeurs positives et négatives.
 
 ```matlab
 f = figure();
@@ -80,7 +82,7 @@ bar3(y, 'stacked');
 
 ```
 <img src="bar3_5.svg" align="middle"/>
-Definir la couleur et la transparence.
+Définir la couleur et la transparence.
 
 ```matlab
 f = figure();

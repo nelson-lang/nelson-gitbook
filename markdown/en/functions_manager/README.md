@@ -26,10 +26,12 @@ Utilities are available to check for the existence of built-in, macro, or mex fu
 - [localfunctions](localfunctions.md) - Return handles to local functions in the current file.
 - [macroargs](macroargs.md) - Returns variables names of a function.
 - [path](path.md) - Modify or display Nelson’s load path.
+- [pathdef](pathdef.md) - Search path saved by savepath.
 - [private functions](private_functions.md) - Private functions.
 - [rehash](rehash.md) - Reinitialize Nelson’s search path directory cache.
 - [restoredefaultpath](restoredefaultpath.md) - Restore Nelson’s path to its initial state at startup.
 - [rmpath](rmpath.md) - Remove directory from search path.
+- [savepath](savepath.md) - Save the search path for the next sessions.
 - [userpath](userpath.md) - Displays or modify default user functions directory.
 - [what](what.md) - Get Nelson builtin and macro list.
 - [which](which.md) - Locates functions and built-in.

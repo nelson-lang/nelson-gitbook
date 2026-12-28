@@ -2,7 +2,7 @@
 
 = nanmedian <statistics:1_descriptive_statistics_visualization.nanmedian>
 
-Mediane en ignorant les valeurs NaN.
+Médiane en ignorant les valeurs NaN.
 
 == Syntaxe
 
@@ -13,9 +13,9 @@ Mediane en ignorant les valeurs NaN.
 
 == Description
 
-#strong[nanmedian]; calcule la mediane apres suppression des valeurs #strong[NaN]; dans chaque tranche traitee.
+#strong[nanmedian]; calcule la médiane après suppression des valeurs #strong[NaN]; dans chaque tranche traitée.
 
- La dimension par defaut est la premiere dimension non singleton.
+ La dimension par défaut est la première dimension non singleton.
 
 
 == Exemple

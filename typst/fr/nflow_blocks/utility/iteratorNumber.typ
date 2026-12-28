@@ -62,7 +62,7 @@ fournit l'indice d'itération courant dans un sous-système For\/While Iterator
 
 == Voir aussi
 
-#nlink(<nflow_blocks:utility.iteratorCondition>)[iteratorCondition];, #nlink(<nflow_blocks:utility.subsystem>)[subsystem];.
+#nlink(<nflow_blocks:utility.iteratorCondition>)[iteratorCondition];, #nlink(<nflow_blocks:utility.SubSystem>)[SubSystem];.
 
 == Historique
 

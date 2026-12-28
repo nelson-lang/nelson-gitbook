@@ -21,12 +21,12 @@
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title">
 <span class="keyword-title">Conflits de file de timers</span>, <span class="keyword-alias">gestion des conflits de file de timer</span>, <span class="keyword-alias">busy mode timer</span>
 </div></div>
-<div class="section syntax-section"><div class="subtitle">Controler le comportement lorsque des callbacks de timer sont encore en file quand un timer a cadence fixe se declenche a nouveau.</div></div>
+<div class="section syntax-section"><div class="subtitle">Contrôler le comportement lorsque des callbacks de timer sont encore en file quand un timer a cadence fixe se déclenche à nouveau.</div></div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>L'execution des callbacks de timer est serialisee par l'evaluateur. Un timer a cadence fixe peut se declencher a nouveau alors qu'un callback <b>TimerFcn</b> precedent est encore en file ou en cours. La propriete <b>BusyMode</b> controle la resolution de ce conflit par Nelson.</p>
+    <p>L'exécution des callbacks de timer est sérialisée par l'évaluateur. Un timer a cadence fixe peut se declencher à nouveau alors qu'un callback <b>TimerFcn</b> précédent est encore en file ou en cours. La propriété <b>BusyMode</b> contrôle la résolution de ce conflit par Nelson.</p>
     <table border="1">
       <tr>
         <th>BusyMode</th>
@@ -34,25 +34,25 @@
       </tr>
       <tr>
         <td>drop</td>
-        <td>Conserve au plus un callback en attente pour le timer. Les declenchements supplementaires sont ignores.</td>
+        <td>Conserve au plus un callback en attente pour le timer. Les déclenchements supplémentaires sont ignorés.</td>
       </tr>
       <tr>
         <td>queue</td>
-        <td>Met chaque declenchement en file. Le timer peut continuer a executer des callbacks apres le passage des heures de declenchement prevues.</td>
+        <td>Met chaque déclenchement en file. Le timer peut continuer à exécuter des callbacks après le passage des heures de déclenchement prévues.</td>
       </tr>
       <tr>
         <td>error</td>
-        <td>Arrete le timer et execute <b>ErrorFcn</b>, puis <b>StopFcn</b> si ces callbacks sont definis.</td>
+        <td>Arrête le timer et exécute <b>ErrorFcn</b>, puis <b>StopFcn</b> si ces callbacks sont définis.</td>
       </tr>
     </table>
-    <p><b>BusyMode</b> s'applique a l'execution <b>fixedRate</b>. Pour <b>fixedDelay</b> et <b>fixedSpacing</b>, le declenchement suivant est planifie apres la fin du callback, donc les callbacks ne s'accumulent pas de la meme maniere.</p>
+    <p><b>BusyMode</b> s'applique à l'exécution <b>fixedRate</b>. Pour <b>fixedDelay</b> et <b>fixedSpacing</b>, le déclenchement suivant est planifie après la fin du callback, donc les callbacks ne s'accumulent pas de la même manière.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Utiliser le mode queue lorsque chaque declenchement planifie doit etre conserve.</div>
+<div class="example-title">Utiliser le mode queue lorsque chaque déclenchement planifie doit être conservé.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">t = timer('ExecutionMode', 'fixedRate', ...
   'BusyMode', 'queue', ...
@@ -67,7 +67,7 @@ delete(t);</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser le mode error pour arreter le timer lorsque la file de callbacks ne suit pas.</div>
+<div class="example-title">Utiliser le mode error pour arrêter le timer lorsque la file de callbacks ne suit pas.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">t = timer('ExecutionMode', 'fixedRate', ...
   'BusyMode', 'error', ...

@@ -2,26 +2,26 @@
 <help_summary>
   <toc>
     <module>categorical</module>
-    <section name="Tableaux categoriels">
+    <section name="Tableaux catégoriels">
       <chapter_description>
-    <p>Le module Categorical fournit des tableaux dont les elements appartiennent a un ensemble fixe de categories textuelles.</p>
+    <p>Le module Categorical fournit des tableaux dont les éléments appartiennent à un ensemble fixe de catégories textuelles.</p>
   </chapter_description>
-      <keyword name="addcats" link="addcats.html" description="Ajouter des categories a un tableau categoriel."/>
+      <keyword name="addcats" link="addcats.html" description="Ajouter des catégories a un tableau catégoriel."/>
       <keyword name="categorical" link="categorical.html" description="Créer un tableau catégoriel."/>
-      <keyword name="categories" link="categories.html" description="Lister les categories d'un tableau categoriel."/>
-      <keyword name="combinations" link="combinations.html" description="Generer toutes les combinaisons de valeurs."/>
-      <keyword name="countcats" link="countcats.html" description="Compter les elements categoriels par categorie."/>
-      <keyword name="histcounts" link="histcounts.html" description="Compter les valeurs categorielles pour des resumes de type histogramme."/>
-      <keyword name="iscategorical" link="iscategorical.html" description="Determiner si un tableau est categoriel."/>
-      <keyword name="iscategory" link="iscategory.html" description="Determiner si des noms sont des categories."/>
-      <keyword name="isordinal" link="isordinal.html" description="Determiner si un tableau categoriel est ordinal."/>
-      <keyword name="isprotected" link="isprotected.html" description="Determiner si un tableau categoriel est protege."/>
-      <keyword name="isundefined" link="isundefined.html" description="Trouver les elements categoriels non definis."/>
-      <keyword name="mergecats" link="mergecats.html" description="Fusionner des categories dans un tableau categoriel."/>
-      <keyword name="removecats" link="removecats.html" description="Supprimer des categories d'un tableau categoriel."/>
-      <keyword name="renamecats" link="renamecats.html" description="Renommer les categories d'un tableau categoriel."/>
-      <keyword name="reordercats" link="reordercats.html" description="Reordonner les categories d'un tableau categoriel."/>
-      <keyword name="setcats" link="setcats.html" description="Definir la liste des categories d'un tableau categoriel."/>
+      <keyword name="categories" link="categories.html" description="Lister les catégories d'un tableau catégoriel."/>
+      <keyword name="combinations" link="combinations.html" description="Générer toutes les combinaisons de valeurs."/>
+      <keyword name="countcats" link="countcats.html" description="Compter les éléments catégoriels par catégorie."/>
+      <keyword name="histcounts" link="histcounts.html" description="Compter les valeurs catégorielles pour des resumes de type histogramme."/>
+      <keyword name="iscategorical" link="iscategorical.html" description="Déterminer si un tableau est catégoriel."/>
+      <keyword name="iscategory" link="iscategory.html" description="Déterminer si des noms sont des catégories."/>
+      <keyword name="isordinal" link="isordinal.html" description="Déterminer si un tableau catégoriel est ordinal."/>
+      <keyword name="isprotected" link="isprotected.html" description="Déterminer si un tableau catégoriel est protégé."/>
+      <keyword name="isundefined" link="isundefined.html" description="Trouver les éléments catégoriels non définis."/>
+      <keyword name="mergecats" link="mergecats.html" description="Fusionner des catégories dans un tableau catégoriel."/>
+      <keyword name="removecats" link="removecats.html" description="Supprimer des catégories d'un tableau catégoriel."/>
+      <keyword name="renamecats" link="renamecats.html" description="Renommer les catégories d'un tableau catégoriel."/>
+      <keyword name="reordercats" link="reordercats.html" description="Reordonner les catégories d'un tableau catégoriel."/>
+      <keyword name="setcats" link="setcats.html" description="Définir la liste des catégories d'un tableau catégoriel."/>
     </section>
   </toc>
 </help_summary>

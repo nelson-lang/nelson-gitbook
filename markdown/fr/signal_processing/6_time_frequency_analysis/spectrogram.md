@@ -1,6 +1,6 @@
 # spectrogram
 
-Spectrogramme par transformees de Fourier locales.
+Spectrogramme par transformées de Fourier locales.
 
 ## 📝 Syntaxe
 
@@ -9,23 +9,23 @@ Spectrogramme par transformees de Fourier locales.
 
 ## 📥 Argument d'entrée
 
-- X - signal d'entree.
-- window - vecteur de fenetre ou longueur.
-- noverlap - nombre d'echantillons de recouvrement.
+- X - signal d'entrée.
+- window - vecteur de fenêtre ou longueur.
+- noverlap - nombre d'échantillons de recouvrement.
 - NFFT - longueur de FFT.
-- Fs - frequence d'echantillonnage.
+- Fs - fréquence d'échantillonnage.
 
 ## 📤 Argument de sortie
 
 - S - spectre local complexe.
-- F - vecteur de frequences.
+- F - vecteur de fréquences.
 - T - vecteur de temps.
-- P - estimation de densite spectrale de puissance.
+- P - estimation de densité spectrale de puissance.
 
 ## 📄 Description
 
 
-<b>spectrogram</b> decoupe le signal en segments fenetres recouvrants et calcule une FFT pour chaque segment.
+<b>spectrogram</b> découpe le signal en segments fenêtres recouvrants et calcule une FFT pour chaque segment.
 
 ## 💡 Exemples
 
@@ -36,7 +36,7 @@ Spectrogramme par transformees de Fourier locales.
 [s, f, t] = spectrogram(sin((0:255)' * 0.1), 64, 32, 128, 10);
 
 ```
-Afficher le spectrogramme (transformee de Fourier a court terme).
+Afficher le spectrogramme (transformée de Fourier a court terme).
 
 ```matlab
 spectrogram(sin((0:255)' * 0.1), 64, 32, 128, 10);

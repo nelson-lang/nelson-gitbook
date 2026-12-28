@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">regexp</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Recherche par expression reguliere.</div></div>
+<div class="section syntax-section"><div class="subtitle">Recherche par expression régulière.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -40,11 +40,11 @@ out = regexp(..., option)
 </tr>
 <tr>
 <td class="param-name">str</td>
-<td>vecteur de caracteres, tableau de chaines ou cellule de vecteurs de caracteres.</td>
+<td>vecteur de caractères, tableau de chaînes ou cellule de vecteurs de caractères.</td>
 </tr>
 <tr>
 <td class="param-name">expression</td>
-<td>expression reguliere.</td>
+<td>expression régulière.</td>
 </tr>
 <tr>
 <td class="param-name">outkey</td>
@@ -68,7 +68,7 @@ out = regexp(..., option)
 </tr>
 <tr>
 <td class="param-name">out</td>
-<td>indices, correspondances, jetons, structures de jetons nommes ou texte decoupe.</td>
+<td>indices, correspondances, jetons, structures de jetons nommés ou texte découpe.</td>
 </tr>
 </table>
 </div>
@@ -77,13 +77,13 @@ out = regexp(..., option)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>regexp</b> recherche du texte avec des expressions regulieres compatibles PCRE.</p>
-    <p>Une expression reguliere decrit un motif plutot qu'une chaine litterale. Elle est utile lorsque le texte peut varier, par exemple pour reconnaitre des identifiants, des dates, des adresses email, des nombres, des balises ou plusieurs orthographes voisines.</p>
-    <p>La demarche habituelle consiste a reperer les parties caracteristiques du texte, a traduire chaque partie en syntaxe d'expression reguliere, puis a appeler <b>regexp</b> avec la cle de sortie adaptee.</p>
-    <p>Par defaut, <b>regexp</b> renvoie les indices de debut, bases sur 1, de toutes les correspondances sans recouvrement. La recherche reprend apres la fin de la correspondance precedente. L'option <b>
+      <b>regexp</b> recherche du texte avec des expressions régulières compatibles PCRE.</p>
+    <p>Une expression régulière décrit un motif plutôt qu'une chaîne littérale. Elle est utile lorsque le texte peut varier, par exemple pour reconnaître des identifiants, des dates, des adresses email, des nombres, des balises ou plusieurs orthographes voisines.</p>
+    <p>La démarche habituelle consiste a repérer les parties caractéristiques du texte, a traduire chaque partie en syntaxe d'expression régulière, puis a appeler <b>regexp</b> avec la clé de sortie adaptée.</p>
+    <p>Par défaut, <b>regexp</b> renvoie les indices de début, bases sur 1, de toutes les correspondances sans recouvrement. La recherche reprend après la fin de la correspondance précédente. L'option <b>
         'once'
-      </b> arrete la recherche apres la premiere correspondance.</p>
-    <p>Metacaracteres courants :</p>
+      </b> arrête la recherche après la première correspondance.</p>
+    <p>Métacaractères courants :</p>
     <table style="width:100%">
       <tr>
         <th>Motif</th>
@@ -92,7 +92,7 @@ out = regexp(..., option)
       </tr>
       <tr>
         <td>.</td>
-        <td>n'importe quel caractere</td>
+        <td>n'importe quel caractère</td>
         <td>
           <b>
             'a.c'
@@ -105,7 +105,7 @@ out = regexp(..., option)
       </tr>
       <tr>
         <td>[abc]</td>
-        <td>un caractere parmi un ensemble</td>
+        <td>un caractère parmi un ensemble</td>
         <td>
           <b>
             '[ch]at'
@@ -118,15 +118,15 @@ out = regexp(..., option)
       </tr>
       <tr>
         <td>[^abc]</td>
-        <td>un caractere absent de l'ensemble</td>
+        <td>un caractère absent de l'ensemble</td>
         <td>
           <b>
             '[^0-9]'
-          </b> reconnait un caractere qui n'est pas un chiffre</td>
+          </b> reconnait un caractère qui n'est pas un chiffre</td>
       </tr>
       <tr>
         <td>[a-z]</td>
-        <td>un caractere dans une plage</td>
+        <td>un caractère dans une plage</td>
         <td>
           <b>
             '[A-Z]+'
@@ -134,7 +134,7 @@ out = regexp(..., option)
       </tr>
       <tr>
         <td>\w, \W</td>
-        <td>caractere de mot ou caractere qui n'est pas de mot</td>
+        <td>caractère de mot ou caractère qui n'est pas de mot</td>
         <td>
           <b>
             '\w+'
@@ -150,14 +150,14 @@ out = regexp(..., option)
       </tr>
       <tr>
         <td>\s, \S</td>
-        <td>espace blanc ou caractere non blanc</td>
+        <td>espace blanc ou caractère non blanc</td>
         <td>
           <b>
             '\w+\s+\w+'
-          </b> reconnait deux mots separes par des espaces</td>
+          </b> reconnait deux mots séparés par des espaces</td>
       </tr>
     </table>
-    <p>Les quantificateurs indiquent combien de fois l'expression precedente peut apparaitre.</p>
+    <p>Les quantificateurs indiquent combien de fois l'expression précédente peut apparaître.</p>
     <table style="width:100%">
       <tr>
         <th>Motif</th>
@@ -165,7 +165,7 @@ out = regexp(..., option)
       </tr>
       <tr>
         <td>expr*</td>
-        <td>zero fois ou plus</td>
+        <td>zéro fois ou plus</td>
       </tr>
       <tr>
         <td>expr+</td>
@@ -173,7 +173,7 @@ out = regexp(..., option)
       </tr>
       <tr>
         <td>expr?</td>
-        <td>zero ou une fois</td>
+        <td>zéro ou une fois</td>
       </tr>
       <tr>
         <td>expr{m,n}</td>
@@ -188,12 +188,12 @@ out = regexp(..., option)
         <td>exactement <b>n</b> fois</td>
       </tr>
     </table>
-    <p>Les quantificateurs sont avides par defaut. Ajoutez <b>?</b> apres un quantificateur pour une correspondance minimale, par exemple <b>
+    <p>Les quantificateurs sont avides par défaut. Ajoutez <b>?</b> après un quantificateur pour une correspondance minimale, par exemple <b>
         '.*?'
-      </b>. Ajoutez <b>+</b> apres un quantificateur pour une correspondance possessive, par exemple <b>
+      </b>. Ajoutez <b>+</b> après un quantificateur pour une correspondance possessive, par exemple <b>
         '.*+'
       </b>.</p>
-    <p>Les groupes controlent les jetons et les alternatives.</p>
+    <p>Les groupes contrôlent les jetons et les alternatives.</p>
     <table style="width:100%">
       <tr>
         <th>Motif</th>
@@ -209,7 +209,7 @@ out = regexp(..., option)
       </tr>
       <tr>
         <td>(?&lt;nom&gt;expr)</td>
-        <td>capture un jeton nomme</td>
+        <td>capture un jeton nommé</td>
       </tr>
       <tr>
         <td>(expr1|expr2)</td>
@@ -217,10 +217,10 @@ out = regexp(..., option)
       </tr>
       <tr>
         <td>\1, \2, ...</td>
-        <td>reconnait le meme texte qu'un jeton deja capture</td>
+        <td>reconnait le même texte qu'un jeton déjà capturé</td>
       </tr>
     </table>
-    <p>Les ancres et assertions reconnaissent des positions plutot que des caracteres.</p>
+    <p>Les ancres et assertions reconnaissent des positions plutôt que des caractères.</p>
     <table style="width:100%">
       <tr>
         <th>Motif</th>
@@ -228,7 +228,7 @@ out = regexp(..., option)
       </tr>
       <tr>
         <td>^, $</td>
-        <td>debut et fin du texte, ou debut et fin de ligne avec <b>
+        <td>début et fin du texte, ou début et fin de ligne avec <b>
             'lineanchors'
           </b>
         </td>
@@ -236,19 +236,19 @@ out = regexp(..., option)
       <tr>
         <td>\&lt;, \&gt;
         </td>
-        <td>debut et fin d'un mot</td>
+        <td>début et fin d'un mot</td>
       </tr>
       <tr>
         <td>\b, \B</td>
-        <td>frontiere de mot ou absence de frontiere de mot</td>
+        <td>frontière de mot ou absence de frontière de mot</td>
       </tr>
       <tr>
         <td>(?=expr), (?!expr)</td>
-        <td>anticipation positive ou negative</td>
+        <td>anticipation positive ou négative</td>
       </tr>
       <tr>
         <td>(?&lt;=expr), (?&lt;!expr)</td>
-        <td>retour arriere positif ou negatif</td>
+        <td>retour arrière positif ou négatif</td>
       </tr>
     </table>
     <p>Utilisez <b>
@@ -259,14 +259,14 @@ out = regexp(..., option)
         'lineanchors'
       </b> pour appliquer <b>^</b> et <b>$</b> ligne par ligne, et <b>
         'forceCellOutput'
-      </b> pour forcer les resultats scalaires dans des cellules.</p>
+      </b> pour forcer les résultats scalaires dans des cellules.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Trouver les indices de debut et le texte reconnu.</div>
+<div class="example-title">Trouver les indices de début et le texte reconnu.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">regexp('bat cat coat', 'c[aeiou]+t')
 regexp('She sells sea shells.', '[Ss]h.', 'match')
@@ -275,7 +275,7 @@ regexp('01/11/2000', '(?&lt;month&gt;\d+)/(?&lt;day&gt;\d+)/(?&lt;year&gt;\d+)',
 </div>
 </div>
 <div class="example">
-<div class="example-title">Reconnaitre plusieurs unites de vitesse avec une seule expression.</div>
+<div class="example-title">Reconnaître plusieurs unités de vitesse avec une seule expression.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">txt = ['The train traveled at 250 kilometers per hour ', ...
        'and the car traveled at 120 km/h.'];
@@ -296,7 +296,7 @@ regexp(contacts, email, 'match')</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser des jetons, des jetons nommes et le decoupage.</div>
+<div class="example-title">Utiliser des jetons, des jetons nommés et le decoupage.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">regexp('3.14', '(\d+)\.(\d+)', 'tokens', 'once')
 regexp('color: blue', '(?&lt;key&gt;\w+):\s*(?&lt;value&gt;\w+)', 'names')

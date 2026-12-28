@@ -12,10 +12,13 @@ The Data Analysis module provides tools for performing numerical and array-based
 
 - #nlink(<data_analysis:accumarray>)[accumarray]: Construct array by accumulation.
 - #nlink(<data_analysis:allbetween>)[allbetween]: Determine whether all array elements are between lower and upper bounds.
+- #nlink(<data_analysis:allunique>)[allunique]: Check whether all values are distinct.
 - #nlink(<data_analysis:anymissing>)[anymissing]: Check whether an array contains missing values.
+- #nlink(<data_analysis:anynan>)[anynan]: Check whether an array contains NaN values.
 - #nlink(<data_analysis:bounds>)[bounds]: Smallest and largest array elements.
 - #nlink(<data_analysis:conv>)[conv]: Convolution and polynomial multiplication.
 - #nlink(<data_analysis:conv2>)[conv2]: 2-D convolution.
+- #nlink(<data_analysis:convn>)[convn]: N-D convolution.
 - #nlink(<data_analysis:cummax>)[cummax]: Cumulative maximum of array elements.
 - #nlink(<data_analysis:cummin>)[cummin]: Cumulative minimum of array elements.
 - #nlink(<data_analysis:cumprod>)[cumprod]: Cumulative product of array elements.
@@ -33,6 +36,7 @@ The Data Analysis module provides tools for performing numerical and array-based
 - #nlink(<data_analysis:ismembertol>)[ismembertol]: Members of a set within a tolerance.
 - #nlink(<data_analysis:ismissing>)[ismissing]: Check for missing values.
 - #nlink(<data_analysis:issorted>)[issorted]: Determine if array is sorted.
+- #nlink(<data_analysis:isuniform>)[isuniform]: Check whether a vector is evenly spaced.
 - #nlink(<data_analysis:max>)[max]: Maximum elements of an array.
 - #nlink(<data_analysis:min>)[min]: Minimum elements of an array.
 - #nlink(<data_analysis:movmad>)[movmad]: Moving median absolute deviation.
@@ -45,6 +49,8 @@ The Data Analysis module provides tools for performing numerical and array-based
 - #nlink(<data_analysis:movsum>)[movsum]: Moving sum.
 - #nlink(<data_analysis:movvar>)[movvar]: Moving variance.
 - #nlink(<data_analysis:normalize>)[normalize]: Normalize data.
+- #nlink(<data_analysis:numunique>)[numunique]: Number of distinct values.
+- #nlink(<data_analysis:paddata>)[paddata]: Pad data to a given length.
 - #nlink(<data_analysis:prod>)[prod]: Product of array elements.
 - #nlink(<data_analysis:rescale>)[rescale]: Scale array elements to a fixed interval.
 - #nlink(<data_analysis:rmmissing>)[rmmissing]: Remove missing data.
@@ -57,6 +63,7 @@ The Data Analysis module provides tools for performing numerical and array-based
 - #nlink(<data_analysis:subspace>)[subspace]: Measure of distance (angle) between two subspaces spanned by columns of matrices.
 - #nlink(<data_analysis:sum>)[sum]: Sum of array elements.
 - #nlink(<data_analysis:summary>)[summary]: Summarize table variables or categorical values.
+- #nlink(<data_analysis:trimdata>)[trimdata]: Trim data to a given length.
 - #nlink(<data_analysis:union>)[union]: Set union of two arrays.
 - #nlink(<data_analysis:unique>)[unique]: Unique values.
 - #nlink(<data_analysis:uniquetol>)[uniquetol]: Unique values within a tolerance.
@@ -68,13 +75,19 @@ The Data Analysis module provides tools for performing numerical and array-based
 #pagebreak(weak: true)
 #include "allbetween.typ"
 #pagebreak(weak: true)
+#include "allunique.typ"
+#pagebreak(weak: true)
 #include "anymissing.typ"
+#pagebreak(weak: true)
+#include "anynan.typ"
 #pagebreak(weak: true)
 #include "bounds.typ"
 #pagebreak(weak: true)
 #include "conv.typ"
 #pagebreak(weak: true)
 #include "conv2.typ"
+#pagebreak(weak: true)
+#include "convn.typ"
 #pagebreak(weak: true)
 #include "cummax.typ"
 #pagebreak(weak: true)
@@ -110,6 +123,8 @@ The Data Analysis module provides tools for performing numerical and array-based
 #pagebreak(weak: true)
 #include "issorted.typ"
 #pagebreak(weak: true)
+#include "isuniform.typ"
+#pagebreak(weak: true)
 #include "max.typ"
 #pagebreak(weak: true)
 #include "min.typ"
@@ -134,6 +149,10 @@ The Data Analysis module provides tools for performing numerical and array-based
 #pagebreak(weak: true)
 #include "normalize.typ"
 #pagebreak(weak: true)
+#include "numunique.typ"
+#pagebreak(weak: true)
+#include "paddata.typ"
+#pagebreak(weak: true)
 #include "prod.typ"
 #pagebreak(weak: true)
 #include "rescale.typ"
@@ -157,6 +176,8 @@ The Data Analysis module provides tools for performing numerical and array-based
 #include "sum.typ"
 #pagebreak(weak: true)
 #include "summary.typ"
+#pagebreak(weak: true)
+#include "trimdata.typ"
 #pagebreak(weak: true)
 #include "union.typ"
 #pagebreak(weak: true)

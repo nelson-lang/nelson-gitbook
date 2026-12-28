@@ -9,18 +9,18 @@ Supprime les petits composants connexes d une image binaire.
 
 ## 📥 Argument d'entrée
 
-- BW - Image binaire d'entree. Les valeurs non nulles sont traitees comme true.
-- minSize - Taille minimale de composante connexe a conserver, sous forme de scalaire entier non negatif.
-- conn - Connectivite, 4 ou 8.
+- BW - Image binaire d'entrée. Les valeurs non nulles sont traitées comme true.
+- minSize - Taille minimale de composante connexe à conserver, sous forme de scalaire entier non négatif.
+- conn - Connectivité, 4 ou 8.
 
 ## 📤 Argument de sortie
 
-- BW2 - Image logique apres suppression des petites composantes.
+- BW2 - Image logique après suppression des petites composantes.
 
 ## 📄 Description
 
 
-Supprime les petits composants connexes d une image binaire. minSize doit etre un scalaire entier non negatif. Les connectivites prises en charge sont 4 et 8.
+Supprime les petits composants connexes d une image binaire. minSize doit être un scalaire entier non négatif. Les connectivités prises en charge sont 4 et 8.
 
 ## 💡 Exemple
 

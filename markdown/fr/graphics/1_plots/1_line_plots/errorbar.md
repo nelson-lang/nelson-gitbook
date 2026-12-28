@@ -1,6 +1,6 @@
 # errorbar
 
-Trace des donnees avec barres d'erreur.
+Trace des données avec barres d'erreur.
 
 ## 📝 Syntaxe
 
@@ -18,33 +18,33 @@ Trace des donnees avec barres d'erreur.
 
 - X - valeurs x.
 - Y - valeurs y.
-- E - erreurs y symetriques.
-- YNEG - erreurs y negatives.
+- E - erreurs y symétriques.
+- YNEG - erreurs y négatives.
 - YPOS - erreurs y positives.
-- XNEG - erreurs x negatives.
+- XNEG - erreurs x négatives.
 - XPOS - erreurs x positives.
 - orientation - orientation des barres d'erreur : <b>'vertical'</b>, <b>'horizontal'</b> ou <b>'both'</b>.
-- lineSpec - specification de style, marqueur et couleur.
-- propertyName - nom d'une propriete de l'objet errorbar.
-- propertyValue - valeur d'une propriete de l'objet errorbar.
+- lineSpec - spécification de style, marqueur et couleur.
+- propertyName - nom d'une propriété de l'objet errorbar.
+- propertyValue - valeur d'une propriété de l'objet errorbar.
 - ax - objet axes cible.
 
 ## 📤 Argument de sortie
 
-- h - objet graphique errorbar ou vecteur ligne d'objets errorbar pour des donnees matricielles.
+- h - objet graphique errorbar ou vecteur ligne d'objets errorbar pour des données matricielles.
 
 ## 📄 Description
 
 
-<b>errorbar</b> trace des donnees x et y avec des barres d'erreur verticales ou combinees x/y. 
+<b>errorbar</b> trace des données x et y avec des barres d'erreur verticales ou combinées x/y. 
 
-Les entrees vectorielles creent un objet errorbar. Les entrees matricielles creent un objet errorbar par colonne. 
+Les entrées vectorielles créent un objet errorbar. Les entrées matricielles créent un objet errorbar par colonne. 
 
-Voir [proprietes de errorbar](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.errorbar.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de errorbar](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.errorbar.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemples
 
-Tracer des barres d'erreur verticales de meme longueur.
+Tracer des barres d'erreur verticales de même longueur.
 
 ```matlab
 x = 1:10:100;
@@ -84,7 +84,7 @@ errorbar(x, y, err, 'both', 'o');
 
 ```
 <img src="errorbar_4.svg" align="middle"/>
-Controler les longueurs des barres dans toutes les directions.
+Contrôler les longueurs des barres dans toutes les directions.
 
 ```matlab
 x = 1:10:100;

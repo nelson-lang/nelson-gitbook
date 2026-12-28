@@ -2,7 +2,7 @@
 
 = binoinv <statistics:2_probability_distributions.binoinv>
 
-Fonction de repartition inverse binomiale
+Fonction de répartition inverse binomiale
 
 == Syntaxe
 
@@ -10,17 +10,17 @@ Fonction de repartition inverse binomiale
 
 == Argument d'entrée
 
-/ y: tableau numerique reel de probabilites.
-/ n: nombre entier non negatif d'essais.
-/ p: probabilite de succes dans \[0,1\].
+/ y: tableau numérique réel de probabilités.
+/ n: nombre entier non négatif d'essais.
+/ p: probabilité de succès dans \[0,1\].
 
 == Argument de sortie
 
-/ x: plus petites valeurs entieres dont les probabilites cumulees sont au moins y.
+/ x: plus petites valeurs entières dont les probabilités cumulées sont au moins y.
 
 == Description
 
-#strong[binoinv]; calcule les probabilites inverses de queue inferieure binomiale.
+#strong[binoinv]; calcule les probabilités inversés de queue inférieure binomiale.
 
 
 == Exemple

@@ -12,11 +12,11 @@ Somme, en ignorant les valeurs NaN.
 ## 📄 Description
 
 
-<b>nansum</b> calcule la somme apres suppression des valeurs <b>NaN</b> de chaque tranche traitee ; une tranche uniquement composee de <b>NaN</b> a pour somme <b>0</b>. 
+<b>nansum</b> calcule la somme après suppression des valeurs <b>NaN</b> de chaque tranche traitée ; une tranche uniquement composée de <b>NaN</b> a pour somme <b>0</b>. 
 
-La dimension de travail par defaut est la premiere dimension non singuliere. 
+La dimension de travail par défaut est la première dimension non singulière. 
 
-Equivalent a <b>sum(X, ..., 'omitnan')</b>.
+Équivalent à <b>sum(X, ..., 'omitnan')</b>.
 
 ## 💡 Exemple
 

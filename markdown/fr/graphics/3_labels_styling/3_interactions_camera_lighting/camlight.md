@@ -1,6 +1,6 @@
 # camlight
 
-Cree ou positionne une lumiere par rapport a la camera.
+Crée ou positionne une lumière par rapport à la caméra.
 
 ## 📝 Syntaxe
 
@@ -14,7 +14,7 @@ Cree ou positionne une lumiere par rapport a la camera.
 ## 📄 Description
 
 
-<b>camlight</b> place une lumiere infinie depuis la camera courante ou une position angulaire.
+<b>camlight</b> place une lumière infinie depuis la caméra courante ou une position angulaire.
 
 ## 💡 Exemple
 

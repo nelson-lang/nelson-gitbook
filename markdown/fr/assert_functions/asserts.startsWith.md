@@ -1,6 +1,6 @@
 # asserts.startsWith
 
-Verifie qu'un texte commence par un prefixe.
+Vérifie qu'un texte commence par un préfixe.
 
 ## 📝 Syntaxe
 
@@ -9,20 +9,20 @@ Verifie qu'un texte commence par un prefixe.
 
 ## 📥 Argument d'entrée
 
-- text - Vecteur de caracteres ou scalaire string a tester.
-- prefix - Prefixe attendu.
+- text - Vecteur de caractères ou scalaire string à tester.
+- prefix - Préfixe attendu.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsque text commence par prefix. 
+L'assertion réussit lorsque text commence par prefix. 
 
-Avec sorties, un prefixe manquant est retourne comme echec d'assertion.
+Avec sorties, un préfixe manquant est retourné comme échec d'assertion.
 
 ## 💡 Exemples
 

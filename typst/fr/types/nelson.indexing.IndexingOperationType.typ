@@ -10,11 +10,11 @@ Type d'une opération d'indexation.
 
 == Argument d'entrée
 
-/ t: valeur d'enumeration de type d'operation d'indexation.
+/ t: valeur d'énumération de type d'opération d'indexation.
 
 == Argument de sortie
 
-/ t: valeur d'enumeration de type d'operation d'indexation.
+/ t: valeur d'énumération de type d'opération d'indexation.
 
 == Description
 

@@ -1,6 +1,6 @@
 # fitensemble
 
-Ajuste un modele d'ensemble avec la syntaxe historique.
+Ajuste un modèle d'ensemble avec la syntaxe historique.
 
 ## 📝 Syntaxe
 
@@ -10,7 +10,7 @@ Ajuste un modele d'ensemble avec la syntaxe historique.
 ## 📄 Description
 
 
-<b>fitensemble</b> redirige la syntaxe historique vers <b>fitrensemble</b> ou <b>fitcensemble</b>. Utilisez <b>Type</b> pour choisir regression ou classification.
+<b>fitensemble</b> redirige la syntaxe historique vers <b>fitrensemble</b> ou <b>fitcensemble</b>. Utilisez <b>Type</b> pour choisir régression ou classification.
 
 ## 💡 Exemple
 

@@ -29,7 +29,9 @@ It is defined by specifying <b>numerator</b> and <b>denominator</b> of the trans
 
 When you include the <b>Ts</b> parameter, it allows you to create a discrete-time transfer function. 
 
-Setting <b>Ts</b> to -1 indicates an unspecified sampling time, and, in this scenario, the input arguments are treated as if they pertain to a continuous-time system.
+Setting <b>Ts</b> to -1 indicates an unspecified sampling time, and, in this scenario, the input arguments are treated as if they pertain to a continuous-time system. 
+
+<b>sys(:, j) = []</b> removes the inputs <b>j</b> and <b>sys(i, :) = []</b> removes the outputs <b>i</b>. An index is a number, a logical array, or a channel name. The right side must be written <b>[]</b>: an empty variable raises an error.
 
 ## 💡 Examples
 

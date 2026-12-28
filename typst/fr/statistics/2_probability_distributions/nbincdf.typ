@@ -2,7 +2,7 @@
 
 = nbincdf <statistics:2_probability_distributions.nbincdf>
 
-Fonction de repartition binomiale negative
+Fonction de répartition binomiale négative
 
 == Syntaxe
 
@@ -11,17 +11,17 @@ Fonction de repartition binomiale negative
 
 == Argument d'entrée
 
-/ x: tableau numerique reel : nombre d'echecs.
-/ r: scalaire positif ou tableau : nombre de succes.
-/ p: scalaire ou tableau dans l'intervalle \[0, 1\] : probabilite de succes.
+/ x: tableau numérique réel : nombre d'échecs.
+/ r: scalaire positif ou tableau : nombre de succès.
+/ p: scalaire ou tableau dans l'intervalle \[0, 1\] : probabilité de succès.
 
 == Argument de sortie
 
-/ pout: probabilites cumulees.
+/ pout: probabilités cumulées.
 
 == Description
 
-#strong[nbincdf]; calcule les probabilites cumulees de la loi binomiale negative.
+#strong[nbincdf]; calcule les probabilités cumulées de la loi binomiale négative.
 
 
 == Exemple

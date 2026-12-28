@@ -1,21 +1,21 @@
 # tutoriel masse implicite edo
 
-Resoudre des problemes EDO avec matrice de masse ou forme implicite.
+Résoudre des problèmes EDO avec matrice de masse ou forme implicite.
 
 ## 📄 Description
 
 
-Utilisez l'option <b>Mass</b> quand le systeme est ecrit <b>M(t,y)y'=f(t,y)</b>. Une matrice constante, un scalaire ou un handle de fonction peut definir la matrice de masse. 
+Utilisez l'option <b>Mass</b> quand le système est écrit <b>M(t,y)y'=f(t,y)</b>. Une matrice constante, un scalaire ou un handle de fonction peut définir la matrice de masse. 
 
-| Forme du probleme | Entree | Donnees requises | 
+| Forme du problème | Entrée | Données requises | 
 | --- | --- | --- | 
 | **M(t,y)y' = f(t,y)** | **ode15s**, **ode23t**, **ode23tb** | Option **Mass** et valeur initiale. | 
 | **F(t,y,yp) = 0** | **ode15i** | Valeur initiale et pente initiale. | 
-| Workflow objet | **ode** avec **EquationType** | Fonction residuelle, valeur initiale et pente initiale optionnelle. | 
+| Workflow objet | **ode** avec **EquationType** | Fonction résiduelle, valeur initiale et pente initiale optionnelle. | 
 
  
 
-Utilisez <b>ode15i</b> pour les equations residuelles implicites <b>F(t,y,yp)=0</b>. La forme fonction utilise la valeur initiale et la pente initiale fournies. Dans le workflow objet, <b>ComputeConsistentInitialConditions</b> peut ajuster la pente initiale en gardant la valeur initiale fixe.
+Utilisez <b>ode15i</b> pour les équations résiduelles implicites <b>F(t,y,yp)=0</b>. La forme fonction utilise la valeur initiale et la pente initiale fournies. Dans le workflow objet, <b>ComputeConsistentInitialConditions</b> peut ajuster la pente initiale en gardant la valeur initiale fixe.
 
 ## 💡 Exemples
 
@@ -25,7 +25,7 @@ Matrice de masse constante.
 options = odeset('Mass', 2, 'Jacobian', 1);
 [t, y] = ode15s(@(t,y) y, [0 0.5], 1, options)
 ```
-Equation residuelle implicite.
+Équation résiduelle implicite.
 
 ```matlab
 f = @(t,y,yp) yp + y;

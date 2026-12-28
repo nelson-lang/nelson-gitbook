@@ -12,10 +12,11 @@ Le module Types fournit des outils pour gérer et inspecter les types de donnée
 
 == Functions
 
-- #nlink(<types:class>)[class]: Renvoie le nom de classe d'une variable ou cree un objet nomme ancien style.
+- #nlink(<types:class>)[class]: Renvoie le nom de classe d'une variable ou crée un objet nomme ancien style.
 - #nlink(<types:cpp_api>)[cpp\_api]: Conventions de l'API C++ des valeurs pour les types noyau de Nelson.
 - #nlink(<types:inferiorto>)[inferiorto]: Déclare une précédence de classe inférieure.
-- #nlink(<types:isa>)[isa]: Renvoie true si une variable a la classe ou le type demande.
+- #nlink(<types:isUnderlyingType>)[isUnderlyingType]: Teste le type de données sous-jacent.
+- #nlink(<types:isa>)[isa]: Renvoie true si une variable a la classe ou le type demandé.
 - #nlink(<types:iscell>)[iscell]: Renvoie vrai si la variable var est un tableau de cellules.
 - #nlink(<types:ischar>)[ischar]: Renvoie vrai si la variable var est un tableau de caractères (char).
 - #nlink(<types:isclass>)[isclass]: Renvoie vrai si la variable var est un objet de classe.
@@ -63,6 +64,8 @@ Le module Types fournit des outils pour gérer et inspecter les types de donnée
 #include "cpp_api.typ"
 #pagebreak(weak: true)
 #include "inferiorto.typ"
+#pagebreak(weak: true)
+#include "isUnderlyingType.typ"
 #pagebreak(weak: true)
 #include "isa.typ"
 #pagebreak(weak: true)

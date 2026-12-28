@@ -1,6 +1,6 @@
 # strip
 
-Supprimer des caracteres en debut et fin de texte.
+Supprimer des caractères en début et fin de texte.
 
 ## 📝 Syntaxe
 
@@ -10,20 +10,20 @@ Supprimer des caracteres en debut et fin de texte.
 
 ## 📥 Argument d'entrée
 
-- str - tableau de caracteres, chaine scalaire, tableau de chaines ou cellule de vecteurs de caracteres.
-- side - selecteur de cote optionnel : leading, trailing, left, right ou both lorsque c'est pris en charge.
-- stripCharacter - caractere optionnel a supprimer a la place des blancs.
+- str - tableau de caractères, chaîne scalaire, tableau de chaînes ou cellule de vecteurs de caractères.
+- side - sélecteur de cote optionnel : leading, trailing, left, right ou both lorsque c'est pris en charge.
+- stripCharacter - caractère optionnel à supprimer à la place des blancs.
 
 ## 📤 Argument de sortie
 
-- res - texte dont les caracteres selectionnes en debut ou fin ont ete supprimes.
+- res - texte dont les caractères sélectionnés en début ou fin ont été supprimés.
 
 ## 📄 Description
 
 
-strip supprime par defaut les blancs en debut et fin de texte. 
+strip supprimé par défaut les blancs en début et fin de texte. 
 
-Des arguments optionnels peuvent selectionner un cote et le caractere a supprimer lorsque le module string le prend en charge.
+Des arguments optionnels peuvent sélectionner un cote et le caractère à supprimer lorsque le module string le prend en charge.
 
 ## Fonction(s) utilisée(s)
 
@@ -33,7 +33,7 @@ Des arguments optionnels peuvent selectionner un cote et le caractere a supprime
 
 ## 💡 Exemple
 
-Supprimer les blancs au debut et a la fin d'une chaine.
+Supprimer les blancs au début et à la fin d'une chaîne.
 
 ```matlab
 txt = strip("  Nel Son  ")

@@ -26,7 +26,7 @@ Créer un objet groupe.
 
  L'objet #strong[hggroup]; est utilisé pour regrouper des objets graphiques, tels que des lignes, des patches et du texte, afin qu'ils puissent être manipulés ensemble.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.hggroup.properties>)[proprietes de hggroup]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.hggroup.properties>)[proprietes de hggroup]; pour la liste complète des propriétés.
 
 
 == Exemple

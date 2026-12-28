@@ -2,7 +2,7 @@
 
 = tpdf <statistics:2_probability_distributions.tpdf>
 
-Densite de probabilite de Student t
+Densité de probabilité de Student t
 
 == Syntaxe
 
@@ -10,16 +10,16 @@ Densite de probabilite de Student t
 
 == Argument d'entrée
 
-/ x: tableau numerique reel : valeurs ou la distribution est evaluee.
-/ v: tableau numerique reel positif ou scalaire : degres de liberte.
+/ x: tableau numérique réel : valeurs ou la distribution est évaluée.
+/ v: tableau numérique réel positif ou scalaire : degrés de liberté.
 
 == Argument de sortie
 
-/ y: valeurs de densite de probabilite.
+/ y: valeurs de densité de probabilité.
 
 == Description
 
-#strong[tpdf]; calcule les valeurs de densite de probabilite de Student t. Les entrees scalaires sont etendues a la taille des tableaux.
+#strong[tpdf]; calcule les valeurs de densité de probabilité de Student t. Les entrées scalaires sont étendues a la taille des tableaux.
 
 
 == Exemple

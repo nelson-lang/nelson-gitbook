@@ -4,35 +4,35 @@
     <module>gui</module>
     <section name="Module GUI">
       <chapter_description>
-    <p>Le module GUI fournit des fonctions pour crÃ©er et interagir avec les composants d'interface graphique, les boÃ®tes de dialogue et les fenÃªtres d'application.</p>
+    <p>Le module GUI fournit des fonctions pour créer et interagir avec les composants d'interface graphique, les boîtes de dialogue et les fenêtrès d'application.</p>
   </chapter_description>
       <keyword name="commandhistory" link="commandhistory.html" description="Historique des commandes"/>
-      <keyword name="dialog" link="dialog.html" description="Cree une fenetre de dialogue de type figure."/>
-      <keyword name="errordlg" link="errordlg.html" description="Cree une boite de dialogue d'erreur."/>
+      <keyword name="dialog" link="dialog.html" description="Crée une fenêtre de dialogue de type figure."/>
+      <keyword name="errordlg" link="errordlg.html" description="Crée une boîte de dialogue d'erreur."/>
       <keyword name="filebrowser" link="filebrowser.html" description="Explorateur du dossier courant"/>
-      <keyword name="helpdlg" link="helpdlg.html" description="Cree une boite de dialogue d'aide."/>
-      <keyword name="inputdlg" link="inputdlg.html" description="Ouvre une boite de dialogue de saisie."/>
-      <keyword name="inserthtml" link="inserthtml.html" description="InsÃ¨re du HTML dans la console GUI."/>
-      <keyword name="listdlg" link="listdlg.html" description="Ouvre une boite de dialogue de selection dans une liste."/>
+      <keyword name="helpdlg" link="helpdlg.html" description="Crée une boîte de dialogue d'aide."/>
+      <keyword name="inputdlg" link="inputdlg.html" description="Ouvre une boîte de dialogue de saisie."/>
+      <keyword name="inserthtml" link="inserthtml.html" description="Insère du HTML dans la console GUI."/>
+      <keyword name="listdlg" link="listdlg.html" description="Ouvre une boîte de dialogue de sélection dans une liste."/>
       <keyword name="lookandfeel" link="lookandfeel.html" description="Apparence et comportement (look and feel) de l'application"/>
-      <keyword name="msgbox" link="msgbox.html" description="Cree une boite de dialogue de message."/>
-      <keyword name="openvar" link="openvar.html" description="Ouvre une variable dans l'Ã©diteur de variables"/>
-      <keyword name="qt_verbose" link="qt_verbose.html" description="Afficher/masquer les messages de dÃ©bogage Qt."/>
-      <keyword name="questdlg" link="questdlg.html" description="Cree une boite de dialogue de question."/>
+      <keyword name="msgbox" link="msgbox.html" description="Crée une boîte de dialogue de message."/>
+      <keyword name="openvar" link="openvar.html" description="Ouvre une variable dans l'éditeur de variables"/>
+      <keyword name="qt_verbose" link="qt_verbose.html" description="Afficher/masquer les messages de débogage Qt."/>
+      <keyword name="questdlg" link="questdlg.html" description="Crée une boîte de dialogue de question."/>
       <keyword name="terminal" link="terminal.html" description="Terminal shell en mode GUI"/>
       <keyword name="uialert" link="uialert.html" description="Affiche une alerte pour une figure UI."/>
-      <keyword name="uiconfirm" link="uiconfirm.html" description="Affiche une boite de confirmation pour une figure UI."/>
-      <keyword name="uifigure" link="uifigure.html" description="Cree une figure pour des interfaces utilisateur."/>
-      <keyword name="uigetdir" link="uigetdir.html" description="Ouvre une boite de dialogue de selection de dossier."/>
-      <keyword name="uigetfile" link="uigetfile.html" description="Ouvre une boite de dialogue de selection de fichier."/>
-      <keyword name="uiopen" link="uiopen.html" description="Charge un fichier selectionne depuis une boite de dialogue."/>
-      <keyword name="uiprogressdlg" link="uiprogressdlg.html" description="Cree une boite de progression UI."/>
-      <keyword name="uiputfile" link="uiputfile.html" description="Ouvre une boite de dialogue d'enregistrement de fichier."/>
-      <keyword name="uisave" link="uisave.html" description="Enregistre des variables dans un fichier choisi depuis une boite de dialogue."/>
-      <keyword name="uisetcolor" link="uisetcolor.html" description="Ouvre une boite de dialogue de selection de couleur."/>
-      <keyword name="uisetfont" link="uisetfont.html" description="Ouvre une boite de dialogue de selection de police."/>
-      <keyword name="waitbar" link="waitbar.html" description="Cree ou met a jour une figure de progression."/>
-      <keyword name="warndlg" link="warndlg.html" description="Cree une boite de dialogue d'avertissement."/>
+      <keyword name="uiconfirm" link="uiconfirm.html" description="Affiche une boîte de confirmation pour une figure UI."/>
+      <keyword name="uifigure" link="uifigure.html" description="Crée une figure pour des interfaces utilisateur."/>
+      <keyword name="uigetdir" link="uigetdir.html" description="Ouvre une boîte de dialogue de sélection de dossier."/>
+      <keyword name="uigetfile" link="uigetfile.html" description="Ouvre une boîte de dialogue de sélection de fichier."/>
+      <keyword name="uiopen" link="uiopen.html" description="Charge un fichier sélectionne depuis une boîte de dialogue."/>
+      <keyword name="uiprogressdlg" link="uiprogressdlg.html" description="Crée une boîte de progression UI."/>
+      <keyword name="uiputfile" link="uiputfile.html" description="Ouvre une boîte de dialogue d'enregistrement de fichier."/>
+      <keyword name="uisave" link="uisave.html" description="Enregistre des variables dans un fichier choisi depuis une boîte de dialogue."/>
+      <keyword name="uisetcolor" link="uisetcolor.html" description="Ouvre une boîte de dialogue de sélection de couleur."/>
+      <keyword name="uisetfont" link="uisetfont.html" description="Ouvre une boîte de dialogue de sélection de police."/>
+      <keyword name="waitbar" link="waitbar.html" description="Crée ou met à jour une figure de progression."/>
+      <keyword name="warndlg" link="warndlg.html" description="Crée une boîte de dialogue d'avertissement."/>
       <keyword name="workspace" link="workspace.html" description="Explorateur d'espace de travail"/>
     </section>
   </toc>

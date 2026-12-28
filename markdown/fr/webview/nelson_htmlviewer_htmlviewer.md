@@ -1,6 +1,6 @@
 # nelson.htmlviewer.htmlviewer
 
-Handle vers une fenetre du visualiseur HTML Nelson.
+Handle vers une fenêtre du visualiseur HTML Nelson.
 
 ## 📝 Syntaxe
 
@@ -11,7 +11,7 @@ Handle vers une fenetre du visualiseur HTML Nelson.
 
 ## 📥 Argument d'entrée
 
-- input - chaine : chemin local, URL file ou URL text.
+- input - chaîne : chemin local, URL file ou URL text.
 
 ## 📤 Argument de sortie
 
@@ -21,7 +21,7 @@ Handle vers une fenetre du visualiseur HTML Nelson.
 ## 📄 Description
 
 
-La classe <b>nelson.htmlviewer.htmlviewer</b> represente une fenetre du visualiseur HTML. Ses proprietes publiques sont <b>Input</b> et <b>Visible</b>.
+La classe <b>nelson.htmlviewer.htmlviewer</b> représente une fenêtre du visualiseur HTML. Ses propriétés publiques sont <b>Input</b> et <b>Visible</b>.
 
 ## 💡 Exemple
 

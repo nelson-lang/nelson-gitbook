@@ -22,10 +22,12 @@ Functions manager provides tools to manage and interact with Nelson's function s
 - #nlink(<functions_manager:localfunctions>)[localfunctions]: Return handles to local functions in the current file.
 - #nlink(<functions_manager:macroargs>)[macroargs]: Returns variables names of a function.
 - #nlink(<functions_manager:path>)[path]: Modify or display Nelson’s load path.
+- #nlink(<functions_manager:pathdef>)[pathdef]: Search path saved by savepath.
 - #nlink(<functions_manager:private_functions>)[private functions]: Private functions.
 - #nlink(<functions_manager:rehash>)[rehash]: Reinitialize Nelson’s search path directory cache.
 - #nlink(<functions_manager:restoredefaultpath>)[restoredefaultpath]: Restore Nelson’s path to its initial state at startup.
 - #nlink(<functions_manager:rmpath>)[rmpath]: Remove directory from search path.
+- #nlink(<functions_manager:savepath>)[savepath]: Save the search path for the next sessions.
 - #nlink(<functions_manager:userpath>)[userpath]: Displays or modify default user functions directory.
 - #nlink(<functions_manager:what>)[what]: Get Nelson builtin and macro list.
 - #nlink(<functions_manager:which>)[which]: Locates functions and built-in.
@@ -57,6 +59,8 @@ Functions manager provides tools to manage and interact with Nelson's function s
 #pagebreak(weak: true)
 #include "path.typ"
 #pagebreak(weak: true)
+#include "pathdef.typ"
+#pagebreak(weak: true)
 #include "private_functions.typ"
 #pagebreak(weak: true)
 #include "rehash.typ"
@@ -64,6 +68,8 @@ Functions manager provides tools to manage and interact with Nelson's function s
 #include "restoredefaultpath.typ"
 #pagebreak(weak: true)
 #include "rmpath.typ"
+#pagebreak(weak: true)
+#include "savepath.typ"
 #pagebreak(weak: true)
 #include "userpath.typ"
 #pagebreak(weak: true)

@@ -19,7 +19,9 @@ Redefine subscripted assignment.
 ## 📄 Description
 
 
-<b>B = subsasgn(A, S, B)</b> assigns a value to an element of a cell or matrix.
+<b>B = subsasgn(A, S, B)</b> assigns a value to an element of a cell or matrix. 
+
+<b>S</b> can have several indexing steps, as in <b>A.name(2) = B</b>. An empty value <b>[]</b> or <b>''</b> with a last step <b>()</b> deletes elements.
 
 ## 💡 Example
 

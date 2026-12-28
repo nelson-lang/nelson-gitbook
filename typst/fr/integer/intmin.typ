@@ -8,10 +8,12 @@ Renvoie le plus petit entier pouvant être représenté pour un type entier.
 
 - #raw("imin = intmin()");
 - #raw("imin = intmin(classname)");
+- #raw("imin = intmin('like', p)");
 
 == Argument d'entrée
 
 / classname: une chaîne : par défaut : int32
+/ p: un tableau d'entiers dont la classe est reprise par le résultat.
 
 == Argument de sortie
 
@@ -39,6 +41,8 @@ Renvoie le plus petit entier pouvant être représenté pour un type entier.
 
  'uint64'
 
+ #strong[intmin('like', p)]; renvoie la valeur pour la classe entière de #strong[p];.
+
 
 == Exemples
 
@@ -63,6 +67,7 @@ res = class(C)
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
+  [2.0.0], [forme 'like' ajoutée.],
 )
 
 // Auteur: Allan CORNET

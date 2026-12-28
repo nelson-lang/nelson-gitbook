@@ -25,6 +25,8 @@
 <span class="syntax-icon">📝</span>Syntaxe</div>
 <pre class="syntax-block"><code class="language-matlab">dbstack
 st = dbstack()
+dbstack(omit)
+[st, I] = dbstack(omit)
 dbstack('-completenames')
 st = dbstack('-completenames')
 dbstack('-completenames', omit)
@@ -41,7 +43,7 @@ st = dbstack('-completenames', omit)
 </tr>
 <tr>
 <td class="param-name">omit</td>
-<td>un entier : nombre de trames à omettre (doit être positif).</td>
+<td>un entier : nombre de trames les plus internes omises (0 par défaut).</td>
 </tr>
 </table>
 </div>
@@ -57,6 +59,10 @@ st = dbstack('-completenames', omit)
 <td class="param-name">st</td>
 <td>une structure</td>
 </tr>
+<tr>
+<td class="param-name">I</td>
+<td>un entier : indice dans st de la trame de l'espace de travail courant (1 sauf après dbup).</td>
+</tr>
 </table>
 </div>
 <div class="section">
@@ -67,6 +73,8 @@ st = dbstack('-completenames', omit)
       <b>dbstack</b> affiche les noms de fichiers et les numéros de ligne des appels de fonctions.</p>
     <p>
       <b>dbstack('-completenames')</b> affiche les chemins de fichiers complets.</p>
+    <p>Une fonction locale est affichée sous la forme <b>file&gt;local_function</b>, celle que prennent <b>dbstop</b> et <b>which</b> ; le champ <b>name</b> de la sortie contient le nom de la fonction seul.</p>
+    <p>La trame de l'espace de travail courant est marquée par <b>&gt;</b>. Les fonctions intégrées n'ont pas de trame.</p>
   </div>
 </div>
 <div class="section">
@@ -98,6 +106,10 @@ end</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>Fonctions locales affichées sous la forme file&gt;local_function, une ligne par appel : In nom (line n) ; omit compte les trames affichées ; trame courante marquée ; sortie I.</td>
 </tr>
 </table>
 </div>

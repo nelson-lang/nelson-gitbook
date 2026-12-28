@@ -44,7 +44,7 @@ h = bar3h(...)
 </tr>
 <tr>
 <td class="param-name">Y</td>
-<td>Vecteur ou matrice numerique des longueurs de barres.</td>
+<td>Vecteur ou matrice numérique des longueurs de barres.</td>
 </tr>
 <tr>
 <td class="param-name">Z</td>
@@ -52,7 +52,7 @@ h = bar3h(...)
 </tr>
 <tr>
 <td class="param-name">width</td>
-<td>Largeur relative des barres. La valeur par defaut est 0.8.</td>
+<td>Largeur relative des barres. La valeur par défaut est 0.8.</td>
 </tr>
 <tr>
 <td class="param-name">color</td>
@@ -79,14 +79,15 @@ h = bar3h(...)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p><b>bar3h</b> affiche des barres 3-D horizontales qui partent de x = 0.</p>
-    <p>Utiliser <b>'grouped'</b> pour grouper les colonnes de matrice a chaque position de ligne et <b>'stacked'</b> pour les empiler.</p>
+    <p>Utiliser <b>'grouped'</b> pour grouper les colonnes de matrice à chaque position de ligne et <b>'stacked'</b> pour les empiler.</p>
+    <p>Les limites et graduations x suivent les colonnes et les graduations z les lignes ; les limites y et z et les graduations y restent automatiques et suivent donc les données et la taille des axes.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Barres horizontales 3-D detachees depuis une matrice.</div>
+<div class="example-title">Barres horizontales 3-D détachées depuis une matrice.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 Y = [1 3; 2 4; 5 2];
@@ -149,7 +150,7 @@ bar3h(z, y, 1, "r");</code></pre>
 <img src="./bar3h_6.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Barres horizontales 3-D groupees.</div>
+<div class="example-title">Barres horizontales 3-D groupées.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 y = [1 2; 3 4; 5 6];
@@ -159,7 +160,7 @@ bar3h(y, 'grouped');</code></pre>
 <img src="./bar3h_7.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Barres horizontales 3-D empilees avec valeurs positives et negatives.</div>
+<div class="example-title">Barres horizontales 3-D empilées avec valeurs positives et négatives.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 y = [1 -2; -3 4];

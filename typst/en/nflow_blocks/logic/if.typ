@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= if <nflow_blocks:logic.if>
+= If <nflow_blocks:logic.If>
 
 Selects an action output from a boolean expression over the inputs.
 
 == Syntax
 
-- #raw("Block type: if");
+- #raw("Block type: If");
 
 == Input argument
 
@@ -39,7 +39,7 @@ Selects an action output from a boolean expression over the inputs.
 
 #table(
   columns: 2,
-  [Block type], [if], 
+  [Block type], [If], 
   [Family], [Logic blocks], 
   [Phases], [ALGEBRAIC], 
 )
@@ -50,7 +50,7 @@ Selects an action output from a boolean expression over the inputs.
 
 == See also
 
-#nlink(<nflow_blocks:logic.switchCase>)[switchCase];, #nlink(<nflow_blocks:utility.merge>)[merge];.
+#nlink(<nflow_blocks:logic.SwitchCase>)[SwitchCase];, #nlink(<nflow_blocks:utility.Merge>)[Merge];.
 
 == History
 

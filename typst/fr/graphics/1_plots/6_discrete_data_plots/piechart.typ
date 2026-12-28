@@ -14,11 +14,11 @@ Objet graphique en secteurs.
 
 == Argument d'entrée
 
-/ data: Vecteur numerique des valeurs des secteurs. Les valeurs negatives, infinies et NaN sont ignorees pour l'affichage.
-/ names: Tableau de chaines, chaine de caracteres ou cellule de chaines utilisee comme noms des secteurs.
+/ data: Vecteur numérique des valeurs des secteurs. Les valeurs négatives, infinies et NaN sont ignorées pour l'affichage.
+/ names: Tableau de chaînes, chaîne de caractères ou cellule de chaînes utilisée comme noms des secteurs.
 / fig: Figure parente.
-/ propertyName: Nom de propriete du graphique.
-/ propertyValue: Valeur assignee a la propriete nommee.
+/ propertyName: Nom de propriété du graphique.
+/ propertyValue: Valeur assignée à la propriété nommée.
 
 == Argument de sortie
 
@@ -26,18 +26,18 @@ Objet graphique en secteurs.
 
 == Description
 
-#strong[piechart(data)]; cree un objet graphique en secteurs dans la figure courante.
+#strong[piechart(data)]; crée un objet graphique en secteurs dans la figure courante.
 
- L'objet expose les proprietes de donnees, etiquettes, couleurs, traits, police, legende, visibilite, disposition et ordre d'affichage. Les valeurs affichees sont recalculees quand les donnees ou les proprietes d'affichage changent.
+ L'objet expose les propriétés de données, étiquettes, couleurs, traits, police, légende, visibilité, disposition et ordre d'affichage. Les valeurs affichées sont recalculées quand les données ou les propriétés d'affichage changent.
 
- #strong[FaceColor]; peut valoir #strong[flat];, #strong[none]; ou une couleur RGB. #strong[FaceAlpha];, #strong[EdgeColor]; et #strong[LineWidth]; modifient le rendu des secteurs. #strong[Proportions];, #strong[CategoryCounts];, #strong[WedgeDisplayData]; et #strong[WedgeDisplayNames]; sont des proprietes derivees en lecture seule.
+ #strong[FaceColor]; peut valoir #strong[flat];, #strong[none]; ou une couleur RGB. #strong[FaceAlpha];, #strong[EdgeColor]; et #strong[LineWidth]; modifient le rendu des secteurs. #strong[Proportions];, #strong[CategoryCounts];, #strong[WedgeDisplayData]; et #strong[WedgeDisplayNames]; sont des propriétés dérivées en lecture seule.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.piechart.properties>)[proprietes de piechart]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.piechart.properties>)[proprietes de piechart]; pour la liste complète des propriétés.
 
 
 == Exemples
 
-Graphique en secteurs avec etiquettes en pourcentage.
+Graphique en secteurs avec étiquettes en pourcentage.
 
 ``````matlab
 figure('Color', [1 1 1]);
@@ -46,7 +46,7 @@ p = piechart([1 2 3 4]);
 
 
 #align(center)[#image("piechart_1.svg")]
-Secteurs nommes avec legende.
+Secteurs nommés avec légende.
 
 ``````matlab
 figure('Color', [1 1 1]);

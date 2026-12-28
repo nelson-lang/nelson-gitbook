@@ -55,6 +55,7 @@
     - #nlink(<table:8_timetables_events.extractevents>)[extractevents]
     - #nlink(<table:8_timetables_events.isregular>)[isregular]
     - #nlink(<table:8_timetables_events.issortedrows>)[issortedrows]
+    - #nlink(<table:8_timetables_events.labels>)[labels]
     - #nlink(<table:8_timetables_events.lag>)[lag]
     - #nlink(<table:8_timetables_events.overlapsrange>)[overlapsrange]
     - #nlink(<table:8_timetables_events.retime>)[retime]

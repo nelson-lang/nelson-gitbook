@@ -2,7 +2,7 @@
 
 = letterBoundary <string:4_patterns.letterBoundary>
 
-Limite pour le texte alphabetique.
+Limite pour le texte alphabétique.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Limite pour le texte alphabetique.
 
 == Description
 
-#strong[letterBoundary]; Limite pour le texte alphabetique.
+#strong[letterBoundary]; Limite pour le texte alphabétique.
 
 
 == Exemple

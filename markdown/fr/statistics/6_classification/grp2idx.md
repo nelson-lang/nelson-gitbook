@@ -1,6 +1,6 @@
 # grp2idx
 
-Cree un vecteur d'indices depuis une variable de groupe.
+Crée un vecteur d'indices depuis une variable de groupe.
 
 ## 📝 Syntaxe
 
@@ -10,9 +10,9 @@ Cree un vecteur d'indices depuis une variable de groupe.
 ## 📄 Description
 
 
-<b>grp2idx</b> convertit une variable de groupe en indices numeriques. 
+<b>grp2idx</b> convertit une variable de groupe en indices numériques. 
 
-<b>gN</b> est un tableau de cellules de noms de groupes. <b>gL</b> contient les niveaux de groupes dans un type proche de l'entree lorsque c'est possible. Les valeurs de groupe manquantes produisent des indices <b>NaN</b>.
+<b>gN</b> est un tableau de cellules de noms de groupes. <b>gL</b> contient les niveaux de groupes dans un type proche de l'entrée lorsque c'est possible. Les valeurs de groupe manquantes produisent des indices <b>NaN</b>.
 
 ## 💡 Exemple
 

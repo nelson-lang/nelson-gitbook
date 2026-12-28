@@ -26,6 +26,7 @@ This module is essential for managing large, structured, and portable scientific
 - [h5writeatt](h5writeatt.md) - Writes HDF5 attribute.
 - [isnh5file](isnh5file.md) - Checks if filename a valid .nh5 file
 - [loadnh5](loadnh5.md) - load data from .nh5 file into Nelson's workspace.
+- [nh5file](nh5file.md) - Load and save parts of variables in a .nh5 file.
 - [savenh5](savenh5.md) - save workspace variables to .nh5 file
 - [whonh5](whonh5.md) - List variables in an valid .nh5 file.
 - [whosnh5](whosnh5.md) - List variables in an valid .nh5 file with sizes and types.

@@ -12,9 +12,9 @@ Test d'adequation de Lilliefors.
 ## 📄 Description
 
 
-<b>lillietest</b> effectue un test d'adequation bilateral de Lilliefors avec parametres estimes a partir de l'echantillon. Les observations <b>NaN</b> sont omises. 
+<b>lillietest</b> effectue un test d'adequation bilateral de Lilliefors avec paramètres estimes à partir de l'échantillon. Les observations <b>NaN</b> sont omises. 
 
-Les arguments nom-valeur incluent <b>Alpha</b>, <b>Distribution</b> et <b>MCTol</b>. Les distributions prises en charge sont normal, exponential et extreme value. <b>MCTol</b> est accepte pour la compatibilite de syntaxe; cette implementation utilise une approximation deterministe.
+Les arguments nom-valeur incluent <b>Alpha</b>, <b>Distribution</b> et <b>MCTol</b>. Les distributions prises en charge sont normal, exponential et extrême value. <b>MCTol</b> est accepté pour la compatibilité de syntaxe; cette implémentation utilise une approximation déterministe.
 
 ## 💡 Exemple
 

@@ -8,11 +8,11 @@ Personnaliser l'affichage d'un objet.
 
 ## 📥 Argument d'entrée
 
-- obj - objet d'une classe derivee de nelson.mixin.CustomDisplay.
+- obj - objet d'une classe dérivée de nelson.mixin.CustomDisplay.
 
 ## 📤 Argument de sortie
 
-- txt - texte d'affichage personnalise produit par les methodes de la classe derivee.
+- txt - texte d'affichage personnalise produit par les méthodes de la classe dérivée.
 
 ## 📄 Description
 

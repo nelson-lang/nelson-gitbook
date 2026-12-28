@@ -16,14 +16,14 @@ Ce module permet une gestion efficace des expressions polynomiales pour la modé
 
 - [compan](compan.md) - Matrice compagnon.
 - [deconv](deconv.md) - Déconvolution et division polynomiale.
-- [mkpp](mkpp.md) - Construit un polynome par morceaux
+- [mkpp](mkpp.md) - Construit un polynôme par morceaux
 - [poly](poly.md) - Polynôme à partir de racines ou polynôme caractéristique.
 - [polyder](polyder.md) - Dérivation polynomiale.
 - [polyfit](polyfit.md) - Ajustement polynomiale (polynomial curve fitting).
 - [polyint](polyint.md) - Intégration polynomiale.
 - [polyval](polyval.md) - Évaluation polynomiale.
 - [polyvalm](polyvalm.md) - Évaluation de polynôme matriciel.
-- [ppval](ppval.md) - Evalue une forme polynomiale par morceaux
-- [residue](residue.md) - Decomposition en fractions simples (residus)
+- [ppval](ppval.md) - Évalue une forme polynomiale par morceaux
+- [residue](residue.md) - Décomposition en fractions simples (résidus)
 - [roots](roots.md) - Trouver les racines d'un polynôme.
 

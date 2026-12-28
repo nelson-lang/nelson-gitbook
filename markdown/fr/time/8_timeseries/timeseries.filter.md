@@ -1,6 +1,6 @@
 # timeseries.filter
 
-Filtre les donnees timeseries.
+Filtre les données timeseries.
 
 ## 📝 Syntaxe
 
@@ -8,9 +8,9 @@ Filtre les donnees timeseries.
 
 ## 📥 Argument d'entrée
 
-- ts - Objet timeseries en entree.
-- b - Coefficients du numerateur du filtre.
-- a - Coefficients du denominateur du filtre.
+- ts - Objet timeseries en entrée.
+- b - Coefficients du numérateur du filtre.
+- a - Coefficients du dénominateur du filtre.
 
 ## 📤 Argument de sortie
 
@@ -19,7 +19,7 @@ Filtre les donnees timeseries.
 ## 📄 Description
 
 
-<b>filter</b> Execute filter sur les valeurs de donnees et preserve le temps, le nom, les evenements et les metadonnees.
+<b>filter</b> Exécute filter sur les valeurs de données et préserve le temps, le nom, les événements et les métadonnées.
 
 ## 💡 Exemple
 

@@ -52,6 +52,7 @@ C++: void mustBeInteger(const ArrayOfVector&amp; args, int argPosition)
 <div>
     <p>
       <b>mustBeInteger</b> vérifie que la valeur est entière ou renvoie une erreur.</p>
+    <p>Le contrôle utilisé <b>isfinite</b>, <b>floor</b> et <b>==</b> : tout type qui les implémente est accepté (char, duration, ...), sans restriction numérique, logique ou réelle. Les valeurs vides sont acceptées.</p>
   </div>
 </div>
 <div class="section">
@@ -79,6 +80,10 @@ mustBeInteger(Inf)</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>tout type qui implémente isfinite, floor et == est accepté.</td>
 </tr>
 </table>
 </div>

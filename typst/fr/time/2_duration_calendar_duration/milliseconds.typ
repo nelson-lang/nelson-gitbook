@@ -2,7 +2,7 @@
 
 = milliseconds <time:2_duration_calendar_duration.milliseconds>
 
-Cree des durees depuis des millisecondes ou convertit des durees en millisecondes.
+Crée des durées depuis des millisecondes ou convertit des durées en millisecondes.
 
 == Syntaxe
 
@@ -11,17 +11,17 @@ Cree des durees depuis des millisecondes ou convertit des durees en milliseconde
 
 == Argument d'entrée
 
-/ inputs: Nombres de millisecondes numeriques ou tableaux duration.
+/ inputs: Nombres de millisecondes numériques ou tableaux duration.
 
 == Argument de sortie
 
-/ output: Un tableau duration pour une entree numerique, ou des nombres de millisecondes double pour une entree duration.
+/ output: Un tableau duration pour une entrée numérique, ou des nombres de millisecondes double pour une entrée duration.
 
 == Description
 
-Cree des durees depuis des millisecondes ou convertit des durees en millisecondes.
+Crée des durées depuis des millisecondes ou convertit des durées en millisecondes.
 
- Une entree numerique est divisee par 1000 avant stockage en secondes ecoulees. Une entree duration est multipliee par 1000.
+ Une entrée numérique est divisée par 1000 avant stockage en secondes écoulées. Une entrée duration est multipliée par 1000.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

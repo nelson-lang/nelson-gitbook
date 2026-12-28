@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">randsample</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Echantillon aleatoire depuis une population.</div></div>
+<div class="section syntax-section"><div class="subtitle">Échantillon aléatoire depuis une population.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -32,13 +32,13 @@ y = randsample(population, k, true, w)
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
-<div><p><b>randsample</b> tire des valeurs avec le generateur aleatoire de Nelson. Le tirage pondere est pris en charge avec remise.</p></div>
+<div><p><b>randsample</b> tire des valeurs avec le générateur aléatoire de Nelson. Le tirage pondère est pris en charge avec remise.</p></div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Tirer un echantillon reproductible sans remise.</div>
+<div class="example-title">Tirer un échantillon reproductible sans remise.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">rng(10);
 y = randsample(10, 4)</code></pre>
@@ -46,7 +46,7 @@ y = randsample(10, 4)</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Tirer un echantillon pondere avec remise.</div>
+<div class="example-title">Tirer un échantillon pondère avec remise.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">population = [10 20 30];
 w = [0 0 1];

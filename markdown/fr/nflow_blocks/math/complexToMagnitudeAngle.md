@@ -1,10 +1,10 @@
-# complexToMagnitudeAngle
+# ComplexToMagnitudeAngle
 
 Émet le module et l’angle d’un signal complexe.
 
 ## 📝 Syntaxe
 
-- Block type: complexToMagnitudeAngle
+- Block type: ComplexToMagnitudeAngle
 
 ## 📥 Argument d'entrée
 
@@ -23,7 +23,7 @@
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Blocs math | 
-| Type | <code>complexToMagnitudeAngle</code> | 
+| Type | <code>ComplexToMagnitudeAngle</code> | 
 | Label | Complex to Mag-Angle | 
 
  
@@ -36,7 +36,7 @@ La page décrit le comportement runtime natif observé dans les sources C++ du m
 
 <b>Sources d’implémentation</b> 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
 **Manifest:** `modules/nflow_blocks/libraries/math/library.json`
  
@@ -47,7 +47,7 @@ Generation de code : prise en charge pour C et Rust.
 
 ## 🔗 Voir aussi
 
-[magnitudeAngleToComplex](../../nflow_blocks/math/magnitudeAngleToComplex.md), [atan2](../../nflow_blocks/math/atan2.md).
+[MagnitudeAngleToComplex](../../nflow_blocks/math/MagnitudeAngleToComplex.md), [Trigonometry](../../nflow_blocks/math/Trigonometry.md).
 
 ## 🕔 Historique
 

@@ -5,8 +5,22 @@
     <section name="Fonctions d'archivage de fichiers">
       <chapter_description>
     <p>Le module File Archiver fournit des outils pour compresser et décompresser des fichiers dans Nelson.</p>
-    <p>Il prend en charge la création d'archives zip et l'extraction de fichiers depuis des archives zip, permettant un stockage, un partage et une gestion efficaces des fichiers.</p>
+    <p>Il crée et extrait des archives zip et des archives tar (simples ou compressées en gzip, zstd, xz, bzip2, lz4 ou lzma).</p>
+    <p>nelson.io.archive lit et extrait des archives de nombreux autres formats, comme 7z, rar, iso9660, cpio, ar, cab, lha et xar.</p>
+    <p>Il compresse et décompresse aussi des flux gzip et Zstandard, en mémoire ou entre fichiers.</p>
+    <p>Des identificateurs de fichier donnent accès aux données compressées avec les fonctions de fichier habituelles (fread, fprintf, fseek, ...).</p>
   </chapter_description>
+      <keyword name="nelson.io.TarArchive" link="class_TarArchive.html" description="Archive tar ouverte renvoyée par nelson.io.tar.open."/>
+      <keyword name="nelson.io.ZipArchive" link="class_ZipArchive.html" description="Archive ZIP ouverte renvoyée par nelson.io.zip.open."/>
+      <keyword name="gunzip" link="gunzip.html" description="Décompresser des fichiers gzip."/>
+      <keyword name="gzip" link="gzip.html" description="Compresser des fichiers en fichiers gzip."/>
+      <keyword name="nelson.io.archive" link="nelson_io_archive.html" description="Lit et extrait des archives de nombreux formats (7z, zip, tar, rar, iso, ...)."/>
+      <keyword name="nelson.io.gzip" link="nelson_io_gzip.html" description="Compresse et décompresse des données gzip et des fichiers .gz."/>
+      <keyword name="nelson.io.tar" link="nelson_io_tar.html" description="Lit et écrit des entrées tar sans extraire de fichiers."/>
+      <keyword name="nelson.io.zip" link="nelson_io_zip.html" description="Lit et écrit les entrées d'une archive ZIP sans extraire de fichiers."/>
+      <keyword name="nelson.io.zstd" link="nelson_io_zstd.html" description="Compresse et décompresse des données Zstandard et des fichiers .zst."/>
+      <keyword name="tar" link="tar.html" description="Archiver des fichiers dans un fichier tar."/>
+      <keyword name="untar" link="untar.html" description="Extraire le contenu d'un fichier tar."/>
       <keyword name="unzip" link="unzip.html" description="Décompresser une archive zip."/>
       <keyword name="zip" link="zip.html" description="Compresser des fichiers dans une archive zip."/>
     </section>

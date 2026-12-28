@@ -1,6 +1,6 @@
 # unidstat
 
-Moyenne et variance uniformes discretes
+Moyenne et variance uniformes discrètes
 
 ## 📝 Syntaxe
 
@@ -19,7 +19,7 @@ Moyenne et variance uniformes discretes
 ## 📄 Description
 
 
-<b>unidstat</b> calcule la moyenne et la variance de la loi uniforme discrete sur les entiers de 1 a <b>n</b>.
+<b>unidstat</b> calcule la moyenne et la variance de la loi uniforme discrète sur les entiers de 1 a <b>n</b>.
 
 ## 💡 Exemple
 

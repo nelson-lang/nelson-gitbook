@@ -17,7 +17,7 @@ Opérateur + sur un handle libpointer
 
 Opérateur plus sur un handle libpointer. 
 
-Le libpointer de sortie n'est valide que tant que le libpointer d'origine existe.
+Le libpointer de sortie n'est validé que tant que le libpointer d'origine existe.
 
 ## 💡 Exemple
 

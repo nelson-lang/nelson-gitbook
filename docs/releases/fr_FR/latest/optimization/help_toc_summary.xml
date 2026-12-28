@@ -18,13 +18,13 @@
       <keyword name="fzero" link="fzero.html" description="Zéro d'une fonction scalaire."/>
       <keyword name="intlinprog" link="intlinprog.html" description="Programmation linéaire mixte en nombres entiers."/>
       <keyword name="linprog" link="linprog.html" description="Programmation linéaire."/>
-      <keyword name="lsqcurvefit" link="lsqcurvefit.html" description="Ajustement de courbe par moindres carres."/>
+      <keyword name="lsqcurvefit" link="lsqcurvefit.html" description="Ajustement de courbe par moindres carrés."/>
       <keyword name="lsqnonlin" link="lsqnonlin.html" description="Moindres carrés non linéaires."/>
       <keyword name="lsqnonneg" link="lsqnonneg.html" description="Moindres carrés linéaires non négatifs."/>
       <keyword name="optim.options.SolverOptions" link="optim.options.SolverOptions.html" description="Objet d'options de solveur."/>
       <keyword name="optim.problemdef.OptimizationConstraint" link="optim.problemdef.OptimizationConstraint.html" description="Contraintes d'optimisation."/>
       <keyword name="optim.problemdef.OptimizationExpression" link="optim.problemdef.OptimizationExpression.html" description="Expression d'optimisation."/>
-      <keyword name="optim.problemdef.OptimizationProblem" link="optim.problemdef.OptimizationProblem.html" description="Objet probleme d'optimisation."/>
+      <keyword name="optim.problemdef.OptimizationProblem" link="optim.problemdef.OptimizationProblem.html" description="Objet problème d'optimisation."/>
       <keyword name="optim.problemdef.OptimizationVariable" link="optim.problemdef.OptimizationVariable.html" description="Variable pour expressions d'optimisation."/>
       <keyword name="optimconstr" link="optimconstr.html" description="Créer une contrainte d'optimization."/>
       <keyword name="optimexpr" link="optimexpr.html" description="Créer une expression d'optimization."/>

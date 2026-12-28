@@ -10,3 +10,4 @@
   - #nlink(<debugger:dbstep>)[dbstep]
   - #nlink(<debugger:dbstop>)[dbstop]
   - #nlink(<debugger:dbup>)[dbup]
+  - #nlink(<debugger:debug_adapter>)[debug adapter]

@@ -2,7 +2,7 @@
 
 = strtok <string:6_join_split_extract.strtok>
 
-Selectionne le premier jeton dans le texte.
+Sélectionne le premier jeton dans le texte.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Selectionne le premier jeton dans le texte.
 
 == Description
 
-#strong[strtok]; Selectionne le premier jeton dans le texte.
+#strong[strtok]; Sélectionne le premier jeton dans le texte.
 
 
 == Exemple

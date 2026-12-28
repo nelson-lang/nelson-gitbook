@@ -11,20 +11,20 @@ Calcule les regions watershed d une image 2-D ou d un volume 3-D.
 
 == Argument d'entrée
 
-/ I: Image 2-D ou volume 3-D numerique ou logique, reel et fini.
-/ conn: Connectivite, 4 ou 8 pour les images, 6, 18 ou 26 pour les volumes. La valeur par defaut est 8 pour les images et 26 pour les volumes.
+/ I: Image 2-D ou volume 3-D numérique ou logique, réel et fini.
+/ conn: Connectivité, 4 ou 8 pour les images, 6, 18 ou 26 pour les volumes. La valeur par défaut est 8 pour les images et 26 pour les volumes.
 
 == Argument de sortie
 
-/ L: Tableau de labels double. Les elements de ligne de partage valent 0.
+/ L: Tableau de labels double. Les éléments de ligne de partage valent 0.
 
 == Description
 
-Calcule les regions watershed d une image 2-D ou d un volume 3-D reel fini.
+Calcule les regions watershed d une image 2-D ou d un volume 3-D réel fini.
 
- La connectivite peut etre 4, 8, ou une matrice 3-by-3 equivalente pour les images, et 6, 18, 26, ou un tableau 3-by-3-by-3 equivalent pour les volumes.
+ La connectivité peut être 4, 8, ou une matrice 3-by-3 équivalente pour les images, et 6, 18, 26, ou un tableau 3-by-3-by-3 équivalent pour les volumes.
 
- Les labels identifient les bassins versants, et les elements de ligne de partage valent 0.
+ Les labels identifient les bassins versants, et les éléments de ligne de partage valent 0.
 
 
 == Exemple

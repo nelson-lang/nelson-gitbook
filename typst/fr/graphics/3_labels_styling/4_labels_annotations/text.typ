@@ -31,9 +31,9 @@ crée des descriptions textuelles pour les points de données.
 
 #strong[text]; crée du texte.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.text.properties>)[proprietes de text]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.text.properties>)[proprietes de text]; pour la liste complète des propriétés.
 
- La propriété #strong[Interpreter]; choisit comment la chaîne #strong[String]; est analysée : #strong['tex']; (par défaut) affiche un sous-ensemble du balisage TeX (les caractères spéciaux ci-dessous, ainsi que les exposants #strong[^{ }]; et les indices #strong[\_{ }];) ; #strong['none']; affiche le texte tel quel.
+ La propriété #strong[Interpréter]; choisit comment la chaîne #strong[String]; est analysée : #strong['tex']; (par défaut) affiche un sous-ensemble du balisage TeX (les caractères spéciaux ci-dessous, ainsi que les exposants #strong[^{ }]; et les indices #strong[\_{ }];) ; #strong['none']; affiche le texte tel quel.
 
  La valeur #strong['latex']; est acceptée, mais un moteur de mise en page LaTeX complet (#strong[\\frac];, #strong[\\sqrt];, #strong[\\int]; avec bornes, matrices, etc.) n'est pas encore implémenté. Elle se rabat sur le pipeline #strong['tex']; après suppression d'une paire de délimiteurs mathématiques #strong[\$...\$]; entourants, de sorte que les symboles connus et les exposants\/indices sont rendus tandis que les constructions non prises en charge apparaissent sous forme de texte source. Un interpréteur LaTeX complet est prévu pour une version future.
 

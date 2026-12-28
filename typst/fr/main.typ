@@ -104,6 +104,8 @@
 #pagebreak(weak: true)
 #include "hdf5/main.typ"
 #pagebreak(weak: true)
+#include "preferences/main.typ"
+#pagebreak(weak: true)
 #include "netcdf/main.typ"
 #pagebreak(weak: true)
 #include "matio/main.typ"
@@ -177,6 +179,8 @@
 #include "nflow_engine/main.typ"
 #pagebreak(weak: true)
 #include "nflow_fmi/main.typ"
+#pagebreak(weak: true)
+#include "nflow_ssp/main.typ"
 #pagebreak(weak: true)
 #include "nflow_gui/main.typ"
 #pagebreak(weak: true)

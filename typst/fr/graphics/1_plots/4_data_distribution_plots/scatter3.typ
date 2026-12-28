@@ -23,7 +23,7 @@ Nuage de points 3D.
 / sz: Taille du marqueur : scalaire numérique, vecteur, \[\] (par défaut : 36)
 / c: Couleur du marqueur : nom court de couleur, nom de couleur, triplet RGB ou vecteur d'indices de la carte de couleurs
 / ax: Un objet graphique scalaire : conteneur parent, spécifié comme axes.
-/ propertyName: Une chaine scalaire ou un vecteur ligne de caracteres. Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.scatter.properties>)[proprietes de scatter]; pour la liste des proprietes.
+/ propertyName: Une chaîne scalaire ou un vecteur ligne de caractères. Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.scatter.properties>)[proprietes de scatter]; pour la liste des propriétés.
 / propertyValue: Une valeur.
 
 == Argument de sortie

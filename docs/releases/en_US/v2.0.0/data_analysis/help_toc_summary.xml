@@ -10,10 +10,13 @@
   </chapter_description>
       <keyword name="accumarray" link="accumarray.html" description="Construct array by accumulation."/>
       <keyword name="allbetween" link="allbetween.html" description="Determine whether all array elements are between lower and upper bounds."/>
+      <keyword name="allunique" link="allunique.html" description="Check whether all values are distinct."/>
       <keyword name="anymissing" link="anymissing.html" description="Check whether an array contains missing values."/>
+      <keyword name="anynan" link="anynan.html" description="Check whether an array contains NaN values."/>
       <keyword name="bounds" link="bounds.html" description="Smallest and largest array elements."/>
       <keyword name="conv" link="conv.html" description="Convolution and polynomial multiplication."/>
       <keyword name="conv2" link="conv2.html" description="2-D convolution."/>
+      <keyword name="convn" link="convn.html" description="N-D convolution."/>
       <keyword name="cummax" link="cummax.html" description="Cumulative maximum of array elements."/>
       <keyword name="cummin" link="cummin.html" description="Cumulative minimum of array elements."/>
       <keyword name="cumprod" link="cumprod.html" description="Cumulative product of array elements."/>
@@ -31,6 +34,7 @@
       <keyword name="ismembertol" link="ismembertol.html" description="Members of a set within a tolerance."/>
       <keyword name="ismissing" link="ismissing.html" description="Check for missing values."/>
       <keyword name="issorted" link="issorted.html" description="Determine if array is sorted."/>
+      <keyword name="isuniform" link="isuniform.html" description="Check whether a vector is evenly spaced."/>
       <keyword name="max" link="max.html" description="Maximum elements of an array."/>
       <keyword name="min" link="min.html" description="Minimum elements of an array."/>
       <keyword name="movmad" link="movmad.html" description="Moving median absolute deviation."/>
@@ -43,6 +47,8 @@
       <keyword name="movsum" link="movsum.html" description="Moving sum."/>
       <keyword name="movvar" link="movvar.html" description="Moving variance."/>
       <keyword name="normalize" link="normalize.html" description="Normalize data."/>
+      <keyword name="numunique" link="numunique.html" description="Number of distinct values."/>
+      <keyword name="paddata" link="paddata.html" description="Pad data to a given length."/>
       <keyword name="prod" link="prod.html" description="Product of array elements."/>
       <keyword name="rescale" link="rescale.html" description="Scale array elements to a fixed interval."/>
       <keyword name="rmmissing" link="rmmissing.html" description="Remove missing data."/>
@@ -55,6 +61,7 @@
       <keyword name="subspace" link="subspace.html" description="Measure of distance (angle) between two subspaces spanned by columns of matrices."/>
       <keyword name="sum" link="sum.html" description="Sum of array elements."/>
       <keyword name="summary" link="summary.html" description="Summarize table variables or categorical values."/>
+      <keyword name="trimdata" link="trimdata.html" description="Trim data to a given length."/>
       <keyword name="union" link="union.html" description="Set union of two arrays."/>
       <keyword name="unique" link="unique.html" description="Unique values."/>
       <keyword name="uniquetol" link="uniquetol.html" description="Unique values within a tolerance."/>

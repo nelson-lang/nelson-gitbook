@@ -2,7 +2,7 @@
 <html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
 <head>
 <meta charset="UTF-8">
-<title>counterLimited</title>
+<title>CounterLimited</title>
 <link rel="stylesheet" href="../highlight.css">
 <link rel="stylesheet" href="../nelson_common.css">
 <script src="../nelson_help.js"></script><style>
@@ -18,13 +18,13 @@
             </style>
 </head>
 <body>
-<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">counterLimited</span></div></div>
-<div class="section" style="text-align:center;"><img src="./counterLimited.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
-<div class="section syntax-section"><div class="subtitle">Compteur incremental qui revient a 0 des qu il atteint UpperLimit.</div></div>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">CounterLimited</span></div></div>
+<div class="section" style="text-align:center;"><img src="./CounterLimited.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<div class="section syntax-section"><div class="subtitle">Compteur incremental qui revient à 0 dès qu il atteint UpperLimit.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
-<pre class="syntax-block"><code class="language-matlab">Type de bloc : counterLimited
+<pre class="syntax-block"><code class="language-matlab">Type de bloc : CounterLimited
 </code></pre>
 </div>
 <div class="section">
@@ -36,8 +36,8 @@
 <th>Description</th>
 </tr>
 <tr>
-<td class="param-name">ports d entree</td>
-<td>Aucun port d entree (ce bloc n en a aucun).</td>
+<td class="param-name">ports d'entrée</td>
+<td>Aucun port d entrée (ce bloc n en a aucun).</td>
 </tr>
 </table>
 </div>
@@ -51,7 +51,7 @@
 </tr>
 <tr>
 <td class="param-name">ports de sortie</td>
-<td>1 port(s) de sortie declare(s).</td>
+<td>1 port(s) de sortie déclare(s).</td>
 </tr>
 </table>
 </div>
@@ -59,7 +59,7 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Compteur incremental qui revient a 0 des qu il atteint UpperLimit.</p>
+    <p>Compteur incremental qui revient à 0 dès qu il atteint UpperLimit.</p>
     <table border="1">
       
         <tr>
@@ -67,46 +67,46 @@
 <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nflow_blocks</code></td>
 </tr>
         <tr>
-<td>Bibliotheque</td>
+<td>Bibliothèque</td>
 <td>Source</td>
 </tr>
         <tr>
 <td>Type</td>
-<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">counterLimited</code></td>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">CounterLimited</code></td>
 </tr>
         <tr>
-<td>Libelle</td>
+<td>Libellé</td>
 <td>Counter Limited</td>
 </tr>
       
     </table>
     
     <p><b>Description</b></p>
-    <p>Un compteur incremental sans entree qui se replie a un plafond configurable. Demarre a 0 et s'incremente de 1 a chaque pas ; une fois <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">UpperLimit</code> atteint, il revient a 0 au pas suivant, donc la sortie balaie 0, 1, ..., UpperLimit, 0, ...</p>
+    <p>Un compteur incremental sans entrée qui se replie a un plafond configurable. Démarre a 0 et s'incrémente de 1 à chaque pas ; une fois <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">UpperLimit</code> atteint, il revient à 0 au pas suivant, donc la sortie balaie 0, 1, ..., UpperLimit, 0, ...</p>
     <p><b>Ports</b></p>
-    <p>Ce bloc n'a aucun port d'entree.</p>
+    <p>Ce bloc n'a aucun port d'entrée.</p>
     <p><b>Sortie(s)</b></p>
     <table border="1">
       <tr>
 <th>Port</th>
-<th>Role</th>
+<th>Rôle</th>
 <th>Cote</th>
 <th>Position</th>
 </tr>
       
         <tr>
 <td>Port_1</td>
-<td>Signal numerique produit par le bloc.</td>
+<td>Signal numérique produit par le bloc.</td>
 <td>droite</td>
 <td>x=80, y=40</td>
 </tr>
       
     </table>
-    <p><b>Parametres</b></p>
+    <p><b>Paramètres</b></p>
     <table border="1">
       <tr>
-<th>Parametre</th>
-<th>Valeur par defaut</th>
+<th>Paramètre</th>
+<th>Valeur par défaut</th>
 </tr>
       
         <tr>
@@ -115,12 +115,12 @@
 </tr>
       
     </table>
-    <p><b>Caracteristiques du bloc</b></p>
+    <p><b>Caractéristiques du bloc</b></p>
     <table border="1">
       
         <tr>
 <td>Type de bloc</td>
-<td>counterLimited</td>
+<td>CounterLimited</td>
 </tr>
         <tr>
 <td>Famille</td>
@@ -135,12 +135,12 @@
 <td>INIT, OUTPUT, UPDATE</td>
 </tr>
         <tr>
-<td>Etat interne ou historique</td>
+<td>État interne ou historique</td>
 <td>oui</td>
 </tr>
         <tr>
-<td>Type de donnees du signal</td>
-<td>valeurs numeriques double</td>
+<td>Type de données du signal</td>
+<td>valeurs numériques double</td>
 </tr>
       
     </table>
@@ -148,16 +148,16 @@
     <ul>
       <li>OUTPUT : out = count. UPDATE : count = (count &gt;= UpperLimit) ? 0 : count + 1.</li>
     </ul>
-    <p><b>Equation ou regle</b></p>
+    <p><b>Équation ou règle</b></p>
     <span class="math display">$$y_k = k \bmod (\text{UpperLimit}+1)$$</span>
-    <p><b>Capacites etendues</b></p>
-    <p><b>Sources d implementation</b></p>
-    <p>Generation de code : prise en charge pour C et Rust.</p>
+    <p><b>Capacités étendues</b></p>
+    <p><b>Sources d implémentation</b></p>
+    <p>Génération de code : prise en charge pour C et Rust.</p>
     <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/source/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
   "id": "builtin.source",
   "title": "Source",
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-03-21",
@@ -168,9 +168,9 @@
   "builtin": true,
   "blocks": [
     {
-      "type": "constant",
+      "type": "Constant",
       "label": "Constant",
-      "icon": "constant.svg",
+      "icon": "Constant.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -188,6 +188,31 @@
         "Value": 1,
         "OutDataType": "double"
       },
+      "paramSpecs": {
+        "Value": {
+          "kind": "expression"
+        },
+        "OutDataType": {
+          "kind": "enum",
+          "values": [
+            "double",
+            "single",
+            "float",
+            "int8",
+            "uint8",
+            "int16",
+            "uint16",
+            "int32",
+            "uint32",
+            "int64",
+            "uint64",
+            "boolean",
+            "logical",
+            "bool",
+            ""
+          ]
+        }
+      },
       "render": {
         "type": "math",
         "bodyClass": "nf-block",
@@ -196,9 +221,9 @@
       }
     },
     {
-      "type": "step",
+      "type": "Step",
       "label": "Step",
-      "icon": "step.svg",
+      "icon": "Step.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -213,17 +238,34 @@
         }
       ],
       "defaultParams": {
-        "Time": 0
+        "Time": 0,
+        "Before": 0,
+        "After": 1,
+        "SampleTime": 0
+      },
+      "paramSpecs": {
+        "Time": {
+          "kind": "expression"
+        },
+        "Before": {
+          "kind": "expression"
+        },
+        "After": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "image",
-        "src": "step.svg"
+        "src": "Step.svg"
       }
     },
     {
-      "type": "ramp",
+      "type": "Ramp",
       "label": "Ramp",
-      "icon": "ramp.svg",
+      "icon": "Ramp.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -241,15 +283,23 @@
         "slope": 1,
         "start": 0
       },
+      "paramSpecs": {
+        "slope": {
+          "kind": "expression"
+        },
+        "start": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "ramp.svg"
+        "src": "Ramp.svg"
       }
     },
     {
-      "type": "counterFreeRunning",
+      "type": "CounterFree-Running",
       "label": "Counter Free-Running",
-      "icon": "counterFreeRunning.svg",
+      "icon": "CounterFree-Running.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -268,15 +318,20 @@
       "defaultParams": {
         "NumBits": 16
       },
+      "paramSpecs": {
+        "NumBits": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "counterFreeRunning.svg"
+        "src": "CounterFree-Running.svg"
       }
     },
     {
-      "type": "counterLimited",
+      "type": "CounterLimited",
       "label": "Counter Limited",
-      "icon": "counterLimited.svg",
+      "icon": "CounterLimited.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -295,15 +350,20 @@
       "defaultParams": {
         "UpperLimit": 7
       },
+      "paramSpecs": {
+        "UpperLimit": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "counterLimited.svg"
+        "src": "CounterLimited.svg"
       }
     },
     {
-      "type": "repeatingSequenceStair",
+      "type": "RepeatingSequenceStair",
       "label": "Repeating Sequence Stair",
-      "icon": "repeatingSequenceStair.svg",
+      "icon": "RepeatingSequenceStair.svg",
       "phases": [
         "INIT",
         "OUTPUT",
@@ -329,15 +389,20 @@
           1
         ]
       },
+      "paramSpecs": {
+        "OutValues": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "repeatingSequenceStair.svg"
+        "src": "RepeatingSequenceStair.svg"
       }
     },
     {
-      "type": "repeatingSequenceInterpolated",
+      "type": "RepeatingSequenceInterpolated",
       "label": "Repeating Sequence Interpolated",
-      "icon": "repeatingSequenceInterpolated.svg",
+      "icon": "RepeatingSequenceInterpolated.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -363,15 +428,23 @@
           0
         ]
       },
+      "paramSpecs": {
+        "TimeValues": {
+          "kind": "expression"
+        },
+        "OutValues": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "repeatingSequenceInterpolated.svg"
+        "src": "RepeatingSequenceInterpolated.svg"
       }
     },
     {
-      "type": "signalGenerator",
+      "type": "SignalGenerator",
       "label": "Signal Generator",
-      "icon": "signalGenerator.svg",
+      "icon": "SignalGenerator.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -388,17 +461,41 @@
       "defaultParams": {
         "Waveform": "sine",
         "Amplitude": 1,
-        "Frequency": 1
+        "Frequency": 1,
+        "Units": "rad/sec"
+      },
+      "paramSpecs": {
+        "Waveform": {
+          "kind": "enum",
+          "values": [
+            "sine",
+            "square",
+            "sawtooth"
+          ]
+        },
+        "Amplitude": {
+          "kind": "expression"
+        },
+        "Frequency": {
+          "kind": "expression"
+        },
+        "Units": {
+          "kind": "enum",
+          "values": [
+            "rad/sec",
+            "Hertz"
+          ]
+        }
       },
       "render": {
         "type": "image",
-        "src": "signalGenerator.svg"
+        "src": "SignalGenerator.svg"
       }
     },
     {
-      "type": "pulse",
+      "type": "DiscretePulseGenerator",
       "label": "Pulse Generator",
-      "icon": "pulse.svg",
+      "icon": "DiscretePulseGenerator.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -417,11 +514,44 @@
         "Period": 1,
         "Width": 50,
         "StartTime": 0,
-        "Offset": 0
+        "Offset": 0,
+        "PulseType": "Time based",
+        "PhaseDelay": 0,
+        "SampleTime": 0
+      },
+      "paramSpecs": {
+        "Amplitude": {
+          "kind": "expression"
+        },
+        "Period": {
+          "kind": "expression"
+        },
+        "Width": {
+          "kind": "expression"
+        },
+        "StartTime": {
+          "kind": "expression"
+        },
+        "Offset": {
+          "kind": "expression"
+        },
+        "PulseType": {
+          "kind": "enum",
+          "values": [
+            "Time based",
+            "Sample based"
+          ]
+        },
+        "PhaseDelay": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "image",
-        "src": "pulse.svg"
+        "src": "DiscretePulseGenerator.svg"
       }
     },
     {
@@ -445,15 +575,23 @@
         "Time": 0,
         "Amplitude": 1
       },
+      "paramSpecs": {
+        "Time": {
+          "kind": "expression"
+        },
+        "Amplitude": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
         "src": "impulse.svg"
       }
     },
     {
-      "type": "sine",
+      "type": "Sin",
       "label": "Sine",
-      "icon": "sine.svg",
+      "icon": "Sin.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -470,11 +608,46 @@
       "defaultParams": {
         "Amplitude": 1,
         "Frequency": 1,
-        "Phase": 0
+        "Phase": 0,
+        "Bias": 0,
+        "SineType": "Time based",
+        "Samples": 10,
+        "Offset": 0,
+        "SampleTime": 0
+      },
+      "paramSpecs": {
+        "Amplitude": {
+          "kind": "expression"
+        },
+        "Frequency": {
+          "kind": "expression"
+        },
+        "Phase": {
+          "kind": "expression"
+        },
+        "Bias": {
+          "kind": "expression"
+        },
+        "SineType": {
+          "kind": "enum",
+          "values": [
+            "Time based",
+            "Sample based"
+          ]
+        },
+        "Samples": {
+          "kind": "expression"
+        },
+        "Offset": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "image",
-        "src": "sine.svg"
+        "src": "Sin.svg"
       }
     },
     {
@@ -500,15 +673,29 @@
         "f2": 10,
         "T": 10
       },
+      "paramSpecs": {
+        "Amplitude": {
+          "kind": "expression"
+        },
+        "f1": {
+          "kind": "expression"
+        },
+        "f2": {
+          "kind": "expression"
+        },
+        "T": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
         "src": "chirp.svg"
       }
     },
     {
-      "type": "fileSource",
+      "type": "FromFile",
       "label": "File",
-      "icon": "fileSource.svg",
+      "icon": "FromFile.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -525,15 +712,20 @@
       "defaultParams": {
         "FileName": ""
       },
+      "paramSpecs": {
+        "FileName": {
+          "kind": "string"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "fileSource.svg"
+        "src": "FromFile.svg"
       }
     },
     {
-      "type": "fromWorkspace",
+      "type": "FromWorkspace",
       "label": "From Workspace",
-      "icon": "fromWorkspace.svg",
+      "icon": "FromWorkspace.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -553,6 +745,29 @@
         "Interpolate": "on",
         "OutputAfterFinalValue": "Extrapolation"
       },
+      "paramSpecs": {
+        "VariableName": {
+          "kind": "string"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        },
+        "Interpolate": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        "OutputAfterFinalValue": {
+          "kind": "enum",
+          "values": [
+            "Extrapolation",
+            "Setting to zero",
+            "Holding final value"
+          ]
+        }
+      },
       "render": {
         "type": "math",
         "formula": "\\mathtt{{params.VariableName}}",
@@ -560,9 +775,9 @@
       }
     },
     {
-      "type": "labelSource",
-      "label": "Label",
-      "icon": "labelSource.svg",
+      "type": "From",
+      "label": "From",
+      "icon": "From.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -577,17 +792,70 @@
         }
       ],
       "defaultParams": {
-        "GotoTag": "x"
+        "GotoTag": "A"
+      },
+      "paramSpecs": {
+        "GotoTag": {
+          "kind": "string"
+        }
       },
       "render": {
         "type": "image",
-        "src": "labelSource.svg"
+        "src": "From.svg"
       }
     },
     {
-      "type": "noise",
+      "type": "Inport",
+      "label": "In",
+      "icon": "Inport.svg",
+      "phases": [
+        "OUTPUT"
+      ],
+      "width": 40,
+      "height": 24,
+      "inputs": [],
+      "outputs": [
+        {
+          "x": 40,
+          "y": 12,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Port": 1,
+        "PortDimensions": -1,
+        "OutDataTypeStr": "Inherit: auto",
+        "SampleTime": -1,
+        "Unit": "inherit"
+      },
+      "paramSpecs": {
+        "Port": {
+          "kind": "expression"
+        },
+        "PortDimensions": {
+          "kind": "expression"
+        },
+        "OutDataTypeStr": {
+          "kind": "string"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        },
+        "Unit": {
+          "kind": "string"
+        }
+      },
+      "render": {
+        "type": "math",
+        "bodyClass": "nf-block",
+        "mathGroupClass": "nf-port-formula",
+        "formula": "{params.Port}"
+      }
+    },
+    {
+      "type": "UniformRandomNumber",
       "label": "Noise",
-      "icon": "noise.svg",
+      "icon": "UniformRandomNumber.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -604,15 +872,20 @@
       "defaultParams": {
         "Amplitude": 1
       },
+      "paramSpecs": {
+        "Amplitude": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "noise.svg"
+        "src": "UniformRandomNumber.svg"
       }
     },
     {
-      "type": "clock",
+      "type": "Clock",
       "label": "Clock",
-      "icon": "clock.svg",
+      "icon": "Clock.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -630,9 +903,17 @@
         "DisplayTime": false,
         "Decimation": 10
       },
+      "paramSpecs": {
+        "DisplayTime": {
+          "kind": "boolean"
+        },
+        "Decimation": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "clock.svg",
+        "src": "Clock.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -642,9 +923,9 @@
       }
     },
     {
-      "type": "enumeratedConstant",
+      "type": "EnumeratedConstant",
       "label": "Enumerated Constant",
-      "icon": "enumeratedConstant.svg",
+      "icon": "EnumeratedConstant.svg",
       "phases": [
         "OUTPUT"
       ],
@@ -661,12 +942,20 @@
       "defaultParams": {
         "EnumClass": "",
         "Value": 0
+      },
+      "paramSpecs": {
+        "EnumClass": {
+          "kind": "string"
+        },
+        "Value": {
+          "kind": "expression"
+        }
       }
     }
   ]
 }
 </code></pre></details>
-    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/source/counterLimited.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/source/CounterLimited.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
 // Copyright (c) 2016-present Allan CORNET (Nelson)
 //=============================================================================
 // This file is part of Nelson.
@@ -684,7 +973,7 @@
 #include "source_blocks.hpp"
 #include "../discrete/discrete_blocks.hpp" // codegenSampleRate (shared inline helper)
 //=============================================================================
-// counterLimited: an up-counter that wraps at a configurable ceiling (Counter
+// CounterLimited: an up-counter that wraps at a configurable ceiling (Counter
 // Limited). Starts at 0 and increments by 1 at every sample step; once it
 // reaches UpperLimit it wraps back to 0 on the next step. No input; the current
 // count is emitted before the step's increment, so the output sweeps the range
@@ -762,9 +1051,9 @@ Nelson::NFlow::getCodeGenRustCounterLimited()
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Un compteur limite a 3 parcourt 0,1,2,3,0,1,...</div>
+<div class="example-title">Un compteur limite à 3 parcourt 0,1,2,3,0,1,...</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
-<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">d.blocks={ struct('id','c','type','counterLimited','inputs',0,'outputs',1,'params',struct('UpperLimit',3)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">d.blocks={ struct('id','c','type','CounterLimited','inputs',0,'outputs',1,'params',struct('UpperLimit',3)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=1.0; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));</code></pre>
@@ -775,7 +1064,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));</code></pre>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">🔗</span>Voir aussi</div>
-<div><a class="see-also-link" href="../../nflow_blocks/source/counterFreeRunning.html">counterFreeRunning</a></div>
+<div><a class="see-also-link" href="../../nflow_blocks/source/CounterFree-Running.html">CounterFree-Running</a></div>
 </div>
 <div class="section">
 <div class="section-title">

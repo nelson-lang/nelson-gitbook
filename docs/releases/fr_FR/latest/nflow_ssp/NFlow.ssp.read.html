@@ -1,0 +1,169 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>NFlow.ssp.read</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">NFlow.ssp.read</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Lit un paquet SSP 1.0 ou 2.0 (.ssp) ou une description de structure de système (.ssd).</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">ssp = NFlow.ssp.read(filename)
+ssp = NFlow.ssp.read(filename, 'Variant', variantName)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">filename</td>
+<td>une chaîne scalaire ou un vecteur de caractères : le chemin d'un paquet <b>.ssp</b> ou d'un fichier <b>.ssd</b>.</td>
+</tr>
+<tr>
+<td class="param-name">variantName</td>
+<td>pour un paquet, le nom du fichier <b>.ssd</b> racine à lire (par défaut : <b>SystemStructure.ssd</b>).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">ssp</td>
+<td>une structure scalaire décrivant la structure du système, avec les champs listés ci-dessous.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p><b>NFlow.ssp.read</b> lit un fichier du standard <b>System Structure and Parameterization</b> (SSP), versions <b>1.0</b> et <b>2.0</b>. Un paquet SSP (<b>.ssp</b>) est une archive ZIP qui contient à sa racine une ou plusieurs descriptions de structure de système (<b>.ssd</b>, les variantes), les modèles des composants (en général des FMU sous <b>resources/</b>) et, en option, des valeurs de paramètres (<b>.ssv</b>), des correspondances de paramètres (<b>.ssm</b>) et des dictionnaires de signaux (<b>.ssb</b>).</p>
+    <p>Un paquet est extrait dans un dossier temporaire. Les valeurs de paramètres, correspondances et dictionnaires externes sont lus, et les structures de système imbriquées (composants dont la source est un autre <b>.ssd</b> ou <b>.ssp</b>) sont chargées récursivement. Un modèle de composant absent ou une référence illisible est signalé dans <b>diagnostics</b>, et non par une erreur.</p>
+    <p>La structure conserve les arbres XML lus, de sorte que <b>NFlow.ssp.write</b> réécrit le même contenu, annotations, métadonnées et extensions propriétaires comprises.</p>
+    <table style="width:100%">
+      <tr>
+        <th>Champ</th>
+        <th>Détails</th>
+      </tr>
+      <tr>
+        <td>filename</td>
+        <td>le fichier lu.</td>
+      </tr>
+      <tr>
+        <td>directory</td>
+        <td>le dossier de la description : le dossier d'extraction pour un paquet.</td>
+      </tr>
+      <tr>
+        <td>isPackage</td>
+        <td>
+<b>true</b> pour un paquet <b>.ssp</b>.</td>
+      </tr>
+      <tr>
+        <td>version</td>
+        <td>version SSP de la description : <b>'1.0'</b> ou <b>'2.0'</b>.</td>
+      </tr>
+      <tr>
+        <td>variant, variants</td>
+        <td>la description lue et toutes les descriptions à la racine du paquet.</td>
+      </tr>
+      <tr>
+        <td>ssd</td>
+        <td>la description : <b>name</b>, <b>version</b>, <b>system</b> (connecteurs, éléments, connexions, liaisons de paramètres, dictionnaires de signaux, géométrie), <b>enumerations</b>, <b>units</b> et <b>defaultExperiment</b>.</td>
+      </tr>
+      <tr>
+        <td>resources</td>
+        <td>cellule des fichiers du paquet, relatifs à <b>directory</b>.</td>
+      </tr>
+      <tr>
+        <td>diagnostics</td>
+        <td>tableau de structures {level, code, message, where} des problèmes rencontrés pendant la lecture.</td>
+      </tr>
+    </table>
+    <p>Chaque élément de <b>ssd.system.elements</b> a un <b>kind</b> (<b>'Component'</b>, <b>'System'</b> ou <b>'SignalDictionaryReference'</b>), un <b>name</b>, ses <b>connectors</b> et <b>parameterBindings</b> ; un composant a aussi sa <b>source</b>, son <b>type</b> et son <b>implementation</b>, un système imbriqué son <b>system</b>.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Exemples</div>
+<div class="example">
+<div class="example-title">Lire une petite description SSP 2.0</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = [tempname(), '.ssd'];
+txt = ['&lt;ssd:SystemStructureDescription version="2.0" name="demo"', ...
+  ' xmlns:ssd="http://ssp-standard.org/SSP1/SystemStructureDescription"', ...
+  ' xmlns:ssc="http://ssp-standard.org/SSP1/SystemStructureCommon"&gt;', ...
+  '&lt;ssd:System name="top"&gt;&lt;ssd:Connectors&gt;', ...
+  '&lt;ssd:Connector name="u" kind="input"&gt;&lt;ssc:Float64/&gt;&lt;/ssd:Connector&gt;', ...
+  '&lt;ssd:Connector name="y" kind="output"&gt;&lt;ssc:Float64/&gt;&lt;/ssd:Connector&gt;', ...
+  '&lt;/ssd:Connectors&gt;&lt;ssd:Connections&gt;', ...
+  '&lt;ssd:Connection startConnector="u" endConnector="y"/&gt;', ...
+  '&lt;/ssd:Connections&gt;&lt;/ssd:System&gt;&lt;/ssd:SystemStructureDescription&gt;'];
+fid = fopen(f, 'wt'); fwrite(fid, txt); fclose(fid);
+ssp = NFlow.ssp.read(f);
+ssp.version
+{ssp.ssd.system.connectors.name}
+delete(f);</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../nflow_ssp/NFlow.ssp.write.html">NFlow.ssp.write</a><a class="see-also-link" href="../nflow_ssp/NFlow.ssp.validate.html">NFlow.ssp.validate</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📚</span>Bibliographie</div>
+<div>Standard System Structure and Parameterization, projet SSP de la Modelica Association, versions 1.0 et 2.0.</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">1.0.0</td>
+<td>version initiale</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

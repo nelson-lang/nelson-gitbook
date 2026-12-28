@@ -12,19 +12,19 @@ Afficher ou masquer le contour d'un objet graphique.
 
 ## 📥 Argument d'entrée
 
-- visibility - Visibilite du contour : 'on', 'off', true, false, 1 ou 0.
-- target - Objet cible avec une propriete Box, comme des axes, une legende ou une colorbar.
+- visibility - Visibilité du contour : 'on', 'off', true, false, 1 ou 0.
+- target - Objet cible avec une propriété Box, comme des axes, une légende ou une colorbar.
 
 ## 📄 Description
 
 
-<b>box()</b> active ou desactive le contour des axes courants. 
+<b>box()</b> active ou désactive le contour des axes courants. 
 
 <b>box('on')</b> affiche le contour des axes courants. 
 
 <b>box('off')</b> masque le contour des axes courants. 
 
-<b>box(target, ...)</b> modifie le contour de la cible specifiee au lieu des axes courants.
+<b>box(target, ...)</b> modifie le contour de la cible spécifiée au lieu des axes courants.
 
 ## 💡 Exemple
 

@@ -2,7 +2,7 @@
 
 = gmdistribution <statistics:7_clustering_anomaly_detection.gmdistribution>
 
-Distribution de melange gaussien.
+Distribution de mélange gaussien.
 
 == Syntaxe
 
@@ -15,14 +15,14 @@ Distribution de melange gaussien.
 
 == Description
 
-#strong[gmdistribution]; cree un objet de modele de melange gaussien a partir des moyennes, matrices de covariance et proportions optionnelles des composantes.
+#strong[gmdistribution]; crée un objet de modèle de mélange gaussien à partir des moyennes, matrices de covariance et proportions optionnelles des composantes.
 
- L'objet prend en charge l'evaluation de densite avec #strong[pdf];, les probabilites posterieures avec #strong[posterior];, l'affectation par posteriori maximal avec #strong[cluster]; et l'echantillonnage aleatoire avec #strong[random];.
+ L'objet prend en charge l'évaluation de densité avec #strong[pdf];, les probabilités posterieures avec #strong[posterior];, l'affectation par posteriori maximal avec #strong[cluster]; et l'échantillonnage aléatoire avec #strong[random];.
 
 
 == Exemple
 
-Creer et evaluer un melange a deux composantes.
+Créer et évaluer un mélange a deux composantes.
 
 ``````matlab
 gm = gmdistribution([0; 10], cat(3, 1, 4), [0.25 0.75]);

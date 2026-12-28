@@ -39,7 +39,7 @@ plus([1, 2], 1)
 ones(0, 0) + 1
 ``````
 
-Ajouter un code caractere et une valeur numerique.
+Ajouter un code caractère et une valeur numérique.
 
 ``````matlab
 char(65) + 1

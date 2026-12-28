@@ -1,14 +1,14 @@
-# unitDelay
+# UnitDelay
 
 
 <p align="center">
-<img src="unitDelay.svg" width="192"/>
+<img src="UnitDelay.svg" width="192"/>
 </p>
 Delays the input by one update.
 
 ## 📝 Syntax
 
-- Block type: unitDelay
+- Block type: UnitDelay
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Delays the input by one update.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Discrete blocks | 
-| Type | <code>unitDelay</code> | 
+| Type | <code>UnitDelay</code> | 
 | Label | Unit Delay | 
 
   
@@ -58,7 +58,7 @@ Outputs the previous sample of the input signal.
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>initial</code> | 0 | 
+| <code>InitialCondition</code> | 0 | 
 
  
 
@@ -66,13 +66,13 @@ Outputs the previous sample of the input signal.
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>initial</code> 
+- <code>InitialCondition</code> 
 
 <b>Block Characteristics</b> 
 
 | Field | Value |
 | --- | --- |
-| Block type | unitDelay | 
+| Block type | UnitDelay | 
 | Family | Discrete blocks | 
 | Rendered size | 80 x 80 | 
 | Phases | INIT, OUTPUT, UPDATE | 
@@ -84,7 +84,7 @@ These serialized keys are exposed by the block inspector.
 
 <b>Algorithms</b> 
 
-- INIT stores initial. 
+- INIT stores InitialCondition. 
 - OUTPUT emits the stored value. UPDATE stores the current input for the next output phase. 
 
 <b>Equation or Rule</b> 
@@ -102,13 +102,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/discrete/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/discrete/unitDelay.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/discrete/UnitDelay.cpp`
 
 
 
 ## 🔗 See also
 
-[ddelay](../../nflow_blocks/discrete/ddelay.md), [difference](../../nflow_blocks/discrete/difference.md), [zoh](../../nflow_blocks/discrete/zoh.md).
+[Delay](../../nflow_blocks/discrete/Delay.md), [Difference](../../nflow_blocks/discrete/Difference.md), [ZeroOrderHold](../../nflow_blocks/discrete/ZeroOrderHold.md).
 
 ## 🕔 History
 

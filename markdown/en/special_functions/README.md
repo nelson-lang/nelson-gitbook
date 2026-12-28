@@ -14,8 +14,15 @@ This module enhances Nelson's capabilities by offering a range of functions that
 
 ## Functions
 
+- [airy](airy.md) - Airy functions.
+- [besselh](besselh.md) - Bessel function of the third kind (Hankel function).
+- [besseli](besseli.md) - Modified Bessel function of the first kind.
+- [besselj](besselj.md) - Bessel function of the first kind.
+- [besselk](besselk.md) - Modified Bessel function of the second kind.
+- [bessely](bessely.md) - Bessel function of the second kind.
 - [beta](beta.md) - Beta function.
 - [betainc](betainc.md) - Incomplete beta function
+- [betaincinv](betaincinv.md) - Inverse of the regularized incomplete beta function.
 - [betaln](betaln.md) - Logarithm of the beta function.
 - [cross](cross.md) - Cross product.
 - [dot](dot.md) - Dot product.
@@ -24,9 +31,11 @@ This module enhances Nelson's capabilities by offering a range of functions that
 - [erfcinv](erfcinv.md) - Inverse complementary error function
 - [erfcx](erfcx.md) - Scaled complementary error function
 - [erfinv](erfinv.md) - Inverse error function
+- [expint](expint.md) - Exponential integral.
 - [factor](factor.md) - Prime factors
 - [gamma](gamma.md) - Gamma special function
 - [gammainc](gammainc.md) - Incomplete gamma function.
+- [gammaincinv](gammaincinv.md) - Inverse of the regularized incomplete gamma function.
 - [gammaln](gammaln.md) - Logarithm of gamma function
 - [gcd](gcd.md) - Greatest common divisor
 - [griddedInterpolant](griddedInterpolant.md) - Gridded data interpolant object
@@ -41,11 +50,13 @@ This module enhances Nelson's capabilities by offering a range of functions that
 - [interpn](interpn.md) - Interpolation for N-D gridded data in ndgrid format
 - [isprime](isprime.md) - Determine which array elements are prime.
 - [lcm](lcm.md) - Least common multiple.
+- [legendre](legendre.md) - Associated Legendre functions.
 - [makima](makima.md) - Modified Akima piecewise cubic interpolation.
 - [membrane](membrane.md) - Eigenfunctions of the L-shaped membrane.
 - [pchip](pchip.md) - Piecewise Cubic Hermite Interpolating Polynomial (PCHIP).
 - [peaks](peaks.md) - Peaks function
 - [primes](primes.md) - Prime numbers less than or equal to input value
+- [psi](psi.md) - Digamma and polygamma functions.
 - [quadgk](quadgk.md) - Numerically evaluate an integral with Gauss-Kronrod quadrature.
 - [spline](spline.md) - Cubic spline interpolation.
 

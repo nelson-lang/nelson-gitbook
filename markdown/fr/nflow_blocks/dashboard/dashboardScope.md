@@ -1,46 +1,46 @@
-# dashboardScope
+# DashboardScope
 
 
 <p align="center">
-<img src="dashboardScope.svg" width="72"/>
+<img src="DashboardScope.svg" width="72"/>
 </p>
-Trace les signaux lies en fonction du temps de simulation.
+Trace les signaux liés en fonction du temps de simulation.
 
 ## 📝 Syntaxe
 
-- Block type: dashboardScope
+- Block type: DashboardScope
 
 ## 📄 Description
 
 
-Trace les signaux lies en fonction du temps de simulation. 
+Trace les signaux liés en fonction du temps de simulation. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs tableau de bord | 
-| Type | <code>dashboardScope</code> | 
-| Libelle | Dashboard Scope | 
+| Bibliothèque | Blocs tableau de bord | 
+| Type | <code>DashboardScope</code> | 
+| Libellé | Dashboard Scope | 
 
   
 
 <b>Description</b> 
 
-Le bloc Dashboard Scope affiche un ou plusieurs signaux lies sous forme de courbes sur une fenetre temporelle glissante. Il echantillonne les signaux connectes apres chaque pas de simulation et rafraichit le trace, permettant de suivre l evolution des signaux pendant l execution. 
+Le bloc Dashboard Scope affiche un ou plusieurs signaux liés sous forme de courbes sur une fenêtre temporelle glissante. Il échantillonne les signaux connectés après chaque pas de simulation et rafraîchit le trace, permettant de suivre l evolution des signaux pendant l exécution. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-Ce bloc ne declare aucune entree. 
+Ce bloc ne déclare aucune entrée. 
 
 <b>Sortie(s)</b> 
 
-Ce bloc ne declare aucune sortie. 
+Ce bloc ne déclare aucune sortie. 
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
 | <code>LabelPosition</code> | Hide | 
 | <code>Binding</code> |  | 
@@ -61,9 +61,9 @@ Ce bloc ne declare aucune sortie.
 
  
 
-<b>Cles de l inspecteur</b> 
+<b>Clés de l inspecteur</b> 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
 - <code>LabelPosition</code> 
 - <code>Binding</code> 
@@ -82,33 +82,33 @@ Ces cles serialisees sont exposees par l inspecteur du bloc.
 - <code>YLimits</code> 
 - <code>Colors</code> 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | dashboardScope | 
+| Type de bloc | DashboardScope | 
 | Famille | Blocs tableau de bord | 
 | Taille graphique | 230 x 165 | 
 | Phases | INIT, AFTER\_STEP | 
-| Traversee directe | voir Algorithmes | 
-| Etat ou historique interne | oui | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | voir Algorithmes | 
+| État ou historique interne | oui | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- INIT reinitialise le widget a son affichage initial. 
-- AFTER\_STEP echantillonne le signal lie et rafraichit l affichage. 
-- Le bloc ne fait que visualiser le signal; il ne declare aucun port de signal en entree ou sortie. 
+- INIT réinitialise le widget a son affichage initial. 
+- AFTER\_STEP échantillonne le signal lié et rafraîchit l affichage. 
+- Le bloc ne fait que visualiser le signal; il ne déclare aucun port de signal en entrée ou sortie. 
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/dashboard/library.json`
  
@@ -119,7 +119,7 @@ Generation de code : prise en charge pour C et Rust.
 
 ## 🔗 Voir aussi
 
-[dashboardDisplay](../../nflow_blocks/dashboard/dashboardDisplay.md), [dashboardEdit](../../nflow_blocks/dashboard/dashboardEdit.md), [dashboardGauge](../../nflow_blocks/dashboard/dashboardGauge.md), [dashboardHalfGauge](../../nflow_blocks/dashboard/dashboardHalfGauge.md).
+[DashboardDisplay](../../nflow_blocks/dashboard/DashboardDisplay.md), [Edit](../../nflow_blocks/dashboard/Edit.md), [Gauge](../../nflow_blocks/dashboard/Gauge.md), [HalfGauge](../../nflow_blocks/dashboard/HalfGauge.md).
 
 ## 🕔 Historique
 

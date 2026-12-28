@@ -8,8 +8,8 @@ Moyenne et variance Weibull
 
 ## 📥 Argument d'entrée
 
-- a - scalaire positif ou tableau : parametre d'echelle.
-- b - scalaire positif ou tableau : parametre de forme.
+- a - scalaire positif ou tableau : paramètre d'échelle.
+- b - scalaire positif ou tableau : paramètre de forme.
 
 ## 📤 Argument de sortie
 

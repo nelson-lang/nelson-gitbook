@@ -42,6 +42,8 @@ Exécution de commandes shell.
 
  #strong[\[status, output\] \= system(command, '-echo')]; force l'affichage de la sortie dans la fenêtre de commande, même si elle est également assignée à une variable.
 
+ Avec au plus un argument de sortie, la sortie de #strong[system(command)]; est affichée. Avec #strong[\[status, output\]];, elle est seulement renvoyée.
+
  Les fonctions de rappel (callbacks) ne peuvent pas être appelées tant que la commande #strong[system]; n'est pas terminée.
 
  Nelson convertira les caractères vers l'encodage accepté par votre shell système (ANSI sur Windows par défaut, UTF-8 sur les autres systèmes).

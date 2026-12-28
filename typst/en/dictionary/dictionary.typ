@@ -46,7 +46,9 @@ Object that maps unique keys to values.
 
  Removing an Entry from a Dictionary:
 
- #strong[d(keys) \= \[\]];: This command removes the entry associated with the specified key from the dictionary.
+ #strong[d(keys) \= \[\]];: This command removes the entry associated with the specified key from the dictionary. Only #strong[\[\]]; written in the command removes an entry: assigning a variable that holds an empty array raises an error.
+
+ A character vector is one value when the values are strings, durations, or datetimes. For the other types, it is a list of characters: #strong[d(key) \= '']; raises an error, and #strong[d(key) \= 'a']; stores the code of the character in a numeric dictionary.
 
  
 

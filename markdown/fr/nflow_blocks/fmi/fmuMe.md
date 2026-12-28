@@ -19,7 +19,9 @@ Le bloc <b>FMU (ME)</b> charge l'archive d'échange de modèle sélectionnée pa
 
 Après l'import, les ports et paramètres suivent les variables exposées par la description du modèle FMU. 
 
+<b>Horloges (FMI 3.0).</b> Une horloge d'entrée périodique n'a pas de port et se déclenche selon son intervalle, à partir de l'instant initial augmenté de son décalage ; une horloge d'entrée déclenchée est un port d'entrée qui se déclenche sur un front montant de son signal (de zéro ou moins à plus de zéro) ; une horloge de sortie est un port de sortie qui vaut 1 pendant le pas principal où elle s'est déclenchée. Chaque horloge d'entrée ajoute une surface de passage par zéro après les indicateurs d'événement du FMU, de sorte que le solveur s'arrête à chaque déclenchement et à chaque front montant ; leur nombre est le paramètre <b>numClockSurfaces</b>, que renseignent NFlow.fmi.toBlock, l'inspection de FMU de l'éditeur et NFlow.ssp.import (un bloc dont le nombre ne correspond pas au FMU est refusé). Les horloges se déclenchent en mode événement : les entrées cadencées sont alors écrites, les horloges de sortie et les sorties cadencées sont alors lues et gardent leur valeur jusqu'au déclenchement suivant, puis les états discrets sont mis à jour. Une horloge dont l'échéance est l'instant initial se déclenche à l'événement initial : les signaux à l'instant initial sont d'abord calculés, les entrées cadencées sont donc connues, puis l'horloge se déclenche avant l'enregistrement du premier point de sortie, et les blocs en aval du FMU voient le déclenchement dès l'instant initial. Un FMU sans état continu s'exécute aussi : le solveur à pas variable intègre alors un état fictif et s'arrête quand même à chaque déclenchement et à chaque front montant. 
+
 
 ## 🔗 Voir aussi
 
-[fmuToBlock](../../nflow_fmi/fmuToBlock.md).
+[NFlow.fmi.toBlock](../../nflow_fmi/NFlow.fmi.toBlock.md).

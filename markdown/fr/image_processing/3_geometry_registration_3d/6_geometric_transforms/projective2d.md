@@ -1,6 +1,6 @@
 # projective2d
 
-Cree une structure de transformation projective 2-D.
+Crée une structure de transformation projective 2-D.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Cree une structure de transformation projective 2-D.
 
 ## 📥 Argument d'entrée
 
-- T - Matrice de transformation projective 3-by-3, finie et non singuliere. Si elle est omise, la transformation identite est retournee.
+- T - Matrice de transformation projective 3-by-3, finie et non singulière. Si elle est omise, la transformation identité est retournée.
 
 ## 📤 Argument de sortie
 
@@ -18,7 +18,7 @@ Cree une structure de transformation projective 2-D.
 ## 📄 Description
 
 
-Cree une structure de transformation projective 2-D contenant une matrice T 3-by-3 non singuliere. La structure peut etre passee a imwarp.
+Crée une structure de transformation projective 2-D contenant une matrice T 3-by-3 non singulière. La structure peut être passée à imwarp.
 
 ## 💡 Exemple
 

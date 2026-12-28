@@ -16,6 +16,7 @@ This module supports data exchange between Nelson and MAT-file-compatible enviro
 
 - [ismatfile](ismatfile.md) - Checks if filename a valid .mat file
 - [loadmat](loadmat.md) - load data from .mat file into Nelson's workspace.
+- [matfile](matfile.md) - Load and save parts of variables in a MAT-file.
 - [savemat](savemat.md) - save workspace variables to .mat file
 - [whomat](whomat.md) - List variables in an valid .mat file.
 - [whosmat](whosmat.md) - List variables in an valid .mat file with sizes and types.

@@ -1,14 +1,14 @@
-# selector
+# Selector
 
 
 <p align="center">
-<img src="selector.svg" width="192"/>
+<img src="Selector.svg" width="192"/>
 </p>
 Sélectionne des éléments du signal d'entrée avec des indices commençant à un.
 
 ## 📝 Syntaxe
 
-- Type de bloc : selector
+- Type de bloc : Selector
 
 ## 📄 Description
 
@@ -19,12 +19,12 @@ Un indice hors de la plage d'entrée est ramené vers l'élément valide le plus
 
 <b>Extended Capabilities</b> 
 
-<b>Implementation Sources</b> 
+<b>Implémentation Sources</b> 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/routing/selector.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/routing/Selector.cpp`
 

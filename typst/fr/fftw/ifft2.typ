@@ -2,7 +2,7 @@
 
 = ifft2 <fftw:ifft2>
 
-Transformee de Fourier inverse rapide 2-D.
+Transformée de Fourier inverse rapide 2-D.
 
 == Syntaxe
 
@@ -11,17 +11,17 @@ Transformee de Fourier inverse rapide 2-D.
 
 == Argument d'entrée
 
-/ X: Tableau d'entree.
-/ m: Nombre de lignes de la transformee.
-/ n: Nombre de colonnes de la transformee.
+/ X: Tableau d'entrée.
+/ m: Nombre de lignes de la transformée.
+/ n: Nombre de colonnes de la transformée.
 
 == Argument de sortie
 
-/ Y: Resultat de la transformee inverse.
+/ Y: Résultat de la transformée inverse.
 
 == Description
 
-#strong[ifft2]; retourne la transformee de Fourier inverse bidimensionnelle de #strong[X];.
+#strong[ifft2]; retourne la transformée de Fourier inverse bidimensionnelle de #strong[X];.
 
 
 == Exemple

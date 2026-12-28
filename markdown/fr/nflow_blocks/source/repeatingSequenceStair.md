@@ -1,71 +1,71 @@
-# repeatingSequenceStair
+# RepeatingSequenceStair
 
 
 <p align="center">
-<img src="repeatingSequenceStair.svg" width="72"/>
+<img src="RepeatingSequenceStair.svg" width="72"/>
 </p>
-Escalier periodique : une entree de OutValues par echantillon, en boucle.
+Escalier périodique : une entrée de OutValues par échantillon, en boucle.
 
 ## 📝 Syntaxe
 
-- Type de bloc : repeatingSequenceStair
+- Type de bloc : RepeatingSequenceStair
 
 ## 📥 Argument d'entrée
 
-- ports d entree - Aucun port d entree (ce bloc n en a aucun).
+- ports d'entrée - Aucun port d entrée (ce bloc n en a aucun).
 
 ## 📤 Argument de sortie
 
-- ports de sortie - 1 port(s) de sortie declare(s).
+- ports de sortie - 1 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
 
-Escalier periodique : une entree de OutValues par echantillon, en boucle. 
+Escalier périodique : une entrée de OutValues par échantillon, en boucle. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Source | 
-| Type | <code>repeatingSequenceStair</code> | 
-| Libelle | Repeating Sequence Stair | 
+| Bibliothèque | Source | 
+| Type | <code>RepeatingSequenceStair</code> | 
+| Libellé | Repeating Séquence Stair | 
 
   
 
 <b>Description</b> 
 
-Une source en escalier periodique sans entree. Emet une valeur du vecteur <code>OutValues</code> par echantillon, chacune maintenue un pas, et reboucle depuis le debut une fois la fin atteinte. Un vecteur vide sort 0 ; une seule valeur agit comme une constante. 
+Une source en escalier périodique sans entrée. Émet une valeur du vecteur <code>OutValues</code> par échantillon, chacune maintenue un pas, et reboucle depuis le début une fois la fin atteinte. Un vecteur vide sort 0 ; une seule valeur agit comme une constante. 
 
 <b>Ports</b> 
 
-Ce bloc n'a aucun port d'entree. 
+Ce bloc n'a aucun port d'entrée. 
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | droite | x=80, y=40 | 
+| Port\_1 | Signal numérique produit par le bloc. | droite | x=80, y=40 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
 | <code>OutValues</code> | [0 1 2 3 2 1] | 
 
  
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | repeatingSequenceStair | 
+| Type de bloc | RepeatingSequenceStair | 
 | Famille | Source | 
 | Taille rendue | 80 x 80 | 
 | Phases | INIT, OUTPUT, UPDATE | 
-| Etat interne ou historique | oui | 
-| Type de donnees du signal | valeurs numeriques double | 
+| État interne ou historique | oui | 
+| Type de données du signal | valeurs numériques double | 
 
  
 
@@ -73,28 +73,28 @@ Ce bloc n'a aucun port d'entree.
 
 - OUTPUT : out = OutValues[index]. UPDATE : index = (index + 1) mod N. 
 
-<b>Equation ou regle</b> 
+<b>Équation ou règle</b> 
 $$y_k = \text{OutValues}[k \bmod N]$$
  
 
-<b>Capacites etendues</b> 
+<b>Capacités étendues</b> 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
 **Manifest:** `modules/nflow_blocks/libraries/source/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/source/repeatingSequenceStair.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/source/RepeatingSequenceStair.cpp`
 
 
 ## 💡 Exemple
 
-Repeter la sequence 10, 20, 30.
+Répéter la séquence 10, 20, 30.
 
 ```matlab
-d.blocks={ struct('id','r','type','repeatingSequenceStair','inputs',0,'outputs',1,'params',struct('OutValues',[10 20 30])), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','r','type','RepeatingSequenceStair','inputs',0,'outputs',1,'params',struct('OutValues',[10 20 30])), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','r','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=1.0; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -103,7 +103,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 Voir aussi
 
-[repeatingSequenceInterpolated](../../nflow_blocks/source/repeatingSequenceInterpolated.md), [counterLimited](../../nflow_blocks/source/counterLimited.md).
+[RepeatingSequenceInterpolated](../../nflow_blocks/source/RepeatingSequenceInterpolated.md), [CounterLimited](../../nflow_blocks/source/CounterLimited.md).
 
 ## 🕔 Historique
 

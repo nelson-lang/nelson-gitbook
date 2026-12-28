@@ -30,7 +30,7 @@ Utilisez #strong[pyenv]; pour modifier la version par défaut ou le mode d'exéc
 
  #strong[Version]; : string : version de Python
 
- #strong[Executable]; : string : nom de l'exécutable Python
+ #strong[Exécutable]; : string : nom de l'exécutable Python
 
  #strong[Library]; : string : fichier de bibliothèque partagée
 
@@ -54,7 +54,7 @@ Utilisez #strong[pyenv]; pour modifier la version par défaut ou le mode d'exéc
 
  #strong[\_\_NELSON\_PYTHON\_HOME\_\_]; : exemple "\/usr"
 
- Toutes les variables d'environnement doivent exister et être valides pour être prises en compte.
+ Toutes les variables d'environnement doivent exister et être validés pour être prises en compte.
 
  
 

@@ -1,0 +1,127 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>uistyle</title>
+<link rel="stylesheet" href="../../highlight.css">
+<link rel="stylesheet" href="../../nelson_common.css">
+<script src="../../nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">uistyle</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Crée un style pour les cellules d'une table.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">s = uistyle()
+s = uistyle(propertyName, propertyValue, ...)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">propertyName, propertyValue</td>
+<td>paires nom-valeur qui fixent les propriétés du style (noms insensibles à la casse), ou une structure scalaire avec ces champs.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">s</td>
+<td>un objet uistyle.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p><b>s = uistyle(...)</b> crée un style que <b>addStyle</b> applique à des cellules, des lignes, des colonnes ou à toute une <b>uitable</b>. Une propriété vide laisse en place la valeur de la table.</p>
+    <p>Propriétés :</p>
+    <ul>
+      <li>
+<b>BackgroundColor</b> : couleur de la cellule, en triplet RGB, en code hexadécimal comme '#FF8800', en nom de couleur comme 'red' ou 'r', ou <b>[]</b>. Elle est stockée en triplet RGB de doubles.</li>
+      <li>
+<b>FontColor</b> : couleur du texte, sous les mêmes formes que <b>BackgroundColor</b>.</li>
+      <li>
+<b>FontWeight</b> : 'normal', 'bold' ou ''.</li>
+      <li>
+<b>FontAngle</b> : 'normal', 'italic' ou ''.</li>
+      <li>
+<b>FontName</b> : un nom de police ou ''.</li>
+      <li>
+<b>HorizontalAlignment</b> : 'left', 'center', 'right' ou ''.</li>
+      <li>
+<b>HorizontalClipping</b> ('left', 'right' ou ''), <b>Icon</b>, <b>IconAlignment</b> ('left', 'center', 'right', 'leftmargin', 'rightmargin' ou '') et <b>Interpreter</b> ('none', 'html', 'latex', 'tex' ou '') : vérifiées et stockées, pas encore dessinées.</li>
+    </ul>
+    <p>Les valeurs texte sont stockées en vecteurs de caractères minuscules. Un uistyle est une valeur : le modifier après <b>addStyle</b> ne change pas la table.</p>
+    <p>L'affichage d'un style liste les propriétés renseignées, ou toutes les propriétés quand aucune ne l'est.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Exemples</div>
+<div class="example">
+<div class="example-title">Les jours de moins de 4 heures d'utilisation en orange.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure('Position', [100 100 360 180]);
+hours = [6.5; 3.2; 7.1; 2.8; 5.0];
+t = uitable(f, 'Data', [(1:5)', hours], 'ColumnName', {'Day', 'Hours'}, 'Position', [10 10 340 160]);
+s = uistyle('BackgroundColor', [1 0.65 0], 'FontWeight', 'bold')
+addStyle(t, s, 'row', find(hours &lt; 4));</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../../../graphics/2_graphics_objects/3_ui_controls/addStyle.html">addStyle</a><a class="see-also-link" href="../../../graphics/2_graphics_objects/3_ui_controls/removeStyle.html">removeStyle</a><a class="see-also-link" href="../../../graphics/2_graphics_objects/3_ui_controls/uitable.html">uitable</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>version initiale</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

@@ -2,7 +2,7 @@
 
 = nmm init <modules_manager:nmm_init>
 
-Genere un manifeste module.json valide.
+Génère un manifeste module.json valide.
 
 == Syntaxe
 
@@ -14,56 +14,56 @@ Genere un manifeste module.json valide.
 
 == Argument d'entrée
 
-/ destination\_dir: une chaine de caracteres : repertoire ou #strong[module.json]; est ecrit (cree s'il n'existe pas).
-/ champ1, valeur1, ...: des paires nom\/valeur decrivant le manifeste et les options de la commande (voir la description).
+/ destination\_dir: une chaîne de caractères : répertoire ou #strong[module.json]; est écrit (crée s'il n'existe pas).
+/ champ1, valeur1, ...: des paires nom\/valeur décrivant le manifeste et les options de la commande (voir la description).
 
 == Argument de sortie
 
-/ module\_json\_path: une chaine de caracteres : chemin complet du fichier #strong[module.json]; ecrit.
-/ data: une structure : le manifeste assemble, retourne lorsque #strong['DryRun']; vaut #strong[true]; (rien n'est ecrit).
+/ module\_json\_path: une chaîne de caractères : chemin complet du fichier #strong[module.json]; écrit.
+/ data: une structure : le manifeste assemble, retourne lorsque #strong['DryRun']; vaut #strong[true]; (rien n'est écrit).
 
 == Description
 
-#strong[nmm('init', destination\_dir, ...)]; assemble un manifeste #strong[module.json]; a partir des champs fournis et de valeurs par defaut raisonnables, le valide avec le meme validateur de schema que #strong[nmm('validate')];, puis ecrit un #strong[module.json]; formate dans #strong[destination\_dir];. Comme il reutilise le validateur de nmm, un manifeste genere est toujours valide pour nmm.
+#strong[nmm('init', destination\_dir, ...)]; assemble un manifeste #strong[module.json]; à partir des champs fournis et de valeurs par défaut raisonnables, le valide avec le même validateur de schéma que #strong[nmm('validate')];, puis écrit un #strong[module.json]; formate dans #strong[destination\_dir];. Comme il réutilise le validateur de nmm, un manifeste génère est toujours validé pour nmm.
 
- Champs du manifeste acceptes comme paires nom\/valeur :
+ Champs du manifeste acceptés comme paires nom\/valeur :
 
- #strong[module]; un nom de module respectant #strong[^\[A-Za-z\]\[A-Za-z0-9\_\]\*\$]; ; par defaut le nom du repertoire de destination (ou le titre) s'il est omis.
+ #strong[module]; un nom de module respectant #strong[^\[A-Za-z\]\[A-Za-z0-9\_\]\*\$]; ; par défaut le nom du répertoire de destination (ou le titre) s'il est omis.
 
- #strong[title];, #strong[summary]; des chaines non vides ; #strong[title]; vaut par defaut le nom du module et #strong[summary]; vaut par defaut le titre.
+ #strong[title];, #strong[summary]; des chaînes non vides ; #strong[title]; vaut par défaut le nom du module et #strong[summary]; vaut par défaut le titre.
 
- #strong[version]; une version semantique ; par defaut #strong[1.0.0];.
+ #strong[version]; une version sémantique ; par défaut #strong[1.0.0];.
 
  #strong[license]; une expression de licence SPDX (par exemple #strong[MIT]; ou #strong[LGPL-3.0-or-later];) ; obligatoire.
 
- #strong[platforms]; une chaine ou un tableau de chaines ; par defaut #strong[{'all'}];.
+ #strong[platforms]; une chaîne ou un tableau de chaînes ; par défaut #strong[{'all'}];.
 
- #strong[nelson]; une plage de versions Nelson ; par defaut #strong[\>\=2.0.0];.
+ #strong[nelson]; une plage de versions Nelson ; par défaut #strong[\>\=2.0.0];.
 
- #strong[builtin]; un booleen ; par defaut #strong[false];.
+ #strong[builtin]; un booléen ; par défaut #strong[false];.
 
- #strong[dependencies]; une structure associant des noms de modules a des contraintes de version ; par defaut une structure vide.
+ #strong[dependencies]; une structure associant des noms de modules a des contraintes de version ; par défaut une structure vide.
 
- #strong[keywords];, #strong[authors];, #strong[description];, #strong[repository];, #strong[homepage];, #strong[issues];, #strong[documentation]; metadonnees optionnelles.
+ #strong[keywords];, #strong[authors];, #strong[description];, #strong[repository];, #strong[homepage];, #strong[issues];, #strong[documentation]; métadonnées optionnelles.
 
  Options de la commande :
 
- #strong['Force', true]; ecrase un #strong[module.json]; existant (sinon la commande echoue).
+ #strong['Force', true]; écrase un #strong[module.json]; existant (sinon la commande échoue).
 
- #strong['DryRun', true]; retourne la structure du manifeste assemble sans ecrire de fichier.
+ #strong['DryRun', true]; retourne la structure du manifeste assemble sans écrire de fichier.
 
- #strong['Skeleton', true]; depose aussi une arborescence source minimale, chargeable et empaquetable a cote du manifeste (#strong[loader.m];, #strong[builder.m];, #strong[etc\/startup.m];, #strong[etc\/finish.m];, #strong[help]; et #strong[tests];). Elle est volontairement minimale ; utilisez un generateur dedie pour un module plus complet.
+ #strong['Skeleton', true]; depose aussi une arborescence source minimale, chargeable et empaquetable à cote du manifeste (#strong[loader.m];, #strong[builder.m];, #strong[etc\/startup.m];, #strong[etc\/finish.m];, #strong[help]; et #strong[tests];). Elle est volontairement minimale ; utilisez un générateur dédie pour un module plus complet.
 
- #strong['Interactive', true]; demande via #strong[input()]; chaque champ requis non fourni, en affichant la valeur par defaut entre crochets et en validant chaque reponse. L'option est desactivee par defaut afin que les scripts lances via #strong[--file]; ne bloquent jamais sur l'entree standard.
+ #strong['Interactive', true]; demande via #strong[input()]; chaque champ requis non fourni, en affichant la valeur par défaut entre crochets et en validant chaque réponse. L'option est désactivée par défaut afin que les scripts lancés via #strong[--file]; ne bloquent jamais sur l'entrée standard.
 
- Apres l'ecriture (ou le calcul, avec #strong[DryRun];) du manifeste, #strong[init]; execute le linter de bonnes pratiques de nmm (le meme que #strong[nmm('validate', ..., '-warnings')];) et affiche des suggestions non bloquantes pour les metadonnees recommandees manquantes, telles que #strong[repository];, #strong[authors];, #strong[keywords]; ou #strong[description];. Les avertissements n'empechent jamais l'ecriture du manifeste. Avec #strong[DryRun];, la structure retournee contient egalement un champ #strong[warnings];.
+ Après l'écriture (ou le calcul, avec #strong[DryRun];) du manifeste, #strong[init]; exécute le linter de bonnes pratiques de nmm (le même que #strong[nmm('validate', ..., '-warnings')];) et affiche des suggestions non bloquantes pour les métadonnées recommandées manquantes, telles que #strong[repository];, #strong[authors];, #strong[keywords]; ou #strong[description];. Les avertissements n'empêchent jamais l'écriture du manifeste. Avec #strong[DryRun];, la structure retournée contient également un champ #strong[warnings];.
 
- Le manifeste genere est directement utilisable par #strong[nmm('validate')]; et, pour un module source, par #strong[nmm('pack')];.
+ Le manifeste génère est directement utilisable par #strong[nmm('validate')]; et, pour un module source, par #strong[nmm('pack')];.
 
 
 == Exemple
 
-Generer un manifeste et le valider
+Générer un manifeste et le valider
 
 ``````matlab
 module_dir = [tempdir(), 'my_module/'];

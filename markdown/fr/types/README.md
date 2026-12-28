@@ -17,10 +17,11 @@ Pour le code C++ d'extension et d'intégration, voir [API C++ des valeurs](../ty
 
 ## Functions
 
-- [class](class.md) - Renvoie le nom de classe d'une variable ou cree un objet nomme ancien style.
+- [class](class.md) - Renvoie le nom de classe d'une variable ou crée un objet nomme ancien style.
 - [cpp_api](cpp_api.md) - Conventions de l'API C++ des valeurs pour les types noyau de Nelson.
 - [inferiorto](inferiorto.md) - Déclare une précédence de classe inférieure.
-- [isa](isa.md) - Renvoie true si une variable a la classe ou le type demande.
+- [isUnderlyingType](isUnderlyingType.md) - Teste le type de données sous-jacent.
+- [isa](isa.md) - Renvoie true si une variable a la classe ou le type demandé.
 - [iscell](iscell.md) - Renvoie vrai si la variable var est un tableau de cellules.
 - [ischar](ischar.md) - Renvoie vrai si la variable var est un tableau de caractères (char).
 - [isclass](isclass.md) - Renvoie vrai si la variable var est un objet de classe.

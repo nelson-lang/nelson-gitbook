@@ -1,6 +1,6 @@
 # linkage
 
-Arbre de classification hierarchique ascendante.
+Arbre de classification hiérarchique ascendante.
 
 ## 📝 Syntaxe
 
@@ -13,9 +13,9 @@ Arbre de classification hierarchique ascendante.
 ## 📄 Description
 
 
-<b>linkage</b> construit un arbre de classification hierarchique a partir des lignes de <b>X</b> ou d'un vecteur de distances condense <b>D</b>. 
+<b>linkage</b> construit un arbre de classification hiérarchique à partir des lignes de <b>X</b> ou d'un vecteur de distances condensé <b>D</b>. 
 
-Les methodes prises en charge sont single, complete, average, weighted, centroid, median et ward.
+Les méthodes prises en charge sont single, complète, average, weighted, centroid, median et ward.
 
 ## 💡 Exemple
 

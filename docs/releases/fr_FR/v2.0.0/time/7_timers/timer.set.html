@@ -21,7 +21,7 @@
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title">
 <span class="keyword-title">timer.set</span>, <span class="keyword-alias">set timer</span>
 </div></div>
-<div class="section syntax-section"><div class="subtitle">Definir les valeurs des proprietes de timer.</div></div>
+<div class="section syntax-section"><div class="subtitle">Définir les valeurs des propriétés de timer.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -44,15 +44,15 @@ t.PropertyName = PropertyValue
 </tr>
 <tr>
 <td class="param-name">PropertyName</td>
-<td>Nom d'une propriete de timer modifiable.</td>
+<td>Nom d'une propriété de timer modifiable.</td>
 </tr>
 <tr>
 <td class="param-name">PropertyValue</td>
-<td>Nouvelle valeur de la propriete.</td>
+<td>Nouvelle valeur de la propriété.</td>
 </tr>
 <tr>
 <td class="param-name">values</td>
-<td>Structure scalaire dont les champs sont des noms de proprietes de timer. Les champs en lecture seule sont ignores.</td>
+<td>Structure scalaire dont les champs sont des noms de propriétés de timer. Les champs en lecture seule sont ignorés.</td>
 </tr>
 </table>
 </div>
@@ -60,15 +60,15 @@ t.PropertyName = PropertyValue
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>set</b> modifie les proprietes de timer accessibles en ecriture. Ces proprietes incluent <b>BusyMode</b>, <b>ErrorFcn</b>, <b>ExecutionMode</b>, <b>Name</b>, <b>ObjectVisibility</b>, <b>Period</b>, <b>StartDelay</b>, <b>StartFcn</b>, <b>StopFcn</b>, <b>Tag</b>, <b>TasksToExecute</b>, <b>TimerFcn</b> et <b>UserData</b>.</p>
-    <p>Ne modifiez pas les proprietes de planification comme <b>BusyMode</b>, <b>ExecutionMode</b>, <b>Period</b> ou <b>StartDelay</b> pendant qu'un timer est en cours d'execution.</p>
+    <p><b>set</b> modifie les propriétés de timer accessibles en écriture. Ces propriétés incluent <b>BusyMode</b>, <b>ErrorFcn</b>, <b>ExecutionMode</b>, <b>Name</b>, <b>ObjectVisibility</b>, <b>Period</b>, <b>StartDelay</b>, <b>StartFcn</b>, <b>StopFcn</b>, <b>Tag</b>, <b>TasksToExecute</b>, <b>TimerFcn</b> et <b>UserData</b>.</p>
+    <p>Ne modifiez pas les propriétés de planification comme <b>BusyMode</b>, <b>ExecutionMode</b>, <b>Period</b> ou <b>StartDelay</b> pendant qu'un timer est en cours d'exécution.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Configurer un timer avec des paires nom de propriete et valeur.</div>
+<div class="example-title">Configurer un timer avec des paires nom de propriété et valeur.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">t = timer();
 set(t, 'Name', 'setExample', ...
@@ -83,7 +83,7 @@ delete(t);</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Definir plusieurs proprietes depuis une structure.</div>
+<div class="example-title">Définir plusieurs propriétés depuis une structure.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">t = timer('TimerFcn', @(src, event) disp('done'));
 values = struct();

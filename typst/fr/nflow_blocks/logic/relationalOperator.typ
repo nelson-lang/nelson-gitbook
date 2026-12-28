@@ -1,52 +1,52 @@
 #import "../nelson_help.typ": *
 
-= relationalOperator <nflow_blocks:logic.relationalOperator>
+= RelationalOperator <nflow_blocks:logic.RelationalOperator>
 
 
-#block-icon(image("relationalOperator.svg"))
+#block-icon(image("RelationalOperator.svg"))
 
-Compare deux signaux d entree.
+Compare deux signaux d entrée.
 
 == Syntaxe
 
-- #raw("Block type: relationalOperator");
+- #raw("Block type: RelationalOperator");
 
 == Argument d'entrée
 
-/ input ports: 2 port(s) d entree declare(s).
+/ input ports: 2 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ output ports: 1 port(s) de sortie declare(s).
+/ output ports: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Compare deux signaux d entree.
+Compare deux signaux d entrée.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs logiques], 
-  [Type], [#raw("relationalOperator");], 
-  [Libelle], [Relational], 
+  [Bibliothèque], [Blocs logiques], 
+  [Type], [#raw("RelationalOperator");], 
+  [Libellé], [Relational], 
 )
   #strong[Description];
 
- Compare deux signaux d entree.
+ Compare deux signaux d'entrée et produit 1 quand #raw("u1 Operator u2"); est vrai, sinon 0.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [left], [x\=0, y\=30], 
-  [Port\_2], [Signal numerique lu par le bloc.], [left], [x\=0, y\=50], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [left], [x\=0, y\=30], 
+  [Port\_2], [Signal numérique lu par le bloc.], [left], [x\=0, y\=50], 
 )
  #strong[Sortie(s)];
 
@@ -54,53 +54,54 @@ Compare deux signaux d entree.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [right], [x\=100, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [right], [x\=100, y\=40], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
-  [#raw("operator");], [ge], 
+  table.header([Paramètre], [Valeur par défaut], ),
+  [#raw("Operator");], [\>\=], 
 )
- #strong[Cles de l inspecteur];
+ #strong[Clés de l inspecteur];
 
- Ces cles serialisees sont exposees par l inspecteur du bloc.
+ Ces clés sérialisées sont exposées par l inspecteur du bloc.
 
  
 
-- #raw("operator"); #strong[Caracteristiques du bloc];
+- #raw("Operator"); #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [relationalOperator], 
+  [Type de bloc], [RelationalOperator], 
   [Famille], [Blocs logiques], 
   [Taille graphique], [100 x 80], 
   [Phases], [ALGEBRAIC], 
-  [Traversee directe], [oui], 
-  [Etat ou historique interne], [non observe dans le code documente], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [oui], 
+  [État ou historique interne], [non observé dans le code documente], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- Bloc algebrique. L entree 1 est requise.
-- Les operateurs pris en charge sont ge, gt et ne; les valeurs inconnues reviennent a ge.
-- L entree 2 vaut 0 par defaut si elle est deconnectee. #strong[Equation ou regle];
+- Bloc algébrique. L entrée 1 est requise.
+- #raw("Operator"); vaut #raw("==");, #raw("~=");, #raw("<");, #raw("<=");, #raw(">="); et #raw(">"); ; #raw("~="); est l'inégalité.
+- Toute autre valeur est refusée avant une simulation, avant une génération de code et par NFlow.validate, avec une erreur qui nomme la valeur attendue (voir block\_names).
+- L entrée 2 vaut 0 par défaut si elle est déconnectée. #strong[Équation ou règle];
 
- #latex("y = \\operatorname{compare}(u_1,\\,u_2,\\,operator)"); #strong[Capacites et limites];
+ #latex("y = \\begin{cases} 1, & u_1 \\;\\mathrm{Operator}\\; u_2 \\\\ 0, & \\mathrm{sinon} \\end{cases} \\qquad \\mathrm{Operator} \\in \\{=\\!=,\\; \\neq,\\; <,\\; \\le,\\; \\ge,\\; >\\}"); #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -108,12 +109,12 @@ Compare deux signaux d entree.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/logic/relationalOperator.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/logic/RelationalOperator.cpp", title: "Runtime")
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:logic.compareToConstant>)[compareToConstant];, #nlink(<nflow_blocks:logic.compareToZero>)[compareToZero];, #nlink(<nflow_blocks:utility.switch>)[switch];.
+#nlink(<nflow_blocks:logic.CompareToConstant>)[CompareToConstant];, #nlink(<nflow_blocks:logic.CompareToZero>)[CompareToZero];, #nlink(<nflow_blocks:utility.Switch>)[Switch];.
 
 == Historique
 
@@ -121,6 +122,7 @@ Compare deux signaux d entree.
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [valeurs de paramètres du standard de fait : \=\=, \~\=, \<, \<\=, \>\=, \>],
 )
 
 // Auteur: Allan CORNET

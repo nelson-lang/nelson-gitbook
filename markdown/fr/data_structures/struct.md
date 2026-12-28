@@ -1,6 +1,6 @@
 # struct
 
-Cree une structure ou convertit un objet en structure.
+Crée une structure ou convertit un objet en structure.
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Cree une structure ou convertit un objet en structure.
 
 ## 📥 Argument d'entrée
 
-- field, field2, ... , fieldn - chaines : noms de champs. Les noms valides suivent les regles des identifiants de variables.
+- field, field2, ... , fieldn - chaînes : noms de champs. Les noms valides suivent les règles des identifiants de variables.
 - value, value2, ..., valuen - valeurs de tout type Nelson
 - object - un objet ancien style ou un objet classdef
 
@@ -23,15 +23,15 @@ Cree une structure ou convertit un objet en structure.
 ## 📄 Description
 
 
-<b>struct</b> cree une structure a partir de paires champ/valeur. 
+<b>struct</b> crée une structure à partir de paires champ/valeur. 
 
-<b>struct(object)</b> convertit un objet en structure contenant ses champs publics ou ses proprietes publiques classdef. 
+<b>struct(object)</b> convertit un objet en structure contenant ses champs publics ou ses propriétés publiques classdef. 
 
-Pour les objets handle classdef, <b>struct</b> lit les valeurs courantes des proprietes publiques depuis le handle.
+Pour les objets handle classdef, <b>struct</b> lit les valeurs courantes des propriétés publiques depuis le handle.
 
 ## 💡 Exemples
 
-Creer une structure avec des paires champ/valeur.
+Créer une structure avec des paires champ/valeur.
 
 ```matlab
 date_st = struct('day', 15, 'month', 'August', 'year', 1974)
@@ -60,8 +60,8 @@ st = struct(obj)
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
-| 1.3.0   | nom de champ accepte sous forme de chaine scalaire. |
-| 2.0.0   | conversion des objets classdef documentee |
+| 1.3.0   | nom de champ accepte sous forme de chaîne scalaire. |
+| 2.0.0   | conversion des objets classdef documentée |
 
 <!--
 ## 👤 Auteur

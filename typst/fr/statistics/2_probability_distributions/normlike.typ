@@ -12,10 +12,10 @@ Oppose de la log-vraisemblance normale
 
 == Argument d'entrée
 
-/ params: vecteur reel a deux elements \[mu sigma\] : parametres de la loi normale.
-/ x: tableau reel non vide de valeurs finies : donnees observees.
-/ censoring: tableau contenant des valeurs 0 ou 1 : indicateurs de censure a droite.
-/ freq: tableau de valeurs finies positives ou nulles : frequences d'observation.
+/ params: vecteur réel à deux éléments \[mu sigma\] : paramètres de la loi normale.
+/ x: tableau réel non vide de valeurs finies : données observées.
+/ censoring: tableau contenant des valeurs 0 ou 1 : indicateurs de censure à droite.
+/ freq: tableau de valeurs finies positives ou nulles : fréquences d'observation.
 
 == Argument de sortie
 
@@ -24,7 +24,7 @@ Oppose de la log-vraisemblance normale
 
 == Description
 
-#strong[normlike]; retourne l'oppose de la log-vraisemblance pour des donnees de loi normale et l'estimation de covariance asymptotique.
+#strong[normlike]; retourne l'oppose de la log-vraisemblance pour des données de loi normale et l'estimation de covariance asymptotique.
 
 
 == Exemple

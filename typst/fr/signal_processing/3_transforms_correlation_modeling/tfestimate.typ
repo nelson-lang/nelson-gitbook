@@ -12,21 +12,21 @@ Estimation de fonction de transfert.
 
 == Argument d'entrée
 
-/ X, Y: signaux d'entree et de sortie.
-/ window: fenetre d'analyse.
-/ noverlap: nombre d'echantillons de recouvrement.
+/ X, Y: signaux d'entrée et de sortie.
+/ window: fenêtre d'analyse.
+/ noverlap: nombre d'échantillons de recouvrement.
 / nfft: longueur de FFT.
-/ fs: frequence d'echantillonnage.
+/ fs: fréquence d'échantillonnage.
 / FREQRANGE: #raw("'onesided'");, #raw("'twosided'");, #raw("'centered'");, #raw("'half'"); ou #raw("'whole'");.
 
 == Argument de sortie
 
 / Txy: estimation de fonction de transfert.
-/ F: vecteur de frequences.
+/ F: vecteur de fréquences.
 
 == Description
 
-#strong[tfestimate]; estime une reponse frequentielle a partir de signaux d'entree et de sortie.
+#strong[tfestimate]; estime une réponse fréquentielle à partir de signaux d'entrée et de sortie.
 
 
 == Exemple

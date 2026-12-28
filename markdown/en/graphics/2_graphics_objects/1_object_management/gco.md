@@ -1,0 +1,50 @@
+# gco
+
+Current object of the current figure.
+
+## 📝 Syntax
+
+- h = gco()
+
+## 📤 Output argument
+
+- h - a graphics object: the current object, or [] when there is none.
+
+## 📄 Description
+
+
+<b>h = gco()</b> returns the <b>CurrentObject</b> property of the current figure, that is the last object the user clicked in that figure. 
+
+Creating an object does not make it the current object. The property can also be set directly, for example <b>f.CurrentObject = h</b>. 
+
+<b>gco</b> never creates a figure. It returns an empty matrix ([]) when no figure exists, when the current figure has no current object, when that object has been deleted, or when its <b>HandleVisibility</b> property is not 'on'.
+
+## 💡 Example
+
+
+
+```matlab
+f = figure('Visible', 'off');
+ax = axes(f);
+l = plot(ax, 1:10);
+isempty(gco())
+f.CurrentObject = l;
+isequal(gco(), l)
+```
+
+
+## 🔗 See also
+
+[gcf](../../../graphics/2_graphics_objects/1_object_management/gcf.md), [gca](../../../graphics/2_graphics_objects/1_object_management/gca.md), [gcbo](../../../graphics/2_graphics_objects/1_object_management/gcbo.md), [figure properties](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.figure.properties.md).
+
+## 🕔 History
+
+| Version | 📄 Description     |
+| ------- | --------------- |
+| 2.0.0   | initial version |
+
+<!--
+## 👤 Author
+
+Allan CORNET
+-->

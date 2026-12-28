@@ -2,7 +2,7 @@
 
 = xtickangle <graphics:3_labels_styling.1_axes_appearance.xtickangle>
 
-Faire pivoter les etiquettes de l'axe des x.
+Faire pivoter les étiquettes de l'axe des x.
 
 == Syntaxe
 
@@ -12,23 +12,23 @@ Faire pivoter les etiquettes de l'axe des x.
 
 == Argument d'entrée
 
-/ angle: Angle de rotation en degres, specifie sous la forme d'un scalaire numerique.
-/ ax: Axes cibles. Par defaut, les axes courants.
+/ angle: Angle de rotation en degrés, spécifie sous la forme d'un scalaire numérique.
+/ ax: Axes cibles. Par défaut, les axes courants.
 
 == Argument de sortie
 
-/ angle: Angle de rotation courant en degres.
+/ angle: Angle de rotation courant en degrés.
 
 == Description
 
-#strong[xtickangle]; fait pivoter les etiquettes de l'axe des x des axes courants de l'angle indique.
+#strong[xtickangle]; fait pivoter les étiquettes de l'axe des x des axes courants de l'angle indiqué.
 
- Un angle positif fait pivoter les etiquettes dans le sens anti-horaire ; un angle negatif dans le sens horaire.
+ Un angle positif fait pivoter les étiquettes dans le sens anti-horaire ; un angle négatif dans le sens horaire.
 
 
 == Exemple
 
-Faire pivoter les etiquettes de l'axe des x de 45 degres.
+Faire pivoter les étiquettes de l'axe des x de 45 degrés.
 
 ``````matlab
 

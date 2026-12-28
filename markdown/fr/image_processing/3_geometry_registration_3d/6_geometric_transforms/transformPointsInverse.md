@@ -1,6 +1,6 @@
 # transformPointsInverse
 
-Applique une transformation geometrique inverse a des points.
+Applique une transformation géométrique inverse a des points.
 
 ## 📝 Syntaxe
 
@@ -10,21 +10,21 @@ Applique une transformation geometrique inverse a des points.
 
 ## 📥 Argument d'entrée
 
-- tform - Structure de transformation geometrique creee par affine2d, affine3d ou projective2d.
-- x, y, z - Tableaux de coordonnees de meme taille. Fournir x et y pour une transformation 2-D, ou x, y et z pour une transformation 3-D.
-- X - Matrice de points compactee avec une colonne par dimension : N-by-2 en 2-D, N-by-3 en 3-D.
+- tform - Structure de transformation géométrique créée par affine2d, affine3d ou projective2d.
+- x, y, z - Tableaux de coordonnées de même taille. Fournir x et y pour une transformation 2-D, ou x, y et z pour une transformation 3-D.
+- X - Matrice de points compactée avec une colonne par dimension : N-by-2 en 2-D, N-by-3 en 3-D.
 
 ## 📤 Argument de sortie
 
-- u, v, w - Tableaux de coordonnees transformees, de meme taille que les entrees correspondantes.
-- U - Matrice compactee des points transformes, de meme taille que X.
+- u, v, w - Tableaux de coordonnées transformées, de même taille que les entrées correspondantes.
+- U - Matrice compactée des points transformés, de même taille que X.
 
 ## 📄 Description
 
 
-Applique l'inverse de la transformation geometrique contenue dans <b>tform</b> a un ensemble de points, selon la convention vecteur ligne <b>[u ... 1] = [x ... 1] \* inv(tform.T)</b>. Pour une transformation projective, le resultat est normalise par sa coordonnee homogene. 
+Applique l'inverse de la transformation géométrique contenue dans <b>tform</b> a un ensemble de points, selon la convention vecteur ligne <b>[u ... 1] = [x ... 1] \* inv(tform.T)</b>. Pour une transformation projective, le résultat est normalisé par sa coordonnée homogène. 
 
-Les points peuvent etre fournis soit comme des tableaux de coordonnees distincts de meme taille, soit comme une seule matrice compactee avec une colonne par dimension. C'est l'operation inverse de <b>transformPointsForward</b>.
+Les points peuvent être fournis soit comme des tableaux de coordonnées distincts de même taille, soit comme une seule matrice compactée avec une colonne par dimension. C'est l'opération inverse de <b>transformPointsForward</b>.
 
 ## 💡 Exemple
 

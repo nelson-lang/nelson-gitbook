@@ -1,6 +1,6 @@
 # vartest2
 
-Test F pour egalite des variances
+Test F pour égalité des variances
 
 ## 📝 Syntaxe
 
@@ -12,15 +12,15 @@ Test F pour egalite des variances
 
 ## 📥 Argument d'entrée
 
-- x - tableau numerique reel : premier echantillon.
-- y - tableau numerique reel : second echantillon.
-- alpha - scalaire dans (0,1), 0.05 par defaut : niveau de signification.
+- x - tableau numérique réel : premier échantillon.
+- y - tableau numérique réel : second échantillon.
+- alpha - scalaire dans (0,1), 0.05 par défaut : niveau de signification.
 - tail - 'both', 'right' ou 'left'.
 - dim - entier positif : dimension de calcul.
 
 ## 📤 Argument de sortie
 
-- h - tableau logique : decision du test.
+- h - tableau logique : décision du test.
 - p - tableau : p-values.
 - ci - tableau a 2 lignes : intervalles de confiance du rapport de variances.
 - stats - structure avec les champs fstat, df1 et df2.
@@ -28,9 +28,9 @@ Test F pour egalite des variances
 ## 📄 Description
 
 
-<b>vartest2</b> effectue un test F comparant deux variances d'echantillons le long de la premiere dimension non singleton sauf si <b>Dim</b> est specifie. 
+<b>vartest2</b> effectue un test F comparant deux variances d'échantillons le long de la première dimension non singleton sauf si <b>Dim</b> est spécifié. 
 
-Les valeurs NaN sont ignorees independamment dans chaque echantillon teste.
+Les valeurs NaN sont ignorées indépendamment dans chaque échantillon testé.
 
 ## 💡 Exemple
 

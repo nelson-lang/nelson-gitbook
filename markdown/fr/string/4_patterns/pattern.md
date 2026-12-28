@@ -9,7 +9,9 @@ Objet de motif de texte.
 ## 📄 Description
 
 
-<b>pattern</b> Objet de motif de texte.
+<b>pattern</b> Objet de motif de texte. 
+
+Les motifs peuvent être rangés dans un tableau : <b>p(i)</b> lit des éléments, <b>p(i) = value</b> les remplace par un motif ou un texte, et <b>p(i) = []</b> les supprime.
 
 ## 💡 Exemple
 

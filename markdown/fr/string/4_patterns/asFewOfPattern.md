@@ -1,6 +1,6 @@
 # asFewOfPattern
 
-Repete le motif le moins de fois possible.
+Répète le motif le moins de fois possible.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Repete le motif le moins de fois possible.
 ## 📄 Description
 
 
-<b>asFewOfPattern</b> Repete le motif le moins de fois possible.
+<b>asFewOfPattern</b> Répète le motif le moins de fois possible.
 
 ## 💡 Exemple
 

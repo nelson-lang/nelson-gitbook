@@ -2,7 +2,7 @@
 
 = lag <table:8_timetables_events.lag>
 
-Decaler les donnees d'une timetable par lignes.
+Décaler les données d'une timetable par lignes.
 
 == Syntaxe
 
@@ -10,16 +10,16 @@ Decaler les donnees d'une timetable par lignes.
 
 == Argument d'entrée
 
-/ TT: Timetable d'entree.
-/ n: Decalage entier en lignes.
+/ TT: Timetable d'entrée.
+/ n: Décalage entier en lignes.
 
 == Argument de sortie
 
-/ TT2: Timetable decalee.
+/ TT2: Timetable décalée.
 
 == Description
 
-#strong[lag]; decale les variables d'une timetable de #strong[n]; lignes en conservant les temps de lignes.
+#strong[lag]; décale les variables d'une timetable de #strong[n]; lignes en conservant les temps de lignes.
 
 
 == Exemple

@@ -2,7 +2,7 @@
 
 = insertBefore <string:7_edit_text.insertBefore>
 
-Insere du texte avant une limite.
+Insère du texte avant une limite.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Insere du texte avant une limite.
 
 == Description
 
-#strong[insertBefore]; Insere du texte avant une limite.
+#strong[insertBefore]; Insère du texte avant une limite.
 
 
 == Exemple

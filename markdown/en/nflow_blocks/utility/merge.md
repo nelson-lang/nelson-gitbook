@@ -1,10 +1,10 @@
-# merge
+# Merge
 
 Recombines the outputs of mutually-exclusive conditional subsystems.
 
 ## 📝 Syntax
 
-- Block type: merge
+- Block type: Merge
 
 ## 📥 Input argument
 
@@ -33,7 +33,7 @@ The inputs are driven directly by conditional subsystems, only one of which exec
 
 | Field | Value |
 | --- | --- |
-| Block type | merge | 
+| Block type | Merge | 
 | Family | Utility blocks | 
 | Phases | INIT, ALGEBRAIC | 
 
@@ -46,7 +46,7 @@ Code generation: supported for C and Rust.
 
 ## 🔗 See also
 
-[if](../../nflow_blocks/logic/if.md), [switchCase](../../nflow_blocks/logic/switchCase.md).
+[If](../../nflow_blocks/logic/If.md), [SwitchCase](../../nflow_blocks/logic/SwitchCase.md).
 
 ## 🕔 History
 

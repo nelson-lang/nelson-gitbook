@@ -1,7 +1,7 @@
 #import "nelson_help.typ": *
 
 - Date et Heure
-  - Creation de tableaux de date et heure
+  - Création de tableaux de date et heure
     - #nlink(<time:1_create_date_time_arrays.NaT>)[NaT]
     - #nlink(<time:1_create_date_time_arrays.calendar>)[calendar]
     - #nlink(<time:1_create_date_time_arrays.clock>)[clock]
@@ -15,7 +15,7 @@
     - #nlink(<time:1_create_date_time_arrays.now>)[now]
     - #nlink(<time:1_create_date_time_arrays.nweekdate>)[nweekdate]
     - #nlink(<time:1_create_date_time_arrays.today>)[today]
-  - Durees et durees calendaires
+  - Durées et durées calendaires
     - #nlink(<time:2_duration_calendar_duration.caldays>)[caldays]
     - #nlink(<time:2_duration_calendar_duration.calendarDuration>)[calendarDuration]
     - #nlink(<time:2_duration_calendar_duration.calmonths>)[calmonths]
@@ -51,7 +51,7 @@
     - #nlink(<time:4_date_arithmetic_ranges.etime>)[etime]
     - #nlink(<time:4_date_arithmetic_ranges.isbetween>)[isbetween]
     - #nlink(<time:4_date_arithmetic_ranges.months>)[months]
-  - Requetes sur les tableaux de date et heure
+  - Requêtes sur les tableaux de date et heure
     - #nlink(<time:5_query_date_time_arrays.iscalendarduration>)[iscalendarduration]
     - #nlink(<time:5_query_date_time_arrays.isdatetime>)[isdatetime]
     - #nlink(<time:5_query_date_time_arrays.isdst>)[isdst]
@@ -62,9 +62,13 @@
     - #nlink(<time:5_query_date_time_arrays.isweekend>)[isweekend]
     - #nlink(<time:5_query_date_time_arrays.leapseconds>)[leapseconds]
     - #nlink(<time:5_query_date_time_arrays.leapyear>)[leapyear]
+    - #nlink(<time:5_query_date_time_arrays.timezonedst>)[timezonedst]
+    - #nlink(<time:5_query_date_time_arrays.timezonename>)[timezonename]
+    - #nlink(<time:5_query_date_time_arrays.timezoneoffset>)[timezoneoffset]
     - #nlink(<time:5_query_date_time_arrays.timezones>)[timezones]
+    - #nlink(<time:5_query_date_time_arrays.timezoneslist>)[timezoneslist]
     - #nlink(<time:5_query_date_time_arrays.tzoffset>)[tzoffset]
-  - Texte et systemes de temps externes
+  - Texte et systèmes de temps externes
     - #nlink(<time:6_text_and_external_time_systems.convertTo>)[convertTo]
     - #nlink(<time:6_text_and_external_time_systems.datestr>)[datestr]
     - #nlink(<time:6_text_and_external_time_systems.exceltime>)[exceltime]
@@ -106,7 +110,7 @@
     - #nlink(<time:7_timers.toc>)[toc]
     - #nlink(<time:7_timers.wait>)[wait]
     - #nlink(<time:7_timers.wait>)[timer.wait]
-  - Series temporelles
+  - Séries temporelles
     - #nlink(<time:8_timeseries.timeseries.addevent>)[timeseries.addevent]
     - #nlink(<time:8_timeseries.timeseries.addsample>)[timeseries.addsample]
     - #nlink(<time:8_timeseries.timeseries.append>)[timeseries.append]

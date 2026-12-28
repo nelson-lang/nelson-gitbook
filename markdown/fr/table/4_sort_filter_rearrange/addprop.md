@@ -1,6 +1,6 @@
 # addprop
 
-Ajoute une propriete personnalisee a une table.
+Ajoute une propriété personnalisée a une table.
 
 ## 📝 Syntaxe
 
@@ -8,22 +8,22 @@ Ajoute une propriete personnalisee a une table.
 
 ## 📥 Argument d'entrée
 
-- TA - Table d'entree.
-- name - Nom de la propriete personnalisee.
-- type - Type de propriete personnalisee : <b>'table'</b> ou <b>'variable'</b>.
+- TA - Table d'entrée.
+- name - Nom de la propriété personnalisée.
+- type - Type de propriété personnalisée : <b>'table'</b> ou <b>'variable'</b>.
 
 ## 📤 Argument de sortie
 
-- TB - Table avec propriete personnalisee ajoutee.
+- TB - Table avec propriété personnalisée ajoutée.
 
 ## 📄 Description
 
 
-<b>addprop</b> ajoute une propriete personnalisee dans <b>T.Properties.CustomProperties</b>. Le type suit les proprietes personnalisees de table: <b>'table'</b> ou <b>'variable'</b>.
+<b>addprop</b> ajoute une propriété personnalisée dans <b>T.Properties.CustomProperties</b>. Le type suit les propriétés personnalisées de table: <b>'table'</b> ou <b>'variable'</b>.
 
 ## 💡 Exemple
 
-Ajouter une propriete personnalisee
+Ajouter une propriété personnalisée
 
 ```matlab
 T = table([1; 2], 'VariableNames', {'A'});

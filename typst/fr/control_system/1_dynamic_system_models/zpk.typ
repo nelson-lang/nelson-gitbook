@@ -34,7 +34,11 @@ Construit un modèle zéros-pôles-gain.
 
  #strong[sys \= zpk(sysIn)]; convertit le modèle LTI #strong[sysIn]; (#strong[tf]; ou #strong[ss];) en un modèle zéros-pôles-gain.
 
- Les zéros et pôles complexes d'un système réel doivent être fournis par paires conjuguées. Le modèle est affiché sous forme factorisée.
+ Les zéros et pôles complexes d'un système réel doivent être fournis par paires conjuguées. Le modèle est affiché sous forme factorisée. La propriété #strong[DisplayFormat]; choisit les facteurs : #strong['roots']; (par défaut), #strong['frequency']; ou #strong['time constant'];.
+
+ Pour un modèle à plusieurs entrées ou sorties, #strong[z]; et #strong[p]; sont des tableaux de cellules et #strong[k]; une matrice de même taille. #strong[\[sys1, sys2\]]; et #strong[\[sys1; sys2\]]; assemblent des modèles.
+
+ #strong[sys(:, j) \= \[\]]; retire les entrées #strong[j]; et #strong[sys(i, :) \= \[\]]; retire les sorties #strong[i];. Un indice est un nombre, un tableau logique ou un nom de voie. Le membre de droite doit être écrit #strong[\[\]]; : une variable vide provoque une erreur.
 
 
 == Exemples

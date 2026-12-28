@@ -1,6 +1,6 @@
 # stlread
 
-Creer une triangulation depuis un fichier STL
+Créer une triangulation depuis un fichier STL
 
 ## 📝 Syntaxe
 
@@ -16,7 +16,7 @@ Creer une triangulation depuis un fichier STL
 
 ## 💡 Exemple
 
-Ecrire et lire un fichier STL simple.
+Écrire et lire un fichier STL simple.
 
 ```matlab
 P = [0 0 0; 1 0 0; 0 1 0];

@@ -1,6 +1,6 @@
 # strjoin
 
-Joint le texte avec un delimiteur.
+Joint le texte avec un délimiteur.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Joint le texte avec un delimiteur.
 ## 📄 Description
 
 
-<b>strjoin</b> Joint le texte avec un delimiteur.
+<b>strjoin</b> Joint le texte avec un délimiteur.
 
 ## 💡 Exemple
 

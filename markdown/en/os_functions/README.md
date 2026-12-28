@@ -26,6 +26,7 @@ This module lets Nelson scripts interact with the operating system on Windows, m
 - [isunix](isunix.md) - Checks if version is for GNU Linux or Unix platform.
 - [iswasm](iswasm.md) - Checks if version is for WebAssembly platform.
 - [loadenv](loadenv.md) - Load environment variables defined in .env or regular text files.
+- [nelson.os.Process](nelson.os.Process.md) - Run an external program and stream its standard input and output.
 - [searchenv](searchenv.md) - Searches for a file using environment paths.
 - [setenv](setenv.md) - Set or remove an environment variable.
 - [system](system.md) - Shell command execution.

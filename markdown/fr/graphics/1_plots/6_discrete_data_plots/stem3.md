@@ -13,10 +13,10 @@ Afficher un trace en tiges 3-D.
 
 ## 📥 Argument d'entrée
 
-- Z - Hauteurs des tiges : vecteur ou matrice numerique.
-- X - Coordonnees X : vecteur ou matrice numerique.
-- Y - Coordonnees Y : vecteur ou matrice numerique.
-- LineSpec - Specification de style de ligne, marqueur et couleur.
+- Z - Hauteurs des tiges : vecteur ou matrice numérique.
+- X - Coordonnées X : vecteur ou matrice numérique.
+- Y - Coordonnées Y : vecteur ou matrice numérique.
+- LineSpec - Spécification de style de ligne, marqueur et couleur.
 - parent - Axes ou hggroup parent.
 
 ## 📤 Argument de sortie
@@ -28,7 +28,7 @@ Afficher un trace en tiges 3-D.
 
 <b>stem3</b> affiche des tiges verticales de z = 0 aux valeurs de <b>Z</b>, avec des marqueurs aux sommets. 
 
-L'objet retourne est un objet graphique <b>stem</b>. Voir [nelson.graphics.stem.properties](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.stem.properties.md) pour les proprietes prises en charge.
+L'objet retourne est un objet graphique <b>stem</b>. Voir [nelson.graphics.stem.properties](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.stem.properties.md) pour les propriétés prises en charge.
 
 ## 💡 Exemples
 
@@ -39,7 +39,7 @@ Z = peaks(8);
 stem3(Z);
 ```
 <img src="stem3_1.svg" align="middle"/>
-Specifier les coordonnees et remplir les marqueurs.
+Spécifier les coordonnées et remplir les marqueurs.
 
 ```matlab
 t = 0:0.2:2*pi;

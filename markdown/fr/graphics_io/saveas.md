@@ -45,7 +45,17 @@ Les <b>formats raster</b> sont encodés par le même registre que <b>imwrite</b>
 | pbm, pgm, ppm, pnm | - | .pbm, .pgm, .ppm, .pnm | 
 | pcx | - | .pcx | 
 
+ 
 
+Le format <b>HTML interactif</b> écrit une page autonome qui s'ouvre dans un navigateur sans moteur ni serveur : 
+
+| Option | Format | Extension | 
+| --- | --- | --- | 
+| html | Page interactive autonome | .html, .htm | 
+
+ 
+
+La page inclut la scène de la figure et un moteur de rendu côté client. Une figure 3D peut être tournée et zoomée, une figure 2D déplacée et zoomée, et un double-clic réinitialise la vue. La page est un instantané : elle montre le contenu tracé seulement, sans les uicontrols ni les callbacks, qui exigent un moteur en fonctionnement.
 
 ## 💡 Exemple
 

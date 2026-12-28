@@ -1,6 +1,6 @@
 # meanfreq
 
-Frequence moyenne du spectre d'un signal.
+Fréquence moyenne du spectre d'un signal.
 
 ## 📝 Syntaxe
 
@@ -11,19 +11,19 @@ Frequence moyenne du spectre d'un signal.
 
 ## 📥 Argument d'entrée
 
-- X - signal temporel d'entree.
-- Fs - frequence d'echantillonnage.
-- Pxx, F - estimation de densite spectrale de puissance et vecteur de frequences associe.
+- X - signal temporel d'entrée.
+- Fs - fréquence d'échantillonnage.
+- Pxx, F - estimation de densité spectrale de puissance et vecteur de fréquences associé.
 
 ## 📤 Argument de sortie
 
-- Fmean - frequence moyenne ponderee par la puissance.
-- P - puissance utilisee pour la mesure.
+- Fmean - fréquence moyenne pondérée par la puissance.
+- P - puissance utilisée pour la mesure.
 
 ## 📄 Description
 
 
-<b>meanfreq</b> calcule la frequence moyenne ponderee par la puissance. Les entrees temporelles utilisent un periodogramme a fenetre rectangulaire de longueur egale a l'entree.
+<b>meanfreq</b> calcule la fréquence moyenne pondérée par la puissance. Les entrées temporelles utilisent un périodogramme a fenêtre rectangulaire de longueur égale à l'entrée.
 
 ## 💡 Exemple
 

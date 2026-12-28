@@ -40,15 +40,15 @@ B = imgaussfilt(__, 'FilterDomain', domain)
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>Image 2-D en niveaux de gris, RGB, ou RGBA, numerique ou logique.</td>
+<td>Image 2-D en niveaux de gris, RGB, ou RGBA, numérique ou logique.</td>
 </tr>
 <tr>
 <td class="param-name">sigma</td>
-<td>Scalaire fini positif ou vecteur a 2 elements. La valeur par defaut est 0.5.</td>
+<td>Scalaire fini positif ou vecteur a 2 éléments. La valeur par défaut est 0.5.</td>
 </tr>
 <tr>
 <td class="param-name">FilterSize</td>
-<td>Scalaire ou vecteur a 2 elements, positif et impair. Si omis, il est derive de sigma.</td>
+<td>Scalaire ou vecteur a 2 éléments, positif et impair. Si omis, il est dérivé de sigma.</td>
 </tr>
 <tr>
 <td class="param-name">Padding</td>
@@ -56,7 +56,7 @@ B = imgaussfilt(__, 'FilterDomain', domain)
 </tr>
 <tr>
 <td class="param-name">FilterDomain</td>
-<td>Les valeurs acceptees sont 'auto', 'spatial' et 'frequency'. Le calcul utilise le domaine spatial.</td>
+<td>Les valeurs acceptées sont 'auto', 'spatial' et 'frequency'. Le calcul utilise le domaine spatial.</td>
 </tr>
 </table>
 </div>
@@ -70,7 +70,7 @@ B = imgaussfilt(__, 'FilterDomain', domain)
 </tr>
 <tr>
 <td class="param-name">B</td>
-<td>Image filtree. La sortie preserve la classe d entree pour les classes image courantes.</td>
+<td>Image filtrée. La sortie préserve la classe d entrée pour les classes image courantes.</td>
 </tr>
 </table>
 </div>
@@ -78,8 +78,8 @@ B = imgaussfilt(__, 'FilterDomain', domain)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Applique un filtrage gaussien a une image 2-D ou a chaque plan d une image RGB/RGBA.</p>
-    <p>Les valeurs de sigma doivent etre positives et FilterSize doit contenir des entiers positifs impairs.</p>
+    <p>Applique un filtrage gaussien a une image 2-D ou à chaque plan d une image RGB/RGBA.</p>
+    <p>Les valeurs de sigma doivent être positives et FilterSize doit contenir des entiers positifs impairs.</p>
     <p>Les options prises en charge sont FilterSize, Padding et FilterDomain.</p>
   </div>
 </div>
@@ -98,7 +98,7 @@ subplot(1,2,2); imagesc(J); title('Gaussian filtered');</code></pre>
 <img src="./imgaussfilt_1.png" align="middle" alt="Example illustration" style="max-width:960px;max-height:580px;display:block;margin:12px 0;background:#f9fafb;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Specifier la taille du filtre et le padding</div>
+<div class="example-title">Spécifier la taille du filtre et le padding</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = [1 2; 3 4];
 B = imgaussfilt(A, 0.5, 'FilterSize', [3 3], 'Padding', 0)</code></pre>

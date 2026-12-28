@@ -1,6 +1,6 @@
 # yticks
 
-Definir ou obtenir les graduations de l'axe des y.
+Définir ou obtenir les graduations de l'axe des y.
 
 ## 📝 Syntaxe
 
@@ -13,27 +13,27 @@ Definir ou obtenir les graduations de l'axe des y.
 
 ## 📥 Argument d'entrée
 
-- values - Vecteur numerique des graduations de l'axe des y.
-- 'auto' - Active la selection automatique des graduations de l'axe des y.
+- values - Vecteur numérique des graduations de l'axe des y.
+- 'auto' - Active la sélection automatique des graduations de l'axe des y.
 - 'manual' - Fige les graduations courantes de l'axe des y.
 - 'mode' - Retourne le mode des graduations de l'axe des y.
-- ax - Axes cibles. Par defaut, les axes courants.
+- ax - Axes cibles. Par défaut, les axes courants.
 
 ## 📤 Argument de sortie
 
-- ticks - Vecteur ligne numerique des graduations de l'axe des y.
+- ticks - Vecteur ligne numérique des graduations de l'axe des y.
 - m - 'auto' ou 'manual'.
 
 ## 📄 Description
 
 
-<b>yticks</b> obtient ou definit les graduations de l'axe des y des axes courants. 
+<b>yticks</b> obtient ou définit les graduations de l'axe des y des axes courants. 
 
-Specifier des graduations bascule le mode des graduations de l'axe des y sur <b>manual</b>.
+Spécifier des graduations bascule le mode des graduations de l'axe des y sur <b>manual</b>.
 
 ## 💡 Exemple
 
-Definir les graduations de l'axe des y.
+Définir les graduations de l'axe des y.
 
 ```matlab
 

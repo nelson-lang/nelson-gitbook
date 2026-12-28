@@ -2,7 +2,7 @@
 
 = surfl <graphics:1_plots.7_surfaces_volumes_polygons.surfl>
 
-Afficher une surface eclairee.
+Afficher une surface éclairée.
 
 == Syntaxe
 
@@ -14,14 +14,14 @@ Afficher une surface eclairee.
 
 == Description
 
-#strong[surfl]; affiche une surface avec une reflectance basee sur l'eclairage stockee dans les donnees de couleur de la surface.
+#strong[surfl]; affiche une surface avec une reflectance basée sur l'éclairage stockée dans les données de couleur de la surface.
 
- #strong[surfl(..., 'light')]; cree une lumiere infinie et retourne les handles de la surface et de la lumiere.
+ #strong[surfl(..., 'light')]; crée une lumière infinie et retourne les handles de la surface et de la lumière.
 
 
 == Exemple
 
-Surface eclairee.
+Surface éclairée.
 
 ``````matlab
 surfl(peaks(30));

@@ -26,6 +26,8 @@ Add a shared title to a graphics layout.
 
 #strong[sgtitle]; adds a shared title to the current tiled layout when one exists. Otherwise, it adds a shared title above the subplot axes in the current figure.
 
+ Its automatic #strong[FontSize]; grows by half points from 11 to 15 with the size of the figure. The subplot grid shrinks toward the bottom of the figure until the titles and tick labels of its top row fit under the shared title.
+
 
 == Examples
 

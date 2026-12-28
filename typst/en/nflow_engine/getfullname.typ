@@ -29,7 +29,7 @@ Return the full path of a block or model from its handle.
 
 ``````matlab
 new_system('demo');
-add_block('nflow/math/gain', 'demo/Gain');
+add_block('nflow/math/Gain', 'demo/Gain');
 h = getNFlowBlockHandle('demo/Gain');
 path = getfullname(h)
 bdclose('demo');

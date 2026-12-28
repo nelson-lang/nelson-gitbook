@@ -1,14 +1,14 @@
-# difference
+# Difference
 
 
 <p align="center">
-<img src="difference.svg" width="72"/>
+<img src="Difference.svg" width="72"/>
 </p>
 Outputs the difference from the previous input.
 
 ## 📝 Syntax
 
-- Block type: difference
+- Block type: Difference
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Outputs the difference from the previous input.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Discrete blocks | 
-| Type | <code>difference</code> | 
+| Type | <code>Difference</code> | 
 | Label | Difference | 
 
   
@@ -58,7 +58,7 @@ Outputs the difference between the current input and the previous input sample.
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>initial</code> | 0 | 
+| <code>ICPrevInput</code> | 0 | 
 
  
 
@@ -66,13 +66,13 @@ Outputs the difference between the current input and the previous input sample.
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>initial</code> 
+- <code>ICPrevInput</code> 
 
 <b>Block Characteristics</b> 
 
 | Field | Value |
 | --- | --- |
-| Block type | difference | 
+| Block type | Difference | 
 | Family | Discrete blocks | 
 | Rendered size | 80 x 80 | 
 | Phases | INIT, OUTPUT, UPDATE | 
@@ -84,7 +84,7 @@ These serialized keys are exposed by the block inspector.
 
 <b>Algorithms</b> 
 
-- INIT stores initial as the previous input. 
+- INIT stores ICPrevInput as the previous input. 
 - OUTPUT emits u - previous. UPDATE stores the current input. 
 
 <b>Equation or Rule</b> 
@@ -102,13 +102,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/discrete/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/discrete/difference.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/discrete/Difference.cpp`
 
 
 
 ## 🔗 See also
 
-[unitDelay](../../nflow_blocks/discrete/unitDelay.md), [derivative](../../nflow_blocks/continuous/derivative.md), [ddelay](../../nflow_blocks/discrete/ddelay.md).
+[UnitDelay](../../nflow_blocks/discrete/UnitDelay.md), [Derivative](../../nflow_blocks/continuous/Derivative.md), [Delay](../../nflow_blocks/discrete/Delay.md).
 
 ## 🕔 History
 

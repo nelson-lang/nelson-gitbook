@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">interpn</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Interpolation de donnees grillees N-D au format ndgrid</div></div>
+<div class="section syntax-section"><div class="subtitle">Interpolation de données grillées N-D au format ndgrid</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -45,16 +45,16 @@ Vq = interpn(..., method, extrapval)
 </tr>
 <tr>
 <td class="param-name">V</td>
-<td>Valeurs : tableau reel ou complexe. Les dimensions supplementaires representent plusieurs jeux de donnees sur la meme grille.</td>
+<td>Valeurs : tableau réel ou complexe. Les dimensions supplémentaires représentent plusieurs jeux de données sur la même grille.</td>
 </tr>
 <tr>
 <td class="param-name">Xq1, ..., Xqn</td>
-<td>Points de requete.</td>
+<td>Points de requête.</td>
 </tr>
 <tr>
 <td class="param-name">method</td>
 <td>
-        'linear', 'nearest', 'pchip', 'cubic', 'makima' ou 'spline'. PCHIP est reserve au 1-D.</td>
+        'linear', 'nearest', 'pchip', 'cubic', 'makima' ou 'spline'. PCHIP est réservé au 1-D.</td>
 </tr>
 </table>
 </div>
@@ -68,7 +68,7 @@ Vq = interpn(..., method, extrapval)
 </tr>
 <tr>
 <td class="param-name">Vq</td>
-<td>Valeurs interpolees.</td>
+<td>Valeurs interpolées.</td>
 </tr>
 </table>
 </div>
@@ -77,10 +77,10 @@ Vq = interpn(..., method, extrapval)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>interpn</b> interpole des donnees grillees N-D avec les conventions ndgrid. La grille par defaut est 1:size(V,i) dans chaque dimension.</p>
-    <p>Les methodes cubiques utilisent un stencil natif tensoriel a quatre points, avec repli lineaire sur les dimensions qui ont moins de quatre echantillons. PCHIP reste reserve a la syntaxe interpn 1-D.</p>
+      <b>interpn</b> interpole des données grillées N-D avec les conventions ndgrid. La grille par défaut est 1:size(V,i) dans chaque dimension.</p>
+    <p>Les méthodes cubiques utilisent un stencil natif tensoriel a quatre points, avec repli linéaire sur les dimensions qui ont moins de quatre échantillons. PCHIP reste réserve à la syntaxe interpn 1-D.</p>
     <p>
-      <b>interpn(V)</b> et <b>interpn(V,k)</b> raffinent la grille par defaut. Les tableaux de requete de meme taille sont traites comme des points disperses; des vecteurs d'orientations mixtes definissent une grille complete.</p>
+      <b>interpn(V)</b> et <b>interpn(V,k)</b> raffinent la grille par défaut. Les tableaux de requête de même taille sont traités comme des points dispersés; des vecteurs d'orientations mixtes définissent une grille complète.</p>
   </div>
 </div>
 <div class="section">

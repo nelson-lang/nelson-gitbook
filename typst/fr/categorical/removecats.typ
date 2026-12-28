@@ -2,7 +2,7 @@
 
 = removecats <categorical:removecats>
 
-Supprimer des categories d'un tableau categoriel.
+Supprimer des catégories d'un tableau catégoriel.
 
 == Syntaxe
 
@@ -11,29 +11,29 @@ Supprimer des categories d'un tableau categoriel.
 
 == Argument d'entrée
 
-/ A: Tableau categoriel d'entree.
-/ oldCategories: Categories a supprimer. Si omis, les categories inutilisees sont supprimees.
+/ A: Tableau catégoriel d'entrée.
+/ oldCategories: Catégories à supprimer. Si omis, les catégories inutilisées sont supprimées.
 
 == Argument de sortie
 
-/ B: Tableau categoriel avec une liste de categories reduite.
+/ B: Tableau catégoriel avec une liste de catégories réduite.
 
 == Description
 
-#strong[removecats]; supprime des categories de la liste des categories.
+#strong[removecats]; supprime des catégories de la liste des catégories.
 
- Les elements appartenant a des categories supprimees deviennent non definis.
+ Les éléments appartenant a des catégories supprimées deviennent non définis.
 
 
 == Exemples
 
-Supprimer une categorie inutilisee.
+Supprimer une catégorie inutilisée.
 
 ``````matlab
 A = categorical({'red','blue'}, {'red','blue','green'}); B = removecats(A, 'green'); categories(B)
 ``````
 
-Supprimer une categorie utilisee et creer des elements non definis.
+Supprimer une catégorie utilisée et créer des éléments non définis.
 
 ``````matlab
 A = categorical({'red','blue','green'}); B = removecats(A, 'green'); isundefined(B)

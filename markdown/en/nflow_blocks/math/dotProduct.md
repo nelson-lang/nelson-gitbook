@@ -1,10 +1,10 @@
-# dotProduct
+# DotProduct
 
 Dot product of two vector inputs.
 
 ## 📝 Syntax
 
-- Block type: dotProduct
+- Block type: DotProduct
 
 ## 📥 Input argument
 
@@ -23,7 +23,7 @@ Dot product of two vector inputs.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Math blocks | 
-| Type | <code>dotProduct</code> | 
+| Type | <code>DotProduct</code> | 
 | Label | Dot Product | 
 
  
@@ -47,7 +47,7 @@ Code generation: supported for C and Rust.
 
 ## 🔗 See also
 
-[sum](../../nflow_blocks/math/sum.md).
+[Sum](../../nflow_blocks/math/Sum.md).
 
 ## 🕔 History
 

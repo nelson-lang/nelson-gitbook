@@ -41,17 +41,17 @@ fig = openfig(...)
 </tr>
 <tr>
 <td class="param-name">filename</td>
-<td>Vecteur de caracteres ou chaine scalaire designant un fichier Nelson <b>.fig</b>. Si le nom n'a pas d'extension, <b>openfig</b> ajoute <b>.fig</b>. La valeur par defaut est <b>Untitled.fig</b>.</td>
+<td>Vecteur de caractères ou chaîne scalaire désignant un fichier Nelson <b>.fig</b>. Si le nom n'a pas d'extension, <b>openfig</b> ajoute <b>.fig</b>. La valeur par défaut est <b>Untitled.fig</b>.</td>
 </tr>
 <tr>
 <td class="param-name">copies</td>
 <td>
-<b>'new'</b> ou <b>'reuse'</b>. La valeur par defaut est <b>'new'</b>. Utilisez <b>'reuse'</b> pour retourner une figure deja ouverte dont la propriete <b>FileName</b> correspond au fichier demande.</td>
+<b>'new'</b> ou <b>'reuse'</b>. La valeur par défaut est <b>'new'</b>. Utilisez <b>'reuse'</b> pour retourner une figure déjà ouverte dont la propriété <b>FileName</b> correspond au fichier demandé.</td>
 </tr>
 <tr>
 <td class="param-name">visibility</td>
 <td>
-<b>'visible'</b> ou <b>'invisible'</b>. Cette option remplace l'etat visible enregistre apres restauration ou reutilisation de la figure.</td>
+<b>'visible'</b> ou <b>'invisible'</b>. Cette option remplace l'état visible enregistre après restauration ou réutilisation de la figure.</td>
 </tr>
 </table>
 </div>
@@ -65,7 +65,7 @@ fig = openfig(...)
 </tr>
 <tr>
 <td class="param-name">fig</td>
-<td>Objet graphique figure ouvert ou tableau d'objets graphiques figure. Si le fichier contient plusieurs figures enregistrees, toutes les figures restaurees sont retournees.</td>
+<td>Objet graphique figure ouvert ou tableau d'objets graphiques figure. Si le fichier contient plusieurs figures enregistrées, toutes les figures restaurées sont retournées.</td>
 </tr>
 </table>
 </div>
@@ -74,13 +74,13 @@ fig = openfig(...)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p><b>openfig()</b> ouvre <b>Untitled.fig</b>.</p>
-    <p><b>openfig(filename)</b> ouvre la ou les figures stockees dans <b>filename</b> et cree de nouveaux objets figure.</p>
-    <p><b>openfig(filename, 'new')</b> cree toujours de nouveaux objets figure. C'est le comportement par defaut.</p>
-    <p><b>openfig(filename, 'reuse')</b> cherche d'abord les figures ouvertes dont la propriete <b>FileName</b> correspond au chemin resolu. Si elles existent, elles sont retournees au lieu de charger une nouvelle copie.</p>
-    <p><b>openfig(filename, visibility)</b> ou <b>openfig(filename, copies, visibility)</b> controle si les figures restaurees ou reutilisees sont visibles.</p>
-    <p>Chaque figure restauree recoit une propriete <b>FileName</b> egale au chemin <b>.fig</b> resolu. Cela permet aux appels suivants avec <b>'reuse'</b> de la retrouver.</p>
-    <p><b>Avertissement :</b> les fichiers <b>.fig</b> Nelson sont specifiques a Nelson. Les fichiers qui n'ont pas ete generes par Nelson ne sont pas pris en charge.</p>
-    <p>Les objets restaures sont de nouveaux objets graphiques. La plupart des proprietes persistantes enregistrees par <b>savefig</b> sont restaurees, tandis que les valeurs par defaut courantes et l'etat d'execution peuvent encore influencer les figures creees.</p>
+    <p><b>openfig(filename)</b> ouvre la ou les figures stockées dans <b>filename</b> et crée de nouveaux objets figure.</p>
+    <p><b>openfig(filename, 'new')</b> crée toujours de nouveaux objets figure. C'est le comportement par défaut.</p>
+    <p><b>openfig(filename, 'reuse')</b> cherche d'abord les figures ouvertes dont la propriété <b>FileName</b> correspond au chemin résolu. Si elles existent, elles sont retournées au lieu de charger une nouvelle copie.</p>
+    <p><b>openfig(filename, visibility)</b> ou <b>openfig(filename, copies, visibility)</b> contrôle si les figures restaurées ou réutilisées sont visibles.</p>
+    <p>Chaque figure restaurée reçoit une propriété <b>FileName</b> égale au chemin <b>.fig</b> résolu. Cela permet aux appels suivants avec <b>'reuse'</b> de la retrouver.</p>
+    <p><b>Avertissement :</b> les fichiers <b>.fig</b> Nelson sont spécifiques a Nelson. Les fichiers qui n'ont pas été générés par Nelson ne sont pas pris en charge.</p>
+    <p>Les objets restaurés sont de nouveaux objets graphiques. La plupart des propriétés persistantes enregistrées par <b>savefig</b> sont restaurées, tandis que les valeurs par défaut courantes et l'état d'exécution peuvent encore influencer les figures créées.</p>
   </div>
 </div>
 <div class="section">
@@ -106,7 +106,7 @@ close(restored);</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Ouvrir une figure enregistree invisible en etat visible.</div>
+<div class="example-title">Ouvrir une figure enregistrée invisible en état visible.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure('Visible', 'off');
 plot(1:5);
@@ -120,7 +120,7 @@ close(restored);</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Reutiliser une figure deja ouverte.</div>
+<div class="example-title">Réutiliser une figure déjà ouverte.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure('Visible', 'off');
 plot([3 1 4 1 5]);

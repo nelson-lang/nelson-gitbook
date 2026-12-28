@@ -22,7 +22,7 @@ Convertit en entier non signé 64 bits.
 
  La valeur est arrondie à la valeur uint64 la plus proche lors de la conversion. Une valeur qui dépasse la plage autorisée pour la classe uint64 est mappée vers l'une des extrémités de la plage \[0, 18446744073709551616\].
 
- Lorsque vous créez un tableau numérique contenant de grands entiers dans Nelson, surtout lorsqu'ils dépassent la précision maximale représentable par double (plus grands que flintmax), Nelson stocke par défaut ces valeurs sous forme de nombres à virgule flottante en double précision.
+ Lorsque vous créez un tableau numérique contenant de grands entiers dans Nelson, surtout lorsqu'ils dépassent la précision maximale représentable par double (plus grands que flintmax), Nelson stocké par défaut ces valeurs sous forme de nombres à virgule flottante en double précision.
 
  Cette représentation par défaut peut entraîner une perte de précision, car les nombres à virgule flottante ont une précision limitée.
 

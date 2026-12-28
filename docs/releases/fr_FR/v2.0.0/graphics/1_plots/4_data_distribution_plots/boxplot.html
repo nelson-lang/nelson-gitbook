@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">boxplot</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Afficher des boites a moustaches pour des donnees numeriques.</div></div>
+<div class="section syntax-section"><div class="subtitle">Afficher des boîtes a moustaches pour des données numériques.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -40,11 +40,11 @@ h = boxplot(...)
 </tr>
 <tr>
 <td class="param-name">X</td>
-<td>Vecteur ou matrice numerique. Les colonnes d'une matrice sont affichees comme boites separees.</td>
+<td>Vecteur ou matrice numérique. Les colonnes d'une matrice sont affichées comme boîtes séparées.</td>
 </tr>
 <tr>
 <td class="param-name">group</td>
-<td>Valeurs de regroupement pour les donnees vectorielles.</td>
+<td>Valeurs de regroupement pour les données vectorielles.</td>
 </tr>
 <tr>
 <td class="param-name">parent</td>
@@ -62,7 +62,7 @@ h = boxplot(...)
 </tr>
 <tr>
 <td class="param-name">h</td>
-<td>Groupe graphique contenant les patches et lignes des boites, moustaches, medianes et valeurs aberrantes.</td>
+<td>Groupe graphique contenant les patches et lignes des boîtes, moustaches, médianes et valeurs aberrantes.</td>
 </tr>
 </table>
 </div>
@@ -70,15 +70,15 @@ h = boxplot(...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>boxplot</b> affiche les quartiles, la mediane, les moustaches et les valeurs aberrantes de donnees numeriques. Les valeurs NaN sont ignorees.</p>
-    <p>Les proprietes prises en charge sont <b>Labels</b>, <b>Orientation</b>, <b>Widths</b>, <b>Whisker</b>, <b>Symbol</b>, <b>Colors</b>, <b>LineWidth</b>, <b>ShowOutliers</b>, <b>Notch</b>, <b>Positions</b> et <b>BoxStyle</b>.</p>
+    <p><b>boxplot</b> affiche les quartiles, la médiane, les moustaches et les valeurs aberrantes de données numériques. Les valeurs NaN sont ignorées.</p>
+    <p>Les propriétés prises en charge sont <b>Labels</b>, <b>Orientation</b>, <b>Widths</b>, <b>Whisker</b>, <b>Symbol</b>, <b>Colors</b>, <b>LineWidth</b>, <b>ShowOutliers</b>, <b>Notch</b>, <b>Positions</b> et <b>BoxStyle</b>.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Boites pour les colonnes d'une matrice.</div>
+<div class="example-title">Boîtes pour les colonnes d'une matrice.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">X = [2 2 3; 3 4 6; 4 6 9; 5 7 12; 6 5 8; 20 6 10];
 boxplot(X, 'Labels', {'A', 'B', 'C'});</code></pre>
@@ -87,7 +87,7 @@ boxplot(X, 'Labels', {'A', 'B', 'C'});</code></pre>
 <img src="./boxplot_1.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Tailles groupees avec etiquettes.</div>
+<div class="example-title">Tailles groupées avec étiquettes.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">girls = randn(10, 1) * 5 + 140;
 boys = randn(13, 1) * 8 + 135;
@@ -114,7 +114,7 @@ title('Group splitting with paired vectors');</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Couleurs specifiees avec caracteres.</div>
+<div class="example-title">Couleurs spécifiées avec caractères.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">boxplot(randn(100, 9), 'Notch', 'on', 'BoxStyle', 'filled', ...
   'Colors', 'ygcwkmb', 'Whisker', 1.2);
@@ -123,7 +123,7 @@ title('Different colors specified with characters');</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Couleurs specifiees en RGB.</div>
+<div class="example-title">Couleurs spécifiées en RGB.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">colors = [0.7 0.7 0.7; 0.0 0.4 0.9; 0.7 0.4 0.3; ...
   0.7 0.1 0.7; 0.8 0.7 0.4; 0.1 0.8 0.5; 0.9 0.9 0.2];
@@ -134,7 +134,7 @@ title('Different colors specified as RGB values');</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Boites groupees horizontales.</div>
+<div class="example-title">Boîtes groupées horizontales.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">y = [1 2 3 4 10 11 12 25];
 g = {'left', 'left', 'left', 'left', 'right', 'right', 'right', 'right'};

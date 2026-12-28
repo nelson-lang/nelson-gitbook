@@ -24,16 +24,16 @@ By default every block in a diagram runs at the model's base step (the #strong[s
 
  #strong[Related blocks];
 
- The #strong[rateTransition]; block is a dedicated sample-and-hold primitive for crossing between two rates at a signal boundary; a per-block #strong[SampleTime]; sets a block's own rate directly.
+ The #strong[RateTransition]; block is a dedicated sample-and-hold primitive for crossing between two rates at a signal boundary; a per-block #strong[SampleTime]; sets a block's own rate directly.
 
  #strong[Current scope];
 
- Sub-rate scheduling applies to top-level blocks that hold state between updates (their held output follows from the state). A #strong[SampleTime]; that cannot be honored is reported as an error rather than applied silently: one that is not an integer multiple of the base step, one on a stateless feedthrough block, and one on a block nested inside a subsystem (multi-rate covers only top-level blocks). Code generation honors a per-block #strong[SampleTime]; on #strong[unitDelay]; and #strong[difference]; (the generated C\/Rust gates the state advance on the major-step index), and the discrete blocks with their own #strong[Ts]; (zoh, ddelay, dtf, dstateSpace, foh) self-schedule in the generated code; a #strong[SampleTime]; on any other block type is rejected rather than silently ignored. Not yet covered: automatic sample-time propagation across the graph, and output sample-and-hold for stateless feedthrough blocks.
+ Sub-rate scheduling applies to top-level blocks that hold state between updates (their held output follows from the state). A #strong[SampleTime]; that cannot be honored is reported as an error rather than applied silently: one that is not an integer multiple of the base step, one on a stateless feedthrough block, and one on a block nested inside a subsystem (multi-rate covers only top-level blocks). Code generation honors a per-block #strong[SampleTime]; on #strong[UnitDelay]; and #strong[difference]; (the generated C\/Rust gates the state advance on the major-step index), and the discrete blocks with their own #strong[Ts]; (ZeroOrderHold, Delay, DiscreteTransferFcn, DiscreteStateSpace, foh) self-schedule in the generated code; a #strong[SampleTime]; on any other block type is rejected rather than silently ignored. Not yet covered: automatic sample-time propagation across the graph, and output sample-and-hold for stateless feedthrough blocks.
 
 
 == See also
 
-#nlink(<nflow_blocks:discrete.rateTransition>)[rateTransition];, #nlink(<nflow_blocks:discrete.unitDelay>)[unitDelay];, #nlink(<nflow_engine:sim>)[sim];.
+#nlink(<nflow_blocks:discrete.RateTransition>)[RateTransition];, #nlink(<nflow_blocks:discrete.UnitDelay>)[UnitDelay];, #nlink(<nflow_engine:sim>)[sim];.
 
 == History
 

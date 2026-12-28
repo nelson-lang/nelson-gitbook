@@ -1,0 +1,99 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="nelson_common.css">
+<style>
+          @media (prefers-color-scheme: dark) {
+            .chapter-desc { color: #FFF !important; }
+            .chapter-desc p { color: inherit !important; }
+          }
+          @media (prefers-color-scheme: light) {
+            .chapter-desc { color: #444 !important; }
+            .chapter-desc p { color: inherit !important; }
+          }
+        </style>
+</head>
+<body>
+<img src="banner_nelson_small.png" alt="Nelson banner" style="display:block;margin:16px auto;max-width:50%;height:auto;" onerror="this.style.display='none';"><a href="../summary.html" style="position:fixed;top:18px;right:18px;z-index:1000;text-decoration:none;"><button style="background:#1976d2;color:#fff;border:none;padding:8px 14px;font-size:1.3em;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,0.07);cursor:pointer;transition:background 0.2s;display:flex;align-items:center;justify-content:center;width:44px;height:44px;"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="section">
+<div class="section-title">NFlow SSP</div>
+<div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
+    <p>Le module NFlow SSP lit, valide et écrit les fichiers du standard <b>System Structure and Parameterization</b> (SSP), versions <b>1.0</b> et <b>2.0</b>, et les convertit depuis et vers des modèles NFlow.</p>
+    <p>Un fichier SSP décrit un système fait de composants (en général des FMU), de leurs connecteurs et des connexions entre eux, avec des valeurs de paramètres, des correspondances de paramètres, des dictionnaires de signaux, des unités et une expérience par défaut. Un paquet (<b>.ssp</b>) est une archive ZIP qui contient les descriptions (<b>.ssd</b>) et les modèles des composants.</p>
+    <table style="width:100%">
+      <tr>
+        <th>Domaine</th>
+        <th>Fonctions principales</th>
+      </tr>
+      <tr>
+        <td>Niveau standard : lecture, écriture, validation</td>
+        <td>
+          <b>NFlow.ssp.read</b>, <b>NFlow.ssp.write</b>, <b>NFlow.ssp.validate</b>
+</td>
+      </tr>
+      <tr>
+        <td>Conversion en modèle NFlow</td>
+        <td>
+          <b>NFlow.ssp.import</b>
+</td>
+      </tr>
+      <tr>
+        <td>Conversion depuis un modèle NFlow</td>
+        <td>
+          <b>NFlow.ssp.export</b>
+</td>
+      </tr>
+      <tr>
+        <td>Résumé d'un paquet</td>
+        <td>
+          <b>NFlow.ssp.info</b>
+</td>
+      </tr>
+      <tr>
+        <td>Composition de modèles NFlow</td>
+        <td>
+          <b>NFlow.ssp.compose</b>
+</td>
+      </tr>
+      <tr>
+        <td>Fichiers de jeux de paramètres (.ssv)</td>
+        <td>
+          <b>NFlow.ssp.readSsv</b>, <b>NFlow.ssp.writeSsv</b>
+</td>
+      </tr>
+    </table>
+    <p><b>Versions.</b> Chaque fichier est lu et écrit dans sa propre version sans perte : annotations, métadonnées et extensions propriétaires sont conservées. Un contenu SSP 1.0 passe tel quel en SSP 2.0. Un contenu SSP 2.0 est écrit en SSP 1.0 lorsqu'il a un équivalent SSP 1.0 ; par défaut <b>NFlow.ssp.write</b> refuse un contenu que SSP 1.0 ne sait pas représenter, et son option <b>'Tolerant'</b> abandonne ce contenu en l'enregistrant dans le fichier pour qu'une écriture SSP 2.0 ultérieure le restaure.</p>
+    <p>Les schémas XML du standard sont fournis avec le module, sous <b>resources/schema</b>.</p>
+  </div>
+<ul class="toc-list">
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.compose.html" target="contentFrame">NFlow.ssp.compose</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Compose des modèles NFlow en un paquet SSP.</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.export.html" target="contentFrame">NFlow.ssp.export</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Exporte un modèle NFlow en paquet ou description SSP 1.0 ou 2.0.</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.import.html" target="contentFrame">NFlow.ssp.import</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Importe un paquet ou une description SSP 1.0 ou 2.0 comme modèle NFlow.</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.info.html" target="contentFrame">NFlow.ssp.info</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Résumé d'un paquet SSP ou d'une description de structure système.</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.read.html" target="contentFrame">NFlow.ssp.read</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Lit un paquet SSP 1.0 ou 2.0 (.ssp) ou une description de structure de système (.ssd).</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.readSsv.html" target="contentFrame">NFlow.ssp.readSsv</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Lit les valeurs de paramètres d'un fichier de jeu de paramètres (.ssv).</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.validate.html" target="contentFrame">NFlow.ssp.validate</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Valide un fichier SSP selon les schémas SSP 1.0 ou 2.0 et les règles de structure.</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.write.html" target="contentFrame">NFlow.ssp.write</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Écrit un paquet SSP 1.0 ou 2.0 (.ssp) ou une description de structure de système (.ssd).</div>
+</li>
+<li class="toc-entry">
+<a class="toc-link" href="NFlow.ssp.writeSsv.html" target="contentFrame">NFlow.ssp.writeSsv</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Écrit des valeurs de paramètres dans un fichier de jeu de paramètres (.ssv).</div>
+</li>
+</ul>
+</div>
+</body>
+</html>

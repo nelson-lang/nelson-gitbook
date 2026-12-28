@@ -13,21 +13,21 @@ Synchroniser des timetables sur des temps communs.
 
 == Argument d'entrée
 
-/ TT1, TT2: Timetables d'entree.
+/ TT1, TT2: Timetables d'entrée.
 / newTimeBasis: 'union', 'intersection', 'first' ou 'last'.
-/ method: Methode utilisee pour retimer chaque timetable en entree.
+/ method: Méthode utilisée pour retimer chaque timetable en entrée.
 
 == Argument de sortie
 
-/ TT: Timetable synchronisee.
+/ TT: Timetable synchronisée.
 
 == Description
 
 #strong[synchronize]; combine des timetables et aligne leurs variables sur des temps de lignes communs.
 
- Les bases temporelles prises en charge incluent union, intersection, first, last, les grilles regulieres, les pas nommes et les vecteurs temporels explicites.
+ Les bases temporelles prises en charge incluent union, intersection, first, last, les grilles régulières, les pas nommés et les vecteurs temporels explicites.
 
- La methode de retiming est transmise a #strong[retime];, y compris les methodes de remplissage, voisinage, interpolation et agregation.
+ La méthode de retiming est transmise à #strong[retime];, y compris les méthodes de remplissage, voisinage, interpolation et agregation.
 
 
 == Exemple

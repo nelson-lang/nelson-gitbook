@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">metaclass</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Renvoie les metadonnees classdef.</div></div>
+<div class="section syntax-section"><div class="subtitle">Renvoie les métadonnées classdef.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -42,7 +42,7 @@ m = ?ClassName
 </tr>
 <tr>
 <td class="param-name">className</td>
-<td>un nom de classe sous forme de chaine, y compris les noms qualifies par paquet</td>
+<td>un nom de classe sous forme de chaîne, y compris les noms qualifiés par paquet</td>
 </tr>
 </table>
 </div>
@@ -56,7 +56,7 @@ m = ?ClassName
 </tr>
 <tr>
 <td class="param-name">m</td>
-<td>une structure de metadonnees</td>
+<td>une structure de métadonnées</td>
 </tr>
 </table>
 </div>
@@ -65,16 +65,16 @@ m = ?ClassName
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>metaclass</b> renvoie les metadonnees d'une classe classdef.</p>
+      <b>metaclass</b> renvoie les métadonnées d'une classe classdef.</p>
     <p>
-      <b>?ClassName</b> est accepte comme raccourci compatible pour <b>metaclass('ClassName')</b>, y compris avec les noms de classes qualifies par paquet.</p>
-    <p>La structure retournee contient <b>Name</b>, <b>SuperclassList</b>, <b>PropertyList</b>, <b>MethodList</b>, <b>EventList</b> et <b>EnumerationMemberList</b>. <b>EventList</b> contient les evenements publics; <b>EventDetails</b> contient tous les evenements declares.</p>
+      <b>?ClassName</b> est accepté comme raccourci compatible pour <b>metaclass('ClassName')</b>, y compris avec les noms de classes qualifiés par paquet.</p>
+    <p>La structure retournée contient <b>Name</b>, <b>SuperclassList</b>, <b>PropertyList</b>, <b>MethodList</b>, <b>EventList</b> et <b>EnumerationMemberList</b>. <b>EventList</b> contient les événements publics; <b>EventDetails</b> contient tous les événements déclarés.</p>
     <p>
       <b>ClassDetails</b> indique les attributs bruts de la classe et des indicateurs derives comme <b>Abstract</b>, <b>Sealed</b> et <b>Handle</b>.</p>
-    <p>Pour les classes classdef, <b>PropertyDetails</b>, <b>MethodDetails</b>, <b>EventDetails</b> et <b>EnumerationDetails</b> exposent des structures de metadonnees Nelson pour les attributs courants: acces, methodes statiques, cachees ou scellees, proprietes constantes, dependantes et observables. Les structures de detail contiennent aussi un tableau de cellules <b>Attributes</b> avec les attributs de bloc bruts.</p>
+    <p>Pour les classes classdef, <b>PropertyDetails</b>, <b>MethodDetails</b>, <b>EventDetails</b> et <b>EnumerationDetails</b> exposent des structures de métadonnées Nelson pour les attributs courants: accès, méthodes statiques, cachées ou scellées, propriétés constantes, dépendantes et observables. Les structures de détail contiennent aussi un tableau de cellules <b>Attributes</b> avec les attributs de bloc bruts.</p>
     <p>Les champs de <b>ClassDetails</b> sont <b>Name</b>, <b>Attributes</b>, <b>Abstract</b>, <b>Sealed</b>, <b>Handle</b>, <b>Hidden</b>, <b>ConstructOnLoad</b> et <b>InferiorClasses</b>. <b>InferiorClasses</b> conserve l'expression d'attribut de classe sous forme de texte.</p>
-    <p>Les champs de <b>PropertyDetails</b> sont <b>Name</b>, <b>DefiningClass</b>, <b>DefaultValueExpression</b>, <b>Access</b>, <b>GetAccess</b>, <b>SetAccess</b>, <b>GetMethod</b>, <b>SetMethod</b>, <b>Constant</b>, <b>Dependent</b>, <b>Abstract</b>, <b>Hidden</b>, <b>GetObservable</b>, <b>SetObservable</b>, <b>AbortSet</b>, <b>Transient</b>, <b>NonCopyable</b>, <b>Dynamic</b>, <b>ValidationExpression</b> et <b>Attributes</b>.</p>
-    <p>Lorsque <b>metaclass</b> est appele avec un objet scalaire qui possede des proprietes dynamiques, <b>PropertyList</b> et <b>PropertyDetails</b> incluent ces proprietes d'instance avec <b>Dynamic</b> defini a true.</p>
+    <p>Les champs de <b>PropertyDetails</b> sont <b>Name</b>, <b>DefiningClass</b>, <b>DefaultValueExpression</b>, <b>Access</b>, <b>GetAccess</b>, <b>SetAccess</b>, <b>GetMethod</b>, <b>SetMethod</b>, <b>Constant</b>, <b>Dépendent</b>, <b>Abstract</b>, <b>Hidden</b>, <b>GetObservable</b>, <b>SetObservable</b>, <b>AbortSet</b>, <b>Transient</b>, <b>NonCopyable</b>, <b>Dynamic</b>, <b>ValidationExpression</b> et <b>Attributes</b>.</p>
+    <p>Lorsque <b>metaclass</b> est appelé avec un objet scalaire qui possède des propriétés dynamiques, <b>PropertyList</b> et <b>PropertyDetails</b> incluent ces propriétés d'instance avec <b>Dynamic</b> défini a true.</p>
     <p>Les champs de <b>MethodDetails</b> sont <b>Name</b>, <b>DefiningClass</b>, <b>Access</b>, <b>Static</b>, <b>Hidden</b>, <b>Sealed</b>, <b>Abstract</b> et <b>Attributes</b>.</p>
     <p>Les champs de <b>EventDetails</b> sont <b>Name</b>, <b>DefiningClass</b>, <b>ListenAccess</b>, <b>NotifyAccess</b>, <b>Hidden</b> et <b>Attributes</b>. Les champs de <b>EnumerationDetails</b> sont <b>Name</b>, <b>DefiningClass</b> et <b>ConstructorArguments</b>.</p>
   </div>
@@ -83,7 +83,7 @@ m = ?ClassName
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Lire les metadonnees classdef.</div>
+<div class="example-title">Lire les métadonnées classdef.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">d = [tempdir(), 'nelson_help_metaclass/'];
 mkdir(d);
@@ -117,7 +117,7 @@ m.MethodDetails(find(strcmp({m.MethodDetails.Name}, 'origin'))).Attributes</code
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>support des metadonnees classdef ajoute</td>
+<td>support des métadonnées classdef ajouté</td>
 </tr>
 </table>
 </div>

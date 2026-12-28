@@ -2,7 +2,7 @@
 
 = gampdf <statistics:2_probability_distributions.gampdf>
 
-Densite de probabilite gamma
+Densité de probabilité gamma
 
 == Syntaxe
 
@@ -11,17 +11,17 @@ Densite de probabilite gamma
 
 == Argument d'entrée
 
-/ x: tableau numerique reel.
-/ a: parametre de forme positif.
-/ b: parametre d'echelle positif, 1 par defaut.
+/ x: tableau numérique réel.
+/ a: paramètre de forme positif.
+/ b: paramètre d'échelle positif, 1 par défaut.
 
 == Argument de sortie
 
-/ y: valeurs de densite de probabilite.
+/ y: valeurs de densité de probabilité.
 
 == Description
 
-#strong[gampdf]; calcule les valeurs de densite de la distribution gamma.
+#strong[gampdf]; calcule les valeurs de densité de la distribution gamma.
 
 
 == Exemple

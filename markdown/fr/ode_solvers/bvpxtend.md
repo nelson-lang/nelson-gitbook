@@ -1,6 +1,6 @@
 # bvpxtend
 
-Etend une estimation de solution BVP.
+Étend une estimation de solution BVP.
 
 ## 📝 Syntaxe
 
@@ -12,18 +12,18 @@ Etend une estimation de solution BVP.
 
 <b>bvpxtend</b> construit une nouvelle estimation initiale BVP depuis une solution existante et un maillage raffine. 
 
-| Entree | Details | 
+| Entrée | Détails | 
 | --- | --- | 
 | **sol** | Solution existante ou structure d'estimation initiale. | 
-| **xnew** | Nouveaux points ajoutes au maillage ou remplacant le maillage precedent. | 
+| **xnew** | Nouveaux points ajoutés au maillage ou remplacant le maillage précédent. | 
 | **ynew** | Valeurs optionnelles aux nouveaux points du maillage. | 
-| **solinit** | Structure d'estimation etendue pour un autre appel **bvp4c** ou **bvp5c**. | 
+| **solinit** | Structure d'estimation étendue pour un autre appel **bvp4c** ou **bvp5c**. | 
 
 
 
 ## 💡 Exemple
 
-Exemple complet des fonctionnalites DDE et BVP ajoutees.
+Exemple complet des fonctionnalités DDE et BVP ajoutées.
 
 ```matlab
 rootPath = modulepath('ode_solvers', 'root');

@@ -23,6 +23,10 @@ Create panel container.
 
 #strong[p \= uipanel]; creates a panel container in a new figure (uifigure). A panel groups UI components; children are positioned relative to the panel. Main properties: #strong[Title];, #strong[TitlePosition]; ('lefttop', 'centertop', 'righttop'), #strong[BackgroundColor];, #strong[ForegroundColor];, #strong[BorderType]; ('line', 'none'), #strong[BorderWidth];, #strong[BorderColor];, #strong[Position];, #strong[Scrollable];, #strong[AutoResizeChildren];, #strong[SizeChangedFcn];.
 
+ In a figure, a new panel fills its parent: #strong[Units]; is 'normalized' and #strong[Position]; is \[0 0 1 1\]. In a uifigure, #strong[Units]; is 'pixels' and #strong[Position]; is \[20 20 260 221\].
+
+ #strong[SizeChangedFcn]; runs when the panel size changes, before the statement that resized it returns; in a uifigure it also runs when the panel moves. It runs once at creation when given to #strong[uipanel]; and never while #strong[AutoResizeChildren]; is 'on', the default in a uifigure ('off' in a figure). Nothing runs while the figure, the panel or a container holding the panel is invisible: the callback runs once when the figure is shown, and once when the panel, or the container that was hiding it, is shown if the panel was created or resized meanwhile.
+
 
 == Examples
 

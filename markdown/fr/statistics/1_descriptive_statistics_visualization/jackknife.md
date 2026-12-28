@@ -11,7 +11,7 @@ Statistiques jackknife.
 ## 📄 Description
 
 
-<b>jackknife</b> evalue une fonction sur des echantillons obtenus en supprimant une observation.
+<b>jackknife</b> évalue une fonction sur des échantillons obtenus en supprimant une observation.
 
 ## Fonction(s) utilisée(s)
 
@@ -29,7 +29,7 @@ Calculer les estimations leave-one-out de la moyenne.
 x = (1:5)';
 jackstat = jackknife(@mean, x)
 ```
-Retourner plusieurs statistiques pour chaque echantillon jackknife.
+Retourner plusieurs statistiques pour chaque échantillon jackknife.
 
 ```matlab
 x = (1:5)';

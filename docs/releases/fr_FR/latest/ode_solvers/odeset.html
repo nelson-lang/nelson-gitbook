@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">odeset</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Creer ou modifier des options EDO.</div></div>
+<div class="section syntax-section"><div class="subtitle">Créer ou modifier des options EDO.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -33,44 +33,44 @@ options = odeset(anciennesOptions, nom, valeur)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>odeset</b> cree une structure d'options pour les solveurs EDO.</p>
+      <b>odeset</b> crée une structure d'options pour les solveurs EDO.</p>
     <table style="width:100%">
       <tr>
         <th>Groupe</th>
         <th>Options</th>
-        <th>Role</th>
+        <th>Rôle</th>
       </tr>
       <tr>
-        <td>Tolerances</td>
+        <td>Tolérances</td>
         <td>
 <b>RelTol</b>, <b>AbsTol</b>, <b>NormControl</b>
 </td>
-        <td>Controle l erreur adaptative.</td>
+        <td>Contrôle l erreur adaptative.</td>
       </tr>
       <tr>
         <td>Pas et sorties</td>
         <td>
 <b>InitialStep</b>, <b>MaxStep</b>, <b>MinStep</b>, <b>Refine</b>, <b>OutputFcn</b>, <b>OutputSel</b>, <b>Stats</b>
 </td>
-        <td>Controle les pas publics, les callbacks de sortie et les statistiques.</td>
+        <td>Contrôle les pas publics, les callbacks de sortie et les statistiques.</td>
       </tr>
       <tr>
-        <td>Evenements et contraintes</td>
+        <td>Événements et contraintes</td>
         <td>
 <b>Events</b>, <b>NonNegative</b>
 </td>
-        <td>Localise les zeros et contraint certaines composantes.</td>
+        <td>Localise les zéros et contraint certaines composantes.</td>
       </tr>
       <tr>
-        <td>Systemes raides</td>
+        <td>Systèmes raides</td>
         <td>
 <b>Mass</b>, <b>Jacobian</b>, <b>JPattern</b>, <b>JConstant</b>, <b>BDF</b>, <b>MaxOrder</b>, <b>MassSingular</b>, <b>MStateDependence</b>, <b>MvPattern</b>
 </td>
         <td>Donne des informations structurelles aux solveurs raides ou implicites.</td>
       </tr>
     </table>
-    <p>Les options courantes incluent <b>RelTol</b>, <b>AbsTol</b>, <b>InitialStep</b>, <b>MaxStep</b>, <b>MinStep</b>, <b>Refine</b>, <b>Stats</b>, <b>Events</b>, <b>OutputFcn</b>, <b>OutputSel</b>, <b>NonNegative</b>, <b>Mass</b>, <b>Jacobian</b>, <b>JPattern</b>, <b>JConstant</b>, <b>BDF</b>, <b>MaxOrder</b>, <b>MassSingular</b>, <b>MStateDependence</b> et <b>MvPattern</b>. Les options explicites de taille de pas doivent etre positives.</p>
-    <p>Quand l'intervalle de temps contient seulement deux valeurs, <b>Refine</b> ajoute des points de sortie dans chaque pas accepte. Avec des intervalles plus longs, les points de temps demandes definissent les points de sortie publics. <b>OutputFcn</b> est appelee sur ces points raffines ou demandes; retourner un scalaire <b>true</b> arrete l'integration au point de sortie courant. <b>Stats</b> a <b>on</b> affiche les compteurs de pas et d'evaluations. <b>NormControl</b> a <b>on</b> utilise une norme vectorielle dans le test d'erreur adaptatif. <b>Vectorized</b> a <b>on</b> autorise les appels vectorises du membre de droite pendant la construction du jacobien par differences finies. <b>JPattern</b> fournit le motif non nul utilise par les entrees raides et l'entree implicite quand un jacobien par differences finies est necessaire. <b>JConstant</b> a <b>on</b> reutilise le jacobien dans chaque pas lineairement implicite.</p>
+    <p>Les options courantes incluent <b>RelTol</b>, <b>AbsTol</b>, <b>InitialStep</b>, <b>MaxStep</b>, <b>MinStep</b>, <b>Refine</b>, <b>Stats</b>, <b>Events</b>, <b>OutputFcn</b>, <b>OutputSel</b>, <b>NonNegative</b>, <b>Mass</b>, <b>Jacobian</b>, <b>JPattern</b>, <b>JConstant</b>, <b>BDF</b>, <b>MaxOrder</b>, <b>MassSingular</b>, <b>MStateDependence</b> et <b>MvPattern</b>. Les options explicites de taille de pas doivent être positives.</p>
+    <p>Quand l'intervalle de temps contient seulement deux valeurs, <b>Refine</b> ajoute des points de sortie dans chaque pas accepte. Avec des intervalles plus longs, les points de temps demandes définissent les points de sortie publics. <b>OutputFcn</b> est appelée sur ces points raffines ou demandes; retourner un scalaire <b>true</b> arrête l'intégration au point de sortie courant. <b>Stats</b> a <b>on</b> affiche les compteurs de pas et d'évaluations. <b>NormControl</b> a <b>on</b> utilise une norme vectorielle dans le test d'erreur adaptatif. <b>Vectorized</b> a <b>on</b> autorise les appels vectorisés du membre de droite pendant la construction du jacobien par différences finies. <b>JPattern</b> fournit le motif non nul utilisé par les entrées raides et l'entrée implicite quand un jacobien par différences finies est nécessaire. <b>JConstant</b> a <b>on</b> réutilise le jacobien dans chaque pas linéairement implicite.</p>
   </div>
 </div>
 <div class="section">
@@ -85,7 +85,7 @@ options = odeset(anciennesOptions, nom, valeur)
 </div>
 </div>
 <div class="example">
-<div class="example-title">Statistiques et jacobien pour une entree raide.</div>
+<div class="example-title">Statistiques et jacobien pour une entrée raide.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = @(t,y) -1000 * (y - cos(t)) - sin(t);
 options = odeset('Jacobian', -1000, 'Stats', 'on');
@@ -94,7 +94,7 @@ options = odeset('Jacobian', -1000, 'Stats', 'on');
 </div>
 </div>
 <div class="example">
-<div class="example-title">Controle par norme vectorielle.</div>
+<div class="example-title">Contrôlé par norme vectorielle.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">options = odeset('NormControl', 'on');
 [t, y] = ode45(@(t,y) [y(1); -2*y(2)], [0 1], [1; 1], options)</code></pre>
@@ -102,7 +102,7 @@ options = odeset('Jacobian', -1000, 'Stats', 'on');
 </div>
 </div>
 <div class="example">
-<div class="example-title">Motif de jacobien par differences finies.</div>
+<div class="example-title">Motif de jacobien par différences finies.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">pattern = [1 0; 0 1];
 options = odeset('JPattern', pattern, 'Vectorized', 'on');

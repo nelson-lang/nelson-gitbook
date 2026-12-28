@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">rticks</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Definit ou retourne les graduations radiales des axes polaires.</div></div>
+<div class="section syntax-section"><div class="subtitle">Définit ou retourne les graduations radiales des axes polaires.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -41,11 +41,11 @@ rticks(ax, ...)
 </tr>
 <tr>
 <td class="param-name">values</td>
-<td>Vecteur numerique de valeurs de graduation radiale.</td>
+<td>Vecteur numérique de valeurs de graduation radiale.</td>
 </tr>
 <tr>
 <td class="param-name">'auto'</td>
-<td>Active la selection automatique des graduations et etiquettes radiales.</td>
+<td>Active la sélection automatique des graduations et étiquettes radiales.</td>
 </tr>
 <tr>
 <td class="param-name">'manual'</td>
@@ -71,7 +71,7 @@ rticks(ax, ...)
 </tr>
 <tr>
 <td class="param-name">ticks</td>
-<td>Vecteur ligne numerique de valeurs de graduation radiale.</td>
+<td>Vecteur ligne numérique de valeurs de graduation radiale.</td>
 </tr>
 <tr>
 <td class="param-name">m</td>
@@ -83,15 +83,15 @@ rticks(ax, ...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>rticks</b> retourne ou definit les valeurs des graduations radiales de l'axes polaire courant.</p>
-    <p>La definition de valeurs numeriques passe le mode a <b>manual</b>. Si les etiquettes radiales sont en mode automatique, elles sont regenerees depuis les nouvelles valeurs.</p>
+    <p><b>rticks</b> retourne ou définit les valeurs des graduations radiales de l'axes polaire courant.</p>
+    <p>La définition de valeurs numériques passe le mode a <b>manual</b>. Si les étiquettes radiales sont en mode automatique, elles sont régénérées depuis les nouvelles valeurs.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Definir les graduations radiales.</div>
+<div class="example-title">Définir les graduations radiales.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">polarplot(linspace(0, 2*pi, 80), linspace(0, 4, 80));
 rticks([0 1 2 3 4]);

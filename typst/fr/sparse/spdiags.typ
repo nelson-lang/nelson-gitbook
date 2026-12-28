@@ -2,7 +2,7 @@
 
 = spdiags <sparse:spdiags>
 
-Extrait ou cree les diagonales d'une matrice sparse.
+Extrait ou crée les diagonales d'une matrice sparse.
 
 == Syntaxe
 
@@ -15,18 +15,18 @@ Extrait ou cree les diagonales d'une matrice sparse.
 
 / A: une matrice sparse ou pleine.
 / B: une matrice pleine dont les colonnes contiennent les valeurs diagonales.
-/ d: decalages de diagonales.
+/ d: décalages de diagonales.
 / m, n: dimensions de la matrice sparse de sortie.
 
 == Argument de sortie
 
 / B: matrice dense contenant les diagonales extraites.
-/ d: decalages de diagonales.
+/ d: décalages de diagonales.
 / S: une matrice sparse.
 
 == Description
 
-#strong[spdiags]; extrait les diagonales stockees d'une matrice, remplace des diagonales selectionnees, ou construit une matrice sparse a partir de colonnes de diagonales.
+#strong[spdiags]; extrait les diagonales stockées d'une matrice, remplace des diagonales sélectionnées, ou construit une matrice sparse à partir de colonnes de diagonales.
 
 
 == Exemple

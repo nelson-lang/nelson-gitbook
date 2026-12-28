@@ -49,7 +49,7 @@ Minimisation non linéaire contrainte.
 
  Les options par défaut dépendent de l'algorithme : #strong[interior-point]; utilise #strong[MaxIterations]; 1000, #strong[MaxFunctionEvaluations]; 3000, #strong[StepTolerance]; 1e-10 et #strong[SubproblemAlgorithm]; 'factorization' ; les autres algorithmes utilisent #strong[MaxIterations]; 400, #strong[MaxFunctionEvaluations]; '100\*numberOfVariables' et #strong[StepTolerance]; 1e-6.
 
- La sortie #strong[exitflag]; vaut 1 (optimalité du premier ordre atteinte), 2 (pas inférieur à StepTolerance), 3 (variation de l'objectif inférieure à FunctionTolerance, trust-region-reflective), 0 (limite d'itérations ou d'évaluations), -1 (arrêt par la fonction de sortie), -2 (aucun point faisable trouvé) ou -3 (objectif sous ObjectiveLimit).
+ La sortie #strong[exitflag]; vaut 1 (optimalité du premier ordre atteinte), 2 (pas inférieur à StepTolerance), 3 (variation de l'objectif inférieure à FunctionTolerance, trust-région-reflective), 0 (limite d'itérations ou d'évaluations), -1 (arrêt par la fonction de sortie), -2 (aucun point faisable trouvé) ou -3 (objectif sous ObjectiveLimit).
 
 
 == Fonction(s) utilisée(s)
@@ -85,7 +85,7 @@ b = 1;
 
 ``````
 
-Utiliser une matrice de hessien avec trust-region-reflective.
+Utiliser une matrice de hessien avec trust-région-reflective.
 
 ``````matlab
 function [f, g] = quadobj(x)
@@ -98,7 +98,7 @@ opts = optimoptions('fmincon', 'Display', 'off', 'Algorithm', 'trust-region-refl
 
 ``````
 
-Utiliser une fonction de multiplication par le hessien avec trust-region-reflective.
+Utiliser une fonction de multiplication par le hessien avec trust-région-reflective.
 
 ``````matlab
 function [f, g] = quadobj(x)

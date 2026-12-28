@@ -45,7 +45,17 @@ The explicit <b>formattype</b> takes precedence over the filename extension. Wit
 | pbm, pgm, ppm, pnm | - | .pbm, .pgm, .ppm, .pnm | 
 | pcx | - | .pcx | 
 
+ 
 
+<b>Interactive HTML</b> writes a single self-contained page that opens in a browser with no engine and no server: 
+
+| Option | Format | Extension | 
+| --- | --- | --- | 
+| html | Self-contained interactive page | .html, .htm | 
+
+ 
+
+The page inlines the figure scene and a client-side renderer. A 3D figure can be rotated and zoomed, a 2D figure panned and zoomed, and a double-click resets the view. The page is a snapshot: it shows the plotted content only, without uicontrols or callbacks, which need a running engine.
 
 ## 💡 Example
 

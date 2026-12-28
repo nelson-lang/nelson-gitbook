@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">rlim</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Definit ou retourne les limites radiales des axes polaires.</div></div>
+<div class="section syntax-section"><div class="subtitle">Définit ou retourne les limites radiales des axes polaires.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -41,11 +41,11 @@ rlim(ax, ...)
 </tr>
 <tr>
 <td class="param-name">[rmin, rmax]</td>
-<td>Vecteur a deux elements. La seconde valeur doit etre superieure a la premiere.</td>
+<td>Vecteur à deux éléments. La seconde valeur doit être supérieure à la première.</td>
 </tr>
 <tr>
 <td class="param-name">'auto'</td>
-<td>Active la selection automatique des limites radiales a partir des donnees tracees.</td>
+<td>Active la sélection automatique des limites radiales à partir des données tracées.</td>
 </tr>
 <tr>
 <td class="param-name">'manual'</td>
@@ -71,7 +71,7 @@ rlim(ax, ...)
 </tr>
 <tr>
 <td class="param-name">lims</td>
-<td>Vecteur a deux elements : [rmin, rmax].</td>
+<td>Vecteur à deux éléments : [rmin, rmax].</td>
 </tr>
 <tr>
 <td class="param-name">m</td>
@@ -83,15 +83,15 @@ rlim(ax, ...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>rlim</b> retourne ou definit les limites radiales de l'axes polaire courant.</p>
-    <p>La definition de limites numeriques passe le mode radial a <b>manual</b>. Le mode <b>auto</b> recalcule les limites lors du rafraichissement de l'axes polaire.</p>
+    <p><b>rlim</b> retourne ou définit les limites radiales de l'axes polaire courant.</p>
+    <p>La définition de limites numériques passe le mode radial a <b>manual</b>. Le mode <b>auto</b> recalcule les limites lors du rafraîchissement de l'axes polaire.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Definir les limites radiales.</div>
+<div class="example-title">Définir les limites radiales.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">theta = linspace(0, 2*pi, 100);
 polarplot(theta, 2 + sin(theta));

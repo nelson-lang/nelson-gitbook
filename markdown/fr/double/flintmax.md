@@ -11,7 +11,7 @@ Plus grand entier consécutif représentable en virgule flottante.
 
 ## 📥 Argument d'entrée
 
-- V - une variable double ou single.
+- V - un tableau dont la classe, la complexité et le caractère creux sont repris par le résultat.
 
 ## 📤 Argument de sortie
 
@@ -20,7 +20,9 @@ Plus grand entier consécutif représentable en virgule flottante.
 ## 📄 Description
 
 
-<b>flintmax</b> renvoie le plus grand entier consécutif représentable au format virgule flottante.
+<b>flintmax</b> renvoie le plus grand entier consécutif représentable au format virgule flottante. 
+
+<b>flintmax('like', V)</b> renvoie la valeur pour la classe de <b>V</b> ; un <b>V</b> complexe ou creux donne un résultat complexe ou creux.
 
 ## 💡 Exemple
 
@@ -43,6 +45,7 @@ flintmax('single')
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
+| 2.0.0   | 'like' conserve la complexité et le caractère creux du prototype. |
 
 <!--
 ## 👤 Auteur

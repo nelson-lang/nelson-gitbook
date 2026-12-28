@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">lsim</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Trace la rÃ©ponse temporelle simulÃ©e d'un systÃ¨me dynamique Ã  des entrÃ©es arbitraires.</div></div>
+<div class="section syntax-section"><div class="subtitle">Trace la réponse temporelle simulée d'un système dynamique à des entrées arbitraires.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -38,19 +38,19 @@ lsim(sys, u, t, x0)
 </tr>
 <tr>
 <td class="param-name">sys</td>
-<td>un modÃ¨le lti.</td>
+<td>un modèle lti.</td>
 </tr>
 <tr>
 <td class="param-name">u</td>
-<td>Signal d'entrÃ©e : matrice ou vecteur.</td>
+<td>Signal d'entrée : matrice ou vecteur.</td>
 </tr>
 <tr>
 <td class="param-name">t</td>
-<td>Ã‰chantillons temporels : vecteur.</td>
+<td>Échantillons temporels : vecteur.</td>
 </tr>
 <tr>
 <td class="param-name">x0</td>
-<td>Valeurs d'Ã©tat initiales : vecteur.</td>
+<td>Valeurs d'état initiales : vecteur.</td>
 </tr>
 </table>
 </div>
@@ -64,7 +64,7 @@ lsim(sys, u, t, x0)
 </tr>
 <tr>
 <td class="param-name">y</td>
-<td>DonnÃ©es de rÃ©ponse simulÃ©es : matrice ou vecteur.</td>
+<td>Données de réponse simulées : matrice ou vecteur.</td>
 </tr>
 <tr>
 <td class="param-name">tOut</td>
@@ -72,7 +72,7 @@ lsim(sys, u, t, x0)
 </tr>
 <tr>
 <td class="param-name">x</td>
-<td>Trajectoires d'Ã©tat : matrice ou vecteur.</td>
+<td>Trajectoires d'état : matrice ou vecteur.</td>
 </tr>
 </table>
 </div>
@@ -80,13 +80,13 @@ lsim(sys, u, t, x0)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>La fonction <b>lsim(sys, u, t)</b> gÃ©nÃ¨re un tracÃ© illustrant la rÃ©ponse temporelle simulÃ©e du modÃ¨le de systÃ¨me dynamique <b>sys</b> Ã  l'historique d'entrÃ©e (<b>t</b>, <b>u</b>).</p>
-    <p>Les Ã©chantillons temporels pour la simulation sont spÃ©cifiÃ©s par le vecteur <b>t</b>.</p>
-    <p>Dans le cas des systÃ¨mes Ã  entrÃ©e unique, le signal d'entrÃ©e <b>u</b> est un vecteur de la mÃªme longueur que <b>t</b>.</p>
-    <p>Pour les systÃ¨mes Ã  entrÃ©es multiples, <b>u</b> est un tableau avec des lignes correspondant aux Ã©chantillons temporels (length(t)) et des colonnes correspondant aux entrÃ©es de <b>sys</b>.</p>
-    <p>Une utilisation supplÃ©mentaire de la fonction est dÃ©montrÃ©e par l'exemple <b>lsim(sys, u, t, x0)</b>, oÃ¹ un vecteur <b>x0</b> est fourni pour spÃ©cifier les valeurs d'Ã©tat initiales.</p>
-    <p>Cela est particuliÃ¨rement pertinent lorsque <b>sys</b> est un modÃ¨le d'Ã©tat-espace.</p>
-    <p>La fonction simule la rÃ©ponse temporelle du systÃ¨me dynamique pour un signal d'entrÃ©e arbitraire et trace les sorties correspondantes.</p>
+    <p>La fonction <b>lsim(sys, u, t)</b> génère un tracé illustrant la réponse temporelle simulée du modèle de système dynamique <b>sys</b> à l'historique d'entrée (<b>t</b>, <b>u</b>).</p>
+    <p>Les échantillons temporels pour la simulation sont spécifiés par le vecteur <b>t</b>.</p>
+    <p>Dans le cas des systèmes à entrée unique, le signal d'entrée <b>u</b> est un vecteur de la même longueur que <b>t</b>.</p>
+    <p>Pour les systèmes à entrées multiples, <b>u</b> est un tableau avec des lignes correspondant aux échantillons temporels (length(t)) et des colonnes correspondant aux entrées de <b>sys</b>.</p>
+    <p>Une utilisation supplémentaire de la fonction est démontrée par l'exemple <b>lsim(sys, u, t, x0)</b>, où un vecteur <b>x0</b> est fourni pour spécifier les valeurs d'état initiales.</p>
+    <p>Cela est particulièrement pertinent lorsque <b>sys</b> est un modèle d'état-espace.</p>
+    <p>La fonction simule la réponse temporelle du système dynamique pour un signal d'entrée arbitraire et trace les sorties correspondantes.</p>
   </div>
 </div>
 <div class="section">

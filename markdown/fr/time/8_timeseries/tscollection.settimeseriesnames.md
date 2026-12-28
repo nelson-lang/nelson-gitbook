@@ -1,6 +1,6 @@
 # tscollection.settimeseriesnames
 
-Fonction pour objets de serie temporelle.
+Fonction pour objets de série temporelle.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Fonction pour objets de serie temporelle.
 ## 📄 Description
 
 
-<b>settimeseriesnames</b> opere sur les objets timeseries ou tscollection.
+<b>settimeseriesnames</b> opère sur les objets timeseries ou tscollection.
 
 ## 💡 Exemple
 

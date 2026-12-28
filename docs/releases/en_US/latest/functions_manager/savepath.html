@@ -1,0 +1,140 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
+<head>
+<meta charset="UTF-8">
+<title>savepath</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">savepath</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Save the search path for the next sessions.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntax</div>
+<pre class="syntax-block"><code class="language-matlab">savepath
+savepath(filename)
+status = savepath()
+status = savepath(filename)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Input Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">filename</td>
+<td>a string: name of the file to write. A relative name is relative to the current folder.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Output Arguments</div>
+<table class="param-table">
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">status</td>
+<td>a double: 0 if the search path is saved, 1 if the file cannot be written.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p><b>savepath</b> saves the folders that you added to the search path. Nelson adds them again at the next startup.</p>
+    <p><b>savepath</b> without file name writes the file <b>searchpath.conf</b> in the folder returned by <b>prefdir</b>. This file replaces the one saved before.</p>
+    <p>Only your folders are saved, in their order: the ones placed before the folders of the Nelson modules, then the ones placed after. The folders of the modules are not saved because they depend on the installation. The <b>userpath</b> folder is not saved either, because it has its own setting.</p>
+    <p>Nelson loads the saved folders before it runs the <b>startup.m</b> files. A saved folder that no longer exists is skipped with a warning. If a saved folder contains a file <b>startup.m</b>, this file is executed too.</p>
+    <p>The options <b>--no-user-startup</b> and <b>--no-startup</b> of the executable disable the loading of the saved folders.</p>
+    <p><b>savepath(filename)</b> writes a function file that returns the search path as a string. Nelson does not read this file at startup. Call the function and give its result to <b>path</b> to apply it.</p>
+    <p>When the file cannot be written, <b>savepath</b> displays a warning if <b>status</b> is not requested.</p>
+    <p>To go back to the default search path in the next sessions, call <b>restoredefaultpath</b> and then <b>savepath</b>.</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Examples</div>
+<div class="example">
+<div class="example-title">Save the search path in a file and display this file</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">folder = [tempdir(), 'my_functions'];
+mkdir(folder);
+addpath(folder);
+filename = [tempdir(), 'my_saved_path.m'];
+status = savepath(filename)
+rmpath(folder);
+disp(fileread(filename))
+delete(filename);
+rmdir(folder);</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Read the search path again from a file</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">previous = path();
+folder = [tempdir(), 'my_functions'];
+mkdir(folder);
+addpath(folder);
+filename = [tempdir(), 'my_saved_path.m'];
+savepath(filename);
+path(previous);
+run_folder = cd(tempdir());
+p = my_saved_path();
+cd(run_folder);
+contains(p, 'my_functions')
+delete(filename);
+rmdir(folder);</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>See Also</div>
+<div>
+<a class="see-also-link" href="../functions_manager/pathdef.html">pathdef</a><a class="see-also-link" href="../functions_manager/addpath.html">addpath</a><a class="see-also-link" href="../functions_manager/rmpath.html">rmpath</a><a class="see-also-link" href="../functions_manager/path.html">path</a><a class="see-also-link" href="../functions_manager/userpath.html">userpath</a><a class="see-also-link" href="../functions_manager/restoredefaultpath.html">restoredefaultpath</a><a class="see-also-link" href="../engine/startup.html">startup</a><a class="see-also-link" href="../core/prefdir.html">prefdir</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Version History</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>initial version</td>
+</tr>
+</table>
+</div>
+<!--Author: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Edit this page on GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

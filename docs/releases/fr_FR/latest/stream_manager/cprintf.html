@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">cprintf</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Ecrit du texte formatte et style vers stdout.</div></div>
+<div class="section syntax-section"><div class="subtitle">Écrit du texte formatte et style vers stdout.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -39,15 +39,15 @@ R = cprintf(style, format, v1, ... , vn)
 </tr>
 <tr>
 <td class="param-name">style</td>
-<td>un nom de style, un vecteur RGB ou une couleur hexadecimale.</td>
+<td>un nom de style, un vecteur RGB ou une couleur hexadécimale.</td>
 </tr>
 <tr>
 <td class="param-name">format</td>
-<td>une chaine decrivant le format du texte.</td>
+<td>une chaîne décrivant le format du texte.</td>
 </tr>
 <tr>
 <td class="param-name">v1, ... , vn</td>
-<td>donnees a convertir et afficher selon le parametre format.</td>
+<td>données à convertir et afficher selon le paramètre format.</td>
 </tr>
 </table>
 </div>
@@ -61,7 +61,7 @@ R = cprintf(style, format, v1, ... , vn)
 </tr>
 <tr>
 <td class="param-name">R</td>
-<td>nombre de caracteres visibles ecrits vers stdout.</td>
+<td>nombre de caractères visibles écrits vers stdout.</td>
 </tr>
 </table>
 </div>
@@ -69,21 +69,21 @@ R = cprintf(style, format, v1, ... , vn)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>cprintf</b> ecrit du texte formatte vers stdout et applique un style quand l'interface courante prend en charge l'affichage style. La CLI basique affiche du texte brut ; la CLI avancee et la GUI peuvent rendre les styles.</p>
-    <p>Sans argument de style, <b>cprintf</b> utilise du texte brut. Sans argument d'entree, la fonction affiche une courte demonstration.</p>
-    <p>Le parametre <b>format</b> suit les memes regles de formatage que <b>fprintf</b>.</p>
-    <p>Les styles nommes incluent text, keywords, comments, strings, unterminatedstrings, systemcommands, errors, hyperlinks, ainsi que des noms de couleurs courants comme black, blue, cyan, green, magenta, red, yellow, white, gray, orange, pink, purple, brown et gold.</p>
-    <p>Les noms acceptent les abreviations non ambigues. Les variantes claires et sombres utilisent les prefixes <b>light</b> et <b>dark</b>, par exemple <b>lightblue</b> ou <b>dark-green</b>.</p>
-    <p>Les couleurs RGB peuvent etre donnees par un vecteur de trois elements dans l'intervalle [0, 1] ou [0, 255]. Les couleurs hexadecimales acceptent <b>#RGB</b> ou <b>#RRGGBB</b>.</p>
-    <p>Un prefixe <b>*</b> demande le gras. Un prefixe <b>_</b> ou <b>-</b> demande le souligne. Les prefixes peuvent etre combines dans les deux ordres, par exemple <b>*_red</b> ou <b>_*#0af</b>.</p>
-    <p>Limites : le rendu depend du terminal ou de l'interface graphique ; la CLI basique et les interfaces sans style affichent du texte brut. <b>evalc</b> capture seulement le texte visible. Les fichiers et le diary ne conservent pas le style. La sortie est toujours envoyee vers stdout, jamais vers stderr.</p>
+    <p><b>cprintf</b> écrit du texte formatte vers stdout et applique un style quand l'interface courante prend en charge l'affichage style. La CLI basique affiche du texte brut ; la CLI avancée et la GUI peuvent rendre les styles.</p>
+    <p>Sans argument de style, <b>cprintf</b> utilise du texte brut. Sans argument d'entrée, la fonction affiche une courte démonstration.</p>
+    <p>Le paramètre <b>format</b> suit les mêmes règles de formatage que <b>fprintf</b>.</p>
+    <p>Les styles nommés incluent text, keywords, comments, strings, unterminatedstrings, systemcommands, errors, hyperlinks, ainsi que des noms de couleurs courants comme black, blue, cyan, green, magenta, red, yellow, white, gray, orange, pink, purple, brown et gold.</p>
+    <p>Les noms acceptent les abréviations non ambiguës. Les variantes claires et sombres utilisent les préfixes <b>light</b> et <b>dark</b>, par exemple <b>lightblue</b> ou <b>dark-green</b>.</p>
+    <p>Les couleurs RGB peuvent être données par un vecteur de trois éléments dans l'intervalle [0, 1] ou [0, 255]. Les couleurs hexadécimales acceptent <b>#RGB</b> ou <b>#RRGGBB</b>.</p>
+    <p>Un préfixe <b>*</b> demande le gras. Un préfixe <b>_</b> ou <b>-</b> demande le souligne. Les préfixes peuvent être combinés dans les deux ordres, par exemple <b>*_red</b> ou <b>_*#0af</b>.</p>
+    <p>Limites : le rendu dépend du terminal ou de l'interface graphique ; la CLI basique et les interfaces sans style affichent du texte brut. <b>evalc</b> capture seulement le texte visible. Les fichiers et le diary ne conservent pas le style. La sortie est toujours envoyée vers stdout, jamais vers stderr.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Courte demonstration</div>
+<div class="example-title">Courte démonstration</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">cprintf()</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
@@ -97,7 +97,7 @@ R = cprintf(style, format, v1, ... , vn)
 </div>
 </div>
 <div class="example">
-<div class="example-title">Couleurs nommees</div>
+<div class="example-title">Couleurs nommées</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">cprintf('red', 'red text\n')
 cprintf('blue', 'blue text\n')
@@ -122,7 +122,7 @@ cprintf([0 128 255], 'byte RGB\n')</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Couleurs hexadecimales</div>
+<div class="example-title">Couleurs hexadécimales</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">cprintf('#0af', 'short hex\n')
 cprintf('#00aaff', 'long hex\n')</code></pre>

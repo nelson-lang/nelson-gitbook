@@ -2,7 +2,7 @@
 
 = imregcorr <image_processing:3_geometry_registration_3d.6_geometric_transforms.imregcorr>
 
-Estime une transformation de recalage 2-D par correlation de phase.
+Estime une transformation de recalage 2-D par corrélation de phase.
 
 == Syntaxe
 
@@ -13,22 +13,22 @@ Estime une transformation de recalage 2-D par correlation de phase.
 == Argument d'entrée
 
 / moving: Image mobile en niveaux de gris ou RGB.
-/ fixed: Image fixe en niveaux de gris ou RGB, de meme taille que moving.
-/ transformType: Nom du type de transformation. Les valeurs prises en charge sont translation, rigid, similarity et affine. Cette premiere implementation estime la composante de translation.
+/ fixed: Image fixe en niveaux de gris ou RGB, de même taille que moving.
+/ transformType: Nom du type de transformation. Les valeurs prises en charge sont translation, rigid, similarity et affine. Cette première implémentation estime la composante de translation.
 
 == Argument de sortie
 
 / tform: Structure de transformation affine 2-D qui aligne moving vers fixed.
-/ peakcorr: Valeur du pic de la surface de correlation de phase normalisee.
+/ peakcorr: Valeur du pic de la surface de corrélation de phase normalisée.
 
 == Description
 
-imregcorr estime la translation en pixels entiers entre deux images de meme taille avec une correlation de phase normalisee. Les entrees RGB sont converties en niveaux de gris avant le recalage. Le resultat est retourne sous forme de transformation affine2d.
+imregcorr estime la translation en pixels entiers entre deux images de même taille avec une corrélation de phase normalisée. Les entrées RGB sont converties en niveaux de gris avant le recalage. Le résultat est retourné sous forme de transformation affine2d.
 
 
 == Exemple
 
-Recaler une image translatee
+Recaler une image translatée
 
 ``````matlab
 I=zeros(64,64); I(24:40,22:38)=1;

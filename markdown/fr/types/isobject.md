@@ -19,7 +19,7 @@ Renvoie true si une variable est un objet.
 
 <b>isobject</b> renvoie un logique 1 si <b>var</b> est un objet Nelson, et 0 sinon. 
 
-Les objets valeur classdef et les objets handle classdef sont indiques comme objets.
+Les objets valeur classdef et les objets handle classdef sont indiqués comme objets.
 
 ## 💡 Exemple
 

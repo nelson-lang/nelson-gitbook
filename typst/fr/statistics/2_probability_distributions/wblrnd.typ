@@ -2,7 +2,7 @@
 
 = wblrnd <statistics:2_probability_distributions.wblrnd>
 
-Nombres aleatoires Weibull
+Nombres aléatoires Weibull
 
 == Syntaxe
 
@@ -12,17 +12,17 @@ Nombres aleatoires Weibull
 
 == Argument d'entrée
 
-/ a: scalaire positif ou tableau : parametre d'echelle.
-/ b: scalaire positif ou tableau : parametre de forme.
-/ sz: scalaire, vecteur ou dimensions separees par des virgules : taille de la sortie.
+/ a: scalaire positif ou tableau : paramètre d'échelle.
+/ b: scalaire positif ou tableau : paramètre de forme.
+/ sz: scalaire, vecteur ou dimensions séparées par des virgules : taille de la sortie.
 
 == Argument de sortie
 
-/ r: tableau : valeurs aleatoires.
+/ r: tableau : valeurs aléatoires.
 
 == Description
 
-#strong[wblrnd]; genere des valeurs aleatoires de loi Weibull.
+#strong[wblrnd]; génère des valeurs aléatoires de loi Weibull.
 
 
 == Exemple

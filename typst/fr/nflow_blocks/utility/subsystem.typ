@@ -1,55 +1,59 @@
 #import "../nelson_help.typ": *
 
-= subsystem <nflow_blocks:utility.subsystem>
+= SubSystem <nflow_blocks:utility.SubSystem>
 
 
-#block-icon(image("subsystem.svg"))
+#block-icon(image("SubSystem.svg"))
 
-Execute un diagramme imbrique comme un seul bloc.
+Exécute un diagramme imbriqué comme un seul bloc.
 
 == Syntaxe
 
-- #raw("Block type: subsystem");
+- #raw("Block type: SubSystem");
 
 == Argument d'entrée
 
-/ input ports: 1 port(s) d entree declare(s).
+/ input ports: 1 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ output ports: 1 port(s) de sortie declare(s).
+/ output ports: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Execute un diagramme imbrique comme un seul bloc.
+Exécute un diagramme imbriqué comme un seul bloc.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs utilitaires], 
-  [Type], [#raw("subsystem");], 
-  [Libelle], [Subsystem], 
+  [Bibliothèque], [Blocs utilitaires], 
+  [Type], [#raw("SubSystem");], 
+  [Libellé], [Subsystem], 
 )
   #strong[Description];
 
- Execute un diagramme imbrique comme un seul bloc.
+ Exécute un diagramme imbriqué comme un seul bloc.
 
  #strong[For-each];
 
- Avec un parametre #raw("forEach"); #raw("{\"numIterations\": N, \"partition\": [ports]}"); le sous-systeme execute son corps #raw("N"); fois par pas : une entree partitionnee de largeur #raw("N * w"); fournit a l'iteration #raw("i"); sa tranche de largeur #raw("w"); d'indice #raw("i");, une entree non partitionnee est diffusee a chaque iteration, et chaque sortie interne de largeur #raw("w_out"); est concatenee en une sortie externe de largeur #raw("N * w_out");. Cela applique un meme sous-diagramme reutilisable element par element sur un vecteur ou un banc de canaux. Le corps peut porter un etat par iteration, discret (un retard unitaire ou un filtre discret) ou continu (un integrateur ou une fonction de transfert integre par le solveur) : chaque iteration garde un historique independant \/ integre son propre canal.
+ Les ports du sous-système sont les blocs #nlink(<nflow_blocks:source.Inport>)[Inport]; et #nlink(<nflow_blocks:sink.Outport>)[Outport]; de son contenu : un Inport par entrée, un Outport par sortie. Leur paramètre #raw("Port"); (1, 2, ...) fixe l'ordre des ports, et leur paramètre #raw("name"); le nom de chaque port ; le contenu ne stocke aucune liste de ports. Un bloc de port sans #raw("Port"); vient après les blocs numérotés. Deux blocs de port d'un même côté ne peuvent pas partager un #raw("Port");, qui est un entier à partir de 1 : la simulation s'arrête avec #raw("duplicatePortNumber"); ou #raw("invalidPortNumber");. Ajouter un Inport ou un Outport lui donne le numéro suivant, en supprimer un renumérote les autres, et la création d'un sous-système dans l'éditeur numérote ses ports de haut en bas. Les blocs #nlink(<nflow_blocks:source.From>)[From]; et #nlink(<nflow_blocks:sink.Goto>)[Goto]; ne relient des signaux qu'à l'intérieur d'un niveau.
+
+ #strong[Masque.]; Un sous-système qui a #raw("params.mask"); est masqué : ses paramètres de masque (#raw("params.mask.parameters");, chacun avec un #raw("name"); et une #raw("value");) sont des variables de son contenu, de sorte que deux instances du même sous-système s'exécutent avec leurs propres valeurs (un gain #raw("K"); à l'intérieur lit le #raw("K"); de son instance). Cette version exécute les paramètres #raw("edit"); évalués de valeur numérique ; les autres fonctions du masque arrêtent l'exécution avec #raw("maskFeatureUnsupported");. Voir #nlink(<nflow_engine:nflow_model_format>)[nflow\_model\_format];.
+
+ Avec un paramètre #raw("forEach"); #raw("{\"numIterations\": N, \"partition\": [ports]}"); le sous-système exécute son corps #raw("N"); fois par pas : une entrée partitionnée de largeur #raw("N * w"); fournit a l'itération #raw("i"); sa tranche de largeur #raw("w"); d'indice #raw("i");, une entrée non partitionnée est diffusée à chaque itération, et chaque sortie interne de largeur #raw("w_out"); est concaténée en une sortie externe de largeur #raw("N * w_out");. Cela applique un même sous-diagramme reutilisable élément par élément sur un vecteur ou un banc de canaux. Le corps peut porter un état par itération, discret (un retard unitaire ou un filtre discret) ou continu (un intégrateur ou une fonction de transfert intégré par le solveur) : chaque itération garde un historique independant \/ intègre son propre canal.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [left], [x\=0, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [left], [x\=0, y\=40], 
 )
  #strong[Sortie(s)];
 
@@ -57,73 +61,69 @@ Execute un diagramme imbrique comme un seul bloc.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [right], [x\=120, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [right], [x\=120, y\=40], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
+  table.header([Paramètre], [Valeur par défaut], ),
   [#raw("name");], [Subsystem], 
-  [#raw("externalInputs");], [\[\]], 
-  [#raw("externalOutputs");], [\[\]], 
   [#raw("subsystem");], [], 
-  [#raw("forEach");], [\[\] (pas d iteration)], 
+  [#raw("forEach");], [\[\] (pas d itération)], 
 )
- #strong[Cles de l inspecteur];
+ #strong[Clés de l inspecteur];
 
- Ces cles serialisees sont exposees par l inspecteur du bloc.
+ Ces clés sérialisées sont exposées par l inspecteur du bloc.
 
  
 
 - #raw("name");
-- #raw("externalInputs");
-- #raw("externalOutputs");
-- #raw("subsystem"); #strong[Caracteristiques du bloc];
+- #raw("subsystem"); #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [subsystem], 
+  [Type de bloc], [SubSystem], 
   [Famille], [Blocs utilitaires], 
   [Taille graphique], [120 x 80], 
   [Phases], [INIT, OUTPUT, ALGEBRAIC, UPDATE], 
-  [Traversee directe], [oui], 
-  [Etat ou historique interne], [non observe dans le code documente], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [oui], 
+  [État ou historique interne], [non observé dans le code documente], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- INIT construit l etat interne depuis la specification subsystem et ordonnance les blocs internes par phase.
-- OUTPUT route les entrees externes, execute les sorties internes et recopie les sorties externes.
-- ALGEBRAIC evalue les blocs algebriques internes; UPDATE avance les blocs internes de mise a jour. #strong[Equation ou regle];
+- INIT construit l état interne depuis la spécification subsystem et ordonnance les blocs internes par phase.
+- OUTPUT route les entrées externes, exécute les sorties internes et recopie les sorties externes.
+- ALGEBRAIC évalue les blocs algébriques internes; UPDATE avance les blocs internes de mise à jour. #strong[Équation ou règle];
 
- nested model execution
+ nested model exécution
 
- #strong[Capacites et limites];
+ #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
 #source-ref("modules/nflow_blocks/libraries/utility/library.json", title: "Manifest")
 
- Runtime: registre de famille, chemin UI ou codegen; aucun fichier runtime natif dedie trouve.
+ Runtime: registre de famille, chemin UI ou codegen; aucun fichier runtime natif dédie trouvé.
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:utility.mux>)[mux];, #nlink(<nflow_blocks:utility.demux>)[demux];, #nlink(<nflow_blocks:utility.comment>)[comment];.
+#nlink(<nflow_blocks:utility.Mux>)[Mux];, #nlink(<nflow_blocks:utility.Demux>)[Demux];, #nlink(<nflow_blocks:utility.comment>)[comment];.
 
 == Historique
 

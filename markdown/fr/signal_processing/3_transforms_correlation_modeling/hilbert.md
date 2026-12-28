@@ -9,17 +9,17 @@ Signal analytique par transformation de Hilbert.
 
 ## 📥 Argument d'entrée
 
-- X - signal ou matrice d'entree.
-- N - longueur de FFT sur la premiere dimension non singleton.
+- X - signal ou matrice d'entrée.
+- N - longueur de FFT sur la première dimension non singleton.
 
 ## 📤 Argument de sortie
 
-- Y - signal analytique avec les composantes de frequence negative supprimees.
+- Y - signal analytique avec les composantes de fréquence négative supprimées.
 
 ## 📄 Description
 
 
-<b>hilbert</b> construit le signal analytique le long de la premiere dimension non singleton. Pour les matrices, chaque colonne est transformee independamment.
+<b>hilbert</b> construit le signal analytique le long de la première dimension non singleton. Pour les matrices, chaque colonne est transformée indépendamment.
 
 ## 💡 Exemple
 

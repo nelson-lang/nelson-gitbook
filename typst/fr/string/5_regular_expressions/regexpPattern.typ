@@ -2,7 +2,7 @@
 
 = regexpPattern <string:5_regular_expressions.regexpPattern>
 
-Motif issu d'une expression reguliere.
+Motif issu d'une expression régulière.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Motif issu d'une expression reguliere.
 
 == Description
 
-#strong[regexpPattern]; Motif issu d'une expression reguliere.
+#strong[regexpPattern]; Motif issu d'une expression régulière.
 
 
 == Exemple

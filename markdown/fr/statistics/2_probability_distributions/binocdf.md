@@ -1,6 +1,6 @@
 # binocdf
 
-Fonction de repartition binomiale
+Fonction de répartition binomiale
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Fonction de repartition binomiale
 
 ## 📥 Argument d'entrée
 
-- x - tableau numerique reel.
-- n - nombre entier non negatif d'essais.
-- prob - probabilite de succes dans [0,1].
+- x - tableau numérique réel.
+- n - nombre entier non négatif d'essais.
+- prob - probabilité de succès dans [0,1].
 
 ## 📤 Argument de sortie
 
-- p - probabilites cumulees ou de queue superieure.
+- p - probabilités cumulées ou de queue supérieure.
 
 ## 📄 Description
 
 
-<b>binocdf</b> calcule par defaut les probabilites de queue inferieure binomiale et les probabilites de queue superieure avec <b>'upper'</b>.
+<b>binocdf</b> calculé par défaut les probabilités de queue inférieure binomiale et les probabilités de queue supérieure avec <b>'upper'</b>.
 
 ## 💡 Exemple
 

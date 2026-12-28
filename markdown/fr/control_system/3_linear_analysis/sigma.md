@@ -1,6 +1,6 @@
 # sigma
 
-Reponse en valeurs singulieres d'un modele LTI.
+Réponse en valeurs singulières d'un modèle LTI.
 
 ## 📝 Syntaxe
 
@@ -10,18 +10,18 @@ Reponse en valeurs singulieres d'un modele LTI.
 
 ## 📥 Argument d'entrée
 
-- sys - Modele LTI.
-- w - Vecteur de frequences en rad/s.
+- sys - Modèle LTI.
+- w - Vecteur de fréquences en rad/s.
 
 ## 📤 Argument de sortie
 
-- sv - Valeurs singulieres pour chaque frequence.
-- wout - Vecteur de frequences.
+- sv - Valeurs singulières pour chaque fréquence.
+- wout - Vecteur de fréquences.
 
 ## 📄 Description
 
 
-<b>sigma</b> calcule les valeurs singulieres de la reponse frequentielle.
+<b>sigma</b> calcule les valeurs singulières de la réponse fréquentielle.
 
 ## 💡 Exemples
 
@@ -30,7 +30,7 @@ Reponse en valeurs singulieres d'un modele LTI.
 ```matlab
 sys = tf(2, [1 1]); [sv, w] = sigma(sys, [1 2 4])
 ```
-Tracer la reponse frequentielle en valeurs singulieres.
+Tracer la réponse fréquentielle en valeurs singulières.
 
 ```matlab
 sigma(tf(2, [1 1]));

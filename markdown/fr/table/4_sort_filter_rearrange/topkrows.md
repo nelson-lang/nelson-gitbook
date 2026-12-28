@@ -1,6 +1,6 @@
 # topkrows
 
-Renvoyer les premieres lignes d'une table ou timetable.
+Renvoyer les premières lignes d'une table ou timetable.
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Renvoyer les premieres lignes d'une table ou timetable.
 
 ## 📥 Argument d'entrée
 
-- A - Table ou timetable d'entree.
+- A - Table ou timetable d'entrée.
 - k - Nombre de lignes.
 
 ## 📤 Argument de sortie
 
 - B - Table ou timetable de sortie.
-- I - Indices des lignes selectionnees.
+- I - Indices des lignes sélectionnées.
 
 ## 📄 Description
 
 
-<b>topkrows</b> renvoie les <b>k</b> premieres lignes apres tri par temps de lignes ou variables selectionnees.
+<b>topkrows</b> renvoie les <b>k</b> premières lignes après tri par temps de lignes ou variables sélectionnées.
 
 ## 💡 Exemple
 

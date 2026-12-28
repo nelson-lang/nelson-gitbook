@@ -2,7 +2,7 @@
 
 = dynamicprops <handle:dynamicprops>
 
-Classe de base pour objets handle avec proprietes dynamiques d'instance.
+Classe de base pour objets handle avec propriétés dynamiques d'instance.
 
 == Syntaxe
 
@@ -12,38 +12,38 @@ Classe de base pour objets handle avec proprietes dynamiques d'instance.
 
 == Argument d'entrée
 
-/ obj: un objet handle classdef scalaire qui herite de #strong[dynamicprops];.
-/ name: nom de propriete dynamique sous forme de vecteur de caracteres ou de chaine scalaire.
+/ obj: un objet handle classdef scalaire qui hérite de #strong[dynamicprops];.
+/ name: nom de propriété dynamique sous forme de vecteur de caractères ou de chaîne scalaire.
 
 == Argument de sortie
 
-/ descriptor: descripteur handle de propriete dynamique.
-/ obj: le meme objet handle apres suppression de la propriete dynamique.
+/ descriptor: descripteur handle de propriété dynamique.
+/ obj: le même objet handle après suppression de la propriété dynamique.
 
 == Description
 
-#strong[dynamicprops]; est une classe de base classdef pour les classes handle qui ajoutent des proprietes a des instances individuelles pendant l'execution.
+#strong[dynamicprops]; est une classe de base classdef pour les classes handle qui ajoutent des propriétés a des instances individuelles pendant l'exécution.
 
- #strong[addprop(obj, name)]; ajoute une propriete dynamique a un objet. La propriete peut ensuite etre lue et ecrite avec l'acces par champ, par exemple #strong[obj.X];.
+ #strong[addprop(obj, name)]; ajoute une propriété dynamique a un objet. La propriété peut ensuite être lue et écrite avec l'accès par champ, par exemple #strong[obj.X];.
 
- #strong[rmprop(obj, name)]; supprime une propriete dynamique d'un objet. Les proprietes declarees par la classe ne peuvent pas etre supprimees avec #strong[rmprop];.
+ #strong[rmprop(obj, name)]; supprime une propriété dynamique d'un objet. Les propriétés déclarées par la classe ne peuvent pas être supprimées avec #strong[rmprop];.
 
- Les proprietes dynamiques sont visibles via #strong[isprop];, #strong[properties];, l'acces par champ d'objet, #strong[metaclass]; et la conversion #strong[struct];.
+ Les propriétés dynamiques sont visibles via #strong[isprop];, #strong[properties];, l'accès par champ d'objet, #strong[metaclass]; et la conversion #strong[struct];.
 
- Le descripteur renvoye par #strong[addprop]; est un handle #strong[meta.DynamicProperty]; avec les champs #strong[Name];, #strong[DefiningClass];, #strong[Dynamic];, #strong[Dependent];, #strong[AbortSet];, #strong[GetMethod];, #strong[GetObservable];, #strong[Hidden];, #strong[NonCopyable];, #strong[SetMethod];, #strong[SetObservable];, #strong[Transient];, #strong[GetAccess];, #strong[SetAccess]; et #strong[ValidationExpression];.
+ Le descripteur renvoyé par #strong[addprop]; est un handle #strong[meta.DynamicProperty]; avec les champs #strong[Name];, #strong[DefiningClass];, #strong[Dynamic];, #strong[Dependent];, #strong[AbortSet];, #strong[GetMethod];, #strong[GetObservable];, #strong[Hidden];, #strong[NonCopyable];, #strong[SetMethod];, #strong[SetObservable];, #strong[Transient];, #strong[GetAccess];, #strong[SetAccess]; et #strong[ValidationExpression];.
 
- #strong[AbortSet];, #strong[Dependent];, #strong[GetAccess];, #strong[GetMethod];, #strong[GetObservable];, #strong[Hidden];, #strong[NonCopyable];, #strong[SetAccess];, #strong[SetMethod];, #strong[SetObservable];, #strong[Transient]; et #strong[ValidationExpression]; peuvent etre modifies sur le descripteur. #strong[GetAccess]; et #strong[SetAccess]; acceptent #strong[public];, #strong[private]; ou #strong[protected];. #strong[GetMethod]; doit etre vide ou un handle de fonction appele comme #strong[value \= f(obj)];. #strong[SetMethod]; doit etre vide ou un handle de fonction appele comme #strong[f(obj, value)];. Les proprietes dynamiques dependantes utilisent #strong[GetMethod]; et #strong[SetMethod]; au lieu de valeurs stockees. #strong[ValidationExpression]; utilise la meme syntaxe de validation que les proprietes declarees. Les proprietes dynamiques masquees restent accessibles par champ et via #strong[isprop];, mais sont omises de #strong[properties];. Les proprietes dynamiques non copiables sont omises par #strong[copy];. Les proprietes dynamiques transitoires sont omises de la conversion #strong[struct]; et des donnees d'objet sauvegardees.
+ #strong[AbortSet];, #strong[Dependent];, #strong[GetAccess];, #strong[GetMethod];, #strong[GetObservable];, #strong[Hidden];, #strong[NonCopyable];, #strong[SetAccess];, #strong[SetMethod];, #strong[SetObservable];, #strong[Transient]; et #strong[ValidationExpression]; peuvent être modifiés sur le descripteur. #strong[GetAccess]; et #strong[SetAccess]; acceptent #strong[public];, #strong[private]; ou #strong[protected];. #strong[GetMethod]; doit être vide ou un handle de fonction appelé comme #strong[value \= f(obj)];. #strong[SetMethod]; doit être vide ou un handle de fonction appelé comme #strong[f(obj, value)];. Les propriétés dynamiques dépendantes utilisent #strong[GetMethod]; et #strong[SetMethod]; au lieu de valeurs stockées. #strong[ValidationExpression]; utilise la même syntaxe de validation que les propriétés déclarées. Les propriétés dynamiques masquées restent accessibles par champ et via #strong[isprop];, mais sont omises de #strong[properties];. Les propriétés dynamiques non copiables sont omises par #strong[copy];. Les propriétés dynamiques transitoires sont omises de la conversion #strong[struct]; et des données d'objet sauvegardées.
 
- #strong[GetObservable]; active les listeners #strong[PreGet]; et #strong[PostGet]; pour la propriete dynamique. #strong[SetObservable]; active les listeners #strong[PreSet]; et #strong[PostSet];. #strong[AbortSet]; evite les notifications de modification lorsque la valeur assignee est inchangee.
+ #strong[GetObservable]; active les listeners #strong[PreGet]; et #strong[PostGet]; pour la propriété dynamique. #strong[SetObservable]; active les listeners #strong[PreSet]; et #strong[PostSet];. #strong[AbortSet]; évite les notifications de modification lorsque la valeur assignée est inchangée.
 
- Les objets qui heritent de #strong[dynamicprops]; emettent #strong[PropertyAdded]; apres l'ajout d'une propriete dynamique et #strong[PropertyRemoved]; avant sa suppression. Les donnees d'evenement contiennent #strong[Source];, #strong[EventName]; et #strong[PropertyName];.
+ Les objets qui héritent de #strong[dynamicprops]; émettent #strong[PropertyAdded]; après l'ajout d'une propriété dynamique et #strong[PropertyRemoved]; avant sa suppression. Les données d'événement contiennent #strong[Source];, #strong[EventName]; et #strong[PropertyName];.
 
- La suppression du descripteur avec #strong[delete(descriptor)]; supprime la propriete dynamique de l'objet source.
+ La suppression du descripteur avec #strong[delete(descriptor)]; supprime la propriété dynamique de l'objet source.
 
 
 == Exemple
 
-Ajouter et supprimer une propriete dynamique.
+Ajouter et supprimer une propriété dynamique.
 
 ``````matlab
 d = [tempdir(), 'nelson_help_dynamicprops/'];

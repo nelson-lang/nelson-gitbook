@@ -1,115 +1,115 @@
-# backlash
+# Backlash
 
 
 <p align="center">
-<img src="backlash.svg" width="72"/>
+<img src="Backlash.svg" width="72"/>
 </p>
-Modele un jeu avec une bande morte autour de la sortie precedente.
+Modèle un jeu avec une bande morte autour de la sortie précédente.
 
 ## 📝 Syntaxe
 
-- Block type: backlash
+- Block type: Backlash
 
 ## 📥 Argument d'entrée
 
-- input ports - 1 port(s) d entree declare(s).
+- input ports - 1 port(s) d entrée déclare(s).
 
 ## 📤 Argument de sortie
 
-- output ports - 1 port(s) de sortie declare(s).
+- output ports - 1 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
 
-Modele un jeu avec une bande morte autour de la sortie precedente. 
+Modèle un jeu avec une bande morte autour de la sortie précédente. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs non lineaires | 
-| Type | <code>backlash</code> | 
-| Libelle | Backlash | 
+| Bibliothèque | Blocs non linéaires | 
+| Type | <code>Backlash</code> | 
+| Libellé | Backlash | 
 
   
 
 <b>Description</b> 
 
-Modele un jeu avec une bande morte autour de la sortie precedente. 
+Modèle un jeu avec une bande morte autour de la sortie précédente. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique lu par le bloc. | left | x=0, y=40 | 
+| Port\_1 | Signal numérique lu par le bloc. | left | x=0, y=40 | 
 
  
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | right | x=80, y=40 | 
+| Port\_1 | Signal numérique produit par le bloc. | right | x=80, y=40 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
-| <code>width</code> | 1 | 
+| <code>BacklashWidth</code> | 1 | 
 
  
 
-<b>Cles de l inspecteur</b> 
+<b>Clés de l inspecteur</b> 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
-- <code>width</code> 
+- <code>BacklashWidth</code> 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | backlash | 
-| Famille | Blocs non lineaires | 
+| Type de bloc | Backlash | 
+| Famille | Blocs non linéaires | 
 | Taille graphique | 80 x 80 | 
 | Phases | INIT, OUTPUT, UPDATE | 
-| Traversee directe | voir Algorithmes | 
-| Etat ou historique interne | oui | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | voir Algorithmes | 
+| État ou historique interne | oui | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- INIT efface la sortie memorisee. 
-- OUTPUT emet la valeur memorisee. UPDATE ne bouge que lorsque l entree sort de width / 2 autour de la valeur stockee. 
-- width est contraint a une valeur positive ou nulle. 
+- INIT efface la sortie mémorisée. 
+- OUTPUT émet la valeur mémorisée. UPDATE ne bouge que lorsque l entrée sort de BacklashWidth / 2 autour de la valeur stockée. 
+- BacklashWidth est contraint a une valeur positive ou nulle. 
 
-<b>Equation ou regle</b> 
+<b>Équation ou règle</b> 
 
-y follows u outside the +/- width/2 band 
+y follows u outside the +/- BacklashWidth/2 band 
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/nonlinear/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/nonlinear/backlash.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/nonlinear/Backlash.cpp`
 
 
 
 ## 🔗 Voir aussi
 
-[deadZone](../../nflow_blocks/nonlinear/deadZone.md), [saturation](../../nflow_blocks/nonlinear/saturation.md).
+[DeadZone](../../nflow_blocks/nonlinear/DeadZone.md), [Saturate](../../nflow_blocks/nonlinear/Saturate.md).
 
 ## 🕔 Historique
 

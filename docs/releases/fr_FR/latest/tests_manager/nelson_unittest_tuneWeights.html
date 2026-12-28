@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">nelson.unittest.tuneWeights</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Calibrer les poids de planification avec les durees mesurees.</div></div>
+<div class="section syntax-section"><div class="subtitle">Calibrer les poids de planification avec les durées mesurées.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -38,25 +38,25 @@ proposal = nelson.unittest.tuneWeights(results, 'Apply', true)
 </tr>
 <tr>
 <td class="param-name">results</td>
-<td>TestRunResult retourne par nelson.unittest.run.</td>
+<td>TestRunResult retourné par nelson.unittest.run.</td>
 </tr>
 <tr>
 <td class="param-name">targets</td>
 <td>nom de module, dossier, fichier, tableau de cellules de cibles, TestSuite ou
-        TestPlan. Les cibles sont executees une fois pour mesurer leurs durees.</td>
+        TestPlan. Les cibles sont exécutées une fois pour mesurer leurs durées.</td>
 </tr>
 <tr>
 <td class="param-name">Apply</td>
-<td>scalaire logique. La valeur par defaut est false. Avec true, les tags
-        &lt;--WEIGHT N--&gt; sont ajoutes, modifies ou supprimes dans les fichiers mesures.</td>
+<td>scalaire logique. La valeur par défaut est false. Avec true, les tags
+        &lt;--WEIGHT N--&gt; sont ajoutés, modifiés ou supprimés dans les fichiers mesures.</td>
 </tr>
 <tr>
 <td class="param-name">MaxWeight</td>
-<td>entier positif limitant les poids generes. La valeur par defaut est 64.</td>
+<td>entier positif limitant les poids générés. La valeur par défaut est 64.</td>
 </tr>
 <tr>
 <td class="param-name">Name, Value</td>
-<td>les autres options sont transmises a nelson.unittest.run quand des cibles sont
+<td>les autres options sont transmises à nelson.unittest.run quand des cibles sont
         fournies.</td>
 </tr>
 </table>
@@ -71,12 +71,12 @@ proposal = nelson.unittest.tuneWeights(results, 'Apply', true)
 </tr>
 <tr>
 <td class="param-name">proposal</td>
-<td>structure WeightTuningResult contenant fichiers mesures, durees, anciens et nouveaux
-        poids, actions et resume.</td>
+<td>structure WeightTuningResult contenant fichiers mesures, durées, anciens et nouveaux
+        poids, actions et résume.</td>
 </tr>
 <tr>
 <td class="param-name">results</td>
-<td>TestRunResult utilise pour la calibration.</td>
+<td>TestRunResult utilisé pour la calibration.</td>
 </tr>
 </table>
 </div>
@@ -84,28 +84,28 @@ proposal = nelson.unittest.tuneWeights(results, 'Apply', true)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>nelson.unittest.tuneWeights</b> calcule des poids statiques de planification depuis les durees
-      mesurees. Aucun cache de durees n'est cree ou consulte.</p>
-    <p>Le comportement par defaut est une simulation. Les fichiers sources sont modifies uniquement avec
-      <b>Apply</b> egal a true.</p>
-    <p>Seuls les tests reussis et les benches termines sont eligibles. Les echecs, skips, timeouts, resultats
-      manquants et fichiers supprimes sont ignores.</p>
-    <p>Les durees sont normalisees separement pour chaque module et pour les categories test et bench. La
-      duree mediane correspond au poids 1. Les durees superieures sont quantifiees en puissances de deux et
-      limitees par <b>MaxWeight</b>. Cette quantification evite les modifications dues a de petites variations.</p>
-    <p>Le poids genere 1 est implicite : un tag de poids existant est supprime. Les autres poids ajoutent ou
-      remplacent un seul tag d'entete tout en conservant le style de fin de ligne.</p>
-    <p>Fournir des cibles les execute une fois avant de produire la proposition. Ce run de calibration prepare
-      les executions suivantes ; l'utiliser comme prepass obligatoire executerait les memes tests deux fois.</p>
-    <p>Si les tags de reutilisation sont aussi calibres, les appliquer d'abord. La calibration des poids doit
-      utiliser un nouveau run effectue avec la configuration finale de reutilisation des processus.</p>
+    <p><b>nelson.unittest.tuneWeights</b> calcule des poids statiques de planification depuis les durées
+      mesurées. Aucun cache de durées n'est créé ou consulte.</p>
+    <p>Le comportement par défaut est une simulation. Les fichiers sources sont modifiés uniquement avec
+      <b>Apply</b> égal à true.</p>
+    <p>Seuls les tests réussis et les benches terminés sont éligibles. Les échecs, skips, timeouts, résultats
+      manquants et fichiers supprimés sont ignorés.</p>
+    <p>Les durées sont normalisées séparément pour chaque module et pour les catégories test et bench. La
+      durée médiane correspond au poids 1. Les durées supérieures sont quantifiées en puissances de deux et
+      limitées par <b>MaxWeight</b>. Cette quantification évite les modifications dues a de petites variations.</p>
+    <p>Le poids génère 1 est implicite : un tag de poids existant est supprimé. Les autres poids ajoutent ou
+      remplacent un seul tag d'en-tête tout en conservant le style de fin de ligne.</p>
+    <p>Fournir des cibles les exécute une fois avant de produire la proposition. Ce run de calibration prépare
+      les exécutions suivantes ; l'utiliser comme prepass obligatoire executerait les mêmes tests deux fois.</p>
+    <p>Si les tags de réutilisation sont aussi calibrés, les appliquer d'abord. La calibration des poids doit
+      utiliser un nouveau run effectue avec la configuration finale de réutilisation des processus.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Verifier puis appliquer une proposition issue d'un run existant.</div>
+<div class="example-title">Vérifier puis appliquer une proposition issue d'un run existant.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">results = nelson.unittest.run({'interpreter', 'statistics'});
 proposal = nelson.unittest.tuneWeights(results);
@@ -114,7 +114,7 @@ proposal = nelson.unittest.tuneWeights(results, 'Apply', true);</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Calibrer les poids des tests d'un module, verifier la proposition, puis appliquer les memes mesures sans nouveau run.</div>
+<div class="example-title">Calibrer les poids des tests d'un module, vérifier la proposition, puis appliquer les mêmes mesures sans nouveau run.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">[proposal, results] = nelson.unittest.tuneWeights('interpreter', ...
   'Kind', 'test', 'Workers', 16);

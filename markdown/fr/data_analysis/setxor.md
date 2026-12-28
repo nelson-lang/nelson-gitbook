@@ -9,17 +9,17 @@ Ou exclusif ensembliste de deux tableaux.
 
 ## 📥 Argument d'entrée
 
-- A, B - Tableaux d'entree.
+- A, B - Tableaux d'entrée.
 
 ## 📤 Argument de sortie
 
-- C - Valeurs triees presentes dans un seul des deux tableaux.
+- C - Valeurs triées présentes dans un seul des deux tableaux.
 - ia, ib - Indices dans <b>A</b> et <b>B</b>.
 
 ## 📄 Description
 
 
-<b>setxor(A, B)</b> retourne les valeurs presentes dans <b>A</b> ou <b>B</b>, mais pas dans les deux.
+<b>setxor(A, B)</b> retourne les valeurs présentes dans <b>A</b> ou <b>B</b>, mais pas dans les deux.
 
 ## 💡 Exemple
 

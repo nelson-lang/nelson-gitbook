@@ -16,11 +16,11 @@ Afficher des lignes de courant depuis un champ vectoriel.
 
 == Description
 
-#strong[streamline]; trace des chemins dans des champs vectoriels 2-D ou 3-D depuis les points de depart fournis.
+#strong[streamline]; trace des chemins dans des champs vectoriels 2-D ou 3-D depuis les points de départ fournis.
 
- #strong[streamline(vertices)]; trace des sommets de lignes de courant pre-calcules fournis sous forme de tableau de cellules. Chaque cellule contient un tableau numerique N-by-2 ou N-by-3.
+ #strong[streamline(vertices)]; trace des sommets de lignes de courant pre-calculés fournis sous forme de tableau de cellules. Chaque cellule contient un tableau numérique N-by-2 ou N-by-3.
 
- L'entree optionnelle #strong[options]; vaut #strong[\[stepsize\]]; ou #strong[\[stepsize, maxvert\]];. #strong[stepsize]; se compte en cellules de grille et vaut 0.1 par defaut. #strong[maxvert]; est le nombre maximal de sommets a produire, point de depart compris, et vaut 500 par defaut.
+ L'entrée optionnelle #strong[options]; vaut #strong[\[stepsize\]]; ou #strong[\[stepsize, maxvert\]];. #strong[stepsize]; se compte en cellules de grille et vaut 0.1 par défaut. #strong[maxvert]; est le nombre maximal de sommets à produire, point de départ compris, et vaut 500 par défaut.
 
 
 == Exemple

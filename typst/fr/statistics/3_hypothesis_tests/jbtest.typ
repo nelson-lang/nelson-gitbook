@@ -2,7 +2,7 @@
 
 = jbtest <statistics:3_hypothesis_tests.jbtest>
 
-Test de normalite de Jarque-Bera.
+Test de normalité de Jarque-Bera.
 
 == Syntaxe
 
@@ -13,9 +13,9 @@ Test de normalite de Jarque-Bera.
 
 == Description
 
-#strong[jbtest]; effectue un test de normalite de Jarque-Bera avec moyenne et variance inconnues. Les observations #strong[NaN]; sont omises.
+#strong[jbtest]; effectue un test de normalité de Jarque-Bera avec moyenne et variance inconnues. Les observations #strong[NaN]; sont omises.
 
- L'argument optionnel #strong[alpha]; definit le niveau de signification. L'argument optionnel #strong[mctol]; est accepte pour la compatibilite de syntaxe; cette implementation utilise l'approximation deterministe du chi-carre.
+ L'argument optionnel #strong[alpha]; définit le niveau de signification. L'argument optionnel #strong[mctol]; est accepté pour la compatibilité de syntaxe; cette implémentation utilise l'approximation déterministe du chi-carré.
 
 
 == Exemple

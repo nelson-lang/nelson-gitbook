@@ -2,11 +2,11 @@
 <help_summary>
   <toc>
     <module>trigonometric_functions</module>
-    <section name="Fonctions trigonometriques">
+    <section name="Fonctions trigonométriques">
       <chapter_description>
-    <p>Le module Fonctions trigonometriques fournit les fonctions de base pour les calculs trigonometriques dans Nelson.</p>
-    <p>Il inclut sinus, cosinus, tangente, leurs inverses et leurs variantes hyperboliques. Les fonctions acceptent des angles en degres ou en radians selon l'interface appelee.</p>
-    <p>Il fournit aussi les conversions entre degres et radians.</p>
+    <p>Le module Fonctions trigonométriques fournit les fonctions de base pour les calculs trigonométriques dans Nelson.</p>
+    <p>Il inclut sinus, cosinus, tangente, leurs inversés et leurs variantes hyperboliques. Les fonctions acceptent des angles en degrés ou en radians selon l'interface appelée.</p>
+    <p>Il fournit aussi les conversions entre degrés et radians.</p>
   </chapter_description>
       <keyword name="acos" link="acos.html" description="Calcule le cosinus inverse en radians pour chaque élément de x."/>
       <keyword name="acosd" link="acosd.html" description="Cosinus inverse en degrés."/>
@@ -59,10 +59,10 @@
       <keyword name="tand" link="tand.html" description="Calcule la tangente en degrés pour chaque élément de x."/>
       <keyword name="tanh" link="tanh.html" description="Calcule la tangente hyperbolique en radians pour chaque élément de x."/>
       <keyword name="tanm" link="tanm.html" description="Calcule la tangente matricielle d'une matrice carrée."/>
-      <keyword name="wrapTo180" link="wrapTo180.html" description="Ramene un angle en degres dans [-180, 180]."/>
-      <keyword name="wrapTo2Pi" link="wrapTo2Pi.html" description="Ramene un angle en radians dans [0, 2*pi]."/>
-      <keyword name="wrapTo360" link="wrapTo360.html" description="Ramene un angle en degres dans [0, 360]."/>
-      <keyword name="wrapToPi" link="wrapToPi.html" description="Ramene un angle en radians dans [-pi, pi]."/>
+      <keyword name="wrapTo180" link="wrapTo180.html" description="Ramène un angle en degrés dans [-180, 180]."/>
+      <keyword name="wrapTo2Pi" link="wrapTo2Pi.html" description="Ramène un angle en radians dans [0, 2*pi]."/>
+      <keyword name="wrapTo360" link="wrapTo360.html" description="Ramène un angle en degrés dans [0, 360]."/>
+      <keyword name="wrapToPi" link="wrapToPi.html" description="Ramène un angle en radians dans [-pi, pi]."/>
     </section>
   </toc>
 </help_summary>

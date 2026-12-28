@@ -1,6 +1,6 @@
 # uisave
 
-Enregistre des variables dans un fichier choisi depuis une boite de dialogue.
+Enregistre des variables dans un fichier choisi depuis une boîte de dialogue.
 
 ## 📝 Syntaxe
 
@@ -19,7 +19,7 @@ uisave asks for a destination file and saves variables from the caller workspace
 
 ## 💡 Exemples
 
-Apercu d une boite d enregistrement de variables.
+Aperçu d une boîte d enregistrement de variables.
 
 ```matlab
 f = dialog('Name', 'Save Variables', 'WindowStyle', 'normal', 'Position', [100 100 400 220]);
@@ -46,7 +46,7 @@ uisave({'x', 'y'}, 'series.nh5')
 
 | Version | 📄 Description     |
 | ------- | --------------- |
-| 2.0.0   | version aide API dialogue mise a jour. |
+| 2.0.0   | version aide API dialogue mise à jour. |
 
 <!--
 ## 👤 Auteur

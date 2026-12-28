@@ -13,7 +13,7 @@ Recherche du point le plus proche
 
 == Description
 
-#strong[dsearchn]; retourne le point le plus proche dans #strong[P]; pour chaque point de requete.
+#strong[dsearchn]; retourne le point le plus proche dans #strong[P]; pour chaque point de requête.
 
 
 == Exemple

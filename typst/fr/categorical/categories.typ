@@ -2,7 +2,7 @@
 
 = categories <categorical:categories>
 
-Lister les categories d'un tableau categoriel.
+Lister les catégories d'un tableau catégoriel.
 
 == Syntaxe
 
@@ -11,23 +11,23 @@ Lister les categories d'un tableau categoriel.
 
 == Argument d'entrée
 
-/ A: Tableau categoriel d'entree.
-/ type: Representation de sortie: #strong['char'];, #strong['string']; ou #strong['categorical'];.
+/ A: Tableau catégoriel d'entrée.
+/ type: Représentation de sortie: #strong['char'];, #strong['string']; ou #strong['categorical'];.
 
 == Argument de sortie
 
-/ names: Noms de categories dans l'ordre des categories.
+/ names: Noms de catégories dans l'ordre des catégories.
 
 == Description
 
-#strong[categories]; retourne la liste des categories associee a un tableau categoriel.
+#strong[categories]; retourne la liste des catégories associée à un tableau catégoriel.
 
- Les elements non definis ne sont pas des categories. La sortie par defaut est un tableau de cellules de chaines de caracteres.
+ Les éléments non définis ne sont pas des catégories. La sortie par défaut est un tableau de cellules de chaînes de caractères.
 
 
 == Exemples
 
-Retourner les noms de categories.
+Retourner les noms de catégories.
 
 ``````matlab
 A = categorical({'red','blue','red'}); names = categories(A)

@@ -1,6 +1,6 @@
 # ddensd
 
-Resout des equations a retard neutres.
+Résout des équations a retard neutres.
 
 ## 📝 Syntaxe
 
@@ -10,20 +10,20 @@ Resout des equations a retard neutres.
 ## 📄 Description
 
 
-<b>ddensd</b> resout des equations a retard neutres. La fonction derivee est appelee comme <b>f(t,y,z,zp)</b>, avec les etats et pentes retardes. 
+<b>ddensd</b> résout des équations a retard neutres. La fonction dérivée est appelée comme <b>f(t,y,z,zp)</b>, avec les états et pentes retardes. 
 
-| Element | Details | 
+| Élément | Détails | 
 | --- | --- | 
-| Type de retard | Retards neutres avec etats et pentes retardes. | 
+| Type de retard | Retards neutres avec états et pentes retardes. | 
 | Callback | **f(t,y,z,zp)** | 
-| Historique | Scalaire, vecteur, structure de solution ou fonction selon la forme appelee. | 
+| Historique | Scalaire, vecteur, structure de solution ou fonction selon la forme appelée. | 
 | Solution | Structure **sol** avec **x**, **y**, **yp**, **solver** et interpolation par **deval**. | 
 
 
 
 ## 💡 Exemple
 
-Exemple complet des fonctionnalites DDE et BVP ajoutees.
+Exemple complet des fonctionnalités DDE et BVP ajoutées.
 
 ```matlab
 rootPath = modulepath('ode_solvers', 'root');

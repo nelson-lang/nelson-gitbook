@@ -2,7 +2,7 @@
 
 = timeseries.rdivide <time:8_timeseries.timeseries.rdivide>
 
-Division droite element par element des donnees timeseries.
+Division droite élément par élément des données timeseries.
 
 == Syntaxe
 
@@ -16,11 +16,11 @@ Division droite element par element des donnees timeseries.
 
 == Argument de sortie
 
-/ tsOut: Objet timeseries resultant.
+/ tsOut: Objet timeseries résultant.
 
 == Description
 
-#strong[rdivide]; Divise les valeurs de donnees element par element et preserve l'axe temporel d'une entree timeseries.
+#strong[rdivide]; Divise les valeurs de données élément par élément et préserve l'axe temporel d'une entrée timeseries.
 
 
 == Exemple

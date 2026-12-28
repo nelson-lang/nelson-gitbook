@@ -1,6 +1,6 @@
 # timeseries.resample
 
-Reechantillonne un objet timeseries a de nouveaux temps.
+Rééchantillonne un objet timeseries a de nouveaux temps.
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Reechantillonne un objet timeseries a de nouveaux temps.
 
 ## 📥 Argument d'entrée
 
-- ts - Objet timeseries en entree.
-- newTime - Nouveaux temps d'echantillon.
-- method - Methode d'interpolation optionnelle : linear, zoh ou nearest.
+- ts - Objet timeseries en entrée.
+- newTime - Nouveaux temps d'échantillon.
+- method - Méthode d'interpolation optionnelle : linear, zoh ou nearest.
 
 ## 📤 Argument de sortie
 
-- tsOut - Objet timeseries reechantillonne en sortie.
+- tsOut - Objet timeseries rééchantillonne en sortie.
 
 ## 📄 Description
 
 
-<b>resample</b> Interpole les donnees sur un nouveau vecteur de temps et met a jour Time en preservant les metadonnees.
+<b>resample</b> Interpole les données sur un nouveau vecteur de temps et met à jour Time en préservant les métadonnées.
 
 ## 💡 Exemple
 

@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= counterLimited <nflow_blocks:source.counterLimited>
+= CounterLimited <nflow_blocks:source.CounterLimited>
 
 
-#block-icon(image("counterLimited.svg"))
+#block-icon(image("CounterLimited.svg"))
 
 Up-counter that wraps back to 0 once it reaches UpperLimit.
 
 == Syntax
 
-- #raw("Block type: counterLimited");
+- #raw("Block type: CounterLimited");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Up-counter that wraps back to 0 once it reaches UpperLimit.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Source], 
-  [Type], [#raw("counterLimited");], 
+  [Type], [#raw("CounterLimited");], 
   [Label], [Counter Limited], 
 )
   #strong[Description];
@@ -64,7 +64,7 @@ Up-counter that wraps back to 0 once it reaches UpperLimit.
 
 #table(
   columns: 2,
-  [Block type], [counterLimited], 
+  [Block type], [CounterLimited], 
   [Family], [Source], 
   [Rendered size], [80 x 80], 
   [Phases], [INIT, OUTPUT, UPDATE], 
@@ -89,7 +89,7 @@ Up-counter that wraps back to 0 once it reaches UpperLimit.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/source/counterLimited.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/source/CounterLimited.cpp", title: "Runtime")
 
 
 == Example
@@ -97,7 +97,7 @@ Up-counter that wraps back to 0 once it reaches UpperLimit.
 A counter limited to 3 cycles 0,1,2,3,0,1,...
 
 ``````matlab
-d.blocks={ struct('id','c','type','counterLimited','inputs',0,'outputs',1,'params',struct('UpperLimit',3)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','CounterLimited','inputs',0,'outputs',1,'params',struct('UpperLimit',3)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=1.0; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -106,7 +106,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == See also
 
-#nlink(<nflow_blocks:source.counterFreeRunning>)[counterFreeRunning];.
+#nlink(<nflow_blocks:source.CounterFree-Running>)[CounterFree-Running];.
 
 == History
 

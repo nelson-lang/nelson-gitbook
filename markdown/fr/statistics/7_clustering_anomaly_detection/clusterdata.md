@@ -1,6 +1,6 @@
 # clusterdata
 
-Regrouper les observations depuis les donnees.
+Regrouper les observations depuis les données.
 
 ## 📝 Syntaxe
 
@@ -12,9 +12,9 @@ Regrouper les observations depuis les donnees.
 ## 📄 Description
 
 
-<b>clusterdata</b> regroupe les lignes de <b>X</b> en construisant un arbre hierarchique puis en le coupant en classes. 
+<b>clusterdata</b> regroupe les lignes de <b>X</b> en construisant un arbre hiérarchique puis en le coupant en classes. 
 
-Cette version prend en charge le critere distance avec MaxClust ou Cutoff. Les options Linkage et Distance sont transmises a <b>linkage</b>.
+Cette version prend en charge le critère distance avec MaxClust ou Cutoff. Les options Linkage et Distance sont transmises à <b>linkage</b>.
 
 ## 💡 Exemple
 

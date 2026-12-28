@@ -10,7 +10,7 @@
     <p>Il fournit également des utilitaires pour organiser les boîtes à outils définies par l'utilisateur, gérer les gateways et garantir que les dépendances sont correctement chargées.</p>
     <p>Ce cadre simplifie la distribution, l'intégration et la maintenance des modules, formant l'épine dorsale de l'architecture modulaire de Nelson.</p>
   </chapter_description>
-      <keyword name="addgateway" link="addgateway.html" description="Ajoute dynamiquement des builtins au moment de l'execution."/>
+      <keyword name="addgateway" link="addgateway.html" description="Ajoute dynamiquement des builtins au moment de l'exécution."/>
       <keyword name="addmodule" link="addmodule.html" description="Ajouter un module à Nelson."/>
       <keyword name="deploytool" link="deploytool.html" description="Ouvrir l'éditeur de projet d'application autonome."/>
       <keyword name="deploytool" link="deploytool.html" description="Ouvrir l'éditeur de projet d'application autonome." alias="true"/>
@@ -19,11 +19,11 @@
       <keyword name="ismodule" link="ismodule.html" description="Vérifie si un module est chargé."/>
       <keyword name="module.json" link="module-json.html" description="Description du fichier module.json"/>
       <keyword name="modulepath" link="modulepath.html" description="Renvoie le chemin d'un module."/>
-      <keyword name="ncc" link="ncc.html" description="Construire un executable natif a partir d'une application Nelson."/>
+      <keyword name="ncc" link="ncc.html" description="Construire un exécutable natif à partir d'une application Nelson."/>
       <keyword name="nmm" link="nmm.html" description="Gestionnaire de modules Nelson."/>
       <keyword name="nmm_build_help" link="nmm_build_help.html" description="fonction d'aide pour générer l'aide d'un module externe"/>
       <keyword name="nmm_build_loader" link="nmm_build_loader.html" description="fonction d'aide pour générer le loader principal (loader.m) d'un module externe"/>
-      <keyword name="nmm init" link="nmm_init.html" description="Genere un manifeste module.json valide."/>
+      <keyword name="nmm init" link="nmm_init.html" description="Génère un manifeste module.json valide."/>
       <keyword name="removegateway" link="removegateway.html" description="Supprime dynamiquement un builtin au moment de l'exécution."/>
       <keyword name="removemodule" link="removemodule.html" description="Supprime un module de Nelson."/>
       <keyword name="requiremodule" link="requiremodule.html" description="Renvoie une erreur si le module n'est pas chargé dans Nelson."/>

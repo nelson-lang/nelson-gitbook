@@ -1,14 +1,14 @@
-# reshape
+# Reshape
 
 
 <p align="center">
-<img src="reshape.svg" width="72"/>
+<img src="Reshape.svg" width="72"/>
 </p>
 Modifie les dimensions d'un signal sans changer ses valeurs.
 
 ## 📝 Syntaxe
 
-- Type de bloc : reshape
+- Type de bloc : Reshape
 
 ## 📄 Description
 
@@ -19,12 +19,12 @@ L'entrée et la sortie doivent contenir le même nombre d'éléments. Une diffé
 
 <b>Extended Capabilities</b> 
 
-<b>Implementation Sources</b> 
+<b>Implémentation Sources</b> 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/routing/reshape.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/routing/Reshape.cpp`
 

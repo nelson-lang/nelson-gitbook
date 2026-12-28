@@ -10,16 +10,16 @@ Renvoie un sous-ensemble timeseries par indice.
 
 == Argument d'entrée
 
-/ ts: Objet timeseries en entree.
-/ indices: Indices d'echantillons a conserver.
+/ ts: Objet timeseries en entrée.
+/ indices: Indices d'échantillons à conserver.
 
 == Argument de sortie
 
-/ tsOut: Sous-ensemble timeseries avec les echantillons selectionnes.
+/ tsOut: Sous-ensemble timeseries avec les échantillons sélectionnés.
 
 == Description
 
-#strong[getsamples]; Selectionne des echantillons et preserve les evenements et les metadonnees.
+#strong[getsamples]; Sélectionne des échantillons et préserve les événements et les métadonnées.
 
 
 == Exemple

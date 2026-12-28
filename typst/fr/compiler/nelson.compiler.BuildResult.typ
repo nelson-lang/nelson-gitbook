@@ -2,7 +2,7 @@
 
 = nelson.compiler.BuildResult <compiler:nelson.compiler.BuildResult>
 
-Consulter le resultat d'une construction applicative.
+Consulter le résultat d'une construction applicative.
 
 == Syntaxe
 
@@ -13,32 +13,32 @@ Consulter le resultat d'une construction applicative.
 
 == Argument d'entrée
 
-/ report: Structure scalaire contenant Executable, RuntimeDirectory, DependencyPlan, RuntimePlan, Manifest et SHA256.
+/ report: Structure scalaire contenant Exécutable, RuntimeDirectory, DependencyPlan, RuntimePlan, Manifest et SHA256.
 / options: Objet scalaire nelson.compiler.BuildOptions.
 
 == Argument de sortie
 
-/ result: Resultat scalaire avec proprietes en lecture seule.
+/ result: Résultat scalaire avec propriétés en lecture seule.
 
 == Description
 
-Obtenir normalement ce resultat avec #strong[ncc(options)]; ou #strong[nelson.compiler.build(options)];. Le constructeur encapsule un rapport existant : il ne construit rien, ne verifie pas les fichiers et n'authentifie pas leur contenu.
+Obtenir normalement ce résultat avec #strong[ncc(options)]; ou #strong[nelson.compiler.build(options)];. Le constructeur encapsule un rapport existant : il ne construit rien, ne vérifie pas les fichiers et n'authentifie pas leur contenu.
 
  #strong[BuildType]; : standaloneApplication, ou standaloneWindowsApplication lorsque options.NoConsole vaut true.
 
- #strong[Files]; : cellule de chemins a distribuer, contenant Executable et, en mode bundled, RuntimeDirectory. Ce n'est ni un inventaire recursif ni un installateur.
+ #strong[Files]; : cellule de chemins à distribuer, contenant Exécutable et, en mode bundled, RuntimeDirectory. Ce n'est ni un inventaire récursif ni un installateur.
 
- #strong[Executable]; : chemin absolu de l'executable natif. #strong[RuntimeDirectory]; : dossier runtime voisin, ou vide en mode installed. Deplacer ensemble l'executable bundled et son dossier runtime sans les renommer.
+ #strong[Exécutable]; : chemin absolu de l'exécutable natif. #strong[RuntimeDirectory]; : dossier runtime voisin, ou vide en mode installed. Déplacer ensemble l'exécutable bundled et son dossier runtime sans les renommer.
 
- #strong[Options]; : copie valeur de la configuration. Les modifications ulterieures des options de l'appelant ne modifient pas le resultat.
+ #strong[Options]; : copie valeur de la configuration. Les modifications ultérieures des options de l'appelant ne modifient pas le résultat.
 
- #strong[DependencyPlan]; : analyse des dependances applicatives resolues. #strong[RuntimePlan]; : besoins du runtime et inventaire des fichiers selectionnes en mode bundled. Ces informations permettent de comprendre les modules et fichiers inclus.
+ #strong[DependencyPlan]; : analyse des dépendances applicatives résolues. #strong[RuntimePlan]; : besoins du runtime et inventaire des fichiers sélectionnés en mode bundled. Ces informations permettent de comprendre les modules et fichiers inclus.
 
- #strong[Manifest]; : manifeste applicatif embarque decrivant les entrees de l'archive et les besoins du runtime. #strong[SHA256]; : empreinte de l'executable produit, pas une signature d'editeur.
+ #strong[Manifest]; : manifeste applicatif embarque décrivant les entrées de l'archive et les besoins du runtime. #strong[SHA256]; : empreinte de l'exécutable produit, pas une signature d'éditeur.
 
- #strong[struct(result)]; convertit le resultat en structure scalaire, y compris Options. Le rapport peut contenir des chemins absolus de la machine de construction ; les examiner avant publication. Ce resultat decrit le paquet applicatif actuel, pas un installateur.
+ #strong[struct(result)]; convertit le résultat en structure scalaire, y compris Options. Le rapport peut contenir des chemins absolus de la machine de construction ; les examiner avant publication. Ce résultat décrit le paquet applicatif actuel, pas un installateur.
 
- Lorsque Options.EmbedArchive vaut false, Files contient aussi l'archive .nca entre l'executable et l'eventuel dossier runtime. SHA256 reste l'empreinte de l'executable ; l'integrite de l'archive est verifiee au lancement.
+ Lorsque Options.EmbedArchive vaut false, Files contient aussi l'archive .nca entre l'exécutable et l'éventuel dossier runtime. SHA256 reste l'empreinte de l'exécutable ; l'intégrité de l'archive est vérifiée au lancement.
 
 
 == Exemple

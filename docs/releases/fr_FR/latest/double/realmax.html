@@ -26,7 +26,22 @@
 <pre class="syntax-block"><code class="language-matlab">R = realmax()
 R = realmax('double')
 R = realmax('single')
+R = realmax('like', p)
 </code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">p</td>
+<td>un tableau dont la classe, la complexité et le caractère creux sont repris par le résultat.</td>
+</tr>
+</table>
 </div>
 <div class="section">
 <div class="section-title">
@@ -48,6 +63,7 @@ R = realmax('single')
 <div>
     <p>
       <b>realmax</b> renvoie le plus grand nombre flottant positif.</p>
+    <p><b>realmax('like', p)</b> renvoie la valeur pour la classe de <b>p</b> ; un <b>p</b> complexe ou creux donne un résultat complexe ou creux.</p>
   </div>
 </div>
 <div class="section">
@@ -76,6 +92,10 @@ realmax('single')</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>forme 'like' ajoutée.</td>
 </tr>
 </table>
 </div>

@@ -14,7 +14,7 @@ Estimation de la norme 2
 == Argument d'entrée
 
 / A: Matrice d'entrée
-/ tolerance: tolerance relative d'erreur, scalaire fini positif ou nul.
+/ tolerance: tolérance relative d'erreur, scalaire fini positif ou nul.
 
 == Argument de sortie
 
@@ -25,7 +25,7 @@ Estimation de la norme 2
 
 #strong[nrm \= normest(A)]; renvoie une estimation de la norme 2 de la matrice#strong[A];.
 
- Les matrices sparse double, sparse single, sparse double complexes et sparse single complexes sont prises en charge. Une tolerance vide utilise l'estimation initiale par somme des colonnes, et une tolerance non vide controle l'arret de l'iteration de puissance.
+ Les matrices sparse double, sparse single, sparse double complexes et sparse single complexes sont prises en charge. Une tolérance vide utilise l'estimation initiale par somme des colonnes, et une tolérance non vide contrôle l'arrêt de l'itération de puissance.
 
 
 == Exemple
@@ -55,7 +55,7 @@ norm(M)
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
-  [2.0.0], [prise en charge des entrees sparse single et sparse single complexes, y compris les valeurs nulles stockees; validation de tolerance renforcee.],
+  [2.0.0], [prise en charge des entrées sparse single et sparse single complexes, y compris les valeurs nulles stockées; validation de tolérance renforcée.],
 )
 
 // Auteur: Allan CORNET

@@ -206,15 +206,16 @@ Stateful continuous-time blocks updated with the simulation step.
 
 ### Functions
 
+- [Derivative](continuous/Derivative.md) - Estimates the time derivative of an input.
+- [Integrator](continuous/Integrator.md) - Integrates the input over time with optional clamps.
+- [PID1dof](continuous/PID1dof.md) - The PID controller of the de facto standard, continuous-time or discrete-time, with output limits and anti-windup.
+- [StateSpace](continuous/StateSpace.md) - Implements a scalar continuous state-space model.
+- [TransferFcn](continuous/TransferFcn.md) - Implements a continuous transfer function approximation.
+- [TransportDelay](continuous/TransportDelay.md) - Delays a signal with a circular buffer.
+- [ZeroPole](continuous/ZeroPole.md) - Continuous transfer function given by its zeros, poles and gain.
 - [constraint](continuous/constraint.md) - Algebraic (differential-algebraic) constraint state solved by the DAE solver.
-- [delay](continuous/delay.md) - Delays a signal with a circular buffer.
-- [derivative](continuous/derivative.md) - Estimates the time derivative of an input.
 - [hpf](continuous/hpf.md) - Applies a first-order high-pass filter.
-- [integrator](continuous/integrator.md) - Integrates the input over time with optional clamps.
 - [lpf](continuous/lpf.md) - Applies a first-order low-pass filter.
-- [pid](continuous/pid.md) - Implements a scalar PID controller with output limits.
-- [stateSpace](continuous/stateSpace.md) - Implements a scalar continuous state-space model.
-- [tf](continuous/tf.md) - Implements a continuous transfer function approximation.
 
 ## Dashboard blocks
 
@@ -226,26 +227,26 @@ Interactive dashboard widgets that bind to signals and parameters to observe or 
 
 ### Functions
 
-- [dashboardCallbackButton](dashboard/dashboardCallbackButton.md) - Runs a callback and writes a value when clicked.
-- [dashboardCheckBox](dashboard/dashboardCheckBox.md) - Toggles a bound parameter between two values with a check box.
-- [dashboardComboBox](dashboard/dashboardComboBox.md) - Selects one of several values from a drop-down list.
-- [dashboardDisplay](dashboard/dashboardDisplay.md) - Shows the current value of a bound signal as formatted text.
-- [dashboardEdit](dashboard/dashboardEdit.md) - Lets you type a value that is written to a bound parameter.
-- [dashboardGauge](dashboard/dashboardGauge.md) - Displays a bound signal as a needle on a circular scale.
-- [dashboardHalfGauge](dashboard/dashboardHalfGauge.md) - Displays a bound signal on a 180-degree semicircular scale.
-- [dashboardKnob](dashboard/dashboardKnob.md) - Sets a bound parameter by turning a rotary knob.
-- [dashboardLamp](dashboard/dashboardLamp.md) - Shows a colored indicator that changes with a bound signal.
-- [dashboardLinearGauge](dashboard/dashboardLinearGauge.md) - Displays a bound signal on a straight linear scale.
-- [dashboardMultiStateImage](dashboard/dashboardMultiStateImage.md) - Shows one of several images selected by a bound signal.
-- [dashboardPushButton](dashboard/dashboardPushButton.md) - Writes a value to a bound parameter while pressed or toggled.
-- [dashboardQuarterGauge](dashboard/dashboardQuarterGauge.md) - Displays a bound signal on a 90-degree quarter scale.
-- [dashboardRadioButton](dashboard/dashboardRadioButton.md) - Selects one of several values with a group of radio buttons.
-- [dashboardRockerSwitch](dashboard/dashboardRockerSwitch.md) - Toggles a bound parameter between two states with a rocker.
-- [dashboardRotarySwitch](dashboard/dashboardRotarySwitch.md) - Selects one of several states with a rotary selector.
-- [dashboardScope](dashboard/dashboardScope.md) - Plots bound signals against simulation time on a multi-channel scope.
-- [dashboardSlider](dashboard/dashboardSlider.md) - Sets a bound parameter by dragging a linear slider.
-- [dashboardSliderSwitch](dashboard/dashboardSliderSwitch.md) - Toggles a bound parameter between two states with a sliding switch.
-- [dashboardToggleSwitch](dashboard/dashboardToggleSwitch.md) - Toggles a bound parameter between two states with a toggle switch.
+- [CallbackButton](dashboard/CallbackButton.md) - Runs a callback and writes a value when clicked.
+- [CheckBox](dashboard/CheckBox.md) - Toggles a bound parameter between two values with a check box.
+- [ComboBox](dashboard/ComboBox.md) - Selects one of several values from a drop-down list.
+- [DashboardDisplay](dashboard/DashboardDisplay.md) - Shows the current value of a bound signal as formatted text.
+- [DashboardScope](dashboard/DashboardScope.md) - Plots bound signals against simulation time on a multi-channel scope.
+- [Edit](dashboard/Edit.md) - Lets you type a value that is written to a bound parameter.
+- [Gauge](dashboard/Gauge.md) - Displays a bound signal as a needle on a circular scale.
+- [HalfGauge](dashboard/HalfGauge.md) - Displays a bound signal on a 180-degree semicircular scale.
+- [Knob](dashboard/Knob.md) - Sets a bound parameter by turning a rotary knob.
+- [Lamp](dashboard/Lamp.md) - Shows a colored indicator that changes with a bound signal.
+- [LinearGauge](dashboard/LinearGauge.md) - Displays a bound signal on a straight linear scale.
+- [MultiStateImage](dashboard/MultiStateImage.md) - Shows one of several images selected by a bound signal.
+- [PushButton](dashboard/PushButton.md) - Writes a value to a bound parameter while pressed or toggled.
+- [QuarterGauge](dashboard/QuarterGauge.md) - Displays a bound signal on a 90-degree quarter scale.
+- [RadioButton](dashboard/RadioButton.md) - Selects one of several values with a group of radio buttons.
+- [RockerSwitch](dashboard/RockerSwitch.md) - Toggles a bound parameter between two states with a rocker.
+- [RotarySwitch](dashboard/RotarySwitch.md) - Selects one of several states with a rotary selector.
+- [Slider](dashboard/Slider.md) - Sets a bound parameter by dragging a linear slider.
+- [SliderSwitch](dashboard/SliderSwitch.md) - Toggles a bound parameter between two states with a sliding switch.
+- [ToggleSwitch](dashboard/ToggleSwitch.md) - Toggles a bound parameter between two states with a toggle switch.
 
 ## Discrete blocks
 
@@ -257,19 +258,26 @@ Sampled blocks that store values, histories, or discrete states.
 
 ### Functions
 
-- [ddelay](discrete/ddelay.md) - Delays a sampled signal by an integer number of steps.
-- [detectChange](discrete/detectChange.md) - Outputs 1 on any step where the input differs from the previous step.
-- [detectDecrease](discrete/detectDecrease.md) - Outputs 1 when the input strictly decreases from the previous step.
-- [detectIncrease](discrete/detectIncrease.md) - Outputs 1 when the input strictly increases from the previous step.
-- [difference](discrete/difference.md) - Outputs the difference from the previous input.
-- [dstateSpace](discrete/dstateSpace.md) - Implements a scalar discrete state-space model.
-- [dtf](discrete/dtf.md) - Implements a discrete transfer function.
-- [fallingEdge](discrete/fallingEdge.md) - Outputs 1 on the step where the input crosses from >= 0 to < 0.
+- [Delay](discrete/Delay.md) - Delays a sampled signal by an integer number of samples.
+- [DetectChange](discrete/DetectChange.md) - Outputs 1 on any step where the input differs from the previous step.
+- [DetectDecrease](discrete/DetectDecrease.md) - Outputs 1 when the input strictly decreases from the previous step.
+- [DetectFallNegative](discrete/DetectFallNegative.md) - Outputs 1 on the step where the input crosses from >= 0 to < 0.
+- [DetectIncrease](discrete/DetectIncrease.md) - Outputs 1 when the input strictly increases from the previous step.
+- [DetectRisePositive](discrete/DetectRisePositive.md) - Outputs 1 on the step where the input crosses from <= 0 to > 0.
+- [Difference](discrete/Difference.md) - Outputs the difference from the previous input.
+- [DiscreteDerivative](discrete/DiscreteDerivative.md) - Discrete-time derivative: y(k) = K u(k)/Ts - K u(k-1)/Ts.
+- [DiscreteFilter](discrete/DiscreteFilter.md) - Discrete filter with numerator and denominator in ascending powers of z^-1.
+- [DiscreteFir](discrete/DiscreteFir.md) - Finite impulse response filter: y(k) = h0 u(k) + h1 u(k-1) + ... + hn u(k-n).
+- [DiscreteIntegrator](discrete/DiscreteIntegrator.md) - Integrates or accumulates a signal in discrete time.
+- [DiscreteStateSpace](discrete/DiscreteStateSpace.md) - Implements a scalar discrete state-space model.
+- [DiscreteTransferFcn](discrete/DiscreteTransferFcn.md) - Implements a discrete transfer function.
+- [DiscreteZeroPole](discrete/DiscreteZeroPole.md) - Discrete transfer function given by its zeros, poles and gain.
+- [Memory](discrete/Memory.md) - Outputs its input from the previous major step.
+- [RateTransition](discrete/RateTransition.md) - Resamples a signal at its own sample time (zero-order hold).
+- [TappedDelayLine](discrete/TappedDelayLine.md) - Outputs the last N samples of a scalar signal as a vector.
+- [UnitDelay](discrete/UnitDelay.md) - Delays the input by one update.
+- [ZeroOrderHold](discrete/ZeroOrderHold.md) - Samples an input and holds the last sampled value.
 - [foh](discrete/foh.md) - First-order hold for sampled input values.
-- [rateTransition](discrete/rateTransition.md) - Resamples a signal at its own sample time (zero-order hold).
-- [risingEdge](discrete/risingEdge.md) - Outputs 1 on the step where the input crosses from <= 0 to > 0.
-- [unitDelay](discrete/unitDelay.md) - Delays the input by one update.
-- [zoh](discrete/zoh.md) - Samples an input and holds the last sampled value.
 
 ## FMI and Modelica blocks
 
@@ -295,24 +303,20 @@ Boolean and comparison blocks for numeric signals.
 
 ### Functions
 
-- [and](logic/and.md) - Outputs the logical AND of two inputs.
-- [bitClear](logic/bitClear.md) - Clears the bit at position BitIndex of the integer input to 0.
-- [bitSet](logic/bitSet.md) - Sets the bit at position BitIndex of the integer input to 1.
-- [bitwiseOperator](logic/bitwiseOperator.md) - Bit-wise AND/OR/XOR/NAND/NOR/NOT of the input against a constant BitMask.
-- [combinatorialLogic](logic/combinatorialLogic.md) - Truth-table lookup: an N-bit input vector indexes a 2^N-entry TruthTable.
-- [compareToConstant](logic/compareToConstant.md) - Compares one input to a constant threshold.
-- [compareToZero](logic/compareToZero.md) - Compares one input to zero.
-- [extractBits](logic/extractBits.md) - Extracts NumBitsToExtract bits starting at StartBit, right-aligned.
-- [if](logic/if.md) - Selects an action output from a boolean expression over the inputs.
-- [intervalTest](logic/intervalTest.md) - Outputs 1 when the input lies within [LowerLimit, UpperLimit], else 0.
-- [intervalTestDynamic](logic/intervalTestDynamic.md) - Like intervalTest but the bounds come from input ports (lo, u, up).
-- [logicalOperator](logic/logicalOperator.md) - Configurable logical AND/OR/NAND/NOR/XOR/XNOR/NOT of the inputs.
-- [not](logic/not.md) - Outputs the logical negation of one input.
-- [or](logic/or.md) - Outputs the logical OR of two inputs.
-- [relationalOperator](logic/relationalOperator.md) - Compares two input signals.
-- [shiftArithmetic](logic/shiftArithmetic.md) - Arithmetic bit shift left/right by ShiftNumber (signed 64-bit).
-- [switchCase](logic/switchCase.md) - Routes an integer control to one of several action outputs.
-- [xor](logic/xor.md) - Outputs the logical exclusive OR of two inputs.
+- [ArithShift](logic/ArithShift.md) - Arithmetic bit shift left/right by ShiftNumber (signed 64-bit).
+- [BitClear](logic/BitClear.md) - Clears the bit at position BitIndex of the integer input to 0.
+- [BitSet](logic/BitSet.md) - Sets the bit at position BitIndex of the integer input to 1.
+- [BitwiseOperator](logic/BitwiseOperator.md) - Bit-wise AND/OR/XOR/NAND/NOR/NOT of the input against a constant BitMask.
+- [CombinatorialLogic](logic/CombinatorialLogic.md) - Truth-table lookup: an N-bit input vector indexes a 2^N-entry TruthTable.
+- [CompareToConstant](logic/CompareToConstant.md) - Compares one input to a constant.
+- [CompareToZero](logic/CompareToZero.md) - Compares one input to zero.
+- [ExtractBits](logic/ExtractBits.md) - Extracts NumBitsToExtract bits starting at StartBit, right-aligned.
+- [If](logic/If.md) - Selects an action output from a boolean expression over the inputs.
+- [IntervalTest](logic/IntervalTest.md) - Outputs 1 when the input lies within [LowerLimit, UpperLimit], else 0.
+- [IntervalTestDynamic](logic/IntervalTestDynamic.md) - Like IntervalTest but the bounds come from input ports (lo, u, up).
+- [Logic](logic/Logic.md) - Configurable logical AND/OR/NAND/NOR/XOR/NXOR/NOT of the inputs.
+- [RelationalOperator](logic/RelationalOperator.md) - Compares two input signals.
+- [SwitchCase](logic/SwitchCase.md) - Routes an integer control to one of several action outputs.
 
 ## Lookup Tables
 
@@ -324,13 +328,11 @@ Interpolated and direct lookup-table blocks (1-D, 2-D, n-D and direct).
 
 ### Functions
 
-- [directLookup](lookup/directLookup.md) - Direct (n-D) lookup table without interpolation.
-- [interpolationPrelookup](lookup/interpolationPrelookup.md) - Interpolates a static Table from a prelookup [k, f] pair.
-- [lookup1D](lookup/lookup1D.md) - 1-D interpolated lookup table.
-- [lookup2D](lookup/lookup2D.md) - 2-D interpolated lookup table.
-- [lookupDynamic](lookup/lookupDynamic.md) - 1-D interpolated lookup with breakpoints and table taken from input ports.
-- [lookupND](lookup/lookupND.md) - n-D interpolated lookup table.
-- [prelookup](lookup/prelookup.md) - Computes the interval index k and fraction f for a shared breakpoint search.
+- [Interpolation_n-D](lookup/Interpolation_n-D.md) - Interpolates a static Table from a PreLookup [k, f] pair.
+- [LookupNDDirect](lookup/LookupNDDirect.md) - Direct (n-D) lookup table without interpolation.
+- [LookupTableDynamic](lookup/LookupTableDynamic.md) - 1-D interpolated lookup with breakpoints and table taken from input ports.
+- [Lookup_n-D](lookup/Lookup_n-D.md) - n-D lookup table: interpolation of a static table at one coordinate per dimension.
+- [PreLookup](lookup/PreLookup.md) - Computes the interval index k and fraction f for a shared breakpoint search.
 
 ## Math blocks
 
@@ -342,33 +344,29 @@ Algebraic scalar math operations.
 
 ### Functions
 
-- [abs](math/abs.md) - Outputs the absolute value of its input.
-- [atan2](math/atan2.md) - Four-quadrant arctangent of the two inputs.
-- [bias](math/bias.md) - Adds a constant bias to the input.
-- [complexToMagnitudeAngle](math/complexToMagnitudeAngle.md) - Outputs the magnitude and angle of a complex signal.
-- [complexToRealImag](math/complexToRealImag.md) - Splits a complex signal into real and imaginary outputs.
-- [conjugate](math/conjugate.md) - Complex conjugate of the input signal.
+- [Abs](math/Abs.md) - Outputs the absolute value of its input.
+- [Bias](math/Bias.md) - Adds a constant bias to the input.
+- [Cart2Polar](math/Cart2Polar.md) - Converts Cartesian coordinates to polar coordinates.
+- [ComplexToMagnitudeAngle](math/ComplexToMagnitudeAngle.md) - Outputs the magnitude and angle of a complex signal.
+- [ComplexToRealImag](math/ComplexToRealImag.md) - Splits a complex signal into real and imaginary outputs.
+- [DotProduct](math/DotProduct.md) - Dot product of two vector inputs.
+- [Gain](math/Gain.md) - Multiplies the input by a scalar or vector gain, element by element.
+- [MagnitudeAngleToComplex](math/MagnitudeAngleToComplex.md) - Builds a complex signal from magnitude and angle inputs.
+- [Math](math/Math.md) - Mathematical function of the input.
+- [MinMax](math/MinMax.md) - Minimum or maximum of the inputs, or of the elements of one input.
+- [Polar2Cart](math/Polar2Cart.md) - Converts polar coordinates to Cartesian coordinates.
+- [Polyval](math/Polyval.md) - Evaluates a polynomial with constant Coefficients (highest power first).
+- [Product](math/Product.md) - Multiplies connected inputs.
+- [RealImagToComplex](math/RealImagToComplex.md) - Builds a complex signal from real and imaginary inputs.
+- [Rounding](math/Rounding.md) - Rounds the input to an integer value.
+- [Signum](math/Signum.md) - Signum of the input (-1, 0 or +1).
+- [Sqrt](math/Sqrt.md) - Square-root family of the input.
+- [Sum](math/Sum.md) - Adds connected inputs with configurable signs.
+- [Trigonometry](math/Trigonometry.md) - Trigonometric function of the input.
+- [UnaryMinus](math/UnaryMinus.md) - Negates the input signal.
+- [UnitConversion](math/UnitConversion.md) - Converts a signal from one unit to another.
+- [WrapToZero](math/WrapToZero.md) - Outputs 0 when the input reaches Threshold, else passes it through.
 - [crossProduct](math/crossProduct.md) - Cross product of two 3-element vectors.
-- [divide](math/divide.md) - Divides input 1 by input 2.
-- [dotProduct](math/dotProduct.md) - Dot product of two vector inputs.
-- [gain](math/gain.md) - Multiplies the input by a scalar gain.
-- [magnitudeAngleToComplex](math/magnitudeAngleToComplex.md) - Builds a complex signal from magnitude and angle inputs.
-- [mathFunction](math/mathFunction.md) - Mathematical function of the input.
-- [matmul](math/matmul.md) - Multiplies two matrix signals or applies element-wise multiplication.
-- [max](math/max.md) - Outputs the maximum of two inputs.
-- [min](math/min.md) - Outputs the minimum of two inputs.
-- [mult](math/mult.md) - Multiplies connected inputs.
-- [negate](math/negate.md) - Negates the input signal.
-- [polynomial](math/polynomial.md) - Evaluates a polynomial with constant Coefficients (highest power first).
-- [productOfElements](math/productOfElements.md) - Product of the elements of a vector input.
-- [realImagToComplex](math/realImagToComplex.md) - Builds a complex signal from real and imaginary inputs.
-- [roundingFunction](math/roundingFunction.md) - Rounds the input to an integer value.
-- [sign](math/sign.md) - Signum of the input (-1, 0 or +1).
-- [sqrt](math/sqrt.md) - Square-root family of the input.
-- [sum](math/sum.md) - Adds connected inputs with configurable signs.
-- [sumElements](math/sumElements.md) - Sum of the elements of a vector input.
-- [trigFunction](math/trigFunction.md) - Trigonometric function of the input.
-- [wrapToZero](math/wrapToZero.md) - Outputs 0 when the input reaches Threshold, else passes it through.
 
 ## Nonlinear blocks
 
@@ -380,14 +378,17 @@ Blocks with saturation, thresholds, hysteresis, or rate limits.
 
 ### Functions
 
-- [backlash](nonlinear/backlash.md) - Models backlash with a dead band around the previous output.
-- [coulombViscousFriction](nonlinear/coulombViscousFriction.md) - Static friction: viscous term Gain*u plus signed Coulomb term Offset*sign(u).
-- [deadZone](nonlinear/deadZone.md) - Suppresses values inside a dead zone.
-- [hitCrossing](nonlinear/hitCrossing.md) - Outputs 1 on the step where the input crosses HitCrossingOffset.
-- [hysteresis](nonlinear/hysteresis.md) - Relay: latching two-threshold switch (uHigh, uLow, yHigh, yLow).
-- [quantizer](nonlinear/quantizer.md) - Rounds the input to the nearest interval.
-- [rate](nonlinear/rate.md) - Limits rising and falling signal rates.
-- [saturation](nonlinear/saturation.md) - Clamps the input between min and max.
+- [Backlash](nonlinear/Backlash.md) - Models backlash with a dead band around the previous output.
+- [CoulombicandViscousFriction](nonlinear/CoulombicandViscousFriction.md) - Static friction: viscous term Gain*u plus signed Coulomb term Offset*sign(u).
+- [DeadZone](nonlinear/DeadZone.md) - Suppresses values inside a dead zone.
+- [DeadZoneDynamic](nonlinear/DeadZoneDynamic.md) - Zero output inside a zone given by two input signals.
+- [HitCross](nonlinear/HitCross.md) - Outputs 1 on the step where the input crosses HitCrossingOffset.
+- [Quantizer](nonlinear/Quantizer.md) - Rounds the input to the nearest interval.
+- [RateLimiter](nonlinear/RateLimiter.md) - Limits rising and falling signal rates.
+- [RateLimiterDynamic](nonlinear/RateLimiterDynamic.md) - Limits the rising and falling rates of a signal to slopes given by two input signals.
+- [Relay](nonlinear/Relay.md) - Relay: latching two-threshold switch (OnSwitchValue, OffSwitchValue, OnOutputValue, OffOutputValue).
+- [Saturate](nonlinear/Saturate.md) - Clamps the input between LowerLimit and UpperLimit.
+- [SaturationDynamic](nonlinear/SaturationDynamic.md) - Bounds a signal to limits given by two input signals.
 
 ## Native plugin development
 
@@ -412,13 +413,15 @@ Blocks that consume, display, or name signals.
 
 ### Functions
 
-- [display](sink/display.md) - Stores the latest input value for display.
-- [fileSink](sink/fileSink.md) - Represents a file output sink.
-- [labelSink](sink/labelSink.md) - Names an input signal for label routing.
-- [scope](sink/scope.md) - Stores time-series samples for display.
-- [stopSimulation](sink/stopSimulation.md) - Ends the run at the end of the step where its input first becomes nonzero.
-- [terminator](sink/terminator.md) - Consumes an intentionally unused signal.
-- [toWorkspace](sink/toWorkspace.md) - Writes the input signal to a Nelson workspace variable.
+- [Assertion](sink/Assertion.md) - Checks that its input is nonzero at every step.
+- [Display](sink/Display.md) - Stores the latest input value for display.
+- [Goto](sink/Goto.md) - Sends its input signal to the From blocks with the same tag.
+- [Outport](sink/Outport.md) - Output port of a model or of a subsystem.
+- [Scope](sink/Scope.md) - Stores time-series samples for display.
+- [Stop](sink/Stop.md) - Ends the run at the end of the step where its input first becomes nonzero.
+- [Terminator](sink/Terminator.md) - Consumes an intentionally unused signal.
+- [ToFile](sink/ToFile.md) - Represents a file output sink.
+- [ToWorkspace](sink/ToWorkspace.md) - Writes the input signal to a Nelson workspace variable.
 - [xyScope](sink/xyScope.md) - Stores paired X/Y samples for display.
 - [xyzScope](sink/xyzScope.md) - Stores X/Y/Z samples for 3D display.
 
@@ -432,24 +435,42 @@ Blocks that generate signals from parameters, time, labels, or files.
 
 ### Functions
 
-- [chirp](source/chirp.md) - Generates a sine chirp from f0 to f1.
-- [clock](source/clock.md) - Outputs the current simulation time.
-- [constant](source/constant.md) - Outputs a constant numeric value.
-- [counterFreeRunning](source/counterFreeRunning.md) - Free-running up-counter, wraps modulo 2^NumBits.
-- [counterLimited](source/counterLimited.md) - Up-counter that wraps back to 0 once it reaches UpperLimit.
-- [enumeratedConstant](source/enumeratedConstant.md) - Outputs a fixed enumeration value (EnumClass documents it, Value is the number).
-- [fileSource](source/fileSource.md) - Outputs values from preloaded times and values arrays.
-- [fromWorkspace](source/fromWorkspace.md) - Reads a signal from a Nelson workspace variable.
+- [Clock](source/Clock.md) - Outputs the current simulation time.
+- [Constant](source/Constant.md) - Outputs a constant numeric value.
+- [CounterFree-Running](source/CounterFree-Running.md) - Free-running up-counter, wraps modulo 2^NumBits.
+- [CounterLimited](source/CounterLimited.md) - Up-counter that wraps back to 0 once it reaches UpperLimit.
+- [DiscretePulseGenerator](source/DiscretePulseGenerator.md) - Pulse Generator: a periodic pulse train (Amplitude, Period, Width, StartTime, Offset).
+- [EnumeratedConstant](source/EnumeratedConstant.md) - Outputs a fixed enumeration value (EnumClass documents it, Value is the number).
+- [From](source/From.md) - Reads the signal of the Goto block with the same tag.
+- [FromFile](source/FromFile.md) - Outputs values from preloaded times and values arrays.
+- [FromWorkspace](source/FromWorkspace.md) - Reads a signal from a Nelson workspace variable.
+- [Inport](source/Inport.md) - Input port of a model or of a subsystem.
+- [Ramp](source/Ramp.md) - Generates a ramp beginning at start.
+- [RepeatingSequenceInterpolated](source/RepeatingSequenceInterpolated.md) - Periodic piecewise-linear source interpolating a (TimeValues, OutValues) table.
+- [RepeatingSequenceStair](source/RepeatingSequenceStair.md) - Periodic staircase: one OutValues entry per sample, repeating.
+- [SignalGenerator](source/SignalGenerator.md) - Configurable periodic source: sine, square or sawtooth (Amplitude, Frequency).
+- [Sin](source/Sin.md) - Generates a sinusoidal signal.
+- [Step](source/Step.md) - Steps from an initial value to a final value at a given time.
+- [UniformRandomNumber](source/UniformRandomNumber.md) - Generates deterministic pseudo-random noise.
+- [chirp](source/chirp.md) - Generates a sine chirp from f1 to f2.
 - [impulse](source/impulse.md) - Outputs an impulse at a configured time.
-- [labelSource](source/labelSource.md) - Reads a signal from a matching labelSink.
-- [noise](source/noise.md) - Generates deterministic pseudo-random noise.
-- [pulse](source/pulse.md) - Pulse Generator: a periodic pulse train (Amplitude, Period, Width, StartTime, Offset).
-- [ramp](source/ramp.md) - Generates a ramp beginning at start.
-- [repeatingSequenceInterpolated](source/repeatingSequenceInterpolated.md) - Periodic piecewise-linear source interpolating a (TimeValues, OutValues) table.
-- [repeatingSequenceStair](source/repeatingSequenceStair.md) - Periodic staircase: one OutValues entry per sample, repeating.
-- [signalGenerator](source/signalGenerator.md) - Configurable periodic source: sine, square or sawtooth (Amplitude, Frequency).
-- [sine](source/sine.md) - Generates a sinusoidal signal.
-- [step](source/step.md) - Generates a unit step at stepTime.
+
+## String blocks
+
+
+    
+Blocks producing, combining, comparing and converting string signals.
+
+  
+
+### Functions
+
+- [stringCompare](string/stringCompare.md) - Compares two string signals.
+- [stringConcatenate](string/stringConcatenate.md) - Concatenates string signals.
+- [stringConstant](string/stringConstant.md) - Outputs a constant string signal.
+- [stringLength](string/stringLength.md) - Outputs the length of a string signal.
+- [stringToDouble](string/stringToDouble.md) - Converts a string signal to a double.
+- [toString](string/toString.md) - Converts a number to a string signal.
 
 ## User-Defined Function blocks
 
@@ -461,7 +482,7 @@ Blocks that evaluate user-provided expressions or Nelson functions.
 
 ### Functions
 
-- [expression](userdefined/expression.md) - Evaluates a restricted math expression of u during simulation and in generated code.
+- [Fcn](userdefined/Fcn.md) - Evaluates a restricted math expression of u during simulation and in generated code.
 - [nelsonFunction](userdefined/nelsonFunction.md) - Evaluates a Nelson function at every simulation step.
 
 ## Utility blocks
@@ -474,30 +495,34 @@ Blocks for routing, grouping, annotation, and interactive switching.
 
 ### Functions
 
-- [assignment](utility/assignment.md) - Writes elements into a signal: out = base with out[Indices] = values.
-- [busAssignment](utility/busAssignment.md) - Replaces selected members of a bus, passing the rest through unchanged.
-- [busCreator](utility/busCreator.md) - Groups heterogeneous signals (or nested buses) into one bus.
-- [busSelector](utility/busSelector.md) - Extracts members from a bus by path.
+- [Assignment](utility/Assignment.md) - Writes elements into a signal: out = base with out[Indices] = values.
+- [BusAssignment](utility/BusAssignment.md) - Replaces selected members of a bus, passing the rest through unchanged.
+- [BusCreator](utility/BusCreator.md) - Groups heterogeneous signals (or nested buses) into one bus.
+- [BusSelector](utility/BusSelector.md) - Extracts members from a bus by path.
+- [Concatenate](utility/Concatenate.md) - Concatenates input signals along a selected dimension.
+- [DataStoreMemory](utility/DataStoreMemory.md) - Declares a named memory shared without wires in its level and the levels below (initial value).
+- [DataStoreRead](utility/DataStoreRead.md) - Outputs the value of the named data store.
+- [DataStoreWrite](utility/DataStoreWrite.md) - Writes its input to the named data store.
+- [DataTypeConversion](utility/DataTypeConversion.md) - Converts a signal to a selected data type.
+- [Demux](utility/Demux.md) - Routes one input to multiple output ports.
+- [Function-CallGenerator](utility/Function-CallGenerator.md) - Drives a function-call subsystem a fixed number of times per step.
+- [InitialCondition](utility/InitialCondition.md) - Forces the output to InitialValue at the first step, then passes the input.
+- [ManualSwitch](utility/ManualSwitch.md) - Outputs one of two configured values from state.
+- [Merge](utility/Merge.md) - Recombines the outputs of mutually-exclusive conditional subsystems.
+- [MultiPortSwitch](utility/MultiPortSwitch.md) - Routes one of several data inputs to the output, selected by a control input.
+- [Mux](utility/Mux.md) - Groups multiple input routes into one output route.
+- [Reshape](utility/Reshape.md) - Changes signal dimensions without changing element values.
+- [Selector](utility/Selector.md) - Selects elements from an input signal by one-based indices.
+- [SignalConversion](utility/SignalConversion.md) - Pass-through that copies its input to its output unchanged (conversion point).
+- [SubSystem](utility/SubSystem.md) - Runs a nested block diagram as a single block.
+- [Switch](utility/Switch.md) - Passes the first or the third input, depending on the control input (Criteria, Threshold).
+- [Width](utility/Width.md) - Outputs the number of elements (width) of its input signal, as a scalar.
 - [comment](utility/comment.md) - Adds non-executed annotation text to a diagram.
-- [concatenate](utility/concatenate.md) - Concatenates input signals along a selected dimension.
-- [convert](utility/convert.md) - Converts a signal to a selected data type.
-- [dataStoreMemory](utility/dataStoreMemory.md) - Declares a named scalar memory shared across the model (initial value).
-- [dataStoreRead](utility/dataStoreRead.md) - Outputs the value of the named data store.
-- [dataStoreWrite](utility/dataStoreWrite.md) - Writes its input to the named data store.
-- [demux](utility/demux.md) - Routes one input to multiple output ports.
-- [functionCallGenerator](utility/functionCallGenerator.md) - Drives a function-call subsystem a fixed number of times per step.
 - [functionCallSplit](utility/functionCallSplit.md) - Fans one function-call out to several callees in order.
-- [initialCondition](utility/initialCondition.md) - Forces the output to InitialValue at the first step, then passes the input.
 - [iteratorCondition](utility/iteratorCondition.md) - carries the continue predicate of a While Iterator subsystem
 - [iteratorNumber](utility/iteratorNumber.md) - outputs the current iteration index inside a For/While iterator subsystem
-- [merge](utility/merge.md) - Recombines the outputs of mutually-exclusive conditional subsystems.
-- [multiportSwitch](utility/multiportSwitch.md) - Routes one of several data inputs to the output, selected by a control input.
-- [mux](utility/mux.md) - Groups multiple input routes into one output route.
-- [reshape](utility/reshape.md) - Changes signal dimensions without changing element values.
-- [selector](utility/selector.md) - Selects elements from an input signal by one-based indices.
-- [signalConversion](utility/signalConversion.md) - Pass-through that copies its input to its output unchanged (conversion point).
-- [subsystem](utility/subsystem.md) - Runs a nested block diagram as a single block.
-- [switch](utility/switch.md) - Selects between top and bottom inputs using a condition input.
-- [toggleSwitch](utility/toggleSwitch.md) - Outputs one of two configured values from state.
-- [width](utility/width.md) - Outputs the number of elements (width) of its input signal, as a scalar.
+
+## Functions
+
+- [block_names](block_names.md) - Correspondence between the former and the current block type names.
 

@@ -8,12 +8,14 @@ Renvoie le mode de lancement effectif de Nelson WebView.
 
 ## 📤 Argument de sortie
 
-- mode - <b>'webview'</b>, <b>'server'</b> ou <b>'none'</b>.
+- mode - <b>'webview'</b>, <b>'server'</b>, <b>'browser'</b> ou <b>'none'</b>.
 
 ## 📄 Description
 
 
-<b>getwebmode()</b> indique comment le bureau Nelson WebView courant a effectivement ete lance. La fonction renvoie <b>'none'</b> en dehors d'un lancement web actif.
+<b>getwebmode()</b> indique comment le bureau Nelson WebView courant a effectivement été lancé. La fonction renvoie <b>'none'</b> en dehors d'un lancement web actif. 
+
+En WebAssembly, la fonction renvoie <b>'browser'</b> dans un navigateur web et <b>'none'</b> lors d'un lancement en ligne de commande sous Node.js.
 
 ## 💡 Exemple
 

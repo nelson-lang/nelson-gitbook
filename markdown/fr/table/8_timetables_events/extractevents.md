@@ -1,6 +1,6 @@
 # extractevents
 
-Extraire une table d'evenements de lignes d'une timetable.
+Extraire une table d'événements de lignes d'une timetable.
 
 ## 📝 Syntaxe
 
@@ -11,24 +11,24 @@ Extraire une table d'evenements de lignes d'une timetable.
 
 ## 📥 Argument d'entrée
 
-- TT - Timetable d'entree.
-- rows - Lignes de <b>TT</b> : numeros de lignes, masque logique, instants (datetime ou duration), timerange ou ':'.
-- labels - Vecteur categorical avec un element par ligne de <b>TT</b> : les elements definis sont les libelles des evenements, les lignes a <undefined> ne sont pas des evenements.
-- Name, Value - <b>EventLabels</b>, <b>EventLengths</b>, <b>EventEnds</b> : valeurs (scalaire ou une par evenement) ; <b>EventLabelsVariable</b>, <b>EventLengthsVariable</b>, <b>EventEndsVariable</b> : variable de <b>TT</b> qui les contient ; <b>EventDataVariables</b> : variables de <b>TT</b> copiees dans la table d'evenements ; <b>PreserveEventVariables</b> : true pour garder ces variables dans <b>TT2</b> (false par defaut).
+- TT - Timetable d'entrée.
+- rows - Lignes de <b>TT</b> : numéros de lignes, masque logique, instants (datetime ou duration), timerange ou ':'.
+- labels - Vecteur categorical avec un élément par ligne de <b>TT</b> : les éléments définis sont les libellés des événements, les lignes a <undefined> ne sont pas des événements.
+- Name, Value - <b>EventLabels</b>, <b>EventLengths</b>, <b>EventEnds</b> : valeurs (scalaire ou une par événement) ; <b>EventLabelsVariable</b>, <b>EventLengthsVariable</b>, <b>EventEndsVariable</b> : variable de <b>TT</b> qui les contient ; <b>EventDataVariables</b> : variables de <b>TT</b> copiées dans la table d'événements ; <b>PreserveEventVariables</b> : true pour garder ces variables dans <b>TT2</b> (false par défaut).
 
 ## 📤 Argument de sortie
 
-- ET - Table d'evenements : les instants des lignes selectionnees et les variables d'evenements.
-- TT2 - Copie de <b>TT</b> sans les variables copiees dans <b>ET</b>, sauf si <b>PreserveEventVariables</b> vaut true.
+- ET - Table d'événements : les instants des lignes sélectionnées et les variables d'événements.
+- TT2 - Copie de <b>TT</b> sans les variables copiées dans <b>ET</b>, sauf si <b>PreserveEventVariables</b> vaut true.
 
 ## 📄 Description
 
 
-<b>extractevents</b> cree une table d'evenements a partir de lignes d'une timetable. Seules les variables nommees par les options sont copiees : d'abord la variable des durees ou des fins d'evenements, puis la variable des libelles, puis les variables de donnees, puis les variables creees a partir des valeurs <b>EventLabels</b>, <b>EventLengths</b> et <b>EventEnds</b>. 
+<b>extractevents</b> crée une table d'événements à partir de lignes d'une timetable. Seules les variables nommées par les options sont copiées : d'abord la variable des durées ou des fins d'événements, puis la variable des libellés, puis les variables de données, puis les variables créées à partir des valeurs <b>EventLabels</b>, <b>EventLengths</b> et <b>EventEnds</b>. 
 
-Une variable d'evenement ne peut pas aussi figurer dans <b>EventDataVariables</b>. <b>PreserveEventVariables</b> necessite au moins une option de variable et la deuxieme sortie. 
+Une variable d'événement ne peut pas aussi figurer dans <b>EventDataVariables</b>. <b>PreserveEventVariables</b> nécessite au moins une option de variable et la deuxième sortie. 
 
-Pour lire la table d'evenements attachee a une timetable, utiliser <b>TT.Properties.Events</b>.
+Pour lire la table d'événements attachée à une timetable, utiliser <b>TT.Properties.Events</b>.
 
 ## 💡 Exemples
 

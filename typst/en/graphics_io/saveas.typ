@@ -50,6 +50,17 @@ Save figure to specific file format.
   [pbm, pgm, ppm, pnm], [-], [.pbm, .pgm, .ppm, .pnm], 
   [pcx], [-], [.pcx], 
 )
+ #strong[Interactive HTML]; writes a single self-contained page that opens in a browser with no engine and no server:
+
+ 
+
+#table(
+  columns: 3,
+  [Option], [Format], [Extension], 
+  [html], [Self-contained interactive page], [.html, .htm], 
+)
+ The page inlines the figure scene and a client-side renderer. A 3D figure can be rotated and zoomed, a 2D figure panned and zoomed, and a double-click resets the view. The page is a snapshot: it shows the plotted content only, without uicontrols or callbacks, which need a running engine.
+
 
 == Example
 

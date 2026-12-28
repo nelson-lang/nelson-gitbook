@@ -19,8 +19,8 @@ Trace des variables dans des axes empiles.
 
 - tbl - une table.
 - tt - une timetable.
-- vars - variables a afficher : noms, indices numeriques, selecteur logique ou cellule de groupes.
-- X, Y - tableaux numeriques, logiques, datetime ou duration.
+- vars - variables à afficher : noms, indices numériques, sélecteur logique ou cellule de groupes.
+- X, Y - tableaux numériques, logiques, datetime ou duration.
 
 ## 📤 Argument de sortie
 
@@ -29,23 +29,23 @@ Trace des variables dans des axes empiles.
 ## 📄 Description
 
 
-<b>stackedplot</b> cree un axe par variable selectionnee et retourne un objet <b>StackedLineChart</b>. 
+<b>stackedplot</b> crée un axe par variable sélectionnée et retourne un objet <b>StackedLineChart</b>. 
 
-Pour les timetables, les temps de ligne sont utilises comme valeurs x. Pour les tables, les numeros de ligne sont utilises sauf si <b>XVariable</b> est fourni. 
+Pour les timetables, les temps de ligne sont utilisés comme valeurs x. Pour les tables, les numéros de ligne sont utilisés sauf si <b>XVariable</b> est fourni. 
 
-Plusieurs tables ou timetables peuvent etre fournies. Les variables de meme nom sont combinees dans le meme axe y par defaut. Utiliser <b>CombineMatchingNames</b> avec la valeur <b>false</b> pour placer les variables de meme nom dans des axes separes. 
+Plusieurs tables ou timetables peuvent être fournies. Les variables de même nom sont combinées dans le même axe y par défaut. Utiliser <b>CombineMatchingNames</b> avec la valeur <b>false</b> pour placer les variables de même nom dans des axes séparés. 
 
-<b>LineSpec</b> definit le style de ligne, le marqueur et la couleur pour toutes les lignes tracees. Une figure parent peut etre fournie comme premier argument. 
+<b>LineSpec</b> définit le style de ligne, le marqueur et la couleur pour toutes les lignes tracées. Une figure parent peut être fournie comme premier argument. 
 
-Utiliser des groupes de variables comme <b>{{'A','B'}, 'C'}</b> pour tracer plusieurs variables dans un meme axe empile. 
+Utiliser des groupes de variables comme <b>{{'A','B'}, 'C'}</b> pour tracer plusieurs variables dans un même axe empile. 
 
-Les variables de table non prises en charge sont ignorees. Une erreur est emise s'il ne reste aucune variable tracable. Jusqu'a 25 variables peuvent etre affichees. 
+Les variables de table non prises en charge sont ignorées. Une erreur est émise s'il ne reste aucune variable traçable. Jusqu'a 25 variables peuvent être affichées. 
 
-Voir [proprietes de stackedplot](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.stackedplot.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de stackedplot](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.stackedplot.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemples
 
-Tracer des variables selectionnees depuis une table et modifier les proprietes du graphique.
+Tracer des variables sélectionnées depuis une table et modifier les propriétés du graphique.
 
 ```matlab
 
@@ -79,7 +79,7 @@ s = stackedplot(T, {'Temperature', 'Pressure', 'Rain'}, 'XVariable', 'Time');
 s.Title = 'Weather over time';
 
 ```
-Tracer des variables groupees dans un meme axe.
+Tracer des variables groupées dans un même axe.
 
 ```matlab
 
@@ -109,7 +109,7 @@ s = stackedplot(TT);
 s.GridVisible = 'on';
 
 ```
-Tracer des tableaux numeriques.
+Tracer des tableaux numériques.
 
 ```matlab
 
@@ -120,7 +120,7 @@ s = stackedplot(X, Y, 'DisplayLabels', {'sin', 'cos', 'product'});
 s.AxesProperties(1).YScale = 'linear';
 
 ```
-Definir des proprietes de haut niveau du graphique.
+Définir des propriétés de haut niveau du graphique.
 
 ```matlab
 
@@ -138,7 +138,7 @@ s = stackedplot(T, {'Temperature', 'Rain'}, ...
 s.Color = [0 0 1];
 
 ```
-Tracer des variables correspondantes depuis deux tables dans les memes axes.
+Tracer des variables correspondantes depuis deux tables dans les mêmes axes.
 
 ```matlab
 
@@ -155,7 +155,7 @@ s = stackedplot(T1, T2, {'Temperature', 'Rain'}, '--o', ...
   'Title', 'Two stations');
 
 ```
-Placer les variables correspondantes dans des axes separes.
+Placer les variables correspondantes dans des axes séparés.
 
 ```matlab
 
@@ -168,7 +168,7 @@ s = stackedplot({T1, T2}, {'Value'}, ...
   'CombineMatchingNames', false);
 
 ```
-Creer un graphique empile dans une figure indiquee.
+Créer un graphique empile dans une figure indiquée.
 
 ```matlab
 

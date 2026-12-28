@@ -1,6 +1,6 @@
 # isa
 
-Renvoie true si une variable a la classe ou le type demande.
+Renvoie true si une variable a la classe ou le type demandé.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Renvoie true si une variable a la classe ou le type demande.
 ## 📥 Argument d'entrée
 
 - var - une variable
-- className - un nom de classe ou de type sous forme de chaine
+- className - un nom de classe ou de type sous forme de chaîne
 
 ## 📤 Argument de sortie
 
@@ -20,21 +20,21 @@ Renvoie true si une variable a la classe ou le type demande.
 
 <b>isa</b> renvoie un logique 1 quand <b>var</b> est une instance de <b>className</b>, et 0 sinon. 
 
-<b>className</b> peut etre un nom de type Nelson comme <b>double</b>, <b>cell</b>, <b>numeric</b>, <b>float</b> ou <b>integer</b>. 
+<b>className</b> peut être un nom de type Nelson comme <b>double</b>, <b>cell</b>, <b>numeric</b>, <b>float</b> ou <b>integer</b>. 
 
-Pour les objets classdef, <b>isa</b> accepte le nom de classe et les noms de superclasses supportes, y compris <b>handle</b> pour les classes handle. 
+Pour les objets classdef, <b>isa</b> accepte le nom de classe et les noms de superclasses supportés, y compris <b>handle</b> pour les classes handle. 
 
-Pour les tableaux sparse, <b>isa</b> teste la classe de valeur stockee, par exemple <b>double</b> ou <b>logical</b>. Utiliser <b>issparse</b> pour tester le stockage sparse.
+Pour les tableaux sparse, <b>isa</b> teste la classe de valeur stockée, par exemple <b>double</b> ou <b>logical</b>. Utiliser <b>issparse</b> pour tester le stockage sparse.
 
 ## 💡 Exemples
 
-Tester un type numerique.
+Tester un type numérique.
 
 ```matlab
 A = 3;
 res = isa(A, 'double')
 ```
-Tester la classe de valeur stockee d'un tableau sparse.
+Tester la classe de valeur stockée d'un tableau sparse.
 
 ```matlab
 S = sparse([2 0 3]);
@@ -66,7 +66,7 @@ delete(obj)
 | ------- | --------------- |
 | 1.0.0   | version initiale |
 | 2.0.0   | support des objets classdef documente |
-| 2.0.0   | les tableaux sparse sont testes par classe de valeur stockee |
+| 2.0.0   | les tableaux sparse sont testés par classe de valeur stockée |
 
 <!--
 ## 👤 Auteur

@@ -2,7 +2,7 @@
 
 = evinv <statistics:2_probability_distributions.evinv>
 
-Inverse de la fonction de repartition de la loi extreme value
+Inverse de la fonction de répartition de la loi extrême value
 
 == Syntaxe
 
@@ -12,17 +12,17 @@ Inverse de la fonction de repartition de la loi extreme value
 
 == Argument d'entrée
 
-/ p: scalaire ou tableau : probabilites.
-/ mu: scalaire ou tableau reel : parametre de position. La valeur par defaut est 0.
-/ sigma: scalaire ou tableau positif : parametre d'echelle. La valeur par defaut est 1.
+/ p: scalaire ou tableau : probabilités.
+/ mu: scalaire ou tableau réel : paramètre de position. La valeur par défaut est 0.
+/ sigma: scalaire ou tableau positif : paramètre d'échelle. La valeur par défaut est 1.
 
 == Argument de sortie
 
-/ x: tableau : valeurs inverses.
+/ x: tableau : valeurs inversés.
 
 == Description
 
-#strong[evinv]; evalue element par element l'inverse de la fonction de repartition de la loi extreme value.
+#strong[evinv]; évalue élément par élément l'inverse de la fonction de répartition de la loi extrême value.
 
 
 == Exemple

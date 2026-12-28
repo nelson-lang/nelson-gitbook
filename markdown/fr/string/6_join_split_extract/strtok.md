@@ -1,6 +1,6 @@
 # strtok
 
-Selectionne le premier jeton dans le texte.
+Sélectionne le premier jeton dans le texte.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Selectionne le premier jeton dans le texte.
 ## 📄 Description
 
 
-<b>strtok</b> Selectionne le premier jeton dans le texte.
+<b>strtok</b> Sélectionne le premier jeton dans le texte.
 
 ## 💡 Exemple
 

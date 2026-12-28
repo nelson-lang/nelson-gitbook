@@ -4,7 +4,7 @@
 <p align="center">
 <img src="chirp.svg" width="72"/>
 </p>
-Genere un chirp sinusoidal de f0 a f1.
+Génère un chirp sinusoidal de f1 a f2.
 
 ## 📝 Syntaxe
 
@@ -12,61 +12,61 @@ Genere un chirp sinusoidal de f0 a f1.
 
 ## 📤 Argument de sortie
 
-- output ports - 1 port(s) de sortie declare(s).
+- output ports - 1 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
 
-Genere un chirp sinusoidal de f0 a f1. 
+Génère un chirp sinusoidal de f1 a f2. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs sources | 
+| Bibliothèque | Blocs sources | 
 | Type | <code>chirp</code> | 
-| Libelle | Chirp | 
+| Libellé | Chirp | 
 
   
 
 <b>Description</b> 
 
-Genere un chirp sinusoidal de f0 a f1. 
+Génère un chirp sinusoidal de f1 a f2. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-Ce bloc ne declare aucune entree. 
+Ce bloc ne déclare aucune entrée. 
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | right | x=80, y=40 | 
+| Port\_1 | Signal numérique produit par le bloc. | right | x=80, y=40 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
-| <code>f0</code> | 1 | 
-| <code>f1</code> | 10 | 
-| <code>k</code> | 1 | 
-| <code>phase</code> | 0 | 
+| <code>Amplitude</code> | 1 | 
+| <code>f1</code> | 1 | 
+| <code>f2</code> | 10 | 
+| <code>T</code> | 10 | 
 
  
 
-<b>Cles de l inspecteur</b> 
+<b>Clés de l inspecteur</b> 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
-- <code>f0</code> 
+- <code>Amplitude</code> 
 - <code>f1</code> 
-- <code>k</code> 
-- <code>phase</code> 
+- <code>f2</code> 
+- <code>T</code> 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
@@ -74,29 +74,29 @@ Ces cles serialisees sont exposees par l inspecteur du bloc.
 | Famille | Blocs sources | 
 | Taille graphique | 80 x 80 | 
 | Phases | OUTPUT | 
-| Traversee directe | voir Algorithmes | 
-| Etat ou historique interne | non observe dans le code documente | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | voir Algorithmes | 
+| État ou historique interne | non observé dans le code documente | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- Bloc OUTPUT sans entree. 
-- Le runtime natif derive k depuis f0, f1 et max(t1, 0.001). 
-- Le parametre k du manifest est une metadonnee visuelle/configuration; le handler natif calcule la vitesse de balayage. 
+- Bloc OUTPUT sans entrée. 
+- Le runtime natif dérive k depuis f1, f2 et max(T, 0.001). 
+- k n'est pas un paramètre : le handler natif calcule la vitesse de balayage k = (f2 - f1) / T. 
 
-<b>Equation ou regle</b> 
-$$y = amp\,\sin\left(2\pi\left(f_0 t + \frac{1}{2} k t^2\right)\right)$$
+<b>Équation ou règle</b> 
+$$y = Amplitude\,\sin\left(2\pi\left(f_1 t + \frac{1}{2} k t^2\right)\right)$$
  
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/source/library.json`
  
@@ -107,7 +107,7 @@ Generation de code : prise en charge pour C et Rust.
 
 ## 🔗 Voir aussi
 
-[sine](../../nflow_blocks/source/sine.md), [noise](../../nflow_blocks/source/noise.md).
+[Sin](../../nflow_blocks/source/Sin.md), [UniformRandomNumber](../../nflow_blocks/source/UniformRandomNumber.md).
 
 ## 🕔 Historique
 

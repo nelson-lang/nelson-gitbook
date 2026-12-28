@@ -21,7 +21,9 @@ Complément bit à bit.
 
 <b>r = bitcmp(A)</b> renvoie le complément bit à bit de <b>A</b>, la largeur étant donnée par la classe entière de <b>A</b>. 
 
-Lorsque <b>A</b> est un double, fournissez <b>assumedtype</b> (par exemple <b>'uint8'</b>) pour fixer la largeur en bits ; le résultat reste double.
+Lorsque <b>A</b> est un double, ses valeurs sont lues comme <b>uint64</b> sauf si <b>assumedtype</b> (par exemple <b>'uint8'</b>) fixe une autre classe entière ; le résultat reste double. 
+
+Les entrées single et logiques ne sont pas acceptées.
 
 ## 💡 Exemple
 

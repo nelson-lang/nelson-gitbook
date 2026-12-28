@@ -1,6 +1,6 @@
 # mkpp
 
-Construit un polynome par morceaux
+Construit un polynôme par morceaux
 
 ## 📝 Syntaxe
 
@@ -10,8 +10,8 @@ Construit un polynome par morceaux
 ## 📥 Argument d'entrée
 
 - breaks - Vecteur des points de rupture, de longueur pieces + 1.
-- coefs - Matrice des coefficients polynomiaux, de taille (pieces \* prod(d)) par order. Chaque ligne contient les coefficients d'un morceau, de la puissance la plus elevee au terme constant.
-- d - Dimension des valeurs du polynome par morceaux (1 par defaut).
+- coefs - Matrice des coefficients polynomiaux, de taille (pieces \* prod(d)) par order. Chaque ligne contient les coefficients d'un morceau, de la puissance la plus élevée au terme constant.
+- d - Dimension des valeurs du polynôme par morceaux (1 par défaut).
 
 ## 📤 Argument de sortie
 
@@ -20,9 +20,9 @@ Construit un polynome par morceaux
 ## 📄 Description
 
 
-<b>mkpp</b> construit une structure polynomiale par morceaux a partir de ses points de rupture et de ses coefficients. La structure peut ensuite etre evaluee avec <b>ppval</b>. 
+<b>mkpp</b> construit une structure polynomiale par morceaux à partir de ses points de rupture et de ses coefficients. La structure peut ensuite être évaluée avec <b>ppval</b>. 
 
-Pour chaque morceau, le polynome est evalue dans la variable locale x - breaks(i), ou breaks(i) est le point de rupture gauche du morceau. 
+Pour chaque morceau, le polynôme est évalué dans la variable locale x - breaks(i), ou breaks(i) est le point de rupture gauche du morceau. 
 
 Le nombre de morceaux vaut numel(breaks) - 1 et l'ordre est le nombre de colonnes de coefs.
 

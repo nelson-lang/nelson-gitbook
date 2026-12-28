@@ -13,27 +13,27 @@ Supprime des objets handle ou des fichiers.
 ## 📥 Argument d'entrée
 
 - h - un objet handle : scalaire ou matrice.
-- filename - un vecteur de caracteres ou une chaine scalaire : nom du fichier a supprimer. Le caractere generique \* est accepte.
-- filenames - un tableau de chaines ou un tableau de cellules de vecteurs de caracteres : noms des fichiers a supprimer. Chaque element peut contenir le caractere generique \*.
+- filename - un vecteur de caractères ou une chaîne scalaire : nom du fichier à supprimer. Le caractère générique \* est accepté.
+- filenames - un tableau de chaînes ou un tableau de cellules de vecteurs de caractères : noms des fichiers à supprimer. Chaque élément peut contenir le caractère générique \*.
 
 ## 📄 Description
 
 
-<b>delete(h)</b> invalide les objets handle references par h et libere leurs ressources natives. 
+<b>delete(h)</b> invalide les objets handle références par h et libère leurs ressources natives. 
 
-Une fois supprimes, tous les alias vers les memes objets deviennent invalides. 
+Une fois supprimés, tous les alias vers les mêmes objets deviennent invalides. 
 
-Pour les objets handle classdef, <b>delete</b> appelle la methode destructeur de la classe quand elle existe et notifie <b>ObjectBeingDestroyed</b> avant que l'objet devienne invalide. 
+Pour les objets handle classdef, <b>delete</b> appelle la méthode destructeur de la classe quand elle existe et notifie <b>ObjectBeingDestroyed</b> avant que l'objet devienne invalide. 
 
-Pour les tableaux de handles, chaque element valide est invalide. 
+Pour les tableaux de handles, chaque élément valide est invalide. 
 
 Pour supprimer seulement une variable, utilisez la fonction [clear](../memory_manager/clear.md). Les autres alias restent valides jusqu'a l'appel a delete. 
 
-<b>delete(filename)</b> supprime definitivement le fichier <b>filename</b> du disque. Les dossiers ne sont pas supprimes (voir <b>rmdir</b>). 
+<b>delete(filename)</b> supprime définitivement le fichier <b>filename</b> du disque. Les dossiers ne sont pas supprimés (voir <b>rmdir</b>). 
 
-<b>delete(filenames)</b> supprime plusieurs fichiers donnes sous forme de tableau de chaines ou de tableau de cellules de vecteurs de caracteres. Plusieurs noms de fichiers peuvent aussi etre passes en arguments separes. 
+<b>delete(filenames)</b> supprime plusieurs fichiers donnés sous forme de tableau de chaînes ou de tableau de cellules de vecteurs de caractères. Plusieurs noms de fichiers peuvent aussi être passés en arguments séparés. 
 
-Chaque nom de fichier peut contenir le caractere generique <b>\*</b>. Quand aucun fichier ne correspond a un nom, un avertissement (identifiant <b>Nelson:FileNotFound</b>) est affiche et les autres fichiers sont tout de meme supprimes.
+Chaque nom de fichier peut contenir le caractère générique <b>\*</b>. Quand aucun fichier ne correspond à un nom, un avertissement (identifiant <b>Nelson:FileNotFound</b>) est affiché et les autres fichiers sont tout de même supprimés.
 
 ## 💡 Exemples
 
@@ -77,7 +77,7 @@ isvalid(b)
 | ------- | --------------- |
 | 1.0.0   | version initiale |
 | 2.0.0   | comportement des destructeurs handle classdef et des tableaux de handles documente |
-| 2.0.0   | les fichiers peuvent etre supprimes avec un tableau de chaines ou un tableau de cellules de noms de fichiers |
+| 2.0.0   | les fichiers peuvent être supprimés avec un tableau de chaînes ou un tableau de cellules de noms de fichiers |
 
 <!--
 ## 👤 Auteur

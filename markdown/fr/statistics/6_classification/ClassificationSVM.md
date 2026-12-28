@@ -1,6 +1,6 @@
 # ClassificationSVM
 
-Modele de classification par machine a vecteurs de support.
+Modèle de classification par machine a vecteurs de support.
 
 ## 📝 Syntaxe
 
@@ -10,22 +10,22 @@ Modele de classification par machine a vecteurs de support.
 
 ## 📥 Argument d'entrée
 
-- X - matrice numerique : les lignes sont les observations et les colonnes sont les predicteurs.
-- Y - vecteur : etiquettes de classes, une etiquette pour chaque ligne de X.
-- Name, Value - arguments nom-valeur optionnels acceptes par la fonction d'ajustement correspondante.
+- X - matrice numérique : les lignes sont les observations et les colonnes sont les prédicteurs.
+- Y - vecteur : étiquettes de classes, une étiquette pour chaque ligne de X.
+- Name, Value - arguments nom-valeur optionnels acceptés par la fonction d'ajustement correspondante.
 
 ## 📤 Argument de sortie
 
-- mdl - objet modele de classification renvoye par la fonction d'ajustement.
-- label - etiquettes de classes predites pour de nouvelles observations.
-- score - scores de classes ou valeurs apparentees aux probabilites a posteriori lorsque le modele les fournit.
+- mdl - objet modèle de classification renvoyé par la fonction d'ajustement.
+- label - étiquettes de classes prédites pour de nouvelles observations.
+- score - scores de classes ou valeurs apparentées aux probabilités a posteriori lorsque le modèle les fournit.
 
 ## 📄 Description
 
 
-ClassificationSVM stocke un classifieur a vecteurs de support, notamment les vecteurs support, les informations de noyau et les donnees de classes. 
+ClassificationSVM stocke un classifieur a vecteurs de support, notamment les vecteurs support, les informations de noyau et les données de classes. 
 
-Creez cet objet avec fitcsvm. Utilisez predict pour classer de nouvelles observations.
+Créez cet objet avec fitcsvm. Utilisez predict pour classer de nouvelles observations.
 
 ## Fonction(s) utilisée(s)
 
@@ -36,7 +36,7 @@ Creez cet objet avec fitcsvm. Utilisez predict pour classer de nouvelles observa
 
 ## 💡 Exemple
 
-Entrainer un classifieur binaire a vecteurs de support et classer deux observations.
+Entraîner un classifieur binaire a vecteurs de support et classer deux observations.
 
 ```matlab
 X = [0 0; 0 1; 1 0; 5 5; 5 6; 6 5];

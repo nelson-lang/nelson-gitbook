@@ -11,14 +11,14 @@ Lire une option EDO.
 
 == Description
 
-#strong[odeget]; renvoie une option nommee ou une valeur par defaut.
+#strong[odeget]; renvoie une option nommée ou une valeur par défaut.
 
  
 
 #table(
   columns: 2,
-  [Appel], [Role], 
-  [#strong[value \= \*get(options,name)];], [Retourne la valeur stockee pour #strong[name];.], 
+  [Appel], [Rôle], 
+  [#strong[value \= \*get(options,name)];], [Retourne la valeur stockée pour #strong[name];.], 
   [#strong[value \= \*get(options,name,default)];], [Retourne #strong[default]; si l option est absente ou vide.], 
 )
 

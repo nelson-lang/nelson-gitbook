@@ -1,14 +1,14 @@
-# integrator
+# Integrator
 
 
 <p align="center">
-<img src="integrator.svg" width="192"/>
+<img src="Integrator.svg" width="192"/>
 </p>
 Integrates the input over time with optional clamps.
 
 ## 📝 Syntax
 
-- Block type: integrator
+- Block type: Integrator
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Integrates the input over time with optional clamps.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Continuous blocks | 
-| Type | <code>integrator</code> | 
+| Type | <code>Integrator</code> | 
 | Label | Integrator | 
 
   
@@ -58,9 +58,11 @@ The Integrator block integrates its input over time. It maintains internal state
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>initial</code> | 0 | 
-| <code>min</code> | -inf | 
-| <code>max</code> | inf | 
+| <code>InitialCondition</code> | 0 | 
+| <code>ExternalReset</code> | none | 
+| <code>InitialConditionSource</code> | internal | 
+| <code>LowerSaturationLimit</code> | -inf | 
+| <code>UpperSaturationLimit</code> | inf | 
 
  
 
@@ -68,15 +70,17 @@ The Integrator block integrates its input over time. It maintains internal state
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>initial</code> 
-- <code>min</code> 
-- <code>max</code> 
+- <code>InitialCondition</code> 
+- <code>ExternalReset</code> 
+- <code>InitialConditionSource</code> 
+- <code>LowerSaturationLimit</code> 
+- <code>UpperSaturationLimit</code> 
 
 <b>Block Characteristics</b> 
 
 | Field | Value |
 | --- | --- |
-| Block type | integrator | 
+| Block type | Integrator | 
 | Family | Continuous blocks | 
 | Rendered size | 80 x 80 | 
 | Phases | INIT, OUTPUT, UPDATE | 
@@ -88,12 +92,12 @@ These serialized keys are exposed by the block inspector.
 
 <b>Algorithms</b> 
 
-- INIT clamps initial between min and max. 
+- INIT clamps InitialCondition between LowerSaturationLimit and UpperSaturationLimit. 
 - OUTPUT emits the current state. UPDATE adds dt \* input and clamps the result. 
-- Native defaults for min and max are negative and positive infinity. 
+- Native defaults for LowerSaturationLimit and UpperSaturationLimit are negative and positive infinity. 
 
 <b>Equation or Rule</b> 
-$$x_{k+1} = \operatorname{clamp}(x_k + dt\,u_k,\,min,\,max),\quad y = x$$
+$$x_{k+1} = \operatorname{clamp}(x_k + dt\,u_k,\,LowerSaturationLimit,\,UpperSaturationLimit),\quad y = x$$
  
 
 <b>Extended Capabilities</b> 
@@ -107,13 +111,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/continuous/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/continuous/integrator.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/continuous/Integrator.cpp`
 
 
 
 ## 🔗 See also
 
-[derivative](../../nflow_blocks/continuous/derivative.md), [stateSpace](../../nflow_blocks/continuous/stateSpace.md), [tf](../../nflow_blocks/continuous/tf.md), [pid](../../nflow_blocks/continuous/pid.md).
+[Derivative](../../nflow_blocks/continuous/Derivative.md), [StateSpace](../../nflow_blocks/continuous/StateSpace.md), [TransferFcn](../../nflow_blocks/continuous/TransferFcn.md), [PID1dof](../../nflow_blocks/continuous/PID1dof.md).
 
 ## 🕔 History
 

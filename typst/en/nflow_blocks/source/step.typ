@@ -1,23 +1,23 @@
 #import "../nelson_help.typ": *
 
-= step <nflow_blocks:source.step>
+= Step <nflow_blocks:source.Step>
 
 
-#block-icon(image("step.svg"))
+#block-icon(image("Step.svg"))
 
-Generates a unit step at stepTime.
+Steps from an initial value to a final value at a given time.
 
 == Syntax
 
-- #raw("Block type: step");
+- #raw("Block type: Step");
 
 == Output argument
 
-/ output ports: 1 output port(s) declared.
+/ y: Before for t \< Time, After for t \>\= Time.
 
 == Description
 
-Generates a unit step at stepTime.
+Steps from an initial value to a final value at a given time.
 
  
 
@@ -25,67 +25,36 @@ Generates a unit step at stepTime.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Source blocks], 
-  [Type], [#raw("step");], 
+  [Type], [#raw("Step");], 
   [Label], [Step], 
 )
   #strong[Description];
 
- Generates a step (Heaviside) signal starting at stepTime.
+ The block outputs Before until the step time Time, then After. With the default values (Time 0, Before 0, After 1) it is the unit step.
 
- #strong[Ports];
+ SampleTime 0 (or -1) gives a continuous output that switches exactly at Time: the variable-step solvers stop on that instant. A positive SampleTime gives a sampled output: the value changes at the first sample hit at or after Time and is held between hits. SampleTime inf gives a constant output, the value at the start time.
 
- #strong[Input(s)];
-
- This block declares no input ports.
-
- #strong[Output(s)];
-
- 
-
-#table(
-  columns: 4,
-  table.header([Port], [Role], [Side], [Position], ),
-  [Port\_1], [Numeric signal produced by the block.], [right], [x\=80, y\=40], 
-)
  #strong[Parameters];
 
  
 
 #table(
-  columns: 2,
-  table.header([Parameter], [Default value], ),
-  [#raw("stepTime");], [0], 
-)
- #strong[Inspector Keys];
-
- These serialized keys are exposed by the block inspector.
-
- 
-
-- #raw("stepTime"); #strong[Block Characteristics];
-
- 
-
-#table(
-  columns: 2,
-  [Block type], [step], 
-  [Family], [Source blocks], 
-  [Rendered size], [80 x 80], 
-  [Phases], [OUTPUT], 
-  [Direct feedthrough], [see Algorithms], 
-  [Internal state or history], [not observed in the documented runtime], 
-  [Signal data type], [double numeric values], 
+  columns: 3,
+  table.header([Parameter], [Default value], [Description], ),
+  [#raw("Time");], [0], [Step time, in seconds.], 
+  [#raw("Before");], [0], [Initial value: the output for t \< Time.], 
+  [#raw("After");], [1], [Final value: the output for t \>\= Time.], 
+  [#raw("SampleTime");], [0], [0 or -1: continuous output; positive: sampled output; inf: constant output.], 
 )
  #strong[Algorithms];
 
  
 
-- OUTPUT block with no inputs.
-- Outputs 0 before stepTime and 1 at or after stepTime. #strong[Equation or Rule];
+- OUTPUT writes Before or After; ZERO\_CROSSING reports the switching instant to the variable-step solvers.
+- With a positive SampleTime Ts, the last sample hit is t0 + floor((t - t0)\/Ts)\*Ts (t0 the start time) and the output is After once that hit has reached Time.
+- Time, Before and After are tunable from a dashboard in the generated code. #strong[Equation or Rule];
 
- #latex("y = \\begin{cases} 1, & t \\ge stepTime \\\\ 0, & t < stepTime \\end{cases}"); #strong[Extended Capabilities];
-
- This page describes the native runtime behavior observed in the module C++ sources. Declared phases indicate when the simulation engine calls the block.
+ #latex("y(t) = \\begin{cases} Before, & t < Time \\\\ After, & t \\ge Time \\end{cases}"); #strong[Extended Capabilities];
 
  Code generation: supported for C and Rust.
 
@@ -97,12 +66,12 @@ Generates a unit step at stepTime.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/source/step.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/source/Step.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:source.ramp>)[ramp];, #nlink(<nflow_blocks:source.impulse>)[impulse];, #nlink(<nflow_blocks:source.constant>)[constant];.
+#nlink(<nflow_blocks:source.Ramp>)[Ramp];, #nlink(<nflow_blocks:source.impulse>)[impulse];, #nlink(<nflow_blocks:source.Constant>)[Constant];.
 
 == History
 
@@ -110,6 +79,7 @@ Generates a unit step at stepTime.
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [Before, After and SampleTime parameters],
 )
 
 // Author: Allan CORNET

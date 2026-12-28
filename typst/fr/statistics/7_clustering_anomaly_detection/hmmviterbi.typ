@@ -2,7 +2,7 @@
 
 = hmmviterbi <statistics:7_clustering_anomaly_detection.hmmviterbi>
 
-Chemin d'etats le plus probable pour un modele de Markov cache discret.
+Chemin d'états le plus probable pour un modèle de Markov cache discret.
 
 == Syntaxe
 
@@ -11,7 +11,7 @@ Chemin d'etats le plus probable pour un modele de Markov cache discret.
 
 == Description
 
-#strong[hmmviterbi]; calcule le chemin d'etats caches le plus probable pour une sequence de symboles.
+#strong[hmmviterbi]; calcule le chemin d'états caches le plus probable pour une séquence de symboles.
 
 
 == Exemple

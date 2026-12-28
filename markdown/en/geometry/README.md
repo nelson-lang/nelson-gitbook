@@ -25,6 +25,7 @@ This module is useful for applications in computer graphics, robotics, computati
 - [dsearchn](dsearchn.md) - Nearest point search
 - [ellipse1](ellipse1.md) - Points on a small ellipse on a sphere.
 - [griddata](griddata.md) - Interpolate scattered data
+- [inpolygon](inpolygon.md) - Points inside or on the edge of a polygon.
 - [nsidedpoly](nsidedpoly.md) - Create a regular polygon.
 - [polyarea](polyarea.md) - Area of a polygon.
 - [polyshape](polyshape.md) - Create a polygon.

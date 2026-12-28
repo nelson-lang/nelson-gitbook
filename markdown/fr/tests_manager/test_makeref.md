@@ -19,7 +19,7 @@ Crée un fichier '.ref' pour un test
 
 <b>test\_makeref</b> crée un fichier '.ref' à partir d'un fichier de test. 
 
-<b>test\_makeref</b> est un wrapper de compatibilite au dessus de <b>nelson.unittest.makeref</b>. 
+<b>test\_makeref</b> est un wrapper de compatibilité au dessus de <b>nelson.unittest.makeref</b>. 
 
 Le fichier de test doit contenir la balise <--CHECK REF-->.
 

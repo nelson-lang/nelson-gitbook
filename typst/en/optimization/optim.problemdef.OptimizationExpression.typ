@@ -24,6 +24,8 @@ optim.problemdef.OptimizationExpression represents arithmetic expressions built 
 
  Expressions can be used as objectives or as parts of constraints in a problem-based model.
 
+ #strong[expr(i) \= \[\]]; removes elements of an expression. The right side must be written #strong[\[\]];: an empty variable raises an error.
+
 
 == Used function(s)
 

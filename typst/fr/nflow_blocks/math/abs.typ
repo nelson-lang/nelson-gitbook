@@ -1,51 +1,51 @@
 #import "../nelson_help.typ": *
 
-= abs <nflow_blocks:math.abs>
+= Abs <nflow_blocks:math.Abs>
 
 
-#block-icon(image("abs.svg"))
+#block-icon(image("Abs.svg"))
 
-Produit la valeur absolue de son entree.
+Produit la valeur absolue de son entrée.
 
 == Syntaxe
 
-- #raw("Block type: abs");
+- #raw("Block type: Abs");
 
 == Argument d'entrée
 
-/ input ports: 1 port(s) d entree declare(s).
+/ input ports: 1 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ output ports: 1 port(s) de sortie declare(s).
+/ output ports: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Produit la valeur absolue de son entree.
+Produit la valeur absolue de son entrée.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs mathematiques], 
-  [Type], [#raw("abs");], 
-  [Libelle], [Abs], 
+  [Bibliothèque], [Blocs mathématiques], 
+  [Type], [#raw("Abs");], 
+  [Libellé], [Abs], 
 )
   #strong[Description];
 
- Produit la valeur absolue de son entree.
+ Produit la valeur absolue de son entrée.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [left], [x\=0, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [left], [x\=0, y\=40], 
 )
  #strong[Sortie(s)];
 
@@ -53,41 +53,41 @@ Produit la valeur absolue de son entree.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [right], [x\=80, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [right], [x\=80, y\=40], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
- Aucun parametre de bloc n est declare dans le manifest.
+ Aucun paramètre de bloc n est déclaré dans le manifest.
 
- #strong[Caracteristiques du bloc];
+ #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [abs], 
-  [Famille], [Blocs mathematiques], 
+  [Type de bloc], [Abs], 
+  [Famille], [Blocs mathématiques], 
   [Taille graphique], [80 x 80], 
   [Phases], [ALGEBRAIC], 
-  [Traversee directe], [oui], 
-  [Etat ou historique interne], [oui], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [oui], 
+  [État ou historique interne], [oui], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- Bloc algebrique. Le premier port d entree doit etre connecte.
-- Calcule abs(u) et laisse la sortie precedente inchangee lorsque l entree requise est absente. #strong[Equation ou regle];
+- Bloc algébrique. Le premier port d entrée doit être connecté.
+- Calcule abs(u) et laisse la sortie précédente inchangée lorsque l entrée requise est absente. #strong[Équation ou règle];
 
- #latex("y = |u|"); #strong[Capacites et limites];
+ #latex("y = |u|"); #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -95,12 +95,12 @@ Produit la valeur absolue de son entree.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/math/abs.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/math/Abs.cpp", title: "Runtime")
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:math.negate>)[negate];, #nlink(<nflow_blocks:math.min>)[min];, #nlink(<nflow_blocks:math.max>)[max];.
+#nlink(<nflow_blocks:math.UnaryMinus>)[UnaryMinus];, #nlink(<nflow_blocks:math.MinMax>)[MinMax];.
 
 == Historique
 

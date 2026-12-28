@@ -2,7 +2,7 @@
 
 = asserts.notempty <assert_functions:asserts.notempty>
 
-Verifie qu'une valeur n'est pas vide.
+Vérifie qu'une valeur n'est pas vide.
 
 == Syntaxe
 
@@ -11,16 +11,16 @@ Verifie qu'une valeur n'est pas vide.
 
 == Argument d'entrée
 
-/ value: Valeur a tester.
+/ value: Valeur à tester.
 
 == Argument de sortie
 
-/ res: true si l'assertion reussit, false sinon.
-/ msg: message d'echec de l'assertion, vide en cas de succes.
+/ res: true si l'assertion réussit, false sinon.
+/ msg: message d'échec de l'assertion, vide en cas de succès.
 
 == Description
 
-L'assertion reussit lorsque value a au moins un element.
+L'assertion réussit lorsque value a au moins un élément.
 
  Utiliser asserts.empty pour l'assertion inverse.
 

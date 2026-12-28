@@ -21,7 +21,7 @@
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title">
 <span class="keyword-title">timer.get</span>, <span class="keyword-alias">get timer</span>
 </div></div>
-<div class="section syntax-section"><div class="subtitle">Obtenir les valeurs des proprietes de timer.</div></div>
+<div class="section syntax-section"><div class="subtitle">Obtenir les valeurs des propriétés de timer.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -39,11 +39,11 @@ values = get(t)
 </tr>
 <tr>
 <td class="param-name">t</td>
-<td>Objet timer. Utilisez un timer scalaire pour demander toutes les proprietes.</td>
+<td>Objet timer. Utilisez un timer scalaire pour demander toutes les propriétés.</td>
 </tr>
 <tr>
 <td class="param-name">PropertyName</td>
-<td>Nom de la propriete a interroger.</td>
+<td>Nom de la propriété a interroger.</td>
 </tr>
 </table>
 </div>
@@ -57,11 +57,11 @@ values = get(t)
 </tr>
 <tr>
 <td class="param-name">value</td>
-<td>Valeur de propriete demandee.</td>
+<td>Valeur de propriété demandée.</td>
 </tr>
 <tr>
 <td class="param-name">values</td>
-<td>Structure scalaire contenant les valeurs des proprietes du timer.</td>
+<td>Structure scalaire contenant les valeurs des propriétés du timer.</td>
 </tr>
 </table>
 </div>
@@ -69,14 +69,14 @@ values = get(t)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>get</b> retourne la valeur d'une propriete de timer nommee. L'appel de <b>get</b> avec seulement un timer scalaire retourne une structure contenant toutes les proprietes du timer, y compris les proprietes en lecture seule comme <b>Running</b>, <b>TasksExecuted</b>, <b>AveragePeriod</b> et <b>InstantPeriod</b>.</p>
+    <p><b>get</b> retourne la valeur d'une propriété de timer nommée. L'appel de <b>get</b> avec seulement un timer scalaire retourne une structure contenant toutes les propriétés du timer, y compris les propriétés en lecture seule comme <b>Running</b>, <b>TasksExecuted</b>, <b>AveragePeriod</b> et <b>InstantPeriod</b>.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Interroger une propriete puis toutes les proprietes.</div>
+<div class="example-title">Interroger une propriété puis toutes les propriétés.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">t = timer('Name', 'getExample', ...
   'StartDelay', 0.2, ...
@@ -88,7 +88,7 @@ delete(t);</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Lire le nombre de taches terminees apres la fin d'un timer repete.</div>
+<div class="example-title">Lire le nombre de tâches terminées après la fin d'un timer répète.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">t = timer('ExecutionMode', 'fixedSpacing', ...
   'Period', 0.05, ...

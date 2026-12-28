@@ -29,7 +29,7 @@ L'intégration utilise une quadrature de Gauss-Kronrod adaptative imbriquée. Le
 
 Par défaut (<b>Vectorized</b> à <b>true</b>), <b>fun</b> doit accepter des tableaux et opérer élément par élément. Mettez <b>Vectorized</b> à <b>false</b> lorsque <b>fun</b> n'accepte que des arguments scalaires : elle est alors évaluée point par point, ce qui est plus lent. 
 
-<b>Waypoints</b> indique des points d'intérêt du domaine d'intégration, comme des extrema locaux ou des discontinuités, que l'intégrateur utilise dans son maillage initial : un tableau à deux colonnes <b>[x y]</b> de points, ou un tableau de cellules <b>{x y}</b> de vecteurs de grille. L'intervalle en x est découpé aux abscisses x des points de passage, et chaque intervalle en y à leurs ordonnées y. Les points de passage doivent être réels et finis. N'utilisez pas de points de passage pour indiquer des singularités ; découpez plutôt le domaine.
+<b>Waypoints</b> indique des points d'intérêt du domaine d'intégration, comme des extrema locaux ou des discontinuités, que l'intégrateur utilisé dans son maillage initial : un tableau à deux colonnes <b>[x y]</b> de points, ou un tableau de cellules <b>{x y}</b> de vecteurs de grille. L'intervalle en x est découpé aux abscisses x des points de passage, et chaque intervalle en y à leurs ordonnées y. Les points de passage doivent être réels et finis. N'utilisez pas de points de passage pour indiquer des singularités ; découpez plutôt le domaine.
 
 ## 💡 Exemples
 

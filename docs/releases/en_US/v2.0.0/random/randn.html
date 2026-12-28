@@ -80,6 +80,8 @@ M = randn(x1, x2, ... , xN, 'like', var)
       <b>randn</b> returns a matrix with normally distributed random elements having zero mean and variance one.</p>
     <p>By default, <b>randn</b> uses the ziggurat algorithm.</p>
     <p>seed can be modified using <b>rng</b>.</p>
+    <p>randn('state', k) and randn('seed', k) are accepted for older code. Each option selects a different generator, with its own number sequence. s = randn('state') returns the state of this generator without selecting it, and randn('state', s) restores it. The 'seed' option works in the same way.</p>
+    <p>Once one of these syntaxes, or that of rand, is used, rand and randn have separate states: setting or using one leaves the other unchanged. s = rng and rng(s) save and restore both states. rng('default') or rng(seed, generator) returns to the generator shared by rand, randn and randi, and rng(seed) fails until then. Use rng in new code.</p>
   </div>
 </div>
 <div class="section">

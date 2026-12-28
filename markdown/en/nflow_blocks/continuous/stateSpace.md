@@ -1,14 +1,14 @@
-# stateSpace
+# StateSpace
 
 
 <p align="center">
-<img src="stateSpace.svg" width="192"/>
+<img src="StateSpace.svg" width="192"/>
 </p>
 Implements a scalar continuous state-space model.
 
 ## 📝 Syntax
 
-- Block type: stateSpace
+- Block type: StateSpace
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Implements a scalar continuous state-space model.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Continuous blocks | 
-| Type | <code>stateSpace</code> | 
+| Type | <code>StateSpace</code> | 
 | Label | State-Space | 
 
   
@@ -62,6 +62,7 @@ Continuous-time state-space block defined by matrices A, B, C, D. Represents lin
 | <code>B</code> | 1 | 
 | <code>C</code> | 1 | 
 | <code>D</code> | 1 | 
+| <code>InitialCondition</code> | 0 | 
 
  
 
@@ -73,12 +74,13 @@ These serialized keys are exposed by the block inspector.
 - <code>B</code> 
 - <code>C</code> 
 - <code>D</code> 
+- <code>InitialCondition</code> 
 
 <b>Block Characteristics</b> 
 
 | Field | Value |
 | --- | --- |
-| Block type | stateSpace | 
+| Block type | StateSpace | 
 | Family | Continuous blocks | 
 | Rendered size | 160 x 80 | 
 | Phases | INIT, OUTPUT, UPDATE | 
@@ -108,13 +110,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/continuous/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/continuous/stateSpace.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/continuous/StateSpace.cpp`
 
 
 
 ## 🔗 See also
 
-[tf](../../nflow_blocks/continuous/tf.md), [dstateSpace](../../nflow_blocks/discrete/dstateSpace.md), [integrator](../../nflow_blocks/continuous/integrator.md).
+[TransferFcn](../../nflow_blocks/continuous/TransferFcn.md), [DiscreteStateSpace](../../nflow_blocks/discrete/DiscreteStateSpace.md), [Integrator](../../nflow_blocks/continuous/Integrator.md).
 
 ## 🕔 History
 

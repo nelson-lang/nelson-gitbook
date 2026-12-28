@@ -17,25 +17,25 @@ Factorisation QR d'une matrice.
 
 == Argument d'entrée
 
-/ A: une matrice pleine ou sparse single ou double, reelle ou complexe.
+/ A: une matrice pleine ou sparse single ou double, réelle ou complexe.
 / S: une matrice de coefficients sparse.
-/ B: une matrice second membre de meme classe numerique que S.
+/ B: une matrice second membre de même classe numérique que S.
 / outputForm: 'matrix' ou 'vector'.
 
 == Argument de sortie
 
 / Q: facteur orthogonal ou unitaire.
-/ R: facteur triangulaire superieur.
+/ R: facteur triangulaire supérieur.
 / P: matrice ou vecteur de permutation des colonnes.
-/ C: facteur egal a Q' \* B pour les formes moindres carres sparse.
+/ C: facteur égal à Q' \* B pour les formes moindres carrés sparse.
 
 == Description
 
-#strong[qr]; calcule une factorisation QR. Pour les matrices pleines, #strong[A \= Q \* R];. Avec trois sorties, une permutation de colonnes est retournee et #strong[A \* P \= Q \* R];, ou #strong[A(:, P) \= Q \* R]; lorsque #strong[outputForm]; vaut #strong['vector'];.
+#strong[qr]; calcule une factorisation QR. Pour les matrices pleines, #strong[A \= Q \* R];. Avec trois sorties, une permutation de colonnes est retournée et #strong[A \* P \= Q \* R];, ou #strong[A(:, P) \= Q \* R]; lorsque #strong[outputForm]; vaut #strong['vector'];.
 
- L'option #strong['econ']; retourne des facteurs de taille economique pour les matrices hautes. L'option historique #strong[0]; est equivalente a une sortie economique avec vecteurs de permutation.
+ L'option #strong['econ']; retourne des facteurs de taille économique pour les matrices hautes. L'option historique #strong[0]; est équivalente à une sortie économique avec vecteurs de permutation.
 
- Pour une matrice sparse #strong[S]; et un second membre #strong[B];, #strong[qr(S, B)]; retourne #strong[C \= Q' \* B]; et #strong[R]; pour les resolutions aux moindres carres.
+ Pour une matrice sparse #strong[S]; et un second membre #strong[B];, #strong[qr(S, B)]; retourne #strong[C \= Q' \* B]; et #strong[R]; pour les resolutions aux moindres carrés.
 
 
 == Fonction(s) utilisée(s)
@@ -50,7 +50,7 @@ A = magic(5);
 norm(A - Q * R)
 ``````
 
-Factorisation QR economique.
+Factorisation QR économique.
 
 ``````matlab
 A = rand(10, 3);

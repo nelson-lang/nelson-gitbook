@@ -2,7 +2,7 @@
 <html xmlns:ext="http://io.github.nelson_lang/ext" lang="en">
 <head>
 <meta charset="UTF-8">
-<title>dotProduct</title>
+<title>DotProduct</title>
 <link rel="stylesheet" href="../highlight.css">
 <link rel="stylesheet" href="../nelson_common.css">
 <script src="../nelson_help.js"></script><style>
@@ -18,12 +18,12 @@
             </style>
 </head>
 <body>
-<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">dotProduct</span></div></div>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">DotProduct</span></div></div>
 <div class="section syntax-section"><div class="subtitle">Dot product of two vector inputs.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntax</div>
-<pre class="syntax-block"><code class="language-matlab">Block type: dotProduct
+<pre class="syntax-block"><code class="language-matlab">Block type: DotProduct
 </code></pre>
 </div>
 <div class="section">
@@ -74,7 +74,7 @@
         <tr>
           <td>Type</td>
           <td>
-            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dotProduct</code>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">DotProduct</code>
           </td>
         </tr>
         <tr>
@@ -96,7 +96,7 @@
   "id": "builtin.math",
   "title": "Math",
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-03-21",
@@ -107,111 +107,9 @@
   "license": "LGPL-3.0",
   "blocks": [
     {
-      "type": "matmul",
-      "label": "MatMul",
-      "icon": "matmul.svg",
-      "phases": [
-        "ALGEBRAIC"
-      ],
-      "width": 60,
-      "height": 60,
-      "inputs": [
-        {
-          "x": 0,
-          "y": 20,
-          "side": "left"
-        },
-        {
-          "x": 0,
-          "y": 40,
-          "side": "left"
-        }
-      ],
-      "outputs": [
-        {
-          "x": 60,
-          "y": 30,
-          "side": "right"
-        }
-      ],
-      "defaultParams": {
-        "MultiplicationRule": "matrix"
-      }
-    },
-    {
-      "type": "sumElements",
-      "label": "Sum of Elements",
-      "icon": "sumElements.svg",
-      "phases": [
-        "ALGEBRAIC"
-      ],
-      "width": 80,
-      "height": 80,
-      "inputs": [
-        {
-          "x": 0,
-          "y": 40,
-          "side": "left"
-        }
-      ],
-      "outputs": [
-        {
-          "x": 80,
-          "y": 40,
-          "side": "right"
-        }
-      ],
-      "defaultParams": {},
-      "render": {
-        "type": "image",
-        "src": "exports/sumElements.svg",
-        "svgMode": "element",
-        "preserveAspectRatio": "none",
-        "x": 0,
-        "y": 0,
-        "width": 80,
-        "height": 80
-      }
-    },
-    {
-      "type": "productOfElements",
-      "label": "Product of Elements",
-      "icon": "productOfElements.svg",
-      "phases": [
-        "ALGEBRAIC"
-      ],
-      "width": 80,
-      "height": 80,
-      "inputs": [
-        {
-          "x": 0,
-          "y": 40,
-          "side": "left"
-        }
-      ],
-      "outputs": [
-        {
-          "x": 80,
-          "y": 40,
-          "side": "right"
-        }
-      ],
-      "defaultParams": {},
-      "render": {
-        "type": "image",
-        "src": "exports/productOfElements.svg",
-        "svgMode": "element",
-        "preserveAspectRatio": "none",
-        "x": 0,
-        "y": 0,
-        "width": 80,
-        "height": 80
-      }
-    },
-    {
-      "type": "dotProduct",
+      "type": "DotProduct",
       "label": "Dot Product",
-      "icon": "dotProduct.svg",
+      "icon": "DotProduct.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -237,9 +135,10 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "render": {
         "type": "image",
-        "src": "exports/dotProduct.svg",
+        "src": "exports/DotProduct.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -277,6 +176,7 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "render": {
         "type": "image",
         "src": "exports/crossProduct.svg",
@@ -289,9 +189,9 @@
       }
     },
     {
-      "type": "gain",
+      "type": "Gain",
       "label": "Gain",
-      "icon": "gain.svg",
+      "icon": "Gain.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -314,6 +214,11 @@
       "defaultParams": {
         "Gain": 1
       },
+      "paramSpecs": {
+        "Gain": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "math",
         "formula": "{params.Gain}",
@@ -324,9 +229,9 @@
       }
     },
     {
-      "type": "sum",
+      "type": "Sum",
       "label": "Sum",
-      "icon": "sum.svg",
+      "icon": "Sum.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -367,6 +272,12 @@
       "defaultParams": {
         "Inputs": "+++"
       },
+      "paramSpecs": {
+        "Inputs": {
+          "kind": "string",
+          "allowNumber": true
+        }
+      },
       "render": {
         "type": "math",
         "formula": "\\oplus",
@@ -377,9 +288,9 @@
       }
     },
     {
-      "type": "mult",
+      "type": "Product",
       "label": "Mult",
-      "icon": "mult.svg",
+      "icon": "Product.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -418,6 +329,19 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {
+        "Inputs": {
+          "kind": "string",
+          "allowNumber": true
+        },
+        "Multiplication": {
+          "kind": "enum",
+          "values": [
+            "Element-wise(.*)",
+            "Matrix(*)"
+          ]
+        }
+      },
       "render": {
         "type": "math",
         "formula": "\\otimes",
@@ -428,9 +352,9 @@
       }
     },
     {
-      "type": "abs",
+      "type": "Abs",
       "label": "Abs",
-      "icon": "abs.svg",
+      "icon": "Abs.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -451,6 +375,7 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "render": {
         "type": "math",
         "formula": "|x|",
@@ -461,9 +386,9 @@
       }
     },
     {
-      "type": "mathFunction",
+      "type": "Math",
       "label": "Math Function",
-      "icon": "mathFunction.svg",
+      "icon": "Math.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -486,9 +411,28 @@
       "defaultParams": {
         "Function": "exp"
       },
+      "paramSpecs": {
+        "Function": {
+          "kind": "enum",
+          "values": [
+            "exp",
+            "log",
+            "10^u",
+            "log10",
+            "magnitude^2",
+            "square",
+            "pow",
+            "conj",
+            "reciprocal",
+            "hypot",
+            "rem",
+            "mod"
+          ]
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/mathFunction.svg",
+        "src": "exports/Math.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -498,9 +442,9 @@
       }
     },
     {
-      "type": "trigFunction",
+      "type": "Trigonometry",
       "label": "Trigonometric Function",
-      "icon": "trigFunction.svg",
+      "icon": "Trigonometry.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -523,9 +467,30 @@
       "defaultParams": {
         "Function": "sin"
       },
+      "paramSpecs": {
+        "Function": {
+          "kind": "enum",
+          "values": [
+            "sin",
+            "cos",
+            "tan",
+            "asin",
+            "acos",
+            "atan",
+            "sinh",
+            "cosh",
+            "tanh",
+            "asinh",
+            "acosh",
+            "atanh",
+            "atan2",
+            "sincos"
+          ]
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/trigFunction.svg",
+        "src": "exports/Trigonometry.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -535,9 +500,9 @@
       }
     },
     {
-      "type": "roundingFunction",
+      "type": "Rounding",
       "label": "Rounding Function",
-      "icon": "roundingFunction.svg",
+      "icon": "Rounding.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -560,9 +525,20 @@
       "defaultParams": {
         "Operator": "floor"
       },
+      "paramSpecs": {
+        "Operator": {
+          "kind": "enum",
+          "values": [
+            "floor",
+            "ceil",
+            "round",
+            "fix"
+          ]
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/roundingFunction.svg",
+        "src": "exports/Rounding.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -572,9 +548,9 @@
       }
     },
     {
-      "type": "sign",
+      "type": "Signum",
       "label": "Sign",
-      "icon": "sign.svg",
+      "icon": "Signum.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -595,9 +571,10 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "render": {
         "type": "image",
-        "src": "exports/sign.svg",
+        "src": "exports/Signum.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -607,9 +584,9 @@
       }
     },
     {
-      "type": "sqrt",
+      "type": "Sqrt",
       "label": "Sqrt",
-      "icon": "sqrt.svg",
+      "icon": "Sqrt.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -632,9 +609,19 @@
       "defaultParams": {
         "Function": "sqrt"
       },
+      "paramSpecs": {
+        "Function": {
+          "kind": "enum",
+          "values": [
+            "sqrt",
+            "signedSqrt",
+            "rSqrt"
+          ]
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/sqrt.svg",
+        "src": "exports/Sqrt.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -644,49 +631,9 @@
       }
     },
     {
-      "type": "divide",
-      "label": "Divide",
-      "icon": "divide.svg",
-      "phases": [
-        "ALGEBRAIC"
-      ],
-      "width": 80,
-      "height": 80,
-      "inputs": [
-        {
-          "x": 0,
-          "y": 30,
-          "side": "left"
-        },
-        {
-          "x": 0,
-          "y": 50,
-          "side": "left"
-        }
-      ],
-      "outputs": [
-        {
-          "x": 80,
-          "y": 40,
-          "side": "right"
-        }
-      ],
-      "defaultParams": {},
-      "render": {
-        "type": "image",
-        "src": "exports/divide.svg",
-        "svgMode": "element",
-        "preserveAspectRatio": "none",
-        "x": 0,
-        "y": 0,
-        "width": 80,
-        "height": 80
-      }
-    },
-    {
-      "type": "negate",
+      "type": "UnaryMinus",
       "label": "Negate",
-      "icon": "negate.svg",
+      "icon": "UnaryMinus.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -707,9 +654,10 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "render": {
         "type": "image",
-        "src": "exports/negate.svg",
+        "src": "exports/UnaryMinus.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -719,9 +667,9 @@
       }
     },
     {
-      "type": "bias",
+      "type": "Bias",
       "label": "Bias",
-      "icon": "bias.svg",
+      "icon": "Bias.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -744,9 +692,14 @@
       "defaultParams": {
         "Bias": 1
       },
+      "paramSpecs": {
+        "Bias": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/bias.svg",
+        "src": "exports/Bias.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -756,10 +709,11 @@
       }
     },
     {
-      "type": "min",
-      "label": "Min",
-      "icon": "min.svg",
+      "type": "UnitConversion",
+      "label": "Unit Conversion",
+      "icon": "UnitConversion.svg",
       "phases": [
+        "INIT",
         "ALGEBRAIC"
       ],
       "width": 80,
@@ -767,12 +721,7 @@
       "inputs": [
         {
           "x": 0,
-          "y": 30,
-          "side": "left"
-        },
-        {
-          "x": 0,
-          "y": 50,
+          "y": 40,
           "side": "left"
         }
       ],
@@ -783,20 +732,33 @@
           "side": "right"
         }
       ],
-      "defaultParams": {},
+      "defaultParams": {
+        "InputUnit": "m",
+        "OutputUnit": "mm"
+      },
+      "paramSpecs": {
+        "InputUnit": {
+          "kind": "string"
+        },
+        "OutputUnit": {
+          "kind": "string"
+        }
+      },
       "render": {
-        "type": "math",
-        "formula": "min(x,y)",
-        "mathGroupClass": "nf-min-formula",
-        "textSize": "16px",
+        "type": "image",
+        "src": "exports/UnitConversion.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
         "width": 80,
         "height": 80
       }
     },
     {
-      "type": "max",
-      "label": "Max",
-      "icon": "max.svg",
+      "type": "MinMax",
+      "label": "MinMax",
+      "icon": "MinMax.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -805,12 +767,7 @@
       "inputs": [
         {
           "x": 0,
-          "y": 30,
-          "side": "left"
-        },
-        {
-          "x": 0,
-          "y": 50,
+          "y": 40,
           "side": "left"
         }
       ],
@@ -821,20 +778,37 @@
           "side": "right"
         }
       ],
-      "defaultParams": {},
+      "defaultParams": {
+        "Function": "min",
+        "Inputs": "1"
+      },
+      "paramSpecs": {
+        "Function": {
+          "kind": "enum",
+          "values": [
+            "min",
+            "max"
+          ]
+        },
+        "Inputs": {
+          "kind": "expression"
+        }
+      },
       "render": {
-        "type": "math",
-        "formula": "max(x,y)",
-        "mathGroupClass": "nf-max-formula",
-        "textSize": "16px",
+        "type": "image",
+        "src": "exports/MinMax.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
         "width": 80,
         "height": 80
       }
     },
     {
-      "type": "realImagToComplex",
+      "type": "RealImagToComplex",
       "label": "Re-Im to Complex",
-      "icon": "realImagToComplex.svg",
+      "icon": "RealImagToComplex.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -859,12 +833,13 @@
           "side": "right"
         }
       ],
-      "defaultParams": {}
+      "defaultParams": {},
+      "paramSpecs": {}
     },
     {
-      "type": "complexToRealImag",
+      "type": "ComplexToRealImag",
       "label": "Complex to Re-Im",
-      "icon": "complexToRealImag.svg",
+      "icon": "ComplexToRealImag.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -889,12 +864,13 @@
           "side": "right"
         }
       ],
-      "defaultParams": {}
+      "defaultParams": {},
+      "paramSpecs": {}
     },
     {
-      "type": "magnitudeAngleToComplex",
+      "type": "MagnitudeAngleToComplex",
       "label": "Mag-Angle to Complex",
-      "icon": "magnitudeAngleToComplex.svg",
+      "icon": "MagnitudeAngleToComplex.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -919,12 +895,13 @@
           "side": "right"
         }
       ],
-      "defaultParams": {}
+      "defaultParams": {},
+      "paramSpecs": {}
     },
     {
-      "type": "complexToMagnitudeAngle",
+      "type": "ComplexToMagnitudeAngle",
       "label": "Complex to Mag-Angle",
-      "icon": "complexToMagnitudeAngle.svg",
+      "icon": "ComplexToMagnitudeAngle.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -949,37 +926,13 @@
           "side": "right"
         }
       ],
-      "defaultParams": {}
+      "defaultParams": {},
+      "paramSpecs": {}
     },
     {
-      "type": "conjugate",
-      "label": "Conjugate",
-      "icon": "conjugate.svg",
-      "phases": [
-        "ALGEBRAIC"
-      ],
-      "width": 60,
-      "height": 60,
-      "inputs": [
-        {
-          "x": 0,
-          "y": 30,
-          "side": "left"
-        }
-      ],
-      "outputs": [
-        {
-          "x": 60,
-          "y": 30,
-          "side": "right"
-        }
-      ],
-      "defaultParams": {}
-    },
-    {
-      "type": "atan2",
-      "label": "Atan2",
-      "icon": "atan2.svg",
+      "type": "Polar2Cart",
+      "label": "Polar to Cartesian",
+      "icon": "Polar2Cart.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -1000,16 +953,58 @@
       "outputs": [
         {
           "x": 60,
-          "y": 30,
+          "y": 20,
+          "side": "right"
+        },
+        {
+          "x": 60,
+          "y": 40,
           "side": "right"
         }
       ],
-      "defaultParams": {}
+      "defaultParams": {},
+      "paramSpecs": {}
     },
     {
-      "type": "wrapToZero",
+      "type": "Cart2Polar",
+      "label": "Cartesian to Polar",
+      "icon": "Cart2Polar.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 60,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 60,
+          "y": 20,
+          "side": "right"
+        },
+        {
+          "x": 60,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {}
+    },
+    {
+      "type": "WrapToZero",
       "label": "Wrap To Zero",
-      "icon": "wrapToZero.svg",
+      "icon": "WrapToZero.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -1032,9 +1027,14 @@
       "defaultParams": {
         "Threshold": 255
       },
+      "paramSpecs": {
+        "Threshold": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/wrapToZero.svg",
+        "src": "exports/WrapToZero.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -1044,9 +1044,9 @@
       }
     },
     {
-      "type": "polynomial",
+      "type": "Polyval",
       "label": "Polynomial",
-      "icon": "polynomial.svg",
+      "icon": "Polyval.svg",
       "phases": [
         "ALGEBRAIC"
       ],
@@ -1073,9 +1073,14 @@
           0
         ]
       },
+      "paramSpecs": {
+        "Coefficients": {
+          "kind": "expression"
+        }
+      },
       "render": {
         "type": "image",
-        "src": "exports/polynomial.svg",
+        "src": "exports/Polyval.svg",
         "svgMode": "element",
         "preserveAspectRatio": "none",
         "x": 0,
@@ -1097,11 +1102,11 @@
 // LICENCE_BLOCK_END
 //=============================================================================
 // Vector math blocks (Coselica Blocks.Math.Vectors parity):
-//   sumElements:       y = sum_i u[i]         (one vector -&gt; scalar)
-//   productOfElements: y = prod_i u[i]        (one vector -&gt; scalar)
-//   dotProduct:        y = sum_i a[i] b[i]    (two vectors -&gt; scalar)
+//   DotProduct:        y = sum_i a[i] b[i]    (two vectors -&gt; scalar)
 //   crossProduct:      y = a x b              (two 3-vectors -&gt; 3-vector)
-// All feedthrough (ALGEBRAIC), real double; dims set via resolveDims.
+// All feedthrough (ALGEBRAIC), real double; dims set via resolveDims. The sum
+// and the product of the elements of one vector are Sum and Product with one
+// input (NFlowElementReduction.hpp).
 //=============================================================================
 #include "SimEngineTypes.hpp"
 #include "BlockRegistry.hpp"
@@ -1112,36 +1117,6 @@
 namespace Nelson {
 //=============================================================================
 namespace NFlow {
-    //=============================================================================
-    static bool
-    handleSumElements(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
-    {
-        if (phase != Phase::ALGEBRAIC) {
-            return false;
-        }
-        SigView u = getInputSig(ctx, b.nid, 0);
-        double acc = 0.0;
-        for (int i = 0; i &lt; u.width; ++i) {
-            acc += sigAt(u, i);
-        }
-        setOutput(ctx, b.nid, acc);
-        return false;
-    }
-    //=============================================================================
-    static bool
-    handleProductOfElements(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
-    {
-        if (phase != Phase::ALGEBRAIC) {
-            return false;
-        }
-        SigView u = getInputSig(ctx, b.nid, 0);
-        double acc = 1.0;
-        for (int i = 0; i &lt; u.width; ++i) {
-            acc *= sigAt(u, i);
-        }
-        setOutput(ctx, b.nid, acc);
-        return false;
-    }
     //=============================================================================
     static bool
     handleDotProduct(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
@@ -1188,28 +1163,8 @@ namespace NFlow {
         ft.requiresDoubleInputs = true;
 
         reg.registerHandler(
-            "sumElements", handleSumElements, { Phase::ALGEBRAIC }, "builtin.math", ft);
-        reg.setDimsMetadata("sumElements", true,
-            [](const Block&amp;, const ValMap&amp;, const std::vector&lt;PortSig&gt;&amp;,
-                std::vector&lt;PortSig&gt;&amp; outSigs, std::string&amp;) {
-                outSigs[0].setScalar();
-                outSigs[0].type = SigType::Double;
-                return true;
-            });
-
-        reg.registerHandler(
-            "productOfElements", handleProductOfElements, { Phase::ALGEBRAIC }, "builtin.math", ft);
-        reg.setDimsMetadata("productOfElements", true,
-            [](const Block&amp;, const ValMap&amp;, const std::vector&lt;PortSig&gt;&amp;,
-                std::vector&lt;PortSig&gt;&amp; outSigs, std::string&amp;) {
-                outSigs[0].setScalar();
-                outSigs[0].type = SigType::Double;
-                return true;
-            });
-
-        reg.registerHandler(
-            "dotProduct", handleDotProduct, { Phase::ALGEBRAIC }, "builtin.math", ft);
-        reg.setDimsMetadata("dotProduct", true,
+            "DotProduct", handleDotProduct, { Phase::ALGEBRAIC }, "builtin.math", ft);
+        reg.setDimsMetadata("DotProduct", true,
             [](const Block&amp;, const ValMap&amp;, const std::vector&lt;PortSig&gt;&amp;,
                 std::vector&lt;PortSig&gt;&amp; outSigs, std::string&amp;) {
                 outSigs[0].setScalar();
@@ -1234,6 +1189,15 @@ namespace NFlow {
             });
     }
     //=============================================================================
+    // The matrix / vector-math built-ins of builtin.math (DotProduct,
+    // crossProduct); the matrix product itself is Product with Multiplication
+    // 'Matrix(*)'.
+    void
+    registerMatrixHandlers(BlockRegistry&amp; reg)
+    {
+        registerVectorMathHandlers(reg);
+    }
+    //=============================================================================
 } // namespace NFlow
 //=============================================================================
 } // namespace Nelson
@@ -1244,7 +1208,7 @@ namespace NFlow {
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">🔗</span>See Also</div>
-<div><a class="see-also-link" href="../../nflow_blocks/math/sum.html">sum</a></div>
+<div><a class="see-also-link" href="../../nflow_blocks/math/Sum.html">Sum</a></div>
 </div>
 <div class="section">
 <div class="section-title">

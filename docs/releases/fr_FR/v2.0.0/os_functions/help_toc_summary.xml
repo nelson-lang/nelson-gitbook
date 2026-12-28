@@ -11,21 +11,22 @@
       <keyword name="cmdsep" link="cmdsep.html" description="Séparateur de commande pour le système d'exploitation courant."/>
       <keyword name="computer" link="computer.html" description="Informations sur le système."/>
       <keyword name="createGUID" link="createGUID.html" description="Crée un GUID."/>
-      <keyword name="dos" link="dos.html" description="Executer une commande avec l'interpreteur du systeme d'exploitation."/>
+      <keyword name="dos" link="dos.html" description="Exécuter une commande avec l'interpréteur du système d'exploitation."/>
       <keyword name="getenv" link="getenv.html" description="Obtenir la valeur d'une variable d'environnement."/>
       <keyword name="hostname" link="hostname.html" description="obtenir le nom d'hôte de cet ordinateur."/>
-      <keyword name="isenv" link="isenv.html" description="Determine si une variable d'environnement existe."/>
+      <keyword name="isenv" link="isenv.html" description="Détermine si une variable d'environnement existe."/>
       <keyword name="ismac" link="ismac.html" description="Vérifie si la version est pour la plateforme macOS."/>
       <keyword name="ispc" link="ispc.html" description="Vérifie si la version est pour la plateforme Windows."/>
       <keyword name="isunix" link="isunix.html" description="Vérifie si la version est pour une plateforme GNU/Linux ou Unix."/>
       <keyword name="iswasm" link="iswasm.html" description="Vérifie si la version est pour la plateforme WebAssembly."/>
       <keyword name="loadenv" link="loadenv.html" description="Charger les variables d'environnement définies dans des fichiers .env ou des fichiers texte ordinaires."/>
+      <keyword name="nelson.os.Process" link="nelson.os.Process.html" description="Lance un programme externe et echange ses entrees et sorties standard."/>
       <keyword name="searchenv" link="searchenv.html" description="Recherche un fichier en utilisant les chemins définis dans une variable d'environnement."/>
-      <keyword name="setenv" link="setenv.html" description="Definir ou supprimer une variable d'environnement."/>
+      <keyword name="setenv" link="setenv.html" description="Définir ou supprimer une variable d'environnement."/>
       <keyword name="system" link="system.html" description="Exécution de commandes shell."/>
       <keyword name="dos" link="system.html" description="Exécution de commandes shell." alias="true"/>
       <keyword name="unix" link="system.html" description="Exécution de commandes shell." alias="true"/>
-      <keyword name="unix" link="unix.html" description="Executer des commandes avec l'interpreteur du systeme d'exploitation."/>
+      <keyword name="unix" link="unix.html" description="Exécuter des commandes avec l'interpréteur du système d'exploitation."/>
       <keyword name="unsetenv" link="unsetenv.html" description="Supprime une variable d'environnement."/>
       <keyword name="username" link="username.html" description="obtenir le nom d'utilisateur courant."/>
       <keyword name="winopen" link="winopen.html" description="Ouvrir un fichier dans l'application appropriée (Windows seulement)."/>

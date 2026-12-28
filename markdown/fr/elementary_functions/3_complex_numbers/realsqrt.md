@@ -1,6 +1,6 @@
 # realsqrt
 
-Racine carree avec resultat reel uniquement.
+Racine carrée avec résultat réel uniquement.
 
 ## 📝 Syntaxe
 
@@ -17,7 +17,7 @@ Racine carree avec resultat reel uniquement.
 ## 📄 Description
 
 
-<b>realsqrt</b> calcule sqrt(X) et renvoie une erreur si une entree ou le resultat est complexe.
+<b>realsqrt</b> calcule sqrt(X) et renvoie une erreur si une entrée ou le résultat est complexe.
 
 ## 💡 Exemple
 

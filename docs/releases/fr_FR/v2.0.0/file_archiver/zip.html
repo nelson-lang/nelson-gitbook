@@ -37,7 +37,7 @@ res = zip(zipname, files, rootdir)
 </tr>
 <tr>
 <td class="param-name">zipname</td>
-<td>une chaîne : fichier de destination de l'archive zip.</td>
+<td>une chaîne : fichier de destination de l'archive zip. '.zip' est ajouté seulement quand le nom n'a pas d'extension ; toute autre extension (par exemple '.nlx' ou '.fmu') est conservée.</td>
 </tr>
 <tr>
 <td class="param-name">files</td>
@@ -45,7 +45,7 @@ res = zip(zipname, files, rootdir)
 </tr>
 <tr>
 <td class="param-name">rootdir</td>
-<td>un vecteur de caractères ou une chaîne : chemin racine pour les fichiers à compresser.</td>
+<td>un vecteur de caractères ou une chaîne : chemin racine pour les fichiers à compresser. Les noms relatifs de files sont cherchés et stockés relativement à rootdir, avec ou sans '/' final.</td>
 </tr>
 </table>
 </div>
@@ -69,15 +69,25 @@ res = zip(zipname, files, rootdir)
 <div>
     <p>
       <b>zip</b> compresse des fichiers et des répertoires dans une archive zip.</p>
-    <p>Chaque fichier individuel doit être inférieur à 4 Go.</p>
-    <p>Le nombre de fichiers spécifiés doit être inférieur à 65535.</p>
+    <p>Les noms peuvent utiliser les jokers '*' (des caractères quelconques) et '?' (un caractère).</p>
+    <p>Un nom absolu est stocké relativement à son dossier parent : 'C:/data/a.txt' donne 'a.txt', et le dossier 'C:/data' donne des entrées 'data/...'.</p>
+    <p>En cas d'erreur, l'archive partielle est supprimée.</p>
+    <p>Un dossier ajoute ses fichiers et ses sous-dossiers vides ; seuls les dossiers vides ont leur propre entrée, et ils sont listés sans '/' final. Un joker qui désigne un dossier ajoute son contenu.</p>
+    <p>Chaque entrée conserve la date de modification de son fichier.</p>
+    <p>Les fichiers de plus de 4 Go et les archives de plus de 65535 entrées sont écrits au format ZIP64.</p>
+    <p>Les fichiers sont compressés l'un après l'autre et écrits dans l'ordre.</p>
+    <p>Ctrl+C arrête la compression et supprime l'archive partielle.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
-<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">zip([tempdir(), 'test.zip'], [nelsonroot(), '/module_skeleton'])</code></pre>
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">folder = [tempdir(), createGUID()];
+mkdir(folder);
+filewrite([folder, '/a.txt'], 'first file');
+filewrite([folder, '/b.txt'], 'second file');
+zip([tempdir(), 'test.zip'], folder)</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
 </div>
@@ -97,6 +107,10 @@ res = zip(zipname, files, rootdir)
 <tr>
 <td class="version">1.0.0</td>
 <td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>'.zip' ajouté à un nom d'archive sans extension, noms des entrées relatifs à rootdir ou au dossier parent des noms absolus.</td>
 </tr>
 </table>
 </div>

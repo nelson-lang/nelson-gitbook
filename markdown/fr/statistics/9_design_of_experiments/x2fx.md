@@ -9,7 +9,7 @@ Convertir des facteurs en matrice de plan.
 ## 📄 Description
 
 
-<b>x2fx</b> cree une matrice de plan avec une colonne constante et les termes demandes par la specification du modele.
+<b>x2fx</b> crée une matrice de plan avec une colonne constante et les termes demandes par la spécification du modèle.
 
 ## Fonction(s) utilisée(s)
 
@@ -21,14 +21,14 @@ Convertir des facteurs en matrice de plan.
 
 ## 💡 Exemples
 
-Creer des matrices de modele courantes depuis des reglages de facteurs.
+Créer des matrices de modèle courantes depuis des réglages de facteurs.
 
 ```matlab
 X = [1 2; 3 4];
 Dlinear = x2fx(X, 'linear')
 Dquadratic = x2fx(X, 'quadratic')
 ```
-Utiliser une matrice de specification de modele explicite.
+Utiliser une matrice de spécification de modèle explicite.
 
 ```matlab
 X = [1 2; 3 4];

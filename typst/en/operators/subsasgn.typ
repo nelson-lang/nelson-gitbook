@@ -22,6 +22,8 @@ Redefine subscripted assignment.
 
 #strong[B \= subsasgn(A, S, B)]; assigns a value to an element of a cell or matrix.
 
+ #strong[S]; can have several indexing steps, as in #strong[A.name(2) \= B];. An empty value #strong[\[\]]; or #strong['']; with a last step #strong[()]; deletes elements.
+
 
 == Example
 

@@ -2,7 +2,7 @@
 
 = addgateway <modules_manager:addgateway>
 
-Ajoute dynamiquement des builtins au moment de l'execution.
+Ajoute dynamiquement des builtins au moment de l'exécution.
 
 == Syntaxe
 
@@ -12,22 +12,22 @@ Ajoute dynamiquement des builtins au moment de l'execution.
 
 == Argument d'entrée
 
-/ dyn\_lib\_path: chaine : chemin d'une bibliotheque dynamique preparee pour Nelson.
-/ mode: chaine : #strong[auto]; utilise le cache gateway et le lazy-loading quand c'est possible, #strong[loaded]; force le chargement immediat.
+/ dyn\_lib\_path: chaîne : chemin d'une bibliothèque dynamique préparée pour Nelson.
+/ mode: chaîne : #strong[auto]; utilise le cache gateway et le lazy-loading quand c'est possible, #strong[loaded]; force le chargement immédiat.
 
 == Description
 
-#strong[addgateway(dyn\_lib\_path)]; ajoute dynamiquement des builtins au moment de l'execution.
+#strong[addgateway(dyn\_lib\_path)]; ajoute dynamiquement des builtins au moment de l'exécution.
 
- La bibliotheque dynamique doit fournir #strong[GetGatewayDescriptor]; et #strong[AddGateway];.
+ La bibliothèque dynamique doit fournir #strong[GetGatewayDescriptor]; et #strong[AddGateway];.
 
- Par defaut, le mode #strong[auto]; enregistre les builtins lazy depuis le cache quand c'est possible. Utiliser #strong[loaded]; force le chargement immediat de la bibliotheque dynamique.
+ Par défaut, le mode #strong[auto]; enregistre les builtins lazy depuis le cache quand c'est possible. Utiliser #strong[loaded]; force le chargement immédiat de la bibliothèque dynamique.
 
- Les descriptors de gateway sont stockes dans un cache unique, #strong[prefdir()\/gateway\_cache.json];. Nelson reconstruit automatiquement l'entree du cache quand la bibliotheque dynamique est modifiee.
+ Les descriptors de gateway sont stockés dans un cache unique, #strong[prefdir()\/gateway\_cache.json];. Nelson reconstruit automatiquement l'entrée du cache quand la bibliothèque dynamique est modifiée.
 
- Definir #strong[NELSON\_GATEWAY\_TRACE\=1]; affiche les decisions de cache et de chargement des gateways. Definir #strong[NELSON\_GATEWAY\_FORCE\_LOADED\=1]; force le chargement immediat de toutes les gateways.
+ Définir #strong[NELSON\_GATEWAY\_TRACE\=1]; affiche les décisions de cache et de chargement des gateways. Définir #strong[NELSON\_GATEWAY\_FORCE\_LOADED\=1]; force le chargement immédiat de toutes les gateways.
 
- Si la gateway est deja chargee, aucune erreur ni avertissement ne sera leve.
+ Si la gateway est déjà chargée, aucune erreur ni avertissement ne sera levé.
 
 
 == Exemple

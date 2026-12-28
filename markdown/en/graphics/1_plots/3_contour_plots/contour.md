@@ -37,7 +37,9 @@ Nelson automatically selects contour lines based on the values in Z. The column 
 
 The matrices X and Y provide the coordinates, while Z contains the height values for generating the contour plot. 
 
-See [contour properties](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.contour.properties.md) for the complete property list.
+See [contour properties](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.contour.properties.md) for the complete property list. 
+
+The axes keep their limits tight to the data: <b>XLimitMethod</b>, <b>YLimitMethod</b> and <b>ZLimitMethod</b> are set to <b>tight</b>, and the limits span the grid of the data, not only the lines drawn.
 
 ## 💡 Examples
 

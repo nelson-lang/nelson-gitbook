@@ -1,51 +1,51 @@
 #import "../nelson_help.typ": *
 
-= detectChange <nflow_blocks:discrete.detectChange>
+= DetectChange <nflow_blocks:discrete.DetectChange>
 
 
-#block-icon(image("detectChange.svg"))
+#block-icon(image("DetectChange.svg"))
 
-Sort 1 a tout pas ou l entree differe du pas precedent.
+Sort 1 à tout pas ou l entrée diffère du pas précédent.
 
 == Syntaxe
 
-- #raw("Type de bloc : detectChange");
+- #raw("Type de bloc : DetectChange");
 
 == Argument d'entrée
 
-/ ports d entree: 1 port(s) d entree declare(s).
+/ ports d'entrée: 1 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ ports de sortie: 1 port(s) de sortie declare(s).
+/ ports de sortie: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Sort 1 a tout pas ou l entree differe du pas precedent.
+Sort 1 à tout pas ou l entrée diffère du pas précédent.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Discret], 
-  [Type], [#raw("detectChange");], 
-  [Libelle], [Detect Change], 
+  [Bibliothèque], [Discret], 
+  [Type], [#raw("DetectChange");], 
+  [Libellé], [Detect Change], 
 )
   #strong[Description];
 
- Sort 1 a tout pas dont l'entree differe de sa valeur au pas precedent, sinon 0. #raw("InitialCondition"); initialise la valeur "avant" le premier pas. Avec etat (l'entree precedente est memorisee) ; element par element sur une entree vectorielle.
+ Sort 1 à tout pas dont l'entrée diffère de sa valeur au pas précédent, sinon 0. #raw("InitialCondition"); initialise la valeur "avant" le premier pas. Avec état (l'entrée précédente est mémorisée) ; élément par élément sur une entrée vectorielle.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [gauche], [x\=0, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [gauche], [x\=0, y\=40], 
 )
  #strong[Sortie(s)];
 
@@ -53,42 +53,42 @@ Sort 1 a tout pas ou l entree differe du pas precedent.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [droite], [x\=80, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [droite], [x\=80, y\=40], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
+  table.header([Paramètre], [Valeur par défaut], ),
   [#raw("InitialCondition");], [0], 
 )
- #strong[Caracteristiques du bloc];
+ #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [detectChange], 
+  [Type de bloc], [DetectChange], 
   [Famille], [Discret], 
   [Taille rendue], [80 x 80], 
   [Phases], [INIT, OUTPUT, UPDATE], 
-  [Etat interne ou historique], [oui], 
-  [Type de donnees du signal], [valeurs numeriques double], 
+  [État interne ou historique], [oui], 
+  [Type de données du signal], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- OUTPUT : out \= (u !\= prev) ? 1 : 0. UPDATE : prev \= u. #strong[Equation ou regle];
+- OUTPUT : out \= (u !\= prev) ? 1 : 0. UPDATE : prev \= u. #strong[Équation ou règle];
 
- #latex("y_k = [\\,u_k \\neq u_{k-1}\\,]"); #strong[Capacites etendues];
+ #latex("y_k = [\\,u_k \\neq u_{k-1}\\,]"); #strong[Capacités étendues];
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -96,15 +96,15 @@ Sort 1 a tout pas ou l entree differe du pas precedent.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/discrete/detectChange.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/discrete/DetectChange.cpp", title: "Runtime")
 
 
 == Exemple
 
-Detecter qu'une rampe change a chaque pas (1 apres le premier echantillon).
+Détecter qu'une rampe change à chaque pas (1 après le premier échantillon).
 
 ``````matlab
-d.blocks={ struct('id','r','type','ramp','inputs',0,'outputs',1,'params',struct('slope',1)), struct('id','dc','type','detectChange','inputs',1,'outputs',1,'params',struct('InitialCondition',0)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','r','type','Ramp','inputs',0,'outputs',1,'params',struct('slope',1)), struct('id','dc','type','DetectChange','inputs',1,'outputs',1,'params',struct('InitialCondition',0)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','r','to','dc','fromIndex',0,'toIndex',0), struct('from','dc','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=1.0; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -113,7 +113,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == Voir aussi
 
-#nlink(<nflow_blocks:discrete.detectIncrease>)[detectIncrease];, #nlink(<nflow_blocks:discrete.detectDecrease>)[detectDecrease];, #nlink(<nflow_blocks:discrete.risingEdge>)[risingEdge];.
+#nlink(<nflow_blocks:discrete.DetectIncrease>)[DetectIncrease];, #nlink(<nflow_blocks:discrete.DetectDecrease>)[DetectDecrease];, #nlink(<nflow_blocks:discrete.DetectRisePositive>)[DetectRisePositive];.
 
 == Historique
 

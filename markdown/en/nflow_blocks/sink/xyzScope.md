@@ -52,16 +52,16 @@ This block declares no output ports.
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>xMin</code> |  | 
-| <code>xMax</code> |  | 
-| <code>yMin</code> |  | 
-| <code>yMax</code> |  | 
-| <code>zMin</code> |  | 
-| <code>zMax</code> |  | 
+| <code>XMin</code> |  | 
+| <code>XMax</code> |  | 
+| <code>YMin</code> |  | 
+| <code>YMax</code> |  | 
+| <code>ZMin</code> |  | 
+| <code>ZMax</code> |  | 
 | <code>width</code> | 220 | 
 | <code>height</code> | 180 | 
-| <code>rotationX</code> | 30 | 
-| <code>rotationY</code> | 45 | 
+| <code>RotationX</code> | 30 | 
+| <code>RotationY</code> | 45 | 
 
  
 
@@ -69,16 +69,16 @@ This block declares no output ports.
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>xMin</code> 
-- <code>xMax</code> 
-- <code>yMin</code> 
-- <code>yMax</code> 
-- <code>zMin</code> 
-- <code>zMax</code> 
+- <code>XMin</code> 
+- <code>XMax</code> 
+- <code>YMin</code> 
+- <code>YMax</code> 
+- <code>ZMin</code> 
+- <code>ZMax</code> 
 - <code>width</code> 
 - <code>height</code> 
-- <code>rotationX</code> 
-- <code>rotationY</code> 
+- <code>RotationX</code> 
+- <code>RotationY</code> 
 
 <b>Block Characteristics</b> 
 
@@ -117,7 +117,7 @@ Code generation: supported for C and Rust.
 
 ## 🔗 See also
 
-[scope](../../nflow_blocks/sink/scope.md), [xyScope](../../nflow_blocks/sink/xyScope.md).
+[Scope](../../nflow_blocks/sink/Scope.md), [xyScope](../../nflow_blocks/sink/xyScope.md).
 
 ## 🕔 History
 

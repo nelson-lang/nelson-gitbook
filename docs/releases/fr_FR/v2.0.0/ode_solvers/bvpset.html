@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">bvpset</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Cree ou met a jour des options BVP.</div></div>
+<div class="section syntax-section"><div class="subtitle">Crée ou met à jour des options BVP.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -32,17 +32,17 @@ options = bvpset(name, value)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>bvpset</b> cree des options pour les solveurs de problemes aux limites.</p>
+      <b>bvpset</b> crée des options pour les solveurs de problèmes aux limites.</p>
     <table style="width:100%">
       <tr>
         <th>Option</th>
-        <th>Role</th>
+        <th>Rôle</th>
       </tr>
       <tr>
         <td>
 <b>RelTol</b>, <b>AbsTol</b>
 </td>
-        <td>Tolerances de resolution.</td>
+        <td>Tolérances de résolution.</td>
       </tr>
       <tr>
         <td><b>NMax</b></td>
@@ -52,7 +52,7 @@ options = bvpset(name, value)
         <td>
 <b>FJacobian</b>, <b>BCJacobian</b>
 </td>
-        <td>Jacobiens analytiques pour l equation et les conditions aux limites.</td>
+        <td>Jacobiens analytiques pour l équation et les conditions aux limites.</td>
       </tr>
       <tr>
         <td>
@@ -61,14 +61,14 @@ options = bvpset(name, value)
         <td>Vectorisation, terme singulier et affichage des statistiques.</td>
       </tr>
     </table>
-    <p>Les noms pris en charge incluent <b>AbsTol</b>, <b>RelTol</b>, <b>NMax</b>, <b>Stats</b>, <b>Vectorized</b>, <b>FJacobian</b>, <b>BCJacobian</b> et <b>SingularTerm</b>. <b>FJacobian</b> et <b>BCJacobian</b> sont utilises ensemble par l'iteration de Newton quand les deux callbacks sont presents.</p>
+    <p>Les noms pris en charge incluent <b>AbsTol</b>, <b>RelTol</b>, <b>NMax</b>, <b>Stats</b>, <b>Vectorized</b>, <b>FJacobian</b>, <b>BCJacobian</b> et <b>SingularTerm</b>. <b>FJacobian</b> et <b>BCJacobian</b> sont utilisés ensemble par l'itération de Newton quand les deux callbacks sont présents.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Exemple complet des fonctionnalites DDE et BVP ajoutees.</div>
+<div class="example-title">Exemple complet des fonctionnalités DDE et BVP ajoutées.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">rootPath = modulepath('ode_solvers', 'root');
 run([rootPath, '/examples/dde_bvp_added_features_example.m'])</code></pre>

@@ -1,6 +1,6 @@
 # timeseries.mtimes
 
-Multiplication matricielle pour les donnees timeseries.
+Multiplication matricielle pour les données timeseries.
 
 ## 📝 Syntaxe
 
@@ -14,12 +14,12 @@ Multiplication matricielle pour les donnees timeseries.
 
 ## 📤 Argument de sortie
 
-- tsOut - Objet timeseries resultant.
+- tsOut - Objet timeseries résultant.
 
 ## 📄 Description
 
 
-<b>mtimes</b> Applique la multiplication matricielle aux valeurs de donnees et preserve l'axe temporel d'une entree timeseries.
+<b>mtimes</b> Applique la multiplication matricielle aux valeurs de données et préserve l'axe temporel d'une entrée timeseries.
 
 ## 💡 Exemple
 

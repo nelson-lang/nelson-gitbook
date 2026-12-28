@@ -1,6 +1,6 @@
 # asserts.endsWith
 
-Verifie qu'un texte se termine par un suffixe.
+Vérifie qu'un texte se termine par un suffixe.
 
 ## 📝 Syntaxe
 
@@ -9,20 +9,20 @@ Verifie qu'un texte se termine par un suffixe.
 
 ## 📥 Argument d'entrée
 
-- text - Vecteur de caracteres ou scalaire string a tester.
+- text - Vecteur de caractères ou scalaire string à tester.
 - suffix - Suffixe attendu.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsque text se termine par suffix. 
+L'assertion réussit lorsque text se termine par suffix. 
 
-Avec sorties, un suffixe manquant est retourne comme echec d'assertion.
+Avec sorties, un suffixe manquant est retourné comme échec d'assertion.
 
 ## 💡 Exemples
 

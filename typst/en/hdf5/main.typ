@@ -21,6 +21,7 @@ The HDF5 module provides support for working with Hierarchical Data Format (HDF5
 - #nlink(<hdf5:h5writeatt>)[h5writeatt]: Writes HDF5 attribute.
 - #nlink(<hdf5:isnh5file>)[isnh5file]: Checks if filename a valid .nh5 file
 - #nlink(<hdf5:loadnh5>)[loadnh5]: load data from .nh5 file into Nelson's workspace.
+- #nlink(<hdf5:nh5file>)[nh5file]: Load and save parts of variables in a .nh5 file.
 - #nlink(<hdf5:savenh5>)[savenh5]: save workspace variables to .nh5 file
 - #nlink(<hdf5:whonh5>)[whonh5]: List variables in an valid .nh5 file.
 - #nlink(<hdf5:whosnh5>)[whosnh5]: List variables in an valid .nh5 file with sizes and types.
@@ -45,6 +46,8 @@ The HDF5 module provides support for working with Hierarchical Data Format (HDF5
 #include "isnh5file.typ"
 #pagebreak(weak: true)
 #include "loadnh5.typ"
+#pagebreak(weak: true)
+#include "nh5file.typ"
 #pagebreak(weak: true)
 #include "savenh5.typ"
 #pagebreak(weak: true)

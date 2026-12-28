@@ -39,7 +39,7 @@ A = 'nel';
 B = 'son';
 C = horzcat(A, B)
 ```
-Concatener des caracteres et nombres comme codes caractere.
+Concaténer des caractères et nombres comme codes caractère.
 
 ```matlab
 C = [char(65) 1];

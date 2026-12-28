@@ -14,9 +14,9 @@ Test des runs pour le hasard.
 
 == Description
 
-#strong[runstest]; teste si les valeurs d'un vecteur apparaissent dans un ordre aleatoire. Le test par defaut compte les runs au-dessus et au-dessous de la moyenne de #strong[x];. Une valeur scalaire #strong[v]; peut etre fournie comme reference. Le mode #strong[ud]; compte les runs de montee et descente.
+#strong[runstest]; teste si les valeurs d'un vecteur apparaissent dans un ordre aléatoire. Le test par défaut compte les runs au-dessus et au-dessous de la moyenne de #strong[x];. Une valeur scalaire #strong[v]; peut être fournie comme référence. Le mode #strong[ud]; compte les runs de montée et descente.
 
- Les arguments nom-valeur incluent #strong[Alpha];, #strong[Method]; et #strong[Tail];. Les valeurs #strong[NaN]; et les valeurs exactement egales a la reference sont omises.
+ Les arguments nom-valeur incluent #strong[Alpha];, #strong[Method]; et #strong[Tail];. Les valeurs #strong[NaN]; et les valeurs exactement égales à la référence sont omises.
 
 
 == Exemple

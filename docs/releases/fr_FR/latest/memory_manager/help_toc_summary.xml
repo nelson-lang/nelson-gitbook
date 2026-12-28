@@ -2,11 +2,11 @@
 <help_summary>
   <toc>
     <module>memory_manager</module>
-    <section name="Fonctions du gestionnaire de memoire">
+    <section name="Fonctions du gestionnaire de mémoire">
       <chapter_description>
-    <p>Le module Memory Manager fournit des outils pour gerer les variables et la memoire dans Nelson.</p>
-    <p>Il prend en charge la creation, l'affectation, l'interrogation et la suppression de variables dans differentes portees, ainsi que la gestion des variables globales et persistantes.</p>
-    <p>Le module permet aussi d'inspecter la memoire, de verrouiller des variables et d'enumerer le contenu de l'espace de travail.</p>
+    <p>Le module Memory Manager fournit des outils pour gérer les variables et la mémoire dans Nelson.</p>
+    <p>Il prend en charge la création, l'affectation, l'interrogation et la suppression de variables dans différentes portées, ainsi que la gestion des variables globales et persistantes.</p>
+    <p>Le module permet aussi d'inspecter la mémoire, de verrouiller des variables et d'enumerer le contenu de l'espace de travail.</p>
   </chapter_description>
       <keyword name="acquirevar" link="acquirevar.html" description="Récupère la valeur d'une variable depuis une portée de variables spécifiée."/>
       <keyword name="assignin" link="assignin.html" description="Assigne une valeur à une variable dans une portée de variables spécifiée."/>

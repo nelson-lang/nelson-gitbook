@@ -67,7 +67,7 @@ bodeplot(sys, w, ...)
 </tr>
 <tr>
 <td class="param-name">magnitude</td>
-<td>Amplitude : taille 1 x 1 x k (SISO).</td>
+<td>Gain en valeur absolue : taille 1 x 1 x k (SISO). <b>20 * log10(magnitude)</b> donne des décibels.</td>
 </tr>
 <tr>
 <td class="param-name">phase</td>
@@ -123,6 +123,10 @@ bodeplot(G, opt, '--');</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>magnitude est renvoyé en valeur absolue au lieu de décibels</td>
 </tr>
 </table>
 </div>

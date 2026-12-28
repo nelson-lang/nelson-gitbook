@@ -2,7 +2,7 @@
 
 = trimmean <statistics:1_descriptive_statistics_visualization.trimmean>
 
-Moyenne apres suppression des valeurs extremes.
+Moyenne après suppression des valeurs extrêmes.
 
 == Syntaxe
 
@@ -14,9 +14,9 @@ Moyenne apres suppression des valeurs extremes.
 
 == Description
 
-#strong[trimmean]; calcule la moyenne apres suppression d'un pourcentage des plus petites et plus grandes valeurs. Les valeurs #strong[NaN]; sont omises.
+#strong[trimmean]; calcule la moyenne après suppression d'un pourcentage des plus petites et plus grandes valeurs. Les valeurs #strong[NaN]; sont omises.
 
- #strong[flag]; controle les comptes de rognage non entiers et peut valoir #strong[round];, #strong[floor]; ou #strong[weighted];.
+ #strong[flag]; contrôle les comptes de rognage non entiers et peut valoir #strong[round];, #strong[floor]; ou #strong[weighted];.
 
 
 == Exemple

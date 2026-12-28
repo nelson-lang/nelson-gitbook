@@ -12,8 +12,8 @@ Remplit les trous dans les images binaires.
 
 == Argument d'entrée
 
-/ BW: Image binaire d'entree. Les valeurs non nulles sont traitees comme true.
-/ conn: Connectivite, 4 ou 8.
+/ BW: Image binaire d'entrée. Les valeurs non nulles sont traitées comme true.
+/ conn: Connectivité, 4 ou 8.
 / 'holes': Remplit les trous dans les objets de premier plan.
 
 == Argument de sortie
@@ -22,7 +22,7 @@ Remplit les trous dans les images binaires.
 
 == Description
 
-Remplit les trous dans une image binaire 2-D. Les connectivites prises en charge sont 4 et 8.
+Remplit les trous dans une image binaire 2-D. Les connectivités prises en charge sont 4 et 8.
 
 
 == Exemple

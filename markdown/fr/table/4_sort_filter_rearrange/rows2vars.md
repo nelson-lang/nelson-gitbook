@@ -9,16 +9,16 @@ Reoriente les lignes en variables.
 
 ## 📥 Argument d'entrée
 
-- T - Table d'entree.
+- T - Table d'entrée.
 
 ## 📤 Argument de sortie
 
-- T2 - Table reorientee.
+- T2 - Table réorientée.
 
 ## 📄 Description
 
 
-<b>rows2vars</b> cree des variables de table a partir des lignes de la table d'entree.
+<b>rows2vars</b> crée des variables de table à partir des lignes de la table d'entrée.
 
 ## 💡 Exemple
 

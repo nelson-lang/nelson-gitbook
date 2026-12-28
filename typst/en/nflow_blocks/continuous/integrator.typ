@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= integrator <nflow_blocks:continuous.integrator>
+= Integrator <nflow_blocks:continuous.Integrator>
 
 
-#block-icon(image("integrator.svg"))
+#block-icon(image("Integrator.svg"))
 
 Integrates the input over time with optional clamps.
 
 == Syntax
 
-- #raw("Block type: integrator");
+- #raw("Block type: Integrator");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Integrates the input over time with optional clamps.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Continuous blocks], 
-  [Type], [#raw("integrator");], 
+  [Type], [#raw("Integrator");], 
   [Label], [Integrator], 
 )
   #strong[Description];
@@ -63,9 +63,11 @@ Integrates the input over time with optional clamps.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("initial");], [0], 
-  [#raw("min");], [-inf], 
-  [#raw("max");], [inf], 
+  [#raw("InitialCondition");], [0], 
+  [#raw("ExternalReset");], [none], 
+  [#raw("InitialConditionSource");], [internal], 
+  [#raw("LowerSaturationLimit");], [-inf], 
+  [#raw("UpperSaturationLimit");], [inf], 
 )
  #strong[Inspector Keys];
 
@@ -73,15 +75,17 @@ Integrates the input over time with optional clamps.
 
  
 
-- #raw("initial");
-- #raw("min");
-- #raw("max"); #strong[Block Characteristics];
+- #raw("InitialCondition");
+- #raw("ExternalReset");
+- #raw("InitialConditionSource");
+- #raw("LowerSaturationLimit");
+- #raw("UpperSaturationLimit"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [integrator], 
+  [Block type], [Integrator], 
   [Family], [Continuous blocks], 
   [Rendered size], [80 x 80], 
   [Phases], [INIT, OUTPUT, UPDATE], 
@@ -93,11 +97,11 @@ Integrates the input over time with optional clamps.
 
  
 
-- INIT clamps initial between min and max.
+- INIT clamps InitialCondition between LowerSaturationLimit and UpperSaturationLimit.
 - OUTPUT emits the current state. UPDATE adds dt \* input and clamps the result.
-- Native defaults for min and max are negative and positive infinity. #strong[Equation or Rule];
+- Native defaults for LowerSaturationLimit and UpperSaturationLimit are negative and positive infinity. #strong[Equation or Rule];
 
- #latex("x_{k+1} = \\operatorname{clamp}(x_k + dt\\,u_k,\\,min,\\,max),\\quad y = x"); #strong[Extended Capabilities];
+ #latex("x_{k+1} = \\operatorname{clamp}(x_k + dt\\,u_k,\\,LowerSaturationLimit,\\,UpperSaturationLimit),\\quad y = x"); #strong[Extended Capabilities];
 
  This page describes the native runtime behavior observed in the module C++ sources. Declared phases indicate when the simulation engine calls the block.
 
@@ -111,12 +115,12 @@ Integrates the input over time with optional clamps.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/continuous/integrator.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/continuous/Integrator.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:continuous.derivative>)[derivative];, #nlink(<nflow_blocks:continuous.stateSpace>)[stateSpace];, #nlink(<nflow_blocks:continuous.tf>)[tf];, #nlink(<nflow_blocks:continuous.pid>)[pid];.
+#nlink(<nflow_blocks:continuous.Derivative>)[Derivative];, #nlink(<nflow_blocks:continuous.StateSpace>)[StateSpace];, #nlink(<nflow_blocks:continuous.TransferFcn>)[TransferFcn];, #nlink(<nflow_blocks:continuous.PID1dof>)[PID1dof];.
 
 == History
 

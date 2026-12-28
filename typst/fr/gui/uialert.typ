@@ -11,19 +11,19 @@ Affiche une alerte pour une figure UI.
 
 == Argument d'entrée
 
-/ parent: Handle de figure UI parent, generalement cree avec uifigure.
-/ message: Texte du message affiche dans la boite d'alerte. Utiliser un vecteur de caracteres, une chaine scalaire ou un tableau de cellules de lignes de texte.
-/ title: Titre de la boite de dialogue.
-/ Name, Value: Paires optionnelles. L'option 'Icon' selectionne le style d'icone, par exemple 'info', 'warning', 'error' ou 'question'.
+/ parent: Handle de figure UI parent, généralement crée avec uifigure.
+/ message: Texte du message affiche dans la boîte d'alerte. Utiliser un vecteur de caractères, une chaîne scalaire ou un tableau de cellules de lignes de texte.
+/ title: Titre de la boîte de dialogue.
+/ Name, Value: Paires optionnelles. L'option 'Icon' sélectionne le style d'icône, par exemple 'info', 'warning', 'error' ou 'question'.
 
 == Description
 
-uialert affiche un message d'alerte modal associe a une figure UI.
+uialert affiche un message d'alerte modal associé à une figure UI.
 
 
 == Exemples
 
-Apercu rendu pour l'image d'aide.
+Aperçu rendu pour l'image d'aide.
 
 ``````matlab
 f = figure('Name', 'Alert preview', 'Position', [100 100 420 260], 'Color', [1 1 1]);
@@ -58,7 +58,7 @@ close(f)
 #table(
   columns: 2,
   table.header([Version], [Description]),
-  [2.0.0], [version aide API dialogue mise a jour.],
+  [2.0.0], [version aide API dialogue mise à jour.],
 )
 
 // Auteur: Allan CORNET

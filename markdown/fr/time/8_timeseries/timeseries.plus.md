@@ -1,6 +1,6 @@
 # timeseries.plus
 
-Ajoute des donnees timeseries.
+Ajoute des données timeseries.
 
 ## 📝 Syntaxe
 
@@ -14,12 +14,12 @@ Ajoute des donnees timeseries.
 
 ## 📤 Argument de sortie
 
-- tsOut - Objet timeseries resultant.
+- tsOut - Objet timeseries résultant.
 
 ## 📄 Description
 
 
-<b>plus</b> Ajoute les valeurs de donnees et preserve l'axe temporel d'une entree timeseries.
+<b>plus</b> Ajoute les valeurs de données et préserve l'axe temporel d'une entrée timeseries.
 
 ## 💡 Exemple
 

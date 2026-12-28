@@ -1,6 +1,6 @@
 # tscollection.loadobj
 
-Restaure un objet tscollection depuis des donnees sauvegardees.
+Restaure un objet tscollection depuis des données sauvegardées.
 
 ## 📝 Syntaxe
 
@@ -17,7 +17,7 @@ Restaure un objet tscollection depuis des donnees sauvegardees.
 ## 📄 Description
 
 
-<b>tscollection.loadobj</b> reconstruit une collection depuis un objet ou une structure sauvegardee.
+<b>tscollection.loadobj</b> reconstruit une collection depuis un objet ou une structure sauvegardée.
 
 ## 💡 Exemple
 

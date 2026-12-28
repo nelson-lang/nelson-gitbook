@@ -4,12 +4,22 @@
     <module>ai</module>
     <section name="AI and MCP integration.">
       <chapter_description/>
-      <keyword name="aiask" link="aiask.html" description="Ask an external AI provider from Nelson."/>
-      <keyword name="aimodels" link="aimodels.html" description="List models available from an AI provider."/>
-      <keyword name="aioptions" link="aioptions.html" description="Create options for AI provider requests."/>
-      <keyword name="mcpinfo" link="mcpinfo.html" description="Return Nelson MCP server information."/>
-      <keyword name="mcpserver" link="mcpserver.html" description="Start Nelson MCP server on standard input and output."/>
       <keyword name="mcpusage" link="mcpusage.html" description="Use Nelson through MCP from an AI agent."/>
+      <keyword name="nelson.ai.acp.permissionMode" link="nelson.ai.acp.permissionMode.html" description="Get or set the assistant file-access permission mode."/>
+      <keyword name="nelson.ai.agent" link="nelson.ai.agent.html" description="Run an agentic assistant loop that can call Nelson tools."/>
+      <keyword name="nelson.ai.ask" link="nelson.ai.ask.html" description="Ask an external AI provider from Nelson."/>
+      <keyword name="nelson.ai.attachImage" link="nelson.ai.attachImage.html" description="Attach an image to the AI options for a vision model."/>
+      <keyword name="nelson.ai.isAssistantEnabled" link="nelson.ai.isAssistantEnabled.html" description="True when the AI assistant UI is enabled."/>
+      <keyword name="nelson.ai.marketplace.install" link="nelson.ai.marketplace.install.html" description="Install an assistant skill package."/>
+      <keyword name="nelson.ai.marketplace.installed" link="nelson.ai.marketplace.installed.html" description="List the installed assistant skill packages."/>
+      <keyword name="nelson.ai.marketplace.remove" link="nelson.ai.marketplace.remove.html" description="Remove an installed assistant skill package."/>
+      <keyword name="nelson.ai.marketplace.search" link="nelson.ai.marketplace.search.html" description="Search the assistant skill marketplace catalog."/>
+      <keyword name="nelson.ai.mcp.call" link="nelson.ai.mcp.call.html" description="Invoke a Nelson assistant tool in the current session."/>
+      <keyword name="nelson.ai.mcp.info" link="nelson.ai.mcp.info.html" description="Return Nelson MCP server information."/>
+      <keyword name="nelson.ai.mcp.server" link="nelson.ai.mcp.server.html" description="Start Nelson MCP server on standard input and output."/>
+      <keyword name="nelson.ai.models" link="nelson.ai.models.html" description="List models available from an AI provider."/>
+      <keyword name="nelson.ai.options" link="nelson.ai.options.html" description="Create options for AI provider requests."/>
+      <keyword name="nelson.ai.skills" link="nelson.ai.skills.html" description="List the available assistant skills."/>
     </section>
   </toc>
 </help_summary>

@@ -2,7 +2,7 @@
 
 = movmedian <data_analysis:movmedian>
 
-Mediane mobile.
+Médiane mobile.
 
 == Syntaxe
 
@@ -21,7 +21,7 @@ Mediane mobile.
 
 == Description
 
-#strong[movmedian]; calcule les medianes sur une fenetre mobile centree.
+#strong[movmedian]; calcule les médianes sur une fenêtre mobile centrée.
 
 
 == Exemple

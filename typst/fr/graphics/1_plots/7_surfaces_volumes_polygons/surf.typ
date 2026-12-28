@@ -51,7 +51,7 @@ tracé de surface.
   [#strong[CDataMapping];], [Méthode de mappage des couleurs : 'direct', 'scaled' (par défaut).], 
   [#strong[CDataMode];], [Mode de sélection pour CData : 'manual', 'auto' (par défaut).], 
   [#strong[Children];], [actuellement non utilisé : \[\]], 
-  [#strong[DiffuseStrength];], [Intensité de la lumière diffuse : scalaire dans \[0, 1\].], 
+  [#strong[DiffuseStrength];], [Intensité de la lumière diffusé : scalaire dans \[0, 1\].], 
   [#strong[EdgeAlpha];], [Transparence des arêtes : valeur scalaire dans \[0, 1\].], 
   [#strong[EdgeColor];], [Couleur des arêtes : triplets RGB.], 
   [#strong[EdgeLighting];], [Effet des objets lumineux sur les arêtes : 'flat', 'gouraud' ou 'none' (par défaut).], 
@@ -67,7 +67,7 @@ tracé de surface.
   [#strong[MeshStyle];], [Arêtes à afficher : 'row', 'column' ou 'both' (par défaut).], 
   [#strong[Parent];], [Parent : objet axes.], 
   [#strong[SpecularColorReflectance];], [Couleur des reflets spéculaires : scalaire dans \[0, 1\].], 
-  [#strong[SpecularExponent];], [Taille de la tache spéculaire : scalaire supérieur ou égal à 1.], 
+  [#strong[SpecularExponent];], [Taille de la tâche spéculaire : scalaire supérieur ou égal à 1.], 
   [#strong[SpecularStrength];], [Intensité du reflet spéculaire : scalaire dans \[0, 1\].], 
   [#strong[Tag];], [Identifiant de l'objet : vecteur de caractères, chaîne ou ' ' (par défaut).], 
   [#strong[Type];], [Type d'objet graphique : 'surface'.], 
@@ -122,7 +122,7 @@ axis square
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
   [1.7.0], [Ajout des callbacks CreateFcn, DeleteFcn.],
-  [--], [Ajout de la propriete BeingDeleted.],
+  [--], [Ajout de la propriété BeingDeleted.],
 )
 
 // Auteur: Allan CORNET

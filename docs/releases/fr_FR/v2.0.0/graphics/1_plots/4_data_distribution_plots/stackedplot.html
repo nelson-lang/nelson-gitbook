@@ -53,11 +53,11 @@ s = stackedplot(..., Name=Value)
 </tr>
 <tr>
 <td class="param-name">vars</td>
-<td>variables a afficher : noms, indices numeriques, selecteur logique ou cellule de groupes.</td>
+<td>variables à afficher : noms, indices numériques, sélecteur logique ou cellule de groupes.</td>
 </tr>
 <tr>
 <td class="param-name">X, Y</td>
-<td>tableaux numeriques, logiques, datetime ou duration.</td>
+<td>tableaux numériques, logiques, datetime ou duration.</td>
 </tr>
 </table>
 </div>
@@ -79,20 +79,20 @@ s = stackedplot(..., Name=Value)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>stackedplot</b> cree un axe par variable selectionnee et retourne un objet <b>StackedLineChart</b>.</p>
-    <p>Pour les timetables, les temps de ligne sont utilises comme valeurs x. Pour les tables, les numeros de ligne sont utilises sauf si <b>XVariable</b> est fourni.</p>
-    <p>Plusieurs tables ou timetables peuvent etre fournies. Les variables de meme nom sont combinees dans le meme axe y par defaut. Utiliser <b>CombineMatchingNames</b> avec la valeur <b>false</b> pour placer les variables de meme nom dans des axes separes.</p>
-    <p><b>LineSpec</b> definit le style de ligne, le marqueur et la couleur pour toutes les lignes tracees. Une figure parent peut etre fournie comme premier argument.</p>
-    <p>Utiliser des groupes de variables comme <b>{{'A','B'}, 'C'}</b> pour tracer plusieurs variables dans un meme axe empile.</p>
-    <p>Les variables de table non prises en charge sont ignorees. Une erreur est emise s'il ne reste aucune variable tracable. Jusqu'a 25 variables peuvent etre affichees.</p>
-    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.stackedplot.properties.html">proprietes de stackedplot</a> pour la liste complete des proprietes.</p>
+    <p><b>stackedplot</b> crée un axe par variable sélectionnée et retourne un objet <b>StackedLineChart</b>.</p>
+    <p>Pour les timetables, les temps de ligne sont utilisés comme valeurs x. Pour les tables, les numéros de ligne sont utilisés sauf si <b>XVariable</b> est fourni.</p>
+    <p>Plusieurs tables ou timetables peuvent être fournies. Les variables de même nom sont combinées dans le même axe y par défaut. Utiliser <b>CombineMatchingNames</b> avec la valeur <b>false</b> pour placer les variables de même nom dans des axes séparés.</p>
+    <p><b>LineSpec</b> définit le style de ligne, le marqueur et la couleur pour toutes les lignes tracées. Une figure parent peut être fournie comme premier argument.</p>
+    <p>Utiliser des groupes de variables comme <b>{{'A','B'}, 'C'}</b> pour tracer plusieurs variables dans un même axe empile.</p>
+    <p>Les variables de table non prises en charge sont ignorées. Une erreur est émise s'il ne reste aucune variable traçable. Jusqu'a 25 variables peuvent être affichées.</p>
+    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.stackedplot.properties.html">proprietes de stackedplot</a> pour la liste complète des propriétés.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Tracer des variables selectionnees depuis une table et modifier les proprietes du graphique.</div>
+<div class="example-title">Tracer des variables sélectionnées depuis une table et modifier les propriétés du graphique.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">close all
 Temperature = [19.4; 20.1; 21.7; 23.2; 22.6; 20.9];
@@ -126,7 +126,7 @@ s.Title = 'Weather over time';</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Tracer des variables groupees dans un meme axe.</div>
+<div class="example-title">Tracer des variables groupées dans un même axe.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">close all
 Time = (1:6)';
@@ -156,7 +156,7 @@ s.GridVisible = 'on';</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Tracer des tableaux numeriques.</div>
+<div class="example-title">Tracer des tableaux numériques.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">close all
 X = (0:0.5:5)';
@@ -167,7 +167,7 @@ s.AxesProperties(1).YScale = 'linear';</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Definir des proprietes de haut niveau du graphique.</div>
+<div class="example-title">Définir des propriétés de haut niveau du graphique.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">close all
 Temperature = [19.4; 20.1; 21.7; 23.2; 22.6; 20.9];
@@ -185,7 +185,7 @@ s.Color = [0 0 1];</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Tracer des variables correspondantes depuis deux tables dans les memes axes.</div>
+<div class="example-title">Tracer des variables correspondantes depuis deux tables dans les mêmes axes.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">close all
 Time = (1:6)';
@@ -202,7 +202,7 @@ s = stackedplot(T1, T2, {'Temperature', 'Rain'}, '--o', ...
 </div>
 </div>
 <div class="example">
-<div class="example-title">Placer les variables correspondantes dans des axes separes.</div>
+<div class="example-title">Placer les variables correspondantes dans des axes séparés.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">close all
 Time = (1:4)';
@@ -215,7 +215,7 @@ s = stackedplot({T1, T2}, {'Value'}, ...
 </div>
 </div>
 <div class="example">
-<div class="example-title">Creer un graphique empile dans une figure indiquee.</div>
+<div class="example-title">Créer un graphique empile dans une figure indiquée.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">close all
 f = figure();

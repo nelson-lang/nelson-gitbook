@@ -2,7 +2,7 @@
 
 = imregtform <image_processing:3_geometry_registration_3d.6_geometric_transforms.imregtform>
 
-Estime une transformation de recalage 2-D a partir d'images.
+Estime une transformation de recalage 2-D à partir d'images.
 
 == Syntaxe
 
@@ -12,10 +12,10 @@ Estime une transformation de recalage 2-D a partir d'images.
 == Argument d'entrée
 
 / moving: Image mobile en niveaux de gris ou RGB.
-/ fixed: Image fixe en niveaux de gris ou RGB, de meme taille que moving.
-/ transformType: Type de transformation : translation, rigid, similarity ou affine. Le mode affine estime translation, rotation, echelles X\/Y independantes et cisaillement.
-/ optimizer: Structure d'optimiseur creee par imregconfig ou structure compatible.
-/ metric: Structure de metrique ou nom de metrique : MeanSquares ou Correlation.
+/ fixed: Image fixe en niveaux de gris ou RGB, de même taille que moving.
+/ transformType: Type de transformation : translation, rigid, similarity ou affine. Le mode affine estime translation, rotation, échelles X\/Y indépendantes et cisaillement.
+/ optimizer: Structure d'optimiseur créée par imregconfig ou structure compatible.
+/ metric: Structure de métrique ou nom de métrique : MeanSquares ou Corrélation.
 
 == Argument de sortie
 
@@ -23,7 +23,7 @@ Estime une transformation de recalage 2-D a partir d'images.
 
 == Description
 
-imregtform estime une transformation de recalage 2-D simple sans dependance externe. La translation utilise une correlation de phase. Les modes rigid, similarity et affine utilisent une recherche deterministe en angle, echelle et cisaillement, notee avec la metrique choisie.
+imregtform estime une transformation de recalage 2-D simple sans dépendance externe. La translation utilise une corrélation de phase. Les modes rigid, similarity et affine utilisent une recherche déterministe en angle, échelle et cisaillement, notée avec la métrique choisie.
 
 
 == Exemple

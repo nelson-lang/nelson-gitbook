@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= magnitudeAngleToComplex <nflow_blocks:math.magnitudeAngleToComplex>
+= MagnitudeAngleToComplex <nflow_blocks:math.MagnitudeAngleToComplex>
 
 Construit un signal complexe à partir d’entrées module et angle.
 
 == Syntaxe
 
-- #raw("Block type: magnitudeAngleToComplex");
+- #raw("Block type: MagnitudeAngleToComplex");
 
 == Argument d'entrée
 
@@ -26,7 +26,7 @@ Construit un signal complexe à partir d’entrées module et angle.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Blocs math], 
-  [Type], [#raw("magnitudeAngleToComplex");], 
+  [Type], [#raw("MagnitudeAngleToComplex");], 
   [Label], [Mag-Angle to Complex], 
 )
  #strong[Description];
@@ -37,7 +37,7 @@ Construit un signal complexe à partir d’entrées module et angle.
 
  #strong[Sources d’implémentation];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -50,7 +50,7 @@ Construit un signal complexe à partir d’entrées module et angle.
 
 == Voir aussi
 
-#nlink(<nflow_blocks:math.complexToMagnitudeAngle>)[complexToMagnitudeAngle];, #nlink(<nflow_blocks:math.realImagToComplex>)[realImagToComplex];.
+#nlink(<nflow_blocks:math.ComplexToMagnitudeAngle>)[ComplexToMagnitudeAngle];, #nlink(<nflow_blocks:math.RealImagToComplex>)[RealImagToComplex];.
 
 == Historique
 

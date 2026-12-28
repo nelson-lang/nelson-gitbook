@@ -2,7 +2,7 @@
 
 = namedPattern <string:4_patterns.namedPattern>
 
-Motif nomme.
+Motif nommé.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Motif nomme.
 
 == Description
 
-#strong[namedPattern]; Motif nomme.
+#strong[namedPattern]; Motif nommé.
 
 
 == Exemple

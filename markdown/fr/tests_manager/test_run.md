@@ -30,7 +30,7 @@ Exécute les tests
 
 - module\_name - une chaîne ou une cellule de chaînes : nom du module ou liste de modules. Les cellules sont parcourues dans l'ordre des indices linéaires, y compris les vecteurs ligne et colonne.
 - file\_to\_test - une chaîne ou une cellule de chaînes : fichier à tester ou liste de noms de fichiers. Les cellules sont parcourues dans l'ordre des indices linéaires, y compris les vecteurs ligne et colonne.
-- test\_name - une string ou une cellule de chaines : nom de fichier de test dans le repertoire tests du module. L'extension .m est optionnelle.
+- test\_name - une string ou une cellule de chaînes : nom de fichier de test dans le répertoire tests du module. L'extension .m est optionnelle.
 - options - une string ou une cellule de chaînes : options supportées 'all', 'all\_tests', 'unitary\_tests', 'nonreg\_tests' ou 'benchs'. La valeur par défaut est 'all\_tests'.
 - xunitfile - une string : nom de fichier pour exporter les résultats en .xml ou .json compatible avec le format Xunit.
 - '-stoponfail' - une string : arrêter l'exécution des tests à la première erreur détectée.
@@ -43,7 +43,7 @@ Exécute les tests
 ## 📄 Description
 
 
-<b>test\_run</b> est un wrapper de compatibilite au dessus de <b>nelson.unittest.run</b>. 
+<b>test\_run</b> est un wrapper de compatibilité au dessus de <b>nelson.unittest.run</b>. 
 
 La paire optionnelle <b>'Launcher', 'webview'</b> peut être placée n'importe où dans la liste d'arguments. Elle route les tests tagués ADV-CLI vers <b>nelson-adv-cli --webview</b>afin que les figures utilisent le backend web headless (RenderWeb) ; les tags CLI et GUI sont inchangés. Le même choix peut être fixé via la variable d'environnement <b>NELSON\_UNITTEST\_LAUNCHER</b>. 
 
@@ -51,13 +51,13 @@ La paire optionnelle <b>'Launcher', 'webview'</b> peut être placée n'importe o
 
 Utilisez l'option explicite <b>all</b> pour inclure les fichiers 'bench\_\*.m' ou utilisez <b>bench\_run</b> pour exécuter les benchmarks séparément. 
 
-Chaque test ou bench est execute par un processus enfant supervise. La reutilisation exige le tag explicite <b><--REUSE PROCESS--></b>. 
+Chaque test ou bench est exécuté par un processus enfant supervise. La réutilisation exige le tag explicite <b><--REUSE PROCESS--></b>. 
 
 Cela permet à la commande courante de continuer, même si le test a créé un environnement instable. 
 
 Cela permet également aux tests d'être indépendants les uns des autres. 
 
-Utilisez <b>test\_run(module\_name, test\_name)</b> pour executer un fichier de test du repertoire tests d'un module. 
+Utilisez <b>test\_run(module\_name, test\_name)</b> pour exécuter un fichier de test du répertoire tests d'un module. 
 
 Certains tags spéciaux peuvent être insérés dans les fichiers .m pour aider au traitement du test correspondant. 
 
@@ -169,27 +169,27 @@ Ces tags doivent être trouvés dans les commentaires Nelson :
 
 <b>
         <--REUSE PROCESS-->
-      </b> Ce test ou bench autorise le runner a reutiliser le meme processus enfant pour plusieurs fichiers tagues. 
+      </b> Ce test ou bench autorise le runner a réutiliser le même processus enfant pour plusieurs fichiers tagués. 
 
-<b>nelson.unittest.tuneReuse</b> audite ces tags avec des campagnes natives isolees et reutilisees. L'ajout exige l'option explicite <b>AllowAdd</b> ; les modifications exigent <b>Apply</b>. 
+<b>nelson.unittest.tuneReuse</b> audite ces tags avec des campagnes natives isolées et réutilisées. L'ajout exige l'option explicite <b>AllowAdd</b> ; les modifications exigent <b>Apply</b>. 
 
 <b>
         <--WEIGHT N-->
-      </b> Poids positif de planification. La file dynamique demarre les fichiers les plus lourds en premier. 
+      </b> Poids positif de planification. La file dynamique démarre les fichiers les plus lourds en premier. 
 
-<b>nelson.unittest.tuneWeights</b> peut proposer ou mettre explicitement a jour ces tags depuis les resultats mesures. 
+<b>nelson.unittest.tuneWeights</b> peut proposer ou mettre explicitement à jour ces tags depuis les résultats mesures. 
 
 <b>
         <--TIMEOUT N-->
-      </b> Delai d'execution positif par fichier, en secondes, qui remplace le minuteur par defaut pour ce seul fichier. Il ne modifie pas la priorite de planification (c'est <b><--WEIGHT N--></b>). A utiliser pour un test ou un bench legitimement long qui serait sinon interrompu par le minuteur par defaut. L'option globale <b>Timeout</b>, lorsqu'elle est definie, reste prioritaire sur le tag. 
+      </b> Délai d'exécution positif par fichier, en secondes, qui remplace le minuteur par défaut pour ce seul fichier. Il ne modifie pas la priorité de planification (c'est <b><--WEIGHT N--></b>). A utiliser pour un test ou un bench légitimement long qui serait sinon interrompu par le minuteur par défaut. L'option globale <b>Timeout</b>, lorsqu'elle est définie, reste prioritaire sur le tag. 
 
 Les tests peuvent également être sautés dynamiquement en utilisant la fonction <b>skip\_testsuite</b>. 
 
 Pour éviter de bloquer l'application, les tests ont un temps d'exécution de 2 minutes et les benchs ont un temps de 6 minutes, sauf si un tag <b><--TIMEOUT N--></b> fixe une valeur par fichier. 
 
-<b>test\_run</b> utilise des workers pour executer les tests. Les fichiers non tagues sont executes dans des processus enfants separes ; les fichiers tagues avec <b><--REUSE PROCESS--></b> peuvent partager un processus enfant. 
+<b>test\_run</b> utilise des workers pour exécuter les tests. Les fichiers non tagués sont exécutés dans des processus enfants séparés ; les fichiers tagués avec <b><--REUSE PROCESS--></b> peuvent partager un processus enfant. 
 
-Les resultats sont affiches progressivement dans un ordre stable. Chaque ligne contient une icone de statut et son temps d'execution au format <b>🟢[   9.800s]</b>. 
+Les résultats sont affichés progressivement dans un ordre stable. Chaque ligne contient une icône de statut et son temps d'exécution au format <b>🟢[   9.800s]</b>. 
 
 Les tests avec<b>
         <--SEQUENTIAL TEST REQUIRED-->
@@ -199,7 +199,7 @@ Les benchs utilisent un worker lorsque cinq threads ou moins sont disponibles, e
 
 Pour l'API namespaced, utilisez <b>nelson.unittest.discover</b>, <b>nelson.unittest.select</b>, <b>nelson.unittest.plan</b>, <b>nelson.unittest.run</b>, <b>nelson.unittest.tuneWeights</b>, <b>nelson.unittest.tuneReuse</b> et <b>nelson.unittest.report</b>. 
 
-L'executeur interne de fichier de test est prive et n'est pas documente comme fonction utilisateur.
+L'executeur interne de fichier de test est privé et n'est pas documente comme fonction utilisateur.
 
 ## 💡 Exemples
 
@@ -223,8 +223,8 @@ test_run({'string', 'time'})
 ```matlab
 test_run({'string', 'time'}, 'all', [tempdir(), 'tests.xml'])
 ```
-Calibrer les tags de reutilisation des processus et les poids de planification
-        des tests et benches de tous les modules. Une cible vide selectionne tous les modules. Ces commandes
+Calibrer les tags de réutilisation des processus et les poids de planification
+        des tests et benches de tous les modules. Une cible vide sélectionne tous les modules. Ces commandes
         modifient les fichiers sources.
 
 ```matlab

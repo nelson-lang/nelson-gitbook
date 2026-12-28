@@ -10,19 +10,19 @@ Ajoute des marges a un tableau pour le filtrage ou la morphologie.
 
 ## 📥 Argument d'entrée
 
-- A - Image 2-D numerique/logique ou image RGB a completer par padding.
-- padSize - Scalaire entier non negatif ou vecteur a deux elements qui definit le padding en lignes et colonnes.
-- method - Methode de padding : constante numerique/logique, replicate, symmetric ou circular.
-- direction - Direction du padding : pre, post ou both. La valeur par defaut est both.
+- A - Image 2-D numérique/logique ou image RGB à compléter par padding.
+- padSize - Scalaire entier non négatif ou vecteur à deux éléments qui définit le padding en lignes et colonnes.
+- method - Méthode de padding : constante numérique/logique, replicate, symmetric ou circular.
+- direction - Direction du padding : pre, post ou both. La valeur par défaut est both.
 
 ## 📤 Argument de sortie
 
-- B - Image ou tableau complete par padding, avec preservation de la classe d'entree.
+- B - Image ou tableau complété par padding, avec preservation de la classe d'entrée.
 
 ## 📄 Description
 
 
-Ajoute des marges a un tableau pour le filtrage ou la morphologie. Les methodes prises en charge incluent les constantes numeriques, replicate, symmetric et circular. La direction peut etre pre, post ou both. Les options textuelles sont insensibles a la casse.
+Ajoute des marges a un tableau pour le filtrage ou la morphologie. Les méthodes prises en charge incluent les constantes numériques, replicate, symmetric et circular. La direction peut être pre, post ou both. Les options textuelles sont insensibles à la casse.
 
 ## 💡 Exemple
 

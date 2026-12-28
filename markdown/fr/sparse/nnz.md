@@ -8,7 +8,7 @@ Retourne le nombre d'éléments non nuls.
 
 ## 📥 Argument d'entrée
 
-- M - tableau numerique, logique ou caractere, sparse ou plein.
+- M - tableau numérique, logique ou caractère, sparse ou plein.
 
 ## 📤 Argument de sortie
 
@@ -19,9 +19,9 @@ Retourne le nombre d'éléments non nuls.
 
 <b>nnz</b> retourne le nombre d'éléments non nuls dans une matrice. 
 
-Les entrees pleines peuvent etre multidimensionnelles. Les entrees sparse sont 2-D et peuvent stocker des valeurs double, single, logiques, double complexes ou single complexes. 
+Les entrées pleines peuvent être multidimensionnelles. Les entrées sparse sont 2-D et peuvent stocker des valeurs double, single, logiques, double complexes ou single complexes. 
 
-Pour les matrices sparse, <b>nnz</b> compte seulement les valeurs reellement non nulles. Les valeurs nulles stockees sont ignorees.
+Pour les matrices sparse, <b>nnz</b> compte seulement les valeurs réellement non nulles. Les valeurs nulles stockées sont ignorées.
 
 ## 💡 Exemples
 
@@ -52,7 +52,7 @@ n = nnz(S)
 
 | Version | 📄 Description     |
 | ------- | --------------- |
-| 2.0.0   | comportement sparse single et valeurs nulles stockees documentes |
+| 2.0.0   | comportement sparse single et valeurs nulles stockées documentes |
 | 1.0.0   | version initiale |
 
 <!--

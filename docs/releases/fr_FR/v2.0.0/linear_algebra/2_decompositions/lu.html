@@ -25,6 +25,12 @@
 <span class="syntax-icon">📝</span>Syntaxe</div>
 <pre class="syntax-block"><code class="language-matlab">[L, U] = lu(A)
 [L, U, P] = lu(A)
+Y = lu(A)
+[L, U, p] = lu(A, outputForm)
+[L, U, P, Q] = lu(S)
+[L, U, P, Q, D] = lu(S)
+[L, U, P] = lu(S, thresh)
+[L, U, P, Q] = lu(S, thresh, outputForm)
 </code></pre>
 </div>
 <div class="section">
@@ -37,7 +43,19 @@
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>une matrice : carrÃ©e, finie (simple ou double prÃ©cision).</td>
+<td>une matrice, carrée ou non : simple ou double précision, réelle ou complexe, pleine ou creuse.</td>
+</tr>
+<tr>
+<td class="param-name">outputForm</td>
+<td>un vecteur de caractères ou une chaîne : 'matrix' (par défaut) ou 'vector'. Le début de l'un de ces mots suffit, sans tenir compte de la casse.</td>
+</tr>
+<tr>
+<td class="param-name">S</td>
+<td>une matrice creuse : simple ou double précision, réelle ou complexe.</td>
+</tr>
+<tr>
+<td class="param-name">thresh</td>
+<td>seuil de pivot entre 0 et 1 : un scalaire avec trois sorties ou moins (1 par défaut), un scalaire ou un vecteur de deux éléments avec quatre ou cinq sorties ([0.1, 0.001] par défaut).</td>
 </tr>
 </table>
 </div>
@@ -51,15 +69,23 @@
 </tr>
 <tr>
 <td class="param-name">L</td>
-<td>Facteur triangulaire infÃ©rieur : matrice (mÃªme type que A)</td>
+<td>Facteur triangulaire inférieur : matrice (même type que A)</td>
 </tr>
 <tr>
 <td class="param-name">U</td>
-<td>Facteur triangulaire supÃ©rieur : matrice (mÃªme type que A).</td>
+<td>Facteur triangulaire supérieur : matrice (même type que A).</td>
 </tr>
 <tr>
 <td class="param-name">P</td>
-<td>Permutation de lignes : matrice (mÃªme type que A).</td>
+<td>Permutation des lignes : matrice réelle (même précision que A), ou vecteur ligne de double si outputForm vaut 'vector'.</td>
+</tr>
+<tr>
+<td class="param-name">Q</td>
+<td>Permutation des colonnes : matrice creuse réelle (même précision que S), ou vecteur ligne de double si outputForm vaut 'vector'.</td>
+</tr>
+<tr>
+<td class="param-name">D</td>
+<td>Mise à l'échelle des lignes : matrice diagonale creuse réelle (même précision que S).</td>
 </tr>
 </table>
 </div>
@@ -68,14 +94,23 @@
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>[L, U] = lu(A)</b> dÃ©compose une matrice pleine <b>A</b> en deux matrices : une matrice triangulaire supÃ©rieure <b>U</b> et une matrice triangulaire infÃ©rieure permutÃ©e <b>L</b>.</p>
-    <p>Cette factorisation satisfait l'Ã©quation <b>A = L * U</b>.</p>
+      <b>[L, U] = lu(A)</b> décompose une matrice pleine <b>A</b> en deux matrices : une matrice triangulaire supérieure <b>U</b> et une matrice triangulaire inférieure permutée <b>L</b>.</p>
+    <p>Cette factorisation satisfait l'équation <b>A = L * U</b>.</p>
     <p>
-      <b>[L, U, P] = lu(A)</b> : avec trois arguments de sortie, la fonction fournit une matrice de permutation<b>P</b> en plus de la matrice triangulaire infÃ©rieure unitaire <b>L</b> et de la matrice triangulaire supÃ©rieure <b>U</b>.</p>
-    <p>Cette factorisation s'exprime comme <b>A = P'LU</b>, oÃ¹<b>L</b> est triangulaire infÃ©rieure unitaire et<b>U</b> est triangulaire supÃ©rieure.</p>
+      <b>[L, U, P] = lu(A)</b> : avec trois arguments de sortie, la fonction fournit une matrice de permutation <b>P</b> en plus de la matrice triangulaire inférieure unitaire <b>L</b> et de la matrice triangulaire supérieure <b>U</b>.</p>
+    <p>Cette factorisation s'exprime comme <b>A = P'LU</b>, où <b>L</b> est triangulaire inférieure unitaire et <b>U</b> est triangulaire supérieure.</p>
     <p>
       Les matrices sparse single et sparse single complexes sont prises en charge. Les facteurs
-      retournes conservent le stockage sparse et la precision de l'entree.</p>
+      retournés conservent le stockage sparse et la précision de l'entrée.</p>
+    <p>Avec <b>outputForm</b> égal à <b>'vector'</b>, <b>P</b> est retourné sous la forme d'un vecteur ligne <b>p</b> d'indices de lignes tel que <b>A(p, :) = L * U</b>.</p>
+    <p><b>[L, U, P, Q] = lu(S)</b> pour une matrice creuse <b>S</b> retourne aussi une permutation des colonnes <b>Q</b> choisie pour garder <b>L</b> et <b>U</b> creuses, avec <b>P * S * Q = L * U</b>.</p>
+    <p><b>[L, U, P, Q, D] = lu(S)</b> retourne aussi une matrice diagonale de mise à l'échelle <b>D</b> avec <b>P * (D \ S) * Q = L * U</b>. Chaque terme diagonal de <b>D</b> est la somme des valeurs absolues (|partie réelle| + |partie imaginaire|) d'une ligne de <b>S</b>, ou 1 pour une ligne vide.</p>
+    <p><b>thresh</b> règle le choix du pivot pour les matrices creuses. Avec trois sorties ou moins, la ligne courante reste le pivot si son module vaut au moins <b>thresh</b> fois le plus grand candidat ; 1 donne le pivot partiel. Avec quatre ou cinq sorties, <b>thresh(1)</b> est la tolérance de pivot entre les lignes et <b>thresh(2)</b> la tolérance pour garder un pivot diagonal. Des valeurs faibles favorisent le creux au détriment de la stabilité numérique.</p>
+    <p>Avec <b>outputForm</b> égal à <b>'vector'</b>, <b>Q</b> est aussi retourné sous la forme d'un vecteur ligne <b>q</b> tel que <b>S(p, q) = L * U</b>.</p>
+    <p>Pour une matrice creuse, une colonne sans pivot utilisable donne un zéro sur la diagonale de <b>U</b> ; aucune erreur n'est levée.</p>
+    <p>Les valeurs <b>NaN</b> et <b>Inf</b> sont acceptées et se propagent dans les facteurs. Le pivot est le premier élément de plus grand module de sa colonne : un <b>NaN</b> ne devient pivot que s'il est le premier candidat.</p>
+    <p>Pour une matrice <b>A</b> creuse avec trois sorties ou moins, un candidat <b>NaN</b> est toujours choisi comme pivot, celui de plus petit indice de ligne en premier. Avec quatre ou cinq sorties, un <b>NaN</b> dans la colonne fait échouer le test de seuil pour toutes les lignes, et le pivot est l'élément diagonal ou la ligne qui a le moins d'éléments.</p>
+    <p>Les matrices pleines d'au plus 16 lignes et colonnes (8 pour des données complexes) sont factorisées par un algorithme non bloqué qui arrondit chaque opération dans un ordre fixe, sans multiplication-addition fusionnée : les facteurs sont les mêmes sur toutes les plateformes. Les matrices plus grandes utilisent LAPACK.</p>
   </div>
 </div>
 <div class="section">
@@ -109,6 +144,26 @@ title('U factor')</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div>
 </div>
+<div class="example">
+<div class="example-title">Permutation des lignes sous forme de vecteur.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">A = [2 1 0; 4 3 1; 1 5 9];
+[L, U, p] = lu(A, 'vector')
+A(p, :) - L * U</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Factorisation creuse avec permutation des colonnes et mise à l'échelle des lignes.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">S = sparse([4 1 0 0; 1 5 2 0; 0 2 6 3; 1 0 3 7]);
+[L, U, P, Q, D] = lu(S);
+norm(full(P * (D \ S) * Q - L * U), 1)
+[L, U, p, q] = lu(S, 'vector');
+norm(full(S(p, q) - L * U), 1)</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
 </div>
 <div class="section">
 <div class="section-title">
@@ -134,6 +189,14 @@ title('U factor')</code></pre>
 <tr>
 <td class="version">2.0.0</td>
 <td>prise en charge des matrices sparse single et sparse single complexes.</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>ajout de outputForm 'matrix' ou 'vector'</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>ajout de quatre et cinq sorties et du seuil de pivot pour les matrices creuses</td>
 </tr>
 </table>
 </div>

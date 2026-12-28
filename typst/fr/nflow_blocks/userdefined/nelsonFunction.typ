@@ -25,7 +25,7 @@ Appelle l'interpréteur Nelson à chaque pas de simulation pour évaluer #raw("F
 
   #raw("OutputDimensions"); : -1 hérite de la largeur d'entrée (hypothèse élément par élément) ; donnez une valeur explicite quand la fonction change la largeur du signal. La fonction est sondée une fois à l'initialisation ; une largeur incohérente arrête la simulation avec un diagnostic clair, de même que toute erreur levée par la fonction.
 
- L'interpréteur étant invoqué à chaque pas, ce bloc est plus lent que les blocs natifs. Pour une expression purement mathématique, préférez le bloc #raw("expression");, qui génère aussi du code.
+ L'interpréteur étant invoqué à chaque pas, ce bloc est plus lent que les blocs natifs. Pour une expression purement mathématique, préférez le bloc #raw("Fcn");, qui génère aussi du code.
 
  #strong[Paramètres];
 
@@ -49,7 +49,7 @@ Appelle l'interpréteur Nelson à chaque pas de simulation pour évaluer #raw("F
   [Phases], [INIT, ALGEBRAIC], 
   [Transfert direct], [oui], 
   [Type de signal], [double, scalaire ou vecteur], 
-  [Génération de code], [non (rejet explicite ; remplacez par le bloc expression)], 
+  [Génération de code], [non (rejet explicite ; remplacez par le bloc Fcn)], 
 )
  
 
@@ -71,7 +71,7 @@ open_system([modulepath('nflow_blocks'), '/examples/workspace/Nelson_Function_De
 
 == Voir aussi
 
-#nlink(<nflow_blocks:userdefined.expression>)[expression];, #nlink(<nflow_blocks:source.fromWorkspace>)[fromWorkspace];.
+#nlink(<nflow_blocks:userdefined.Fcn>)[Fcn];, #nlink(<nflow_blocks:source.FromWorkspace>)[FromWorkspace];.
 
 == Historique
 

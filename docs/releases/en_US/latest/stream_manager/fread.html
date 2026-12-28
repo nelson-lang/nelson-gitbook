@@ -49,7 +49,7 @@ res = fread(fid, sz, precision, skip, arch)
 </tr>
 <tr>
 <td class="param-name">precision</td>
-<td>class of values to read</td>
+<td>class read and class returned: 'source=&gt;output', '*source' (same class) or 'source' (returns double). Default: 'uint8' (double values).</td>
 </tr>
 <tr>
 <td class="param-name">skip</td>
@@ -71,11 +71,11 @@ res = fread(fid, sz, precision, skip, arch)
 </tr>
 <tr>
 <td class="param-name">res</td>
-<td>a vector of floating point or integer type numbers</td>
+<td>values in the output class: a column vector, or an m-by-n array when sz is [m,n] or [m, Inf].</td>
 </tr>
 <tr>
 <td class="param-name">count</td>
-<td>number of characters reads into res</td>
+<td>number of elements read into res.</td>
 </tr>
 </table>
 </div>
@@ -92,6 +92,7 @@ res = fread(fid, sz, precision, skip, arch)
     <p>
       <b>ieee-le</b>, <b>l</b>: IEEE little endian.</p>
     <p>characters encoding uses <b>fopen</b> parameter.</p>
+    <p>Without '=&gt;' or '*', values are returned as double: fread(fid, 'int16') reads 2-byte integers and returns doubles, fread(fid, 'char') returns character codes. Use '*char', 'char=&gt;char' or 'uint8=&gt;char' to get characters.</p>
   </div>
 </div>
 <div class="section">
@@ -137,6 +138,10 @@ fclose(fileID);</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>'source=&gt;output' reads the source class, 'source' alone returns double, results are columns.</td>
 </tr>
 </table>
 </div>

@@ -2,7 +2,7 @@
 
 = netcdf.create <netcdf:netcdf_create>
 
-Cree un nouveau jeu de donnees netCDF.
+Crée un nouveau jeu de données netCDF.
 
 == Syntaxe
 
@@ -10,19 +10,19 @@ Cree un nouveau jeu de donnees netCDF.
 
 == Argument d'entrée
 
-/ ncid: Identifiant numerique d'un fichier ou groupe netCDF ouvert.
-/ filename: Chemin du fichier netCDF a creer, ouvrir ou modifier.
-/ mode: Mode numerique construit avec les constantes netCDF lorsque necessaire.
+/ ncid: Identifiant numérique d'un fichier ou groupe netCDF ouvert.
+/ filename: Chemin du fichier netCDF à créer, ouvrir ou modifier.
+/ mode: Mode numérique construit avec les constantes netCDF lorsque nécessaire.
 
 == Argument de sortie
 
-/ ncid: Identifiant numerique du fichier ou groupe netCDF.
+/ ncid: Identifiant numérique du fichier ou groupe netCDF.
 
 == Description
 
-netcdf.create expose une operation bas niveau de la bibliotheque netCDF.
+netcdf.create expose une opération bas niveau de la bibliothèque netCDF.
 
- Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+ Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 
 == Exemple

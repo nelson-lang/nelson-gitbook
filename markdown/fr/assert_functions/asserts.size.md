@@ -1,6 +1,6 @@
 # asserts.size
 
-Verifie qu'une valeur a les dimensions attendues.
+Vérifie qu'une valeur a les dimensions attendues.
 
 ## 📝 Syntaxe
 
@@ -9,20 +9,20 @@ Verifie qu'une valeur a les dimensions attendues.
 
 ## 📥 Argument d'entrée
 
-- value - Valeur a tester.
-- expectedSize - Vecteur numerique de longueurs de dimensions entieres non negatives.
+- value - Valeur à tester.
+- expectedSize - Vecteur numérique de longueurs de dimensions entières non négatives.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsque size(value) correspond exactement a expectedSize. 
+L'assertion réussit lorsque size(value) correspond exactement a expectedSize. 
 
-Le vecteur de taille attendu doit avoir le meme nombre de dimensions que value.
+Le vecteur de taille attendu doit avoir le même nombre de dimensions que value.
 
 ## 💡 Exemples
 

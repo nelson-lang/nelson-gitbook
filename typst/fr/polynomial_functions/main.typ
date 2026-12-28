@@ -12,15 +12,15 @@ Le module Polynomials fournit des outils pour créer, manipuler et analyser des 
 
 - #nlink(<polynomial_functions:compan>)[compan]: Matrice compagnon.
 - #nlink(<polynomial_functions:deconv>)[deconv]: Déconvolution et division polynomiale.
-- #nlink(<polynomial_functions:mkpp>)[mkpp]: Construit un polynome par morceaux
+- #nlink(<polynomial_functions:mkpp>)[mkpp]: Construit un polynôme par morceaux
 - #nlink(<polynomial_functions:poly>)[poly]: Polynôme à partir de racines ou polynôme caractéristique.
 - #nlink(<polynomial_functions:polyder>)[polyder]: Dérivation polynomiale.
 - #nlink(<polynomial_functions:polyfit>)[polyfit]: Ajustement polynomiale (polynomial curve fitting).
 - #nlink(<polynomial_functions:polyint>)[polyint]: Intégration polynomiale.
 - #nlink(<polynomial_functions:polyval>)[polyval]: Évaluation polynomiale.
 - #nlink(<polynomial_functions:polyvalm>)[polyvalm]: Évaluation de polynôme matriciel.
-- #nlink(<polynomial_functions:ppval>)[ppval]: Evalue une forme polynomiale par morceaux
-- #nlink(<polynomial_functions:residue>)[residue]: Decomposition en fractions simples (residus)
+- #nlink(<polynomial_functions:ppval>)[ppval]: Évalue une forme polynomiale par morceaux
+- #nlink(<polynomial_functions:residue>)[residue]: Décomposition en fractions simples (résidus)
 - #nlink(<polynomial_functions:roots>)[roots]: Trouver les racines d'un polynôme.
 
 

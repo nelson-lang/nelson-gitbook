@@ -2,10 +2,10 @@
 
 
     
-Le module Type Double fournit des outils pour gerer les valeurs numeriques en precision double dans Nelson.
+Le module Type Double fournit des outils pour gérer les valeurs numériques en précision double dans Nelson.
 
     
-Il convertit les valeurs en double precision et donne acces aux principales limites numeriques des nombres a virgule flottante.
+Il convertit les valeurs en double précision et donne accès aux principales limites numériques des nombres a virgule flottante.
 
   
 

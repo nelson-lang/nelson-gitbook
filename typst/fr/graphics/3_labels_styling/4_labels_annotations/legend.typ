@@ -2,7 +2,7 @@
 
 = legend <graphics:3_labels_styling.4_labels_annotations.legend>
 
-Ajoute une legende aux axes.
+Ajoute une légende aux axes.
 
 == Syntaxe
 
@@ -25,56 +25,56 @@ Ajoute une legende aux axes.
 
 == Argument d'entrée
 
-/ label1, ..., labelN: definit les etiquettes de la legende.
-/ labels: cellule de vecteurs de caracteres ou tableau de chaines.
-/ plotHandles: objets graphiques a inclure dans la legende.
-/ 'off': supprime la legende.
-/ 'toggle': active ou desactive la visibilite de la legende.
-/ 'hide': masque la legende.
-/ 'show': affiche la legende.
-/ 'boxon': affiche l'encadre autour de la legende.
-/ 'boxoff': masque l'encadre autour de la legende.
+/ label1, ..., labelN: définit les étiquettes de la légende.
+/ labels: cellule de vecteurs de caractères ou tableau de chaînes.
+/ plotHandles: objets graphiques a inclure dans la légende.
+/ 'off': supprime la légende.
+/ 'toggle': active ou désactive la visibilité de la légende.
+/ 'hide': masque la légende.
+/ 'show': affiche la légende.
+/ 'boxon': affiche l'encadre autour de la légende.
+/ 'boxoff': masque l'encadre autour de la légende.
 / ax: axes ou axes polaires cible.
-/ lcn: emplacement de la legende. La valeur par defaut est 'northeast'.
-/ propertyName: chaine scalaire ou vecteur ligne de caracteres.
+/ lcn: emplacement de la légende. La valeur par défaut est 'northeast'.
+/ propertyName: chaîne scalaire ou vecteur ligne de caractères.
 / propertyValue: une valeur.
 
 == Argument de sortie
 
 / L: un objet graphique de type legend.
-/ icons: vecteur d'objets graphiques reserve aux icones de legende.
-/ plots: objets graphiques representes par la legende.
-/ text: vecteur d'objets graphiques reserve aux textes de legende.
+/ icons: vecteur d'objets graphiques réserve aux icônes de légende.
+/ plots: objets graphiques représentés par la légende.
+/ text: vecteur d'objets graphiques réserve aux textes de légende.
 
 == Description
 
-#strong[legend]; cree ou met a jour une legende attachee aux axes cibles.
+#strong[legend]; crée ou met à jour une légende attachée aux axes cibles.
 
- Si les etiquettes sont omises, elles sont prises depuis la propriete #strong[DisplayName]; des objets traces. Quand #strong[AutoUpdate]; vaut #strong[on];, les nouveaux objets traces sont ajoutes automatiquement.
+ Si les étiquettes sont omises, elles sont prises depuis la propriété #strong[DisplayName]; des objets traces. Quand #strong[AutoUpdate]; vaut #strong[on];, les nouveaux objets traces sont ajoutés automatiquement.
 
- L'objet renvoye a le type #strong[legend]; et prend en charge les proprietes #strong[AutoUpdate];, #strong[Box];, #strong[BackgroundAlpha];, #strong[Color];, #strong[EdgeColor];, #strong[FontName];, #strong[FontSize];, #strong[FontAngle];, #strong[FontWeight];, #strong[Interpreter];, #strong[ItemHitFcn];, #strong[LineWidth];, #strong[Location];, #strong[NumColumns];, #strong[Orientation];, #strong[IconColumnWidth];, #strong[Direction];, #strong[Position];, #strong[String];, #strong[TextColor];, #strong[Units];, #strong[Title];, ainsi que les proprietes communes des objets graphiques.
+ L'objet renvoye a le type #strong[legend]; et prend en charge les propriétés #strong[AutoUpdate];, #strong[Box];, #strong[BackgroundAlpha];, #strong[Color];, #strong[EdgeColor];, #strong[FontName];, #strong[FontSize];, #strong[FontAngle];, #strong[FontWeight];, #strong[Interpréter];, #strong[ItemHitFcn];, #strong[LineWidth];, #strong[Location];, #strong[NumColumns];, #strong[Orientation];, #strong[IconColumnWidth];, #strong[Direction];, #strong[Position];, #strong[String];, #strong[TextColor];, #strong[Units];, #strong[Title];, ainsi que les propriétés communes des objets graphiques.
 
- #strong[Emplacement de la legende sur le graphique :];
+ #strong[Emplacement de la légende sur le graphique :];
 
- 'northeast' ou 'NE' : en haut a droite (par defaut).
+ 'northeast' ou 'NE' : en haut à droite (par défaut).
 
  'north' ou 'N' : en haut au centre.
 
  'south' ou 'S' : en bas au centre.
 
- 'east' ou 'E' : au milieu a droite.
+ 'east' ou 'E' : au milieu à droite.
 
- 'west' ou 'W' : au milieu a gauche.
+ 'west' ou 'W' : au milieu à gauche.
 
- 'northwest' ou 'NW' : en haut a gauche.
+ 'northwest' ou 'NW' : en haut à gauche.
 
- 'southeast' ou 'SE' : en bas a droite.
+ 'southeast' ou 'SE' : en bas à droite.
 
- 'southwest' ou 'SW' : en bas a gauche.
+ 'southwest' ou 'SW' : en bas à gauche.
 
- Les emplacements exterieurs sont aussi pris en charge : 'northoutside', 'southoutside', 'eastoutside', 'westoutside', 'northeastoutside', 'northwestoutside', 'southeastoutside', 'southwestoutside' et 'bestoutside'.
+ Les emplacements extérieurs sont aussi pris en charge : 'northoutside', 'southoutside', 'eastoutside', 'westoutside', 'northeastoutside', 'northwestoutside', 'southeastoutside', 'southwestoutside' et 'bestoutside'.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.legend.properties>)[proprietes de legend]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.legend.properties>)[proprietes de legend]; pour la liste complète des propriétés.
 
 
 == Exemples

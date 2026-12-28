@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= ramp <nflow_blocks:source.ramp>
+= Ramp <nflow_blocks:source.Ramp>
 
 
-#block-icon(image("ramp.svg"))
+#block-icon(image("Ramp.svg"))
 
 Generates a ramp beginning at start.
 
 == Syntax
 
-- #raw("Block type: ramp");
+- #raw("Block type: Ramp");
 
 == Output argument
 
@@ -25,7 +25,7 @@ Generates a ramp beginning at start.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Source blocks], 
-  [Type], [#raw("ramp");], 
+  [Type], [#raw("Ramp");], 
   [Label], [Ramp], 
 )
   #strong[Description];
@@ -70,7 +70,7 @@ Generates a ramp beginning at start.
 
 #table(
   columns: 2,
-  [Block type], [ramp], 
+  [Block type], [Ramp], 
   [Family], [Source blocks], 
   [Rendered size], [80 x 80], 
   [Phases], [OUTPUT], 
@@ -99,12 +99,12 @@ Generates a ramp beginning at start.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/source/ramp.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/source/Ramp.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:source.step>)[step];, #nlink(<nflow_blocks:source.sine>)[sine];, #nlink(<nflow_blocks:source.clock>)[clock];.
+#nlink(<nflow_blocks:source.Step>)[Step];, #nlink(<nflow_blocks:source.Sin>)[Sin];, #nlink(<nflow_blocks:source.Clock>)[Clock];.
 
 == History
 

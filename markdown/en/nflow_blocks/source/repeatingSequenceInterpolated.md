@@ -1,14 +1,14 @@
-# repeatingSequenceInterpolated
+# RepeatingSequenceInterpolated
 
 
 <p align="center">
-<img src="repeatingSequenceInterpolated.svg" width="72"/>
+<img src="RepeatingSequenceInterpolated.svg" width="72"/>
 </p>
 Periodic piecewise-linear source interpolating a (TimeValues, OutValues) table.
 
 ## 📝 Syntax
 
-- Block type: repeatingSequenceInterpolated
+- Block type: RepeatingSequenceInterpolated
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Periodic piecewise-linear source interpolating a (TimeValues, OutValues) table.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Source | 
-| Type | <code>repeatingSequenceInterpolated</code> | 
+| Type | <code>RepeatingSequenceInterpolated</code> | 
 | Label | Repeating Sequence Interpolated | 
 
   
@@ -61,7 +61,7 @@ This block has no input ports.
 
 | Field | Value |
 | --- | --- |
-| Block type | repeatingSequenceInterpolated | 
+| Block type | RepeatingSequenceInterpolated | 
 | Family | Source | 
 | Rendered size | 80 x 80 | 
 | Phases | OUTPUT | 
@@ -87,7 +87,7 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/source/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/source/repeatingSequenceInterpolated.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/source/RepeatingSequenceInterpolated.cpp`
 
 
 ## 💡 Example
@@ -95,7 +95,7 @@ Code generation: supported for C and Rust.
 A triangle wave of period 1 s from [0 0.5 1] -> [0 1 0].
 
 ```matlab
-d.blocks={ struct('id','r','type','repeatingSequenceInterpolated','inputs',0,'outputs',1,'params',struct('TimeValues',[0 0.5 1],'OutValues',[0 1 0])), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','r','type','RepeatingSequenceInterpolated','inputs',0,'outputs',1,'params',struct('TimeValues',[0 0.5 1],'OutValues',[0 1 0])), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','r','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=1.0; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -104,7 +104,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 ## 🔗 See also
 
-[repeatingSequenceStair](../../nflow_blocks/source/repeatingSequenceStair.md), [signalGenerator](../../nflow_blocks/source/signalGenerator.md).
+[RepeatingSequenceStair](../../nflow_blocks/source/RepeatingSequenceStair.md), [SignalGenerator](../../nflow_blocks/source/SignalGenerator.md).
 
 ## 🕔 History
 

@@ -1,6 +1,6 @@
 # remove
 
-Supprimer des entrees d'un objet.
+Supprimer des entrées d'un objet.
 
 ## 📝 Syntaxe
 
@@ -9,19 +9,19 @@ Supprimer des entrees d'un objet.
 
 ## 📥 Argument d'entrée
 
-- obj - objet qui implemente la suppression par cle.
-- key - cle ou cles a supprimer.
+- obj - objet qui implémente la suppression par clé.
+- key - clé ou clés à supprimer.
 
 ## 📤 Argument de sortie
 
-- obj - objet mis a jour lorsque l'implementation concrete en renvoie un.
+- obj - objet mis à jour lorsque l'implémentation concrete en renvoie un.
 
 ## 📄 Description
 
 
 remove delegue la suppression au type de l'objet passe en premier argument. 
 
-Si le premier argument n'implemente pas la suppression, Nelson signale que la fonction n'est pas implementee pour ce type.
+Si le premier argument n'implémente pas la suppression, Nelson signale que la fonction n'est pas implémentée pour ce type.
 
 ## Fonction(s) utilisée(s)
 
@@ -31,7 +31,7 @@ Si le premier argument n'implemente pas la suppression, Nelson signale que la fo
 
 ## 💡 Exemple
 
-Supprimer une entree d'un dictionnaire via la fonction generique.
+Supprimer une entrée d'un dictionnaire via la fonction générique.
 
 ```matlab
 d = dictionary(["one" "two"], [1 2]);

@@ -1,6 +1,6 @@
 # edge
 
-Detecte les contours dans une image en niveaux de gris.
+Détecte les contours dans une image en niveaux de gris.
 
 ## 📝 Syntaxe
 
@@ -13,25 +13,25 @@ Detecte les contours dans une image en niveaux de gris.
 
 ## 📥 Argument d'entrée
 
-- I - Image d'entree en niveaux de gris ou RGB.
-- method - Methode de detection : 'sobel', 'prewitt', 'roberts', 'log' ou 'canny'. La valeur par defaut est 'sobel'.
-- thresh - Seuil de detection. Pour 'canny', il peut etre un scalaire ou un vecteur a deux elements.
-- direction - Direction utilisee avec 'sobel', 'prewitt' et 'roberts' : 'horizontal', 'vertical' ou 'both'.
-- sigma - Echelle gaussienne positive utilisee avec 'log' et 'canny'.
+- I - Image d'entrée en niveaux de gris ou RGB.
+- method - Méthode de détection : 'sobel', 'prewitt', 'roberts', 'log' ou 'canny'. La valeur par défaut est 'sobel'.
+- thresh - Seuil de détection. Pour 'canny', il peut être un scalaire ou un vecteur à deux éléments.
+- direction - Direction utilisée avec 'sobel', 'prewitt' et 'roberts' : 'horizontal', 'vertical' ou 'both'.
+- sigma - Échelle gaussienne positive utilisée avec 'log' et 'canny'.
 
 ## 📤 Argument de sortie
 
-- BW - Image logique dont les pixels vrais indiquent les contours detectes.
-- thresh - Seuil utilise par le detecteur.
+- BW - Image logique dont les pixels vrais indiquent les contours détectés.
+- thresh - Seuil utilisé par le détecteur.
 
 ## 📄 Description
 
 
-Detecte les contours dans une image en niveaux de gris. Les methodes prises en charge sont sobel, prewitt, roberts, log et canny. Les methodes sobel, prewitt et roberts acceptent horizontal, vertical ou both comme direction. Les methodes log et canny acceptent un sigma scalaire positif. Le seuil canny peut etre scalaire ou un vecteur a deux elements.
+Détecte les contours dans une image en niveaux de gris. Les méthodes prises en charge sont sobel, prewitt, roberts, log et canny. Les méthodes sobel, prewitt et roberts acceptent horizontal, vertical ou both comme direction. Les méthodes log et canny acceptent un sigma scalaire positif. Le seuil canny peut être scalaire ou un vecteur à deux éléments.
 
 ## 💡 Exemple
 
-Detecter les contours
+Détecter les contours
 
 ```matlab
 [X,Y]=meshgrid(linspace(-1,1,96),linspace(-1,1,64));

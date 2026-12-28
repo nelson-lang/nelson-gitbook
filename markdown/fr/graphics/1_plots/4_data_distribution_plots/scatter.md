@@ -20,7 +20,7 @@ Nuage de points.
 - sz - Taille du marqueur : scalaire numérique, vecteur, [] (par défaut : 36)
 - c - Couleur du marqueur : nom court de couleur, nom de couleur, triplet RGB ou vecteur d'indices de la carte de couleurs
 - ax - Un objet graphique scalaire : conteneur parent, spécifié comme axes.
-- propertyName - Une chaine scalaire ou un vecteur ligne de caracteres. Voir [proprietes de scatter](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.scatter.properties.md) pour la liste des proprietes.
+- propertyName - Une chaîne scalaire ou un vecteur ligne de caractères. Voir [proprietes de scatter](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.scatter.properties.md) pour la liste des propriétés.
 - propertyValue - Une valeur.
 
 ## 📤 Argument de sortie
@@ -42,7 +42,7 @@ Cela vous permet de superposer ou de comparer plusieurs ensembles de données da
 
  
 
-Voir [proprietes de scatter](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.scatter.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de scatter](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.scatter.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemples
 
@@ -174,7 +174,7 @@ hold off;
 | ------- | --------------- |
 | 1.0.0   | version initiale |
 | 1.12.0   | Gestion des noms de couleur et des noms courts de couleur. |
-| 1.14.0   | Scatter est un objet graphique avec des proprietes. |
+| 1.14.0   | Scatter est un objet graphique avec des propriétés. |
 
 <!--
 ## 👤 Auteur

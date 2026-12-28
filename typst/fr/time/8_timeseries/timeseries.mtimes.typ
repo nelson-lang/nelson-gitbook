@@ -2,7 +2,7 @@
 
 = timeseries.mtimes <time:8_timeseries.timeseries.mtimes>
 
-Multiplication matricielle pour les donnees timeseries.
+Multiplication matricielle pour les données timeseries.
 
 == Syntaxe
 
@@ -16,11 +16,11 @@ Multiplication matricielle pour les donnees timeseries.
 
 == Argument de sortie
 
-/ tsOut: Objet timeseries resultant.
+/ tsOut: Objet timeseries résultant.
 
 == Description
 
-#strong[mtimes]; Applique la multiplication matricielle aux valeurs de donnees et preserve l'axe temporel d'une entree timeseries.
+#strong[mtimes]; Applique la multiplication matricielle aux valeurs de données et préserve l'axe temporel d'une entrée timeseries.
 
 
 == Exemple

@@ -11,15 +11,15 @@ Reoriente les lignes en variables.
 
 == Argument d'entrée
 
-/ T: Table d'entree.
+/ T: Table d'entrée.
 
 == Argument de sortie
 
-/ T2: Table reorientee.
+/ T2: Table réorientée.
 
 == Description
 
-#strong[rows2vars]; cree des variables de table a partir des lignes de la table d'entree.
+#strong[rows2vars]; crée des variables de table à partir des lignes de la table d'entrée.
 
 
 == Exemple

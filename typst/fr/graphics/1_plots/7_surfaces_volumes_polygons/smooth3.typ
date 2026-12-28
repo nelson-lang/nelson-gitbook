@@ -2,7 +2,7 @@
 
 = smooth3 <graphics:1_plots.7_surfaces_volumes_polygons.smooth3>
 
-Lisser des donnees 3-D.
+Lisser des données 3-D.
 
 == Syntaxe
 
@@ -13,18 +13,18 @@ Lisser des donnees 3-D.
 
 == Argument d'entrée
 
-/ V: Donnees volumiques 3-D reelles numeriques ou logiques.
-/ method: Methode de lissage : 'box' ou 'gaussian'. La valeur par defaut est 'box'.
-/ windowSize: Scalaire entier impair positif ou vecteur a trois elements. La valeur par defaut est \[3 3 3\].
-/ sd: Ecart type positif pour la methode gaussian. La valeur par defaut est 0.65.
+/ V: Données volumiques 3-D réelles numériques ou logiques.
+/ method: Méthode de lissage : 'box' ou 'gaussian'. La valeur par défaut est 'box'.
+/ windowSize: Scalaire entier impair positif ou vecteur à trois éléments. La valeur par défaut est \[3 3 3\].
+/ sd: Écart type positif pour la méthode gaussian. La valeur par défaut est 0.65.
 
 == Argument de sortie
 
-/ W: Tableau double lisse de meme taille que V.
+/ W: Tableau double lisse de même taille que V.
 
 == Description
 
-#strong[smooth3]; lisse des donnees volumiques avec un noyau 3-D separable box ou gaussian et des valeurs de bord repliquees.
+#strong[smooth3]; lisse des données volumiques avec un noyau 3-D separable box ou gaussian et des valeurs de bord répliquées.
 
 
 == Exemple

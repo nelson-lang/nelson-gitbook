@@ -10,15 +10,15 @@
   </chapter_description>
       <keyword name="compan" link="compan.html" description="Matrice compagnon."/>
       <keyword name="deconv" link="deconv.html" description="Déconvolution et division polynomiale."/>
-      <keyword name="mkpp" link="mkpp.html" description="Construit un polynome par morceaux"/>
+      <keyword name="mkpp" link="mkpp.html" description="Construit un polynôme par morceaux"/>
       <keyword name="poly" link="poly.html" description="Polynôme à partir de racines ou polynôme caractéristique."/>
       <keyword name="polyder" link="polyder.html" description="Dérivation polynomiale."/>
       <keyword name="polyfit" link="polyfit.html" description="Ajustement polynomiale (polynomial curve fitting)."/>
       <keyword name="polyint" link="polyint.html" description="Intégration polynomiale."/>
       <keyword name="polyval" link="polyval.html" description="Évaluation polynomiale."/>
       <keyword name="polyvalm" link="polyvalm.html" description="Évaluation de polynôme matriciel."/>
-      <keyword name="ppval" link="ppval.html" description="Evalue une forme polynomiale par morceaux"/>
-      <keyword name="residue" link="residue.html" description="Decomposition en fractions simples (residus)"/>
+      <keyword name="ppval" link="ppval.html" description="Évalue une forme polynomiale par morceaux"/>
+      <keyword name="residue" link="residue.html" description="Décomposition en fractions simples (résidus)"/>
       <keyword name="roots" link="roots.html" description="Trouver les racines d'un polynôme."/>
     </section>
   </toc>

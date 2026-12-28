@@ -32,6 +32,10 @@ Random Number.
 
  The Mersenne Twister designers consider 5489 as default seed. Nelson uses it as default seed (0).
 
+ rand('state', k), rand('seed', k) and rand('twister', k) are accepted for older code. Each option selects a different generator, with its own number sequence. s \= rand('state') returns the state of this generator without selecting it, and rand('state', s) restores it. The other options work in the same way.
+
+ Once one of these syntaxes, or that of randn, is used, rand and randn have separate states: setting or using one leaves the other unchanged. randi and randperm use the state of rand. s \= rng and rng(s) save and restore both states. rng('default') or rng(seed, generator) returns to the generator shared by all these functions, and rng(seed) fails until then. Use rng in new code.
+
 
 == Bibliography
 

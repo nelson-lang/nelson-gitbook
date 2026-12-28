@@ -1,6 +1,6 @@
 # hmmgenerate
 
-Genere une sequence de Markov cachee discrete.
+Génère une séquence de Markov cachée discrète.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Genere une sequence de Markov cachee discrete.
 ## 📄 Description
 
 
-<b>hmmgenerate</b> genere des symboles et des etats a partir de matrices de transition et d'emission.
+<b>hmmgenerate</b> génère des symboles et des états à partir de matrices de transition et d'émission.
 
 ## 💡 Exemple
 

@@ -1,6 +1,6 @@
 # timer.isvalid
 
-Determiner quels handles de timer sont valides.
+Déterminer quels handles de timer sont validés.
 
 ## 📝 Syntaxe
 
@@ -12,16 +12,16 @@ Determiner quels handles de timer sont valides.
 
 ## 📤 Argument de sortie
 
-- tf - Tableau logique de meme taille que <b>t</b>. Les valeurs valent true pour les handles de timer valides et false pour les handles de timer supprimes.
+- tf - Tableau logique de même taille que <b>t</b>. Les valeurs valent true pour les handles de timer valides et false pour les handles de timer supprimés.
 
 ## 📄 Description
 
 
-<b>isvalid</b> verifie si des handles de timer referencent encore des objets timer vivants. L'appel de <b>delete</b> sur un timer invalide le handle.
+<b>isvalid</b> vérifie si des handles de timer référencent encore des objets timer vivants. L'appel de <b>delete</b> sur un timer invalide le handle.
 
 ## 💡 Exemple
 
-Verifier un handle de timer avant et apres suppression.
+Vérifier un handle de timer avant et après suppression.
 
 ```matlab
 t = timer('TimerFcn', @(src, event) disp('timer'));

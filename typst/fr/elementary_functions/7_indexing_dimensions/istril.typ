@@ -2,7 +2,7 @@
 
 = istril <elementary_functions:7_indexing_dimensions.istril>
 
-Tester si une matrice est triangulaire infÃ©rieure
+Tester si une matrice est triangulaire inférieure
 
 == Syntaxe
 
@@ -10,15 +10,15 @@ Tester si une matrice est triangulaire infÃ©rieure
 
 == Argument d'entrée
 
-/ M: un tableau numÃ©rique
+/ M: un tableau numérique
 
 == Argument de sortie
 
-/ tf: boolÃ©en : rÃ©sultat de 'istril'.
+/ tf: booléen : résultat de 'istril'.
 
 == Description
 
-#strong[istril]; renvoie un scalaire boolÃ©en si la matrice est triangulaire infÃ©rieure.
+#strong[istril]; renvoie un scalaire booléen si la matrice est triangulaire inférieure.
 
 
 == Exemple

@@ -2,7 +2,7 @@
 
 = symvar <string:symvar>
 
-Determine les variables d'une expression.
+Détermine les variables d'une expression.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Determine les variables d'une expression.
 
 == Argument d'entrée
 
-/ expr: Expression sous forme de texte (vecteur de caracteres, chaine scalaire) ou handle de fonction.
+/ expr: Expression sous forme de texte (vecteur de caractères, chaîne scalaire) ou handle de fonction.
 
 == Argument de sortie
 
@@ -18,9 +18,9 @@ Determine les variables d'une expression.
 
 == Description
 
-#strong[symvar]; renvoie les noms des variables utilisees dans #strong[expr];, tries par ordre alphabetique et sans doublon.
+#strong[symvar]; renvoie les noms des variables utilisées dans #strong[expr];, triés par ordre alphabétique et sans doublon.
 
-Les identifiants correspondant a une fonction ou a une primitive (y compris les valeurs speciales #strong[pi];, #strong[i];, #strong[j];, #strong[eps];, #strong[Inf]; et #strong[NaN];), les mots cles du langage et les noms d'acces a un champ ne sont pas consideres comme des variables.
+Les identifiants correspondant a une fonction ou a une primitive (y compris les valeurs spéciales #strong[pi];, #strong[i];, #strong[j];, #strong[eps];, #strong[Inf]; et #strong[NaN];), les mots clés du langage et les noms d'accès à un champ ne sont pas considérés comme des variables.
 
 
 == Exemple

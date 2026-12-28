@@ -11,16 +11,16 @@ Description de jacobien pour solveurs EDO.
 ## 📄 Description
 
 
-<b>odeJacobian</b> stocke une fonction, une matrice ou un motif de differences finies pour le flux objet EDO. 
+<b>odeJacobian</b> stocke une fonction, une matrice ou un motif de différences finies pour le flux objet EDO. 
 
-| Objet | Role | Utilise par | 
+| Objet | Rôle | Utilisé par | 
 | --- | --- | --- | 
-| **odeJacobian** | Stocke une definition reutilisable pour le workflow objet **ode**. | La propriete correspondante de **ode** et **solve**. | 
-| Validation | Verifie les noms et formes supportes au moment de la construction. | Les tests et erreurs restent explicites avant integration. | 
+| **odeJacobian** | Stocke une définition reutilisable pour le workflow objet **ode**. | La propriété correspondante de **ode** et **solve**. | 
+| Validation | Vérifie les noms et formes supportés au moment de la construction. | Les tests et erreurs restent explicites avant intégration. | 
 
  
 
-Les proprietes publiques sont <b>Jacobian</b> et <b>SparsityPattern</b>. L'alias compatible <b>Pattern</b> est accepte par le constructeur. L'indication compatible <b>Constant</b> est aussi acceptee et transmise aux options du solveur.
+Les propriétés publiques sont <b>Jacobian</b> et <b>SparsityPattern</b>. L'alias compatible <b>Pattern</b> est accepté par le constructeur. L'indication compatible <b>Constant</b> est aussi acceptée et transmise aux options du solveur.
 
 ## 💡 Exemples
 

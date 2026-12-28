@@ -20,7 +20,7 @@ Moyenne mobile.
 ## 📄 Description
 
 
-<b>movmean</b> calcule les moyennes sur une fenetre mobile centree.
+<b>movmean</b> calcule les moyennes sur une fenêtre mobile centrée.
 
 ## 💡 Exemple
 

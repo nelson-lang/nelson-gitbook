@@ -1,6 +1,6 @@
 # mad
 
-Ecart absolu moyen ou median.
+Écart absolu moyen ou median.
 
 ## 📝 Syntaxe
 
@@ -13,9 +13,9 @@ Ecart absolu moyen ou median.
 ## 📄 Description
 
 
-<b>mad</b> calcule l'ecart absolu moyen lorsque <b>flag</b> vaut 0, et l'ecart absolu median lorsque <b>flag</b> vaut 1. Les valeurs <b>NaN</b> sont omises. 
+<b>mad</b> calcule l'écart absolu moyen lorsque <b>flag</b> vaut 0, et l'écart absolu median lorsque <b>flag</b> vaut 1. Les valeurs <b>NaN</b> sont omises. 
 
-Les dimensions de calcul peuvent etre une dimension scalaire, un vecteur de dimensions ou <b>all</b>.
+Les dimensions de calcul peuvent être une dimension scalaire, un vecteur de dimensions ou <b>all</b>.
 
 ## 💡 Exemple
 

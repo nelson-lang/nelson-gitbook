@@ -1,126 +1,131 @@
-# switch
+# Switch
 
 
 <p align="center">
-<img src="switch.svg" width="192"/>
+<img src="Switch.svg" width="192"/>
 </p>
-Selectionne l entree haute ou basse avec une entree de condition.
+Transmet la première ou la troisième entrée selon l'entrée de commande (Criteria, Threshold).
 
 ## 📝 Syntaxe
 
-- Block type: switch
+- Block type: Switch
 
 ## 📥 Argument d'entrée
 
-- input ports - 3 port(s) d entree declare(s).
+- input ports - 3 port(s) d entrée déclare(s).
 
 ## 📤 Argument de sortie
 
-- output ports - 1 port(s) de sortie declare(s).
+- output ports - 1 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
 
-Selectionne l entree haute ou basse avec une entree de condition. 
+Transmet la première ou la troisième entrée selon l'entrée de commande (Criteria, Threshold). 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs utilitaires | 
-| Type | <code>switch</code> | 
-| Libelle | Switch | 
+| Bibliothèque | Blocs utilitaires | 
+| Type | <code>Switch</code> | 
+| Libellé | Switch | 
 
   
 
 <b>Description</b> 
 
-Selectionne l entree haute ou basse avec une entree de condition. 
+Transmet l'entrée 1 vers la sortie quand l'entrée de commande u2 (entrée 2) satisfait <code>Criteria</code>, sinon transmet l'entrée 3. <code>Criteria</code> compare u2 à <code>Threshold</code>. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique lu par le bloc. | left | x=0, y=0 | 
-| Port\_2 | Signal numerique lu par le bloc. | left | x=0, y=40 | 
-| Port\_3 | Signal numerique lu par le bloc. | left | x=0, y=80 | 
+| Port\_1 | Première entrée de données, transmise quand le critère est vérifié. | left | x=0, y=0 | 
+| Port\_2 | Entrée de commande u2, testée par Criteria. | left | x=0, y=40 | 
+| Port\_3 | Seconde entrée de données, transmise sinon. | left | x=0, y=80 | 
 
  
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | right | x=80, y=40 | 
+| Port\_1 | Signal numérique produit par le bloc. | right | x=80, y=40 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
-| <code>condition</code> | ge | 
-| <code>threshold</code> | 0 | 
+| <code>Criteria</code> | u2 >= Threshold | 
+| <code>Threshold</code> | 0 | 
 
  
 
-<b>Cles de l inspecteur</b> 
+<code>Criteria</code> accepte <code>u2 >= Threshold</code> (par défaut), <code>u2 > Threshold</code> et <code>u2 ~= 0</code> ; <code>Threshold</code> est ignoré par <code>u2 ~= 0</code>. 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+<b>Clés de l inspecteur</b> 
 
-- <code>condition</code> 
-- <code>threshold</code> 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
-<b>Caracteristiques du bloc</b> 
+- <code>Criteria</code> 
+- <code>Threshold</code> 
+
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | switch | 
+| Type de bloc | Switch | 
 | Famille | Blocs utilitaires | 
 | Taille graphique | 80 x 80 | 
 | Phases | ALGEBRAIC | 
-| Traversee directe | oui | 
-| Etat ou historique interne | non observe dans le code documente | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | oui | 
+| État ou historique interne | non observé dans le code documente | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- Bloc algebrique. 
-- L entree 1 est la donnee haute, l entree 2 la condition, l entree 3 la donnee basse. 
-- condition prend en charge gt, ne et ge; les valeurs inconnues reviennent a ge. 
-- La generation C suit condition; la generation Rust traite actuellement l entree de condition comme non nulle ou nulle. 
+- Bloc algébrique. 
+- L'entrée 1 est la première entrée de données, l'entrée 2 l'entrée de commande u2, l'entrée 3 la seconde entrée de données. 
+- <code>u2 >= Threshold</code> transmet l'entrée 1 quand u2 >= Threshold ; <code>u2 > Threshold</code> transmet l'entrée 1 quand u2 > Threshold ; <code>u2 ~= 0</code> transmet l'entrée 1 quand u2 n'est pas nul. Sinon l'entrée 3 est transmise. 
+- Toute autre valeur de <code>Criteria</code> est refusée avant une simulation, avant une génération de code et par NFlow.validate, avec une erreur qui nomme la valeur attendue (voir block\_names). Pour remplacer un ancien critère d'inégalité avec un Threshold non nul, soustrayez d'abord Threshold de l'entrée de commande. 
+- Passage par zéro : la surface u2 - Threshold (u2 pour <code>u2 ~= 0</code>) arrête les solveurs à pas variable à l'instant de commutation. 
+- Les générations de code C et Rust suivent <code>Criteria</code> et <code>Threshold</code>. 
 
-<b>Equation ou regle</b> 
-$$y = \begin{cases} u_1, & \operatorname{condition}(u_2, threshold) \\ u_3, & \mathrm{otherwise} \end{cases}$$
+<b>Équation ou règle</b> 
+$$y = \begin{cases} u_1, & c(u_2) \\ u_3, & \mathrm{sinon} \end{cases} \qquad c(u_2) \in \{\, u_2 \ge \mathrm{Threshold},\; u_2 > \mathrm{Threshold},\; u_2 \neq 0 \,\}$$
  
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/nonlinear/switch.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/nonlinear/Switch.cpp`
 
 
 
 ## 🔗 Voir aussi
 
-[compareToConstant](../../nflow_blocks/logic/compareToConstant.md), [relationalOperator](../../nflow_blocks/logic/relationalOperator.md), [toggleSwitch](../../nflow_blocks/utility/toggleSwitch.md).
+[CompareToConstant](../../nflow_blocks/logic/CompareToConstant.md), [RelationalOperator](../../nflow_blocks/logic/RelationalOperator.md), [ManualSwitch](../../nflow_blocks/utility/ManualSwitch.md).
 
 ## 🕔 Historique
 
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | valeurs de paramètres du standard de fait : Criteria "u2 >= Threshold", "u2 > Threshold" ou "u2 ~= 0" |
 
 <!--
 ## 👤 Auteur

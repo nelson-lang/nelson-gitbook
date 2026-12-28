@@ -2,7 +2,7 @@
 
 = minres <linear_algebra:6_iterative_solvers.minres>
 
-Methode du residu minimal pour systemes sparse symetriques ou hermitiens.
+Méthode du résidu minimal pour systèmes sparse symétriques ou hermitiens.
 
 == Syntaxe
 
@@ -13,32 +13,32 @@ Methode du residu minimal pour systemes sparse symetriques ou hermitiens.
 
 == Argument d'entrée
 
-/ A: une matrice carree sparse flottante symetrique ou hermitienne.
+/ A: une matrice carrée réelle ou complexe single ou double, symétrique ou hermitienne, creuse ou pleine, ou un pointeur de fonction renvoyant #strong[A\*x];.
 / b: un vecteur second membre flottant.
-/ tol: tolerance de convergence scalaire reelle finie. La valeur par defaut est 1e-6.
-/ maxit: nombre maximal d'iterations, entier positif ou nul.
-/ M1, M2: preconditionneurs optionnels : matrices carrees sparse ou pleines, vecteurs diagonaux, facteurs triangulaires sparse ou handles de fonction retournant des vecteurs. Ils doivent conserver un probleme effectif symetrique ou hermitien.
+/ tol: tolérance de convergence scalaire réelle finie. La valeur par défaut est 1e-6.
+/ maxit: nombre maximal d'itérations, entier positif ou nul.
+/ M1, M2: préconditionneurs optionnels : matrices carrées sparse ou pleines, vecteurs diagonaux, facteurs triangulaires sparse ou handles de fonction retournant des vecteurs. Ils doivent conserver un problème effectif symétrique ou hermitien.
 / x0: vecteur initial optionnel.
 
 == Argument de sortie
 
-/ x: vecteur solution calcule.
-/ flag: 0 si la convergence est atteinte, 1 si maxit est atteint, 4 en cas de rupture numerique.
-/ relres: norme relative du residu.
-/ iter: nombre d'iterations.
-/ resvec: historique des normes de residu.
+/ x: vecteur solution calculé.
+/ flag: 0 si la convergence est atteinte, 1 si maxit est atteint, 4 en cas de rupture numérique.
+/ relres: norme relative du résidu.
+/ iter: nombre d'itérations.
+/ resvec: historique des normes de résidu.
 
 == Description
 
-#strong[minres]; resout #strong[A \* x \= b]; avec une methode Krylov du residu minimal pour matrices sparse symetriques ou hermitiennes.
+#strong[minres]; résout #strong[A \* x \= b]; avec une méthode Krylov du résidu minimal pour matrices sparse symétriques ou hermitiennes.
 
- La methode est utile pour les systemes symetriques ou hermitiens indefinis.
+ La méthode est utile pour les systèmes symétriques ou hermitiens indéfinis.
 
  Les matrices sparse single et sparse single complexes sont prises en charge.
 
- Les preconditionneurs peuvent etre des vecteurs diagonaux, des facteurs triangulaires sparse, des matrices carrees sparse ou pleines, ou des handles de fonction retournant des vecteurs. Ils doivent conserver un probleme effectif symetrique ou hermitien.
+ Les préconditionneurs peuvent être des vecteurs diagonaux, des facteurs triangulaires sparse, des matrices carrées sparse ou pleines, ou des handles de fonction retournant des vecteurs. Ils doivent conserver un problème effectif symétrique ou hermitien.
 
- Si #strong[M1];, #strong[M2]; ou #strong[x0]; est complexe, le calcul utilise le chemin complexe adapte.
+ Si #strong[M1];, #strong[M2]; ou #strong[x0]; est complexe, le calcul utilise le chemin complexe adapté.
 
 
 == Exemples
@@ -50,7 +50,7 @@ b = [1; 2];
 
 ``````
 
-Resolution avec preconditionneur diagonal dense.
+Résolution avec préconditionneur diagonal dense.
 
 ``````matlab
 A = sparse([4 -1 0; -1 4 -1; 0 -1 3]);
@@ -59,7 +59,7 @@ M = diag(diag(full(A)));
 [x, flag] = minres(A, b, 1e-12, 20, M)
 ``````
 
-Resolution avec preconditionneurs matriciels separes.
+Résolution avec préconditionneurs matriciels séparés.
 
 ``````matlab
 A = sparse([4 -1 0; -1 4 -1; 0 -1 3]);
@@ -69,7 +69,7 @@ M2 = diag([2 2 3]);
 [x, flag, relres, iter] = minres(A, b, 1e-12, 20, M1, M2)
 ``````
 
-Resolution sparse single complexe.
+Résolution sparse single complexe.
 
 ``````matlab
 A = sparse(single([2 1i; -1i 2]));
@@ -88,7 +88,8 @@ b = single([1; 2]);
   columns: 2,
   table.header([Version], [Description]),
   [2.0.0], [version initiale],
-  [2.0.0], [ajout de la couverture single, single complexe, preconditionneur, vecteur initial et rupture numerique.],
+  [2.0.0], [ajout de la couverture single, single complexe, préconditionneur, vecteur initial et rupture numérique.],
+  [2.0.0], [A peut être une matrice pleine ou un pointeur de fonction],
 )
 
 // Auteur: Allan CORNET

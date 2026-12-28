@@ -2,7 +2,7 @@
 
 = asserts.throws <assert_functions:asserts.throws>
 
-Verifie qu'une commande genere une erreur contenant le texte attendu.
+Vérifie qu'une commande génère une erreur contenant le texte attendu.
 
 == Syntaxe
 
@@ -12,18 +12,18 @@ Verifie qu'une commande genere une erreur contenant le texte attendu.
 
 == Argument d'entrée
 
-/ command: Commande texte evaluee dans le contexte courant.
-/ expectedSubstring: Sous-chaine attendue dans le message d'erreur.
+/ command: Commande texte évaluée dans le contexte courant.
+/ expectedSubstring: Sous-chaîne attendue dans le message d'erreur.
 / expectedIdentifier: Identifiant d'erreur attendu optionnel.
 
 == Argument de sortie
 
-/ res: true si l'assertion reussit, false sinon.
-/ msg: message d'echec de l'assertion, vide en cas de succes.
+/ res: true si l'assertion réussit, false sinon.
+/ msg: message d'échec de l'assertion, vide en cas de succès.
 
 == Description
 
-L'assertion reussit lorsque la commande leve une erreur dont le message contient expectedSubstring.
+L'assertion réussit lorsque la commande lève une erreur dont le message contient expectedSubstring.
 
  Utiliser asserts.checkerror lorsque le message complet doit correspondre.
 

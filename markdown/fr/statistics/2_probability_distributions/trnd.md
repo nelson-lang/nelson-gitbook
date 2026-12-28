@@ -1,6 +1,6 @@
 # trnd
 
-Nombres aleatoires Student t
+Nombres aléatoires Student t
 
 ## 📝 Syntaxe
 
@@ -10,17 +10,17 @@ Nombres aleatoires Student t
 
 ## 📥 Argument d'entrée
 
-- nu - scalaire positif ou tableau : degres de liberte.
-- sz - scalaire, vecteur ou dimensions separees par des virgules : taille de la sortie.
+- nu - scalaire positif ou tableau : degrés de liberté.
+- sz - scalaire, vecteur ou dimensions séparées par des virgules : taille de la sortie.
 
 ## 📤 Argument de sortie
 
-- r - tableau : valeurs aleatoires.
+- r - tableau : valeurs aléatoires.
 
 ## 📄 Description
 
 
-<b>trnd</b> genere des valeurs aleatoires de loi Student t.
+<b>trnd</b> génère des valeurs aléatoires de loi Student t.
 
 ## 💡 Exemple
 

@@ -2,15 +2,15 @@
 <help_summary>
   <toc>
     <module>elementary_functions</module>
-    <section name="Fonctions elementaires">
+    <section name="Fonctions élémentaires">
       <chapter_description>
-    <p>Le module Fonctions elementaires fournit les operations mathematiques de base et les manipulations de matrices dans Nelson.</p>
-    <p>Il inclut les calculs numeriques, les operations sur tableaux et matrices, la gestion des nombres complexes, l'arrondi et la mise a l'echelle, ainsi que les fonctions qui interrogent les proprietes des tableaux et matrices.</p>
-    <p>Le module construit aussi des matrices speciales, des grilles et des sequences pour les algorithmes mathematiques et l'analyse numerique.</p>
+    <p>Le module Fonctions élémentaires fournit les opérations mathématiques de base et les manipulations de matrices dans Nelson.</p>
+    <p>Il inclut les calculs numériques, les opérations sur tableaux et matrices, la gestion des nombres complexes, l'arrondi et la mise à l'échelle, ainsi que les fonctions qui interrogent les propriétés des tableaux et matrices.</p>
+    <p>Le module construit aussi des matrices spéciales, des grilles et des séquences pour les algorithmes mathématiques et l'analyse numérique.</p>
   </chapter_description>
-      <section name="Creation et forme des tableaux">
+      <section name="Création et forme des tableaux">
         <chapter_description>
-    <p>Fonctions pour creer, remodeler et organiser des tableaux.</p>
+    <p>Fonctions pour créer, remodeler et organiser des tableaux.</p>
   </chapter_description>
         <keyword name="blkdiag" link="1_array_creation_shape/blkdiag.html" description="Matrice diagonale par blocs"/>
         <keyword name="deal" link="1_array_creation_shape/deal.html" description="Distribue les entrées vers les sorties."/>
@@ -18,14 +18,14 @@
         <keyword name="logspace" link="1_array_creation_shape/logspace.html" description="constructeur de vecteur à espacement logarithmique."/>
         <keyword name="meshgrid" link="1_array_creation_shape/meshgrid.html" description="grille rectangulaire cartésienne en 2-D ou 3-D."/>
         <keyword name="ndgrid" link="1_array_creation_shape/ndgrid.html" description="Grille rectangulaire dans un espace à N dimensions"/>
-        <keyword name="repelem" link="1_array_creation_shape/repelem.html" description="Repete les elements d'un tableau."/>
+        <keyword name="repelem" link="1_array_creation_shape/repelem.html" description="Répète les éléments d'un tableau."/>
         <keyword name="repmat" link="1_array_creation_shape/repmat.html" description="Répliquer et paver un tableau."/>
         <keyword name="reshape" link="1_array_creation_shape/reshape.html" description="Redimensionne un vecteur ou une matrice en une matrice de taille différente."/>
         <keyword name="squeeze" link="1_array_creation_shape/squeeze.html" description="Supprimer les dimensions de longueur 1."/>
       </section>
-      <section name="Mathematiques elementaires">
+      <section name="Mathématiques élémentaires">
         <chapter_description>
-    <p>Fonctions numeriques elementaires, normes, arrondis, puissances, racines, logarithmes et restes.</p>
+    <p>Fonctions numériques élémentaires, normes, arrondis, puissances, racines, logarithmes et restes.</p>
   </chapter_description>
         <keyword name="abs" link="2_elementary_math/abs.html" description="Valeur absolue"/>
         <keyword name="bsxfun" link="2_elementary_math/bsxfun.html" description="Applique une fonction élément par élément avec expansion implicite"/>
@@ -37,7 +37,7 @@
         <keyword name="fix" link="2_elementary_math/fix.html" description="Arrondir vers zéro"/>
         <keyword name="floor" link="2_elementary_math/floor.html" description="Arrondir vers le bas"/>
         <keyword name="hypot" link="2_elementary_math/hypot.html" description="Racine carrée de la somme des carrés"/>
-        <keyword name="idivide" link="2_elementary_math/idivide.html" description="Division entiere avec option d'arrondi."/>
+        <keyword name="idivide" link="2_elementary_math/idivide.html" description="Division entière avec option d'arrondi."/>
         <keyword name="log" link="2_elementary_math/log.html" description="Logarithme naturel."/>
         <keyword name="log10" link="2_elementary_math/log10.html" description="Logarithme décimal (base 10)."/>
         <keyword name="log1p" link="2_elementary_math/log1p.html" description="log(1 + x) avec précision pour de petites valeurs de x."/>
@@ -62,21 +62,21 @@
       </section>
       <section name="Nombres complexes">
         <chapter_description>
-    <p>Fonctions pour valeurs complexes et variantes reelles de fonctions elementaires.</p>
+    <p>Fonctions pour valeurs complexes et variantes réelles de fonctions élémentaires.</p>
   </chapter_description>
         <keyword name="angle" link="3_complex_numbers/angle.html" description="Angle de phase"/>
         <keyword name="complex" link="3_complex_numbers/complex.html" description="Crée un nombre complexe."/>
         <keyword name="conj" link="3_complex_numbers/conj.html" description="Conjugué complexe"/>
         <keyword name="imag" link="3_complex_numbers/imag.html" description="Partie imaginaire d'un nombre complexe."/>
         <keyword name="real" link="3_complex_numbers/real.html" description="Partie réelle d'un nombre complexe."/>
-        <keyword name="reallog" link="3_complex_numbers/reallog.html" description="Logarithme naturel avec resultat reel uniquement."/>
-        <keyword name="realpow" link="3_complex_numbers/realpow.html" description="Puissance element par element avec resultat reel."/>
-        <keyword name="realsqrt" link="3_complex_numbers/realsqrt.html" description="Racine carree avec resultat reel uniquement."/>
+        <keyword name="reallog" link="3_complex_numbers/reallog.html" description="Logarithme naturel avec résultat réel uniquement."/>
+        <keyword name="realpow" link="3_complex_numbers/realpow.html" description="Puissance élément par élément avec résultat réel."/>
+        <keyword name="realsqrt" link="3_complex_numbers/realsqrt.html" description="Racine carrée avec résultat réel uniquement."/>
         <keyword name="unwrap" link="3_complex_numbers/unwrap.html" description="Corrige les angles de phase pour supprimer les sauts."/>
       </section>
       <section name="Conversions de base">
         <chapter_description>
-    <p>Fonctions pour conversion de base numerique, conversion de type et ordre des octets.</p>
+    <p>Fonctions pour conversion de base numérique, conversion de type et ordre des octets.</p>
   </chapter_description>
         <keyword name="base2dec" link="5_base_conversions/base2dec.html" description="Convertit un nombre d'une base donnée en décimal."/>
         <keyword name="bin2dec" link="5_base_conversions/bin2dec.html" description="Convertit un nombre en base 2 en décimal."/>
@@ -92,9 +92,9 @@
         <keyword name="swapbytes" link="5_base_conversions/swapbytes.html" description="Inverse l'ordre des octets."/>
         <keyword name="typecast" link="5_base_conversions/typecast.html" description="Convertit le type sans modifier les données sous-jacentes."/>
       </section>
-      <section name="Generation de matrices">
+      <section name="Génération de matrices">
         <chapter_description>
-    <p>Fonctions pour generer des matrices speciales.</p>
+    <p>Fonctions pour générer des matrices spéciales.</p>
   </chapter_description>
         <keyword name="bernsteinMatrix" link="6_matrix_generation/bernsteinMatrix.html" description="Matrice de Bernstein"/>
         <keyword name="gallery" link="6_matrix_generation/gallery.html" description="Générer des matrices de test et des données couramment utilisées pour des expériences numériques"/>
@@ -111,12 +111,12 @@
       </section>
       <section name="Indexation et dimensions">
         <chapter_description>
-    <p>Fonctions pour indexation, dimensions, controles de forme, reorganisation et predicats structurels.</p>
+    <p>Fonctions pour indexation, dimensions, contrôles de forme, reorganisation et prédicats structurels.</p>
   </chapter_description>
         <keyword name="allfinite" link="7_indexing_dimensions/allfinite.html" description="Vérifie si tous les éléments du tableau sont finis."/>
         <keyword name="circshift" link="7_indexing_dimensions/circshift.html" description="Rotation circulaire"/>
         <keyword name="filter" link="7_indexing_dimensions/filter.html" description="Filtre numérique 1-D"/>
-        <keyword name="find" link="7_indexing_dimensions/find.html" description="Trouver les elements non nuls"/>
+        <keyword name="find" link="7_indexing_dimensions/find.html" description="Trouver les éléments non nuls"/>
         <keyword name="flip" link="7_indexing_dimensions/flip.html" description="Inverser l'ordre des éléments"/>
         <keyword name="flipdim" link="7_indexing_dimensions/flipdim.html" description="Inverser un tableau selon une dimension spécifiée"/>
         <keyword name="fliplr" link="7_indexing_dimensions/fliplr.html" description="Inverser l'ordre des éléments de gauche à droite"/>
@@ -126,13 +126,14 @@
         <keyword name="histcounts2" link="7_indexing_dimensions/histcounts2.html" description="Comptage par classes d'histogramme bivarie."/>
         <keyword name="ind2sub" link="7_indexing_dimensions/ind2sub.html" description="Convertir un indice linéaire en indices de sous-script"/>
         <keyword name="ipermute" link="7_indexing_dimensions/ipermute.html" description="Inverse de permute"/>
-        <keyword name="isapprox" link="7_indexing_dimensions/isapprox.html" description="Renvoie vrai si les arguments sont approximativement égaux, dans la précision donnée."/>
+        <keyword name="isapprox" link="7_indexing_dimensions/isapprox.html" description="Détermine l'égalité approchée, élément par élément."/>
+        <keyword name="isapproxnorm" link="7_indexing_dimensions/isapproxnorm.html" description="Détermine l'égalité approchée de tableaux entiers avec une norme."/>
         <keyword name="iscolumn" link="7_indexing_dimensions/iscolumn.html" description="Déterminer si l'entrée est un vecteur colonne."/>
         <keyword name="isdiag" link="7_indexing_dimensions/isdiag.html" description="Vérifie si une matrice est diagonale."/>
         <keyword name="isequal" link="7_indexing_dimensions/isequal.html" description="Renvoie true si tous les arguments x1, x2, ... , xn sont égaux (mêmes dimensions, mêmes valeurs)."/>
         <keyword name="isequaln" link="7_indexing_dimensions/isequaln.html" description="Renvoie true si tous les arguments x1, x2, ... , xn sont égaux (mêmes dimensions, mêmes valeurs ou NaN)."/>
         <keyword name="isequalto" link="7_indexing_dimensions/isequalto.html" description="Renvoie true si tous les arguments x1, x2, ... , xn sont égaux (même type, mêmes dimensions, mêmes valeurs ou NaN)."/>
-        <keyword name="isequalwithequalnans" link="7_indexing_dimensions/isequalwithequalnans.html" description="Compare des tableaux en considerant les valeurs NaN comme egales."/>
+        <keyword name="isequalwithequalnans" link="7_indexing_dimensions/isequalwithequalnans.html" description="Compare des tableaux en considérant les valeurs NaN comme égales."/>
         <keyword name="isfinite" link="7_indexing_dimensions/isfinite.html" description="Recherche les éléments finis."/>
         <keyword name="isinf" link="7_indexing_dimensions/isinf.html" description="Recherche les éléments infinis."/>
         <keyword name="ismatrix" link="7_indexing_dimensions/ismatrix.html" description="détermine si l'entrée est une matrice ou non"/>
@@ -140,7 +141,7 @@
         <keyword name="isrow" link="7_indexing_dimensions/isrow.html" description="Déterminer si l'entrée est un vecteur ligne."/>
         <keyword name="isscalar" link="7_indexing_dimensions/isscalar.html" description="Tester si l'entrée est un scalaire"/>
         <keyword name="issortedrows" link="7_indexing_dimensions/issortedrows.html" description="Détermine si les lignes d'une matrice sont triées."/>
-        <keyword name="istril" link="7_indexing_dimensions/istril.html" description="Tester si une matrice est triangulaire infÃ©rieure"/>
+        <keyword name="istril" link="7_indexing_dimensions/istril.html" description="Tester si une matrice est triangulaire inférieure"/>
         <keyword name="istriu" link="7_indexing_dimensions/istriu.html" description="Vérifie si une matrice est triangulaire supérieure."/>
         <keyword name="isvector" link="7_indexing_dimensions/isvector.html" description="Vérifie si l'entrée est un vecteur."/>
         <keyword name="length" link="7_indexing_dimensions/length.html" description="Longueur d'un objet."/>

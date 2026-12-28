@@ -1,14 +1,14 @@
-# dashboardDisplay
+# DashboardDisplay
 
 
 <p align="center">
-<img src="dashboardDisplay.svg" width="72"/>
+<img src="DashboardDisplay.svg" width="72"/>
 </p>
 Shows the current value of a bound signal as formatted text.
 
 ## 📝 Syntax
 
-- Block type: dashboardDisplay
+- Block type: DashboardDisplay
 
 ## 📄 Description
 
@@ -19,7 +19,7 @@ Shows the current value of a bound signal as formatted text.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Dashboard blocks | 
-| Type | <code>dashboardDisplay</code> | 
+| Type | <code>DashboardDisplay</code> | 
 | Label | Display | 
 
   
@@ -74,7 +74,7 @@ These serialized keys are exposed by the block inspector.
 
 | Field | Value |
 | --- | --- |
-| Block type | dashboardDisplay | 
+| Block type | DashboardDisplay | 
 | Family | Dashboard blocks | 
 | Rendered size | 180 x 40 | 
 | Phases | INIT, AFTER\_STEP | 
@@ -107,7 +107,7 @@ Code generation: supported for C and Rust.
 
 ## 🔗 See also
 
-[dashboardEdit](../../nflow_blocks/dashboard/dashboardEdit.md), [dashboardGauge](../../nflow_blocks/dashboard/dashboardGauge.md), [dashboardHalfGauge](../../nflow_blocks/dashboard/dashboardHalfGauge.md), [dashboardKnob](../../nflow_blocks/dashboard/dashboardKnob.md).
+[Edit](../../nflow_blocks/dashboard/Edit.md), [Gauge](../../nflow_blocks/dashboard/Gauge.md), [HalfGauge](../../nflow_blocks/dashboard/HalfGauge.md), [Knob](../../nflow_blocks/dashboard/Knob.md).
 
 ## 🕔 History
 

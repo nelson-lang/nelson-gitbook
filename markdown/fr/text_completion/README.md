@@ -1,12 +1,12 @@
-# Completion de texte
+# Complétion de texte
 
 
     
-Le module Text completion fournit les candidats de completion pour les lignes de commande, editeurs et terminaux Nelson.
+Le module Text complétion fournit les candidats de complétion pour les lignes de commande, éditeurs et terminaux Nelson.
 
   
 
 ## Functions
 
-- [completion](completion.md) - Calcule les candidats de completion de texte.
+- [completion](completion.md) - Calcule les candidats de complétion de texte.
 

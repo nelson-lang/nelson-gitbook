@@ -19,7 +19,7 @@ Créer des options d'importation basées sur le contenu du fichier.
 ## 📄 Description
 
 
-<b>options = detectImportOptions(filename)</b> identifie une table dans un fichier texte delimite et renvoie un objet <b>nelson.io.text.DelimitedTextImportOptions</b>. 
+<b>options = detectImportOptions(filename)</b> identifie une table dans un fichier texte délimite et renvoie un objet <b>nelson.io.text.DelimitedTextImportOptions</b>. 
 
 Vous pouvez personnaliser cet objet et l'utiliser avec<b>readtable</b>, <b>readcell</b> ou<b>readmatrix</b> pour contrôler la façon dont Nelson importe les données en tant que table, cellule ou matrice. 
 

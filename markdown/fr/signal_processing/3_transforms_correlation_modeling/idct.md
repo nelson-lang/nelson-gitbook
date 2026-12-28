@@ -1,6 +1,6 @@
 # idct
 
-Transformation en cosinus discrete inverse.
+Transformation en cosinus discrète inverse.
 
 ## 📝 Syntaxe
 
@@ -10,9 +10,9 @@ Transformation en cosinus discrete inverse.
 
 ## 📥 Argument d'entrée
 
-- Y - coefficients de la transformation en cosinus discrete.
-- N - longueur de transformation : Y est complete par des zeros ou tronque a la longueur N.
-- DIM - dimension le long de laquelle operer.
+- Y - coefficients de la transformation en cosinus discrète.
+- N - longueur de transformation : Y est complété par des zéros ou tronque a la longueur N.
+- DIM - dimension le long de laquelle opérer.
 
 ## 📤 Argument de sortie
 
@@ -21,7 +21,7 @@ Transformation en cosinus discrete inverse.
 ## 📄 Description
 
 
-<b>idct</b> calcule l'inverse de la transformation en cosinus discrete de type II orthonormale le long de la premiere dimension non singleton par defaut. Pour les matrices, chaque colonne est transformee independamment.
+<b>idct</b> calcule l'inverse de la transformation en cosinus discrète de type II orthonormale le long de la première dimension non singleton par défaut. Pour les matrices, chaque colonne est transformée indépendamment.
 
 ## 💡 Exemple
 

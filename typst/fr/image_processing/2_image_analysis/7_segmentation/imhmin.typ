@@ -11,17 +11,17 @@ Supprime les minima peu profonds avec la transformation h-minima.
 
 == Argument d'entrée
 
-/ I: Image 2-D reelle finie.
-/ h: Hauteur finie non negative utilisee pour supprimer les minima peu profonds.
-/ conn: Connectivite, soit 4, 8, ou une matrice 3-by-3 equivalente.
+/ I: Image 2-D réelle finie.
+/ h: Hauteur finie non négative utilisée pour supprimer les minima peu profonds.
+/ conn: Connectivité, soit 4, 8, ou une matrice 3-by-3 équivalente.
 
 == Argument de sortie
 
-/ J: Image apres suppression h-minima.
+/ J: Image après suppression h-minima.
 
 == Description
 
-imhmin calcule la transformation h-minima par reconstruction en niveaux de gris par erosion de I+h sous I. Cette fonction aide a supprimer les minima peu profonds avant l'extraction de marqueurs ou une segmentation watershed.
+imhmin calcule la transformation h-minima par reconstruction en niveaux de gris par erosion de I+h sous I. Cette fonction aide à supprimer les minima peu profonds avant l'extraction de marqueurs ou une segmentation watershed.
 
 
 == Exemple

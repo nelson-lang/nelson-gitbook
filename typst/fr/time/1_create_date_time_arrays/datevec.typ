@@ -11,7 +11,7 @@ Convertit un numéro de date série en vecteur date.
 
 == Argument d'entrée
 
-/ dv: un scalaire, vecteur, tableau multidimensionnel ou matrice sparse double : numero de date serie.
+/ dv: un scalaire, vecteur, tableau multidimensionnel ou matrice sparse double : numéro de date série.
 
 == Argument de sortie
 
@@ -22,7 +22,7 @@ Convertit un numéro de date série en vecteur date.
 
 #strong[datevec]; convertit un numéro de date série en vecteur date.
 
- Pour une entree sparse, #strong[datevec]; convertit les valeurs non nulles stockees et renvoie des sorties denses.
+ Pour une entrée sparse, #strong[datevec]; convertit les valeurs non nulles stockées et renvoie des sorties denses.
 
  Pour mesurer les performances, il est préférable d'utiliser les fonctions tic et toc.
 
@@ -49,7 +49,7 @@ V = datevec(sparse([720840, now()]))
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
-  [2.0.0], [entree sparse double prise en charge nativement],
+  [2.0.0], [entrée sparse double prise en charge nativement],
 )
 
 // Auteur: Allan CORNET

@@ -2,7 +2,7 @@
 
 = fpolarplot <graphics:1_plots.2_polar_plots.fpolarplot>
 
-Trace une fonction en coordonnees polaires.
+Trace une fonction en coordonnées polaires.
 
 == Syntaxe
 
@@ -19,9 +19,9 @@ Trace une fonction en coordonnees polaires.
 
 == Description
 
-#strong[fpolarplot]; echantillonne une fonction sur un intervalle d'angles et trace les rayons obtenus en coordonnees polaires. L'objet retourne est un #strong[functionline];.
+#strong[fpolarplot]; échantillonne une fonction sur un intervalle d'angles et trace les rayons obtenus en coordonnées polaires. L'objet retourne est un #strong[functionline];.
 
- Les paires nom-valeur peuvent definir les proprietes de ligne et les proprietes de functionline comme #strong[MeshDensity];.
+ Les paires nom-valeur peuvent définir les propriétés de ligne et les propriétés de functionline comme #strong[MeshDensity];.
 
 
 == Exemple

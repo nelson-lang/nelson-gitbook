@@ -35,7 +35,7 @@ For complete documentation, use [asserts.isapprox](../assert_functions/asserts.i
 
 ## Used function(s)
 
-isapprox
+isapproxnorm
 
 ## 💡 Examples
 
@@ -53,7 +53,7 @@ asserts.isapprox(1, 1 + 1e-8, 0, 1e-7);
 
 ## 🔗 See also
 
-[asserts.isapprox](../assert_functions/asserts.isapprox.md), [isapprox](../elementary_functions/7_indexing_dimensions/isapprox.md).
+[asserts.isapprox](../assert_functions/asserts.isapprox.md), [isapproxnorm](../elementary_functions/7_indexing_dimensions/isapproxnorm.md).
 
 ## 🕔 History
 

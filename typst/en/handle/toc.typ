@@ -33,4 +33,5 @@
   - #nlink(<handle:properties>)[properties]
   - #nlink(<handle:remove>)[remove]
   - #nlink(<handle:set>)[set]
+  - #nlink(<handle:setProperties>)[setProperties]
   - #nlink(<handle:superclasses>)[superclasses]

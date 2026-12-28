@@ -1,6 +1,6 @@
 # lasso
 
-Regularisation lasso et elastic net pour modeles lineaires.
+Régularisation lasso et elastic net pour modèles linéaires.
 
 ## 📝 Syntaxe
 
@@ -11,7 +11,7 @@ Regularisation lasso et elastic net pour modeles lineaires.
 ## 📄 Description
 
 
-<b>lasso</b> ajuste des modeles lineaires regularises L1 et elastic-net par descente de coordonnees. 
+<b>lasso</b> ajuste des modèles linéaires regularises L1 et elastic-net par descente de coordonnées. 
 
 Les options nom-valeur prises en charge sont <b>Alpha</b>, <b>Lambda</b>, <b>LambdaRatio</b>, <b>NumLambda</b>, <b>Standardize</b>, <b>Intercept</b>, <b>MaxIter</b>, <b>RelTol</b> et <b>Weights</b>.
 

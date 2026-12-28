@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">parquetwrite</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Ecrire une table dans un fichier Parquet.</div></div>
+<div class="section syntax-section"><div class="subtitle">Écrire une table dans un fichier Parquet.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -37,7 +37,7 @@ parquetwrite(filename, T, Name, Value)
 </tr>
 <tr>
 <td class="param-name">filename</td>
-<td>une chaine : fichier Parquet de destination.</td>
+<td>une chaîne : fichier Parquet de destination.</td>
 </tr>
 <tr>
 <td class="param-name">T</td>
@@ -45,7 +45,7 @@ parquetwrite(filename, T, Name, Value)
 </tr>
 <tr>
 <td class="param-name">Name, Value</td>
-<td>arguments optionnels specifies sous forme de paires nom-valeur.</td>
+<td>arguments optionnels spécifiés sous forme de paires nom-valeur.</td>
 </tr>
 </table>
 </div>
@@ -53,9 +53,9 @@ parquetwrite(filename, T, Name, Value)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>parquetwrite(filename, T)</b> ecrit la table ou timetable <b>T</b> dans un fichier Parquet local.</p>
-    <p>Les types de variables pris en charge incluent les valeurs logiques, les types entiers, les nombres flottants simple et double precision, le texte, les valeurs datetime, les durees, les tables imbriquees et les colonnes de cellules homogenes de vecteurs primitifs.</p>
-    <p>Les variables non prises en charge, comme les tableaux complexes, les tableaux sparse, les objets de classe non pris en charge et certaines formes imbriquees de cellules, generent une erreur.</p>
+    <p><b>parquetwrite(filename, T)</b> écrit la table ou timetable <b>T</b> dans un fichier Parquet local.</p>
+    <p>Les types de variables pris en charge incluent les valeurs logiques, les types entiers, les nombres flottants simple et double précision, le texte, les valeurs datetime, les durées, les tables imbriquées et les colonnes de cellules homogènes de vecteurs primitifs.</p>
+    <p>Les variables non prises en charge, comme les tableaux complexes, les tableaux sparse, les objets de classe non pris en charge et certaines formes imbriquées de cellules, génèrent une erreur.</p>
     <p>Les paires nom-valeur prises en charge sont <b>VariableCompression</b>, <b>VariableEncoding</b>, <b>VariableNames</b>, <b>RowGroupHeights</b> et <b>Version</b>.</p>
     <p><b>VariableCompression</b> accepte des valeurs comme <b>'snappy'</b>, <b>'gzip'</b>, <b>'brotli'</b>, <b>'zstd'</b>, <b>'lz4'</b> et <b>'uncompressed'</b>. <b>VariableEncoding</b> accepte <b>'auto'</b>, <b>'plain'</b> ou <b>'dictionary'</b>. <b>Version</b> accepte <b>'1.0'</b>, <b>'2.4'</b> ou <b>'2.6'</b>.</p>
   </div>

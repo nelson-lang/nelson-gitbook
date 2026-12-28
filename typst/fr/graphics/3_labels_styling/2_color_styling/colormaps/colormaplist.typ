@@ -10,11 +10,11 @@ Fournit la liste des palettes de couleurs.
 
 == Argument de sortie
 
-/ colormaps: Vecteur de chaines des palettes de couleurs disponibles.
+/ colormaps: Vecteur de chaînes des palettes de couleurs disponibles.
 
 == Description
 
-#strong[colormaplist]; retourne les palettes de couleurs disponibles sous forme de tableau de chaines #strong[m];-par-#strong[1];.
+#strong[colormaplist]; retourne les palettes de couleurs disponibles sous forme de tableau de chaînes #strong[m];-par-#strong[1];.
 
 
 == Exemple

@@ -26,6 +26,8 @@
 <pre class="syntax-block"><code class="language-matlab">license
 r = license
 [r, txt] = license
+tf = license('test', feature)
+[tf, msg] = license('checkout', feature)
 </code></pre>
 </div>
 <div class="section">
@@ -44,6 +46,10 @@ r = license
 <td class="param-name">txt</td>
 <td>a string: complete license text.</td>
 </tr>
+<tr>
+<td class="param-name">tf</td>
+<td>1 if <b>feature</b> is Nelson or a module loaded in this session, 0 otherwise.</td>
+</tr>
 </table>
 </div>
 <div class="section">
@@ -52,6 +58,7 @@ r = license
 <div>
     <p>
       <b>license</b> get license information for Nelson.</p>
+    <p><b>license('test', feature)</b> tells whether a feature is available: <b>feature</b> is <b>'nelson'</b> or the name of a module. <b>[tf, msg] = license('checkout', feature)</b> does the same and also returns a message when it is not available.</p>
   </div>
 </div>
 <div class="section">

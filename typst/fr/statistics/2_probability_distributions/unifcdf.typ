@@ -2,7 +2,7 @@
 
 = unifcdf <statistics:2_probability_distributions.unifcdf>
 
-Fonction de repartition uniforme continue
+Fonction de répartition uniforme continue
 
 == Syntaxe
 
@@ -12,17 +12,17 @@ Fonction de repartition uniforme continue
 
 == Argument d'entrée
 
-/ x: tableau numerique reel.
-/ a: borne inferieure, 0 par defaut.
-/ b: borne superieure, 1 par defaut.
+/ x: tableau numérique réel.
+/ a: borne inférieure, 0 par défaut.
+/ b: borne supérieure, 1 par défaut.
 
 == Argument de sortie
 
-/ p: probabilites cumulees ou de queue superieure.
+/ p: probabilités cumulées ou de queue supérieure.
 
 == Description
 
-#strong[unifcdf]; calcule par defaut les probabilites de queue inferieure uniforme continue et les probabilites de queue superieure avec #strong['upper'];.
+#strong[unifcdf]; calculé par défaut les probabilités de queue inférieure uniforme continue et les probabilités de queue supérieure avec #strong['upper'];.
 
 
 == Exemple

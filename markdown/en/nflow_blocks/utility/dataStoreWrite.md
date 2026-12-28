@@ -1,14 +1,14 @@
-# dataStoreWrite
+# DataStoreWrite
 
 
 <p align="center">
-<img src="dataStoreWrite.svg" width="72"/>
+<img src="DataStoreWrite.svg" width="72"/>
 </p>
 Writes its input to the named data store.
 
 ## 📝 Syntax
 
-- Block type: dataStoreWrite
+- Block type: DataStoreWrite
 
 ## 📥 Input argument
 
@@ -27,14 +27,16 @@ Writes its input to the named data store.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Utility | 
-| Type | <code>dataStoreWrite</code> | 
+| Type | <code>DataStoreWrite</code> | 
 | Label | Data Store Write | 
 
   
 
 <b>Description</b> 
 
-Writes the input value to the named memory <code>DataStoreName</code> declared by a <code>dataStoreMemory</code> block (a matching entry is created if none exists). The write happens in the UPDATE phase, so a <code>dataStoreRead</code> of the same name observes it on the next step. One input, no output. Native only; scalar. 
+Writes the input value to the memory <code>DataStoreName</code>: the nearest <code>DataStoreMemory</code> of that name in the level of the block or in a level above it. No memory found is an error (<code>dataStoreNotFound</code>). The input replaces the whole store and must have its width; another width is an error at initialization (<code>dataStoreWidth</code>). 
+
+Every write of the store runs before every read of it in the same step, so a <code>DataStoreRead</code> returns the value written in that step. One input, no output. 
 
 <b>Ports</b> 
 
@@ -60,10 +62,10 @@ This block has no output ports.
 
 | Field | Value |
 | --- | --- |
-| Block type | dataStoreWrite | 
+| Block type | DataStoreWrite | 
 | Family | Utility | 
 | Rendered size | 70 x 60 | 
-| Phases | INIT, UPDATE | 
+| Phases | INIT, ALGEBRAIC | 
 | Internal state or history | yes | 
 | Signal data type | double numeric values | 
 
@@ -71,13 +73,12 @@ This block has no output ports.
 
 <b>Algorithms</b> 
 
-- UPDATE: store[DataStoreName] = u. 
+- INIT: checks the input width against the store. 
+- ALGEBRAIC: store[memory] = u, before every read of that store. 
 
 <b>Extended Capabilities</b> 
 
-Native runtime only (this block is not code-generated). 
-
-Code generation: supported for C and Rust. 
+Code generation: supported for C and Rust (writes the state field of its memory). 
 
 <b>Implementation Sources</b> 
 
@@ -89,22 +90,23 @@ Code generation: supported for C and Rust.
 
 ## 💡 Example
 
-See the dataStoreMemory example, which wires a ramp through a Write.
+See the DataStoreMemory example, which wires a ramp through a Write.
 
 ```matlab
-% See the dataStoreMemory example for a complete Memory/Write/Read wiring.
+% See the DataStoreMemory example for a complete Memory/Write/Read wiring.
 ```
 
 
 ## 🔗 See also
 
-[dataStoreMemory](../../nflow_blocks/utility/dataStoreMemory.md), [dataStoreRead](../../nflow_blocks/utility/dataStoreRead.md).
+[DataStoreMemory](../../nflow_blocks/utility/DataStoreMemory.md), [DataStoreRead](../../nflow_blocks/utility/DataStoreRead.md).
 
 ## 🕔 History
 
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | nearest memory up the hierarchy, no memory found and width mismatch are errors, vector stores |
 
 <!--
 ## 👤 Author

@@ -45,7 +45,7 @@ La taille de Z doit correspondre à la taille de X et Y. La fonction surface off
 
 En résumé, les fonctions <b>surf</b> et<b>surface</b> sont utilisées pour des tracés de surface 3D, mais<b>surf</b> est utilisée pour une surface définie par une fonction de deux variables ou par un ensemble de points de données dispersés, tandis que <b>surface</b> est utilisée pour une surface définie par une matrice de données, et la taille de Z doit correspondre à celle de X et Y. 
 
-Voir [proprietes de surface](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.surface.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de surface](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.surface.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemple
 

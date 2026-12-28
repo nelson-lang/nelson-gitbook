@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= if <nflow_blocks:logic.if>
+= If <nflow_blocks:logic.If>
 
 Sélectionne une sortie d'action à partir d'une expression booléenne sur les entrées.
 
 == Syntaxe
 
-- #raw("Type de bloc : if");
+- #raw("Type de bloc : If");
 
 == Argument d'entrée
 
@@ -39,18 +39,18 @@ Sélectionne une sortie d'action à partir d'une expression booléenne sur les e
 
 #table(
   columns: 2,
-  [Type de bloc], [if], 
+  [Type de bloc], [If], 
   [Famille], [Blocs logiques], 
   [Phases], [ALGEBRAIC], 
 )
- #strong[Capacites etendues];
+ #strong[Capacités étendues];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:logic.switchCase>)[switchCase];, #nlink(<nflow_blocks:utility.merge>)[merge];.
+#nlink(<nflow_blocks:logic.SwitchCase>)[SwitchCase];, #nlink(<nflow_blocks:utility.Merge>)[Merge];.
 
 == Historique
 

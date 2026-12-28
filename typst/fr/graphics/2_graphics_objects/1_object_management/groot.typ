@@ -16,9 +16,9 @@ Objet racine graphique.
 
 #strong[groot]; retourne l'objet racine graphique.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.groot.properties>)[proprietes de groot]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.groot.properties>)[proprietes de groot]; pour la liste complète des propriétés.
 
-Les valeurs par defaut racine utilisent des noms de la forme #strong[Default];#emph[Objet];#emph[Propriete];. Par exemple, #strong[set(groot(), 'DefaultFigureColormap', cmap)]; change la colormap des nouvelles figures. Utiliser la valeur #strong['remove']; restaure la valeur d'usine.
+Les valeurs par défaut racine utilisent des noms de la forme #strong[Default];#emph[Objet];#emph[Propriété];. Par exemple, #strong[set(groot(), 'DefaultFigureColormap', cmap)]; change la colormap des nouvelles figures. Utiliser la valeur #strong['remove']; restaure la valeur d'usine.
 
 
 == Exemple

@@ -2,7 +2,7 @@
 
 = timeofday <time:3_date_time_components.timeofday>
 
-Renvoie le temps ecoule depuis minuit pour des valeurs datetime.
+Renvoie le temps écoule depuis minuit pour des valeurs datetime.
 
 == Syntaxe
 
@@ -18,9 +18,9 @@ Renvoie le temps ecoule depuis minuit pour des valeurs datetime.
 
 == Description
 
-Renvoie le temps ecoule depuis minuit pour des valeurs datetime.
+Renvoie le temps écoule depuis minuit pour des valeurs datetime.
 
- timeofday ignore la date calendaire et conserve seulement la fraction du jour, exprimee comme duration au format hh:mm:ss.
+ timeofday ignore la date calendaire et conserve seulement la fraction du jour, exprimée comme duration au format hh:mm:ss.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

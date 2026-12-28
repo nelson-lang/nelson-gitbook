@@ -22,9 +22,9 @@ Puissance élément par élément, opérateur .^
 
 #strong[C \= power(A, B)]; effectue une opération de puissance élément par élément : A .^ B.
 
- Les entrees sparse single et sparse single complexes sont prises en charge quand l'exposant est scalaire ou compatible en taille. Les zeros implicites du sparse restent implicites pour les exposants qui conservent une valeur nulle.
+ Les entrées sparse single et sparse single complexes sont prises en charge quand l'exposant est scalaire ou compatible en taille. Les zéros implicites du sparse restent implicites pour les exposants qui conservent une valeur nulle.
 
- Si un exposant rend les zeros implicites non nuls, par exemple l'exposant 0 ou un exposant negatif, Nelson materialise les entrees correspondantes du motif sparse.
+ Si un exposant rend les zéros implicites non nuls, par exemple l'exposant 0 ou un exposant négatif, Nelson matérialise les entrées correspondantes du motif sparse.
 
 
 == Exemples
@@ -34,7 +34,7 @@ power(3, 4)
 3.^4
 ``````
 
-Puissance element par element sur une matrice sparse single.
+Puissance élément par élément sur une matrice sparse single.
 
 ``````matlab
 S = sparse(single([1 0; 2 3]));
@@ -52,7 +52,7 @@ C = S .^ single(2)
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
-  [2.0.0], [prise en charge des entrees sparse single et sparse single complexes.],
+  [2.0.0], [prise en charge des entrées sparse single et sparse single complexes.],
 )
 
 // Auteur: Allan CORNET

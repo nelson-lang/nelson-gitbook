@@ -2,7 +2,7 @@
 
 = nbinfit <statistics:2_probability_distributions.nbinfit>
 
-Estimation des parametres binomiaux negatifs
+Estimation des paramètres binomiaux négatifs
 
 == Syntaxe
 
@@ -11,11 +11,11 @@ Estimation des parametres binomiaux negatifs
 
 == Argument d'entrée
 
-/ x: vecteur ou matrice reel non vide d'entiers finis positifs ou nuls : echecs observes.
-/ alpha: scalaire dans l'intervalle \[0, 1\] : niveau de signification. La valeur par defaut est 0.05.
-/ censoring: tableau contenant les valeurs 0 ou 1. La valeur par defaut est un tableau de zeros.
-/ freq: tableau fini positif ou nul de frequences d'observation. La valeur par defaut est un tableau de uns.
-/ options: structure creee par statset. MaxIter et TolX sont utilises.
+/ x: vecteur ou matrice réel non vide d'entiers finis positifs ou nuls : échecs observes.
+/ alpha: scalaire dans l'intervalle \[0, 1\] : niveau de signification. La valeur par défaut est 0.05.
+/ censoring: tableau contenant les valeurs 0 ou 1. La valeur par défaut est un tableau de zéros.
+/ freq: tableau fini positif ou nul de fréquences d'observation. La valeur par défaut est un tableau de uns.
+/ options: structure créée par statset. MaxIter et TolX sont utilisés.
 
 == Argument de sortie
 
@@ -24,7 +24,7 @@ Estimation des parametres binomiaux negatifs
 
 == Description
 
-#strong[nbinfit]; estime les parametres de la loi binomiale negative.
+#strong[nbinfit]; estime les paramètres de la loi binomiale négative.
 
 
 == Exemple

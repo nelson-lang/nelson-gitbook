@@ -13,7 +13,7 @@ Génère un makefile pour construire une bibliothèque dynamique
 
 == Argument d'entrée
 
-/ maketype: a string: 'executable' or 'dynamic\_library'.
+/ maketype: a string: 'exécutable' or 'dynamic\_library'.
 / destinationdir: a string: destination directory where is generated the makefile.
 / libname: a string: destination dynamic library or executable name.
 / c\_cpp\_files: a string or a cell of strings: .c or .cpp list files (full filename)

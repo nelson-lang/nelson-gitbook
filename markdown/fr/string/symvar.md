@@ -1,6 +1,6 @@
 # symvar
 
-Determine les variables d'une expression.
+Détermine les variables d'une expression.
 
 ## 📝 Syntaxe
 
@@ -8,7 +8,7 @@ Determine les variables d'une expression.
 
 ## 📥 Argument d'entrée
 
-- expr - Expression sous forme de texte (vecteur de caracteres, chaine scalaire) ou handle de fonction.
+- expr - Expression sous forme de texte (vecteur de caractères, chaîne scalaire) ou handle de fonction.
 
 ## 📤 Argument de sortie
 
@@ -17,9 +17,9 @@ Determine les variables d'une expression.
 ## 📄 Description
 
 
-<b>symvar</b> renvoie les noms des variables utilisees dans <b>expr</b>, tries par ordre alphabetique et sans doublon.
+<b>symvar</b> renvoie les noms des variables utilisées dans <b>expr</b>, triés par ordre alphabétique et sans doublon.
 
-Les identifiants correspondant a une fonction ou a une primitive (y compris les valeurs speciales <b>pi</b>, <b>i</b>, <b>j</b>, <b>eps</b>, <b>Inf</b> et <b>NaN</b>), les mots cles du langage et les noms d'acces a un champ ne sont pas consideres comme des variables.
+Les identifiants correspondant a une fonction ou a une primitive (y compris les valeurs spéciales <b>pi</b>, <b>i</b>, <b>j</b>, <b>eps</b>, <b>Inf</b> et <b>NaN</b>), les mots clés du langage et les noms d'accès à un champ ne sont pas considérés comme des variables.
 
 ## 💡 Exemple
 

@@ -26,7 +26,7 @@ path
 
 == Voir aussi
 
-#nlink(<functions_manager:rmpath>)[rmpath];, #nlink(<functions_manager:addpath>)[addpath];, #nlink(<functions_manager:path>)[path];.
+#nlink(<functions_manager:rmpath>)[rmpath];, #nlink(<functions_manager:addpath>)[addpath];, #nlink(<functions_manager:path>)[path];, #nlink(<functions_manager:savepath>)[savepath];.
 
 == Historique
 

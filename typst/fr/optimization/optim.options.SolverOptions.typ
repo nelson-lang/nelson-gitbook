@@ -11,7 +11,7 @@ Objet d'options de solveur.
 
 == Argument d'entrée
 
-/ solver: nom de solveur ou objet probleme utilise par optimoptions.
+/ solver: nom de solveur ou objet problème utilisé par optimoptions.
 / Name, Value: noms et valeurs d'options du solveur.
 
 == Argument de sortie
@@ -20,9 +20,9 @@ Objet d'options de solveur.
 
 == Description
 
-optim.options.SolverOptions stocke les valeurs d'options de solveur creees par optimoptions.
+optim.options.SolverOptions stocke les valeurs d'options de solveur créées par optimoptions.
 
- L'objet est passe aux solveurs d'optimisation ou a solve via le flux problem-based.
+ L'objet est passé aux solveurs d'optimisation ou a solve via le flux problem-based.
 
 
 == Fonction(s) utilisée(s)
@@ -31,7 +31,7 @@ optimoptions
 
 == Exemple
 
-Creer des options pour fminsearch.
+Créer des options pour fminsearch.
 
 ``````matlab
 opts = optimoptions('fminsearch', 'Display', 'off')

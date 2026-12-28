@@ -25,7 +25,11 @@ Create axes in tiled positions.
 
 <b>subplot(n, m, p)</b> divides the current figure into a 2-dimensional grid. 
 
-Each of which can contain a plot of some kind.
+Each of which can contain a plot of some kind. 
+
+When cell p already holds an axes, <b>subplot(n, m, p)</b> makes it the current axes and returns it. 
+
+When the tick labels, the labels or the title of an axes take more room than the margins of its cell, the plot boxes of the grid shrink by the same amount, so that they stay aligned.
 
 ## 💡 Examples
 

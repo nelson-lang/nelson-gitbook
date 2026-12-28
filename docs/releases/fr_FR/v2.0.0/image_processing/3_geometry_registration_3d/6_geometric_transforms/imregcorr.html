@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">imregcorr</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Estime une transformation de recalage 2-D par correlation de phase.</div></div>
+<div class="section syntax-section"><div class="subtitle">Estime une transformation de recalage 2-D par corrélation de phase.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -42,11 +42,11 @@ tform = imregcorr(moving, fixed, transformType)
 </tr>
 <tr>
 <td class="param-name">fixed</td>
-<td>Image fixe en niveaux de gris ou RGB, de meme taille que moving.</td>
+<td>Image fixe en niveaux de gris ou RGB, de même taille que moving.</td>
 </tr>
 <tr>
 <td class="param-name">transformType</td>
-<td>Nom du type de transformation. Les valeurs prises en charge sont translation, rigid, similarity et affine. Cette premiere implementation estime la composante de translation.</td>
+<td>Nom du type de transformation. Les valeurs prises en charge sont translation, rigid, similarity et affine. Cette première implémentation estime la composante de translation.</td>
 </tr>
 </table>
 </div>
@@ -64,7 +64,7 @@ tform = imregcorr(moving, fixed, transformType)
 </tr>
 <tr>
 <td class="param-name">peakcorr</td>
-<td>Valeur du pic de la surface de correlation de phase normalisee.</td>
+<td>Valeur du pic de la surface de corrélation de phase normalisée.</td>
 </tr>
 </table>
 </div>
@@ -72,14 +72,14 @@ tform = imregcorr(moving, fixed, transformType)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>imregcorr estime la translation en pixels entiers entre deux images de meme taille avec une correlation de phase normalisee. Les entrees RGB sont converties en niveaux de gris avant le recalage. Le resultat est retourne sous forme de transformation affine2d.</p>
+    <p>imregcorr estime la translation en pixels entiers entre deux images de même taille avec une corrélation de phase normalisée. Les entrées RGB sont converties en niveaux de gris avant le recalage. Le résultat est retourné sous forme de transformation affine2d.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Recaler une image translatee</div>
+<div class="example-title">Recaler une image translatée</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">I=zeros(64,64); I(24:40,22:38)=1;
 J=imtranslate(I,[7 -5],'nearest');

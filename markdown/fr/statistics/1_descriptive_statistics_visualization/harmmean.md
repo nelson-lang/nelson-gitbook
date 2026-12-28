@@ -1,6 +1,6 @@
 # harmmean
 
-Moyenne harmonique d'un jeu de donnees.
+Moyenne harmonique d'un jeu de données.
 
 ## 📝 Syntaxe
 
@@ -13,9 +13,9 @@ Moyenne harmonique d'un jeu de donnees.
 ## 📄 Description
 
 
-<b>harmmean</b> calcule la moyenne harmonique de donnees numeriques. 
+<b>harmmean</b> calcule la moyenne harmonique de données numériques. 
 
-Par defaut, les valeurs <b>NaN</b> sont incluses. Utiliser <b>omitnan</b> pour les ignorer.
+Par défaut, les valeurs <b>NaN</b> sont incluses. Utiliser <b>omitnan</b> pour les ignorer.
 
 ## 💡 Exemple
 

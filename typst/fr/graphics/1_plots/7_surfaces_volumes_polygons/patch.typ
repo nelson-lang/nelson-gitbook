@@ -43,7 +43,9 @@ Créer des patchs de polygones colorés
 
  #strong[go \= patch(...)]; retourne le handle #strong[go]; de l'objet patch créé.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.patch.properties>)[proprietes de patch]; pour la liste complete des proprietes.
+ Une face peut être concave. Quand son contour se croise lui-même, un point est rempli si une demi-droite issue de ce point coupe le contour un nombre impair de fois (règle pair-impair) : le centre d'une étoile à cinq branches tracée d'un seul trait reste vide. Des sommets NaN découpent une face en contours séparés.
+
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.patch.properties>)[proprietes de patch]; pour la liste complète des propriétés.
 
 
 == Exemples

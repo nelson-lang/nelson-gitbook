@@ -45,7 +45,9 @@ Si une clé est répétée, seule la dernière paire clé-valeur pour cette clé
 
 Suppression d'une entrée dans un dictionnaire : 
 
-<b>d(keys) = []</b> : Cette commande supprime l'entrée associée à la clé spécifiée du dictionnaire. 
+<b>d(keys) = []</b> : Cette commande supprime l'entrée associée à la clé spécifiée du dictionnaire. Seul <b>[]</b> écrit dans la commande supprime une entrée : affecter une variable qui contient un tableau vide provoque une erreur. 
+
+Un vecteur de caractères est une seule valeur quand les valeurs sont des chaînes, des durées ou des dates. Pour les autres types, c'est une liste de caractères : <b>d(key) = ''</b> provoque une erreur, et <b>d(key) = 'a'</b> stocke le code du caractère dans un dictionnaire numérique. 
 
  
 

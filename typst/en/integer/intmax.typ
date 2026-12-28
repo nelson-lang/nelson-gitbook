@@ -8,10 +8,12 @@ Return the largest integer that can be represented in an integer type.
 
 - #raw("imax = intmax()");
 - #raw("imax = intmax(classname)");
+- #raw("imax = intmax('like', p)");
 
 == Input argument
 
 / classname: a string: by default: int32
+/ p: an integer array whose class is given to the result.
 
 == Output argument
 
@@ -39,6 +41,8 @@ Return the largest integer that can be represented in an integer type.
 
  'uint64'
 
+ #strong[intmax('like', p)]; returns the value for the integer class of #strong[p];.
+
 
 == Examples
 
@@ -63,6 +67,7 @@ res = class(C)
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], ['like' form added.],
 )
 
 // Author: Allan CORNET

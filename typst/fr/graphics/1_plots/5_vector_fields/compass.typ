@@ -2,7 +2,7 @@
 
 = compass <graphics:1_plots.5_vector_fields.compass>
 
-Afficher des fleches depuis l'origine sur une grille polaire.
+Afficher des flèches depuis l'origine sur une grille polaire.
 
 == Syntaxe
 
@@ -15,18 +15,18 @@ Afficher des fleches depuis l'origine sur une grille polaire.
 
 == Description
 
-#strong[compass]; trace des fleches partant de l'origine vers les points cartesiens definis par les composantes fournies, sur une grille polaire.
+#strong[compass]; trace des flèches partant de l'origine vers les points cartésiens définis par les composantes fournies, sur une grille polaire.
 
- Avec une seule entree complexe #strong[Z];, les parties reelles sont les composantes horizontales et les parties imaginaires les composantes verticales; cela equivaut a #strong[compass(real(Z), imag(Z))];.
+ Avec une seule entrée complexe #strong[Z];, les parties réelles sont les composantes horizontales et les parties imaginaires les composantes verticales; cela équivaut à #strong[compass(real(Z), imag(Z))];.
 
- Avec deux entrees reelles #strong[U]; et #strong[V];, chaque couple (U, V) est un point cartesien et la fleche va de l'origine vers ce point. Lorsque #strong[U]; et #strong[V]; sont des matrices, une fleche est tracee pour chaque element.
+ Avec deux entrées réelles #strong[U]; et #strong[V];, chaque couple (U, V) est un point cartésien et la flèche va de l'origine vers ce point. Lorsque #strong[U]; et #strong[V]; sont des matrices, une flèche est tracée pour chaque élément.
 
- Chaque vecteur est trace comme un objet #strong[Line]; compose d'une hampe partant de l'origine et d'une pointe de fleche a deux segments, sur une grille polaire de reference. #strong[h \= compass(...)]; retourne un vecteur colonne d'objets #strong[Line];, un par vecteur.
+ Chaque vecteur est tracé comme un objet #strong[Line]; compose d'une hampe partant de l'origine et d'une pointe de flèche a deux segments, sur une grille polaire de référence. #strong[h \= compass(...)]; retourne un vecteur colonne d'objets #strong[Line];, un par vecteur.
 
 
 == Exemples
 
-Afficher des fleches depuis des valeurs complexes.
+Afficher des flèches depuis des valeurs complexes.
 
 ``````matlab
 Z = [1 + 2i, 2 - 1i, -1 + 1i];
@@ -35,7 +35,7 @@ compass(Z);
 
 
 #align(center)[#image("compass_1.svg")]
-Utiliser des composantes cartesiennes avec un style et des proprietes de ligne.
+Utiliser des composantes cartésiennes avec un style et des propriétés de ligne.
 
 ``````matlab
 U = [1 3 2];

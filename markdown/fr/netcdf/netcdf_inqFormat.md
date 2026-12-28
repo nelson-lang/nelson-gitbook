@@ -1,6 +1,6 @@
 # netcdf.inqFormat
 
-Determine le format d'un fichier netCDF.
+Détermine le format d'un fichier netCDF.
 
 ## 📝 Syntaxe
 
@@ -8,20 +8,20 @@ Determine le format d'un fichier netCDF.
 
 ## 📥 Argument d'entrée
 
-- ncid - Identifiant numerique d'un fichier ou groupe netCDF ouvert.
-- filename - Chemin du fichier netCDF a creer, ouvrir ou modifier.
-- mode - Mode numerique construit avec les constantes netCDF lorsque necessaire.
+- ncid - Identifiant numérique d'un fichier ou groupe netCDF ouvert.
+- filename - Chemin du fichier netCDF à créer, ouvrir ou modifier.
+- mode - Mode numérique construit avec les constantes netCDF lorsque nécessaire.
 
 ## 📤 Argument de sortie
 
-- format - Constante numerique de format netCDF.
+- format - Constante numérique de format netCDF.
 
 ## 📄 Description
 
 
-netcdf.inqFormat expose une operation bas niveau de la bibliotheque netCDF. 
+netcdf.inqFormat expose une opération bas niveau de la bibliothèque netCDF. 
 
-Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 ## 💡 Exemple
 

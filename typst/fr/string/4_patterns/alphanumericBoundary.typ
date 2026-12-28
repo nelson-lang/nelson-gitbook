@@ -2,7 +2,7 @@
 
 = alphanumericBoundary <string:4_patterns.alphanumericBoundary>
 
-Limite pour le texte alphanumerique.
+Limite pour le texte alphanumérique.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Limite pour le texte alphanumerique.
 
 == Description
 
-#strong[alphanumericBoundary]; Limite pour le texte alphanumerique.
+#strong[alphanumericBoundary]; Limite pour le texte alphanumérique.
 
 
 == Exemple

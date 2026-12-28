@@ -1,6 +1,6 @@
 # mustBeVectorOrEmpty
 
-Verifie que la valeur est un vecteur ou vide, sinon renvoie une erreur.
+Vérifie que la valeur est un vecteur ou vide, sinon renvoie une erreur.
 
 ## 📝 Syntaxe
 
@@ -10,13 +10,13 @@ Verifie que la valeur est un vecteur ou vide, sinon renvoie une erreur.
 
 ## 📥 Argument d'entrée
 
-- var - une variable : tous les types et classes pris en charge qui implementent isvector et isempty.
-- argPosition - un entier positif : position de l'argument d'entree.
+- var - une variable : tous les types et classes pris en charge qui implémentent isvector et isempty.
+- argPosition - un entier positif : position de l'argument d'entrée.
 
 ## 📄 Description
 
 
-<b>mustBeVectorOrEmpty</b> verifie que la valeur est un vecteur ou vide, sinon renvoie une erreur.
+<b>mustBeVectorOrEmpty</b> vérifie que la valeur est un vecteur ou vide, sinon renvoie une erreur.
 
 ## 💡 Exemple
 

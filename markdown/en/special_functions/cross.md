@@ -19,7 +19,13 @@ Cross product.
 ## 📄 Description
 
 
-<b>R = cross(A, B)</b> returns the cross product of <b>A</b> and<b>B</b>.
+<b>R = cross(A, B)</b> returns the cross product of <b>A</b> and <b>B</b>. 
+
+When <b>A</b> and <b>B</b> are vectors, they must have 3 elements. The result is a column when both are columns, and a row otherwise. 
+
+When <b>A</b> and <b>B</b> are arrays, they must have the same size. The product is taken along the first dimension of length 3, or along <b>dim</b>, whose length must be 3. 
+
+<b>R</b> has the class of the products of the elements: single when one input is single, the integer class for integer inputs (with saturation), double for logical or char inputs. Sparse inputs give a sparse result.
 
 ## 📚 Bibliography
 

@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= repeatingSequenceStair <nflow_blocks:source.repeatingSequenceStair>
+= RepeatingSequenceStair <nflow_blocks:source.RepeatingSequenceStair>
 
 
-#block-icon(image("repeatingSequenceStair.svg"))
+#block-icon(image("RepeatingSequenceStair.svg"))
 
 Periodic staircase: one OutValues entry per sample, repeating.
 
 == Syntax
 
-- #raw("Block type: repeatingSequenceStair");
+- #raw("Block type: RepeatingSequenceStair");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Periodic staircase: one OutValues entry per sample, repeating.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Source], 
-  [Type], [#raw("repeatingSequenceStair");], 
+  [Type], [#raw("RepeatingSequenceStair");], 
   [Label], [Repeating Sequence Stair], 
 )
   #strong[Description];
@@ -64,7 +64,7 @@ Periodic staircase: one OutValues entry per sample, repeating.
 
 #table(
   columns: 2,
-  [Block type], [repeatingSequenceStair], 
+  [Block type], [RepeatingSequenceStair], 
   [Family], [Source], 
   [Rendered size], [80 x 80], 
   [Phases], [INIT, OUTPUT, UPDATE], 
@@ -89,7 +89,7 @@ Periodic staircase: one OutValues entry per sample, repeating.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/source/repeatingSequenceStair.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/source/RepeatingSequenceStair.cpp", title: "Runtime")
 
 
 == Example
@@ -97,7 +97,7 @@ Periodic staircase: one OutValues entry per sample, repeating.
 Repeat the sequence 10, 20, 30.
 
 ``````matlab
-d.blocks={ struct('id','r','type','repeatingSequenceStair','inputs',0,'outputs',1,'params',struct('OutValues',[10 20 30])), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','r','type','RepeatingSequenceStair','inputs',0,'outputs',1,'params',struct('OutValues',[10 20 30])), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','r','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=1.0; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -106,7 +106,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == See also
 
-#nlink(<nflow_blocks:source.repeatingSequenceInterpolated>)[repeatingSequenceInterpolated];, #nlink(<nflow_blocks:source.counterLimited>)[counterLimited];.
+#nlink(<nflow_blocks:source.RepeatingSequenceInterpolated>)[RepeatingSequenceInterpolated];, #nlink(<nflow_blocks:source.CounterLimited>)[CounterLimited];.
 
 == History
 

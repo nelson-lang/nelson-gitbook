@@ -2,7 +2,7 @@
 
 = friedman <statistics:3_hypothesis_tests.friedman>
 
-Test de Friedman pour donnees en blocs.
+Test de Friedman pour données en blocs.
 
 == Syntaxe
 
@@ -13,9 +13,9 @@ Test de Friedman pour donnees en blocs.
 
 == Description
 
-#strong[friedman]; effectue un test non parametrique des effets de traitements en colonnes pour des donnees en blocs. Les lignes sont les blocs et les colonnes sont les traitements.
+#strong[friedman]; effectue un test non paramétrique des effets de traitements en colonnes pour des données en blocs. Les lignes sont les blocs et les colonnes sont les traitements.
 
- Lorsque #strong[reps]; est superieur a un, chaque bloc occupe #strong[reps]; lignes consecutives. #strong[displayopt]; peut valoir #strong['on']; ou #strong['off'];.
+ Lorsque #strong[reps]; est supérieur à un, chaque bloc occupé #strong[reps]; lignes consécutives. #strong[displayopt]; peut valoir #strong['on']; ou #strong['off'];.
 
 
 == Exemple

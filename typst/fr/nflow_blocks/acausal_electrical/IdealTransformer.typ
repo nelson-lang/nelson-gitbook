@@ -5,7 +5,7 @@
 
 #block-icon(image("IdealTransformer.svg"))
 
-Transformateur ideal : v1 \= n v2, i2 \= -n i1 (structurel, sans stockage d etat).
+Transformateur idéal : v1 \= n v2, i2 \= -n i1 (structurel, sans stockage d état).
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Transformateur ideal : v1 \= n v2, i2 \= -n i1 (structurel, sans stockage d etat
 
 == Argument d'entrée
 
-/ broches physiques: 4 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 4 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Transformateur ideal : v1 \= n v2, i2 \= -n i1 (structurel, sans stockage d etat
 
 == Description
 
-Composant acausal (Electrique (acausal)). Transformateur ideal : v1 \= n v2, i2 \= -n i1 (structurel, sans stockage d etat).
+Composant acausal (Électrique (acausal)). Transformateur idéal : v1 \= n v2, i2 \= -n i1 (structurel, sans stockage d état).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Electrique (acausal)], 
+  [Bibliothèque], [Électrique (acausal)], 
   [Type], [#raw("IdealTransformer");], 
-  [Libelle], [IdealTransformer], 
-  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [IdealTransformer], 
+  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

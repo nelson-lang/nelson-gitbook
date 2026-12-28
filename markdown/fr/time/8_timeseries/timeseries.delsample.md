@@ -1,6 +1,6 @@
 # timeseries.delsample
 
-Supprime des echantillons d'un objet timeseries.
+Supprime des échantillons d'un objet timeseries.
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Supprime des echantillons d'un objet timeseries.
 
 ## 📥 Argument d'entrée
 
-- ts - Objet timeseries en entree.
-- indices - Indices d'echantillons a supprimer.
-- times - Temps d'echantillon a supprimer.
+- ts - Objet timeseries en entrée.
+- indices - Indices d'échantillons à supprimer.
+- times - Temps d'échantillon à supprimer.
 
 ## 📤 Argument de sortie
 
-- tsOut - Objet timeseries en sortie avec les echantillons supprimes.
+- tsOut - Objet timeseries en sortie avec les échantillons supprimés.
 
 ## 📄 Description
 
 
-<b>delsample</b> Supprime les echantillons selectionnes par indice ou par valeurs temporelles exactes.
+<b>delsample</b> Supprime les échantillons sélectionnés par indice ou par valeurs temporelles exactes.
 
 ## 💡 Exemple
 

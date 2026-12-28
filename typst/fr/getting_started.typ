@@ -15,10 +15,9 @@ Ce guide vous accompagne de l'installation à votre premier script. Chaque exemp
 
 Choisissez la méthode adaptée à votre système :
 
-- #strong[Windows]; : téléchargez l'installateur depuis la #link("https://github.com/nelson-lang/nelson/releases")[page des versions];, ou lancez #raw("winget install NelsonNumericalSoftware.Nelson");. Des paquets Chocolatey et Scoop existent aussi.
+- #strong[Windows]; : téléchargez l'installateur depuis la #link("https://github.com/nelson-lang/nelson/releases")[page des versions];, ou lancez #raw("winget install NelsonNumericalSoftware.Nelson");.
 - #strong[Linux]; : installez depuis le #link("https://snapcraft.io/nelson")[Snap Store]; ou depuis #link("https://flathub.org/apps/io.github.nelson_lang.Nelson")[Flathub];.
 - #strong[Docker]; : #raw("docker pull nelsonsoftware/nelson");.
-- #strong[Navigateur, sans installation]; : #link("https://www.npmjs.com/package/nelson-cloud")[Nelson Cloud]; exécute Nelson dans une page web.
 
 La compilation depuis les sources est décrite dans le fichier #raw("BUILDING.md"); du dépôt.
 
@@ -426,21 +425,16 @@ nmm('help')
 == 11. Aide-mémoire
 
 
-#table(
-  columns: 2,
-  table.header([Tâche], [Commandes]),
-  [Aide], [#raw("help f");, #raw("doc f");, #raw("which f");],
-  [Espace de travail], [#raw("who");, #raw("whos");, #raw("clear");, #raw("clc");],
-  [Tableaux], [#raw("[ ]");, #raw(":");, #raw("linspace");, #raw("zeros");, #raw("ones");, #raw("eye");, #raw("rand");, #raw("size");, #raw("numel");],
-  [Algèbre linéaire], [#raw("A \\ b");, #raw("inv");, #raw("det");, #raw("eig");, #raw("rank");],
-  [Statistiques], [#raw("sum");, #raw("mean");, #raw("max");, #raw("min");, #raw("sort");],
-  [Texte], [#raw("\"...\"");, #raw("'...'");, #raw("split");, #raw("num2str");, #raw("sprintf");, #raw("fprintf");],
-  [Graphiques], [#raw("plot");, #raw("figure");, #raw("hold on");, #raw("subplot");, #raw("xlabel");, #raw("legend");, #raw("saveas");],
-  [Fichiers], [#raw("save");, #raw("load");, #raw("readtable");, #raw("writetable");, #raw("diary");],
-  [Exécuter du code], [#raw("run");, #raw("edit");, #raw("nelson -f");, #raw("nelson -e");],
-  [Modules], [#raw("nmm('install', ...)");, #raw("nmm('list')");],
-)
-
+- #strong[Aide]; : #raw("help f");, #raw("doc f");, #raw("which f");
+- #strong[Espace de travail]; : #raw("who");, #raw("whos");, #raw("clear");, #raw("clc");
+- #strong[Tableaux]; : #raw("[ ]");, #raw(":");, #raw("linspace");, #raw("zeros");, #raw("ones");, #raw("eye");, #raw("rand");, #raw("size");, #raw("numel");
+- #strong[Algèbre linéaire]; : #raw("A \\ b");, #raw("inv");, #raw("det");, #raw("eig");, #raw("rank");
+- #strong[Statistiques]; : #raw("sum");, #raw("mean");, #raw("max");, #raw("min");, #raw("sort");
+- #strong[Texte]; : #raw("\"...\"");, #raw("'...'");, #raw("split");, #raw("num2str");, #raw("sprintf");, #raw("fprintf");
+- #strong[Graphiques]; : #raw("plot");, #raw("figure");, #raw("hold on");, #raw("subplot");, #raw("xlabel");, #raw("legend");, #raw("saveas");
+- #strong[Fichiers]; : #raw("save");, #raw("load");, #raw("readtable");, #raw("writetable");, #raw("diary");
+- #strong[Exécuter du code]; : #raw("run");, #raw("edit");, #raw("nelson -f");, #raw("nelson -e");
+- #strong[Modules]; : #raw("nmm('install', ...)");, #raw("nmm('list')");
 
 == Pour aller plus loin
 

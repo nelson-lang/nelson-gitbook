@@ -19,6 +19,8 @@ Vérifie que la valeur est négative ou renvoie une erreur.
 
 #strong[mustBeNegative]; vérifie que la valeur est négative ou renvoie une erreur.
 
+ La valeur est comparée à 0 par l'opérateur #strong[\<]; (#strong[lt];) : tout type qui l'implémente est accepté (char, duration, ...), sans restriction numérique, logique ou réelle. Ajoutez #strong[mustBeNumericOrLogical]; et #strong[mustBeReal]; pour en garder une. Les valeurs vides sont acceptées.
+
 
 == Exemple
 
@@ -38,6 +40,7 @@ mustBeNegative(1)
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
+  [2.0.0], [tout type qui implémente la comparaison est accepté.],
 )
 
 // Auteur: Allan CORNET

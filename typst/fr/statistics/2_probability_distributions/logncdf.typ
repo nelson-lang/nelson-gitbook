@@ -2,7 +2,7 @@
 
 = logncdf <statistics:2_probability_distributions.logncdf>
 
-Fonction de repartition lognormale
+Fonction de répartition lognormale
 
 == Syntaxe
 
@@ -13,20 +13,20 @@ Fonction de repartition lognormale
 
 == Argument d'entrée
 
-/ x: scalaire reel ou tableau : valeurs.
-/ mu: scalaire reel ou tableau : moyenne des valeurs logarithmiques.
-/ sigma: scalaire positif ou tableau : ecart-type des valeurs logarithmiques.
+/ x: scalaire réel ou tableau : valeurs.
+/ mu: scalaire réel ou tableau : moyenne des valeurs logarithmiques.
+/ sigma: scalaire positif ou tableau : écart-type des valeurs logarithmiques.
 / pCov: matrice de covariance 2 par 2 pour les bornes de confiance.
 
 == Argument de sortie
 
-/ p: tableau : probabilites cumulees.
-/ pLo: tableau : bornes de confiance inferieures.
-/ pUp: tableau : bornes de confiance superieures.
+/ p: tableau : probabilités cumulées.
+/ pLo: tableau : bornes de confiance inférieures.
+/ pUp: tableau : bornes de confiance supérieures.
 
 == Description
 
-#strong[logncdf]; evalue les probabilites cumulees lognormales element par element.
+#strong[logncdf]; évalue les probabilités cumulées lognormales élément par élément.
 
 
 == Exemple

@@ -11,18 +11,18 @@ Calcule des resumes groupes de table.
 
 == Argument d'entrée
 
-/ T: Table d'entree.
+/ T: Table d'entrée.
 / groupVars: Variables de groupement.
-/ method: Methode de resume comme sum, mean, min, max ou count.
+/ method: Méthode de résume comme sum, mean, min, max ou count.
 / dataVars: Variables a resumer.
 
 == Argument de sortie
 
-/ G: Table de resume groupe.
+/ G: Table de résume groupe.
 
 == Description
 
-#strong[groupsummary]; groupe les lignes de table et calcule des resumes sur les variables selectionnees.
+#strong[groupsummary]; groupe les lignes de table et calcule des resumes sur les variables sélectionnées.
 
 
 == Exemple

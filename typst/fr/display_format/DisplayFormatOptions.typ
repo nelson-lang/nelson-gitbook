@@ -19,15 +19,15 @@ Objet d'options de format d'affichage.
 
 == Description
 
-#strong[nelson.display.DisplayFormatOptions]; stocke les options de format d'affichage utilisees par #strong[format];.
+#strong[nelson.display.DisplayFormatOptions]; stocke les options de format d'affichage utilisées par #strong[format];.
 
- L'objet a trois proprietes publiques : #strong[NumericFormat];, #strong[LineSpacing]; et #strong[TruncateMatrices];.
+ L'objet a trois propriétés publiques : #strong[NumericFormat];, #strong[LineSpacing]; et #strong[TruncateMatrices];.
 
  #strong[NumericFormat]; peut valoir #strong[short];, #strong[long];, #strong[shortE];, #strong[longE];, #strong[shortG];, #strong[longG];, #strong[shortEng];, #strong[longEng];, #strong[+];, #strong[bank];, #strong[hex]; ou #strong[rational];.
 
  #strong[LineSpacing]; peut valoir #strong[compact]; ou #strong[loose];.
 
- #strong[TruncateMatrices]; peut valoir #strong[on]; ou #strong[off];. Dans la fenetre de commande graphique, #strong[on]; tronque les grandes matrices 2D numeriques, logiques et sparse lorsque leur affichage complet depasse la zone visible.
+ #strong[TruncateMatrices]; peut valoir #strong[on]; ou #strong[off];. Dans la fenêtre de commande graphique, #strong[on]; tronque les grandes matrices 2D numériques, logiques et sparse lorsque leur affichage complet dépasse la zone visible.
 
 
 == Exemple

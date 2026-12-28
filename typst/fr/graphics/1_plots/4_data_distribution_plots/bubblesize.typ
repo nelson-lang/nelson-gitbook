@@ -2,7 +2,7 @@
 
 = bubblesize <graphics:1_plots.4_data_distribution_plots.bubblesize>
 
-Definit ou retourne la plage des diametres affiches des bulles.
+Définit ou retourne la plage des diamètres affichés des bulles.
 
 == Syntaxe
 
@@ -12,21 +12,21 @@ Definit ou retourne la plage des diametres affiches des bulles.
 
 == Argument d'entrée
 
-/ range: Vecteur positif a deux elements \[min max\], en points.
-/ ax: Axes cible. Si omis, les axes courants sont utilises.
+/ range: Vecteur positif a deux éléments \[min max\], en points.
+/ ax: Axes cible. Si omis, les axes courants sont utilisés.
 
 == Argument de sortie
 
-/ range: Plage courante des diametres affiches des bulles.
+/ range: Plage courante des diamètres affichés des bulles.
 
 == Description
 
-#strong[bubblesize]; controle les diametres minimum et maximum affiches des bulles dans les axes.
+#strong[bubblesize]; contrôle les diamètres minimum et maximum affichés des bulles dans les axes.
 
 
 == Exemple
 
-Reduire les tailles de bulles.
+Réduire les tailles de bulles.
 
 ``````matlab
 figure();

@@ -1,14 +1,14 @@
-# mux
+# Mux
 
 
 <p align="center">
-<img src="mux.svg" width="192"/>
+<img src="Mux.svg" width="192"/>
 </p>
 Groups multiple input routes into one output route.
 
 ## 📝 Syntax
 
-- Block type: mux
+- Block type: Mux
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Groups multiple input routes into one output route.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Utility blocks | 
-| Type | <code>mux</code> | 
+| Type | <code>Mux</code> | 
 | Label | Mux | 
 
   
@@ -59,7 +59,7 @@ Virtual routing block that multiplexes several input ports onto a single output.
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>inputs</code> | 2 | 
+| <code>Inputs</code> | 2 | 
 
  
 
@@ -67,13 +67,13 @@ Virtual routing block that multiplexes several input ports onto a single output.
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>inputs</code> 
+- <code>Inputs</code> 
 
 <b>Block Characteristics</b> 
 
 | Field | Value |
 | --- | --- |
-| Block type | mux | 
+| Block type | Mux | 
 | Family | Utility blocks | 
 | Rendered size | 8 x 40 | 
 | Phases | OUTPUT | 
@@ -85,7 +85,7 @@ These serialized keys are exposed by the block inspector.
 
 <b>Algorithms</b> 
 
-- The inputs parameter controls the exposed input count. 
+- The Inputs parameter controls the exposed input count. 
 - Used as a graph routing utility rather than a stateful numeric transform. 
 
 <b>Equation or Rule</b> 
@@ -108,7 +108,7 @@ Runtime: family registry, UI path, or codegen path; no dedicated native runtime 
 
 ## 🔗 See also
 
-[demux](../../nflow_blocks/utility/demux.md), [subsystem](../../nflow_blocks/utility/subsystem.md).
+[Demux](../../nflow_blocks/utility/Demux.md), [SubSystem](../../nflow_blocks/utility/SubSystem.md).
 
 ## 🕔 History
 

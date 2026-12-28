@@ -4,19 +4,19 @@
     <module>error_manager</module>
     <section name="Gestion des erreurs">
       <chapter_description>
-    <p>Le module Error Manager fournit les mecanismes de gestion des erreurs et des avertissements dans Nelson.</p>
-    <p>Il definit comment les exceptions sont creees, levees et relancees, ainsi que la maniere de recuperer les informations diagnostiques apres une erreur ou un avertissement.</p>
-    <p>Ce module permet de controler l'execution apres un echec, de recuperer des diagnostics et d'afficher des avertissements sans arreter le programme.</p>
-    <p>Il fournit les primitives communes d'erreurs et d'avertissements utilisees par le code Nelson.</p>
+    <p>Le module Error Manager fournit les mécanismes de gestion des erreurs et des avertissements dans Nelson.</p>
+    <p>Il définit comment les exceptions sont créées, levées et relancées, ainsi que la manière de récupérer les informations diagnostiques après une erreur ou un avertissement.</p>
+    <p>Ce module permet de contrôler l'exécution après un échec, de récupérer des diagnostics et d'afficher des avertissements sans arrêter le programme.</p>
+    <p>Il fournit les primitives communes d'erreurs et d'avertissements utilisées par le code Nelson.</p>
   </chapter_description>
-      <keyword name="MException.last" link="MException.last.html" description="Renvoie ou efface la derniere MException non interceptee."/>
+      <keyword name="MException.last" link="MException.last.html" description="Renvoie ou efface la dernière MException non interceptée."/>
       <keyword name="MException" link="MException.html" description="Informations sur l'exception MException."/>
       <keyword name="addCause" link="addCause.html" description="Ajoute une cause a MException."/>
       <keyword name="addCorrection" link="addCorrection.html" description="Ajoute une correction a MException."/>
       <keyword name="error" link="error.html" description="Lever une erreur."/>
       <keyword name="getLastReport" link="getLastReport.html" description="Renvoie le dernier message d'erreur formaté enregistré."/>
       <keyword name="getReport" link="getReport.html" description="Obtient le rapport MException."/>
-      <keyword name="lasterr" link="lasterr.html" description="Retourne ou definit le dernier message d'erreur."/>
+      <keyword name="lasterr" link="lasterr.html" description="Retourne ou définit le dernier message d'erreur."/>
       <keyword name="lasterror" link="lasterror.html" description="Renvoie le dernier message d'erreur enregistré."/>
       <keyword name="lastwarn" link="lastwarn.html" description="Renvoie le dernier message d'avertissement enregistré."/>
       <keyword name="nelson.lang.correction.AppendArgumentsCorrection" link="nelson.lang.correction.AppendArgumentsCorrection.html" description="Corrige une erreur en ajoutant des arguments manquants."/>

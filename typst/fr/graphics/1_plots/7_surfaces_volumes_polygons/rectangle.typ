@@ -2,7 +2,7 @@
 
 = rectangle <graphics:1_plots.7_surfaces_volumes_polygons.rectangle>
 
-Cree un rectangle a coins droits, arrondis ou courbes
+Crée un rectangle a coins droits, arrondis ou courbes
 
 == Syntaxe
 
@@ -15,10 +15,10 @@ Cree un rectangle a coins droits, arrondis ou courbes
 
 == Argument d'entrée
 
-/ pos: position et taille, sous la forme d'un vecteur a quatre elements \[x y w h\]. x et y donnent la position du coin inferieur gauche, w et h la largeur et la hauteur en unites de donnees.
-/ cur: courbure, sous la forme d'un scalaire ou d'un vecteur a deux elements \[horizontale verticale\], chaque valeur etant comprise dans l'intervalle \[0, 1\]. 0 donne des coins droits et 1 la courbure maximale. Utilisez \[1 1\] pour tracer une ellipse.
+/ pos: position et taille, sous la forme d'un vecteur à quatre éléments \[x y w h\]. x et y donnent la position du coin inférieur gauche, w et h la largeur et la hauteur en unités de données.
+/ cur: courbure, sous la forme d'un scalaire ou d'un vecteur à deux éléments \[horizontale verticale\], chaque valeur étant comprise dans l'intervalle \[0, 1\]. 0 donne des coins droits et 1 la courbure maximale. Utilisez \[1 1\] pour tracer une ellipse.
 / ax: une valeur objet graphique scalaire : conteneur parent, un axes.
-/ propertyName: une chaine scalaire ou un vecteur ligne de caracteres.
+/ propertyName: une chaîne scalaire ou un vecteur ligne de caractères.
 / propertyValue: une valeur.
 
 == Argument de sortie
@@ -27,15 +27,15 @@ Cree un rectangle a coins droits, arrondis ou courbes
 
 == Description
 
-#strong[rectangle('Position', pos)]; trace un rectangle a la position et a la taille donnees par #strong[pos]; \= \[x y w h\].
+#strong[rectangle('Position', pos)]; trace un rectangle a la position et a la taille données par #strong[pos]; \= \[x y w h\].
 
- #strong[rectangle('Position', pos, 'Curvature', cur)]; trace un rectangle a coins arrondis. La courbure horizontale est la fraction de la largeur courbee le long des bords superieur et inferieur ; la courbure verticale est la fraction de la hauteur courbee le long des bords gauche et droit. Une valeur scalaire applique la meme longueur de courbure dans les deux directions, en utilisant le cote le plus court, de sorte que les coins sont circulaires. Utilisez #strong[\[1 1\]]; pour tracer une ellipse.
+ #strong[rectangle('Position', pos, 'Curvature', cur)]; trace un rectangle a coins arrondis. La courbure horizontale est la fraction de la largeur courbée le long des bords supérieur et inférieur ; la courbure verticale est la fraction de la hauteur courbée le long des bords gauche et droit. Une valeur scalaire applique la même longueur de courbure dans les deux directions, en utilisant le cote le plus court, de sorte que les coins sont circulaires. Utilisez #strong[\[1 1\]]; pour tracer une ellipse.
 
- #strong[rectangle(..., propertyName, propertyValue, ...)]; definit des proprietes optionnelles sous forme de paires nom-valeur, telles que #strong[FaceColor];, #strong[EdgeColor];, #strong[LineStyle]; et #strong[LineWidth];.
+ #strong[rectangle(..., propertyName, propertyValue, ...)]; définit des propriétés optionnelles sous forme de paires nom-valeur, telles que #strong[FaceColor];, #strong[EdgeColor];, #strong[LineStyle]; et #strong[LineWidth];.
 
- Par defaut un rectangle n'a pas de remplissage (#strong[FaceColor]; vaut #strong['none'];), un contour gris fonce (#strong[EdgeColor];), un style de ligne continu et une epaisseur de ligne de 0.5 point.
+ Par défaut un rectangle n'a pas de remplissage (#strong[FaceColor]; vaut #strong['none'];), un contour gris fonce (#strong[EdgeColor];), un style de ligne continu et une épaisseur de ligne de 0.5 point.
 
- #strong[go \= rectangle(...)]; retourne le handle #strong[go]; de l'objet rectangle cree.
+ #strong[go \= rectangle(...)]; retourne le handle #strong[go]; de l'objet rectangle crée.
 
 
 == Exemple

@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">ind2rgb</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Convertit une image indexee en RGB avec une palette.</div></div>
+<div class="section syntax-section"><div class="subtitle">Convertit une image indexée en RGB avec une palette.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -36,7 +36,7 @@
 </tr>
 <tr>
 <td class="param-name">X</td>
-<td>Image indexee. Les tableaux entiers et logiques utilisent des indices en base zero ; les tableaux double et single utilisent des indices en base un.</td>
+<td>Image indexée. Les tableaux entiers et logiques utilisent des indices en base zéro ; les tableaux double et single utilisent des indices en base un.</td>
 </tr>
 <tr>
 <td class="param-name">map</td>
@@ -54,7 +54,7 @@
 </tr>
 <tr>
 <td class="param-name">RGB</td>
-<td>Image RGB double construite avec les trois premieres colonnes de map.</td>
+<td>Image RGB double construite avec les trois premières colonnes de map.</td>
 </tr>
 </table>
 </div>
@@ -62,14 +62,14 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Convertit une image indexee en RGB avec les trois premieres colonnes d'une palette. Les images indexees entieres et logiques utilisent des indices en base zero. Les images indexees double et single utilisent des indices en base un. Les indices entiers hors de la palette sont bornes a la ligne valide la plus proche. Les images indexees vides renvoient un tableau RGB vide.</p>
+    <p>Convertit une image indexée en RGB avec les trois premières colonnes d'une palette. Les images indexées entières et logiques utilisent des indices en base zéro. Les images indexées double et single utilisent des indices en base un. Les indices entiers hors de la palette sont bornes a la ligne valide la plus proche. Les images indexées vides renvoient un tableau RGB vide.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Convertir une image indexee en RGB</div>
+<div class="example-title">Convertir une image indexée en RGB</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">X=repmat(uint8(0:63),64,1);
 v=linspace(0,1,64)'; map=[v 1-v 0.5*ones(64,1)];

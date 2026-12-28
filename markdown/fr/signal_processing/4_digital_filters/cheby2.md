@@ -1,6 +1,6 @@
 # cheby2
 
-Conception de filtre numerique Chebyshev type II.
+Conception de filtre numérique Chebyshev type II.
 
 ## 📝 Syntaxe
 
@@ -11,19 +11,19 @@ Conception de filtre numerique Chebyshev type II.
 ## 📥 Argument d'entrée
 
 - N - ordre du filtre.
-- Rs - attenuation de bande attenuee en dB.
-- Wn - frequence de coupure normalisee ou paire de frequences.
+- Rs - atténuation de bande atténuée en dB.
+- Wn - fréquence de coupure normalisée ou paire de fréquences.
 - type - type de filtre.
 
 ## 📤 Argument de sortie
 
 - B, A - coefficients de fonction de transfert.
-- Z, P, K - representation zeros-poles-gain.
+- Z, P, K - représentation zéros-pôles-gain.
 
 ## 📄 Description
 
 
-<b>cheby2</b> concoit des filtres numeriques Chebyshev type II passe-bas, passe-haut, passe-bande et coupe-bande.
+<b>cheby2</b> conçoit des filtres numériques Chebyshev type II passe-bas, passe-haut, passe-bande et coupe-bande.
 
 ## 💡 Exemple
 

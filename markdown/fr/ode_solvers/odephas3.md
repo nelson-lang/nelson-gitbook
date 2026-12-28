@@ -9,17 +9,17 @@ Fonction de sortie EDO pour portrait de phase 3D.
 ## 📄 Description
 
 
-<b>odephas3</b> trace les trois premieres composantes de la solution comme trajectoire de phase en trois dimensions pendant l'execution d'un solveur EDO. 
+<b>odephas3</b> trace les trois premières composantes de la solution comme trajectoire de phase en trois dimensions pendant l'exécution d'un solveur EDO. 
 
-| Flag | Moment d'appel | Valeur retournee | 
+| Flag | Moment d'appel | Valeur retournée | 
 | --- | --- | --- | 
-| **'init'** | Avant le debut des sorties d'integration. | **0** ou **false** pour continuer. | 
-| **''** | Aux points de sortie acceptes. | **0** ou **false** pour continuer; **1** ou **true** arrete l'integration. | 
-| **'done'** | Apres la fin de l'integration. | La valeur retournee est ignoree. | 
+| **'init'** | Avant le début des sorties d'intégration. | **0** ou **false** pour continuer. | 
+| **''** | Aux points de sortie acceptés. | **0** ou **false** pour continuer; **1** ou **true** arrête l'intégration. | 
+| **'done'** | Après la fin de l'intégration. | La valeur retournée est ignorée. | 
 
  
 
-La fonction accepte le protocole de callback de sortie avec <b>flag</b> egal a <b>'init'</b>, <b>''</b> ou <b>'done'</b>. Elle retourne <b>0</b> pour poursuivre l'integration.
+La fonction accepte le protocole de callback de sortie avec <b>flag</b> égal à <b>'init'</b>, <b>''</b> ou <b>'done'</b>. Elle retourne <b>0</b> pour poursuivre l'intégration.
 
 
 ## 🔗 Voir aussi

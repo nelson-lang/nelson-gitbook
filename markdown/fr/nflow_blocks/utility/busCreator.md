@@ -1,10 +1,10 @@
-# busCreator
+# BusCreator
 
 Regroupe des signaux hétérogènes (ou des bus imbriqués) en un bus.
 
 ## 📝 Syntaxe
 
-- Block type: busCreator
+- Block type: BusCreator
 
 ## 📥 Argument d'entrée
 
@@ -23,7 +23,7 @@ Regroupe des signaux hétérogènes (ou des bus imbriqués) en un bus.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Blocs utilitaires | 
-| Type | <code>busCreator</code> | 
+| Type | <code>BusCreator</code> | 
 | Label | Bus Creator | 
 
  
@@ -34,24 +34,24 @@ Assemble ses signaux d’entrée en un signal de bus. Les noms des membres vienn
 
 Un <code>BusType</code> nommé (déclaré dans le tableau <code>busTypes</code> du modèle) valide la disposition des membres ; <code>NonVirtual</code> marque le bus pour l’émission d’une struct à l’interface du code généré. Les membres conservent leur descripteur complet : type numérique (y compris int64/uint64 exacts), complexité et forme N-D. 
 
-Les membres se lisent par chemin avec le bloc <code>busSelector</code> ; un bus câblé vers tout autre bloc est une erreur de compilation. 
+Les membres se lisent par chemin avec le bloc <code>BusSelector</code> ; un bus câblé vers tout autre bloc est une erreur de compilation. 
 
 La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
 <b>Sources d’implémentation</b> 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/routing/busCreator.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/routing/BusCreator.cpp`
 
 
 
 ## 🔗 Voir aussi
 
-[busSelector](../../nflow_blocks/utility/busSelector.md), [mux](../../nflow_blocks/utility/mux.md), [subsystem](../../nflow_blocks/utility/subsystem.md).
+[BusSelector](../../nflow_blocks/utility/BusSelector.md), [Mux](../../nflow_blocks/utility/Mux.md), [SubSystem](../../nflow_blocks/utility/SubSystem.md).
 
 ## 🕔 Historique
 

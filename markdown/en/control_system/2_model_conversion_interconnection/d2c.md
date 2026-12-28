@@ -11,7 +11,7 @@ Convert model from discrete to continuous time.
 ## 📥 Input argument
 
 - sysd - Discrete-time dynamic system: LTI model.
-- method - Discretization method: 'zoh', 'tustin', 'prewarp'
+- method - Discretization method: 'zoh', 'foh', 'tustin', 'prewarp', 'matched'
 - w0 - prewarp frequency.
 
 ## 📤 Output argument
@@ -23,7 +23,9 @@ Convert model from discrete to continuous time.
 
 The function <b>sysc = d2c(sysd)</b> transforms a discrete-time dynamic system model <b>sysd</b> into a continuous-time model, employing zero-order hold on the inputs. 
 
-For instance, you can use <b>sysc = d2c(sysd, method)</b> to explicitly define the conversion method.
+For instance, you can use <b>sysc = d2c(sysd, method)</b> to explicitly define the conversion method. 
+
+<b>'matched'</b> needs a model with one input and one output.
 
 ## 💡 Example
 

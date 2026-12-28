@@ -1,6 +1,6 @@
 # asserts.diff
 
-Retourne les diagnostics d'egalite sans lever d'erreur.
+Retourne les diagnostics d'égalité sans lever d'erreur.
 
 ## 📝 Syntaxe
 
@@ -9,20 +9,20 @@ Retourne les diagnostics d'egalite sans lever d'erreur.
 
 ## 📥 Argument d'entrée
 
-- computed - Valeur calculee.
+- computed - Valeur calculée.
 - expected - Valeur attendue.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-C'est un helper de diagnostic, pas une assertion qui leve une erreur. 
+C'est un helper de diagnostic, pas une assertion qui lève une erreur. 
 
-Il retourne le meme style de message que asserts.isequal pour les echecs de comparaison.
+Il retourne le même style de message que asserts.isequal pour les échecs de comparaison.
 
 ## 💡 Exemples
 

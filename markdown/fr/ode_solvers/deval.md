@@ -1,6 +1,6 @@
 # deval
 
-Evaluer une solution EDO.
+Évaluer une solution EDO.
 
 ## 📝 Syntaxe
 
@@ -10,18 +10,18 @@ Evaluer une solution EDO.
 ## 📄 Description
 
 
-<b>deval</b> interpole une structure de solution ou un objet resultat retourne par un solveur EDO. 
+<b>deval</b> interpole une structure de solution ou un objet résultat retourné par un solveur EDO. 
 
-| Element | Details | 
+| Élément | Détails | 
 | --- | --- | 
-| Solution en entree | Structure ou objet resultat retourne par les solveurs ODE, DDE ou BVP. | 
-| Points d'evaluation | Valeurs **t** ou **x** dans l'intervalle calcule. | 
-| Sorties | Valeurs **y** et derivees optionnelles **yp**, une colonne par point d'evaluation. | 
+| Solution en entrée | Structure ou objet résultat retourné par les solveurs ODE, DDE ou BVP. | 
+| Points d'évaluation | Valeurs **t** ou **x** dans l'intervalle calculé. | 
+| Sorties | Valeurs **y** et dérivées optionnelles **yp**, une colonne par point d'évaluation. | 
 | Usage | Sortie dense, trace, post-traitement et comparaison de solutions. | 
 
  
 
-Le resultat contient une ligne par variable d'etat et une colonne par point d'evaluation. Cette forme est utilisee pour les vecteurs ligne et colonne de temps d'evaluation. Les points d'evaluation doivent rester dans l'intervalle de la solution. La seconde sortie optionnelle retourne la derivee aux memes points.
+Le résultat contient une ligne par variable d'état et une colonne par point d'évaluation. Cette forme est utilisée pour les vecteurs ligne et colonne de temps d'évaluation. Les points d'évaluation doivent rester dans l'intervalle de la solution. La seconde sortie optionnelle retourne la dérivée aux mêmes points.
 
 ## 💡 Exemple
 

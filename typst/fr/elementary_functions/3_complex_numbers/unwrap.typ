@@ -12,19 +12,19 @@ Corrige les angles de phase pour supprimer les sauts.
 
 == Argument d'entrée
 
-/ p: un vecteur ou une matrice reelle d'angles de phase en radians.
-/ tol: tolerance de saut, pi par defaut. Un saut superieur a tol est corrige en ajoutant un multiple de 2\*pi.
-/ dim: dimension le long de laquelle operer ; par defaut la premiere dimension de taille differente de 1.
+/ p: un vecteur ou une matrice réelle d'angles de phase en radians.
+/ tol: tolérance de saut, pi par défaut. Un saut supérieur à tol est corrige en ajoutant un multiple de 2\*pi.
+/ dim: dimension le long de laquelle opérer ; par défaut la première dimension de taille différente de 1.
 
 == Argument de sortie
 
-/ q: les angles de phase dont les sauts de plus de tol ont ete supprimes, de meme taille et classe que #strong[p];.
+/ q: les angles de phase dont les sauts de plus de tol ont été supprimés, de même taille et classe que #strong[p];.
 
 == Description
 
-#strong[unwrap]; corrige les angles de phase en radians de #strong[p]; en ajoutant des multiples de 2\*pi lorsque le saut entre elements consecutifs est superieur a #strong[tol]; (pi par defaut).
+#strong[unwrap]; corrige les angles de phase en radians de #strong[p]; en ajoutant des multiples de 2\*pi lorsque le saut entre éléments consécutifs est supérieur à #strong[tol]; (pi par défaut).
 
- Pour une matrice, chaque colonne est traitee independamment sauf si une dimension est donnee.
+ Pour une matrice, chaque colonne est traitée indépendamment sauf si une dimension est donnée.
 
 
 == Exemple

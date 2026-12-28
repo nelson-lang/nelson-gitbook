@@ -19,9 +19,9 @@ Remplace les éléments non nuls d'une matrice sparse par des uns.
 
 <b>s = spones(S)</b> retourne une matrice <b>s</b> avec la même structure de sparsité que <b>S</b>, mais avec des uns dans les positions non nulles. 
 
-Les entrees sparse double, single, logiques, double complexes et single complexes sont prises en charge. Le resultat est sparse et utilise des valeurs double sauf lorsque l'entree sparse numerique est single ; dans ce cas, le resultat conserve la classe single. 
+Les entrées sparse double, single, logiques, double complexes et single complexes sont prises en charge. Le résultat est sparse et utilise des valeurs double sauf lorsque l'entrée sparse numérique est single ; dans ce cas, le résultat conserve la classe single. 
 
-Les valeurs nulles stockees ne deviennent pas des uns ; seules les entrees dont la valeur est reellement non nulle sont conservees dans le motif de sortie.
+Les valeurs nulles stockées ne deviennent pas des uns ; seules les entrées dont la valeur est réellement non nulle sont conservées dans le motif de sortie.
 
 ## 💡 Exemples
 
@@ -47,7 +47,7 @@ R = spones(S)
 
 | Version | 📄 Description     |
 | ------- | --------------- |
-| 2.0.0   | support sparse single et single complexe etendu |
+| 2.0.0   | support sparse single et single complexe étendu |
 | 1.0.0   | version initiale |
 
 <!--

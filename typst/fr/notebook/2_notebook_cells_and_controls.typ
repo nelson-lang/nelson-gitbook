@@ -22,7 +22,7 @@ Un Notebook est une suite de #strong[blocs];. Certains blocs sont du texte, un b
 
  #strong[Cellules de code];
 
- Une #strong[cellule de code]; contient du code Nelson. Sa marge de gauche a trois boutons d'exécution : exécuter cette cellule, exécuter jusqu'à cette cellule, et exécuter la section (une cellule de code avec le texte et les contrôles au-dessus, jusqu'au titre précédent). La barre d'outils ajoute #strong[Run all]; pour tout le document.
+ Une #strong[cellule de code]; contient du code Nelson. Sa marge de gauche a trois boutons d'exécution : exécuter cette cellule, exécuter jusqu'à cette cellule, et exécuter la section (une cellule de code avec le texte et les contrôles au-dessus, jusqu'au titre précédent). La barre d'outils ajouté #strong[Run all]; pour tout le document.
 
  Quand vous modifiez une cellule, les cellules dont le résultat peut être périmé sont marquées. #strong[Exécuter les périmées]; ré-exécute seulement celles-ci et les cellules qui en dépendent, au lieu de tout le document. #strong[Effacer]; supprime toutes les sorties enregistrées.
 
@@ -40,12 +40,12 @@ Un Notebook est une suite de #strong[blocs];. Certains blocs sont du texte, un b
 - #strong[Champ numérique]; - un nombre unique saisi ou incrémenté.
 - #strong[Liste déroulante]; - une valeur choisie dans une liste.
 - #strong[Case à cocher]; et #strong[bouton d'état]; - un logique vrai ou faux.
-- #strong[Champ texte]; - un court texte ou nombre.
+- #strong[Champ texte]; - un court texte, toujours affecté comme une chaîne.
 - #strong[Sélecteur de couleur]; - une couleur, sous forme de triplet RVB.
 - #strong[Sélecteur de date]; - une date, sous forme de texte.
 - #strong[Sélecteur de fichier]; - un chemin de fichier.
-- #strong[Sélecteur de variable]; - une variable existante du workspace, transmise sous un nouveau nom.
-- #strong[Bouton]; - exécute les cellules à la demande, sans lier de variable. Par exemple, un curseur nommé #strong[Frequency]; lié à la variable #raw("frequency"); fixe cette variable à chaque déplacement, et une cellule qui trace #raw("sin(frequency * x)"); se redessine aussitôt.
+- #strong[Sélecteur de variable]; - une variable existante du workspace, transmise sous un nouveau nom. Il est appliqué juste avant la cellule de code suivante, et peut donc choisir une variable créée par une cellule placée au-dessus.
+- #strong[Bouton]; - exécute les cellules à la demande, sans lier de variable : tout le document ou seulement sa section. Par exemple, un curseur nommé #strong[Frequency]; lié à la variable #raw("frequency"); fixe cette variable à chaque déplacement, et une cellule qui trace #raw("sin(frequency * x)"); se redessine aussitôt.
 
  #strong[Une vue partageable];
 

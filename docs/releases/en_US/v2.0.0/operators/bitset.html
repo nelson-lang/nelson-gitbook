@@ -25,6 +25,8 @@
 <span class="syntax-icon">📝</span>Syntax</div>
 <pre class="syntax-block"><code class="language-matlab">r = bitset(A, pos)
 r = bitset(A, pos, val)
+r = bitset(A, pos, assumedtype)
+r = bitset(A, pos, val, assumedtype)
 </code></pre>
 </div>
 <div class="section">
@@ -37,7 +39,7 @@ r = bitset(A, pos, val)
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>an integer array.</td>
+<td>an integer array, or a double array with nonnegative whole values.</td>
 </tr>
 <tr>
 <td class="param-name">pos</td>
@@ -46,6 +48,10 @@ r = bitset(A, pos, val)
 <tr>
 <td class="param-name">val</td>
 <td>the bit value, <b>0</b> or <b>1</b> (default <b>1</b>).</td>
+</tr>
+<tr>
+<td class="param-name">assumedtype</td>
+<td>an integer class name used to read a double <b>A</b> (default <b>'uint64'</b>).</td>
 </tr>
 </table>
 </div>
@@ -70,6 +76,8 @@ r = bitset(A, pos, val)
 <div>
     <p><b>r = bitset(A, pos)</b> sets the bit at position <b>pos</b> of <b>A</b> to <b>1</b>.</p>
     <p><b>r = bitset(A, pos, val)</b> sets that bit to <b>val</b>.</p>
+    <p>All non-scalar inputs must have the same size. A nonzero <b>val</b> sets the bit, zero clears it.</p>
+    <p>When <b>A</b> is a double, the result is double; single inputs are not supported.</p>
   </div>
 </div>
 <div class="section">

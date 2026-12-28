@@ -2,7 +2,7 @@
 
 = countcats <categorical:countcats>
 
-Compter les elements categoriels par categorie.
+Compter les éléments catégoriels par catégorie.
 
 == Syntaxe
 
@@ -11,23 +11,23 @@ Compter les elements categoriels par categorie.
 
 == Argument d'entrée
 
-/ A: Tableau categoriel d'entree.
+/ A: Tableau catégoriel d'entrée.
 / dim: Dimension de comptage. Les valeurs prises en charge sont #strong[1]; et #strong[2];.
 
 == Argument de sortie
 
-/ counts: Comptes dans l'ordre des categories. Les elements non definis ne sont pas comptes.
+/ counts: Comptes dans l'ordre des catégories. Les éléments non définis ne sont pas comptes.
 
 == Description
 
-#strong[countcats]; compte le nombre d'elements appartenant a chaque categorie de #strong[A];.
+#strong[countcats]; compte le nombre d'éléments appartenant à chaque catégorie de #strong[A];.
 
  Pour les matrices, #strong[dim]; indique si le comptage se fait par colonne ou par ligne.
 
 
 == Exemples
 
-Compter les elements dans chaque categorie.
+Compter les éléments dans chaque catégorie.
 
 ``````matlab
 A = categorical({'red','blue','red',''}); counts = countcats(A)

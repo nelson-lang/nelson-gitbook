@@ -2,7 +2,7 @@
 
 = binornd <statistics:2_probability_distributions.binornd>
 
-Nombres aleatoires binomiaux
+Nombres aléatoires binomiaux
 
 == Syntaxe
 
@@ -13,16 +13,16 @@ Nombres aleatoires binomiaux
 == Argument d'entrée
 
 / n: scalaire entier positif ou nul ou tableau : nombre d'essais.
-/ p: scalaire ou tableau dans l'intervalle \[0, 1\] : probabilite.
-/ sz: scalaire, vecteur ou dimensions separees par des virgules : taille de la sortie.
+/ p: scalaire ou tableau dans l'intervalle \[0, 1\] : probabilité.
+/ sz: scalaire, vecteur ou dimensions séparées par des virgules : taille de la sortie.
 
 == Argument de sortie
 
-/ r: tableau : valeurs aleatoires.
+/ r: tableau : valeurs aléatoires.
 
 == Description
 
-#strong[binornd]; genere des valeurs aleatoires de loi binomiale.
+#strong[binornd]; génère des valeurs aléatoires de loi binomiale.
 
 
 == Exemple

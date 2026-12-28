@@ -8,7 +8,7 @@ Moyenne et variance Rayleigh
 
 ## 📥 Argument d'entrée
 
-- b - scalaire positif ou tableau : parametre d'echelle.
+- b - scalaire positif ou tableau : paramètre d'échelle.
 
 ## 📤 Argument de sortie
 
@@ -18,7 +18,7 @@ Moyenne et variance Rayleigh
 ## 📄 Description
 
 
-<b>raylstat</b> renvoie la moyenne et la variance element par element de lois Rayleigh.
+<b>raylstat</b> renvoie la moyenne et la variance élément par élément de lois Rayleigh.
 
 ## 💡 Exemple
 

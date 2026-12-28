@@ -2,7 +2,7 @@
 
 = grpdelay <signal_processing:4_digital_filters.grpdelay>
 
-Retard de groupe d'un filtre numerique.
+Retard de groupe d'un filtre numérique.
 
 == Syntaxe
 
@@ -14,19 +14,19 @@ Retard de groupe d'un filtre numerique.
 
 == Argument d'entrée
 
-/ B: coefficients du numerateur.
-/ A: coefficients du denominateur.
-/ N: nombre de frequences.
-/ Fs: frequence d'echantillonnage.
+/ B: coefficients du numérateur.
+/ A: coefficients du dénominateur.
+/ N: nombre de fréquences.
+/ Fs: fréquence d'échantillonnage.
 
 == Argument de sortie
 
 / Gd: retard de groupe.
-/ W, F: vecteur de frequences.
+/ W, F: vecteur de fréquences.
 
 == Description
 
-#strong[grpdelay]; calcule le retard de groupe a partir de la derivee frequentielle de la fonction de transfert.
+#strong[grpdelay]; calcule le retard de groupe à partir de la dérivée fréquentielle de la fonction de transfert.
 
 
 == Exemple

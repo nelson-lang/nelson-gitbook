@@ -1,6 +1,6 @@
 # histogram2
 
-Cree un histogramme bivarie.
+Crée un histogramme bivarie.
 
 ## 📝 Syntaxe
 
@@ -14,12 +14,12 @@ Cree un histogramme bivarie.
 ## 📥 Argument d'entrée
 
 - X - valeurs x.
-- Y - valeurs y avec le meme nombre d'elements que X.
-- nbins - nombre de classes, scalaire ou vecteur a deux elements.
+- Y - valeurs y avec le même nombre d'éléments que X.
+- nbins - nombre de classes, scalaire ou vecteur à deux éléments.
 - xedges - bornes x strictement croissantes.
 - yedges - bornes y strictement croissantes.
-- propertyName - nom d'une propriete de l'objet histogram2.
-- propertyValue - valeur d'une propriete de l'objet histogram2.
+- propertyName - nom d'une propriété de l'objet histogram2.
+- propertyValue - valeur d'une propriété de l'objet histogram2.
 - ax - objet axes cible.
 
 ## 📤 Argument de sortie
@@ -29,9 +29,9 @@ Cree un histogramme bivarie.
 ## 📄 Description
 
 
-<b>histogram2</b> regroupe des donnees numeriques appariees en classes et affiche les valeurs sous forme de barres 3-D ou de tuiles. 
+<b>histogram2</b> regroupe des données numériques appariées en classes et affiche les valeurs sous forme de barres 3-D ou de tuiles. 
 
-Voir [proprietes de histogram2](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.histogram2.properties.md) pour la liste complete des proprietes.
+Voir [proprietes de histogram2](../../../graphics/2_graphics_objects/4_properties/nelson.graphics.histogram2.properties.md) pour la liste complète des propriétés.
 
 ## 💡 Exemples
 

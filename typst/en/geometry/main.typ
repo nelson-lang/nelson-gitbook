@@ -21,6 +21,7 @@ The Geometry module provides tools for performing geometric transformations and 
 - #nlink(<geometry:dsearchn>)[dsearchn]: Nearest point search
 - #nlink(<geometry:ellipse1>)[ellipse1]: Points on a small ellipse on a sphere.
 - #nlink(<geometry:griddata>)[griddata]: Interpolate scattered data
+- #nlink(<geometry:inpolygon>)[inpolygon]: Points inside or on the edge of a polygon.
 - #nlink(<geometry:nsidedpoly>)[nsidedpoly]: Create a regular polygon.
 - #nlink(<geometry:polyarea>)[polyarea]: Area of a polygon.
 - #nlink(<geometry:polyshape>)[polyshape]: Create a polygon.
@@ -61,6 +62,8 @@ The Geometry module provides tools for performing geometric transformations and 
 #include "ellipse1.typ"
 #pagebreak(weak: true)
 #include "griddata.typ"
+#pagebreak(weak: true)
+#include "inpolygon.typ"
 #pagebreak(weak: true)
 #include "nsidedpoly.typ"
 #pagebreak(weak: true)

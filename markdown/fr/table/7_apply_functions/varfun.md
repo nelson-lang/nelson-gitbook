@@ -10,16 +10,16 @@ Applique une fonction aux variables d'une table.
 ## 📥 Argument d'entrée
 
 - fun - Fonction.
-- T - Table d'entree.
+- T - Table d'entrée.
 
 ## 📤 Argument de sortie
 
-- R - Resultat sous forme de table, tableau ou cellule selon OutputFormat.
+- R - Résultat sous forme de table, tableau ou cellule selon OutputFormat.
 
 ## 📄 Description
 
 
-<b>varfun</b> applique une fonction independamment aux variables selectionnees.
+<b>varfun</b> applique une fonction indépendamment aux variables sélectionnées.
 
 ## 💡 Exemple
 

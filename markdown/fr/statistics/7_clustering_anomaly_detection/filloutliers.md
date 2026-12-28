@@ -1,6 +1,6 @@
 # filloutliers
 
-Detecte et remplace les valeurs aberrantes dans des donnees numeriques.
+Détecte et remplace les valeurs aberrantes dans des données numériques.
 
 ## 📝 Syntaxe
 
@@ -15,9 +15,9 @@ Detecte et remplace les valeurs aberrantes dans des donnees numeriques.
 ## 📄 Description
 
 
-<b>filloutliers</b> detecte les valeurs aberrantes dans un tableau numerique et les remplace avec la methode de remplissage choisie. 
+<b>filloutliers</b> détecte les valeurs aberrantes dans un tableau numérique et les remplace avec la méthode de remplissage choisie. 
 
-Les methodes de remplissage incluent <b>previous</b>, <b>next</b>, <b>nearest</b>, <b>linear</b>, <b>pchip</b>, <b>clip</b> ou une constante scalaire numerique. Les methodes de detection et arguments nom-valeur sont partages avec <b>isoutlier</b>. L'argument nom-valeur <b>OutlierLocations</b> peut fournir directement un masque logique.
+Les méthodes de remplissage incluent <b>previous</b>, <b>next</b>, <b>nearest</b>, <b>linear</b>, <b>pchip</b>, <b>clip</b> ou une constante scalaire numérique. Les méthodes de détection et arguments nom-valeur sont partagés avec <b>isoutlier</b>. L'argument nom-valeur <b>OutlierLocations</b> peut fournir directement un masque logique.
 
 ## 💡 Exemples
 

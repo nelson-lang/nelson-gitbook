@@ -17,7 +17,9 @@ Conjugué complexe
 ## 📄 Description
 
 
-<b>conj</b> renvoie le conjugué complexe.
+<b>conj</b> renvoie le conjugué complexe. 
+
+Pour un modèle <b>tf</b>, <b>ss</b> ou <b>zpk</b>, <b>conj</b> renvoie le modèle dont les coefficients sont conjugués.
 
 ## 💡 Exemple
 

@@ -12,7 +12,7 @@ Statistiques jackknife.
 
 == Description
 
-#strong[jackknife]; evalue une fonction sur des echantillons obtenus en supprimant une observation.
+#strong[jackknife]; évalue une fonction sur des échantillons obtenus en supprimant une observation.
 
 
 == Fonction(s) utilisée(s)
@@ -28,7 +28,7 @@ x = (1:5)';
 jackstat = jackknife(@mean, x)
 ``````
 
-Retourner plusieurs statistiques pour chaque echantillon jackknife.
+Retourner plusieurs statistiques pour chaque échantillon jackknife.
 
 ``````matlab
 x = (1:5)';

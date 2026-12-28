@@ -55,11 +55,11 @@ hsvmap = rgb2hsv(map)
 </tr>
 <tr>
 <td class="param-name">HSV</td>
-<td>Image HSV. La sortie est single uniquement lorsque l'image d'entree est single ; sinon elle est double.</td>
+<td>Image HSV. La sortie est single uniquement lorsque l'image d'entrée est single ; sinon elle est double.</td>
 </tr>
 <tr>
 <td class="param-name">hsvmap</td>
-<td>Colormap HSV avec le meme nombre de lignes que map.</td>
+<td>Colormap HSV avec le même nombre de lignes que map.</td>
 </tr>
 </table>
 </div>
@@ -67,7 +67,7 @@ hsvmap = rgb2hsv(map)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Convertit des valeurs couleur RGB en valeurs HSV. Les images RGB doivent etre des tableaux reels double, single, uint8 ou uint16. Les valeurs d images RGB flottantes sont converties sans clipping. Les images RGB vides conservent leur taille.</p>
+    <p>Convertit des valeurs couleur RGB en valeurs HSV. Les images RGB doivent être des tableaux réels double, single, uint8 ou uint16. Les valeurs d images RGB flottantes sont converties sans clipping. Les images RGB vides conservent leur taille.</p>
     <p>Une colormap RGB double avec des valeurs dans [0, 1] est convertie ligne par ligne.</p>
   </div>
 </div>
@@ -75,7 +75,7 @@ hsvmap = rgb2hsv(map)
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Afficher le canal teinte apres conversion RGB vers HSV</div>
+<div class="example-title">Afficher le canal teinte après conversion RGB vers HSV</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">RGB=zeros(64,64,3);
 [X,Y]=meshgrid(linspace(0,1,64),linspace(0,1,64));

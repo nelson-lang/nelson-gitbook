@@ -27,6 +27,8 @@ Create timetable from variables and row times.
 
  Variable names, dimension names, description, user data, and custom properties are stored in #strong[TT.Properties];.
 
+ Row times may also be real #strong[double]; or #strong[single]; numbers (distance, depth, ...), given with the #strong[RowTimes]; name-value argument, or produced by a numeric #strong[StartTime]; or #strong[TimeStep]; (#strong[timetable(x, 'SampleRate', 100, 'StartTime', 1)]; gives 1, 1.01, 1.02, ...). A numeric subscript stays a row position: use #strong[labels]; to select rows by their numeric row times (#strong[TT(labels(3), :)];). The first positional input must still be a datetime or duration vector.
+
 
 == Example
 

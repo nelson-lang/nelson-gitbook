@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= deadZone <nflow_blocks:nonlinear.deadZone>
+= DeadZone <nflow_blocks:nonlinear.DeadZone>
 
 
-#block-icon(image("deadZone.svg"))
+#block-icon(image("DeadZone.svg"))
 
 Suppresses values inside a dead zone.
 
 == Syntax
 
-- #raw("Block type: deadZone");
+- #raw("Block type: DeadZone");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Suppresses values inside a dead zone.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Nonlinear blocks], 
-  [Type], [#raw("deadZone");], 
+  [Type], [#raw("DeadZone");], 
   [Label], [Dead Zone], 
 )
   #strong[Description];
@@ -63,8 +63,8 @@ Suppresses values inside a dead zone.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("min");], [-1], 
-  [#raw("max");], [1], 
+  [#raw("LowerValue");], [-1], 
+  [#raw("UpperValue");], [1], 
 )
  #strong[Inspector Keys];
 
@@ -72,14 +72,14 @@ Suppresses values inside a dead zone.
 
  
 
-- #raw("min");
-- #raw("max"); #strong[Block Characteristics];
+- #raw("LowerValue");
+- #raw("UpperValue"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [deadZone], 
+  [Block type], [DeadZone], 
   [Family], [Nonlinear blocks], 
   [Rendered size], [80 x 80], 
   [Phases], [ALGEBRAIC], 
@@ -92,9 +92,9 @@ Suppresses values inside a dead zone.
  
 
 - Algebraic block. Requires the first input port.
-- Inputs below min output u - min, inputs above max output u - max, and values inside the band output 0. #strong[Equation or Rule];
+- Inputs below LowerValue output u - LowerValue, inputs above UpperValue output u - UpperValue, and values inside the band output 0. #strong[Equation or Rule];
 
- #latex("y = 0\\quad \\mathrm{for}\\quad min \\le u \\le max"); #strong[Extended Capabilities];
+ #latex("y = 0\\quad \\mathrm{for}\\quad LowerValue \\le u \\le UpperValue"); #strong[Extended Capabilities];
 
  This page describes the native runtime behavior observed in the module C++ sources. Declared phases indicate when the simulation engine calls the block.
 
@@ -108,12 +108,12 @@ Suppresses values inside a dead zone.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/nonlinear/deadZone.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/nonlinear/DeadZone.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:nonlinear.saturation>)[saturation];, #nlink(<nflow_blocks:nonlinear.backlash>)[backlash];.
+#nlink(<nflow_blocks:nonlinear.Saturate>)[Saturate];, #nlink(<nflow_blocks:nonlinear.Backlash>)[Backlash];.
 
 == History
 

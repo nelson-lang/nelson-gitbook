@@ -90,6 +90,7 @@
         <keyword name="extractevents" link="8_timetables_events/extractevents.html" description="Extract an event table from rows of a timetable."/>
         <keyword name="isregular" link="8_timetables_events/isregular.html" description="Determine if timetable row times are regularly spaced."/>
         <keyword name="issortedrows" link="8_timetables_events/issortedrows.html" description="Determine if timetable rows are sorted."/>
+        <keyword name="labels" link="8_timetables_events/labels.html" description="Timetable row subscript by row time values."/>
         <keyword name="lag" link="8_timetables_events/lag.html" description="Shift timetable data by rows."/>
         <keyword name="overlapsrange" link="8_timetables_events/overlapsrange.html" description="Determine if timetable row times overlap a time range."/>
         <keyword name="retime" link="8_timetables_events/retime.html" description="Adjust timetable data to new row times."/>

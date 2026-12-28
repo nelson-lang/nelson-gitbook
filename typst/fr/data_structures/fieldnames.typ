@@ -2,7 +2,7 @@
 
 = fieldnames <data_structures:fieldnames>
 
-Renvoie les noms des champs d'une structure ou les proprietes publiques classdef.
+Renvoie les noms des champs d'une structure ou les propriétés publiques classdef.
 
 == Syntaxe
 
@@ -18,20 +18,20 @@ Renvoie les noms des champs d'une structure ou les proprietes publiques classdef
 
 == Argument de sortie
 
-/ names: un tableau (cell) de chaines
+/ names: un tableau (cell) de chaînes
 
 == Description
 
-#strong[fieldnames(st)]; renvoie un tableau de chaines contenant les noms des champs de la structure d'entree.
+#strong[fieldnames(st)]; renvoie un tableau de chaînes contenant les noms des champs de la structure d'entrée.
 
- Pour les objets classdef, #strong[fieldnames(obj)]; renvoie les memes noms de proprietes publiques que #strong[properties(obj)];.
+ Pour les objets classdef, #strong[fieldnames(obj)]; renvoie les mêmes noms de propriétés publiques que #strong[properties(obj)];.
 
- Pour les tableaux d'objets classdef, les noms renvoyes sont les proprietes publiques de la classe des elements.
+ Pour les tableaux d'objets classdef, les noms renvoyés sont les propriétés publiques de la classe des éléments.
 
 
 == Exemple
 
-Lister les noms des proprietes publiques d'un tableau d'objets classdef.
+Lister les noms des propriétés publiques d'un tableau d'objets classdef.
 
 ``````matlab
 clear classes
@@ -55,7 +55,7 @@ names = fieldnames([a, b])
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
-  [2.0.0], [support des objets classdef ajoute],
+  [2.0.0], [support des objets classdef ajouté],
 )
 
 // Auteur: Allan CORNET

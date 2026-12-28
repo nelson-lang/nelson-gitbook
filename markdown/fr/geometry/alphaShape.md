@@ -16,11 +16,11 @@ Objet alpha shape
 ## 📄 Description
 
 
-<b>alphaShape</b> stocke des points et parametres alpha pour les requetes de frontiere et de forme.
+<b>alphaShape</b> stocke des points et paramètres alpha pour les requêtes de frontière et de forme.
 
 ## 💡 Exemple
 
-Creer et tracer un alpha shape.
+Créer et tracer un alpha shape.
 
 ```matlab
 [x, y] = meshgrid(linspace(-1, 1, 16));

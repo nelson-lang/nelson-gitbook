@@ -2,7 +2,7 @@
 
 = tcdf <statistics:2_probability_distributions.tcdf>
 
-Fonction de repartition de Student t
+Fonction de répartition de Student t
 
 == Syntaxe
 
@@ -11,16 +11,16 @@ Fonction de repartition de Student t
 
 == Argument d'entrée
 
-/ x: tableau numerique reel : valeurs ou la distribution est evaluee.
-/ v: tableau numerique reel positif ou scalaire : degres de liberte.
+/ x: tableau numérique réel : valeurs ou la distribution est évaluée.
+/ v: tableau numérique réel positif ou scalaire : degrés de liberté.
 
 == Argument de sortie
 
-/ p: probabilites cumulees ou probabilites de queue superieure.
+/ p: probabilités cumulées ou probabilités de queue supérieure.
 
 == Description
 
-#strong[tcdf]; calcule par defaut les probabilites de queue inferieure de Student t et les probabilites de queue superieure avec #strong['upper'];.
+#strong[tcdf]; calculé par défaut les probabilités de queue inférieure de Student t et les probabilités de queue supérieure avec #strong['upper'];.
 
 
 == Exemple

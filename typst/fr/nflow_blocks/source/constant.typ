@@ -1,42 +1,42 @@
 #import "../nelson_help.typ": *
 
-= constant <nflow_blocks:source.constant>
+= Constant <nflow_blocks:source.Constant>
 
 
-#block-icon(image("constant.svg"))
+#block-icon(image("Constant.svg"))
 
-Produit une valeur numerique constante.
+Produit une valeur numérique constante.
 
 == Syntaxe
 
-- #raw("Block type: constant");
+- #raw("Block type: Constant");
 
 == Argument de sortie
 
-/ output ports: 1 port(s) de sortie declare(s).
+/ output ports: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Produit une valeur numerique constante.
+Produit une valeur numérique constante.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs sources], 
-  [Type], [#raw("constant");], 
-  [Libelle], [Constant], 
+  [Bibliothèque], [Blocs sources], 
+  [Type], [#raw("Constant");], 
+  [Libellé], [Constant], 
 )
   #strong[Description];
 
- Produit une valeur numerique constante.
+ Produit une valeur numérique constante.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
- Ce bloc ne declare aucune entree.
+ Ce bloc ne déclare aucune entrée.
 
  #strong[Sortie(s)];
 
@@ -44,52 +44,54 @@ Produit une valeur numerique constante.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [right], [x\=80, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [right], [x\=80, y\=40], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
-  [#raw("value");], [1], 
+  table.header([Paramètre], [Valeur par défaut], ),
+  [#raw("Value");], [1], 
+  [#raw("OutDataType");], [double], 
 )
- #strong[Cles de l inspecteur];
+ #strong[Clés de l inspecteur];
 
- Ces cles serialisees sont exposees par l inspecteur du bloc.
+ Ces clés sérialisées sont exposées par l inspecteur du bloc.
 
  
 
-- #raw("value"); #strong[Caracteristiques du bloc];
+- #raw("Value");
+- #raw("OutDataType"); #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [constant], 
+  [Type de bloc], [Constant], 
   [Famille], [Blocs sources], 
   [Taille graphique], [80 x 80], 
   [Phases], [OUTPUT], 
-  [Traversee directe], [voir Algorithmes], 
-  [Etat ou historique interne], [non observe dans le code documente], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [voir Algorithmes], 
+  [État ou historique interne], [non observé dans le code documente], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- Bloc OUTPUT sans entree.
-- value est resolu numeriquement et ecrit a chaque phase de sortie. #strong[Equation ou regle];
+- Bloc OUTPUT sans entrée.
+- Value est résolu numériquement et écrit à chaque phase de sortie. #strong[Équation ou règle];
 
- #latex("y = value"); #strong[Capacites et limites];
+ #latex("y = Value"); #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -97,12 +99,12 @@ Produit une valeur numerique constante.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/source/constant.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/source/Constant.cpp", title: "Runtime")
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:source.step>)[step];, #nlink(<nflow_blocks:source.ramp>)[ramp];, #nlink(<nflow_blocks:source.sine>)[sine];.
+#nlink(<nflow_blocks:source.Step>)[Step];, #nlink(<nflow_blocks:source.Ramp>)[Ramp];, #nlink(<nflow_blocks:source.Sin>)[Sin];.
 
 == Historique
 

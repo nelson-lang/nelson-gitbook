@@ -34,6 +34,8 @@ Filled contour plot of matrix
 
  The contour object supports line, fill, transparency, label, and contour-level properties including #strong[FaceColor];, #strong[FaceAlpha];, #strong[ShowText];, #strong[LabelColor];, #strong[LabelSpacing];, #strong[LabelFormat];, #strong[TextList];, #strong[TextStep];, and #strong[ZLocation];.
 
+ The axes keep their limits tight to the data: #strong[XLimitMethod];, #strong[YLimitMethod]; and #strong[ZLimitMethod]; are set to #strong[tight];, and the limits span the grid of the data, not only the lines drawn.
+
 
 == Examples
 

@@ -1,6 +1,6 @@
 # bwperim
 
-Trouve les pixels de perimetre des objets binaires.
+Trouve les pixels de périmètre des objets binaires.
 
 ## 📝 Syntaxe
 
@@ -9,21 +9,21 @@ Trouve les pixels de perimetre des objets binaires.
 
 ## 📥 Argument d'entrée
 
-- BW - Image binaire d'entree. Les valeurs non nulles sont traitees comme true.
-- conn - Connectivite, 4 ou 8.
+- BW - Image binaire d'entrée. Les valeurs non nulles sont traitées comme true.
+- conn - Connectivité, 4 ou 8.
 
 ## 📤 Argument de sortie
 
-- BW2 - Image logique contenant les pixels de perimetre.
+- BW2 - Image logique contenant les pixels de périmètre.
 
 ## 📄 Description
 
 
-Trouve les pixels de perimetre des objets binaires. Les connectivites prises en charge sont 4 et 8.
+Trouve les pixels de périmètre des objets binaires. Les connectivités prises en charge sont 4 et 8.
 
 ## 💡 Exemple
 
-Trouver le perimetre d un objet
+Trouver le périmètre d un objet
 
 ```matlab
 BW=false(64,64); BW(20:44,20:44)=true;

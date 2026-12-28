@@ -2,7 +2,7 @@
 
 = linkage <statistics:7_clustering_anomaly_detection.linkage>
 
-Arbre de classification hierarchique ascendante.
+Arbre de classification hiérarchique ascendante.
 
 == Syntaxe
 
@@ -14,9 +14,9 @@ Arbre de classification hierarchique ascendante.
 
 == Description
 
-#strong[linkage]; construit un arbre de classification hierarchique a partir des lignes de #strong[X]; ou d'un vecteur de distances condense #strong[D];.
+#strong[linkage]; construit un arbre de classification hiérarchique à partir des lignes de #strong[X]; ou d'un vecteur de distances condensé #strong[D];.
 
- Les methodes prises en charge sont single, complete, average, weighted, centroid, median et ward.
+ Les méthodes prises en charge sont single, complète, average, weighted, centroid, median et ward.
 
 
 == Exemple

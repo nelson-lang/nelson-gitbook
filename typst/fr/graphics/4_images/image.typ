@@ -32,7 +32,7 @@ Affiche une image à partir d'un tableau.
 
 #strong[image]; affiche les données C sous forme d'image.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.image.properties>)[proprietes de image]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.image.properties>)[proprietes de image]; pour la liste complète des propriétés.
 
 
 == Exemples

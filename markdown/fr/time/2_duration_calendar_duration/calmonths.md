@@ -1,14 +1,15 @@
 # calmonths
 
-Cree des durees calendaires contenant des mois calendaires.
+Crée des durées calendaires contenant des mois calendaires.
 
 ## 📝 Syntaxe
 
 - c = calmonths(x)
+- c = calmonths(x, 'ArithmeticMethod', method)
 
 ## 📥 Argument d'entrée
 
-- inputs - Nombres numeriques de mois.
+- inputs - Nombres numériques de mois.
 
 ## 📤 Argument de sortie
 
@@ -17,11 +18,13 @@ Cree des durees calendaires contenant des mois calendaires.
 ## 📄 Description
 
 
-Cree des durees calendaires contenant des mois calendaires. 
+Crée des durées calendaires contenant des mois calendaires. 
 
-L arithmetique par mois gere les longueurs de mois variables et borne au dernier jour du mois destination si necessaire. 
+L arithmétique par mois gère les longueurs de mois variables et borne au dernier jour du mois destination si nécessaire. 
 
-Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
+Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion. 
+
+<b>ArithmeticMethod</b> peut valoir 'default' ou 'endofmonth' (voir <b>calendarDuration</b>) : avec 'endofmonth', une fin de mois reste une fin de mois quand la durée calendaire est ajoutée à un datetime.
 
 ## 💡 Exemple
 

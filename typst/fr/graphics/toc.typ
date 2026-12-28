@@ -29,7 +29,7 @@
       - #nlink(<graphics:1_plots.3_contour_plots.contourc>)[contourc]
       - #nlink(<graphics:1_plots.3_contour_plots.contourf>)[contourf]
       - #nlink(<graphics:1_plots.3_contour_plots.fcontour>)[fcontour]
-    - Graphiques de distribution de donnees
+    - Graphiques de distribution de données
       - #nlink(<graphics:1_plots.4_data_distribution_plots.binscatter>)[binscatter]
       - #nlink(<graphics:1_plots.4_data_distribution_plots.boxchart>)[boxchart]
       - #nlink(<graphics:1_plots.4_data_distribution_plots.boxplot>)[boxplot]
@@ -69,7 +69,7 @@
       - #nlink(<graphics:1_plots.5_vector_fields.streamribbon>)[streamribbon]
       - #nlink(<graphics:1_plots.5_vector_fields.streamslice>)[streamslice]
       - #nlink(<graphics:1_plots.5_vector_fields.streamtube>)[streamtube]
-    - Graphiques de donnees discretes
+    - Graphiques de données discrètes
       - #nlink(<graphics:1_plots.6_discrete_data_plots.bar>)[bar]
       - #nlink(<graphics:1_plots.6_discrete_data_plots.bar3>)[bar3]
       - #nlink(<graphics:1_plots.6_discrete_data_plots.bar3h>)[bar3h]
@@ -131,12 +131,19 @@
       - #nlink(<graphics:2_graphics_objects.1_object_management.cla>)[cla]
       - #nlink(<graphics:2_graphics_objects.1_object_management.clf>)[clf]
       - #nlink(<graphics:2_graphics_objects.1_object_management.close>)[close]
+      - #nlink(<graphics:2_graphics_objects.1_object_management.copyobj>)[copyobj]
       - #nlink(<graphics:2_graphics_objects.1_object_management.figure>)[figure]
       - #nlink(<graphics:2_graphics_objects.1_object_management.findall>)[findall]
+      - #nlink(<graphics:2_graphics_objects.1_object_management.findfigs>)[findfigs]
       - #nlink(<graphics:2_graphics_objects.1_object_management.findobj>)[findobj]
       - #nlink(<graphics:2_graphics_objects.1_object_management.gca>)[gca]
+      - #nlink(<graphics:2_graphics_objects.1_object_management.gcbf>)[gcbf]
+      - #nlink(<graphics:2_graphics_objects.1_object_management.gcbo>)[gcbo]
       - #nlink(<graphics:2_graphics_objects.1_object_management.gcf>)[gcf]
+      - #nlink(<graphics:2_graphics_objects.1_object_management.gco>)[gco]
       - #nlink(<graphics:2_graphics_objects.1_object_management.getappdata>)[getappdata]
+      - #nlink(<graphics:2_graphics_objects.1_object_management.getpixelposition>)[getpixelposition]
+      - #nlink(<graphics:2_graphics_objects.1_object_management.gobjects>)[gobjects]
       - #nlink(<graphics:2_graphics_objects.1_object_management.groot>)[groot]
       - #nlink(<graphics:2_graphics_objects.1_object_management.hggroup>)[hggroup]
       - #nlink(<graphics:2_graphics_objects.1_object_management.hold>)[hold]
@@ -148,9 +155,11 @@
       - #nlink(<graphics:2_graphics_objects.1_object_management.ishold>)[ishold]
       - #nlink(<graphics:2_graphics_objects.1_object_management.makehgtform>)[makehgtform]
       - #nlink(<graphics:2_graphics_objects.1_object_management.newplot>)[newplot]
+      - #nlink(<graphics:2_graphics_objects.1_object_management.rendererinfo>)[rendererinfo]
       - #nlink(<graphics:2_graphics_objects.1_object_management.rmappdata>)[rmappdata]
       - #nlink(<graphics:2_graphics_objects.1_object_management.rotate>)[rotate]
       - #nlink(<graphics:2_graphics_objects.1_object_management.setappdata>)[setappdata]
+      - #nlink(<graphics:2_graphics_objects.1_object_management.setpixelposition>)[setpixelposition]
       - #nlink(<graphics:2_graphics_objects.1_object_management.shg>)[shg]
     - Objets de disposition
       - #nlink(<graphics:2_graphics_objects.2_layout_objects.nexttile>)[nexttile]
@@ -159,6 +168,11 @@
       - #nlink(<graphics:2_graphics_objects.2_layout_objects.tilenum>)[tilenum]
       - #nlink(<graphics:2_graphics_objects.2_layout_objects.tilerowcol>)[tilerowcol]
     - Objets d'interface utilisateur
+      - #nlink(<graphics:2_graphics_objects.3_ui_controls.addStyle>)[addStyle]
+      - #nlink(<graphics:2_graphics_objects.3_ui_controls.collapse>)[collapse]
+      - #nlink(<graphics:2_graphics_objects.3_ui_controls.expand>)[expand]
+      - #nlink(<graphics:2_graphics_objects.3_ui_controls.removeStyle>)[removeStyle]
+      - #nlink(<graphics:2_graphics_objects.3_ui_controls.sendEventToHTMLSource>)[sendEventToHTMLSource]
       - #nlink(<graphics:2_graphics_objects.3_ui_controls.uiaxes>)[uiaxes]
       - #nlink(<graphics:2_graphics_objects.3_ui_controls.uibutton>)[uibutton]
       - #nlink(<graphics:2_graphics_objects.3_ui_controls.uibuttongroup>)[uibuttongroup]
@@ -180,6 +194,7 @@
       - #nlink(<graphics:2_graphics_objects.3_ui_controls.uiradiobutton>)[uiradiobutton]
       - #nlink(<graphics:2_graphics_objects.3_ui_controls.uislider>)[uislider]
       - #nlink(<graphics:2_graphics_objects.3_ui_controls.uispinner>)[uispinner]
+      - #nlink(<graphics:2_graphics_objects.3_ui_controls.uistyle>)[uistyle]
       - #nlink(<graphics:2_graphics_objects.3_ui_controls.uiswitch>)[uiswitch]
       - #nlink(<graphics:2_graphics_objects.3_ui_controls.uitab>)[uitab]
       - #nlink(<graphics:2_graphics_objects.3_ui_controls.uitabgroup>)[uitabgroup]
@@ -188,7 +203,7 @@
       - #nlink(<graphics:2_graphics_objects.3_ui_controls.uitogglebutton>)[uitogglebutton]
       - #nlink(<graphics:2_graphics_objects.3_ui_controls.uitree>)[uitree]
       - #nlink(<graphics:2_graphics_objects.3_ui_controls.uitreenode>)[uitreenode]
-    - Proprietes des objets graphiques
+    - Propriétés des objets graphiques
       - #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.animatedline.properties>)[animatedline properties]
       - #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.annotation.arrow.properties>)[annotation arrow properties]
       - #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.annotation.doublearrow.properties>)[annotation doublearrow properties]
@@ -245,7 +260,7 @@
       - #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.uimenu.properties>)[uimenu properties]
       - #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.violinplot.properties>)[violinplot properties]
       - #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.wordcloud.properties>)[wordcloud properties]
-  - Etiquettes et style
+  - Étiquettes et style
     - Apparence des axes
       - #nlink(<graphics:3_labels_styling.1_axes_appearance.axis>)[axis]
       - #nlink(<graphics:3_labels_styling.1_axes_appearance.box>)[box]
@@ -311,7 +326,7 @@
       - #nlink(<graphics:3_labels_styling.2_color_styling.shading>)[shading]
       - #nlink(<graphics:3_labels_styling.2_color_styling.theme>)[theme]
       - #nlink(<graphics:3_labels_styling.2_color_styling.validatecolor>)[validatecolor]
-    - Interactions, vues camera et eclairage
+    - Interactions, vues caméra et éclairage
       - #nlink(<graphics:3_labels_styling.3_interactions_camera_lighting.axtoolbar>)[axtoolbar]
       - #nlink(<graphics:3_labels_styling.3_interactions_camera_lighting.camdolly>)[camdolly]
       - #nlink(<graphics:3_labels_styling.3_interactions_camera_lighting.camlight>)[camlight]
@@ -340,7 +355,7 @@
       - #nlink(<graphics:3_labels_styling.3_interactions_camera_lighting.waitfor>)[waitfor]
       - #nlink(<graphics:3_labels_styling.3_interactions_camera_lighting.waitforbuttonpress>)[waitforbuttonpress]
       - #nlink(<graphics:3_labels_styling.3_interactions_camera_lighting.zoom>)[zoom]
-    - Etiquettes et annotations
+    - Étiquettes et annotations
       - #nlink(<graphics:3_labels_styling.4_labels_annotations.annotation>)[annotation]
       - #nlink(<graphics:3_labels_styling.4_labels_annotations.colorbar>)[colorbar]
       - #nlink(<graphics:3_labels_styling.4_labels_annotations.legend>)[legend]

@@ -37,11 +37,11 @@ prob.Constraints.name = constr
 </tr>
 <tr>
 <td class="param-name">left, relation, right</td>
-<td>expression gauche, operateur de relation et expression droite utilises pour construire une contrainte.</td>
+<td>expression gauche, opérateur de relation et expression droite utilisés pour construire une contrainte.</td>
 </tr>
 <tr>
 <td class="param-name">prob.Constraints.name</td>
-<td>emplacement de contrainte nommee dans un probleme d'optimisation.</td>
+<td>emplacement de contrainte nommée dans un problème d'optimisation.</td>
 </tr>
 </table>
 </div>
@@ -63,15 +63,16 @@ prob.Constraints.name = constr
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>optim.problemdef.OptimizationConstraint represente des contraintes construites a partir de variables et d'expressions d'optimisation.</p>
-    <p>Les contraintes sont attachees a un OptimizationProblem via sa propriete Constraints.</p>
+    <p>optim.problemdef.OptimizationConstraint représente des contraintes construites à partir de variables et d'expressions d'optimisation.</p>
+    <p>Les contraintes sont attachées à un OptimizationProblem via sa propriété Constraints.</p>
+    <p><b>constr(i) = []</b> supprime des éléments d'une contrainte. Le membre de droite doit être écrit <b>[]</b> : une variable vide provoque une erreur.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Construire une contrainte a partir de variables d'optimisation.</div>
+<div class="example-title">Construire une contrainte à partir de variables d'optimisation.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">x = optimvar('x', 2, 1, 'LowerBound', 0);
 constr = x(1) + x(2) &lt;= 4</code></pre>

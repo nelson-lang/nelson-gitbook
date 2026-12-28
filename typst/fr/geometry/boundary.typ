@@ -2,7 +2,7 @@
 
 = boundary <geometry:boundary>
 
-Facettes frontiere d'un ensemble de points
+Facettes frontière d'un ensemble de points
 
 == Syntaxe
 
@@ -15,14 +15,14 @@ Facettes frontiere d'un ensemble de points
 
 == Description
 
-#strong[boundary]; retourne les facettes frontiere de points plans ou spatiaux.
+#strong[boundary]; retourne les facettes frontière de points plans ou spatiaux.
 
- Sans sortie, la fonction trace la frontiere.
+ Sans sortie, la fonction trace la frontière.
 
 
 == Exemple
 
-Calculer et tracer la frontiere de points plans.
+Calculer et tracer la frontière de points plans.
 
 ``````matlab
 P = [0 0; 1 0; 1 1; 0 1; 0.4 0.6];

@@ -37,7 +37,7 @@
 </tr>
 <tr>
 <td class="param-name">broches physiques</td>
-<td>2 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.</td>
+<td>2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.</td>
 </tr>
 </table>
 </div>
@@ -67,7 +67,7 @@
 <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nflow_blocks</code></td>
 </tr>
         <tr>
-<td>Bibliotheque</td>
+<td>Bibliothèque</td>
 <td>Thermique (acausal)</td>
 </tr>
         <tr>
@@ -75,22 +75,22 @@
 <td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">BodyRadiation</code></td>
 </tr>
         <tr>
-<td>Libelle</td>
+<td>Libellé</td>
 <td>BodyRadiation</td>
 </tr>
         <tr>
 <td>Solveur</td>
-<td>Abaisse vers <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">physicalIsland</code>. Solveur de reference <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dae</code> (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode1</code>/<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode4</code>/<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dae</code>).</td>
+<td>Abaisse vers <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">physicalIsland</code>. Solveur de référence <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dae</code> (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode1</code>/<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode4</code>/<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">dae</code>).</td>
 </tr>
       
     </table>
     
-    <p><b>Sources d implementation</b></p>
+    <p><b>Sources d implémentation</b></p>
     <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/acausal_thermal/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
   "id": "builtin.acausal_thermal",
   "title": "Thermal (acausal)",
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "tool": "Nelson nflow"
@@ -121,6 +121,14 @@
       "defaultParams": {
         "C": 1,
         "T0": 293.15
+      },
+      "paramSpecs": {
+        "C": {
+          "kind": "expression"
+        },
+        "T0": {
+          "kind": "expression"
+        }
       },
       "icon": "HeatCapacitor.svg",
       "render": {
@@ -157,6 +165,11 @@
       "defaultParams": {
         "G": 1
       },
+      "paramSpecs": {
+        "G": {
+          "kind": "expression"
+        }
+      },
       "icon": "ThermalConductor.svg",
       "render": {
         "type": "image",
@@ -191,6 +204,11 @@
       "outputs": [],
       "defaultParams": {
         "R": 1
+      },
+      "paramSpecs": {
+        "R": {
+          "kind": "expression"
+        }
       },
       "icon": "ThermalResistor.svg",
       "render": {
@@ -232,6 +250,7 @@
       ],
       "outputs": [],
       "defaultParams": {},
+      "paramSpecs": {},
       "icon": "ConvectiveResistor.svg",
       "render": {
         "type": "image",
@@ -272,6 +291,7 @@
       ],
       "outputs": [],
       "defaultParams": {},
+      "paramSpecs": {},
       "icon": "Convection.svg",
       "render": {
         "type": "image",
@@ -307,6 +327,11 @@
       "defaultParams": {
         "Gr": 1
       },
+      "paramSpecs": {
+        "Gr": {
+          "kind": "expression"
+        }
+      },
       "icon": "BodyRadiation.svg",
       "render": {
         "type": "image",
@@ -334,6 +359,11 @@
       "outputs": [],
       "defaultParams": {
         "T": 293.15
+      },
+      "paramSpecs": {
+        "T": {
+          "kind": "expression"
+        }
       },
       "icon": "FixedTemperature.svg",
       "render": {
@@ -368,6 +398,7 @@
       ],
       "outputs": [],
       "defaultParams": {},
+      "paramSpecs": {},
       "icon": "PrescribedTemperature.svg",
       "render": {
         "type": "image",
@@ -395,6 +426,11 @@
       "outputs": [],
       "defaultParams": {
         "Q": 0
+      },
+      "paramSpecs": {
+        "Q": {
+          "kind": "expression"
+        }
       },
       "icon": "FixedHeatFlow.svg",
       "render": {
@@ -429,6 +465,7 @@
       ],
       "outputs": [],
       "defaultParams": {},
+      "paramSpecs": {},
       "icon": "PrescribedHeatFlow.svg",
       "render": {
         "type": "image",
@@ -462,6 +499,7 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "icon": "TemperatureSensor.svg",
       "render": {
         "type": "image",
@@ -502,6 +540,7 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "icon": "RelTemperatureSensor.svg",
       "render": {
         "type": "image",
@@ -542,6 +581,7 @@
         }
       ],
       "defaultParams": {},
+      "paramSpecs": {},
       "icon": "HeatFlowSensor.svg",
       "render": {
         "type": "image",

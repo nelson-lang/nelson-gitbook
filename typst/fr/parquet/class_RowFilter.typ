@@ -12,7 +12,7 @@ Objet qui stocke une expression de filtre de lignes.
 
 == Argument d'entrée
 
-/ names: noms de variables specifies comme tableau de chaines ou cellule de vecteurs de caracteres.
+/ names: noms de variables spécifiés comme tableau de chaînes ou cellule de vecteurs de caractères.
 / T: une table ou timetable.
 
 == Argument de sortie
@@ -22,11 +22,11 @@ Objet qui stocke une expression de filtre de lignes.
 
 == Description
 
-#strong[nelson.io.RowFilter]; stocke les noms de variables et l'expression utilisee pour selectionner des lignes.
+#strong[nelson.io.RowFilter]; stocke les noms de variables et l'expression utilisée pour sélectionner des lignes.
 
- Les noms de variables sont accessibles par notation par point. Les operateurs relationnels et logiques creent une expression de filtre. L'expression est evaluee quand #strong[apply]; est appele ou quand l'objet est utilise comme argument #strong[RowFilter]; pour les fonctions de lecture Parquet.
+ Les noms de variables sont accessibles par notation par point. Les opérateurs relationnels et logiques créent une expression de filtre. L'expression est évaluée quand #strong[apply]; est appelé ou quand l'objet est utilisé comme argument #strong[RowFilter]; pour les fonctions de lecture Parquet.
 
- La methode #strong[variables]; retourne les noms references par l'expression.
+ La méthode #strong[variables]; retourne les noms références par l'expression.
 
 
 == Exemple

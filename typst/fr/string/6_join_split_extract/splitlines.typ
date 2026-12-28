@@ -2,7 +2,7 @@
 
 = splitlines <string:6_join_split_extract.splitlines>
 
-Decoupe le texte aux sauts de ligne.
+Découpe le texte aux sauts de ligne.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Decoupe le texte aux sauts de ligne.
 
 == Description
 
-#strong[splitlines]; Decoupe le texte aux sauts de ligne.
+#strong[splitlines]; Découpe le texte aux sauts de ligne.
 
 
 == Exemple

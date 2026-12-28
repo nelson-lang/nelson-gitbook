@@ -1,6 +1,6 @@
 # textBoundary
 
-Motif de debut ou de fin de texte.
+Motif de début ou de fin de texte.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Motif de debut ou de fin de texte.
 ## 📄 Description
 
 
-<b>textBoundary</b> Motif de debut ou de fin de texte.
+<b>textBoundary</b> Motif de début ou de fin de texte.
 
 ## 💡 Exemple
 

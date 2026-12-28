@@ -2,7 +2,7 @@
 
 = cordexch <statistics:9_design_of_experiments.cordexch>
 
-Plan D-optimal avec une interface de type echange de coordonnees.
+Plan D-optimal avec une interface de type échange de coordonnées.
 
 == Syntaxe
 
@@ -11,7 +11,7 @@ Plan D-optimal avec une interface de type echange de coordonnees.
 
 == Description
 
-#strong[cordexch]; fournit une interface compatible echange de coordonnees adossee a l'implementation par echange de lignes.
+#strong[cordexch]; fournit une interface compatible échange de coordonnées adossée a l'implémentation par échange de lignes.
 
 
 == Fonction(s) utilisée(s)
@@ -20,7 +20,7 @@ rowexch candgen candexch rng
 
 == Exemple
 
-Creer un plan lineaire de trois essais pour deux facteurs.
+Créer un plan linéaire de trois essais pour deux facteurs.
 
 ``````matlab
 rng(7);

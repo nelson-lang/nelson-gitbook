@@ -1,6 +1,6 @@
 # bvpget
 
-Recupere une option BVP.
+Récupère une option BVP.
 
 ## 📝 Syntaxe
 
@@ -10,18 +10,18 @@ Recupere une option BVP.
 ## 📄 Description
 
 
-<b>bvpget</b> recupere une valeur d'une structure d'options BVP et retourne la valeur par defaut quand l'option est vide. 
+<b>bvpget</b> récupère une valeur d'une structure d'options BVP et retourne la valeur par défaut quand l'option est vide. 
 
-| Appel | Role | 
+| Appel | Rôle | 
 | --- | --- | 
-| **value = \*get(options,name)** | Retourne la valeur stockee pour **name**. | 
+| **value = \*get(options,name)** | Retourne la valeur stockée pour **name**. | 
 | **value = \*get(options,name,default)** | Retourne **default** si l option est absente ou vide. | 
 
 
 
 ## 💡 Exemple
 
-Exemple complet des fonctionnalites DDE et BVP ajoutees.
+Exemple complet des fonctionnalités DDE et BVP ajoutées.
 
 ```matlab
 rootPath = modulepath('ode_solvers', 'root');

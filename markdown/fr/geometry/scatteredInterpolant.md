@@ -1,6 +1,6 @@
 # scatteredInterpolant
 
-Objet d'interpolation de donnees dispersees
+Objet d'interpolation de données dispersées
 
 ## 📝 Syntaxe
 
@@ -15,11 +15,11 @@ Objet d'interpolation de donnees dispersees
 ## 📄 Description
 
 
-<b>scatteredInterpolant</b> stocke des points et valeurs disperses pour des requetes d'interpolation repetees.
+<b>scatteredInterpolant</b> stocke des points et valeurs dispersés pour des requêtes d'interpolation répétées.
 
 ## 💡 Exemple
 
-Evaluer un interpolant en un point de requete.
+Évaluer un interpolant en un point de requête.
 
 ```matlab
 P = [0 0; 1 0; 1 1; 0 1];

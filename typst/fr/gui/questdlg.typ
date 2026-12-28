@@ -2,7 +2,7 @@
 
 = questdlg <gui:questdlg>
 
-Cree une boite de dialogue de question.
+Crée une boîte de dialogue de question.
 
 == Syntaxe
 
@@ -26,7 +26,7 @@ questdlg displays a question dialog and returns the selected button label.
 
 == Exemples
 
-Apercu d une boite de question.
+Aperçu d une boîte de question.
 
 ``````matlab
 f = dialog('Name', 'Question', 'WindowStyle', 'normal', 'Position', [100 100 360 150]);
@@ -55,7 +55,7 @@ disp(answer)
 #table(
   columns: 2,
   table.header([Version], [Description]),
-  [2.0.0], [version aide API dialogue mise a jour.],
+  [2.0.0], [version aide API dialogue mise à jour.],
 )
 
 // Auteur: Allan CORNET

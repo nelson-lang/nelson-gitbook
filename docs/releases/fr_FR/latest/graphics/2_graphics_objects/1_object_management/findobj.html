@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">findobj</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Trouve des objets graphiques avec des proprietes donnees.</div></div>
+<div class="section syntax-section"><div class="subtitle">Trouve des objets graphiques avec des propriétés données.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -46,19 +46,19 @@ h = findobj(..., '-regexp', prop, expr)
 </tr>
 <tr>
 <td class="param-name">prop</td>
-<td>nom de propriete sous forme de vecteur de caracteres ou chaine scalaire.</td>
+<td>nom de propriété sous forme de vecteur de caractères ou chaîne scalaire.</td>
 </tr>
 <tr>
 <td class="param-name">value</td>
-<td>valeur de propriete a rechercher.</td>
+<td>valeur de propriété à rechercher.</td>
 </tr>
 <tr>
 <td class="param-name">d</td>
-<td>profondeur de recherche, entiere positive ou nulle, ou Inf.</td>
+<td>profondeur de recherche, entière positive ou nulle, ou Inf.</td>
 </tr>
 <tr>
 <td class="param-name">expr</td>
-<td>expression reguliere appliquee a une propriete texte.</td>
+<td>expression régulière appliquée à une propriété texte.</td>
 </tr>
 </table>
 </div>
@@ -72,7 +72,7 @@ h = findobj(..., '-regexp', prop, expr)
 </tr>
 <tr>
 <td class="param-name">h</td>
-<td>tableau colonne des objets graphiques trouves.</td>
+<td>tableau colonne des objets graphiques trouvés.</td>
 </tr>
 </table>
 </div>
@@ -81,10 +81,10 @@ h = findobj(..., '-regexp', prop, expr)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>findobj</b> parcourt la hierarchie graphique depuis l'objet racine ou depuis les objets graphiques fournis. Les objets dont <b>HandleVisibility</b> vaut <b>
+      <b>findobj</b> parcourt la hiérarchie graphique depuis l'objet racine ou depuis les objets graphiques fournis. Les objets dont <b>HandleVisibility</b> vaut <b>
         'off'
-      </b>, ainsi que leurs descendants, ne sont pas retournes.</p>
-    <p>Les predicats de proprietes peuvent etre combines avec <b>
+      </b>, ainsi que leurs descendants, ne sont pas retournés.</p>
+    <p>Les prédicats de propriétés peuvent être combinés avec <b>
         '-and'
       </b>, <b>
         '-or'

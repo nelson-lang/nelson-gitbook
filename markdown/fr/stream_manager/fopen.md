@@ -30,7 +30,9 @@ Ouvrir un fichier dans Nelson.
 
 <b>fopen</b> ouvre un fichier dans Nelson. 
 
-Les fonctions <b>fprintf</b>, <b>fgetl</b>, <b>fgets</b>,<b>fread</b> et<b>fwrite</b> utilisent l'encodage des caractères défini pour les opérations de lecture/écriture suivantes.
+Les fonctions <b>fprintf</b>, <b>fgetl</b>, <b>fgets</b>,<b>fread</b> et<b>fwrite</b> utilisent l'encodage des caractères défini pour les opérations de lecture/écriture suivantes. 
+
+Des identificateurs de fichier sur des entrées ZIP, des entrées tar, des données gzip et des données Zstandard sont fournis par <b>nelson.io.zip.fopen</b>, <b>nelson.io.tar.fopen</b> (ou la méthode <b>fopen</b> de <b>nelson.io.TarArchive</b>), <b>nelson.io.gzip.fopen</b> et <b>nelson.io.zstd.fopen</b> ; les mêmes fonctions de fichier s'y appliquent.
 
 ## 💡 Exemples
 
@@ -57,20 +59,21 @@ F = fopen(filename, 'wt', 'n', 'windows-1251');
 W = fwrite(F, TEXT_REF, 'char')
 fclose(F);
 F = fopen(filename, 'rt', 'n', 'windows-1251');
-TXT_READ = fread(F, '*char')
+TXT_READ = fread(F, '*char')'
 fclose(F);
 ```
 
 
 ## 🔗 Voir aussi
 
-[fclose](../stream_manager/fclose.md), [feof](../stream_manager/feof.md).
+[fclose](../stream_manager/fclose.md), [feof](../stream_manager/feof.md), [nelson.io.zip](../file_archiver/nelson_io_zip.md), [nelson.io.zstd](../file_archiver/nelson_io_zstd.md), [nelson.io.gzip](../file_archiver/nelson_io_gzip.md), [nelson.io.tar](../file_archiver/nelson_io_tar.md).
 
 ## 🕔 Historique
 
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
+| 2.0.0   | identificateurs de fichier sur des entrées ZIP, des entrées tar, des données gzip et Zstandard |
 
 <!--
 ## 👤 Auteur

@@ -17,13 +17,13 @@ Export a figure to an image or document file.
 / fig: Figure graphics object. When omitted, the current figure returned by #strong[gcf()]; is used.
 / filename: Character vector or string scalar: destination filename.
 / formatoption: Character vector or string scalar: a #strong[-d]; device option (for example #strong['-dpng'];, #strong['-dpdf'];, #strong['-dsvg'];). When omitted, the format is inferred from the filename extension.
-/ resolution: Character vector or string scalar: a #strong[-r]; resolution option (for example #strong['-r150'];). Accepted for compatibility; the export follows the figure size.
+/ resolution: Character vector or string scalar: a #strong[-r]; resolution option (for example #strong['-r300'];): dots per inch of the output. 96 gives one pixel per figure pixel, #strong['-r0']; the screen resolution; the default is 150.
 
 == Description
 
 #strong[print]; exports a figure to an image or document file. It is a thin wrapper over #strong[saveas];: the #strong[-d]; device option selects the output format and the figure is exported through the shared desktop, web and headless renderer.
 
- When no #strong[-d]; device is given, the format is inferred from the filename extension, and PNG is used when the filename has no extension. A #strong[-r]; resolution option is accepted for compatibility but does not resample the output.
+ When no #strong[-d]; device is given, the format is inferred from the filename extension, and PNG is used when the filename has no extension. A #strong[-r]; resolution option sets the dots per inch of the output: the figure is drawn at that resolution, not resampled.
 
  The device option maps to the same format registry as #strong[saveas];:
 

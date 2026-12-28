@@ -2,7 +2,7 @@
 
 = fitctree <statistics:6_classification.fitctree>
 
-Ajuste un arbre de decision de classification.
+Ajuste un arbre de décision de classification.
 
 == Syntaxe
 
@@ -13,9 +13,9 @@ Ajuste un arbre de decision de classification.
 
 == Description
 
-#strong[fitctree]; cree un objet #strong[ClassificationTree]; a partir des predicteurs numeriques #strong[X]; et des etiquettes de classe #strong[Y];.
+#strong[fitctree]; crée un objet #strong[ClassificationTree]; à partir des prédicteurs numériques #strong[X]; et des étiquettes de classe #strong[Y];.
 
- Les arguments nom-valeur incluent #strong[ClassNames];, #strong[Prior];, #strong[SplitCriterion];, #strong[MaxNumSplits];, #strong[MinLeafSize]; et #strong[MinParentSize];. Les predicteurs numeriques sont separes par tests binaires de seuil. La prediction retourne les scores de classe des feuilles.
+ Les arguments nom-valeur incluent #strong[ClassNames];, #strong[Prior];, #strong[SplitCriterion];, #strong[MaxNumSplits];, #strong[MinLeafSize]; et #strong[MinParentSize];. Les prédicteurs numériques sont séparés par tests binaires de seuil. La prédiction retourne les scores de classe des feuilles.
 
 
 == Exemple

@@ -10,7 +10,7 @@ Fans one function-call out to several callees in order.
 
 == Input argument
 
-/ input ports: 1 event input, driven by a functionCallGenerator (or another split).
+/ input ports: 1 event input, driven by a Function-CallGenerator (or another split).
 
 == Output argument
 
@@ -20,7 +20,7 @@ Fans one function-call out to several callees in order.
 
 Fans one function-call out to several callees in order.
 
- A single incoming function-call is routed to every wired callee, in output-port order: output 0 runs first, then output 1, and so on. The block is a compile-time router; it holds no state and never executes on its own; the engine resolves it into the ordered callee list of the driving #nlink(<nflow_blocks:utility.functionCallGenerator>)[functionCallGenerator];. Outputs may fan out to function-call subsystems or to further splits.
+ A single incoming function-call is routed to every wired callee, in output-port order: output 0 runs first, then output 1, and so on. The block is a compile-time router; it holds no state and never executes on its own; the engine resolves it into the ordered callee list of the driving #nlink(<nflow_blocks:utility.Function-CallGenerator>)[Function-CallGenerator];. Outputs may fan out to function-call subsystems or to further splits.
 
  This block has no parameters.
 
@@ -41,7 +41,7 @@ Fans one function-call out to several callees in order.
 
 == See also
 
-#nlink(<nflow_blocks:utility.functionCallGenerator>)[functionCallGenerator];, #nlink(<nflow_blocks:utility.subsystem>)[subsystem];.
+#nlink(<nflow_blocks:utility.Function-CallGenerator>)[Function-CallGenerator];, #nlink(<nflow_blocks:utility.SubSystem>)[SubSystem];.
 
 == History
 

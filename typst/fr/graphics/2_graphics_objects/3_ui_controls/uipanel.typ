@@ -23,6 +23,10 @@ Crée un panneau conteneur.
 
 #strong[p \= uipanel]; crée un panneau dans une nouvelle figure (uifigure). Un panneau regroupe des composants UI ; les enfants sont positionnés relativement au panneau. Propriétés principales : #strong[Title];, #strong[TitlePosition]; ('lefttop', 'centertop', 'righttop'), #strong[BackgroundColor];, #strong[ForegroundColor];, #strong[BorderType]; ('line', 'none'), #strong[BorderWidth];, #strong[BorderColor];, #strong[Position];, #strong[Scrollable];, #strong[AutoResizeChildren];, #strong[SizeChangedFcn];.
 
+ Dans une figure, un nouveau panneau remplit son parent : #strong[Units]; vaut 'normalized' et #strong[Position]; vaut \[0 0 1 1\]. Dans une uifigure, #strong[Units]; vaut 'pixels' et #strong[Position]; vaut \[20 20 260 221\].
+
+ #strong[SizeChangedFcn]; s'exécute quand la taille du panneau change, avant le retour de l'instruction qui l'a redimensionné ; dans une uifigure il s'exécute aussi quand le panneau est déplacé. Il s'exécute une fois à la création s'il est passé à #strong[uipanel]; et jamais tant que #strong[AutoResizeChildren]; vaut 'on', la valeur par défaut dans une uifigure ('off' dans une figure). Rien ne s'exécute tant que la figure, le panneau ou un conteneur qui contient le panneau est invisible : le callback s'exécute une fois quand la figure est affichée, et une fois quand le panneau, ou le conteneur qui le masquait, est affiché si le panneau a été créé ou redimensionné entre-temps.
+
 
 == Exemples
 

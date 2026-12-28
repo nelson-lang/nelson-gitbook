@@ -21,9 +21,9 @@ Corrige une erreur en remplacant un identifiant dans un appel de fonction.
 
 Utilisez les objets #strong[nelson.lang.correction.ReplaceIdentifierCorrection]; dans les fonctions qui levent un objet MException.
 
- #strong[correction \= nelson.lang.correction.ReplaceIdentifierCorrection(identifier, replacement)]; cree une correction qui suggere de remplacer #strong[identifier]; par #strong[replacement]; dans l'appel de fonction qui a leve l'objet MException.
+ #strong[correction \= nelson.lang.correction.ReplaceIdentifierCorrection(identifier, replacement)]; crée une correction qui suggere de remplacer #strong[identifier]; par #strong[replacement]; dans l'appel de fonction qui a levé l'objet MException.
 
- Les proprietes en lecture seule #strong[Identifier]; et #strong[Replacement]; contiennent l'identifiant incorrect et l'identifiant de remplacement.
+ Les propriétés en lecture seule #strong[Identifier]; et #strong[Replacement]; contiennent l'identifiant incorrect et l'identifiant de remplacement.
 
 
 == Exemple

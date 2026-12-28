@@ -13,11 +13,11 @@ Maximum, en ignorant les valeurs NaN.
 
 == Description
 
-#strong[nanmax]; renvoie le maximum apres suppression des valeurs #strong[NaN]; ; une tranche uniquement composee de #strong[NaN]; donne #strong[NaN];.
+#strong[nanmax]; renvoie le maximum après suppression des valeurs #strong[NaN]; ; une tranche uniquement composée de #strong[NaN]; donne #strong[NaN];.
 
- #strong[nanmax(X, Y)]; renvoie le maximum element par element de #strong[X]; et #strong[Y];, en ignorant les #strong[NaN];.
+ #strong[nanmax(X, Y)]; renvoie le maximum élément par élément de #strong[X]; et #strong[Y];, en ignorant les #strong[NaN];.
 
- La deuxieme sortie optionnelle #strong[idx]; contient les indices des maxima. Equivalent a #strong[max(X, ..., 'omitnan')];.
+ La deuxième sortie optionnelle #strong[idx]; contient les indices des maxima. Équivalent à #strong[max(X, ..., 'omitnan')];.
 
 
 == Exemple

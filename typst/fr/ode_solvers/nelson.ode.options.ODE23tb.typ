@@ -11,26 +11,26 @@ Objet d'options pour le solveur ode23tb.
 
 == Description
 
-#strong[nelson.ode.options.ODE23tb]; cree une classe d'options compatible pour la valeur de solveur #strong['ode23tb']; utilisee par le workflow objet #strong[ode];.
+#strong[nelson.ode.options.ODE23tb]; crée une classe d'options compatible pour la valeur de solveur #strong['ode23tb']; utilisée par le workflow objet #strong[ode];.
 
  
 
 #table(
   columns: 3,
-  [Groupe d'options], [Noms], [Role], 
-  [Pas], [#strong[InitialStep];, #strong[MaxStep];, #strong[MinStep];], [Borne la selection adaptative du pas.], 
-  [Controle d'erreur], [#strong[NormControl];], [Bascule entre un controle d'erreur par composante et par norme.], 
-  [Evaluation], [#strong[Vectorization];], [Declare que la fonction EDO accepte des matrices d'etats.], 
-  [Sortie], [#strong[OutputFcn];, #strong[OutputSelection];], [Choisit les callbacks de sortie et les composantes retournees.], 
+  [Groupe d'options], [Noms], [Rôle], 
+  [Pas], [#strong[InitialStep];, #strong[MaxStep];, #strong[MinStep];], [Borne la sélection adaptative du pas.], 
+  [Contrôle d'erreur], [#strong[NormControl];], [Bascule entre un contrôle d'erreur par composante et par norme.], 
+  [Évaluation], [#strong[Vectorization];], [Déclare que la fonction EDO accepte des matrices d'états.], 
+  [Sortie], [#strong[OutputFcn];, #strong[OutputSelection];], [Choisit les callbacks de sortie et les composantes retournées.], 
 )
- La valeur de solveur #strong['ode23tb']; utilise une methode Runge-Kutta implicite combinant une etape de regle des trapezes et une etape de differentiation retrograde, efficace pour les problemes raides avec des tolerances grossieres.
+ La valeur de solveur #strong['ode23tb']; utilise une méthode Runge-Kutta implicite combinant une étape de règle des trapezes et une étape de différentiation rétrograde, efficace pour les problèmes raides avec des tolérances grossieres.
 
- Les proprietes prises en charge sont #strong[InitialStep];, #strong[MaxStep];, #strong[MinStep];, #strong[NormControl];, #strong[OutputFcn];, #strong[OutputSelection]; et #strong[Vectorization];. #strong[InitialStep];, #strong[MaxStep]; et #strong[MinStep]; sont des scalaires positifs bornant le pas adaptatif ; leur valeur par defaut est vide, ce qui laisse le solveur les choisir automatiquement. #strong[NormControl]; accepte #strong['on']; ou #strong['off']; (par defaut #strong['off'];) et active un controle d'erreur base sur la norme de la solution au lieu d'un controle par composante. #strong[Vectorization]; accepte #strong['on']; ou #strong['off']; (par defaut #strong['off'];) et declare que la fonction EDO peut evaluer plusieurs colonnes d'etats a la fois. #strong[OutputFcn]; est un handle de fonction appele sur chaque point de sortie (par defaut vide). #strong[OutputSelection]; est un vecteur d'indices selectionnant les composantes de la solution transmises a la fonction de sortie (par defaut vide, toutes les composantes). La valeur #strong[Refine]; par defaut pour ce solveur est 1.
+ Les propriétés prises en charge sont #strong[InitialStep];, #strong[MaxStep];, #strong[MinStep];, #strong[NormControl];, #strong[OutputFcn];, #strong[OutputSelection]; et #strong[Vectorization];. #strong[InitialStep];, #strong[MaxStep]; et #strong[MinStep]; sont des scalaires positifs bornant le pas adaptatif ; leur valeur par défaut est vide, ce qui laisse le solveur les choisir automatiquement. #strong[NormControl]; accepte #strong['on']; ou #strong['off']; (par défaut #strong['off'];) et active un contrôle d'erreur base sur la norme de la solution au lieu d'un contrôlé par composante. #strong[Vectorization]; accepte #strong['on']; ou #strong['off']; (par défaut #strong['off'];) et déclare que la fonction EDO peut évaluer plusieurs colonnes d'états à la fois. #strong[OutputFcn]; est un handle de fonction appelé sur chaque point de sortie (par défaut vide). #strong[OutputSelection]; est un vecteur d'indices sélectionnant les composantes de la solution transmises à la fonction de sortie (par défaut vide, toutes les composantes). La valeur #strong[Refine]; par défaut pour ce solveur est 1.
 
 
 == Exemple
 
-Creer un probleme raide resolu avec les options ode23tb.
+Créer un problème raide résolu avec les options ode23tb.
 
 ``````matlab
 options = nelson.ode.options.ODE23tb('Vectorization', 'on');

@@ -2,7 +2,7 @@
 
 = lasso <statistics:5_regression.lasso>
 
-Regularisation lasso et elastic net pour modeles lineaires.
+Régularisation lasso et elastic net pour modèles linéaires.
 
 == Syntaxe
 
@@ -12,7 +12,7 @@ Regularisation lasso et elastic net pour modeles lineaires.
 
 == Description
 
-#strong[lasso]; ajuste des modeles lineaires regularises L1 et elastic-net par descente de coordonnees.
+#strong[lasso]; ajuste des modèles linéaires regularises L1 et elastic-net par descente de coordonnées.
 
  Les options nom-valeur prises en charge sont #strong[Alpha];, #strong[Lambda];, #strong[LambdaRatio];, #strong[NumLambda];, #strong[Standardize];, #strong[Intercept];, #strong[MaxIter];, #strong[RelTol]; et #strong[Weights];.
 

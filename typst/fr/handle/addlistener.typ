@@ -2,7 +2,7 @@
 
 = addlistener <handle:addlistener>
 
-Ajoute un callback ecouteur a un evenement classdef.
+Ajoute un callback écouteur a un événement classdef.
 
 == Syntaxe
 
@@ -12,10 +12,10 @@ Ajoute un callback ecouteur a un evenement classdef.
 == Argument d'entrée
 
 / obj: un objet handle classdef
-/ eventName: un nom d'evenement sous forme de chaine
-/ propertyName: un nom de propriete GetObservable ou SetObservable sous forme de chaine
+/ eventName: un nom d'événement sous forme de chaîne
+/ propertyName: un nom de propriété GetObservable ou SetObservable sous forme de chaîne
 / propertyEvent: PreGet, PostGet, PreSet ou PostSet
-/ callback: un handle de fonction appele avec les arguments source et donnees d'evenement
+/ callback: un handle de fonction appelé avec les arguments source et données d'événement
 
 == Argument de sortie
 
@@ -23,16 +23,16 @@ Ajoute un callback ecouteur a un evenement classdef.
 
 == Description
 
-#strong[addlistener]; enregistre un callback pour un evenement d'objet handle classdef.
+#strong[addlistener]; enregistre un callback pour un événement d'objet handle classdef.
 
- Pour les proprietes observables, utilisez #strong[PreGet];, #strong[PostGet];, #strong[PreSet]; ou #strong[PostSet];. Les donnees d'evenement de propriete contiennent #strong[EventName];, #strong[PropertyName]; et #strong[AffectedObject];.
+ Pour les propriétés observables, utilisez #strong[PreGet];, #strong[PostGet];, #strong[PreSet]; ou #strong[PostSet];. Les données d'événement de propriété contiennent #strong[EventName];, #strong[PropertyName]; et #strong[AffectedObject];.
 
- Supprimez le handle ecouteur retourne pour le detacher de l'objet source.
+ Supprimez le handle écouteur retourné pour le détacher de l'objet source.
 
 
 == Exemples
 
-Attacher un callback a un evenement.
+Attacher un callback a un événement.
 
 ``````matlab
 d = [tempdir(), 'nelson_help_addlistener/'];
@@ -46,7 +46,7 @@ delete(lh);
 delete(counter)
 ``````
 
-Attacher un callback a une propriete observable.
+Attacher un callback a une propriété observable.
 
 ``````matlab
 d = [tempdir(), 'nelson_help_addlistener_property/'];
@@ -73,7 +73,7 @@ delete(counter)
 #table(
   columns: 2,
   table.header([Version], [Description]),
-  [2.0.0], [support des ecouteurs classdef ajoute],
+  [2.0.0], [support des écouteurs classdef ajouté],
 )
 
 // Auteur: Allan CORNET

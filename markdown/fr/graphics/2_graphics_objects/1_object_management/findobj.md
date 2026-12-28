@@ -1,6 +1,6 @@
 # findobj
 
-Trouve des objets graphiques avec des proprietes donnees.
+Trouve des objets graphiques avec des propriétés données.
 
 ## 📝 Syntaxe
 
@@ -15,23 +15,23 @@ Trouve des objets graphiques avec des proprietes donnees.
 ## 📥 Argument d'entrée
 
 - objhandles - objet graphique ou tableau d'objets graphiques depuis lesquels chercher.
-- prop - nom de propriete sous forme de vecteur de caracteres ou chaine scalaire.
-- value - valeur de propriete a rechercher.
-- d - profondeur de recherche, entiere positive ou nulle, ou Inf.
-- expr - expression reguliere appliquee a une propriete texte.
+- prop - nom de propriété sous forme de vecteur de caractères ou chaîne scalaire.
+- value - valeur de propriété à rechercher.
+- d - profondeur de recherche, entière positive ou nulle, ou Inf.
+- expr - expression régulière appliquée à une propriété texte.
 
 ## 📤 Argument de sortie
 
-- h - tableau colonne des objets graphiques trouves.
+- h - tableau colonne des objets graphiques trouvés.
 
 ## 📄 Description
 
 
-<b>findobj</b> parcourt la hierarchie graphique depuis l'objet racine ou depuis les objets graphiques fournis. Les objets dont <b>HandleVisibility</b> vaut <b>
+<b>findobj</b> parcourt la hiérarchie graphique depuis l'objet racine ou depuis les objets graphiques fournis. Les objets dont <b>HandleVisibility</b> vaut <b>
         'off'
-      </b>, ainsi que leurs descendants, ne sont pas retournes. 
+      </b>, ainsi que leurs descendants, ne sont pas retournés. 
 
-Les predicats de proprietes peuvent etre combines avec <b>
+Les prédicats de propriétés peuvent être combinés avec <b>
         '-and'
       </b>, <b>
         '-or'

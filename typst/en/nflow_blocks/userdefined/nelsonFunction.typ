@@ -25,7 +25,7 @@ Calls the Nelson interpreter at every simulation step to evaluate #raw("Fcn"); w
 
   #raw("OutputDimensions");: -1 inherits the input width (element-wise assumption); set an explicit value when the function changes the signal width. The function is probed once at initialization; a width mismatch stops the simulation with a clear diagnostic, as does any error raised by the function.
 
- Because the interpreter is invoked at every step, this block is slower than native blocks. For pure math expressions prefer the #raw("expression"); block, which also generates code.
+ Because the interpreter is invoked at every step, this block is slower than native blocks. For pure math expressions prefer the #raw("Fcn"); block, which also generates code.
 
  #strong[Parameters];
 
@@ -49,7 +49,7 @@ Calls the Nelson interpreter at every simulation step to evaluate #raw("Fcn"); w
   [Phases], [INIT, ALGEBRAIC], 
   [Direct feedthrough], [yes], 
   [Signal data type], [double, scalar or vector], 
-  [Code generation], [no (rejected with an explicit error; replace with the expression block)], 
+  [Code generation], [no (rejected with an explicit error; replace with the Fcn block)], 
 )
  
 
@@ -71,7 +71,7 @@ open_system([modulepath('nflow_blocks'), '/examples/workspace/Nelson_Function_De
 
 == See also
 
-#nlink(<nflow_blocks:userdefined.expression>)[expression];, #nlink(<nflow_blocks:source.fromWorkspace>)[fromWorkspace];.
+#nlink(<nflow_blocks:userdefined.Fcn>)[Fcn];, #nlink(<nflow_blocks:source.FromWorkspace>)[FromWorkspace];.
 
 == History
 

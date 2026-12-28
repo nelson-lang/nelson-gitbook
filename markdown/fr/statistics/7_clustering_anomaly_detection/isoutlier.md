@@ -1,6 +1,6 @@
 # isoutlier
 
-Detecte les valeurs aberrantes dans des donnees numeriques.
+Détecte les valeurs aberrantes dans des données numériques.
 
 ## 📝 Syntaxe
 
@@ -15,11 +15,11 @@ Detecte les valeurs aberrantes dans des donnees numeriques.
 ## 📄 Description
 
 
-<b>isoutlier</b> retourne un tableau logique qui marque les elements detectes comme valeurs aberrantes. 
+<b>isoutlier</b> retourne un tableau logique qui marque les éléments détectés comme valeurs aberrantes. 
 
-Les methodes prises en charge sont <b>median</b>, <b>mean</b>, <b>quartiles</b>, <b>percentiles</b>, <b>grubbs</b>, <b>gesd</b>, <b>movmedian</b> et <b>movmean</b>. Les valeurs numeriques <b>NaN</b> sont ignorees pour l'estimation des seuils et ne sont pas marquees comme valeurs aberrantes. 
+Les méthodes prises en charge sont <b>median</b>, <b>mean</b>, <b>quartiles</b>, <b>percentiles</b>, <b>grubbs</b>, <b>gesd</b>, <b>movmedian</b> et <b>movmean</b>. Les valeurs numériques <b>NaN</b> sont ignorées pour l'estimation des seuils et ne sont pas marquées comme valeurs aberrantes. 
 
-Les arguments nom-valeur incluent <b>ThresholdFactor</b>, <b>MaxNumOutliers</b> et <b>SamplePoints</b>. Les sorties supplementaires contiennent le seuil inferieur, le seuil superieur et la valeur centrale.
+Les arguments nom-valeur incluent <b>ThresholdFactor</b>, <b>MaxNumOutliers</b> et <b>SamplePoints</b>. Les sorties supplémentaires contiennent le seuil inférieur, le seuil supérieur et la valeur centrale.
 
 ## 💡 Exemples
 

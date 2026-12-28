@@ -1,0 +1,1079 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>ZeroPole</title>
+<link rel="stylesheet" href="../highlight.css">
+<link rel="stylesheet" href="../nelson_common.css">
+<script src="../nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">ZeroPole</span></div></div>
+<div class="section" style="text-align:center;"><img src="./ZeroPole.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<div class="section syntax-section"><div class="subtitle">Fonction de transfert continue donnée par ses zéros, ses pôles et son gain.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">Type de bloc: ZeroPole
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">ports d'entrée</td>
+<td>1 port d'entrée (scalaire ou vecteur, élément par élément).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">ports de sortie</td>
+<td>1 port de sortie, de la largeur de l'entrée.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>Fonction de transfert continue donnée par ses zéros, ses pôles et son gain.</p>
+    <table border="1">
+      
+        <tr>
+          <td>Module</td>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nflow_blocks</code>
+          </td>
+        </tr>
+        <tr>
+          <td>Bibliothèque</td>
+          <td>Blocs continus</td>
+        </tr>
+        <tr>
+          <td>Type</td>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ZeroPole</code>
+          </td>
+        </tr>
+        <tr>
+          <td>Libellé</td>
+          <td>Zero-Pole</td>
+        </tr>
+      
+    </table>
+    
+    <p>
+      <b>Description</b>
+    </p>
+    <p>La fonction de transfert vaut Gain (s - z1)...(s - zm) / ((s - p1)...(s - pn)). Zeros et Poles sont des valeurs réelles ou complexes : un nombre, un vecteur, ou un texte comme [-1+2i, -1-2i] (i ou j, après un nombre ou seul, aussi avec des variables : -a + w*1i). Les valeurs complexes vont par paires conjuguées, pour que les polynômes soient réels. Il y a au plus autant de zéros que de pôles.</p>
+    <p>Avant une simulation, une linéarisation ou une génération de code, le moteur développe le bloc en TransferFcn de ces polynômes (même identifiant de bloc) : il se comporte alors exactement comme ce TransferFcn, avec ses états continus.</p>
+    <p>
+      <b>Paramètres</b>
+    </p>
+    <table border="1">
+      
+        <tr>
+          <th>Paramètre</th>
+          <th>Valeur par défaut</th>
+          <th>Description</th>
+        </tr>
+      
+      
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Zeros</code>
+          </td>
+          <td>[1]</td>
+          <td>Zéros z1, ..., zm (réels, ou complexes par paires conjuguées).</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Poles</code>
+          </td>
+          <td>[0, -1]</td>
+          <td>Pôles p1, ..., pn (réels, ou complexes par paires conjuguées), n &gt;= m.</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Gain</code>
+          </td>
+          <td>1</td>
+          <td>Gain K, un scalaire réel.</td>
+        </tr>
+      
+    </table>
+    <p>
+      <b>Algorithmes</b>
+    </p>
+    <ul>
+      <li>La passe structurelle du moteur remplace le bloc par un TransferFcn de Numerator = Gain * poly(Zeros) et Denominator = poly(Poles) ; plus de zéros que de pôles, des valeurs complexes sans leur conjuguée ou un Gain non scalaire arrête l'exécution avec une erreur qui nomme le bloc.</li>
+      <li>Le TransferFcn exécute ensuite ses phases habituelles (INIT, OUTPUT, ALGEBRAIC, UPDATE, DERIVATIVE).</li>
+    </ul>
+    <p>
+      <b>Équation ou règle</b>
+    </p>
+    <span class="math display">$$H(s) = K \frac{(s - z_1) \cdots (s - z_m)}{(s - p_1) \cdots (s - p_n)}$$</span>
+    <p>
+      <b>Capacités étendues</b>
+    </p>
+    <p>Génération de code : prise en charge pour C et Rust.</p>
+    <p>
+      <b>Sources de l'implémentation</b>
+    </p>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/continuous/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
+  "id": "builtin.continuous",
+  "title": "Continuous",
+  "version": "1.0.0",
+  "format": "nflow-3",
+  "metadata": {
+    "author": "Allan CORNET",
+    "created": "2026-03-21",
+    "tool": "Nelson nflow"
+  },
+  "comment": "Blocks for continuous-time systems",
+  "license": "LGPL-3.0",
+  "builtin": true,
+  "blocks": [
+    {
+      "type": "Integrator",
+      "label": "Integrator",
+      "icon": "Integrator.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialCondition": 0,
+        "ExternalReset": "none",
+        "InitialConditionSource": "internal",
+        "LowerSaturationLimit": "-inf",
+        "UpperSaturationLimit": "inf"
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        },
+        "ExternalReset": {
+          "kind": "enum",
+          "values": [
+            "none",
+            "rising",
+            "falling",
+            "either",
+            "level"
+          ]
+        },
+        "InitialConditionSource": {
+          "kind": "enum",
+          "values": [
+            "internal",
+            "external"
+          ]
+        },
+        "LowerSaturationLimit": {
+          "kind": "expression"
+        },
+        "UpperSaturationLimit": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "math",
+        "useRectElement": true,
+        "bodyClass": "nf-block nf-integrator",
+        "mathGroupClass": "nf-integrator-formula",
+        "formula": "\\displaystyle\\int"
+      }
+    },
+    {
+      "type": "TransferFcn",
+      "label": "Transfer Fn",
+      "icon": "TransferFcn.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Numerator": [
+          1
+        ],
+        "Denominator": [
+          1,
+          1
+        ]
+      },
+      "paramSpecs": {
+        "Numerator": {
+          "kind": "expression"
+        },
+        "Denominator": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "math",
+        "bodyClass": "nf-block",
+        "mathGroupClass": "nf-tf-formula",
+        "formula": "\\frac{N(s)}{D(s)}"
+      }
+    },
+    {
+      "type": "TransportDelay",
+      "label": "Delay",
+      "icon": "TransportDelay.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "DelayTime": 1
+      },
+      "paramSpecs": {
+        "DelayTime": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "math",
+        "bodyClass": "nf-block",
+        "mathGroupClass": "nf-delay-formula",
+        "formula": "e^{-\\tau s}"
+      }
+    },
+    {
+      "type": "StateSpace",
+      "label": "State-Space",
+      "icon": "StateSpace.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 120,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 120,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1,
+        "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "A": {
+          "kind": "expression"
+        },
+        "B": {
+          "kind": "expression"
+        },
+        "C": {
+          "kind": "expression"
+        },
+        "D": {
+          "kind": "expression"
+        },
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "math",
+        "bodyClass": "nf-block",
+        "mathGroupClass": "nf-state-space-formula",
+        "formula": "\\dot{x}=Ax+Bu",
+        "textSize": "16px"
+      }
+    },
+    {
+      "type": "lpf",
+      "label": "LPF",
+      "icon": "lpf.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Cutoff": 1
+      },
+      "paramSpecs": {
+        "Cutoff": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "src": "lpf.svg",
+        "type": "image"
+      }
+    },
+    {
+      "type": "hpf",
+      "label": "HPF",
+      "icon": "hpf.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Cutoff": 1
+      },
+      "paramSpecs": {
+        "Cutoff": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "src": "hpf.svg",
+        "type": "image"
+      }
+    },
+    {
+      "type": "Derivative",
+      "label": "Derivative",
+      "icon": "Derivative.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "math",
+        "useRectElement": true,
+        "bodyClass": "nf-block",
+        "mathGroupClass": "nf-derivative-formula",
+        "formula": "s"
+      }
+    },
+    {
+      "type": "PID1dof",
+      "label": "PID",
+      "icon": "PID1dof.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "ALGEBRAIC",
+        "UPDATE",
+        "DERIVATIVE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Controller": "PID",
+        "Form": "Parallel",
+        "TimeDomain": "Continuous-time",
+        "SampleTime": -1,
+        "IntegratorMethod": "Forward Euler",
+        "FilterMethod": "Forward Euler",
+        "P": 1,
+        "I": 1,
+        "D": 0,
+        "N": 100,
+        "InitialConditionForIntegrator": 0,
+        "InitialConditionForFilter": 0,
+        "LimitOutput": false,
+        "UpperSaturationLimit": "inf",
+        "LowerSaturationLimit": "-inf",
+        "AntiWindupMode": "none",
+        "Kb": 1
+      },
+      "paramSpecs": {
+        "Controller": {
+          "kind": "enum",
+          "values": [
+            "PID",
+            "PI",
+            "PD",
+            "P",
+            "I"
+          ]
+        },
+        "Form": {
+          "kind": "enum",
+          "values": [
+            "Parallel",
+            "Ideal"
+          ]
+        },
+        "TimeDomain": {
+          "kind": "enum",
+          "values": [
+            "Continuous-time",
+            "Discrete-time"
+          ]
+        },
+        "SampleTime": {
+          "kind": "expression"
+        },
+        "IntegratorMethod": {
+          "kind": "enum",
+          "values": [
+            "Forward Euler",
+            "Backward Euler",
+            "Trapezoidal"
+          ]
+        },
+        "FilterMethod": {
+          "kind": "enum",
+          "values": [
+            "Forward Euler",
+            "Backward Euler",
+            "Trapezoidal"
+          ]
+        },
+        "P": {
+          "kind": "expression"
+        },
+        "I": {
+          "kind": "expression"
+        },
+        "D": {
+          "kind": "expression"
+        },
+        "N": {
+          "kind": "expression"
+        },
+        "InitialConditionForIntegrator": {
+          "kind": "expression"
+        },
+        "InitialConditionForFilter": {
+          "kind": "expression"
+        },
+        "LimitOutput": {
+          "kind": "boolean"
+        },
+        "UpperSaturationLimit": {
+          "kind": "expression"
+        },
+        "LowerSaturationLimit": {
+          "kind": "expression"
+        },
+        "AntiWindupMode": {
+          "kind": "enum",
+          "values": [
+            "none",
+            "back-calculation",
+            "clamping"
+          ]
+        },
+        "Kb": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "math",
+        "bodyClass": "nf-block",
+        "mathGroupClass": "nf-pid-formula",
+        "formula": "K_p\\!+\\!\\frac{K_i}{s}\\!+\\!K_d s"
+      }
+    },
+    {
+      "type": "constraint",
+      "label": "Constraint",
+      "icon": "constraint.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "DERIVATIVE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InitialCondition": 0
+      },
+      "paramSpecs": {
+        "InitialCondition": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "math",
+        "bodyClass": "nf-block",
+        "mathGroupClass": "nf-constraint-formula",
+        "formula": "g=0"
+      }
+    },
+    {
+      "type": "ZeroPole",
+      "label": "Zero-Pole",
+      "icon": "ZeroPole.svg",
+      "phases": [
+        "INIT",
+        "OUTPUT",
+        "ALGEBRAIC",
+        "UPDATE"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Zeros": [
+          1
+        ],
+        "Poles": [
+          0,
+          -1
+        ],
+        "Gain": 1
+      },
+      "paramSpecs": {
+        "Zeros": {
+          "kind": "expression"
+        },
+        "Poles": {
+          "kind": "expression"
+        },
+        "Gain": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/ZeroPole.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    }
+  ]
+}
+</code></pre></details>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/continuous/ZeroPole.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+// Copyright (c) 2016-present Allan CORNET (Nelson)
+//=============================================================================
+// This file is part of Nelson.
+//=============================================================================
+// LICENCE_BLOCK_BEGIN
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// LICENCE_BLOCK_END
+//=============================================================================
+// ZeroPole: generated by new_block.m, then completed by hand.
+//
+// A continuous transfer function given by its zeros, poles and gain:
+//   H(s) = Gain * (s - z1)...(s - zm) / ((s - p1)...(s - pn)).
+// The structural pass of the engine (resolveDiagramStructure) expands every
+// ZeroPole into a TransferFcn whose Numerator and Denominator are these
+// polynomials, before a simulation, a linearization or a code generation:
+// the block itself never runs. zeroPolePolynomials() is the expansion, shared
+// with DiscreteZeroPole (the same polynomials in z, run by the kernel of
+// DiscreteTransferFcn).
+//=============================================================================
+#include "SimEngineTypes.hpp"
+#include "BlockRegistry.hpp"
+#include "FieldNames.hpp"
+#include "NFlowBlockDescriptor.hpp"
+#include "NFlowCodegenHelpers.hpp"
+#include "ExprEngine.hpp"
+#include "SimDiagnostic.hpp"
+#include "continuous_blocks.hpp"
+#include &lt;cctype&gt;
+#include &lt;cmath&gt;
+#include &lt;complex&gt;
+#include &lt;algorithm&gt;
+#include &lt;string&gt;
+#include &lt;vector&gt;
+//=============================================================================
+namespace {
+//=============================================================================
+using Complex = std::complex&lt;double&gt;;
+//=============================================================================
+// The variable that stands for the imaginary unit while a text is evaluated.
+constexpr const char* kImagUnit = "nfImagUnit";
+//=============================================================================
+bool
+identChar(char c)
+{
+    return std::isalnum(static_cast&lt;unsigned char&gt;(c)) != 0 || c == '_';
+}
+//=============================================================================
+std::string
+trimText(const std::string&amp; s)
+{
+    const size_t a = s.find_first_not_of(" \t\r\n");
+    if (a == std::string::npos) {
+        return std::string();
+    }
+    const size_t b = s.find_last_not_of(" \t\r\n");
+    return s.substr(a, b - a + 1);
+}
+//=============================================================================
+// The text with the imaginary unit replaced by kImagUnit: a literal followed by
+// i or j (2i, 1.5e-3j) becomes (2*nfImagUnit), and a lone i or j that names no
+// variable becomes nfImagUnit.
+std::string
+markImaginaryUnit(const std::string&amp; s, const nflow::VarMap&amp; vars)
+{
+    std::string out;
+    const size_t n = s.size();
+    size_t k = 0;
+    while (k &lt; n) {
+        const char c = s[k];
+        if (std::isalpha(static_cast&lt;unsigned char&gt;(c)) != 0 || c == '_') {
+            size_t e = k;
+            while (e &lt; n &amp;&amp; identChar(s[e])) {
+                ++e;
+            }
+            const std::string word = s.substr(k, e - k);
+            if ((word == "i" || word == "j") &amp;&amp; vars.find(word) == vars.end()) {
+                out += kImagUnit;
+            } else {
+                out += word;
+            }
+            k = e;
+            continue;
+        }
+        const bool digit = std::isdigit(static_cast&lt;unsigned char&gt;(c)) != 0;
+        if (digit
+            || (c == '.' &amp;&amp; k + 1 &lt; n &amp;&amp; std::isdigit(static_cast&lt;unsigned char&gt;(s[k + 1])) != 0)) {
+            size_t e = k;
+            while (e &lt; n &amp;&amp; (std::isdigit(static_cast&lt;unsigned char&gt;(s[e])) != 0 || s[e] == '.')) {
+                ++e;
+            }
+            if (e &lt; n &amp;&amp; (s[e] == 'e' || s[e] == 'E')) {
+                size_t f = e + 1;
+                if (f &lt; n &amp;&amp; (s[f] == '+' || s[f] == '-')) {
+                    ++f;
+                }
+                if (f &lt; n &amp;&amp; std::isdigit(static_cast&lt;unsigned char&gt;(s[f])) != 0) {
+                    e = f;
+                    while (e &lt; n &amp;&amp; std::isdigit(static_cast&lt;unsigned char&gt;(s[e])) != 0) {
+                        ++e;
+                    }
+                }
+            }
+            const std::string literal = s.substr(k, e - k);
+            if (e &lt; n &amp;&amp; (s[e] == 'i' || s[e] == 'j') &amp;&amp; (e + 1 &gt;= n || !identChar(s[e + 1]))) {
+                out += "(" + literal + "*" + kImagUnit + ")";
+                k = e + 1;
+            } else {
+                out += literal;
+                k = e;
+            }
+            continue;
+        }
+        out += c;
+        ++k;
+    }
+    return out;
+}
+//=============================================================================
+// The elements of an evaluated array, row-major (as parseList reads them).
+std::vector&lt;double&gt;
+rowMajor(const Nelson::NFlow::ExprArray&amp; a)
+{
+    std::vector&lt;double&gt; out;
+    out.reserve(a.data.size());
+    for (std::size_t r = 0; r &lt; a.rows; ++r) {
+        for (std::size_t c = 0; c &lt; a.cols; ++c) {
+            out.push_back(a.data[r + c * a.rows]);
+        }
+    }
+    return out;
+}
+//=============================================================================
+// A text of real or complex values. The text is evaluated with the imaginary
+// unit set to 0, 1 and 2: the real part is the first value and the imaginary
+// part the difference with the second; the third checks that the unit appears
+// linearly (a list of complex literals, a variable times 1i...).
+bool
+complexText(const std::string&amp; text, const nflow::VarMap&amp; vars, std::vector&lt;Complex&gt;&amp; out,
+    std::string&amp; error)
+{
+    const std::string s = trimText(text);
+    std::string compact;
+    for (char c : s) {
+        if (c != ' ' &amp;&amp; c != '\t') {
+            compact += c;
+        }
+    }
+    if (compact.empty() || compact == "[]") {
+        return true;
+    }
+    const std::string marked = markImaginaryUnit(s, vars);
+    std::vector&lt;double&gt; f[3];
+    try {
+        nflow::VarMap v = vars;
+        for (int k = 0; k &lt; 3; ++k) {
+            v[kImagUnit] = static_cast&lt;double&gt;(k);
+            f[k] = rowMajor(Nelson::NFlow::evalExpressionArray(marked, v));
+        }
+    } catch (const std::exception&amp;) {
+        if (marked != s) {
+            error = "cannot evaluate '" + s + "'";
+            return false;
+        }
+        // A real list in one of the notations parseList also reads ("1 2 3").
+        for (double r : nflow::parseList(nflow::json(s), vars)) {
+            out.emplace_back(r, 0.0);
+        }
+        return true;
+    }
+    if (f[1].size() != f[0].size() || f[2].size() != f[0].size()) {
+        error = "cannot evaluate '" + s + "'";
+        return false;
+    }
+    for (size_t k = 0; k &lt; f[0].size(); ++k) {
+        const double re = f[0][k];
+        const double im = f[1][k] - f[0][k];
+        const double im2 = f[2][k] - f[0][k];
+        if (std::abs(im2 - 2.0 * im) &gt; 1e-9 * (1.0 + std::abs(im))) {
+            error = "'" + s + "': the imaginary unit must appear linearly";
+            return false;
+        }
+        out.emplace_back(re, im);
+    }
+    return true;
+}
+//=============================================================================
+// Real or complex values: a number, an array (of numbers, texts or arrays) or a
+// text.
+bool
+complexList(const nflow::json&amp; value, const nflow::VarMap&amp; vars, std::vector&lt;Complex&gt;&amp; out,
+    std::string&amp; error)
+{
+    if (value.is_null()) {
+        return true;
+    }
+    if (value.is_number()) {
+        out.emplace_back(value.get&lt;double&gt;(), 0.0);
+        return true;
+    }
+    if (value.is_string()) {
+        return complexText(value.get&lt;std::string&gt;(), vars, out, error);
+    }
+    if (value.is_array()) {
+        for (const auto&amp; v : value) {
+            if (!complexList(v, vars, out, error)) {
+                return false;
+            }
+        }
+        return true;
+    }
+    error = "invalid value " + value.dump();
+    return false;
+}
+//=============================================================================
+// The coefficients of prod(x - r), descending powers.
+std::vector&lt;Complex&gt;
+polyFromRoots(const std::vector&lt;Complex&gt;&amp; roots)
+{
+    std::vector&lt;Complex&gt; c { Complex(1.0, 0.0) };
+    for (const Complex&amp; r : roots) {
+        c.emplace_back(0.0, 0.0);
+        for (size_t k = c.size() - 1; k &gt; 0; --k) {
+            c[k] -= r * c[k - 1];
+        }
+    }
+    return c;
+}
+//=============================================================================
+// The real coefficients of prod(x - r); false when the roots are not closed
+// under conjugation (a coefficient keeps an imaginary part).
+bool
+realPolyFromRoots(const std::vector&lt;Complex&gt;&amp; roots, std::vector&lt;double&gt;&amp; out)
+{
+    const std::vector&lt;Complex&gt; c = polyFromRoots(roots);
+    double scale = 1.0;
+    for (const Complex&amp; v : c) {
+        scale = std::max(scale, std::abs(v));
+    }
+    out.clear();
+    for (const Complex&amp; v : c) {
+        if (std::abs(v.imag()) &gt; 1e-9 * scale) {
+            return false;
+        }
+        out.push_back(v.real());
+    }
+    return true;
+}
+//=============================================================================
+bool
+readRoots(const nflow::json&amp; params, const char* key, const char* fallback,
+    const nflow::VarMap&amp; vars, std::vector&lt;Complex&gt;&amp; roots, std::string&amp; error)
+{
+    const nflow::json value = (params.is_object() &amp;&amp; params.contains(key))
+        ? params[key]
+        : nflow::json(std::string(fallback));
+    std::string why;
+    if (!complexList(value, vars, roots, why)) {
+        error = std::string(key) + ": " + why;
+        return false;
+    }
+    for (const Complex&amp; r : roots) {
+        if (!std::isfinite(r.real()) || !std::isfinite(r.imag())) {
+            error = std::string(key) + " has a value that is not finite";
+            return false;
+        }
+    }
+    return true;
+}
+//=============================================================================
+} // namespace
+//=============================================================================
+bool
+nflow::zeroPolePolynomials(const json&amp; params, const VarMap&amp; vars, bool discrete,
+    std::vector&lt;double&gt;&amp; num, std::vector&lt;double&gt;&amp; den, std::string&amp; error)
+{
+    // The defaults of the de facto standard blocks.
+    std::vector&lt;Complex&gt; zeros, poles, gain;
+    if (!readRoots(params, "Zeros", "[1]", vars, zeros, error)
+        || !readRoots(params, "Poles", discrete ? "[0 0.5]" : "[0 -1]", vars, poles, error)
+        || !readRoots(params, nflow::kGain, "1", vars, gain, error)) {
+        return false;
+    }
+    if (gain.size() != 1 || gain[0].imag() != 0.0) {
+        error = "Gain must be one real value";
+        return false;
+    }
+    if (zeros.size() &gt; poles.size()) {
+        error = "has " + std::to_string(zeros.size()) + " zeros and " + std::to_string(poles.size())
+            + " poles: the transfer function is improper (more zeros than poles)";
+        return false;
+    }
+    std::vector&lt;double&gt; n, d;
+    if (!realPolyFromRoots(zeros, n)) {
+        error = "the complex Zeros must come in conjugate pairs";
+        return false;
+    }
+    if (!realPolyFromRoots(poles, d)) {
+        error = "the complex Poles must come in conjugate pairs";
+        return false;
+    }
+    for (double&amp; v : n) {
+        v *= gain[0].real();
+    }
+    num = std::move(n);
+    den = std::move(d);
+    return true;
+}
+//=============================================================================
+// Never runs: the structural pass has expanded the block into a TransferFcn.
+bool
+Nelson::NFlow::handleZeroPole(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+{
+    if (phase == Phase::INIT &amp;&amp; ctx.diag != nullptr) {
+        SimDiagnostic d;
+        d.code = "internal";
+        d.blockId = b.id;
+        d.message = "block '" + b.id
+            + "' (ZeroPole): not expanded into a TransferFcn (resolveDiagramStructure)";
+        d.time = ctx.t;
+        ctx.diag-&gt;fail(d);
+    }
+    return false;
+}
+//=============================================================================
+</code></pre></details>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../../nflow_blocks/continuous/TransferFcn.html">TransferFcn</a><a class="see-also-link" href="../../nflow_blocks/discrete/DiscreteZeroPole.html">DiscreteZeroPole</a><a class="see-also-link" href="../../nflow_blocks/continuous/StateSpace.html">StateSpace</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>version initiale</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

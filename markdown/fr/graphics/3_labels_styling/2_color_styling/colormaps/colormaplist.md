@@ -8,12 +8,12 @@ Fournit la liste des palettes de couleurs.
 
 ## 📤 Argument de sortie
 
-- colormaps - Vecteur de chaines des palettes de couleurs disponibles.
+- colormaps - Vecteur de chaînes des palettes de couleurs disponibles.
 
 ## 📄 Description
 
 
-<b>colormaplist</b> retourne les palettes de couleurs disponibles sous forme de tableau de chaines <b>m</b>-par-<b>1</b>.
+<b>colormaplist</b> retourne les palettes de couleurs disponibles sous forme de tableau de chaînes <b>m</b>-par-<b>1</b>.
 
 ## 💡 Exemple
 

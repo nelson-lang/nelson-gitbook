@@ -8,11 +8,11 @@ Personnaliser l'indexation par parenthèses d'une classe.
 
 ## 📥 Argument d'entrée
 
-- obj - objet d'une classe derivee de nelson.mixin.indexing.RedefinesParen.
+- obj - objet d'une classe dérivée de nelson.mixin.indexing.RedefinesParen.
 
 ## 📤 Argument de sortie
 
-- obj - objet prenant en charge une indexation par parentheses personnalisee.
+- obj - objet prenant en charge une indexation par parenthèses personnalisée.
 
 ## 📄 Description
 

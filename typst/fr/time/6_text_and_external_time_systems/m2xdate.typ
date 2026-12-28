@@ -2,7 +2,7 @@
 
 = m2xdate <time:6_text_and_external_time_systems.m2xdate>
 
-Convertit des dates serie Nelson en numeros de date serie tableur.
+Convertit des dates série Nelson en numéros de date série tableur.
 
 == Syntaxe
 
@@ -10,17 +10,17 @@ Convertit des dates serie Nelson en numeros de date serie tableur.
 
 == Argument d'entrée
 
-/ inputs: Valeurs datetime, numeros de date serie ou entrees compatibles date.
+/ inputs: Valeurs datetime, numéros de date série ou entrées compatibles date.
 
 == Argument de sortie
 
-/ output: Un tableau double de numeros de date serie tableur.
+/ output: Un tableau double de numéros de date série tableur.
 
 == Description
 
-Convertit des dates serie Nelson en numeros de date serie tableur.
+Convertit des dates série Nelson en numéros de date série tableur.
 
- m2xdate soustrait l origine tableur 1899-12-30 aux numeros de date serie Nelson.
+ m2xdate soustrait l origine tableur 1899-12-30 aux numéros de date série Nelson.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

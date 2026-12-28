@@ -1,14 +1,14 @@
-# deadZone
+# DeadZone
 
 
 <p align="center">
-<img src="deadZone.svg" width="192"/>
+<img src="DeadZone.svg" width="192"/>
 </p>
 Suppresses values inside a dead zone.
 
 ## 📝 Syntax
 
-- Block type: deadZone
+- Block type: DeadZone
 
 ## 📥 Input argument
 
@@ -27,7 +27,7 @@ Suppresses values inside a dead zone.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Nonlinear blocks | 
-| Type | <code>deadZone</code> | 
+| Type | <code>DeadZone</code> | 
 | Label | Dead Zone | 
 
   
@@ -58,8 +58,8 @@ Suppresses small input values inside a configured interval.
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>min</code> | -1 | 
-| <code>max</code> | 1 | 
+| <code>LowerValue</code> | -1 | 
+| <code>UpperValue</code> | 1 | 
 
  
 
@@ -67,14 +67,14 @@ Suppresses small input values inside a configured interval.
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>min</code> 
-- <code>max</code> 
+- <code>LowerValue</code> 
+- <code>UpperValue</code> 
 
 <b>Block Characteristics</b> 
 
 | Field | Value |
 | --- | --- |
-| Block type | deadZone | 
+| Block type | DeadZone | 
 | Family | Nonlinear blocks | 
 | Rendered size | 80 x 80 | 
 | Phases | ALGEBRAIC | 
@@ -87,10 +87,10 @@ These serialized keys are exposed by the block inspector.
 <b>Algorithms</b> 
 
 - Algebraic block. Requires the first input port. 
-- Inputs below min output u - min, inputs above max output u - max, and values inside the band output 0. 
+- Inputs below LowerValue output u - LowerValue, inputs above UpperValue output u - UpperValue, and values inside the band output 0. 
 
 <b>Equation or Rule</b> 
-$$y = 0\quad \mathrm{for}\quad min \le u \le max$$
+$$y = 0\quad \mathrm{for}\quad LowerValue \le u \le UpperValue$$
  
 
 <b>Extended Capabilities</b> 
@@ -104,13 +104,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/nonlinear/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/nonlinear/deadZone.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/nonlinear/DeadZone.cpp`
 
 
 
 ## 🔗 See also
 
-[saturation](../../nflow_blocks/nonlinear/saturation.md), [backlash](../../nflow_blocks/nonlinear/backlash.md).
+[Saturate](../../nflow_blocks/nonlinear/Saturate.md), [Backlash](../../nflow_blocks/nonlinear/Backlash.md).
 
 ## 🕔 History
 

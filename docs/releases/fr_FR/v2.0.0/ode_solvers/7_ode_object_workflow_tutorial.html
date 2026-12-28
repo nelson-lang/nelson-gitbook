@@ -19,50 +19,50 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">tutoriel objet edo</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Definir et resoudre des problemes EDO avec des objets.</div></div>
+<div class="section syntax-section"><div class="subtitle">Définir et résoudre des problèmes EDO avec des objets.</div></div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>La classe <b>ode</b> stocke une definition de probleme : equation, etat initial, parametres, evenements, matrice de masse, Jacobien et options de solveur.</p>
+    <p>La classe <b>ode</b> stocke une définition de problème : équation, état initial, paramètres, événements, matrice de masse, Jacobien et options de solveur.</p>
     <table style="width:100%">
   <tr>
-<th>Propriete</th>
-<th>Role</th>
+<th>Propriété</th>
+<th>Rôle</th>
 </tr>
   <tr>
 <td>
 <b>ODEFcn</b>, <b>InitialValue</b>
 </td>
-<td>Definit l'equation differentielle et l'etat initial.</td>
+<td>Définit l'équation différentielle et l'état initial.</td>
 </tr>
   <tr>
 <td>
 <b>Solver</b>, <b>SolverOptions</b>
 </td>
-<td>Selectionne la methode d'integration et ses options.</td>
+<td>Sélectionne la méthode d'intégration et ses options.</td>
 </tr>
   <tr>
 <td>
 <b>EventDefinition</b>, <b>MassMatrix</b>, <b>Jacobian</b>
 </td>
-<td>Ajoute evenements, matrice de masse ou jacobien.</td>
+<td>Ajoute événements, matrice de masse ou jacobien.</td>
 </tr>
   <tr>
 <td>
 <b>Sensitivity</b>, <b>DelayDefinition</b>
 </td>
-<td>Ajoute sensibilites ou retards quand le workflow choisi le permet.</td>
+<td>Ajoute sensibilités ou retards quand le workflow choisi le permet.</td>
 </tr>
 </table>
-    <p>Appelez <b>solve</b> pour obtenir un objet resultat, ou <b>solutionFcn</b> pour obtenir une fonction d'interpolation et l'objet de resultat.</p>
+    <p>Appelez <b>solve</b> pour obtenir un objet résultat, ou <b>solutionFcn</b> pour obtenir une fonction d'interpolation et l'objet de résultat.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Creer un objet probleme reutilisable.</div>
+<div class="example-title">Créer un objet problème reutilisable.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">problem = ode('ODEFcn', @(t,y,rate) -rate * y, ...
   'InitialValue', 1, 'Parameters', {2});

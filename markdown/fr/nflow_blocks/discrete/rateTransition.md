@@ -1,10 +1,10 @@
-# rateTransition
+# RateTransition
 
 Rééchantillonne un signal à son propre pas d'échantillonnage (bloqueur d'ordre zéro).
 
 ## 📝 Syntaxe
 
-- Type de bloc : rateTransition
+- Type de bloc : RateTransition
 
 ## 📥 Argument d'entrée
 
@@ -34,7 +34,7 @@ Le bloc échantillonne son entrée aux multiples de <code>OutPortSampleTime</cod
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | rateTransition | 
+| Type de bloc | RateTransition | 
 | Famille | Blocs discrets | 
 | Phases | INIT, OUTPUT, UPDATE | 
 
@@ -42,20 +42,20 @@ Le bloc échantillonne son entrée aux multiples de <code>OutPortSampleTime</cod
 
 <b>Extended Capabilities</b> 
 
-<b>Implementation Sources</b> 
+<b>Implémentation Sources</b> 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
 **Manifest:** `modules/nflow_blocks/libraries/discrete/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/discrete/rateTransition.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/discrete/RateTransition.cpp`
 
 
 
 ## 🔗 Voir aussi
 
-[unitDelay](../../nflow_blocks/discrete/unitDelay.md), [zoh](../../nflow_blocks/discrete/zoh.md).
+[UnitDelay](../../nflow_blocks/discrete/UnitDelay.md), [ZeroOrderHold](../../nflow_blocks/discrete/ZeroOrderHold.md).
 
 ## 🕔 Historique
 

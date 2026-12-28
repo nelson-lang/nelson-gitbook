@@ -1,0 +1,1588 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>UnitConversion</title>
+<link rel="stylesheet" href="../highlight.css">
+<link rel="stylesheet" href="../nelson_common.css">
+<script src="../nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">UnitConversion</span></div></div>
+<div class="section" style="text-align:center;"><img src="./UnitConversion.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<div class="section syntax-section"><div class="subtitle">Convertit un signal d'une unité dans une autre.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">Block type: UnitConversion
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">input ports</td>
+<td>1 port(s) d entrée déclare(s).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">output ports</td>
+<td>1 port(s) de sortie déclare(s).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>Convertit un signal d'une unité dans une autre.</p>
+    <table border="1">
+      
+        <tr>
+          <td>Module</td>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nflow_blocks</code>
+          </td>
+        </tr>
+        <tr>
+          <td>Bibliothèque</td>
+          <td>Blocs mathématiques</td>
+        </tr>
+        <tr>
+          <td>Type</td>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">UnitConversion</code>
+          </td>
+        </tr>
+        <tr>
+          <td>Libellé</td>
+          <td>Unit Conversion</td>
+        </tr>
+      
+    </table>
+    
+    <p>
+      <b>Description</b>
+    </p>
+    <p>Donne l'entrée, exprimée en <b>InputUnit</b>, en <b>OutputUnit</b>. Chaque unité est ramenée à un facteur et un décalage par rapport aux unités de base SI (kg, m, s, A, K, mol, cd) et au radian ; les deux unités doivent avoir les mêmes dimensions.</p>
+    <p>
+      <b>Ports</b>
+    </p>
+    <p>
+      <b>Entrée(s)</b>
+    </p>
+    <table border="1">
+      
+        <tr>
+          <th>Port</th>
+          <th>Rôle</th>
+          <th>Cote</th>
+          <th>Position</th>
+        </tr>
+      
+      
+        <tr>
+          <td>Port_1</td>
+          <td>Signal numérique lu par le bloc.</td>
+          <td>left</td>
+          <td>x=0, y=40</td>
+        </tr>
+      
+    </table>
+    <p>
+      <b>Sortie(s)</b>
+    </p>
+    <table border="1">
+      
+        <tr>
+          <th>Port</th>
+          <th>Rôle</th>
+          <th>Cote</th>
+          <th>Position</th>
+        </tr>
+      
+      
+        <tr>
+          <td>Port_1</td>
+          <td>Signal numérique produit par le bloc.</td>
+          <td>right</td>
+          <td>x=80, y=40</td>
+        </tr>
+      
+    </table>
+    <p>
+      <b>Paramètres</b>
+    </p>
+    <table border="1">
+      
+        <tr>
+          <th>Paramètre</th>
+          <th>Valeur par défaut</th>
+        </tr>
+      
+      
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">InputUnit</code>
+          </td>
+          <td>m</td>
+        </tr>
+        <tr>
+          <td>
+            <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">OutputUnit</code>
+          </td>
+          <td>mm</td>
+        </tr>
+      
+    </table>
+    <p>
+      <b>Clés de l inspecteur</b>
+    </p>
+    <p>Ces clés sérialisées sont exposées par l inspecteur du bloc.</p>
+    <ul>
+      <li>
+        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">InputUnit</code>
+      </li>
+      <li>
+        <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">OutputUnit</code>
+      </li>
+    </ul>
+    <p><b>Unités</b></p>
+    <p>Une unité est un produit de facteurs séparés par <b>.</b> ou <b>*</b> ; les facteurs placés après <b>/</b> sont au dénominateur, et un exposant entier suit un facteur (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">m/s2</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">kg.m2/s2</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">s^-1</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">km/h</code>). Un facteur est un symbole, éventuellement précédé d'un préfixe SI (Y Z E P T G M k h da d c m u n p f a z y).</p>
+    <p>Symboles : <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">1</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">%</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">g</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">t</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">lb</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">m</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">in</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">ft</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">mi</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">s</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">min</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">h</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">d</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">A</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">K</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">degC</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">degF</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">degR</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">mol</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">cd</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">rad</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">sr</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">deg</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">rev</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">rpm</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Hz</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">N</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">lbf</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Pa</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">bar</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">atm</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">psi</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">J</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Wh</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">eV</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">W</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">C</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">V</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">F</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Ohm</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">S</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Wb</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">T</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">H</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">l</code>, <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">L</code>.</p>
+    <p>Les décalages de <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">degC</code> et <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">degF</code> s'appliquent à une température absolue écrite seule ; dans une unité composée (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">degC/s</code>) l'unité est un écart et n'a pas de décalage. Des unités incompatibles ou inconnues arrêtent la simulation à l'initialisation.</p>
+    <p>
+      <b>Caractéristiques du bloc</b>
+    </p>
+    <table border="1">
+      
+        <tr>
+          <td>Type de bloc</td>
+          <td>UnitConversion</td>
+        </tr>
+        <tr>
+          <td>Famille</td>
+          <td>Blocs mathématiques</td>
+        </tr>
+        <tr>
+          <td>Taille graphique</td>
+          <td>80 x 80</td>
+        </tr>
+        <tr>
+          <td>Phases</td>
+          <td>INIT, ALGEBRAIC</td>
+        </tr>
+        <tr>
+          <td>Traversée directe</td>
+          <td>oui</td>
+        </tr>
+        <tr>
+          <td>État ou historique interne</td>
+          <td>non observé dans le code documente</td>
+        </tr>
+        <tr>
+          <td>Type de données signaux</td>
+          <td>valeurs numériques double</td>
+        </tr>
+      
+    </table>
+    <p>
+      <b>Algorithmes</b>
+    </p>
+    <ul>
+      <li>INIT résout les deux unités et arrête la simulation si une unité est inconnue ou si les unités sont incompatibles.</li>
+      <li>Bloc algébrique, élément par élément. Le premier port d'entrée est requis.</li>
+      <li>NFlow.ssp.import insère ce bloc pour les conversions d'unités des connexions SSP ; NFlow.ssp.export le réécrit comme conversion d'unité de la connexion.</li>
+    </ul>
+    <p>
+      <b>Équation ou règle</b>
+    </p>
+    <span class="math display">$$y = \frac{f_{in}}{f_{out}} u + \frac{o_{in} - o_{out}}{f_{out}}$$</span>
+    <p>
+      <b>Capacités et limites</b>
+    </p>
+    <p>La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.</p>
+    <p>
+      <b>Sources d implémentation</b>
+    </p>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/math/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
+  "id": "builtin.math",
+  "title": "Math",
+  "version": "1.0.0",
+  "format": "nflow-3",
+  "metadata": {
+    "author": "Allan CORNET",
+    "created": "2026-03-21",
+    "tool": "Nelson nflow"
+  },
+  "builtin": true,
+  "comment": "Basic math blocks",
+  "license": "LGPL-3.0",
+  "blocks": [
+    {
+      "type": "DotProduct",
+      "label": "Dot Product",
+      "icon": "DotProduct.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 50,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "image",
+        "src": "exports/DotProduct.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "crossProduct",
+      "label": "Cross Product",
+      "icon": "crossProduct.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 50,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "image",
+        "src": "exports/crossProduct.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Gain",
+      "label": "Gain",
+      "icon": "Gain.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Gain": 1
+      },
+      "paramSpecs": {
+        "Gain": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "math",
+        "formula": "{params.Gain}",
+        "mathGroupClass": "nf-gain-formula",
+        "textSize": "16px",
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "Sum",
+      "label": "Sum",
+      "icon": "Sum.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 20,
+      "height": 20,
+      "inputs": [
+        {
+          "x": -30,
+          "y": 10,
+          "side": "left",
+          "wireX": -10,
+          "wireY": 10
+        },
+        {
+          "x": 10,
+          "y": -30,
+          "side": "top",
+          "wireX": 10,
+          "wireY": -10
+        },
+        {
+          "x": 10,
+          "y": 50,
+          "side": "bottom",
+          "wireX": 10,
+          "wireY": 30
+        }
+      ],
+      "outputs": [
+        {
+          "x": 50,
+          "y": 10,
+          "side": "right",
+          "wireX": 30,
+          "wireY": 10
+        }
+      ],
+      "defaultParams": {
+        "Inputs": "+++"
+      },
+      "paramSpecs": {
+        "Inputs": {
+          "kind": "string",
+          "allowNumber": true
+        }
+      },
+      "render": {
+        "type": "math",
+        "formula": "\\oplus",
+        "mathGroupClass": "nf-sum-formula",
+        "textSize": "16px",
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "type": "Product",
+      "label": "Mult",
+      "icon": "Product.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 20,
+      "height": 20,
+      "inputs": [
+        {
+          "x": -30,
+          "y": 10,
+          "side": "left",
+          "wireX": -10,
+          "wireY": 10
+        },
+        {
+          "x": 10,
+          "y": -30,
+          "side": "top",
+          "wireX": 10,
+          "wireY": -10
+        },
+        {
+          "x": 10,
+          "y": 50,
+          "side": "bottom",
+          "wireX": 10,
+          "wireY": 30
+        }
+      ],
+      "outputs": [
+        {
+          "x": 50,
+          "y": 10,
+          "side": "right",
+          "wireX": 30,
+          "wireY": 10
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {
+        "Inputs": {
+          "kind": "string",
+          "allowNumber": true
+        },
+        "Multiplication": {
+          "kind": "enum",
+          "values": [
+            "Element-wise(.*)",
+            "Matrix(*)"
+          ]
+        }
+      },
+      "render": {
+        "type": "math",
+        "formula": "\\otimes",
+        "mathGroupClass": "nf-mult-formula",
+        "textSize": "16px",
+        "width": 20,
+        "height": 20
+      }
+    },
+    {
+      "type": "Abs",
+      "label": "Abs",
+      "icon": "Abs.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "math",
+        "formula": "|x|",
+        "mathGroupClass": "nf-abs-formula",
+        "textSize": "16px",
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Math",
+      "label": "Math Function",
+      "icon": "Math.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Function": "exp"
+      },
+      "paramSpecs": {
+        "Function": {
+          "kind": "enum",
+          "values": [
+            "exp",
+            "log",
+            "10^u",
+            "log10",
+            "magnitude^2",
+            "square",
+            "pow",
+            "conj",
+            "reciprocal",
+            "hypot",
+            "rem",
+            "mod"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Math.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Trigonometry",
+      "label": "Trigonometric Function",
+      "icon": "Trigonometry.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Function": "sin"
+      },
+      "paramSpecs": {
+        "Function": {
+          "kind": "enum",
+          "values": [
+            "sin",
+            "cos",
+            "tan",
+            "asin",
+            "acos",
+            "atan",
+            "sinh",
+            "cosh",
+            "tanh",
+            "asinh",
+            "acosh",
+            "atanh",
+            "atan2",
+            "sincos"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Trigonometry.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Rounding",
+      "label": "Rounding Function",
+      "icon": "Rounding.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Operator": "floor"
+      },
+      "paramSpecs": {
+        "Operator": {
+          "kind": "enum",
+          "values": [
+            "floor",
+            "ceil",
+            "round",
+            "fix"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Rounding.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Signum",
+      "label": "Sign",
+      "icon": "Signum.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "image",
+        "src": "exports/Signum.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Sqrt",
+      "label": "Sqrt",
+      "icon": "Sqrt.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Function": "sqrt"
+      },
+      "paramSpecs": {
+        "Function": {
+          "kind": "enum",
+          "values": [
+            "sqrt",
+            "signedSqrt",
+            "rSqrt"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Sqrt.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "UnaryMinus",
+      "label": "Negate",
+      "icon": "UnaryMinus.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {},
+      "render": {
+        "type": "image",
+        "src": "exports/UnaryMinus.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Bias",
+      "label": "Bias",
+      "icon": "Bias.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Bias": 1
+      },
+      "paramSpecs": {
+        "Bias": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Bias.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "UnitConversion",
+      "label": "Unit Conversion",
+      "icon": "UnitConversion.svg",
+      "phases": [
+        "INIT",
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "InputUnit": "m",
+        "OutputUnit": "mm"
+      },
+      "paramSpecs": {
+        "InputUnit": {
+          "kind": "string"
+        },
+        "OutputUnit": {
+          "kind": "string"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/UnitConversion.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "MinMax",
+      "label": "MinMax",
+      "icon": "MinMax.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Function": "min",
+        "Inputs": "1"
+      },
+      "paramSpecs": {
+        "Function": {
+          "kind": "enum",
+          "values": [
+            "min",
+            "max"
+          ]
+        },
+        "Inputs": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/MinMax.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "RealImagToComplex",
+      "label": "Re-Im to Complex",
+      "icon": "RealImagToComplex.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 60,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 60,
+          "y": 30,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {}
+    },
+    {
+      "type": "ComplexToRealImag",
+      "label": "Complex to Re-Im",
+      "icon": "ComplexToRealImag.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 60,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 60,
+          "y": 20,
+          "side": "right"
+        },
+        {
+          "x": 60,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {}
+    },
+    {
+      "type": "MagnitudeAngleToComplex",
+      "label": "Mag-Angle to Complex",
+      "icon": "MagnitudeAngleToComplex.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 60,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 60,
+          "y": 30,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {}
+    },
+    {
+      "type": "ComplexToMagnitudeAngle",
+      "label": "Complex to Mag-Angle",
+      "icon": "ComplexToMagnitudeAngle.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 60,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 60,
+          "y": 20,
+          "side": "right"
+        },
+        {
+          "x": 60,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {}
+    },
+    {
+      "type": "Polar2Cart",
+      "label": "Polar to Cartesian",
+      "icon": "Polar2Cart.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 60,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 60,
+          "y": 20,
+          "side": "right"
+        },
+        {
+          "x": 60,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {}
+    },
+    {
+      "type": "Cart2Polar",
+      "label": "Cartesian to Polar",
+      "icon": "Cart2Polar.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 60,
+      "height": 60,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 60,
+          "y": 20,
+          "side": "right"
+        },
+        {
+          "x": 60,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {},
+      "paramSpecs": {}
+    },
+    {
+      "type": "WrapToZero",
+      "label": "Wrap To Zero",
+      "icon": "WrapToZero.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Threshold": 255
+      },
+      "paramSpecs": {
+        "Threshold": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/WrapToZero.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "Polyval",
+      "label": "Polynomial",
+      "icon": "Polyval.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Coefficients": [
+          1,
+          0,
+          0
+        ]
+      },
+      "paramSpecs": {
+        "Coefficients": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Polyval.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    }
+  ]
+}
+</code></pre></details>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/math/UnitConversion.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+// Copyright (c) 2016-present Allan CORNET (Nelson)
+//=============================================================================
+// This file is part of Nelson.
+//=============================================================================
+// LICENCE_BLOCK_BEGIN
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// LICENCE_BLOCK_END
+//=============================================================================
+// Unit Conversion block: y = u expressed in OutputUnit when u is in InputUnit.
+// The units are resolved against a built-in table of SI units, prefixes and
+// common derived and non-SI units; compound units use '.', '*' and '/', with
+// integer exponents ("m/s2", "kg.m2/s2", "km/h", "N*m", "s^-1").
+//=============================================================================
+#include "SimEngineTypes.hpp"
+#include "BlockRegistry.hpp"
+#include "FieldNames.hpp"
+#include "NFlowBlockDescriptor.hpp"
+#include "NFlowCodegenTyped.hpp"
+#include "math_blocks.hpp"
+#include "NFlowUnits.hpp"
+#include &lt;cctype&gt;
+#include &lt;cmath&gt;
+#include &lt;cstring&gt;
+#include &lt;string&gt;
+#include &lt;unordered_map&gt;
+//=============================================================================
+namespace Nelson::NFlow {
+//=============================================================================
+namespace {
+    //=============================================================================
+    // Exponents of kg, m, s, A, K, mol, cd, rad.
+    constexpr int kDims = 8;
+    struct UnitValue
+    {
+        double factor = 1.0;
+        double offset = 0.0;
+        int exps[kDims] = { 0, 0, 0, 0, 0, 0, 0, 0 };
+        bool affine = false;
+    };
+    //=============================================================================
+    struct UnitSymbol
+    {
+        const char* name;
+        double factor;
+        double offset;
+        int exps[kDims];
+        bool prefixable;
+    };
+    //=============================================================================
+    constexpr double kPi = 3.14159265358979323846;
+    //=============================================================================
+    const UnitSymbol kSymbols[] = {
+        // name, factor, offset, {kg, m, s, A, K, mol, cd, rad}, prefixable
+        { "1", 1.0, 0.0, { 0, 0, 0, 0, 0, 0, 0, 0 }, false },
+        { "%", 0.01, 0.0, { 0, 0, 0, 0, 0, 0, 0, 0 }, false },
+        { "g", 1e-3, 0.0, { 1, 0, 0, 0, 0, 0, 0, 0 }, true },
+        { "t", 1e3, 0.0, { 1, 0, 0, 0, 0, 0, 0, 0 }, false },
+        { "lb", 0.45359237, 0.0, { 1, 0, 0, 0, 0, 0, 0, 0 }, false },
+        { "m", 1.0, 0.0, { 0, 1, 0, 0, 0, 0, 0, 0 }, true },
+        { "in", 0.0254, 0.0, { 0, 1, 0, 0, 0, 0, 0, 0 }, false },
+        { "ft", 0.3048, 0.0, { 0, 1, 0, 0, 0, 0, 0, 0 }, false },
+        { "mi", 1609.344, 0.0, { 0, 1, 0, 0, 0, 0, 0, 0 }, false },
+        { "s", 1.0, 0.0, { 0, 0, 1, 0, 0, 0, 0, 0 }, true },
+        { "min", 60.0, 0.0, { 0, 0, 1, 0, 0, 0, 0, 0 }, false },
+        { "h", 3600.0, 0.0, { 0, 0, 1, 0, 0, 0, 0, 0 }, false },
+        { "d", 86400.0, 0.0, { 0, 0, 1, 0, 0, 0, 0, 0 }, false },
+        { "A", 1.0, 0.0, { 0, 0, 0, 1, 0, 0, 0, 0 }, true },
+        { "K", 1.0, 0.0, { 0, 0, 0, 0, 1, 0, 0, 0 }, true },
+        { "degC", 1.0, 273.15, { 0, 0, 0, 0, 1, 0, 0, 0 }, false },
+        { "degF", 5.0 / 9.0, 459.67 * 5.0 / 9.0, { 0, 0, 0, 0, 1, 0, 0, 0 }, false },
+        { "degR", 5.0 / 9.0, 0.0, { 0, 0, 0, 0, 1, 0, 0, 0 }, false },
+        { "mol", 1.0, 0.0, { 0, 0, 0, 0, 0, 1, 0, 0 }, true },
+        { "cd", 1.0, 0.0, { 0, 0, 0, 0, 0, 0, 1, 0 }, true },
+        { "rad", 1.0, 0.0, { 0, 0, 0, 0, 0, 0, 0, 1 }, true },
+        { "sr", 1.0, 0.0, { 0, 0, 0, 0, 0, 0, 0, 2 }, true },
+        { "deg", kPi / 180.0, 0.0, { 0, 0, 0, 0, 0, 0, 0, 1 }, false },
+        { "rev", 2.0 * kPi, 0.0, { 0, 0, 0, 0, 0, 0, 0, 1 }, false },
+        { "rpm", 2.0 * kPi / 60.0, 0.0, { 0, 0, -1, 0, 0, 0, 0, 1 }, false },
+        { "Hz", 1.0, 0.0, { 0, 0, -1, 0, 0, 0, 0, 0 }, true },
+        { "N", 1.0, 0.0, { 1, 1, -2, 0, 0, 0, 0, 0 }, true },
+        { "lbf", 4.4482216152605, 0.0, { 1, 1, -2, 0, 0, 0, 0, 0 }, false },
+        { "Pa", 1.0, 0.0, { 1, -1, -2, 0, 0, 0, 0, 0 }, true },
+        { "bar", 1e5, 0.0, { 1, -1, -2, 0, 0, 0, 0, 0 }, true },
+        { "atm", 101325.0, 0.0, { 1, -1, -2, 0, 0, 0, 0, 0 }, false },
+        { "psi", 6894.757293168361, 0.0, { 1, -1, -2, 0, 0, 0, 0, 0 }, false },
+        { "J", 1.0, 0.0, { 1, 2, -2, 0, 0, 0, 0, 0 }, true },
+        { "Wh", 3600.0, 0.0, { 1, 2, -2, 0, 0, 0, 0, 0 }, true },
+        { "eV", 1.602176634e-19, 0.0, { 1, 2, -2, 0, 0, 0, 0, 0 }, true },
+        { "W", 1.0, 0.0, { 1, 2, -3, 0, 0, 0, 0, 0 }, true },
+        { "C", 1.0, 0.0, { 0, 0, 1, 1, 0, 0, 0, 0 }, true },
+        { "V", 1.0, 0.0, { 1, 2, -3, -1, 0, 0, 0, 0 }, true },
+        { "F", 1.0, 0.0, { -1, -2, 4, 2, 0, 0, 0, 0 }, true },
+        { "Ohm", 1.0, 0.0, { 1, 2, -3, -2, 0, 0, 0, 0 }, true },
+        { "S", 1.0, 0.0, { -1, -2, 3, 2, 0, 0, 0, 0 }, true },
+        { "Wb", 1.0, 0.0, { 1, 2, -2, -1, 0, 0, 0, 0 }, true },
+        { "T", 1.0, 0.0, { 1, 0, -2, -1, 0, 0, 0, 0 }, true },
+        { "H", 1.0, 0.0, { 1, 2, -2, -2, 0, 0, 0, 0 }, true },
+        { "l", 1e-3, 0.0, { 0, 3, 0, 0, 0, 0, 0, 0 }, true },
+        { "L", 1e-3, 0.0, { 0, 3, 0, 0, 0, 0, 0, 0 }, true },
+    };
+    //=============================================================================
+    struct UnitPrefix
+    {
+        const char* name;
+        double factor;
+    };
+    //=============================================================================
+    const UnitPrefix kPrefixes[]
+        = { { "da", 1e1 }, { "Y", 1e24 }, { "Z", 1e21 }, { "E", 1e18 }, { "P", 1e15 },
+              { "T", 1e12 }, { "G", 1e9 }, { "M", 1e6 }, { "k", 1e3 }, { "h", 1e2 }, { "d", 1e-1 },
+              { "c", 1e-2 }, { "m", 1e-3 }, { "u", 1e-6 }, { "\xC2\xB5", 1e-6 }, { "n", 1e-9 },
+              { "p", 1e-12 }, { "f", 1e-15 }, { "a", 1e-18 }, { "z", 1e-21 }, { "y", 1e-24 } };
+    //=============================================================================
+    const UnitSymbol*
+    findSymbol(const std::string&amp; name)
+    {
+        for (const auto&amp; s : kSymbols) {
+            if (name == s.name) {
+                return &amp;s;
+            }
+        }
+        return nullptr;
+    }
+    //=============================================================================
+    // One factor of a compound unit: [prefix]symbol[^][-]digits.
+    bool
+    parseFactor(const std::string&amp; token, int sign, UnitValue&amp; u, bool&amp; affineOk)
+    {
+        size_t end = token.size();
+        size_t k = end;
+        while (k &gt; 0 &amp;&amp; std::isdigit(static_cast&lt;unsigned char&gt;(token[k - 1]))) {
+            k--;
+        }
+        int exponent = 1;
+        std::string sym = token;
+        if (k &lt; end &amp;&amp; k &gt; 0) {
+            size_t start = k;
+            if (start &gt; 0 &amp;&amp; token[start - 1] == '-') {
+                start--;
+            }
+            if (start &gt; 0 &amp;&amp; token[start - 1] == '^') {
+                start--;
+            }
+            std::string expText = token.substr(start);
+            if (!expText.empty() &amp;&amp; expText[0] == '^') {
+                expText = expText.substr(1);
+            }
+            sym = token.substr(0, start);
+            if (sym.empty()) {
+                // A plain number such as "1".
+                sym = token;
+                exponent = 1;
+            } else {
+                exponent = std::stoi(expText);
+            }
+        }
+        if (exponent != 1 || sign != 1) {
+            affineOk = false;
+        }
+        const UnitSymbol* s = findSymbol(sym);
+        double prefix = 1.0;
+        if (s == nullptr) {
+            for (const auto&amp; p : kPrefixes) {
+                const size_t n = std::strlen(p.name);
+                if (sym.size() &gt; n &amp;&amp; sym.compare(0, n, p.name) == 0) {
+                    const UnitSymbol* base = findSymbol(sym.substr(n));
+                    if (base != nullptr &amp;&amp; base-&gt;prefixable) {
+                        s = base;
+                        prefix = p.factor;
+                        break;
+                    }
+                }
+            }
+        }
+        if (s == nullptr) {
+            return false;
+        }
+        const int e = exponent * sign;
+        u.factor *= std::pow(prefix * s-&gt;factor, e);
+        for (int i = 0; i &lt; kDims; i++) {
+            u.exps[i] += s-&gt;exps[i] * e;
+        }
+        if (s-&gt;offset != 0.0) {
+            u.offset = s-&gt;offset;
+            u.affine = true;
+        }
+        return true;
+    }
+    //=============================================================================
+    bool
+    parseUnit(const std::string&amp; text, UnitValue&amp; u)
+    {
+        u = UnitValue();
+        std::string t;
+        for (char c : text) {
+            if (c != ' ') {
+                t.push_back(c);
+            }
+        }
+        if (t.empty()) {
+            return true;
+        }
+        int sign = 1;
+        int nFactors = 0;
+        bool affineOk = true;
+        std::string token;
+        auto flush = [&amp;]() -&gt; bool {
+            if (token.empty()) {
+                return true;
+            }
+            nFactors++;
+            const bool ok = parseFactor(token, sign, u, affineOk);
+            token.clear();
+            return ok;
+        };
+        for (char c : t) {
+            if (c == '.' || c == '*' || c == '/') {
+                if (!flush()) {
+                    return false;
+                }
+                if (c == '/') {
+                    sign = -1;
+                }
+            } else {
+                token.push_back(c);
+            }
+        }
+        if (!flush()) {
+            return false;
+        }
+        if (u.affine &amp;&amp; (nFactors &gt; 1 || !affineOk)) {
+            // An offset only applies to an absolute temperature on its own.
+            u.offset = 0.0;
+            u.affine = false;
+        }
+        return true;
+    }
+    //=============================================================================
+    struct Conversion
+    {
+        bool ok = false;
+        std::string message;
+        double gain = 1.0;
+        double bias = 0.0;
+    };
+    //=============================================================================
+    Conversion
+    resolveConversion(const std::string&amp; from, const std::string&amp; to)
+    {
+        thread_local std::unordered_map&lt;std::string, Conversion&gt; cache;
+        const std::string key = from + "\x1f" + to;
+        auto it = cache.find(key);
+        if (it != cache.end()) {
+            return it-&gt;second;
+        }
+        Conversion c;
+        UnitValue a, b;
+        if (!parseUnit(from, a)) {
+            c.message = "unknown unit '" + from + "'";
+        } else if (!parseUnit(to, b)) {
+            c.message = "unknown unit '" + to + "'";
+        } else {
+            bool same = true;
+            for (int i = 0; i &lt; kDims; i++) {
+                same = same &amp;&amp; (a.exps[i] == b.exps[i]);
+            }
+            if (!same) {
+                c.message = "units '" + from + "' and '" + to + "' are not compatible";
+            } else {
+                // SI value = factor * v + offset.
+                c.ok = true;
+                c.gain = a.factor / b.factor;
+                c.bias = (a.offset - b.offset) / b.factor;
+            }
+        }
+        cache[key] = c;
+        return c;
+    }
+    //=============================================================================
+} // namespace
+//=============================================================================
+bool
+unitConversionFactors(const std::string&amp; from, const std::string&amp; to, double&amp; gain, double&amp; bias,
+    std::string&amp; message)
+{
+    const Conversion c = resolveConversion(from, to);
+    gain = c.gain;
+    bias = c.bias;
+    message = c.message;
+    return c.ok;
+}
+//=============================================================================
+bool
+handleUnitConversion(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+{
+    nflow::BlockDescriptor bd(b, ctx.variables);
+    const std::string from = bd.paramStr("InputUnit", "");
+    const std::string to = bd.paramStr("OutputUnit", "");
+    const Conversion c = resolveConversion(from, to);
+    if (phase == Phase::INIT) {
+        if (!c.ok &amp;&amp; ctx.diag) {
+            SimDiagnostic d;
+            d.code = "unit_conversion_invalid";
+            d.blockId = b.id;
+            d.message = std::string("block '") + b.id + "' (UnitConversion): " + c.message + ".";
+            d.time = ctx.t;
+            ctx.diag-&gt;fail(d);
+        }
+        return false;
+    }
+    if (phase != Phase::ALGEBRAIC || !c.ok) {
+        return false;
+    }
+    if (!hasInput(ctx, b.nid, 0)) {
+        return false;
+    }
+    SigView u = getInputSig(ctx, b.nid, 0);
+    const double gain = c.gain;
+    const double bias = c.bias;
+    return emitElementwise(ctx, b.nid, [&amp;](int i) { return gain * sigAt(u, i) + bias; });
+}
+//=============================================================================
+} // namespace Nelson::NFlow
+//=============================================================================
+</code></pre></details>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../../nflow_blocks/math/Gain.html">Gain</a><a class="see-also-link" href="../../nflow_blocks/math/Bias.html">Bias</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.1.0</td>
+<td>initial version</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

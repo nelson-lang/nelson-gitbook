@@ -13,7 +13,7 @@ Plus grand entier consécutif représentable en virgule flottante.
 
 == Argument d'entrée
 
-/ V: une variable double ou single.
+/ V: un tableau dont la classe, la complexité et le caractère creux sont repris par le résultat.
 
 == Argument de sortie
 
@@ -22,6 +22,8 @@ Plus grand entier consécutif représentable en virgule flottante.
 == Description
 
 #strong[flintmax]; renvoie le plus grand entier consécutif représentable au format virgule flottante.
+
+ #strong[flintmax('like', V)]; renvoie la valeur pour la classe de #strong[V]; ; un #strong[V]; complexe ou creux donne un résultat complexe ou creux.
 
 
 == Exemple
@@ -44,6 +46,7 @@ flintmax('single')
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
+  [2.0.0], ['like' conserve la complexité et le caractère creux du prototype.],
 )
 
 // Auteur: Allan CORNET

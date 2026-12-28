@@ -2,7 +2,7 @@
 
 = asserts.finite <assert_functions:asserts.finite>
 
-Verifie que chaque entree numerique est finie.
+Vérifie que chaque entrée numérique est finie.
 
 == Syntaxe
 
@@ -11,18 +11,18 @@ Verifie que chaque entree numerique est finie.
 
 == Argument d'entrée
 
-/ value: Scalaire ou tableau numerique ou logique.
+/ value: Scalaire ou tableau numérique ou logique.
 
 == Argument de sortie
 
-/ res: true si l'assertion reussit, false sinon.
-/ msg: message d'echec de l'assertion, vide en cas de succes.
+/ res: true si l'assertion réussit, false sinon.
+/ msg: message d'échec de l'assertion, vide en cas de succès.
 
 == Description
 
-L'assertion reussit lorsque chaque entree est finie.
+L'assertion réussit lorsque chaque entrée est finie.
 
- NaN, Inf et -Inf font echouer cette assertion.
+ NaN, Inf et -Inf font échouer cette assertion.
 
 
 == Exemples

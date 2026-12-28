@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">classdef tutorial</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Tutoriel classdef pas a pas.</div></div>
+<div class="section syntax-section"><div class="subtitle">Tutoriel classdef pas à pas.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -34,26 +34,26 @@ classdef MyClass &lt; handle &amp; nelson.mixin.Copyable
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      Un fichier <b>classdef</b> definit un modele de classe. Le fichier contient une seule definition de classe et son nom doit correspondre au nom de la classe.</p>
+      Un fichier <b>classdef</b> définit un modèle de classe. Le fichier contient une seule définition de classe et son nom doit correspondre au nom de la classe.</p>
     <p>
-      Une definition de classe peut contenir des blocs <b>properties</b>, <b>methods</b>, <b>events</b> et <b>enumeration</b>. Les proprietes stockent l'etat de l'objet. Les methodes implementent le comportement. Les evenements et les ecouteurs sont utiles pour les classes handle qui notifient d'autres parties du code.</p>
+      Une définition de classe peut contenir des blocs <b>properties</b>, <b>methods</b>, <b>events</b> et <b>enumeration</b>. Les propriétés stockent l'état de l'objet. Les méthodes implémentent le comportement. Les événements et les écouteurs sont utiles pour les classes handle qui notifient d'autres parties du code.</p>
     <p>
-      Les classes valeur copient leurs donnees lors d'une affectation. Les classes handle heritent de <b>handle</b> et utilisent une semantique de reference: deux variables peuvent designer le meme objet.</p>
+      Les classes valeur copient leurs données lors d'une affectation. Les classes handle héritent de <b>handle</b> et utilisent une sémantique de référence: deux variables peuvent désigner le même objet.</p>
     <p>
-      Nelson fournit aussi des classes mixin legeres sous <b>nelson.mixin</b>. <b>nelson.mixin.Copyable</b> ajoute une methode <b>copy</b> superficielle pour les classes handle. <b>nelson.mixin.CustomDisplay</b> redirige l'affichage scalaire vers une methode protegee <b>displayScalarObject</b> quand la classe la definit.</p>
+      Nelson fournit aussi des classes mixin légères sous <b>nelson.mixin</b>. <b>nelson.mixin.Copyable</b> ajoute une méthode <b>copy</b> superficielle pour les classes handle. <b>nelson.mixin.CustomDisplay</b> redirige l'affichage scalaire vers une méthode protégée <b>displayScalarObject</b> quand la classe la définit.</p>
     <p>
-      Les declarations de proprietes peuvent inclure une valeur par defaut, une validation de taille et de type, et des fonctions de validation. Les methodes d'acces nommees <b>get.PropertyName</b> et <b>set.PropertyName</b> implementent l'acces calcule ou valide aux proprietes. Les proprietes <b>Dependent</b> ne sont pas stockees; les proprietes <b>Transient</b> ne sont pas persistees; les proprietes handle <b>NonCopyable</b> sont reinitialisees par le mixin de copie.</p>
+      Les déclarations de propriétés peuvent inclure une valeur par défaut, une validation de taille et de type, et des fonctions de validation. Les méthodes d'accès nommées <b>get.PropertyName</b> et <b>set.PropertyName</b> implémentent l'accès calcule ou valide aux propriétés. Les propriétés <b>Dependent</b> ne sont pas stockées; les propriétés <b>Transient</b> ne sont pas persistées; les propriétés handle <b>NonCopyable</b> sont réinitialisées par le mixin de copie.</p>
     <p>
-      La methode statique generee <b>ClassName.empty(...)</b> cree des tableaux vides types. L'expansion indexee initialise les elements manquants de classes valeur avec les valeurs par defaut et les elements manquants de classes handle avec des handles par defaut distincts.</p>
+      La méthode statique générée <b>ClassName.empty(...)</b> crée des tableaux vides types. L'expansion indexée initialise les éléments manquants de classes valeur avec les valeurs par défaut et les éléments manquants de classes handle avec des handles par défaut distincts.</p>
     <p>
-      <b>saveObjectImpl</b> et <b>loadObjectImpl</b> statique personnalisent la persistance. Pour les tableaux non vides, ces methodes s'executent element par element. Les tableaux vides conservent leur type et leur taille sans appeler les hooks scalaires, et les tableaux de handles sont verifies avant l'execution des hooks de sauvegarde afin de detecter les elements invalides.</p>
+      <b>saveObjectImpl</b> et <b>loadObjectImpl</b> statique personnalisent la persistance. Pour les tableaux non vides, ces méthodes s'exécutent élément par élément. Les tableaux vides conservent leur type et leur taille sans appeler les hooks scalaires, et les tableaux de handles sont vérifiés avant l'exécution des hooks de sauvegarde afin de détecter les éléments invalides.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Creer une premiere classe valeur dans un fichier nomme MyClass.m.</div>
+<div class="example-title">Créer une première classe valeur dans un fichier nomme MyClass.m.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">classdef MyClass
   properties
@@ -75,7 +75,7 @@ disp(a.Value)</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser un stockage prive et une propriete dependante.</div>
+<div class="example-title">Utiliser un stockage privé et une propriété dépendante.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">classdef Person
   properties (Access = private)
@@ -110,7 +110,7 @@ p.Age</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Heriter d'une superclasse et appeler son constructeur et sa methode.</div>
+<div class="example-title">Hériter d'une superclasse et appeler son constructeur et sa méthode.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">classdef Vehicle
   properties
@@ -156,7 +156,7 @@ c.start();</code></pre>
 </div>
 </div>
 <div class="example">
-<div class="example-title">Utiliser la semantique de reference des handles.</div>
+<div class="example-title">Utiliser la sémantique de référence des handles.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">classdef Counter &lt; handle
   properties
@@ -242,7 +242,7 @@ p</code></pre>
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>tutoriel classdef ajoute</td>
+<td>tutoriel classdef ajouté</td>
 </tr>
 </table>
 </div>

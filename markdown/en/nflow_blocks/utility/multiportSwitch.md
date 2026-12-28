@@ -1,10 +1,10 @@
-# multiportSwitch
+# MultiPortSwitch
 
 Routes one of several data inputs to the output, selected by a control input.
 
 ## 📝 Syntax
 
-- Block type: multiportSwitch
+- Block type: MultiPortSwitch
 
 ## 📥 Input argument
 
@@ -23,7 +23,7 @@ Routes one of several data inputs to the output, selected by a control input.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Utility | 
-| Type | <code>multiportSwitch</code> | 
+| Type | <code>MultiPortSwitch</code> | 
 | Label | Multiport Switch | 
 
  
@@ -41,13 +41,13 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/routing/multiportSwitch.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/routing/MultiPortSwitch.cpp`
 
 
 
 ## 🔗 See also
 
-[mux](../../nflow_blocks/utility/mux.md).
+[Mux](../../nflow_blocks/utility/Mux.md).
 
 ## 🕔 History
 

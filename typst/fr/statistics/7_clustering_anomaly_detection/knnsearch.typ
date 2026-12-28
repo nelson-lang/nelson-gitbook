@@ -12,7 +12,7 @@ Trouver les k plus proches voisins.
 
 == Description
 
-#strong[knnsearch]; trouve les lignes de #strong[X]; les plus proches de chaque ligne de requete de #strong[Y]; avec une recherche exhaustive native.
+#strong[knnsearch]; trouve les lignes de #strong[X]; les plus proches de chaque ligne de requête de #strong[Y]; avec une recherche exhaustive native.
 
  Les options prises en charge incluent K, Distance, IncludeTies, NSMethod, SortIndices, P, Scale, Cov, BucketSize et CacheSize. Quand IncludeTies vaut true, les sorties sont des tableaux de cellules.
 

@@ -13,11 +13,11 @@ Minimum, en ignorant les valeurs NaN.
 
 == Description
 
-#strong[nanmin]; renvoie le minimum apres suppression des valeurs #strong[NaN]; ; une tranche uniquement composee de #strong[NaN]; donne #strong[NaN];.
+#strong[nanmin]; renvoie le minimum après suppression des valeurs #strong[NaN]; ; une tranche uniquement composée de #strong[NaN]; donne #strong[NaN];.
 
- #strong[nanmin(X, Y)]; renvoie le minimum element par element de #strong[X]; et #strong[Y];, en ignorant les #strong[NaN];.
+ #strong[nanmin(X, Y)]; renvoie le minimum élément par élément de #strong[X]; et #strong[Y];, en ignorant les #strong[NaN];.
 
- La deuxieme sortie optionnelle #strong[idx]; contient les indices des minima. Equivalent a #strong[min(X, ..., 'omitnan')];.
+ La deuxième sortie optionnelle #strong[idx]; contient les indices des minima. Équivalent à #strong[min(X, ..., 'omitnan')];.
 
 
 == Exemple

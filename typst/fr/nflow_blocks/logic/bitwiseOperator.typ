@@ -1,51 +1,51 @@
 #import "../nelson_help.typ": *
 
-= bitwiseOperator <nflow_blocks:logic.bitwiseOperator>
+= BitwiseOperator <nflow_blocks:logic.BitwiseOperator>
 
 
-#block-icon(image("bitwiseOperator.svg"))
+#block-icon(image("BitwiseOperator.svg"))
 
-AND\/OR\/XOR\/NAND\/NOR\/NOT bit-a-bit de l entree avec un BitMask constant.
+AND\/OR\/XOR\/NAND\/NOR\/NOT bit-a-bit de l entrée avec un BitMask constant.
 
 == Syntaxe
 
-- #raw("Type de bloc : bitwiseOperator");
+- #raw("Type de bloc : BitwiseOperator");
 
 == Argument d'entrée
 
-/ ports d entree: 1 port(s) d entree declare(s).
+/ ports d'entrée: 1 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ ports de sortie: 1 port(s) de sortie declare(s).
+/ ports de sortie: 1 port(s) de sortie déclare(s).
 
 == Description
 
-AND\/OR\/XOR\/NAND\/NOR\/NOT bit-a-bit de l entree avec un BitMask constant.
+AND\/OR\/XOR\/NAND\/NOR\/NOT bit-a-bit de l entrée avec un BitMask constant.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Logique \/ Operations sur les bits], 
-  [Type], [#raw("bitwiseOperator");], 
-  [Libelle], [Bitwise Operator], 
+  [Bibliothèque], [Logique \/ Opérations sur les bits], 
+  [Type], [#raw("BitwiseOperator");], 
+  [Libellé], [Bitwise Operator], 
 )
   #strong[Description];
 
- Reinterprete l'entree (entiere) comme un entier non signe sur #raw("NumBits"); bits et applique l'#raw("Operation"); bit-a-bit choisie avec le #raw("BitMask"); constant. NOT ignore le masque. Le resultat est re-masque sur #raw("NumBits"); bits et renvoye en double. Element par element.
+ Réinterprète l'entrée (entière) comme un entier non signe sur #raw("NumBits"); bits et applique l'#raw("Operation"); bit-a-bit choisie avec le #raw("BitMask"); constant. NOT ignore le masque. Le résultat est re-masque sur #raw("NumBits"); bits et renvoye en double. Élément par élément.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [gauche], [x\=0, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [gauche], [x\=0, y\=40], 
 )
  #strong[Sortie(s)];
 
@@ -53,44 +53,44 @@ AND\/OR\/XOR\/NAND\/NOR\/NOT bit-a-bit de l entree avec un BitMask constant.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [droite], [x\=90, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [droite], [x\=90, y\=40], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
+  table.header([Paramètre], [Valeur par défaut], ),
   [#raw("Operation");], [AND], 
   [#raw("BitMask");], [0], 
   [#raw("NumBits");], [32], 
 )
- #strong[Caracteristiques du bloc];
+ #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [bitwiseOperator], 
-  [Famille], [Logique \/ Operations sur les bits], 
+  [Type de bloc], [BitwiseOperator], 
+  [Famille], [Logique \/ Opérations sur les bits], 
   [Taille rendue], [90 x 80], 
   [Phases], [ALGEBRAIC], 
-  [Etat interne ou historique], [non], 
-  [Type de donnees du signal], [valeurs numeriques double], 
+  [État interne ou historique], [non], 
+  [Type de données du signal], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- ALGEBRAIC : x \= (uint)round(u) & fullmask ; out \= op(x, BitMask) & fullmask, avec fullmask \= 2^NumBits - 1. #strong[Equation ou regle];
+- ALGEBRAIC : x \= (uint)round(u) & fullmask ; out \= op(x, BitMask) & fullmask, avec fullmask \= 2^NumBits - 1. #strong[Équation ou règle];
 
- #latex("y = (u \\star \\text{BitMask}) \\,\\&\\, (2^{\\text{NumBits}}-1)"); #strong[Capacites etendues];
+ #latex("y = (u \\star \\text{BitMask}) \\,\\&\\, (2^{\\text{NumBits}}-1)"); #strong[Capacités étendues];
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -98,7 +98,7 @@ AND\/OR\/XOR\/NAND\/NOR\/NOT bit-a-bit de l entree avec un BitMask constant.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/logic/bitwiseOperator.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/logic/BitwiseOperator.cpp", title: "Runtime")
 
 
 == Exemple
@@ -106,7 +106,7 @@ AND\/OR\/XOR\/NAND\/NOR\/NOT bit-a-bit de l entree avec un BitMask constant.
 ET de 12 (1100) avec le masque 10 (1010) sur 8 bits donne 8 (1000).
 
 ``````matlab
-d.blocks={ struct('id','c','type','constant','inputs',0,'outputs',1,'params',struct('Value',12)), struct('id','b','type','bitwiseOperator','inputs',1,'outputs',1,'params',struct('Operation','AND','BitMask',10,'NumBits',8)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','c','type','Constant','inputs',0,'outputs',1,'params',struct('Value',12)), struct('id','b','type','BitwiseOperator','inputs',1,'outputs',1,'params',struct('Operation','AND','BitMask',10,'NumBits',8)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','c','to','b','fromIndex',0,'toIndex',0), struct('from','b','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -115,7 +115,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == Voir aussi
 
-#nlink(<nflow_blocks:logic.bitSet>)[bitSet];, #nlink(<nflow_blocks:logic.bitClear>)[bitClear];, #nlink(<nflow_blocks:logic.extractBits>)[extractBits];, #nlink(<nflow_blocks:logic.shiftArithmetic>)[shiftArithmetic];.
+#nlink(<nflow_blocks:logic.BitSet>)[BitSet];, #nlink(<nflow_blocks:logic.BitClear>)[BitClear];, #nlink(<nflow_blocks:logic.ExtractBits>)[ExtractBits];, #nlink(<nflow_blocks:logic.ArithShift>)[ArithShift];.
 
 == Historique
 

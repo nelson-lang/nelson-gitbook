@@ -15,7 +15,9 @@ Loads a file selected from a dialog box.
 ## 📄 Description
 
 
-uiopen asks for a file and loads it into the caller workspace using the existing load behavior.
+uiopen asks for a file and loads it into the caller workspace using the existing load behavior. 
+
+An <b>.m</b> file opens in the editor. An <b>.nflow</b> model, or a file whose extension has a model importer registered with <b>NFlow.registerImporter</b> (for example an <b>.ssp</b> archive), opens in the nflow editor through <b>open\_system</b>. Other model file formats (<b>.slx</b>, <b>.mdl</b>) without an importer are refused with an error.
 
 ## 💡 Examples
 
@@ -45,6 +47,7 @@ uiopen()
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 2.0.0   | Updated dialog API help. |
+| 2.0.0   | .nflow models and the files of registered model importers open through open_system. |
 
 <!--
 ## 👤 Author

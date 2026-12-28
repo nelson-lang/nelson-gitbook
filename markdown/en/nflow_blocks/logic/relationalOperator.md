@@ -1,14 +1,14 @@
-# relationalOperator
+# RelationalOperator
 
 
 <p align="center">
-<img src="relationalOperator.svg" width="192"/>
+<img src="RelationalOperator.svg" width="192"/>
 </p>
 Compares two input signals.
 
 ## 📝 Syntax
 
-- Block type: relationalOperator
+- Block type: RelationalOperator
 
 ## 📥 Input argument
 
@@ -27,14 +27,14 @@ Compares two input signals.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Logic blocks | 
-| Type | <code>relationalOperator</code> | 
+| Type | <code>RelationalOperator</code> | 
 | Label | Relational | 
 
   
 
 <b>Description</b> 
 
-Compares two input signals and outputs 1 when the comparison is true, otherwise 0. 
+Compares two input signals and outputs 1 when <code>u1 Operator u2</code> is true, otherwise 0. 
 
 <b>Ports</b> 
 
@@ -59,7 +59,7 @@ Compares two input signals and outputs 1 when the comparison is true, otherwise 
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>operator</code> | ge | 
+| <code>Operator</code> | >= | 
 
  
 
@@ -67,13 +67,13 @@ Compares two input signals and outputs 1 when the comparison is true, otherwise 
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>operator</code> 
+- <code>Operator</code> 
 
 <b>Block Characteristics</b> 
 
 | Field | Value |
 | --- | --- |
-| Block type | relationalOperator | 
+| Block type | RelationalOperator | 
 | Family | Logic blocks | 
 | Rendered size | 100 x 80 | 
 | Phases | ALGEBRAIC | 
@@ -86,11 +86,12 @@ These serialized keys are exposed by the block inspector.
 <b>Algorithms</b> 
 
 - Algebraic block. Requires input 1. 
-- Supported operators are ge, gt, and ne; unknown values fall back to ge. 
+- <code>Operator</code> is one of <code>==</code>, <code>~=</code>, <code><</code>, <code><=</code>, <code>>=</code> and <code>></code>; <code>~=</code> is the inequality. 
+- Any other value is refused before a simulation, before a code generation and by NFlow.validate, with an error that names the expected value (see block\_names). 
 - Input 2 defaults to 0 when unconnected. 
 
 <b>Equation or Rule</b> 
-$$y = \operatorname{compare}(u_1,\,u_2,\,operator)$$
+$$y = \begin{cases} 1, & u_1 \;\mathrm{Operator}\; u_2 \\ 0, & \mathrm{otherwise} \end{cases} \qquad \mathrm{Operator} \in \{=\!=,\; \neq,\; <,\; \le,\; \ge,\; >\}$$
  
 
 <b>Extended Capabilities</b> 
@@ -104,19 +105,20 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/logic/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/logic/relationalOperator.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/logic/RelationalOperator.cpp`
 
 
 
 ## 🔗 See also
 
-[compareToConstant](../../nflow_blocks/logic/compareToConstant.md), [compareToZero](../../nflow_blocks/logic/compareToZero.md), [switch](../../nflow_blocks/utility/switch.md).
+[CompareToConstant](../../nflow_blocks/logic/CompareToConstant.md), [CompareToZero](../../nflow_blocks/logic/CompareToZero.md), [Switch](../../nflow_blocks/utility/Switch.md).
 
 ## 🕔 History
 
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | parameter values of the de facto standard: ==, ~=, <, <=, >=, > |
 
 <!--
 ## 👤 Author

@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">nelson.unittest.discover</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Decouvrir les fichiers de test et retourner une suite structuree.</div></div>
+<div class="section syntax-section"><div class="subtitle">Découvrir les fichiers de test et retourner une suite structurée.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -42,7 +42,7 @@ suite = nelson.unittest.discover(targets, Name, Value)
 </tr>
 <tr>
 <td class="param-name">Name, Value</td>
-<td>option de selection <b>Kind</b>.</td>
+<td>option de sélection <b>Kind</b>.</td>
 </tr>
 </table>
 </div>
@@ -56,7 +56,7 @@ suite = nelson.unittest.discover(targets, Name, Value)
 </tr>
 <tr>
 <td class="param-name">suite</td>
-<td>structure TestSuite contenant les entrees TestCase decouvertes.</td>
+<td>structure TestSuite contenant les entrées TestCase découvertes.</td>
 </tr>
 </table>
 </div>
@@ -65,7 +65,7 @@ suite = nelson.unittest.discover(targets, Name, Value)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p><b>nelson.unittest.discover</b> trouve les fichiers <b>test_*.m</b>, <b>bug_*.m</b> et <b>bench_*.m</b>.</p>
-    <p>La decouverte relit les tags des fichiers a chaque appel et renseigne les champs TestCase stables comme
+    <p>La découverte relit les tags des fichiers à chaque appel et renseigne les champs TestCase stables comme
       id, module, file, name, kind, tags, mode, resources, timeout et weight.</p>
     <p>Pour un module externe, le champ module provient du manifeste module.json et la racine est
       repérée par le fichier etc/startup.m englobant. Les installations versionnées, les dossiers

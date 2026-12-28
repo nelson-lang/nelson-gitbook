@@ -2,7 +2,7 @@
 
 = pca <statistics:8_dimension_reduction_feature_selection.pca>
 
-Analyse en composantes principales de donnees brutes.
+Analyse en composantes principales de données brutes.
 
 == Syntaxe
 
@@ -13,9 +13,9 @@ Analyse en composantes principales de donnees brutes.
 
 == Description
 
-#strong[pca]; calcule les coefficients des composantes principales pour une matrice numerique dont les lignes sont les observations et les colonnes les variables.
+#strong[pca]; calcule les coefficients des composantes principales pour une matrice numérique dont les lignes sont les observations et les colonnes les variables.
 
- Les arguments nom-valeur incluent Algorithm, Centered, Economy, NumComponents, Rows, Weights et VariableWeights. Le calcul principal utilise une decomposition native en valeurs singulieres ou en valeurs propres.
+ Les arguments nom-valeur incluent Algorithm, Centered, Economy, NumComponents, Rows, Weights et VariableWeights. Le calcul principal utilise une décomposition native en valeurs singulières ou en valeurs propres.
 
 
 == Exemple

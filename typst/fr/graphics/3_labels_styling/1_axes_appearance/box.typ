@@ -14,18 +14,18 @@ Afficher ou masquer le contour d'un objet graphique.
 
 == Argument d'entrée
 
-/ visibility: Visibilite du contour : 'on', 'off', true, false, 1 ou 0.
-/ target: Objet cible avec une propriete Box, comme des axes, une legende ou une colorbar.
+/ visibility: Visibilité du contour : 'on', 'off', true, false, 1 ou 0.
+/ target: Objet cible avec une propriété Box, comme des axes, une légende ou une colorbar.
 
 == Description
 
-#strong[box()]; active ou desactive le contour des axes courants.
+#strong[box()]; active ou désactive le contour des axes courants.
 
  #strong[box('on')]; affiche le contour des axes courants.
 
  #strong[box('off')]; masque le contour des axes courants.
 
- #strong[box(target, ...)]; modifie le contour de la cible specifiee au lieu des axes courants.
+ #strong[box(target, ...)]; modifie le contour de la cible spécifiée au lieu des axes courants.
 
 
 == Exemple

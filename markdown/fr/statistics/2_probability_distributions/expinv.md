@@ -1,6 +1,6 @@
 # expinv
 
-Fonction de repartition inverse exponentielle
+Fonction de répartition inverse exponentielle
 
 ## 📝 Syntaxe
 
@@ -9,17 +9,17 @@ Fonction de repartition inverse exponentielle
 
 ## 📥 Argument d'entrée
 
-- p - tableau numerique reel de probabilites.
-- mu - moyenne positive, 1 par defaut.
+- p - tableau numérique réel de probabilités.
+- mu - moyenne positive, 1 par défaut.
 
 ## 📤 Argument de sortie
 
-- x - valeurs inverses de queue inferieure exponentielle.
+- x - valeurs inversés de queue inférieure exponentielle.
 
 ## 📄 Description
 
 
-<b>expinv</b> calcule les probabilites inverses de queue inferieure exponentielle.
+<b>expinv</b> calcule les probabilités inversés de queue inférieure exponentielle.
 
 ## 💡 Exemple
 

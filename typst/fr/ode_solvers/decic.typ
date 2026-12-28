@@ -2,7 +2,7 @@
 
 = decic <ode_solvers:decic>
 
-Calcule des conditions initiales coherentes pour les EDO implicites.
+Calcule des conditions initiales cohérentes pour les EDO implicites.
 
 == Syntaxe
 
@@ -11,16 +11,16 @@ Calcule des conditions initiales coherentes pour les EDO implicites.
 
 == Description
 
-#strong[decic]; ajuste les composantes libres de #strong[y0]; et #strong[yp0]; afin que le residu #strong[odefun(t0,y0,yp0)]; soit petit. Les composantes marquees par #strong[fixed\_y0]; et #strong[fixed\_yp0]; restent fixes.
+#strong[decic]; ajuste les composantes libres de #strong[y0]; et #strong[yp0]; afin que le résidu #strong[odefun(t0,y0,yp0)]; soit petit. Les composantes marquées par #strong[fixed\_y0]; et #strong[fixed\_yp0]; restent fixes.
 
  
 
 #table(
   columns: 2,
-  [Element], [Details], 
-  [Forme du probleme], [Residuel totalement implicite #strong[F(t,y,yp) \= 0];.], 
-  [Composantes fixes], [#strong[fixed\_y0]; et #strong[fixed\_yp0]; marquent les valeurs a conserver.], 
-  [Sorties], [Conditions initiales coherentes #strong[y0mod]; et #strong[yp0mod];.], 
+  [Élément], [Détails], 
+  [Forme du problème], [Résiduel totalement implicite #strong[F(t,y,yp) \= 0];.], 
+  [Composantes fixes], [#strong[fixed\_y0]; et #strong[fixed\_yp0]; marquent les valeurs à conserver.], 
+  [Sorties], [Conditions initiales cohérentes #strong[y0mod]; et #strong[yp0mod];.], 
   [Utilise avec], [#strong[ode15i]; ou un objet #strong[ode]; de type totalement implicite.], 
 )
 

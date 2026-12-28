@@ -2,7 +2,7 @@
 
 = fitrsvm <statistics:5_regression.fitrsvm>
 
-Ajuste un modele de regression par machine a vecteurs de support.
+Ajuste un modèle de régression par machine a vecteurs de support.
 
 == Syntaxe
 
@@ -12,7 +12,7 @@ Ajuste un modele de regression par machine a vecteurs de support.
 
 == Description
 
-#strong[fitrsvm]; cree un objet #strong[RegressionSVM]; a partir de predicteurs numeriques #strong[X]; et de la reponse numerique #strong[Y];.
+#strong[fitrsvm]; crée un objet #strong[RegressionSVM]; à partir de prédicteurs numériques #strong[X]; et de la réponse numérique #strong[Y];.
 
  Les arguments nom-valeur incluent #strong[KernelFunction];, #strong[KernelScale];, #strong[PolynomialOrder];, #strong[BoxConstraint];, #strong[Epsilon];, #strong[Standardize];, #strong[PredictorNames]; et #strong[ResponseName];. Les noyaux pris en charge sont #strong[linear];, #strong[gaussian];, #strong[rbf]; et #strong[polynomial];.
 

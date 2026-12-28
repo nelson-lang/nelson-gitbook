@@ -8,18 +8,18 @@ Retourne la liste des constantes netCDF connues.
 
 ## 📥 Argument d'entrée
 
-- none - Cette fonction ne requiert aucun argument d'entree.
+- none - Cette fonction ne requiert aucun argument d'entrée.
 
 ## 📤 Argument de sortie
 
-- names - Liste de noms retournee par la bibliotheque netCDF.
+- names - Liste de noms retournée par la bibliothèque netCDF.
 
 ## 📄 Description
 
 
-netcdf.getConstantNames expose une operation bas niveau de la bibliotheque netCDF. 
+netcdf.getConstantNames expose une opération bas niveau de la bibliothèque netCDF. 
 
-Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 ## 💡 Exemple
 

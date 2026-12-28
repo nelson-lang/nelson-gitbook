@@ -5,7 +5,7 @@
 
 #block-icon(image("VariableCapacitor.svg"))
 
-Condensateur dont la capacite C est definie par un signal (formulation exacte en charge Q).
+Condensateur dont la capacité C est définie par un signal (formulation exacte en charge Q).
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Condensateur dont la capacite C est definie par un signal (formulation exacte en
 
 == Argument d'entrée
 
-/ broches physiques: 2 broche(s) physique(s) non orientee(s) ; 1 entree(s) signal.
+/ broches physiques: 2 broche(s) physique(s) non orientée(s) ; 1 entrée(s) signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Condensateur dont la capacite C est definie par un signal (formulation exacte en
 
 == Description
 
-Composant acausal (Electrique (acausal)). Condensateur dont la capacite C est definie par un signal (formulation exacte en charge Q).
+Composant acausal (Électrique (acausal)). Condensateur dont la capacité C est définie par un signal (formulation exacte en charge Q).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Electrique (acausal)], 
+  [Bibliothèque], [Électrique (acausal)], 
   [Type], [#raw("VariableCapacitor");], 
-  [Libelle], [VariableCapacitor], 
-  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [VariableCapacitor], 
+  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

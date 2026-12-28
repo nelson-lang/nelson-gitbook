@@ -8,19 +8,19 @@ Le module Dictionnaire fournit des outils pour travailler avec des paires clé-v
 
  Ce module permet un stockage, une récupération et une manipulation efficaces des données indexées par des clés uniques, ce qui le rend adapté aux tableaux associatifs, recherches et gestion dynamique des données.
 
- Les variables dictionnaire peuvent etre conservees dans des fichiers MAT et NH5, et les dictionnaires peuvent etre echanges comme fichiers JSON avec readdictionary et writedictionary.
+ Les variables dictionnaire peuvent être conservées dans des fichiers MAT et NH5, et les dictionnaires peuvent être échanges comme fichiers JSON avec readdictionary et writedictionary.
 
 == Functions
 
 - #nlink(<dictionary:configureDictionary>)[configureDictionary]: Génère un dictionnaire avec des types définis pour les clés et les valeurs.
-- #nlink(<dictionary:containers_Map>)[containers.Map]: Objet qui associe des cles uniques a des valeurs.
+- #nlink(<dictionary:containers_Map>)[containers.Map]: Objet qui associe des clés uniques a des valeurs.
 - #nlink(<dictionary:dictionary>)[dictionary]: Objet qui associe des clés uniques à des valeurs.
 - #nlink(<dictionary:disp>)[disp]: Affiche un dictionnaire.
 - #nlink(<dictionary:entries>)[entries]: Paires clé-valeur du dictionnaire.
 - #nlink(<dictionary:insert>)[insert]: Ajouter des entrées à un dictionnaire.
 - #nlink(<dictionary:isConfigured>)[isConfigured]: Vérifie si le dictionnaire a des types assignés aux clés et aux valeurs.
 - #nlink(<dictionary:isKey>)[isKey]: Vérifie si le dictionnaire contient la clé
-- #nlink(<dictionary:isequal>)[isequal]: Determine si des dictionnaires sont egaux.
+- #nlink(<dictionary:isequal>)[isequal]: Détermine si des dictionnaires sont égaux.
 - #nlink(<dictionary:keyHash>)[keyHash]: Créer un code de hachage pour une clé de dictionnaire.
 - #nlink(<dictionary:keyMatch>)[keyMatch]: Vérifie si deux clés de dictionnaire sont identiques.
 - #nlink(<dictionary:keys>)[keys]: Clés du dictionnaire.
@@ -30,7 +30,7 @@ Le module Dictionnaire fournit des outils pour travailler avec des paires clé-v
 - #nlink(<dictionary:remove>)[remove]: Supprimer des entrées du dictionnaire.
 - #nlink(<dictionary:types>)[types]: Types des clés et valeurs du dictionnaire.
 - #nlink(<dictionary:values>)[values]: Valeurs du dictionnaire.
-- #nlink(<dictionary:writedictionary>)[writedictionary]: Ecrit un dictionnaire dans un fichier.
+- #nlink(<dictionary:writedictionary>)[writedictionary]: Écrit un dictionnaire dans un fichier.
 
 
 #nested[

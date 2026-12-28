@@ -4,7 +4,7 @@
 <p align="center">
 <img src="PlanarRelativeTorque.svg" width="72"/>
 </p>
-Couple d actionneur : +tau sur le corps au repere a, -tau sur le corps au repere b (entraine une liaison).
+Couple d actionneur : +tau sur le corps au repère a, -tau sur le corps au repère b (entraîne une liaison).
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Couple d actionneur : +tau sur le corps au repere a, -tau sur le corps au repere
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 2 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+- broches physiques - 2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ Couple d actionneur : +tau sur le corps au repere a, -tau sur le corps au repere
 ## 📄 Description
 
 
-Composant acausal (Planaire (acausal)). Couple d actionneur : +tau sur le corps au repere a, -tau sur le corps au repere b (entraine une liaison). 
+Composant acausal (Planaire (acausal)). Couple d actionneur : +tau sur le corps au repère a, -tau sur le corps au repère b (entraîne une liaison). 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Planaire (acausal) | 
+| Bibliothèque | Planaire (acausal) | 
 | Type | <code>PlanarRelativeTorque</code> | 
-| Libelle | PlanarRelativeTorque | 
-| Solveur | Abaisse vers <code>planarMechanicalIsland</code>. Solveur de reference <code>dae</code> (algebro-differentiel) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | PlanarRelativeTorque | 
+| Solveur | Abaisse vers <code>planarMechanicalIsland</code>. Solveur de référence <code>dae</code> (algébro-différentiel) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_planar/library.json`
  

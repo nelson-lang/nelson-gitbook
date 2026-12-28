@@ -49,5 +49,6 @@ It also includes classdef reflection, event, listener, dynamic property, weak re
 - [properties](properties.md) - Returns public property names for an object or class.
 - [remove](remove.md) - Remove entries from an object.
 - [set](set.md) - Set a property value of an handle object.
+- [setProperties](setProperties.md) - Set property values from constructor arguments.
 - [superclasses](superclasses.md) - Names of the superclasses of a class.
 

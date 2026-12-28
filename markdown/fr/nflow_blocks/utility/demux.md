@@ -1,114 +1,114 @@
-# demux
+# Demux
 
 
 <p align="center">
-<img src="demux.svg" width="192"/>
+<img src="Demux.svg" width="192"/>
 </p>
-Route une entree vers plusieurs ports de sortie.
+Route une entrée vers plusieurs ports de sortie.
 
 ## 📝 Syntaxe
 
-- Block type: demux
+- Block type: Demux
 
 ## 📥 Argument d'entrée
 
-- input ports - 1 port(s) d entree declare(s).
+- input ports - 1 port(s) d entrée déclare(s).
 
 ## 📤 Argument de sortie
 
-- output ports - 2 port(s) de sortie declare(s).
+- output ports - 2 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
 
-Route une entree vers plusieurs ports de sortie. 
+Route une entrée vers plusieurs ports de sortie. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs utilitaires | 
-| Type | <code>demux</code> | 
-| Libelle | Demux | 
+| Bibliothèque | Blocs utilitaires | 
+| Type | <code>Demux</code> | 
+| Libellé | Demux | 
 
   
 
 <b>Description</b> 
 
-Route une entree vers plusieurs ports de sortie. 
+Route une entrée vers plusieurs ports de sortie. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique lu par le bloc. | left | x=0, y=20 | 
+| Port\_1 | Signal numérique lu par le bloc. | left | x=0, y=20 | 
 
  
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | right | x=8, y=10 | 
-| Port\_2 | Signal numerique produit par le bloc. | right | x=8, y=30 | 
+| Port\_1 | Signal numérique produit par le bloc. | right | x=8, y=10 | 
+| Port\_2 | Signal numérique produit par le bloc. | right | x=8, y=30 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
-| <code>outputs</code> | 2 | 
+| <code>Outputs</code> | 2 | 
 
  
 
-<b>Cles de l inspecteur</b> 
+<b>Clés de l inspecteur</b> 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
-- <code>outputs</code> 
+- <code>Outputs</code> 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | demux | 
+| Type de bloc | Demux | 
 | Famille | Blocs utilitaires | 
 | Taille graphique | 8 x 40 | 
 | Phases | OUTPUT | 
-| Traversee directe | voir Algorithmes | 
-| Etat ou historique interne | non observe dans le code documente | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | voir Algorithmes | 
+| État ou historique interne | non observé dans le code documente | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- Le manifest controle le nombre de sorties. 
-- Le bloc est un utilitaire de routage de graphe plutot qu une transformation numerique avec etat. 
+- Le manifest contrôle le nombre de sorties. 
+- Le bloc est un utilitaire de routage de graphe plutôt qu une transformation numérique avec état. 
 
-<b>Equation ou regle</b> 
+<b>Équation ou règle</b> 
 $$y_i = u$$
  
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/utility/library.json`
  
 
-Runtime: registre de famille, chemin UI ou codegen; aucun fichier runtime natif dedie trouve.
+Runtime: registre de famille, chemin UI ou codegen; aucun fichier runtime natif dédie trouvé.
 
 
 ## 🔗 Voir aussi
 
-[mux](../../nflow_blocks/utility/mux.md), [subsystem](../../nflow_blocks/utility/subsystem.md).
+[Mux](../../nflow_blocks/utility/Mux.md), [SubSystem](../../nflow_blocks/utility/SubSystem.md).
 
 ## 🕔 Historique
 

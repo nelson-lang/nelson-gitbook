@@ -2,7 +2,7 @@
 
 = ridge <statistics:5_regression.ridge>
 
-Regression ridge.
+Régression ridge.
 
 == Syntaxe
 
@@ -11,9 +11,9 @@ Regression ridge.
 
 == Description
 
-#strong[ridge]; retourne les coefficients de modeles de regression ridge du vecteur reponse #strong[y]; sur la matrice de predicteurs #strong[X];.
+#strong[ridge]; retourne les coefficients de modèles de régression ridge du vecteur réponse #strong[y]; sur la matrice de prédicteurs #strong[X];.
 
- Les predicteurs sont centres et reduits avant l'ajustement. Si #strong[scaled]; vaut #strong[0];, les coefficients sont ramenes a l'echelle d'origine des predicteurs et une ligne d'interception est incluse.
+ Les prédicteurs sont centrés et réduits avant l'ajustement. Si #strong[scaled]; vaut #strong[0];, les coefficients sont ramenés à l'échelle d'origine des prédicteurs et une ligne d'interception est incluse.
 
 
 == Exemple

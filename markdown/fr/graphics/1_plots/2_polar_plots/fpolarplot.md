@@ -1,6 +1,6 @@
 # fpolarplot
 
-Trace une fonction en coordonnees polaires.
+Trace une fonction en coordonnées polaires.
 
 ## 📝 Syntaxe
 
@@ -18,9 +18,9 @@ Trace une fonction en coordonnees polaires.
 ## 📄 Description
 
 
-<b>fpolarplot</b> echantillonne une fonction sur un intervalle d'angles et trace les rayons obtenus en coordonnees polaires. L'objet retourne est un <b>functionline</b>. 
+<b>fpolarplot</b> échantillonne une fonction sur un intervalle d'angles et trace les rayons obtenus en coordonnées polaires. L'objet retourne est un <b>functionline</b>. 
 
-Les paires nom-valeur peuvent definir les proprietes de ligne et les proprietes de functionline comme <b>MeshDensity</b>.
+Les paires nom-valeur peuvent définir les propriétés de ligne et les propriétés de functionline comme <b>MeshDensity</b>.
 
 ## 💡 Exemple
 

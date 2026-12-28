@@ -2,7 +2,7 @@
 
 = digitsPattern <string:4_patterns.digitsPattern>
 
-Motif pour les caracteres numeriques.
+Motif pour les caractères numériques.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Motif pour les caracteres numeriques.
 
 == Description
 
-#strong[digitsPattern]; Motif pour les caracteres numeriques.
+#strong[digitsPattern]; Motif pour les caractères numériques.
 
 
 == Exemple

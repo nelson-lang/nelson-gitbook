@@ -3,6 +3,7 @@
 - Image Processing functions
   - Image Basics
     - Image Types and Color
+      - #nlink(<image_processing:1_image_basics.1_image_types_color.getrangefromclass>)[getrangefromclass]
       - #nlink(<image_processing:1_image_basics.1_image_types_color.hsv2rgb>)[hsv2rgb]
       - #nlink(<image_processing:1_image_basics.1_image_types_color.im2double>)[im2double]
       - #nlink(<image_processing:1_image_basics.1_image_types_color.im2gray>)[im2gray]

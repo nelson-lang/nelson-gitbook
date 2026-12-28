@@ -2,7 +2,7 @@
 
 = asFewOfPattern <string:4_patterns.asFewOfPattern>
 
-Repete le motif le moins de fois possible.
+Répète le motif le moins de fois possible.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Repete le motif le moins de fois possible.
 
 == Description
 
-#strong[asFewOfPattern]; Repete le motif le moins de fois possible.
+#strong[asFewOfPattern]; Répète le motif le moins de fois possible.
 
 
 == Exemple

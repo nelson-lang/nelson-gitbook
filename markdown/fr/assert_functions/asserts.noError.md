@@ -1,6 +1,6 @@
 # asserts.noError
 
-Verifie qu'une commande se termine sans erreur.
+Vérifie qu'une commande se termine sans erreur.
 
 ## 📝 Syntaxe
 
@@ -9,19 +9,19 @@ Verifie qu'une commande se termine sans erreur.
 
 ## 📥 Argument d'entrée
 
-- command - Commande texte evaluee dans le contexte courant.
+- command - Commande texte évaluée dans le contexte courant.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsque l'evaluation de la commande ne leve pas d'erreur. 
+L'assertion réussit lorsque l'évaluation de la commande ne lève pas d'erreur. 
 
-Avec sorties, les erreurs inattendues sont retournees comme echecs d'assertion au lieu d'etre levees directement.
+Avec sorties, les erreurs inattendues sont retournées comme échecs d'assertion au lieu d'être levées directement.
 
 ## 💡 Exemples
 

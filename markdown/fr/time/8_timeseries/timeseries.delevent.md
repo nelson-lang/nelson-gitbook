@@ -1,6 +1,6 @@
 # timeseries.delevent
 
-Supprime un evenement d'un objet timeseries.
+Supprime un événement d'un objet timeseries.
 
 ## 📝 Syntaxe
 
@@ -8,17 +8,17 @@ Supprime un evenement d'un objet timeseries.
 
 ## 📥 Argument d'entrée
 
-- ts - Objet timeseries en entree.
-- eventName - Nom de l'evenement a supprimer.
+- ts - Objet timeseries en entrée.
+- eventName - Nom de l'événement à supprimer.
 
 ## 📤 Argument de sortie
 
-- tsOut - Objet timeseries en sortie avec l'evenement supprime.
+- tsOut - Objet timeseries en sortie avec l'événement supprimé.
 
 ## 📄 Description
 
 
-<b>delevent</b> Supprime de la liste Events les evenements nommes correspondants.
+<b>delevent</b> Supprime de la liste Events les événements nommés correspondants.
 
 ## 💡 Exemple
 

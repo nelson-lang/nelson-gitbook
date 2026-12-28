@@ -2,7 +2,7 @@
 
 = poissinv <statistics:2_probability_distributions.poissinv>
 
-Fonction de repartition inverse de Poisson
+Fonction de répartition inverse de Poisson
 
 == Syntaxe
 
@@ -10,16 +10,16 @@ Fonction de repartition inverse de Poisson
 
 == Argument d'entrée
 
-/ y: tableau numerique reel de probabilites.
-/ lambda: parametre de taux non negatif.
+/ y: tableau numérique réel de probabilités.
+/ lambda: paramètre de taux non négatif.
 
 == Argument de sortie
 
-/ x: plus petites valeurs entieres dont les probabilites cumulees sont au moins y.
+/ x: plus petites valeurs entières dont les probabilités cumulées sont au moins y.
 
 == Description
 
-#strong[poissinv]; calcule les probabilites inverses de queue inferieure de Poisson.
+#strong[poissinv]; calcule les probabilités inversés de queue inférieure de Poisson.
 
 
 == Exemple

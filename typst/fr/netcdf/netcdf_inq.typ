@@ -2,7 +2,7 @@
 
 = netcdf.inq <netcdf:netcdf_inq>
 
-Retourne des informations generales sur un fichier netCDF.
+Retourne des informations générales sur un fichier netCDF.
 
 == Syntaxe
 
@@ -10,19 +10,19 @@ Retourne des informations generales sur un fichier netCDF.
 
 == Argument d'entrée
 
-/ ncid: Identifiant numerique d'un fichier ou groupe netCDF ouvert.
-/ filename: Chemin du fichier netCDF a creer, ouvrir ou modifier.
-/ mode: Mode numerique construit avec les constantes netCDF lorsque necessaire.
+/ ncid: Identifiant numérique d'un fichier ou groupe netCDF ouvert.
+/ filename: Chemin du fichier netCDF à créer, ouvrir ou modifier.
+/ mode: Mode numérique construit avec les constantes netCDF lorsque nécessaire.
 
 == Argument de sortie
 
-/ \[numdims, numvars, numglobalatts, unlimdimid\]: Valeur retournee par la syntaxe indiquee ci-dessus.
+/ \[numdims, numvars, numglobalatts, unlimdimid\]: Valeur retournée par la syntaxe indiquée ci-dessus.
 
 == Description
 
-netcdf.inq expose une operation bas niveau de la bibliotheque netCDF.
+netcdf.inq expose une opération bas niveau de la bibliothèque netCDF.
 
- Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+ Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 
 == Exemple

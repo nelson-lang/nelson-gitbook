@@ -10,9 +10,9 @@ Le module Validators fournit des outils pour appliquer des contraintes et vérif
 
 == Functions
 
-- #nlink(<validators:inputParser>)[inputParser]: Analyse et verifie les entrees de fonction.
+- #nlink(<validators:inputParser>)[inputParser]: Analyse et vérifie les entrées de fonction.
 - #nlink(<validators:mustBeA>)[mustBeA]: Vérifie que la valeur d'entrée appartient à l'une des classes spécifiées.
-- #nlink(<validators:mustBeBetween>)[mustBeBetween]: Valide que tous les elements sont compris dans une plage specifiee.
+- #nlink(<validators:mustBeBetween>)[mustBeBetween]: Valide que tous les éléments sont compris dans une plage spécifiée.
 - #nlink(<validators:mustBeColumn>)[mustBeColumn]: Vérifie que la valeur est un vecteur colonne ou renvoie une erreur.
 - #nlink(<validators:mustBeFile>)[mustBeFile]: Vérifie que le chemin d'entrée correspond à un fichier.
 - #nlink(<validators:mustBeFinite>)[mustBeFinite]: Vérifie que la valeur est finie ou renvoie une erreur.
@@ -42,7 +42,7 @@ Le module Validators fournit des outils pour appliquer des contraintes et vérif
 - #nlink(<validators:mustBePositive>)[mustBePositive]: Vérifie que la valeur est positive ou renvoie une erreur.
 - #nlink(<validators:mustBeReal>)[mustBeReal]: Vérifie que la valeur est réelle.
 - #nlink(<validators:mustBeRow>)[mustBeRow]: Vérifie que la valeur est un vecteur ligne ou renvoie une erreur.
-- #nlink(<validators:mustBeScalar>)[mustBeScalar]: Verifie que la valeur est un scalaire, sinon renvoie une erreur.
+- #nlink(<validators:mustBeScalar>)[mustBeScalar]: Vérifie que la valeur est un scalaire, sinon renvoie une erreur.
 - #nlink(<validators:mustBeScalarOrEmpty>)[mustBeScalarOrEmpty]: Vérifie que la valeur est scalaire ou vide, sinon renvoie une erreur.
 - #nlink(<validators:mustBeSorted>)[mustBeSorted]: Vérifie que les éléments d'un tableau sont triés ou signale une erreur.
 - #nlink(<validators:mustBeSparse>)[mustBeSparse]: Vérifie que la valeur est une matrice creuse (sparse) ou renvoie une erreur.
@@ -51,9 +51,9 @@ Le module Validators fournit des outils pour appliquer des contraintes et vérif
 - #nlink(<validators:mustBeUnderlyingType>)[mustBeUnderlyingType]: Valide que la valeur a un type sous-jacent spécifié
 - #nlink(<validators:mustBeValidVariableName>)[mustBeValidVariableName]: Vérifie que la valeur est un nom de variable valide sinon renvoie une erreur.
 - #nlink(<validators:mustBeVector>)[mustBeVector]: Vérifie que la valeur est un vecteur ou renvoie une erreur.
-- #nlink(<validators:mustBeVectorOrEmpty>)[mustBeVectorOrEmpty]: Verifie que la valeur est un vecteur ou vide, sinon renvoie une erreur.
-- #nlink(<validators:validateattributes>)[validateattributes]: Verifie les classes et attributs demandes pour un tableau.
-- #nlink(<validators:validatestring>)[validatestring]: Verifie qu'un texte correspond a une valeur autorisee.
+- #nlink(<validators:mustBeVectorOrEmpty>)[mustBeVectorOrEmpty]: Vérifie que la valeur est un vecteur ou vide, sinon renvoie une erreur.
+- #nlink(<validators:validateattributes>)[validateattributes]: Vérifie les classes et attributs demandes pour un tableau.
+- #nlink(<validators:validatestring>)[validatestring]: Vérifie qu'un texte correspond à une valeur autorisée.
 
 
 #nested[

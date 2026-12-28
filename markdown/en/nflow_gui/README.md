@@ -26,5 +26,5 @@ NFlow is currently released as **1.0.0-beta.1**: it is functional and tested, bu
 - [nflow_solvers](nflow_solvers.md) - Choosing how a diagram is integrated (solver selection).
 - [nflow_wire_editing](nflow_wire_editing.md) - Wire routing and editing in the nflow editor.
 - [nflow_workspace](nflow_workspace.md) - Using the nflow editor workspace.
-- [open_system](open_system.md) - Open the nflow editor on a model, a model file, or an SSP archive.
+- [open_system](open_system.md) - Open the nflow editor on a model, a model file, or a file that an importer converts to a model.
 

@@ -23,6 +23,7 @@ This module enables flexible manipulation of data structures and numerical array
 - [bitget](bitget.md) - Get selected bits.
 - [bitor](bitor.md) - Bit-wise OR
 - [bitset](bitset.md) - Set bit at a specified position.
+- [bitshift](bitshift.md) - Shift bits by a given number of places.
 - [bitxor](bitxor.md) - Bit-wise XOR
 - [cat](cat.md) - Concatenate arrays.
 - [colon](colon.md) - colon operator ':'.

@@ -2,7 +2,7 @@
 
 = netcdf.endDef <netcdf:netcdf_endDef>
 
-Termine le mode definition d'un fichier netCDF.
+Termine le mode définition d'un fichier netCDF.
 
 == Syntaxe
 
@@ -10,9 +10,9 @@ Termine le mode definition d'un fichier netCDF.
 
 == Argument d'entrée
 
-/ ncid: Identifiant numerique d'un fichier ou groupe netCDF ouvert.
-/ filename: Chemin du fichier netCDF a creer, ouvrir ou modifier.
-/ mode: Mode numerique construit avec les constantes netCDF lorsque necessaire.
+/ ncid: Identifiant numérique d'un fichier ou groupe netCDF ouvert.
+/ filename: Chemin du fichier netCDF à créer, ouvrir ou modifier.
+/ mode: Mode numérique construit avec les constantes netCDF lorsque nécessaire.
 
 == Argument de sortie
 
@@ -20,9 +20,9 @@ Termine le mode definition d'un fichier netCDF.
 
 == Description
 
-netcdf.endDef expose une operation bas niveau de la bibliotheque netCDF.
+netcdf.endDef expose une opération bas niveau de la bibliothèque netCDF.
 
- Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+ Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 
 == Exemple

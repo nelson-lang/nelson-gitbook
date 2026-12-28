@@ -27,9 +27,9 @@ Construire un modèle par script, puis le disposer.
 
 ```matlab
 new_system('demo');
-add_block('nflow/source/sine', 'demo/S');
-add_block('nflow/math/gain', 'demo/G1', 'Gain', 2);
-add_block('nflow/math/gain', 'demo/G2', 'Gain', 3);
+add_block('nflow/source/Sin', 'demo/S');
+add_block('nflow/math/Gain', 'demo/G1', 'Gain', 2);
+add_block('nflow/math/Gain', 'demo/G2', 'Gain', 3);
 add_line('demo', 'S/1', 'G1/1');
 add_line('demo', 'S/1', 'G2/1');
 nflow_layout('demo');
@@ -42,9 +42,9 @@ Disposer un sous-système imbriqué.
 
 ```matlab
 new_system('demo');
-add_block('subsystem', 'demo/Sub');
-add_block('nflow/source/sine', 'demo/Sub/S');
-add_block('nflow/math/gain', 'demo/Sub/G');
+add_block('SubSystem', 'demo/Sub');
+add_block('nflow/source/Sin', 'demo/Sub/S');
+add_block('nflow/math/Gain', 'demo/Sub/G');
 add_line('demo', 'Sub/S/1', 'Sub/G/1');
 nflow_layout('demo/Sub');
 bdclose('demo');

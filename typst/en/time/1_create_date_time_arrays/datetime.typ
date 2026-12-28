@@ -14,7 +14,7 @@ Create datetime arrays from calendar parts, text, or numeric date representation
 
 == Input argument
 
-/ inputs: Year, month, day, optional time parts, text input, numeric input, and name-value options such as Format, TimeZone, InputFormat, ConvertFrom, Epoch, and TicksPerSecond.
+/ inputs: Year, month, day, optional time parts, text input, numeric input, and name-value options such as Format, TimeZone, InputFormat, PivotYear, ConvertFrom, Epoch, and TicksPerSecond.
 
 == Output argument
 
@@ -31,6 +31,10 @@ Create datetime arrays from calendar parts, text, or numeric date representation
  #strong[datetime.empty(m, n, ...)]; returns an empty datetime array; growing an array by assignment fills the new elements with #strong[NaT];. A comparison with #strong[missing]; is false (#strong[\~\=]; is true), as with #strong[NaT];.
 
  #strong[TimeZone]; names a time zone (for example #strong['Europe\/Paris'];, #strong['UTC'];, a fixed offset #strong['+05:30'];, a duration offset, or #strong['local']; for the system time zone). Setting it on a datetime that has a time zone keeps the same instants and moves the wall clock; on a datetime without one it keeps the wall clock. #strong[posixtime]; and #strong[juliandate]; inputs are UTC instants. Datetimes of different time zones compare, subtract and concatenate by instant (in the time zone of the first operand); a datetime with a time zone never combines with one without. A wall-clock time skipped by a daylight saving change moves after the gap, an ambiguous one is standard time, and fixed-length durations count elapsed time.
+
+ Without #strong[InputFormat];, the layout of the first date text is detected among 'yyyy-MM-dd HH:mm:ss.S', 'yyyy-MM-dd HH:mm:ss', 'yyyy-MM-dd HH:mm', 'yyyy-MM-dd hh:mm a', 'yyyy-MM-dd''T''HH:mm:ss', 'yyyy-MM-dd', 'dd-MMM-yyyy HH:mm:ss', 'dd-MMM-yyyy HH:mm', 'dd-MMM-yyyy', 'MM\/dd\/yyyy HH:mm:ss', 'MM\/dd\/yyyy', 'dd\/MM\/yyyy' (when the day is above 12) and 'MMM d, yyyy' (one-digit fields allowed), and used for every text: a text of another layout, or with an invalid month, day or time, is #strong[NaT];. A given #strong[Format]; is tried first. When the first date text has no known layout, an error is raised (empty text, #strong[NaT]; and words such as #strong[now]; are not date texts). With #strong[InputFormat];, texts that do not follow it are #strong[NaT];, and an error is raised only when none of them does. A guessed 'MM\/dd\/yyyy' layout gives a warning (#strong[Nelson:datetime:AmbiguousDateString];) when no day is above 12, since 'dd\/MM\/yyyy' could also apply.
+
+ A year read with 'yyyy', 'uuuu' or a guessed layout is the year as written ('24' is the year 24). With 'y' or 'yy', a two-digit year falls in the 100 years that start at #strong[PivotYear]; (default: the current year minus 50). In numeric fields written without separators (for example 'yyyyMMdd'), each field but the first takes its full width and the first one takes the remaining digits ('240102' is 2-Jan-2024), and spaces of #strong[InputFormat]; match any spaces of the text. Date fields that the format does not give come from today (in #strong[TimeZone];) above its largest date field and are 1 below it: 'HH:mm' gives today, 'dd' the current month, 'MM' the first day of the month; missing time fields are 0.
 
  Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

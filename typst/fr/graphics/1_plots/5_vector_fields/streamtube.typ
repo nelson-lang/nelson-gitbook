@@ -16,7 +16,7 @@ Afficher des chemins de courant avec un style tube.
 
 #strong[streamtube]; affiche des chemins de courant 3-D sous forme de surfaces tube.
 
- #strong[streamtube(vertices)]; utilise des sommets de lignes de courant pre-calcules. Les handles retournes sont des objets surface.
+ #strong[streamtube(vertices)]; utilise des sommets de lignes de courant pre-calculés. Les handles retournés sont des objets surface.
 
 
 == Exemple

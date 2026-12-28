@@ -5,7 +5,7 @@
 
 #block-icon(image("Accelerate.svg"))
 
-Mouvement impose : l acceleration de la bride suit le signal d entree.
+Mouvement impose : l accélération de la bride suit le signal d entrée.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Mouvement impose : l acceleration de la bride suit le signal d entree.
 
 == Argument d'entrée
 
-/ broches physiques: 1 broche(s) physique(s) non dirigee(s) ; 1 entree(s) de signal.
+/ broches physiques: 1 broche(s) physique(s) non dirigée(s) ; 1 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Mouvement impose : l acceleration de la bride suit le signal d entree.
 
 == Description
 
-Composant acausal (Translation (acausal)). Mouvement impose : l acceleration de la bride suit le signal d entree.
+Composant acausal (Translation (acausal)). Mouvement impose : l accélération de la bride suit le signal d entrée.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Translation (acausal)], 
+  [Bibliothèque], [Translation (acausal)], 
   [Type], [#raw("Accelerate");], 
-  [Libelle], [Accelerate], 
-  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [Accelerate], 
+  [Solveur], [Abaisse vers #raw("mechanicalTranslationalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

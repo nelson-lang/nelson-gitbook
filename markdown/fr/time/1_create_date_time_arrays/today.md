@@ -1,6 +1,6 @@
 # today
 
-Renvoie le numero de date serie du jour courant.
+Renvoie le numéro de date série du jour courant.
 
 ## 📝 Syntaxe
 
@@ -8,18 +8,18 @@ Renvoie le numero de date serie du jour courant.
 
 ## 📥 Argument d'entrée
 
-- inputs - Aucun argument d entree.
+- inputs - Aucun argument d entrée.
 
 ## 📤 Argument de sortie
 
-- output - Un numero de date serie scalaire sans fraction horaire.
+- output - Un numéro de date série scalaire sans fraction horaire.
 
 ## 📄 Description
 
 
-Renvoie le numero de date serie du jour courant. 
+Renvoie le numéro de date série du jour courant. 
 
-today est equivalent a floor(now()) au moment de l appel. 
+today est équivalent à floor(now()) au moment de l appel. 
 
 Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.
 

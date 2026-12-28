@@ -1,6 +1,6 @@
 # regress
 
-Regression lineaire multiple.
+Régression linéaire multiple.
 
 ## 📝 Syntaxe
 
@@ -14,9 +14,9 @@ Regression lineaire multiple.
 ## 📄 Description
 
 
-<b>regress</b> estime les coefficients d'un modele de regression lineaire multiple du vecteur reponse <b>y</b> sur la matrice de predicteurs <b>X</b>. 
+<b>regress</b> estime les coefficients d'un modèle de régression linéaire multiple du vecteur réponse <b>y</b> sur la matrice de prédicteurs <b>X</b>. 
 
-Les lignes contenant des valeurs <b>NaN</b> dans <b>y</b> ou <b>X</b> sont ignorees pendant l'ajustement. Ajouter une colonne de uns dans <b>X</b> pour ajuster une constante.
+Les lignes contenant des valeurs <b>NaN</b> dans <b>y</b> ou <b>X</b> sont ignorées pendant l'ajustement. Ajouter une colonne de uns dans <b>X</b> pour ajuster une constante.
 
 ## 💡 Exemple
 

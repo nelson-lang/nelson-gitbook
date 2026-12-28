@@ -28,7 +28,7 @@ Un fichier #strong[.nlx]; est le document Notebook natif de Nelson. C'est un con
 
  les contrôles interactifs (curseur, liste déroulante, case à cocher, ...) et les tâches interactives - stockés avec leur variable liée et leur valeur dans #strong[props];.
 
- Seules les cellules #strong[codecell]; sont exécutables. #strong[notebook]; et #strong[run]; évaluent leur #strong[props.code]; dans l'ordre dans l'espace de travail de base ; #strong[edit]; ouvre le document dans l'éditeur Notebook.
+ Seules les cellules #strong[codecell]; sont exécutables. #strong[notebook]; et #strong[run]; affectent d'abord la variable de chaque contrôle (#strong[props.varName];) avec sa valeur enregistrée (un bloc #strong[varselect]; juste avant la cellule de code suivante), puis évaluent le #strong[props.code]; des cellules de code dans l'ordre dans l'espace de travail de base ; #strong[edit]; ouvre le document dans l'éditeur Notebook.
 
  Un Notebook peut aussi être enregistré en texte brut #strong[.m];, où chaque bloc est écrit sous un marqueur #strong[%% \[kind\]]; : il s'ouvre dans n'importe quel éditeur et s'exécute comme un script ordinaire.
 

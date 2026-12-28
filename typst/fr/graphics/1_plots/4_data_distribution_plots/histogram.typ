@@ -36,7 +36,7 @@ Crée un histogramme.
 
  Lorsque #strong[C]; est un tableau catégoriel, #strong[histogram]; trace une barre par catégorie, dont la hauteur est le nombre d'éléments de cette catégorie. Les barres sont affichées dans l'ordre des catégories (celui renvoyé par #strong[categories];) et les noms des catégories servent d'étiquettes de graduation. Un second argument peut indiquer les catégories à afficher et leur ordre.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.histogram.properties>)[proprietes de histogram]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.histogram.properties>)[proprietes de histogram]; pour la liste complète des propriétés.
 
 
 == Exemples

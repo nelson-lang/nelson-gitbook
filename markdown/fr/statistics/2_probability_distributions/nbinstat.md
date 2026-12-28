@@ -1,6 +1,6 @@
 # nbinstat
 
-Moyenne et variance binomiales negatives
+Moyenne et variance binomiales négatives
 
 ## 📝 Syntaxe
 
@@ -9,8 +9,8 @@ Moyenne et variance binomiales negatives
 
 ## 📥 Argument d'entrée
 
-- r - scalaire positif ou tableau : nombre de succes.
-- p - scalaire ou tableau dans l'intervalle [0, 1] : probabilite de succes.
+- r - scalaire positif ou tableau : nombre de succès.
+- p - scalaire ou tableau dans l'intervalle [0, 1] : probabilité de succès.
 
 ## 📤 Argument de sortie
 
@@ -20,7 +20,7 @@ Moyenne et variance binomiales negatives
 ## 📄 Description
 
 
-<b>nbinstat</b> calcule la moyenne et la variance de la loi binomiale negative.
+<b>nbinstat</b> calcule la moyenne et la variance de la loi binomiale négative.
 
 ## 💡 Exemple
 

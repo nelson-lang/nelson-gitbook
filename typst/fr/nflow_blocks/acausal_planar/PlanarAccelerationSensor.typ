@@ -5,7 +5,7 @@
 
 #block-icon(image("PlanarAccelerationSensor.svg"))
 
-Acceleration absolue du corps au repere a selon l axe choisi (x, y) ou l acceleration angulaire (alpha).
+Accélération absolue du corps au repère a selon l axe choisi (x, y) ou l accélération angulaire (alpha).
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Acceleration absolue du corps au repere a selon l axe choisi (x, y) ou l acceler
 
 == Argument d'entrée
 
-/ broches physiques: 1 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+/ broches physiques: 1 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Acceleration absolue du corps au repere a selon l axe choisi (x, y) ou l acceler
 
 == Description
 
-Composant acausal (Planaire (acausal)). Acceleration absolue du corps au repere a selon l axe choisi (x, y) ou l acceleration angulaire (alpha).
+Composant acausal (Planaire (acausal)). Accélération absolue du corps au repère a selon l axe choisi (x, y) ou l accélération angulaire (alpha).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Planaire (acausal)], 
+  [Bibliothèque], [Planaire (acausal)], 
   [Type], [#raw("PlanarAccelerationSensor");], 
-  [Libelle], [PlanarAccelerationSensor], 
-  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de reference #raw("dae"); (algebro-differentiel) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [PlanarAccelerationSensor], 
+  [Solveur], [Abaisse vers #raw("planarMechanicalIsland");. Solveur de référence #raw("dae"); (algébro-différentiel) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

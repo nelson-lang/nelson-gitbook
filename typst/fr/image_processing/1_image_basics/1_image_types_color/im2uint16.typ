@@ -11,8 +11,8 @@ Convertit une image en entier non signe 16 bits.
 
 == Argument d'entrée
 
-/ I: Image d'entree. Les classes d'intensite prises en charge sont double, single, logical, uint8, uint16 et int16.
-/ 'indexed': Mode optionnel pour les images indexees. Les entrees flottantes utilisent des indices en base un et les entrees entieres utilisent des indices en base zero.
+/ I: Image d'entrée. Les classes d'intensité prises en charge sont double, single, logical, uint8, uint16 et int16.
+/ 'indexed': Mode optionnel pour les images indexées. Les entrées flottantes utilisent des indices en base un et les entrées entières utilisent des indices en base zéro.
 
 == Argument de sortie
 
@@ -22,7 +22,7 @@ Convertit une image en entier non signe 16 bits.
 
 Convertit une image en entier non signe 16 bits.
 
- Pour les images indexees, les entrees entieres sont traitees comme des indices base zero et les entrees double comme des indices base un.
+ Pour les images indexées, les entrées entières sont traitées comme des indices base zéro et les entrées double comme des indices base un.
 
 
 == Exemple

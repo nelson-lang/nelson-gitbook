@@ -18,22 +18,25 @@
 <img src="banner_nelson_small.png" alt="Nelson banner" style="display:block;margin:16px auto;max-width:50%;height:auto;" onerror="this.style.display='none';"><a href="../summary.html" style="position:fixed;top:18px;right:18px;z-index:1000;text-decoration:none;"><button style="background:#1976d2;color:#fff;border:none;padding:8px 14px;font-size:1.3em;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,0.07);cursor:pointer;transition:background 0.2s;display:flex;align-items:center;justify-content:center;width:44px;height:44px;"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="section">
 <div class="section-title">Fonctions de traitement d'image</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Le module Image Processing fournit des operations pour manipuler les images et volumes, notamment conversion de type, conversion couleur, ajustement du contraste, filtrage, morphologie, composants connexes, mesures de regions, transformations geometriques, redimensionnement, rotation, detection de points caracteristiques, bases du traitement 3-D et recalage d'images.</p>
-    <p>Les pages d'aide sont regroupees en chapitres thematiques : bases de l'image, analyse et segmentation d'images, puis geometrie, recalage et traitement 3-D.</p>
+    <p>Le module Image Processing fournit des opérations pour manipuler les images et volumes, notamment conversion de type, conversion couleur, ajustement du contraste, filtrage, morphologie, composants connexes, mesures de regions, transformations géométriques, redimensionnement, rotation, détection de points caractéristiques, bases du traitement 3-D et recalage d'images.</p>
+    <p>Les pages d'aide sont regroupées en chapitres thematiques : bases de l'image, analyse et segmentation d'images, puis géométrie, recalage et traitement 3-D.</p>
   </div>
 <div style="margin-left:18px;">
 <div class="section">
 <div class="section-title">Bases de l'image</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Fonctions pour classes d'images, espaces couleur, ajustement du contraste, seuillage, filtrage, padding et detection de contours.</p>
+    <p>Fonctions pour classes d'images, espaces couleur, ajustement du contraste, seuillage, filtrage, padding et détection de contours.</p>
   </div>
 <div style="margin-left:18px;">
 <div class="section">
 <div class="section-title">Types d'image et couleur</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Fonctions pour la conversion de type d'image, la conversion d'espace couleur et la conversion d'images indexees.</p>
+    <p>Fonctions pour la conversion de type d'image, la conversion d'espace couleur et la conversion d'images indexées.</p>
   </div>
 <ul class="toc-list">
+<li class="toc-entry">
+<a class="toc-link" href="1_image_basics/1_image_types_color/getrangefromclass.html" target="contentFrame">getrangefromclass</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Plage d'affichage par défaut d'une classe d'image.</div>
+</li>
 <li class="toc-entry">
 <a class="toc-link" href="1_image_basics/1_image_types_color/hsv2rgb.html" target="contentFrame">hsv2rgb</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit des valeurs couleur HSV en valeurs RGB.</div>
 </li>
@@ -41,10 +44,10 @@
 <a class="toc-link" href="1_image_basics/1_image_types_color/im2double.html" target="contentFrame">im2double</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit une image en précision double.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="1_image_basics/1_image_types_color/im2gray.html" target="contentFrame">im2gray</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit une image RGB en niveaux de gris et conserve les images deja grises.</div>
+<a class="toc-link" href="1_image_basics/1_image_types_color/im2gray.html" target="contentFrame">im2gray</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit une image RGB en niveaux de gris et conserve les images déjà grises.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="1_image_basics/1_image_types_color/im2single.html" target="contentFrame">im2single</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit une image en precision simple.</div>
+<a class="toc-link" href="1_image_basics/1_image_types_color/im2single.html" target="contentFrame">im2single</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit une image en précision simple.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="1_image_basics/1_image_types_color/im2uint16.html" target="contentFrame">im2uint16</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit une image en entier non signe 16 bits.</div>
@@ -53,10 +56,10 @@
 <a class="toc-link" href="1_image_basics/1_image_types_color/im2uint8.html" target="contentFrame">im2uint8</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit une image en entier non signe 8 bits.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="1_image_basics/1_image_types_color/ind2gray.html" target="contentFrame">ind2gray</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit une image indexee en niveaux de gris avec une palette.</div>
+<a class="toc-link" href="1_image_basics/1_image_types_color/ind2gray.html" target="contentFrame">ind2gray</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit une image indexée en niveaux de gris avec une palette.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="1_image_basics/1_image_types_color/ind2rgb.html" target="contentFrame">ind2rgb</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit une image indexee en RGB avec une palette.</div>
+<a class="toc-link" href="1_image_basics/1_image_types_color/ind2rgb.html" target="contentFrame">ind2rgb</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit une image indexée en RGB avec une palette.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="1_image_basics/1_image_types_color/rgb2gray.html" target="contentFrame">rgb2gray</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit une image RGB en niveaux de gris.</div>
@@ -65,7 +68,7 @@
 <a class="toc-link" href="1_image_basics/1_image_types_color/rgb2hsv.html" target="contentFrame">rgb2hsv</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit des valeurs couleur RGB en valeurs HSV.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="1_image_basics/1_image_types_color/rgb2ind.html" target="contentFrame">rgb2ind</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit une image RGB en image indexee.</div>
+<a class="toc-link" href="1_image_basics/1_image_types_color/rgb2ind.html" target="contentFrame">rgb2ind</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit une image RGB en image indexée.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="1_image_basics/1_image_types_color/rgb2ycbcr.html" target="contentFrame">rgb2ycbcr</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit des valeurs couleur RGB en valeurs YCbCr.</div>
@@ -78,43 +81,43 @@
 <div class="section">
 <div class="section-title">Contraste et seuillage</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Fonctions pour l'ajustement du contraste, le choix de seuil, l'analyse d'histogramme et la creation d'images binaires.</p>
+    <p>Fonctions pour l'ajustement du contraste, le choix de seuil, l'analyse d'histogramme et la création d'images binaires.</p>
   </div>
 <ul class="toc-list">
 <li class="toc-entry">
 <a class="toc-link" href="1_image_basics/2_contrast_thresholding/adaptthresh.html" target="contentFrame">adaptthresh</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Calcule un seuil adaptatif d image.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="1_image_basics/2_contrast_thresholding/graythresh.html" target="contentFrame">graythresh</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Calcule un seuil global par la methode d Otsu.</div>
+<a class="toc-link" href="1_image_basics/2_contrast_thresholding/graythresh.html" target="contentFrame">graythresh</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Calcule un seuil global par la méthode d Otsu.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="1_image_basics/2_contrast_thresholding/imadjust.html" target="contentFrame">imadjust</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Ajuste les intensites d une image.</div>
+<a class="toc-link" href="1_image_basics/2_contrast_thresholding/imadjust.html" target="contentFrame">imadjust</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Ajuste les intensités d une image.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="1_image_basics/2_contrast_thresholding/imbinarize.html" target="contentFrame">imbinarize</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Binarise une image avec un seuil.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="1_image_basics/2_contrast_thresholding/imcomplement.html" target="contentFrame">imcomplement</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Calcule le complement des valeurs d une image.</div>
+<a class="toc-link" href="1_image_basics/2_contrast_thresholding/imcomplement.html" target="contentFrame">imcomplement</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Calcule le complément des valeurs d une image.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="1_image_basics/2_contrast_thresholding/imhist.html" target="contentFrame">imhist</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Calcule les effectifs de l histogramme d image.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="1_image_basics/2_contrast_thresholding/stretchlim.html" target="contentFrame">stretchlim</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Determine les limites pour etirer le contraste.</div>
+<a class="toc-link" href="1_image_basics/2_contrast_thresholding/stretchlim.html" target="contentFrame">stretchlim</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Détermine les limites pour étirer le contraste.</div>
 </li>
 </ul>
 </div>
 <div class="section">
 <div class="section-title">Filtrage et contours</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Fonctions pour le filtrage spatial, le filtrage gaussien ou median, le remplissage, les noyaux de filtre et la detection de contours.</p>
+    <p>Fonctions pour le filtrage spatial, le filtrage gaussien ou median, le remplissage, les noyaux de filtre et la détection de contours.</p>
   </div>
 <ul class="toc-list">
 <li class="toc-entry">
-<a class="toc-link" href="1_image_basics/3_filtering_edges/edge.html" target="contentFrame">edge</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Detecte les contours dans une image en niveaux de gris.</div>
+<a class="toc-link" href="1_image_basics/3_filtering_edges/edge.html" target="contentFrame">edge</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Détecte les contours dans une image en niveaux de gris.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="1_image_basics/3_filtering_edges/fspecial.html" target="contentFrame">fspecial</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Cree des filtres image 2D predefinis.</div>
+<a class="toc-link" href="1_image_basics/3_filtering_edges/fspecial.html" target="contentFrame">fspecial</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Crée des filtres image 2D prédéfinis.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="1_image_basics/3_filtering_edges/imboxfilt.html" target="contentFrame">imboxfilt</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Applique un filtrage par moyenne locale.</div>
@@ -142,29 +145,29 @@
 <div class="section">
 <div class="section-title">Analyse et segmentation d'images</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Fonctions pour morphologie, composants connexes, suivi de frontieres, mesures de regions, reconstruction et segmentation.</p>
+    <p>Fonctions pour morphologie, composants connexes, suivi de frontières, mesures de regions, reconstruction et segmentation.</p>
   </div>
 <div style="margin-left:18px;">
 <div class="section">
 <div class="section-title">Morphologie</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Fonctions pour les operations morphologiques binaires et en niveaux de gris, le nettoyage d'objets, le nettoyage des bords et les elements structurants.</p>
+    <p>Fonctions pour les opérations morphologiques binaires et en niveaux de gris, le nettoyage d'objets, le nettoyage des bords et les éléments structurants.</p>
   </div>
 <ul class="toc-list">
 <li class="toc-entry">
 <a class="toc-link" href="2_image_analysis/4_morphology/bwareaopen.html" target="contentFrame">bwareaopen</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Supprime les petits composants connexes d une image binaire.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="2_image_analysis/4_morphology/bwmorph.html" target="contentFrame">bwmorph</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Applique des operations morphologiques aux images binaires.</div>
+<a class="toc-link" href="2_image_analysis/4_morphology/bwmorph.html" target="contentFrame">bwmorph</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Applique des opérations morphologiques aux images binaires.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="2_image_analysis/4_morphology/bwperim.html" target="contentFrame">bwperim</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Trouve les pixels de perimetre des objets binaires.</div>
+<a class="toc-link" href="2_image_analysis/4_morphology/bwperim.html" target="contentFrame">bwperim</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Trouve les pixels de périmètre des objets binaires.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="2_image_analysis/4_morphology/imbothat.html" target="contentFrame">imbothat</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Applique un filtrage chapeau bas.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="2_image_analysis/4_morphology/imclearborder.html" target="contentFrame">imclearborder</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Supprime les composants binaires connectes au bord de l'image.</div>
+<a class="toc-link" href="2_image_analysis/4_morphology/imclearborder.html" target="contentFrame">imclearborder</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Supprime les composants binaires connectés au bord de l'image.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="2_image_analysis/4_morphology/imclose.html" target="contentFrame">imclose</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Ferme une image par dilatation puis erosion.</div>
@@ -185,56 +188,56 @@
 <a class="toc-link" href="2_image_analysis/4_morphology/imtophat.html" target="contentFrame">imtophat</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Applique un filtrage chapeau haut.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="2_image_analysis/4_morphology/strel.html" target="contentFrame">strel</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Cree un element structurant.</div>
+<a class="toc-link" href="2_image_analysis/4_morphology/strel.html" target="contentFrame">strel</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Crée un élément structurant.</div>
 </li>
 </ul>
 </div>
 <div class="section">
-<div class="section-title">Regions et frontieres</div>
+<div class="section-title">Regions et frontières</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Fonctions pour les composants connexes, les etiquettes, les mesures de regions, la selection et le suivi de frontieres.</p>
+    <p>Fonctions pour les composants connexes, les étiquettes, les mesures de regions, la sélection et le suivi de frontières.</p>
   </div>
 <ul class="toc-list">
 <li class="toc-entry">
-<a class="toc-link" href="2_image_analysis/5_regions_boundaries/bwboundaries.html" target="contentFrame">bwboundaries</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Trouve les pixels de frontiere des regions binaires.</div>
+<a class="toc-link" href="2_image_analysis/5_regions_boundaries/bwboundaries.html" target="contentFrame">bwboundaries</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Trouve les pixels de frontière des regions binaires.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="2_image_analysis/5_regions_boundaries/bwconncomp.html" target="contentFrame">bwconncomp</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Trouver les composantes connexes dans une image ou un volume binaire.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="2_image_analysis/5_regions_boundaries/bwlabel.html" target="contentFrame">bwlabel</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Etiquette les composants connexes d une image binaire.</div>
+<a class="toc-link" href="2_image_analysis/5_regions_boundaries/bwlabel.html" target="contentFrame">bwlabel</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Étiquette les composants connexes d une image binaire.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="2_image_analysis/5_regions_boundaries/bwselect.html" target="contentFrame">bwselect</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Selectionne des objets binaires connexes.</div>
+<a class="toc-link" href="2_image_analysis/5_regions_boundaries/bwselect.html" target="contentFrame">bwselect</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Sélectionne des objets binaires connexes.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="2_image_analysis/5_regions_boundaries/bwtraceboundary.html" target="contentFrame">bwtraceboundary</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Trace les pixels de frontiere d un objet binaire.</div>
+<a class="toc-link" href="2_image_analysis/5_regions_boundaries/bwtraceboundary.html" target="contentFrame">bwtraceboundary</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Trace les pixels de frontière d un objet binaire.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="2_image_analysis/5_regions_boundaries/labelmatrix.html" target="contentFrame">labelmatrix</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Cree une matrice d etiquettes depuis des composants connexes.</div>
+<a class="toc-link" href="2_image_analysis/5_regions_boundaries/labelmatrix.html" target="contentFrame">labelmatrix</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Crée une matrice d étiquettes depuis des composants connexes.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="2_image_analysis/5_regions_boundaries/regionprops.html" target="contentFrame">regionprops</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Mesure les proprietes de regions d image.</div>
+<a class="toc-link" href="2_image_analysis/5_regions_boundaries/regionprops.html" target="contentFrame">regionprops</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Mesure les propriétés de regions d image.</div>
 </li>
 </ul>
 </div>
 <div class="section">
 <div class="section-title">Segmentation</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Fonctions pour segmenter les images avec la croissance de region, les contours actifs, la reconstruction morphologique, les h-minima/maxima, les extrema regionaux, les minima imposes et les transformations watershed.</p>
+    <p>Fonctions pour segmenter les images avec la croissance de région, les contours actifs, la reconstruction morphologique, les h-minima/maxima, les extrema regionaux, les minima imposés et les transformations watershed.</p>
   </div>
 <ul class="toc-list">
 <li class="toc-entry">
 <a class="toc-link" href="2_image_analysis/7_segmentation/activecontour.html" target="contentFrame">activecontour</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Segmente une image depuis un masque initial de contour.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="2_image_analysis/7_segmentation/grayconnected.html" target="contentFrame">grayconnected</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Selectionne une region en niveaux de gris connectee depuis un pixel germe.</div>
+<a class="toc-link" href="2_image_analysis/7_segmentation/grayconnected.html" target="contentFrame">grayconnected</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Sélectionne une région en niveaux de gris connectée depuis un pixel germe.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="2_image_analysis/7_segmentation/imextendedmax.html" target="contentFrame">imextendedmax</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Trouve les maxima etendus dans une image 2-D.</div>
+<a class="toc-link" href="2_image_analysis/7_segmentation/imextendedmax.html" target="contentFrame">imextendedmax</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Trouve les maxima étendus dans une image 2-D.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="2_image_analysis/7_segmentation/imextendedmin.html" target="contentFrame">imextendedmin</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Trouve les minima etendus dans une image 2-D.</div>
+<a class="toc-link" href="2_image_analysis/7_segmentation/imextendedmin.html" target="contentFrame">imextendedmin</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Trouve les minima étendus dans une image 2-D.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="2_image_analysis/7_segmentation/imhmax.html" target="contentFrame">imhmax</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Supprime les maxima peu profonds avec la transformation h-maxima.</div>
@@ -260,19 +263,19 @@
 </ul>
 </div>
 <div class="section">
-<div class="section-title">Detection de points caracteristiques</div>
+<div class="section-title">Détection de points caractéristiques</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Fonctions pour les metriques de coins et la detection de points caracteristiques locaux.</p>
+    <p>Fonctions pour les métriques de coins et la détection de points caractéristiques locaux.</p>
   </div>
 <ul class="toc-list">
 <li class="toc-entry">
-<a class="toc-link" href="2_image_analysis/9_feature_detection/cornermetric.html" target="contentFrame">cornermetric</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Calcule une metrique de force de coin.</div>
+<a class="toc-link" href="2_image_analysis/9_feature_detection/cornermetric.html" target="contentFrame">cornermetric</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Calcule une métrique de force de coin.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="2_image_analysis/9_feature_detection/detectFASTFeatures.html" target="contentFrame">detectFASTFeatures</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Detecte les coins FAST.</div>
+<a class="toc-link" href="2_image_analysis/9_feature_detection/detectFASTFeatures.html" target="contentFrame">detectFASTFeatures</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Détecte les coins FAST.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="2_image_analysis/9_feature_detection/detectHarrisFeatures.html" target="contentFrame">detectHarrisFeatures</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Detecte les coins de Harris.</div>
+<a class="toc-link" href="2_image_analysis/9_feature_detection/detectHarrisFeatures.html" target="contentFrame">detectHarrisFeatures</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Détecte les coins de Harris.</div>
 </li>
 </ul>
 </div>
@@ -280,46 +283,46 @@
 <ul class="toc-list"></ul>
 </div>
 <div class="section">
-<div class="section-title">Geometrie, recalage et 3-D</div>
+<div class="section-title">Géométrie, recalage et 3-D</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Fonctions pour transformations geometriques, references spatiales, recalage d'images, filtrage volumique, redimensionnement et mesures 3-D.</p>
+    <p>Fonctions pour transformations géométriques, références spatiales, recalage d'images, filtrage volumique, redimensionnement et mesures 3-D.</p>
   </div>
 <div style="margin-left:18px;">
 <div class="section">
-<div class="section-title">Transformations geometriques</div>
+<div class="section-title">Transformations géométriques</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Fonctions et objets pour le recadrage, le redimensionnement, la rotation, la translation, le referencement spatial et les transformations geometriques dans les workflows 2-D et les bases 3-D.</p>
+    <p>Fonctions et objets pour le recadrage, le redimensionnement, la rotation, la translation, le referencement spatial et les transformations géométriques dans les workflows 2-D et les bases 3-D.</p>
   </div>
 <ul class="toc-list">
 <li class="toc-entry">
-<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/affine2d.html" target="contentFrame">affine2d</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Cree une structure de transformation affine 2-D.</div>
+<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/affine2d.html" target="contentFrame">affine2d</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Crée une structure de transformation affine 2-D.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/affine3d.html" target="contentFrame">affine3d</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Cree une structure de transformation affine 3-D.</div>
+<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/affine3d.html" target="contentFrame">affine3d</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Crée une structure de transformation affine 3-D.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/fitgeotrans.html" target="contentFrame">fitgeotrans</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Ajuste une transformation geometrique 2-D depuis des points de controle.</div>
+<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/fitgeotrans.html" target="contentFrame">fitgeotrans</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Ajuste une transformation géométrique 2-D depuis des points de contrôle.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/imcrop.html" target="contentFrame">imcrop</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Rogne une image avec un rectangle.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/imref2d.html" target="contentFrame">imref2d</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Cree une structure de reference spatiale 2-D.</div>
+<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/imref2d.html" target="contentFrame">imref2d</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Crée une structure de référence spatiale 2-D.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/imref3d.html" target="contentFrame">imref3d</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Cree une structure de reference spatiale 3-D.</div>
+<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/imref3d.html" target="contentFrame">imref3d</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Crée une structure de référence spatiale 3-D.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/imregconfig.html" target="contentFrame">imregconfig</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Cree des structures d'optimiseur et de metrique pour le recalage d'images.</div>
+<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/imregconfig.html" target="contentFrame">imregconfig</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Crée des structures d'optimiseur et de métrique pour le recalage d'images.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/imregcorr.html" target="contentFrame">imregcorr</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Estime une transformation de recalage 2-D par correlation de phase.</div>
+<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/imregcorr.html" target="contentFrame">imregcorr</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Estime une transformation de recalage 2-D par corrélation de phase.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/imregister.html" target="contentFrame">imregister</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Recale une image mobile sur une image fixe.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/imregtform.html" target="contentFrame">imregtform</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Estime une transformation de recalage 2-D a partir d'images.</div>
+<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/imregtform.html" target="contentFrame">imregtform</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Estime une transformation de recalage 2-D à partir d'images.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/imresize.html" target="contentFrame">imresize</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Redimensionne une image par échelle ou taille de sortie</div>
@@ -331,38 +334,38 @@
 <a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/imtranslate.html" target="contentFrame">imtranslate</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Translate une image en 2D.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/imwarp.html" target="contentFrame">imwarp</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Transforme une image ou un volume avec une matrice numerique.</div>
+<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/imwarp.html" target="contentFrame">imwarp</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Transforme une image ou un volume avec une matrice numérique.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/intrinsicToWorld.html" target="contentFrame">intrinsicToWorld</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit des coordonnees intrinseques en coordonnees monde.</div>
+<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/intrinsicToWorld.html" target="contentFrame">intrinsicToWorld</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit des coordonnées intrinseques en coordonnées monde.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/projective2d.html" target="contentFrame">projective2d</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Cree une structure de transformation projective 2-D.</div>
+<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/projective2d.html" target="contentFrame">projective2d</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Crée une structure de transformation projective 2-D.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/sizesMatch.html" target="contentFrame">sizesMatch</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Determine si une reference spatiale correspond a une taille d'image.</div>
+<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/sizesMatch.html" target="contentFrame">sizesMatch</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Détermine si une référence spatiale correspond à une taille d'image.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/transformPointsForward.html" target="contentFrame">transformPointsForward</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Applique une transformation geometrique directe a des points.</div>
+<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/transformPointsForward.html" target="contentFrame">transformPointsForward</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Applique une transformation géométrique directe a des points.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/transformPointsInverse.html" target="contentFrame">transformPointsInverse</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Applique une transformation geometrique inverse a des points.</div>
+<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/transformPointsInverse.html" target="contentFrame">transformPointsInverse</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Applique une transformation géométrique inverse a des points.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/warp.html" target="contentFrame">warp</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Affiche une image plaquée en texture sur une surface.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/worldToIntrinsic.html" target="contentFrame">worldToIntrinsic</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit des coordonnees monde en coordonnees intrinseques.</div>
+<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/worldToIntrinsic.html" target="contentFrame">worldToIntrinsic</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit des coordonnées monde en coordonnées intrinseques.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/worldToSubscript.html" target="contentFrame">worldToSubscript</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit des coordonnees monde en indices d'image.</div>
+<a class="toc-link" href="3_geometry_registration_3d/6_geometric_transforms/worldToSubscript.html" target="contentFrame">worldToSubscript</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Convertit des coordonnées monde en indices d'image.</div>
 </li>
 </ul>
 </div>
 <div class="section">
 <div class="section-title">Volumes 3-D</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Fonctions de filtrage et traitement de donnees d'image volumetriques.</p>
+    <p>Fonctions de filtrage et traitement de données d'image volumetriques.</p>
   </div>
 <ul class="toc-list">
 <li class="toc-entry">
@@ -372,14 +375,14 @@
 <a class="toc-link" href="3_geometry_registration_3d/8_volumes_3d/imresize3.html" target="contentFrame">imresize3</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Redimensionner un volume 3-D</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="3_geometry_registration_3d/8_volumes_3d/regionprops3.html" target="contentFrame">regionprops3</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Mesurer les proprietes de regions de volumes 3-D</div>
+<a class="toc-link" href="3_geometry_registration_3d/8_volumes_3d/regionprops3.html" target="contentFrame">regionprops3</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Mesurer les propriétés de regions de volumes 3-D</div>
 </li>
 </ul>
 </div>
 <div class="section">
 <div class="section-title">Recalage d'images</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Guides et points d'entree pour aligner des images, estimer des transformations de recalage et appliquer les sorties recalees.</p>
+    <p>Guides et points d'entrée pour aligner des images, estimer des transformations de recalage et appliquer les sorties recalées.</p>
   </div>
 <ul class="toc-list"><li class="toc-entry">
 <a class="toc-link" href="3_geometry_registration_3d/9a_image_registration/image_registration.html" target="contentFrame">image_registration</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vue d'ensemble du recalage d'images.</div>

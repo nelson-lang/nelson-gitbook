@@ -2,7 +2,7 @@
 
 = openvar <gui:openvar>
 
-Ouvre une variable dans l'Ã©diteur de variables
+Ouvre une variable dans l'éditeur de variables
 
 == Syntaxe
 
@@ -14,21 +14,21 @@ Ouvre une variable dans l'Ã©diteur de variables
 
 == Description
 
-#strong[openvar(varname)]; ouvre la variable nommÃ©e #strong[varname]; dans l'Ã©diteur de variables de Nelson pour inspection et Ã©dition graphique.
+#strong[openvar(varname)]; ouvre la variable nommée #strong[varname]; dans l'éditeur de variables de Nelson pour inspection et édition graphique.
 
- Toutes les modifications effectuÃ©es dans l'Ã©diteur sont appliquÃ©es immÃ©diatement dans le workspace.
+ Toutes les modifications effectuées dans l'éditeur sont appliquées immédiatement dans le workspace.
 
- L'Ã©diteur de variables supporte les scalaires, vecteurs, matrices, chaÃ®nes, cellules, tables et structures. Les tableaux multidimensionnels peuvent Ãªtre visualisÃ©s mais leur Ã©dition peut Ãªtre limitÃ©e.
+ L'éditeur de variables supporte les scalaires, vecteurs, matrices, chaînes, cellules, tables et structures. Les tableaux multidimensionnels peuvent être visualisés mais leur édition peut être limitée.
 
- Vous pouvez Ã©galement ouvrir une variable en double-cliquant dessus dans le panneau Variables.
+ Vous pouvez également ouvrir une variable en double-cliquant dessus dans le panneau Variables.
 
- L'Ã©diteur se synchronise automatiquement avec le workspace courant.
+ L'éditeur se synchronise automatiquement avec le workspace courant.
 
- Contenu Ã©ditable : dans les structures (struct), cellules (cell) et tables (table), seuls les Ã©lÃ©ments scalaires sont Ã©ditables.
+ Contenu éditable : dans les structures (struct), cellules (cell) et tables (table), seuls les éléments scalaires sont éditables.
 
- Nelson offre une intÃ©gration complÃ¨te du presse-papiers avec des tableurs tels que #strong[Microsoft Excel];, #strong[LibreOffice Calc]; et #strong[OpenOffice Calc];.
+ Nelson offre une intégration complète du presse-papiers avec des tableurs tels que #strong[Microsoft Excel];, #strong[LibreOffice Calc]; et #strong[OpenOffice Calc];.
 
- Vous pouvez copier des variables depuis l'Ã©diteur de variables et les coller directement dans ces applications, et inversement.
+ Vous pouvez copier des variables depuis l'éditeur de variables et les coller directement dans ces applications, et inversement.
 
  
 #align(center)[#image("openvar.png")]

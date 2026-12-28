@@ -1,51 +1,51 @@
 #import "../nelson_help.typ": *
 
-= initialCondition <nflow_blocks:utility.initialCondition>
+= InitialCondition <nflow_blocks:utility.InitialCondition>
 
 
-#block-icon(image("initialCondition.svg"))
+#block-icon(image("InitialCondition.svg"))
 
-Force la sortie a InitialValue au premier pas, puis transmet l entree.
+Force la sortie a InitialValue au premier pas, puis transmet l entrée.
 
 == Syntaxe
 
-- #raw("Type de bloc : initialCondition");
+- #raw("Type de bloc : InitialCondition");
 
 == Argument d'entrée
 
-/ ports d entree: 1 port(s) d entree declare(s).
+/ ports d'entrée: 1 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ ports de sortie: 1 port(s) de sortie declare(s).
+/ ports de sortie: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Force la sortie a InitialValue au premier pas, puis transmet l entree.
+Force la sortie a InitialValue au premier pas, puis transmet l entrée.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Utilitaires], 
-  [Type], [#raw("initialCondition");], 
-  [Libelle], [IC], 
+  [Bibliothèque], [Utilitaires], 
+  [Type], [#raw("InitialCondition");], 
+  [Libellé], [IC], 
 )
   #strong[Description];
 
- Emet le parametre #raw("InitialValue"); au temps de simulation 0 puis transmet l'entree inchangee a chaque pas suivant (t \> 0). Utile pour amorcer une boucle algebrique ou definir la valeur d'un signal de retour avant que le premier echantillon reel soit disponible. Transparent pour t \> 0.
+ Émet le paramètre #raw("InitialValue"); au temps de simulation 0 puis transmet l'entrée inchangée à chaque pas suivant (t \> 0). Utile pour amorcer une boucle algébrique ou définir la valeur d'un signal de retour avant que le premier échantillon réel soit disponible. Transparent pour t \> 0.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [gauche], [x\=0, y\=25], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [gauche], [x\=0, y\=25], 
 )
  #strong[Sortie(s)];
 
@@ -53,42 +53,42 @@ Force la sortie a InitialValue au premier pas, puis transmet l entree.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [droite], [x\=90, y\=25], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [droite], [x\=90, y\=25], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
+  table.header([Paramètre], [Valeur par défaut], ),
   [#raw("InitialValue");], [0], 
 )
- #strong[Caracteristiques du bloc];
+ #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [initialCondition], 
+  [Type de bloc], [InitialCondition], 
   [Famille], [Utilitaires], 
   [Taille rendue], [90 x 50], 
   [Phases], [ALGEBRAIC], 
-  [Etat interne ou historique], [non], 
-  [Type de donnees du signal], [valeurs numeriques double], 
+  [État interne ou historique], [non], 
+  [Type de données du signal], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- ALGEBRAIC : out \= (t \> 0) ? u : InitialValue. #strong[Equation ou regle];
+- ALGEBRAIC : out \= (t \> 0) ? u : InitialValue. #strong[Équation ou règle];
 
- #latex("y(t) = \\begin{cases} \\text{InitialValue} & t = 0 \\\\ u(t) & t > 0 \\end{cases}"); #strong[Capacites etendues];
+ #latex("y(t) = \\begin{cases} \\text{InitialValue} & t = 0 \\\\ u(t) & t > 0 \\end{cases}"); #strong[Capacités étendues];
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -96,15 +96,15 @@ Force la sortie a InitialValue au premier pas, puis transmet l entree.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/initialCondition.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/InitialCondition.cpp", title: "Runtime")
 
 
 == Exemple
 
-Casser une boucle algebrique en amorcant le premier echantillon a 5.
+Casser une boucle algébrique en amorcant le premier échantillon a 5.
 
 ``````matlab
-d.blocks={ struct('id','r','type','ramp','inputs',0,'outputs',1,'params',struct('slope',1)), struct('id','ic','type','initialCondition','inputs',1,'outputs',1,'params',struct('InitialValue',5)), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','r','type','Ramp','inputs',0,'outputs',1,'params',struct('slope',1)), struct('id','ic','type','InitialCondition','inputs',1,'outputs',1,'params',struct('InitialValue',5)), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','r','to','ic','fromIndex',0,'toIndex',0), struct('from','ic','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.5; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -113,7 +113,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == Voir aussi
 
-#nlink(<nflow_blocks:discrete.unitDelay>)[unitDelay];, #nlink(<nflow_blocks:utility.dataStoreMemory>)[dataStoreMemory];.
+#nlink(<nflow_blocks:discrete.UnitDelay>)[UnitDelay];, #nlink(<nflow_blocks:utility.DataStoreMemory>)[DataStoreMemory];.
 
 == Historique
 

@@ -1,6 +1,6 @@
 # characterListPattern
 
-Motif pour les caracteres enumeres.
+Motif pour les caractères énumérés.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Motif pour les caracteres enumeres.
 ## 📄 Description
 
 
-<b>characterListPattern</b> Motif pour les caracteres enumeres.
+<b>characterListPattern</b> Motif pour les caractères énumérés.
 
 ## 💡 Exemple
 

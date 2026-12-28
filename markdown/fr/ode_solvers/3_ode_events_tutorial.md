@@ -1,26 +1,26 @@
 # tutoriel evenements edo
 
-Localiser des evenements pendant une integration EDO.
+Localiser des événements pendant une intégration EDO.
 
 ## 📄 Description
 
 
-Utilisez l'option <b>Events</b> pour arreter ou enregistrer les instants ou une fonction evenement passe par zero. Une fonction evenement retourne les tableaux value, terminal et direction. 
+Utilisez l'option <b>Events</b> pour arrêter ou enregistrer les instants ou une fonction événement passe par zéro. Une fonction événement retourne les tableaux value, terminal et direction. 
 
-| Sortie evenement | Signification | 
+| Sortie événement | Signification | 
 | --- | --- | 
-| **te** ou **xe** | Valeur du temps ou de la variable independante ou l'evenement est localise. | 
-| **ye** | Solution au point d'evenement. | 
-| **ie** | Indice de la fonction d'evenement qui traverse zero. | 
-| **isterminal** | Les valeurs non nulles arretent l'integration. | 
+| **te** ou **xe** | Valeur du temps ou de la variable indépendante ou l'événement est localisé. | 
+| **ye** | Solution au point d'événement. | 
+| **ie** | Indice de la fonction d'événement qui traverse zéro. | 
+| **isterminal** | Les valeurs non nulles arrêtent l'intégration. | 
 
  
 
-Utilisez les evenements terminaux pour arreter a un seuil et les evenements non terminaux pour collecter des instants de diagnostic.
+Utilisez les événements terminaux pour arrêter a un seuil et les événements non terminaux pour collecter des instants de diagnostic.
 
 ## 💡 Exemples
 
-Arreter quand l'etat atteint un demi.
+Arrêter quand l'état atteint un demi.
 
 ```matlab
 function [value,isterminal,direction] = localHalfEvent(t, y)
@@ -31,7 +31,7 @@ end
 options = odeset('Events', @localHalfEvent);
 [t, y, te, ye, ie] = ode45(@(t,y) 1, [0 1], 0, options)
 ```
-Utiliser un objet evenement.
+Utiliser un objet événement.
 
 ```matlab
 event = odeEvent('EventFcn', @(t,y) y - 0.5, 'Response', 'stop');

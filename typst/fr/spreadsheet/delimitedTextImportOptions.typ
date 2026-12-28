@@ -2,7 +2,7 @@
 
 = delimitedTextImportOptions <spreadsheet:delimitedTextImportOptions>
 
-Creer des options pour importer des donnees texte delimitees.
+Créer des options pour importer des données texte délimitées.
 
 == Syntaxe
 
@@ -19,7 +19,7 @@ Creer des options pour importer des donnees texte delimitees.
 
 == Description
 
-#strong[delimitedTextImportOptions]; cree un objet d'options d'importation pour les fichiers texte delimites.
+#strong[delimitedTextImportOptions]; crée un objet d'options d'importation pour les fichiers texte délimités.
 
 
 == Exemple

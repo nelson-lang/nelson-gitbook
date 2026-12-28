@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">timeseries2timetable</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Convertir des donnees de serie temporelle en timetable.</div></div>
+<div class="section syntax-section"><div class="subtitle">Convertir des données de série temporelle en timetable.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -38,15 +38,15 @@ TT = timeseries2timetable(tsArray)
 </tr>
 <tr>
 <td class="param-name">ts</td>
-<td>Donnees de serie temporelle.</td>
+<td>Données de série temporelle.</td>
 </tr>
 <tr>
 <td class="param-name">ts1, ..., tsN</td>
-<td>Series temporelles partageant le meme vecteur de temps, les memes TimeInfo Units et TimeInfo StartDate.</td>
+<td>Séries temporelles partageant le même vecteur de temps, les mêmes TimeInfo Units et TimeInfo StartDate.</td>
 </tr>
 <tr>
 <td class="param-name">tsArray</td>
-<td>Tableau non vide de series temporelles, converti dans l'ordre des colonnes. Il doit etre la seule entree.</td>
+<td>Tableau non vide de séries temporelles, converti dans l'ordre des colonnes. Il doit être la seule entrée.</td>
 </tr>
 </table>
 </div>
@@ -69,8 +69,8 @@ TT = timeseries2timetable(tsArray)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p><b>timeseries2timetable</b> convertit un objet timeseries en timetable.</p>
-    <p>Les temps numeriques relatifs deviennent des durees. Les metadonnees de temps absolu deviennent des temps datetime.</p>
-    <p>Chaque serie temporelle devient une variable, nommee d'apres la propriete <b>Name</b> de la serie, ou <b>Data</b> si elle est vide. Les noms en double sont rendus uniques. Pour combiner des series ayant des vecteurs de temps differents, convertissez-les separement puis utilisez <b>synchronize</b>.</p>
+    <p>Les temps numériques relatifs deviennent des durées. Les métadonnées de temps absolu deviennent des temps datetime.</p>
+    <p>Chaque série temporelle devient une variable, nommée d'après la propriété <b>Name</b> de la série, ou <b>Data</b> si elle est vide. Les noms en double sont rendus uniques. Pour combiner des séries ayant des vecteurs de temps différents, convertissez-les séparément puis utilisez <b>synchronize</b>.</p>
   </div>
 </div>
 <div class="section">

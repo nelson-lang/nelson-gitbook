@@ -1,6 +1,6 @@
 # fcdf
 
-Fonction de repartition F
+Fonction de répartition F
 
 ## 📝 Syntaxe
 
@@ -9,18 +9,18 @@ Fonction de repartition F
 
 ## 📥 Argument d'entrée
 
-- x - tableau numerique reel : valeurs ou la distribution est evaluee.
-- v1 - tableau numerique reel positif ou scalaire : degres de liberte du numerateur.
-- v2 - tableau numerique reel positif ou scalaire : degres de liberte du denominateur.
+- x - tableau numérique réel : valeurs ou la distribution est évaluée.
+- v1 - tableau numérique réel positif ou scalaire : degrés de liberté du numérateur.
+- v2 - tableau numérique réel positif ou scalaire : degrés de liberté du dénominateur.
 
 ## 📤 Argument de sortie
 
-- p - probabilites cumulees ou probabilites de queue superieure.
+- p - probabilités cumulées ou probabilités de queue supérieure.
 
 ## 📄 Description
 
 
-<b>fcdf</b> calcule par defaut les probabilites de queue inferieure de la distribution F et les probabilites de queue superieure avec <b>'upper'</b>.
+<b>fcdf</b> calculé par défaut les probabilités de queue inférieure de la distribution F et les probabilités de queue supérieure avec <b>'upper'</b>.
 
 ## 💡 Exemple
 

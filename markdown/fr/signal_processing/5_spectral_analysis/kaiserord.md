@@ -1,6 +1,6 @@
 # kaiserord
 
-Parametres de conception FIR par fenetre de Kaiser.
+Paramètres de conception FIR par fenêtre de Kaiser.
 
 ## 📝 Syntaxe
 
@@ -9,22 +9,22 @@ Parametres de conception FIR par fenetre de Kaiser.
 
 ## 📥 Argument d'entrée
 
-- F - frequences limites de bandes.
-- A - amplitudes desirees.
-- DEV - ecarts autorises.
-- Fs - frequence d'echantillonnage.
+- F - fréquences limites de bandes.
+- A - amplitudes désirées.
+- DEV - écarts autorisés.
+- Fs - fréquence d'échantillonnage.
 
 ## 📤 Argument de sortie
 
 - N - ordre estime du filtre.
-- Wn - frequence de coupure.
-- beta - parametre beta de Kaiser.
-- ftype - chaine de type de filtre.
+- Wn - fréquence de coupure.
+- beta - paramètre beta de Kaiser.
+- ftype - chaîne de type de filtre.
 
 ## 📄 Description
 
 
-<b>kaiserord</b> estime des parametres FIR utilisables avec <b>fir1</b> et <b>kaiser</b>.
+<b>kaiserord</b> estime des paramètres FIR utilisables avec <b>fir1</b> et <b>kaiser</b>.
 
 ## 💡 Exemple
 

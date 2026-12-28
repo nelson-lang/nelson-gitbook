@@ -1,10 +1,10 @@
-# complexToRealImag
+# ComplexToRealImag
 
 Sépare un signal complexe en sorties réelle et imaginaire.
 
 ## 📝 Syntaxe
 
-- Block type: complexToRealImag
+- Block type: ComplexToRealImag
 
 ## 📥 Argument d'entrée
 
@@ -23,7 +23,7 @@ Sépare un signal complexe en sorties réelle et imaginaire.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Blocs math | 
-| Type | <code>complexToRealImag</code> | 
+| Type | <code>ComplexToRealImag</code> | 
 | Label | Complex to Re-Im | 
 
  
@@ -36,7 +36,7 @@ La page décrit le comportement runtime natif observé dans les sources C++ du m
 
 <b>Sources d’implémentation</b> 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
 **Manifest:** `modules/nflow_blocks/libraries/math/library.json`
  
@@ -47,7 +47,7 @@ Generation de code : prise en charge pour C et Rust.
 
 ## 🔗 Voir aussi
 
-[realImagToComplex](../../nflow_blocks/math/realImagToComplex.md), [complexToMagnitudeAngle](../../nflow_blocks/math/complexToMagnitudeAngle.md).
+[RealImagToComplex](../../nflow_blocks/math/RealImagToComplex.md), [ComplexToMagnitudeAngle](../../nflow_blocks/math/ComplexToMagnitudeAngle.md).
 
 ## 🕔 Historique
 

@@ -11,7 +11,7 @@ LSMR method for sparse linear equations and least squares.
 
 ## 📥 Input argument
 
-- A - a sparse real or complex floating-point matrix.
+- A - a real or complex single or double matrix, sparse or full, or a function handle: <b>afun(x, 'notransp')</b> returns <b>A\*x</b> and <b>afun(x, 'transp')</b> returns <b>A'\*x</b>.
 - b - a real or complex floating-point right-hand side vector compatible with A.
 - tol - a finite real scalar convergence tolerance. Default is 1e-6.
 - maxit - a non-negative integer maximum iteration count.
@@ -71,6 +71,7 @@ M2 = [1 0.5; 0 3];
 | ------- | --------------- |
 | 2.0.0   | initial version |
 | 2.0.0   | added single, complex single, right-preconditioner, initial guess, and residual-history coverage |
+| 2.0.0   | A can be a full matrix or a function handle |
 
 <!--
 ## 👤 Author

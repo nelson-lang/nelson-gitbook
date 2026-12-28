@@ -1,6 +1,6 @@
 # syncevents
 
-Ajouter et synchroniser les variables de la table d'evenements attachee a une timetable.
+Ajouter et synchroniser les variables de la table d'événements attachée à une timetable.
 
 ## 📝 Syntaxe
 
@@ -10,24 +10,24 @@ Ajouter et synchroniser les variables de la table d'evenements attachee a une ti
 
 ## 📥 Argument d'entrée
 
-- TT - Timetable d'entree avec une table d'evenements dans <b>TT.Properties.Events</b>.
-- defaultLabel - Scalaire : libelle des lignes sans evenement, converti dans le type des libelles d'evenements.
-- vars - Variables de la table d'evenements a copier : noms (tableau de string, vecteur de caracteres, cellule de vecteurs de caracteres), indices ou masque logique.
+- TT - Timetable d'entrée avec une table d'événements dans <b>TT.Properties.Events</b>.
+- defaultLabel - Scalaire : libellé des lignes sans événement, converti dans le type des libellés d'événements.
+- vars - Variables de la table d'événements a copier : noms (tableau de string, vecteur de caractères, cellule de vecteurs de caractères), indices ou masque logique.
 
 ## 📤 Argument de sortie
 
-- TT2 - Timetable avec les variables d'evenements ajoutees.
+- TT2 - Timetable avec les variables d'événements ajoutées.
 
 ## 📄 Description
 
 
-<b>syncevents</b> copie les variables de la table d'evenements attachee a <b>TT</b> dans la timetable. Chaque ligne de <b>TT</b> recoit les valeurs des evenements qui ont lieu a son instant : un evenement sans duree ni fin correspond aux lignes a son instant, un evenement avec une duree ou une fin correspond aux lignes dans [instant, fin). Une ligne correspondant a plusieurs evenements est repetee, une fois par evenement, dans l'ordre de la table d'evenements. Les autres lignes recoivent des valeurs manquantes (NaN, NaT, <missing>, <undefined>, un vecteur de caracteres vide dans une cellule, 0 ou false). 
+<b>syncevents</b> copie les variables de la table d'événements attachée à <b>TT</b> dans la timetable. Chaque ligne de <b>TT</b> reçoit les valeurs des événements qui ont lieu a son instant : un événement sans durée ni fin correspond aux lignes a son instant, un événement avec une durée ou une fin correspond aux lignes dans [instant, fin). Une ligne correspondant a plusieurs événements est répétée, une fois par événement, dans l'ordre de la table d'événements. Les autres lignes reçoivent des valeurs manquantes (NaN, NaT, <missing>, <undefined>, un vecteur de caractères vide dans une cellule, 0 ou false). 
 
-Par defaut, toutes les variables de la table d'evenements sont copiees sauf la variable des durees ou des fins d'evenements. Avec <b>EventDataVariables</b>, seules les variables listees sont copiees, dans cet ordre. 
+Par défaut, toutes les variables de la table d'événements sont copiées sauf la variable des durées ou des fins d'événements. Avec <b>EventDataVariables</b>, seules les variables listées sont copiées, dans cet ordre. 
 
-Une variable copiee dont le nom est deja une variable de <b>TT</b> est ajoutee avec le suffixe <b>\_et</b>, la variable de <b>TT</b> etant renommee avec le suffixe <b>\_tt</b>. Les unites et descriptions des variables d'evenements sont copiees. La table d'evenements reste attachee au resultat. 
+Une variable copiée dont le nom est déjà une variable de <b>TT</b> est ajoutée avec le suffixe <b>\_et</b>, la variable de <b>TT</b> étant renommée avec le suffixe <b>\_tt</b>. Les unités et descriptions des variables d'événements sont copiées. La table d'événements reste attachée au résultat. 
 
-Une erreur est levee quand aucune table d'evenements n'est attachee a <b>TT</b>. Pour attacher des evenements, affecter <b>TT.Properties.Events</b>.
+Une erreur est levée quand aucune table d'événements n'est attachée à <b>TT</b>. Pour attacher des événements, affecter <b>TT.Properties.Events</b>.
 
 ## 💡 Exemples
 

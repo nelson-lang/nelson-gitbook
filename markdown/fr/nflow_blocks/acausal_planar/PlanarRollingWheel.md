@@ -4,7 +4,7 @@
 <p align="center">
 <img src="PlanarRollingWheel.svg" width="72"/>
 </p>
-La roue au repere a roule sans glisser sur la ligne de surface fixe (px,py)+(dx,dy), en restant a la hauteur radius.
+La roue au repère a roule sans glisser sur la ligne de surface fixe (px,py)+(dx,dy), en restant a la hauteur radius.
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ La roue au repere a roule sans glisser sur la ligne de surface fixe (px,py)+(dx,
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 1 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+- broches physiques - 1 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ La roue au repere a roule sans glisser sur la ligne de surface fixe (px,py)+(dx,
 ## 📄 Description
 
 
-Composant acausal (Planaire (acausal)). La roue au repere a roule sans glisser sur la ligne de surface fixe (px,py)+(dx,dy), en restant a la hauteur radius. 
+Composant acausal (Planaire (acausal)). La roue au repère a roule sans glisser sur la ligne de surface fixe (px,py)+(dx,dy), en restant a la hauteur radius. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Planaire (acausal) | 
+| Bibliothèque | Planaire (acausal) | 
 | Type | <code>PlanarRollingWheel</code> | 
-| Libelle | PlanarRollingWheel | 
-| Solveur | Abaisse vers <code>planarMechanicalIsland</code>. Solveur de reference <code>dae</code> (algebro-differentiel) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | PlanarRollingWheel | 
+| Solveur | Abaisse vers <code>planarMechanicalIsland</code>. Solveur de référence <code>dae</code> (algébro-différentiel) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_planar/library.json`
  

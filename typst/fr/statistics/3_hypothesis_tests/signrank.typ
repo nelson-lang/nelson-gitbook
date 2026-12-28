@@ -13,9 +13,9 @@ Test des rangs signes de Wilcoxon.
 
 == Description
 
-#strong[signrank]; effectue un test apparie des rangs signes de Wilcoxon. Si #strong[y]; est omis, les valeurs de #strong[x]; sont testees contre zero. Si #strong[y]; est un scalaire, les valeurs de #strong[x]; sont testees contre ce scalaire.
+#strong[signrank]; effectue un test apparie des rangs signes de Wilcoxon. Si #strong[y]; est omis, les valeurs de #strong[x]; sont testées contre zéro. Si #strong[y]; est un scalaire, les valeurs de #strong[x]; sont testées contre ce scalaire.
 
- Les arguments nom-valeur incluent #strong[Alpha];, #strong[Tail]; et #strong[Method];. Les differences nulles et #strong[NaN]; sont omises.
+ Les arguments nom-valeur incluent #strong[Alpha];, #strong[Tail]; et #strong[Method];. Les différences nulles et #strong[NaN]; sont omises.
 
 
 == Exemple

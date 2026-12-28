@@ -122,7 +122,11 @@ Predicates and query functions for date, time, duration, and timezone data.
 - [isweekend](5_query_date_time_arrays/isweekend.md) - Test whether date values fall on Saturday or Sunday.
 - [leapseconds](5_query_date_time_arrays/leapseconds.md) - Return leap second data available to the time module.
 - [leapyear](5_query_date_time_arrays/leapyear.md) - Determine leap year.
+- [timezonedst](5_query_date_time_arrays/timezonedst.md) - Tells if daylight saving time is in effect in a time zone at given serial date numbers.
+- [timezonename](5_query_date_time_arrays/timezonename.md) - Canonical form of a time zone name.
+- [timezoneoffset](5_query_date_time_arrays/timezoneoffset.md) - Offset from UTC, in seconds, of a time zone at given serial date numbers.
 - [timezones](5_query_date_time_arrays/timezones.md) - List timezone names available in the embedded timezone data.
+- [timezoneslist](5_query_date_time_arrays/timezoneslist.md) - List the time zone names of a time zone database.
 - [tzoffset](5_query_date_time_arrays/tzoffset.md) - Return UTC offsets for timezone-aware datetime values.
 
 ## Text and External Time Systems

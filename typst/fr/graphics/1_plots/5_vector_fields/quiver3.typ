@@ -16,13 +16,13 @@ Trace de champ vectoriel 3-D.
 
 == Argument d'entrée
 
-/ X, Y, Z: Coordonnees des bases des fleches, sous forme de scalaires, vecteurs, matrices ou tableaux de meme taille que les composantes.
-/ U, V, W: Composantes vectorielles, sous forme de tableaux numeriques de meme taille.
-/ scale: Facteur d'echelle automatique. Utiliser 0 pour desactiver l'echelle automatique.
-/ LineSpec: Specification de style de ligne, marqueur et couleur.
+/ X, Y, Z: Coordonnées des bases des flèches, sous forme de scalaires, vecteurs, matrices ou tableaux de même taille que les composantes.
+/ U, V, W: Composantes vectorielles, sous forme de tableaux numériques de même taille.
+/ scale: Facteur d'échelle automatique. Utiliser 0 pour désactiver l'échelle automatique.
+/ LineSpec: Spécification de style de ligne, marqueur et couleur.
 / parent: Parent axes ou hggroup.
-/ propertyName: Nom de propriete sous forme de chaine scalaire ou de vecteur de caracteres.
-/ propertyValue: Valeur de propriete.
+/ propertyName: Nom de propriété sous forme de chaîne scalaire ou de vecteur de caractères.
+/ propertyValue: Valeur de propriété.
 
 == Argument de sortie
 
@@ -30,11 +30,11 @@ Trace de champ vectoriel 3-D.
 
 == Description
 
-#strong[quiver3(Z,U,V,W)]; trace des fleches 3-D sur une grille x-y reguliere en utilisant #strong[Z]; comme donnees de coordonnee z.
+#strong[quiver3(Z,U,V,W)]; trace des flèches 3-D sur une grille x-y régulière en utilisant #strong[Z]; comme données de coordonnée z.
 
- #strong[quiver3(X,Y,Z,U,V,W)]; trace les fleches aux coordonnees donnees par #strong[X];, #strong[Y]; et #strong[Z];.
+ #strong[quiver3(X,Y,Z,U,V,W)]; trace les flèches aux coordonnées données par #strong[X];, #strong[Y]; et #strong[Z];.
 
- L'objet retourne a le type #strong[quiver];. Ses proprietes publiques incluent #strong[XData];, #strong[YData];, #strong[ZData];, #strong[UData];, #strong[VData];, #strong[WData];, #strong[AutoScale];, #strong[AutoScaleFactor];, #strong[ScaleFactor];, #strong[Color];, #strong[LineStyle];, #strong[LineWidth];, #strong[Marker];, #strong[MarkerSize];, #strong[MaxHeadSize];, #strong[ShowArrowHead];, #strong[Alignment];, #strong[DisplayName]; et les proprietes graphiques communes.
+ L'objet retourne à le type #strong[quiver];. Ses propriétés publiques incluent #strong[XData];, #strong[YData];, #strong[ZData];, #strong[UData];, #strong[VData];, #strong[WData];, #strong[AutoScale];, #strong[AutoScaleFactor];, #strong[ScaleFactor];, #strong[Color];, #strong[LineStyle];, #strong[LineWidth];, #strong[Marker];, #strong[MarkerSize];, #strong[MaxHeadSize];, #strong[ShowArrowHead];, #strong[Alignment];, #strong[DisplayName]; et les propriétés graphiques communes.
 
 
 == Exemples
@@ -52,7 +52,7 @@ Tracer un champ vectoriel 3-D.
 
 
 #align(center)[#image("quiver3_1.svg")]
-Desactiver l'echelle automatique et styliser les fleches.
+Désactiver l'échelle automatique et styliser les flèches.
 
 ``````matlab
 x = [0 1 2];
@@ -65,7 +65,7 @@ x = [0 1 2];
  h.LineWidth = 1.5;
 ``````
 
-Tracer les normales de surface sous forme de fleches 3-D.
+Tracer les normales de surface sous forme de flèches 3-D.
 
 ``````matlab
 [X,Y] = meshgrid(-2:0.25:2,-1:0.2:1);

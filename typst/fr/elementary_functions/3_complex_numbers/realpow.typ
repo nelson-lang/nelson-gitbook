@@ -2,7 +2,7 @@
 
 = realpow <elementary_functions:3_complex_numbers.realpow>
 
-Puissance element par element avec resultat reel.
+Puissance élément par élément avec résultat réel.
 
 == Syntaxe
 
@@ -10,18 +10,18 @@ Puissance element par element avec resultat reel.
 
 == Argument d'entrée
 
-/ X: Valeurs reelles de base.
-/ Y: Valeurs reelles d'exposant.
+/ X: Valeurs réelles de base.
+/ Y: Valeurs réelles d'exposant.
 
 == Argument de sortie
 
-/ Z: resultat de X .^ Y lorsque toutes les valeurs sont reelles.
+/ Z: résultat de X .^ Y lorsque toutes les valeurs sont réelles.
 
 == Description
 
-#strong[realpow]; calcule les puissances element par element et retourne une erreur si une entree ou le resultat est complexe.
+#strong[realpow]; calcule les puissances élément par élément et retourne une erreur si une entrée ou le résultat est complexe.
 
- #strong[X]; et #strong[Y]; doivent avoir des tailles compatibles pour la puissance element par element.
+ #strong[X]; et #strong[Y]; doivent avoir des tailles compatibles pour la puissance élément par élément.
 
 
 == Exemple

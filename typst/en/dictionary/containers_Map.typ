@@ -33,9 +33,11 @@ Object that maps unique keys to values.
 
  When keys are provided as logical, int8, uint8, int16, or uint16 arrays, the inferred key type is #strong[double];.
 
- Values are accessed with parenthesis indexing, for example #strong[m('name')];. Assigning #strong[m(key) \= value]; inserts a new entry or replaces an existing value. The #strong[remove]; method deletes entries.
+ Values are accessed with parenthesis indexing, for example #strong[m('name')];. Assigning #strong[m(key) \= value]; inserts a new entry or replaces an existing value. The #strong[remove]; method deletes entries. An empty value is accepted only when the value type is #strong[any];, or #strong[char]; for empty text.
 
  The #strong[keys]; and #strong[values]; methods return cell arrays. The #strong[isKey]; method checks whether keys are present and accepts a scalar key or a cell array of keys.
+
+ The value of a key cannot be indexed directly: #strong[m(key)(2)]; and #strong[m.values{1}]; raise an error. Store the value in a variable first.
 
 
 == Examples

@@ -2,7 +2,7 @@
 
 = bitget <operators:bitget>
 
-Retourne des bits selectionnes.
+Retourne des bits sélectionnés.
 
 == Syntaxe
 
@@ -11,17 +11,17 @@ Retourne des bits selectionnes.
 
 == Argument d'entrée
 
-/ A: Tableau entier, ou tableau double avec valeurs entieres positives.
-/ bit: Position de bit entiere positive.
-/ assumedtype: Nom de type entier utilise pour une entree double.
+/ A: Tableau entier, ou tableau double avec valeurs entières positives.
+/ bit: Position de bit entière positive.
+/ assumedtype: Nom de type entier utilisé pour une entrée double.
 
 == Argument de sortie
 
-/ C: Tableau contenant des valeurs zero ou un.
+/ C: Tableau contenant des valeurs zéro ou un.
 
 == Description
 
-#strong[C \= bitget(A, bit)]; retourne la valeur du bit selectionne pour chaque element de #strong[A];.
+#strong[C \= bitget(A, bit)]; retourne la valeur du bit sélectionne pour chaque élément de #strong[A];.
 
 
 == Exemple

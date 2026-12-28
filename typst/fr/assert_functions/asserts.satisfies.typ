@@ -2,7 +2,7 @@
 
 = asserts.satisfies <assert_functions:asserts.satisfies>
 
-Verifie une valeur avec un predicat personnalise.
+Vérifie une valeur avec un prédicat personnalisé.
 
 == Syntaxe
 
@@ -11,19 +11,19 @@ Verifie une valeur avec un predicat personnalise.
 
 == Argument d'entrée
 
-/ value: Valeur passee comme unique entree au predicat.
+/ value: Valeur passée comme unique entrée au prédicat.
 / predicate: Handle de fonction ou nom de fonction. Il doit retourner un scalaire logique.
 
 == Argument de sortie
 
-/ res: true si l'assertion reussit, false sinon.
-/ msg: message d'echec de l'assertion, vide en cas de succes.
+/ res: true si l'assertion réussit, false sinon.
+/ msg: message d'échec de l'assertion, vide en cas de succès.
 
 == Description
 
-L'assertion reussit lorsque predicate(value) retourne le scalaire logique true.
+L'assertion réussit lorsque predicate(value) retourne le scalaire logique true.
 
- Les predicats invalides ou les resultats non logiques levent immediatement une erreur d'argument.
+ Les prédicats invalides ou les résultats non logiques levent immédiatement une erreur d'argument.
 
 
 == Exemples

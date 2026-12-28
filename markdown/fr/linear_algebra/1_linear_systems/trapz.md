@@ -1,6 +1,6 @@
 # trapz
 
-Integration numerique par la methode des trapezes.
+Intégration numérique par la méthode des trapezes.
 
 ## 📝 Syntaxe
 
@@ -11,22 +11,22 @@ Integration numerique par la methode des trapezes.
 
 ## 📥 Argument d'entrée
 
-- Y - vecteur ou matrice (reel ou single)
+- Y - vecteur ou matrice (réel ou single)
 - X - espacement des points : vecteur
 - dim - dimension : entier positif scalaire
 
 ## 📤 Argument de sortie
 
-- Z - integrale : scalaire, vecteur ou matrice.
+- Z - intégrale : scalaire, vecteur ou matrice.
 
 ## 📄 Description
 
 
-<b>trapz(Y)</b> calcule l'integrale approchee de <b>Y</b> par la methode des trapezes avec un espacement unitaire, selon la premiere dimension non singuliere. 
+<b>trapz(Y)</b> calcule l'intégrale approchée de <b>Y</b> par la méthode des trapezes avec un espacement unitaire, selon la première dimension non singulière. 
 
-<b>trapz(X, Y)</b> integre <b>Y</b> par rapport aux coordonnees donnees par <b>X</b>. 
+<b>trapz(X, Y)</b> intègre <b>Y</b> par rapport aux coordonnées données par <b>X</b>. 
 
-Utilisez <b>dim</b> pour integrer selon une dimension donnee.
+Utilisez <b>dim</b> pour intégrer selon une dimension donnée.
 
 ## 💡 Exemple
 

@@ -1,6 +1,6 @@
 # vartype
 
-Selectionne des variables de table par type.
+Sélectionne des variables de table par type.
 
 ## 📝 Syntaxe
 
@@ -8,16 +8,16 @@ Selectionne des variables de table par type.
 
 ## 📥 Argument d'entrée
 
-- typeName - Nom de classe utilise pour selectionner les variables.
+- typeName - Nom de classe utilisé pour sélectionner les variables.
 
 ## 📤 Argument de sortie
 
-- S - Selecteur de type de variable.
+- S - Sélecteur de type de variable.
 
 ## 📄 Description
 
 
-<b>vartype</b> cree un selecteur utilisable par des fonctions de table comme <b>varfun</b> et <b>convertvars</b>.
+<b>vartype</b> crée un sélecteur utilisable par des fonctions de table comme <b>varfun</b> et <b>convertvars</b>.
 
 ## 💡 Exemple
 

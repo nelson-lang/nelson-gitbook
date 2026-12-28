@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= multiportSwitch <nflow_blocks:utility.multiportSwitch>
+= MultiPortSwitch <nflow_blocks:utility.MultiPortSwitch>
 
 Routes one of several data inputs to the output, selected by a control input.
 
 == Syntax
 
-- #raw("Block type: multiportSwitch");
+- #raw("Block type: MultiPortSwitch");
 
 == Input argument
 
@@ -26,7 +26,7 @@ Routes one of several data inputs to the output, selected by a control input.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Utility], 
-  [Type], [#raw("multiportSwitch");], 
+  [Type], [#raw("MultiPortSwitch");], 
   [Label], [Multiport Switch], 
 )
  #strong[Description];
@@ -45,12 +45,12 @@ Routes one of several data inputs to the output, selected by a control input.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/multiportSwitch.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/MultiPortSwitch.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:utility.mux>)[mux];.
+#nlink(<nflow_blocks:utility.Mux>)[Mux];.
 
 == History
 

@@ -1,5 +1,5 @@
 // index.js - Search index for Nelson help system
-// Auto-generated on 1794156500
+// Auto-generated on 1798449035
 
 // Define the index in a globally accessible variable
 window.searchIndex = [
@@ -82,6 +82,12 @@ window.searchIndex = [
     "content": "Modify or display Nelson’s load path."
   },
   {
+    "title": "pathdef",
+    "url": "./functions_manager/pathdef.html",
+    "path": "./functions_manager/pathdef.html",
+    "content": "Search path saved by savepath."
+  },
+  {
     "title": "private functions",
     "url": "./functions_manager/private_functions.html",
     "path": "./functions_manager/private_functions.html",
@@ -104,6 +110,12 @@ window.searchIndex = [
     "url": "./functions_manager/rmpath.html",
     "path": "./functions_manager/rmpath.html",
     "content": "Remove directory from search path."
+  },
+  {
+    "title": "savepath",
+    "url": "./functions_manager/savepath.html",
+    "path": "./functions_manager/savepath.html",
+    "content": "Save the search path for the next sessions."
   },
   {
     "title": "userpath",
@@ -415,7 +427,7 @@ window.searchIndex = [
     "title": "isMATLABReleaseOlderThan",
     "url": "./core/isMATLABReleaseOlderThan.html",
     "path": "./core/isMATLABReleaseOlderThan.html",
-    "content": "Compare current release to a MATLAB release."
+    "content": "Compare the current release with a given release."
   },
   {
     "title": "isstr",
@@ -982,6 +994,12 @@ window.searchIndex = [
     "content": "Display prompt and wait for user input."
   },
   {
+    "title": "more",
+    "url": "./console/more.html",
+    "path": "./console/more.html",
+    "content": "Display long output one page at a time."
+  },
+  {
     "title": "terminal_size",
     "url": "./console/terminal_size.html",
     "path": "./console/terminal_size.html",
@@ -1148,6 +1166,12 @@ window.searchIndex = [
     "url": "./types/inferiorto.html",
     "path": "./types/inferiorto.html",
     "content": "Declare inferior class precedence."
+  },
+  {
+    "title": "isUnderlyingType",
+    "url": "./types/isUnderlyingType.html",
+    "path": "./types/isUnderlyingType.html",
+    "content": "Check the underlying data type."
   },
   {
     "title": "isa",
@@ -1534,6 +1558,18 @@ window.searchIndex = [
     "content": "Returns I,J,V triplets from a sparse matrix."
   },
   {
+    "title": "colperm",
+    "url": "./sparse/colperm.html",
+    "path": "./sparse/colperm.html",
+    "content": "Column permutation sorted by nonzero count."
+  },
+  {
+    "title": "dmperm",
+    "url": "./sparse/dmperm.html",
+    "path": "./sparse/dmperm.html",
+    "content": "Dulmage-Mendelsohn decomposition."
+  },
+  {
     "title": "full",
     "url": "./sparse/full.html",
     "path": "./sparse/full.html",
@@ -1616,6 +1652,12 @@ window.searchIndex = [
     "url": "./sparse/sprandn.html",
     "path": "./sparse/sprandn.html",
     "content": "Sparse normally distributed random matrix."
+  },
+  {
+    "title": "sprandsym",
+    "url": "./sparse/sprandsym.html",
+    "path": "./sparse/sprandsym.html",
+    "content": "Random sparse symmetric matrix."
   },
   {
     "title": "sprank",
@@ -2476,6 +2518,12 @@ window.searchIndex = [
     "content": "Set a property value of an handle object."
   },
   {
+    "title": "setProperties",
+    "url": "./handle/setProperties.html",
+    "path": "./handle/setProperties.html",
+    "content": "Set property values from constructor arguments."
+  },
+  {
     "title": "superclasses",
     "url": "./handle/superclasses.html",
     "path": "./handle/superclasses.html",
@@ -3070,6 +3118,12 @@ window.searchIndex = [
     "content": "Determine if timetable rows are sorted."
   },
   {
+    "title": "labels",
+    "url": "./table/8_timetables_events/labels.html",
+    "path": "./table/8_timetables_events/labels.html",
+    "content": "Timetable row subscript by row time values."
+  },
+  {
     "title": "lag",
     "url": "./table/8_timetables_events/lag.html",
     "path": "./table/8_timetables_events/lag.html",
@@ -3286,6 +3340,12 @@ window.searchIndex = [
     "content": "Set bit at a specified position."
   },
   {
+    "title": "bitshift",
+    "url": "./operators/bitshift.html",
+    "path": "./operators/bitshift.html",
+    "content": "Shift bits by a given number of places."
+  },
+  {
     "title": "bitxor",
     "url": "./operators/bitxor.html",
     "path": "./operators/bitxor.html",
@@ -3500,6 +3560,12 @@ window.searchIndex = [
     "url": "./constructors_functions/NaN.html",
     "path": "./constructors_functions/NaN.html",
     "content": "Creates an Not-a-Number"
+  },
+  {
+    "title": "createArray",
+    "url": "./constructors_functions/createArray.html",
+    "path": "./constructors_functions/createArray.html",
+    "content": "Create an array filled with a value."
   },
   {
     "title": "diag",
@@ -4129,7 +4195,13 @@ window.searchIndex = [
     "title": "isapprox",
     "url": "./elementary_functions/7_indexing_dimensions/isapprox.html",
     "path": "./elementary_functions/7_indexing_dimensions/isapprox.html",
-    "content": "Return true if arguments are approximately equal, within the precision."
+    "content": "Determine approximate equality, element by element."
+  },
+  {
+    "title": "isapproxnorm",
+    "url": "./elementary_functions/7_indexing_dimensions/isapproxnorm.html",
+    "path": "./elementary_functions/7_indexing_dimensions/isapproxnorm.html",
+    "content": "Determine approximate equality of whole arrays with a norm."
   },
   {
     "title": "iscolumn",
@@ -4654,6 +4726,42 @@ window.searchIndex = [
     "content": "The Special Functions module provides tools for performing advanced mathematical operations in Nelson. It includes functions for statistical distributions, combinatorial calculations, and other specialized mathematical computations that are essential in various scientific and engineering applications. This module enhances Nelson's capabilities by offering a range of functions that support complex analyses and modeling tasks."
   },
   {
+    "title": "airy",
+    "url": "./special_functions/airy.html",
+    "path": "./special_functions/airy.html",
+    "content": "Airy functions."
+  },
+  {
+    "title": "besselh",
+    "url": "./special_functions/besselh.html",
+    "path": "./special_functions/besselh.html",
+    "content": "Bessel function of the third kind (Hankel function)."
+  },
+  {
+    "title": "besseli",
+    "url": "./special_functions/besseli.html",
+    "path": "./special_functions/besseli.html",
+    "content": "Modified Bessel function of the first kind."
+  },
+  {
+    "title": "besselj",
+    "url": "./special_functions/besselj.html",
+    "path": "./special_functions/besselj.html",
+    "content": "Bessel function of the first kind."
+  },
+  {
+    "title": "besselk",
+    "url": "./special_functions/besselk.html",
+    "path": "./special_functions/besselk.html",
+    "content": "Modified Bessel function of the second kind."
+  },
+  {
+    "title": "bessely",
+    "url": "./special_functions/bessely.html",
+    "path": "./special_functions/bessely.html",
+    "content": "Bessel function of the second kind."
+  },
+  {
     "title": "beta",
     "url": "./special_functions/beta.html",
     "path": "./special_functions/beta.html",
@@ -4664,6 +4772,12 @@ window.searchIndex = [
     "url": "./special_functions/betainc.html",
     "path": "./special_functions/betainc.html",
     "content": "Incomplete beta function"
+  },
+  {
+    "title": "betaincinv",
+    "url": "./special_functions/betaincinv.html",
+    "path": "./special_functions/betaincinv.html",
+    "content": "Inverse of the regularized incomplete beta function."
   },
   {
     "title": "betaln",
@@ -4714,6 +4828,12 @@ window.searchIndex = [
     "content": "Inverse error function"
   },
   {
+    "title": "expint",
+    "url": "./special_functions/expint.html",
+    "path": "./special_functions/expint.html",
+    "content": "Exponential integral."
+  },
+  {
     "title": "factor",
     "url": "./special_functions/factor.html",
     "path": "./special_functions/factor.html",
@@ -4730,6 +4850,12 @@ window.searchIndex = [
     "url": "./special_functions/gammainc.html",
     "path": "./special_functions/gammainc.html",
     "content": "Incomplete gamma function."
+  },
+  {
+    "title": "gammaincinv",
+    "url": "./special_functions/gammaincinv.html",
+    "path": "./special_functions/gammaincinv.html",
+    "content": "Inverse of the regularized incomplete gamma function."
   },
   {
     "title": "gammaln",
@@ -4816,6 +4942,12 @@ window.searchIndex = [
     "content": "Least common multiple."
   },
   {
+    "title": "legendre",
+    "url": "./special_functions/legendre.html",
+    "path": "./special_functions/legendre.html",
+    "content": "Associated Legendre functions."
+  },
+  {
     "title": "makima",
     "url": "./special_functions/makima.html",
     "path": "./special_functions/makima.html",
@@ -4844,6 +4976,12 @@ window.searchIndex = [
     "url": "./special_functions/primes.html",
     "path": "./special_functions/primes.html",
     "content": "Prime numbers less than or equal to input value"
+  },
+  {
+    "title": "psi",
+    "url": "./special_functions/psi.html",
+    "path": "./special_functions/psi.html",
+    "content": "Digamma and polygamma functions."
   },
   {
     "title": "quadgk",
@@ -4924,6 +5062,18 @@ window.searchIndex = [
     "content": "Solve a linear system of equations."
   },
   {
+    "title": "lscov",
+    "url": "./linear_algebra/1_linear_systems/lscov.html",
+    "path": "./linear_algebra/1_linear_systems/lscov.html",
+    "content": "Least-squares solution with known covariance."
+  },
+  {
+    "title": "lsqminnorm",
+    "url": "./linear_algebra/1_linear_systems/lsqminnorm.html",
+    "path": "./linear_algebra/1_linear_systems/lsqminnorm.html",
+    "content": "Minimum norm least-squares solution of a linear system."
+  },
+  {
     "title": "null",
     "url": "./linear_algebra/1_linear_systems/null.html",
     "path": "./linear_algebra/1_linear_systems/null.html",
@@ -4990,6 +5140,12 @@ window.searchIndex = [
     "content": "Cholesky factorization."
   },
   {
+    "title": "decomposition",
+    "url": "./linear_algebra/2_decompositions/decomposition.html",
+    "path": "./linear_algebra/2_decompositions/decomposition.html",
+    "content": "Matrix decomposition to solve several linear systems."
+  },
+  {
     "title": "hess",
     "url": "./linear_algebra/2_decompositions/hess.html",
     "path": "./linear_algebra/2_decompositions/hess.html",
@@ -5026,6 +5182,12 @@ window.searchIndex = [
     "content": "Diagonal scaling to improve eigenvalue accuracy."
   },
   {
+    "title": "cdf2rdf",
+    "url": "./linear_algebra/3_eigen_singular_values/cdf2rdf.html",
+    "path": "./linear_algebra/3_eigen_singular_values/cdf2rdf.html",
+    "content": "Convert complex diagonal form to real block diagonal form."
+  },
+  {
     "title": "eig",
     "url": "./linear_algebra/3_eigen_singular_values/eig.html",
     "path": "./linear_algebra/3_eigen_singular_values/eig.html",
@@ -5036,6 +5198,36 @@ window.searchIndex = [
     "url": "./linear_algebra/3_eigen_singular_values/eigs.html",
     "path": "./linear_algebra/3_eigen_singular_values/eigs.html",
     "content": "Selected eigenvalues and eigenvectors of a sparse matrix."
+  },
+  {
+    "title": "gsvd",
+    "url": "./linear_algebra/3_eigen_singular_values/gsvd.html",
+    "path": "./linear_algebra/3_eigen_singular_values/gsvd.html",
+    "content": "Generalized singular value decomposition."
+  },
+  {
+    "title": "ordeig",
+    "url": "./linear_algebra/3_eigen_singular_values/ordeig.html",
+    "path": "./linear_algebra/3_eigen_singular_values/ordeig.html",
+    "content": "Eigenvalues of a matrix in Schur form."
+  },
+  {
+    "title": "ordqz",
+    "url": "./linear_algebra/3_eigen_singular_values/ordqz.html",
+    "path": "./linear_algebra/3_eigen_singular_values/ordqz.html",
+    "content": "Reorder the eigenvalues of a generalized Schur decomposition."
+  },
+  {
+    "title": "ordschur",
+    "url": "./linear_algebra/3_eigen_singular_values/ordschur.html",
+    "path": "./linear_algebra/3_eigen_singular_values/ordschur.html",
+    "content": "Reorder the eigenvalues of a Schur decomposition."
+  },
+  {
+    "title": "qz",
+    "url": "./linear_algebra/3_eigen_singular_values/qz.html",
+    "path": "./linear_algebra/3_eigen_singular_values/qz.html",
+    "content": "Generalized Schur decomposition."
   },
   {
     "title": "rsf2csf",
@@ -5092,6 +5284,24 @@ window.searchIndex = [
     "content": "Page-wise matrix inverse."
   },
   {
+    "title": "pagelsqminnorm",
+    "url": "./linear_algebra/4_matrix_functions/pagelsqminnorm.html",
+    "path": "./linear_algebra/4_matrix_functions/pagelsqminnorm.html",
+    "content": "Page-wise minimum norm least-squares solution."
+  },
+  {
+    "title": "pagemldivide",
+    "url": "./linear_algebra/4_matrix_functions/pagemldivide.html",
+    "path": "./linear_algebra/4_matrix_functions/pagemldivide.html",
+    "content": "Page-wise left matrix division."
+  },
+  {
+    "title": "pagemrdivide",
+    "url": "./linear_algebra/4_matrix_functions/pagemrdivide.html",
+    "path": "./linear_algebra/4_matrix_functions/pagemrdivide.html",
+    "content": "Page-wise right matrix division."
+  },
+  {
     "title": "pagemtimes",
     "url": "./linear_algebra/4_matrix_functions/pagemtimes.html",
     "path": "./linear_algebra/4_matrix_functions/pagemtimes.html",
@@ -5102,6 +5312,18 @@ window.searchIndex = [
     "url": "./linear_algebra/4_matrix_functions/pagenorm.html",
     "path": "./linear_algebra/4_matrix_functions/pagenorm.html",
     "content": "Page-wise matrix or vector norm."
+  },
+  {
+    "title": "pagepinv",
+    "url": "./linear_algebra/4_matrix_functions/pagepinv.html",
+    "path": "./linear_algebra/4_matrix_functions/pagepinv.html",
+    "content": "Page-wise pseudoinverse."
+  },
+  {
+    "title": "pagesvd",
+    "url": "./linear_algebra/4_matrix_functions/pagesvd.html",
+    "path": "./linear_algebra/4_matrix_functions/pagesvd.html",
+    "content": "Page-wise singular value decomposition."
   },
   {
     "title": "pagetranspose",
@@ -5230,6 +5452,12 @@ window.searchIndex = [
     "content": "Quasi-minimal residual method for sparse linear systems."
   },
   {
+    "title": "tfqmr",
+    "url": "./linear_algebra/6_iterative_solvers/tfqmr.html",
+    "path": "./linear_algebra/6_iterative_solvers/tfqmr.html",
+    "content": "Transpose-free quasi-minimal residual method."
+  },
+  {
     "title": "Preconditioners",
     "url": "./linear_algebra/index.html",
     "path": "sections/linear_algebra",
@@ -5356,6 +5584,12 @@ window.searchIndex = [
     "content": "Mean or median absolute deviation."
   },
   {
+    "title": "mape",
+    "url": "./statistics/1_descriptive_statistics_visualization/mape.html",
+    "path": "./statistics/1_descriptive_statistics_visualization/mape.html",
+    "content": "Mean absolute percentage error."
+  },
+  {
     "title": "mean",
     "url": "./statistics/1_descriptive_statistics_visualization/mean.html",
     "path": "./statistics/1_descriptive_statistics_visualization/mean.html",
@@ -5450,6 +5684,12 @@ window.searchIndex = [
     "url": "./statistics/1_descriptive_statistics_visualization/range.html",
     "path": "./statistics/1_descriptive_statistics_visualization/range.html",
     "content": "Range of values."
+  },
+  {
+    "title": "rmse",
+    "url": "./statistics/1_descriptive_statistics_visualization/rmse.html",
+    "path": "./statistics/1_descriptive_statistics_visualization/rmse.html",
+    "content": "Root mean square error."
   },
   {
     "title": "skewness",
@@ -6934,10 +7174,22 @@ window.searchIndex = [
     "content": "Determine whether all array elements are between lower and upper bounds."
   },
   {
+    "title": "allunique",
+    "url": "./data_analysis/allunique.html",
+    "path": "./data_analysis/allunique.html",
+    "content": "Check whether all values are distinct."
+  },
+  {
     "title": "anymissing",
     "url": "./data_analysis/anymissing.html",
     "path": "./data_analysis/anymissing.html",
     "content": "Check whether an array contains missing values."
+  },
+  {
+    "title": "anynan",
+    "url": "./data_analysis/anynan.html",
+    "path": "./data_analysis/anynan.html",
+    "content": "Check whether an array contains NaN values."
   },
   {
     "title": "bounds",
@@ -6956,6 +7208,12 @@ window.searchIndex = [
     "url": "./data_analysis/conv2.html",
     "path": "./data_analysis/conv2.html",
     "content": "2-D convolution."
+  },
+  {
+    "title": "convn",
+    "url": "./data_analysis/convn.html",
+    "path": "./data_analysis/convn.html",
+    "content": "N-D convolution."
   },
   {
     "title": "cummax",
@@ -7060,6 +7318,12 @@ window.searchIndex = [
     "content": "Determine if array is sorted."
   },
   {
+    "title": "isuniform",
+    "url": "./data_analysis/isuniform.html",
+    "path": "./data_analysis/isuniform.html",
+    "content": "Check whether a vector is evenly spaced."
+  },
+  {
     "title": "max",
     "url": "./data_analysis/max.html",
     "path": "./data_analysis/max.html",
@@ -7132,6 +7396,18 @@ window.searchIndex = [
     "content": "Normalize data."
   },
   {
+    "title": "numunique",
+    "url": "./data_analysis/numunique.html",
+    "path": "./data_analysis/numunique.html",
+    "content": "Number of distinct values."
+  },
+  {
+    "title": "paddata",
+    "url": "./data_analysis/paddata.html",
+    "path": "./data_analysis/paddata.html",
+    "content": "Pad data to a given length."
+  },
+  {
     "title": "prod",
     "url": "./data_analysis/prod.html",
     "path": "./data_analysis/prod.html",
@@ -7202,6 +7478,12 @@ window.searchIndex = [
     "url": "./data_analysis/summary.html",
     "path": "./data_analysis/summary.html",
     "content": "Summarize table variables or categorical values."
+  },
+  {
+    "title": "trimdata",
+    "url": "./data_analysis/trimdata.html",
+    "path": "./data_analysis/trimdata.html",
+    "content": "Trim data to a given length."
   },
   {
     "title": "union",
@@ -7738,6 +8020,12 @@ window.searchIndex = [
     "content": "Interpolate scattered data"
   },
   {
+    "title": "inpolygon",
+    "url": "./geometry/inpolygon.html",
+    "path": "./geometry/inpolygon.html",
+    "content": "Points inside or on the edge of a polygon."
+  },
+  {
     "title": "nsidedpoly",
     "url": "./geometry/nsidedpoly.html",
     "path": "./geometry/nsidedpoly.html",
@@ -7846,6 +8134,78 @@ window.searchIndex = [
     "content": "Gramian-based balancing of state-space realizations."
   },
   {
+    "title": "chgFreqUnit",
+    "url": "./control_system/1_dynamic_system_models/chgFreqUnit.html",
+    "path": "./control_system/1_dynamic_system_models/chgFreqUnit.html",
+    "content": "Changes the frequency unit of a frequency response."
+  },
+  {
+    "title": "drss",
+    "url": "./control_system/1_dynamic_system_models/drss.html",
+    "path": "./control_system/1_dynamic_system_models/drss.html",
+    "content": "Random stable discrete-time state-space model."
+  },
+  {
+    "title": "dss",
+    "url": "./control_system/1_dynamic_system_models/dss.html",
+    "path": "./control_system/1_dynamic_system_models/dss.html",
+    "content": "Descriptor state-space model."
+  },
+  {
+    "title": "fcat",
+    "url": "./control_system/1_dynamic_system_models/fcat.html",
+    "path": "./control_system/1_dynamic_system_models/fcat.html",
+    "content": "Puts together the frequencies of several responses."
+  },
+  {
+    "title": "fdel",
+    "url": "./control_system/1_dynamic_system_models/fdel.html",
+    "path": "./control_system/1_dynamic_system_models/fdel.html",
+    "content": "Removes frequencies from a frequency response."
+  },
+  {
+    "title": "fnorm",
+    "url": "./control_system/1_dynamic_system_models/fnorm.html",
+    "path": "./control_system/1_dynamic_system_models/fnorm.html",
+    "content": "Norm of a frequency response at each frequency."
+  },
+  {
+    "title": "frd",
+    "url": "./control_system/1_dynamic_system_models/frd.html",
+    "path": "./control_system/1_dynamic_system_models/frd.html",
+    "content": "Frequency response data model."
+  },
+  {
+    "title": "frdata",
+    "url": "./control_system/1_dynamic_system_models/frdata.html",
+    "path": "./control_system/1_dynamic_system_models/frdata.html",
+    "content": "Data of a frequency response model."
+  },
+  {
+    "title": "fselect",
+    "url": "./control_system/1_dynamic_system_models/fselect.html",
+    "path": "./control_system/1_dynamic_system_models/fselect.html",
+    "content": "Keeps some frequencies of a frequency response."
+  },
+  {
+    "title": "hasInternalDelay",
+    "url": "./control_system/1_dynamic_system_models/hasInternalDelay.html",
+    "path": "./control_system/1_dynamic_system_models/hasInternalDelay.html",
+    "content": "Check if a model has internal delays."
+  },
+  {
+    "title": "hasdelay",
+    "url": "./control_system/1_dynamic_system_models/hasdelay.html",
+    "path": "./control_system/1_dynamic_system_models/hasdelay.html",
+    "content": "Check if a model has time delays."
+  },
+  {
+    "title": "interp",
+    "url": "./control_system/1_dynamic_system_models/interp.html",
+    "path": "./control_system/1_dynamic_system_models/interp.html",
+    "content": "Estimates a frequency response at other frequencies."
+  },
+  {
     "title": "isct",
     "url": "./control_system/1_dynamic_system_models/isct.html",
     "path": "./control_system/1_dynamic_system_models/isct.html",
@@ -7862,6 +8222,12 @@ window.searchIndex = [
     "url": "./control_system/1_dynamic_system_models/islti.html",
     "path": "./control_system/1_dynamic_system_models/islti.html",
     "content": "Checks if variable is an linear model tf, ss or zpk."
+  },
+  {
+    "title": "isproper",
+    "url": "./control_system/1_dynamic_system_models/isproper.html",
+    "path": "./control_system/1_dynamic_system_models/isproper.html",
+    "content": "Check if a model is proper."
   },
   {
     "title": "issiso",
@@ -7882,10 +8248,34 @@ window.searchIndex = [
     "content": "Minimal realization or pole-zero cancellation."
   },
   {
+    "title": "nmodels",
+    "url": "./control_system/1_dynamic_system_models/nmodels.html",
+    "path": "./control_system/1_dynamic_system_models/nmodels.html",
+    "content": "Number of models."
+  },
+  {
+    "title": "order",
+    "url": "./control_system/1_dynamic_system_models/order.html",
+    "path": "./control_system/1_dynamic_system_models/order.html",
+    "content": "Number of states of a model."
+  },
+  {
     "title": "pole",
     "url": "./control_system/1_dynamic_system_models/pole.html",
     "path": "./control_system/1_dynamic_system_models/pole.html",
     "content": "Poles of dynamic system."
+  },
+  {
+    "title": "repsys",
+    "url": "./control_system/1_dynamic_system_models/repsys.html",
+    "path": "./control_system/1_dynamic_system_models/repsys.html",
+    "content": "Repeat a model."
+  },
+  {
+    "title": "rss",
+    "url": "./control_system/1_dynamic_system_models/rss.html",
+    "path": "./control_system/1_dynamic_system_models/rss.html",
+    "content": "Random stable continuous-time state-space model."
   },
   {
     "title": "ss",
@@ -7900,6 +8290,12 @@ window.searchIndex = [
     "content": "Access state-space model data."
   },
   {
+    "title": "stack",
+    "url": "./control_system/1_dynamic_system_models/stack.html",
+    "path": "./control_system/1_dynamic_system_models/stack.html",
+    "content": "Array of models."
+  },
+  {
     "title": "tf",
     "url": "./control_system/1_dynamic_system_models/tf.html",
     "path": "./control_system/1_dynamic_system_models/tf.html",
@@ -7910,6 +8306,12 @@ window.searchIndex = [
     "url": "./control_system/1_dynamic_system_models/tfdata.html",
     "path": "./control_system/1_dynamic_system_models/tfdata.html",
     "content": "Access transfer function model data."
+  },
+  {
+    "title": "totaldelay",
+    "url": "./control_system/1_dynamic_system_models/totaldelay.html",
+    "path": "./control_system/1_dynamic_system_models/totaldelay.html",
+    "content": "Total delay between each input and each output."
   },
   {
     "title": "tzero",
@@ -7930,6 +8332,12 @@ window.searchIndex = [
     "content": "Constructs a zero-pole-gain model."
   },
   {
+    "title": "zpkdata",
+    "url": "./control_system/1_dynamic_system_models/zpkdata.html",
+    "path": "./control_system/1_dynamic_system_models/zpkdata.html",
+    "content": "Access zero-pole-gain model data."
+  },
+  {
     "title": "Model Conversion and Interconnection",
     "url": "./control_system/index.html",
     "path": "sections/control_system",
@@ -7940,6 +8348,12 @@ window.searchIndex = [
     "url": "./control_system/2_model_conversion_interconnection/abcdchk.html",
     "path": "./control_system/2_model_conversion_interconnection/abcdchk.html",
     "content": "Verifies the dimensional compatibility of matrices A, B, C, and D."
+  },
+  {
+    "title": "absorbDelay",
+    "url": "./control_system/2_model_conversion_interconnection/absorbDelay.html",
+    "path": "./control_system/2_model_conversion_interconnection/absorbDelay.html",
+    "content": "Replace time delays."
   },
   {
     "title": "append",
@@ -7960,6 +8374,12 @@ window.searchIndex = [
     "content": "Convert model from continuous to discrete time."
   },
   {
+    "title": "c2dOptions",
+    "url": "./control_system/2_model_conversion_interconnection/c2dOptions.html",
+    "path": "./control_system/2_model_conversion_interconnection/c2dOptions.html",
+    "content": "Options of the conversion from continuous to discrete time."
+  },
+  {
     "title": "d2c",
     "url": "./control_system/2_model_conversion_interconnection/d2c.html",
     "path": "./control_system/2_model_conversion_interconnection/d2c.html",
@@ -7978,6 +8398,18 @@ window.searchIndex = [
     "content": "Create periodic signals for simulating system response."
   },
   {
+    "title": "getDelayModel",
+    "url": "./control_system/2_model_conversion_interconnection/getDelayModel.html",
+    "path": "./control_system/2_model_conversion_interconnection/getDelayModel.html",
+    "content": "Separate the internal delays of a model."
+  },
+  {
+    "title": "pade",
+    "url": "./control_system/2_model_conversion_interconnection/pade.html",
+    "path": "./control_system/2_model_conversion_interconnection/pade.html",
+    "content": "Rational approximation of time delays."
+  },
+  {
     "title": "padecoef",
     "url": "./control_system/2_model_conversion_interconnection/padecoef.html",
     "path": "./control_system/2_model_conversion_interconnection/padecoef.html",
@@ -7994,6 +8426,12 @@ window.searchIndex = [
     "url": "./control_system/2_model_conversion_interconnection/series.html",
     "path": "./control_system/2_model_conversion_interconnection/series.html",
     "content": "Series connection of two models."
+  },
+  {
+    "title": "setDelayModel",
+    "url": "./control_system/2_model_conversion_interconnection/setDelayModel.html",
+    "path": "./control_system/2_model_conversion_interconnection/setDelayModel.html",
+    "content": "Create a model with internal delays."
   },
   {
     "title": "ss2tf",
@@ -8030,6 +8468,12 @@ window.searchIndex = [
     "url": "./control_system/index.html",
     "path": "sections/control_system",
     "content": "Functions for time-domain, frequency-domain, and model-response analysis."
+  },
+  {
+    "title": "allmargin",
+    "url": "./control_system/3_linear_analysis/allmargin.html",
+    "path": "./control_system/3_linear_analysis/allmargin.html",
+    "content": "Gain, phase, and delay margins."
   },
   {
     "title": "bode",
@@ -8782,6 +9226,12 @@ window.searchIndex = [
     "content": "Frequency sampling FIR filter design."
   },
   {
+    "title": "freqspace",
+    "url": "./signal_processing/4_digital_filters/freqspace.html",
+    "path": "./signal_processing/4_digital_filters/freqspace.html",
+    "content": "Frequency spacing for frequency responses."
+  },
+  {
     "title": "freqz",
     "url": "./signal_processing/4_digital_filters/freqz.html",
     "path": "./signal_processing/4_digital_filters/freqz.html",
@@ -8815,7 +9265,7 @@ window.searchIndex = [
     "title": "isstable",
     "url": "./signal_processing/4_digital_filters/isstable.html",
     "path": "./signal_processing/4_digital_filters/isstable.html",
-    "content": "Determine whether a digital filter is stable."
+    "content": "Determine whether a digital filter or a model is stable."
   },
   {
     "title": "phasez",
@@ -9214,6 +9664,12 @@ window.searchIndex = [
     "content": "Load environment variables defined in .env or regular text files."
   },
   {
+    "title": "nelson.os.Process",
+    "url": "./os_functions/nelson.os.Process.html",
+    "path": "./os_functions/nelson.os.Process.html",
+    "content": "Run an external program and stream its standard input and output."
+  },
+  {
     "title": "searchenv",
     "url": "./os_functions/searchenv.html",
     "path": "./os_functions/searchenv.html",
@@ -9421,7 +9877,73 @@ window.searchIndex = [
     "title": "File archiver functions",
     "url": "./file_archiver/index.html",
     "path": "sections/file_archiver",
-    "content": "The File Archiver module provides tools for compressing and decompressing files in Nelson. It supports creation of zip archives and extraction of files from zip archives, enabling efficient file storage, sharing, and management."
+    "content": "The File Archiver module provides tools for compressing and decompressing files in Nelson. It creates and extracts zip archives and tar archives (plain or compressed with gzip, zstd, xz, bzip2, lz4 or lzma). nelson.io.archive reads and extracts archives of many other formats, such as 7z, rar, iso9660, cpio, ar, cab, lha and xar. It also compresses and decompresses gzip and Zstandard streams, in memory or between files. File identifiers give access to compressed data with the usual file functions (fread, fprintf, fseek, ...)."
+  },
+  {
+    "title": "nelson.io.TarArchive",
+    "url": "./file_archiver/class_TarArchive.html",
+    "path": "./file_archiver/class_TarArchive.html",
+    "content": "Open tar archive returned by nelson.io.tar.open."
+  },
+  {
+    "title": "nelson.io.ZipArchive",
+    "url": "./file_archiver/class_ZipArchive.html",
+    "path": "./file_archiver/class_ZipArchive.html",
+    "content": "Open ZIP archive returned by nelson.io.zip.open."
+  },
+  {
+    "title": "gunzip",
+    "url": "./file_archiver/gunzip.html",
+    "path": "./file_archiver/gunzip.html",
+    "content": "Decompress gzip files."
+  },
+  {
+    "title": "gzip",
+    "url": "./file_archiver/gzip.html",
+    "path": "./file_archiver/gzip.html",
+    "content": "Compress files into gzip files."
+  },
+  {
+    "title": "nelson.io.archive",
+    "url": "./file_archiver/nelson_io_archive.html",
+    "path": "./file_archiver/nelson_io_archive.html",
+    "content": "Read and extract archives of many formats (7z, zip, tar, rar, iso, ...)."
+  },
+  {
+    "title": "nelson.io.gzip",
+    "url": "./file_archiver/nelson_io_gzip.html",
+    "path": "./file_archiver/nelson_io_gzip.html",
+    "content": "Compress and decompress gzip data and .gz files."
+  },
+  {
+    "title": "nelson.io.tar",
+    "url": "./file_archiver/nelson_io_tar.html",
+    "path": "./file_archiver/nelson_io_tar.html",
+    "content": "Read and write tar entries without extracting files."
+  },
+  {
+    "title": "nelson.io.zip",
+    "url": "./file_archiver/nelson_io_zip.html",
+    "path": "./file_archiver/nelson_io_zip.html",
+    "content": "Read and write ZIP entries without extracting files."
+  },
+  {
+    "title": "nelson.io.zstd",
+    "url": "./file_archiver/nelson_io_zstd.html",
+    "path": "./file_archiver/nelson_io_zstd.html",
+    "content": "Compress and decompress Zstandard data and .zst files."
+  },
+  {
+    "title": "tar",
+    "url": "./file_archiver/tar.html",
+    "path": "./file_archiver/tar.html",
+    "content": "Compress files into tar file."
+  },
+  {
+    "title": "untar",
+    "url": "./file_archiver/untar.html",
+    "path": "./file_archiver/untar.html",
+    "content": "Extract contents of tar file."
   },
   {
     "title": "unzip",
@@ -9898,10 +10420,34 @@ window.searchIndex = [
     "content": "Determine leap year."
   },
   {
+    "title": "timezonedst",
+    "url": "./time/5_query_date_time_arrays/timezonedst.html",
+    "path": "./time/5_query_date_time_arrays/timezonedst.html",
+    "content": "Tells if daylight saving time is in effect in a time zone at given serial date numbers."
+  },
+  {
+    "title": "timezonename",
+    "url": "./time/5_query_date_time_arrays/timezonename.html",
+    "path": "./time/5_query_date_time_arrays/timezonename.html",
+    "content": "Canonical form of a time zone name."
+  },
+  {
+    "title": "timezoneoffset",
+    "url": "./time/5_query_date_time_arrays/timezoneoffset.html",
+    "path": "./time/5_query_date_time_arrays/timezoneoffset.html",
+    "content": "Offset from UTC, in seconds, of a time zone at given serial date numbers."
+  },
+  {
     "title": "timezones",
     "url": "./time/5_query_date_time_arrays/timezones.html",
     "path": "./time/5_query_date_time_arrays/timezones.html",
     "content": "List timezone names available in the embedded timezone data."
+  },
+  {
+    "title": "timezoneslist",
+    "url": "./time/5_query_date_time_arrays/timezoneslist.html",
+    "path": "./time/5_query_date_time_arrays/timezoneslist.html",
+    "content": "List the time zone names of a time zone database."
   },
   {
     "title": "tzoffset",
@@ -10810,6 +11356,12 @@ window.searchIndex = [
     "content": "Read formatted data from a character vector, string or file."
   },
   {
+    "title": "writelines",
+    "url": "./stream_manager/writelines.html",
+    "path": "./stream_manager/writelines.html",
+    "content": "Write lines of text to a file."
+  },
+  {
     "title": "HDF5",
     "url": "./hdf5/index.html",
     "path": "sections/hdf5",
@@ -10870,6 +11422,12 @@ window.searchIndex = [
     "content": "load data from .nh5 file into Nelson's workspace."
   },
   {
+    "title": "nh5file",
+    "url": "./hdf5/nh5file.html",
+    "path": "./hdf5/nh5file.html",
+    "content": "Load and save parts of variables in a .nh5 file."
+  },
+  {
     "title": "savenh5",
     "url": "./hdf5/savenh5.html",
     "path": "./hdf5/savenh5.html",
@@ -10886,6 +11444,60 @@ window.searchIndex = [
     "url": "./hdf5/whosnh5.html",
     "path": "./hdf5/whosnh5.html",
     "content": "List variables in an valid .nh5 file with sizes and types."
+  },
+  {
+    "title": "Preferences",
+    "url": "./preferences/index.html",
+    "path": "sections/preferences",
+    "content": "The Preferences module stores named values that persist between Nelson sessions. Values are organized in groups, kept in the preferences.nh5 file of the preferences directory (prefdir), and can be read, changed or removed from any session. The module also provides a preference dialog that remembers the user's answer, and opens the desktop Preferences window."
+  },
+  {
+    "title": "addpref",
+    "url": "./preferences/addpref.html",
+    "path": "./preferences/addpref.html",
+    "content": "Adds new persistent preferences."
+  },
+  {
+    "title": "getpref",
+    "url": "./preferences/getpref.html",
+    "path": "./preferences/getpref.html",
+    "content": "Gets the value of persistent preferences."
+  },
+  {
+    "title": "ispref",
+    "url": "./preferences/ispref.html",
+    "path": "./preferences/ispref.html",
+    "content": "Checks whether a preference group or preferences exist."
+  },
+  {
+    "title": "preferences",
+    "url": "./preferences/preferences.html",
+    "path": "./preferences/preferences.html",
+    "content": "Opens the Preferences dialog box."
+  },
+  {
+    "title": "rmpref",
+    "url": "./preferences/rmpref.html",
+    "path": "./preferences/rmpref.html",
+    "content": "Removes a preference group or preferences."
+  },
+  {
+    "title": "setpref",
+    "url": "./preferences/setpref.html",
+    "path": "./preferences/setpref.html",
+    "content": "Sets the value of persistent preferences."
+  },
+  {
+    "title": "uigetpref",
+    "url": "./preferences/uigetpref.html",
+    "path": "./preferences/uigetpref.html",
+    "content": "Asks a question in a dialog box that can remember the answer."
+  },
+  {
+    "title": "uisetpref",
+    "url": "./preferences/uisetpref.html",
+    "path": "./preferences/uisetpref.html",
+    "content": "Resets the answers saved by uigetpref dialogs."
   },
   {
     "title": "netCDF",
@@ -11290,6 +11902,12 @@ window.searchIndex = [
     "content": "load data from .mat file into Nelson's workspace."
   },
   {
+    "title": "matfile",
+    "url": "./matio/matfile.html",
+    "path": "./matio/matfile.html",
+    "content": "Load and save parts of variables in a MAT-file."
+  },
+  {
     "title": "savemat",
     "url": "./matio/savemat.html",
     "path": "./matio/savemat.html",
@@ -11324,6 +11942,24 @@ window.searchIndex = [
     "url": "./xml/writestruct.html",
     "path": "./xml/writestruct.html",
     "content": "Write a structure as XML"
+  },
+  {
+    "title": "xmlDocument",
+    "url": "./xml/xmlDocument.html",
+    "path": "./xml/xmlDocument.html",
+    "content": "XML document object returned by xmlread."
+  },
+  {
+    "title": "xmlElement",
+    "url": "./xml/xmlElement.html",
+    "path": "./xml/xmlElement.html",
+    "content": "XML element object of an xmlDocument."
+  },
+  {
+    "title": "xmlNodeList",
+    "url": "./xml/xmlNodeList.html",
+    "path": "./xml/xmlNodeList.html",
+    "content": "List of XML elements returned by getElementsByTagName."
   },
   {
     "title": "xmlchecker",
@@ -11392,40 +12028,100 @@ window.searchIndex = [
     "content": ""
   },
   {
-    "title": "aiask",
-    "url": "./ai/aiask.html",
-    "path": "./ai/aiask.html",
-    "content": "Ask an external AI provider from Nelson."
-  },
-  {
-    "title": "aimodels",
-    "url": "./ai/aimodels.html",
-    "path": "./ai/aimodels.html",
-    "content": "List models available from an AI provider."
-  },
-  {
-    "title": "aioptions",
-    "url": "./ai/aioptions.html",
-    "path": "./ai/aioptions.html",
-    "content": "Create options for AI provider requests."
-  },
-  {
-    "title": "mcpinfo",
-    "url": "./ai/mcpinfo.html",
-    "path": "./ai/mcpinfo.html",
-    "content": "Return Nelson MCP server information."
-  },
-  {
-    "title": "mcpserver",
-    "url": "./ai/mcpserver.html",
-    "path": "./ai/mcpserver.html",
-    "content": "Start Nelson MCP server on standard input and output."
-  },
-  {
     "title": "mcpusage",
     "url": "./ai/mcpusage.html",
     "path": "./ai/mcpusage.html",
     "content": "Use Nelson through MCP from an AI agent."
+  },
+  {
+    "title": "nelson.ai.acp.permissionMode",
+    "url": "./ai/nelson.ai.acp.permissionMode.html",
+    "path": "./ai/nelson.ai.acp.permissionMode.html",
+    "content": "Get or set the assistant file-access permission mode."
+  },
+  {
+    "title": "nelson.ai.agent",
+    "url": "./ai/nelson.ai.agent.html",
+    "path": "./ai/nelson.ai.agent.html",
+    "content": "Run an agentic assistant loop that can call Nelson tools."
+  },
+  {
+    "title": "nelson.ai.ask",
+    "url": "./ai/nelson.ai.ask.html",
+    "path": "./ai/nelson.ai.ask.html",
+    "content": "Ask an external AI provider from Nelson."
+  },
+  {
+    "title": "nelson.ai.attachImage",
+    "url": "./ai/nelson.ai.attachImage.html",
+    "path": "./ai/nelson.ai.attachImage.html",
+    "content": "Attach an image to the AI options for a vision model."
+  },
+  {
+    "title": "nelson.ai.isAssistantEnabled",
+    "url": "./ai/nelson.ai.isAssistantEnabled.html",
+    "path": "./ai/nelson.ai.isAssistantEnabled.html",
+    "content": "True when the AI assistant UI is enabled."
+  },
+  {
+    "title": "nelson.ai.marketplace.install",
+    "url": "./ai/nelson.ai.marketplace.install.html",
+    "path": "./ai/nelson.ai.marketplace.install.html",
+    "content": "Install an assistant skill package."
+  },
+  {
+    "title": "nelson.ai.marketplace.installed",
+    "url": "./ai/nelson.ai.marketplace.installed.html",
+    "path": "./ai/nelson.ai.marketplace.installed.html",
+    "content": "List the installed assistant skill packages."
+  },
+  {
+    "title": "nelson.ai.marketplace.remove",
+    "url": "./ai/nelson.ai.marketplace.remove.html",
+    "path": "./ai/nelson.ai.marketplace.remove.html",
+    "content": "Remove an installed assistant skill package."
+  },
+  {
+    "title": "nelson.ai.marketplace.search",
+    "url": "./ai/nelson.ai.marketplace.search.html",
+    "path": "./ai/nelson.ai.marketplace.search.html",
+    "content": "Search the assistant skill marketplace catalog."
+  },
+  {
+    "title": "nelson.ai.mcp.call",
+    "url": "./ai/nelson.ai.mcp.call.html",
+    "path": "./ai/nelson.ai.mcp.call.html",
+    "content": "Invoke a Nelson assistant tool in the current session."
+  },
+  {
+    "title": "nelson.ai.mcp.info",
+    "url": "./ai/nelson.ai.mcp.info.html",
+    "path": "./ai/nelson.ai.mcp.info.html",
+    "content": "Return Nelson MCP server information."
+  },
+  {
+    "title": "nelson.ai.mcp.server",
+    "url": "./ai/nelson.ai.mcp.server.html",
+    "path": "./ai/nelson.ai.mcp.server.html",
+    "content": "Start Nelson MCP server on standard input and output."
+  },
+  {
+    "title": "nelson.ai.models",
+    "url": "./ai/nelson.ai.models.html",
+    "path": "./ai/nelson.ai.models.html",
+    "content": "List models available from an AI provider."
+  },
+  {
+    "title": "nelson.ai.options",
+    "url": "./ai/nelson.ai.options.html",
+    "path": "./ai/nelson.ai.options.html",
+    "content": "Create options for AI provider requests."
+  },
+  {
+    "title": "nelson.ai.skills",
+    "url": "./ai/nelson.ai.skills.html",
+    "path": "./ai/nelson.ai.skills.html",
+    "content": "List the available assistant skills."
   },
   {
     "title": "Parquet",
@@ -13270,6 +13966,12 @@ window.searchIndex = [
     "content": "Close one or more figures"
   },
   {
+    "title": "copyobj",
+    "url": "./graphics/2_graphics_objects/1_object_management/copyobj.html",
+    "path": "./graphics/2_graphics_objects/1_object_management/copyobj.html",
+    "content": "Copy graphics objects and their children."
+  },
+  {
     "title": "figure",
     "url": "./graphics/2_graphics_objects/1_object_management/figure.html",
     "path": "./graphics/2_graphics_objects/1_object_management/figure.html",
@@ -13280,6 +13982,12 @@ window.searchIndex = [
     "url": "./graphics/2_graphics_objects/1_object_management/findall.html",
     "path": "./graphics/2_graphics_objects/1_object_management/findall.html",
     "content": "Find graphics objects, including hidden handles."
+  },
+  {
+    "title": "findfigs",
+    "url": "./graphics/2_graphics_objects/1_object_management/findfigs.html",
+    "path": "./graphics/2_graphics_objects/1_object_management/findfigs.html",
+    "content": "Find visible figures placed off screen."
   },
   {
     "title": "findobj",
@@ -13294,16 +14002,46 @@ window.searchIndex = [
     "content": "get current axes graphics object."
   },
   {
+    "title": "gcbf",
+    "url": "./graphics/2_graphics_objects/1_object_management/gcbf.html",
+    "path": "./graphics/2_graphics_objects/1_object_management/gcbf.html",
+    "content": "Figure that contains the object whose callback is running."
+  },
+  {
+    "title": "gcbo",
+    "url": "./graphics/2_graphics_objects/1_object_management/gcbo.html",
+    "path": "./graphics/2_graphics_objects/1_object_management/gcbo.html",
+    "content": "Graphics object whose callback is running."
+  },
+  {
     "title": "gcf",
     "url": "./graphics/2_graphics_objects/1_object_management/gcf.html",
     "path": "./graphics/2_graphics_objects/1_object_management/gcf.html",
     "content": "get current figure graphics object."
   },
   {
+    "title": "gco",
+    "url": "./graphics/2_graphics_objects/1_object_management/gco.html",
+    "path": "./graphics/2_graphics_objects/1_object_management/gco.html",
+    "content": "Current object of the current figure."
+  },
+  {
     "title": "getappdata",
     "url": "./graphics/2_graphics_objects/1_object_management/getappdata.html",
     "path": "./graphics/2_graphics_objects/1_object_management/getappdata.html",
     "content": "Retrieve application-defined data from an object."
+  },
+  {
+    "title": "getpixelposition",
+    "url": "./graphics/2_graphics_objects/1_object_management/getpixelposition.html",
+    "path": "./graphics/2_graphics_objects/1_object_management/getpixelposition.html",
+    "content": "Position of a graphics object in pixels."
+  },
+  {
+    "title": "gobjects",
+    "url": "./graphics/2_graphics_objects/1_object_management/gobjects.html",
+    "path": "./graphics/2_graphics_objects/1_object_management/gobjects.html",
+    "content": "Create an array of graphics placeholders."
   },
   {
     "title": "groot",
@@ -13378,6 +14116,12 @@ window.searchIndex = [
     "content": "Prepare to produce a new plot."
   },
   {
+    "title": "rendererinfo",
+    "url": "./graphics/2_graphics_objects/1_object_management/rendererinfo.html",
+    "path": "./graphics/2_graphics_objects/1_object_management/rendererinfo.html",
+    "content": "Graphics renderer information."
+  },
+  {
     "title": "rmappdata",
     "url": "./graphics/2_graphics_objects/1_object_management/rmappdata.html",
     "path": "./graphics/2_graphics_objects/1_object_management/rmappdata.html",
@@ -13394,6 +14138,12 @@ window.searchIndex = [
     "url": "./graphics/2_graphics_objects/1_object_management/setappdata.html",
     "path": "./graphics/2_graphics_objects/1_object_management/setappdata.html",
     "content": "Store application-defined data on an object."
+  },
+  {
+    "title": "setpixelposition",
+    "url": "./graphics/2_graphics_objects/1_object_management/setpixelposition.html",
+    "path": "./graphics/2_graphics_objects/1_object_management/setpixelposition.html",
+    "content": "Set the position of a graphics object in pixels."
   },
   {
     "title": "shg",
@@ -13442,6 +14192,36 @@ window.searchIndex = [
     "url": "./graphics/index.html",
     "path": "sections/graphics",
     "content": "Functions for user interface controls, menus, and context menus."
+  },
+  {
+    "title": "addStyle",
+    "url": "./graphics/2_graphics_objects/3_ui_controls/addStyle.html",
+    "path": "./graphics/2_graphics_objects/3_ui_controls/addStyle.html",
+    "content": "Apply a style to cells, rows or columns of a table."
+  },
+  {
+    "title": "collapse",
+    "url": "./graphics/2_graphics_objects/3_ui_controls/collapse.html",
+    "path": "./graphics/2_graphics_objects/3_ui_controls/collapse.html",
+    "content": "Collapse the nodes of a tree."
+  },
+  {
+    "title": "expand",
+    "url": "./graphics/2_graphics_objects/3_ui_controls/expand.html",
+    "path": "./graphics/2_graphics_objects/3_ui_controls/expand.html",
+    "content": "Expand the nodes of a tree."
+  },
+  {
+    "title": "removeStyle",
+    "url": "./graphics/2_graphics_objects/3_ui_controls/removeStyle.html",
+    "path": "./graphics/2_graphics_objects/3_ui_controls/removeStyle.html",
+    "content": "Remove styles from a table."
+  },
+  {
+    "title": "sendEventToHTMLSource",
+    "url": "./graphics/2_graphics_objects/3_ui_controls/sendEventToHTMLSource.html",
+    "path": "./graphics/2_graphics_objects/3_ui_controls/sendEventToHTMLSource.html",
+    "content": "Send an event to the page of an HTML UI component."
   },
   {
     "title": "uiaxes",
@@ -13568,6 +14348,12 @@ window.searchIndex = [
     "url": "./graphics/2_graphics_objects/3_ui_controls/uispinner.html",
     "path": "./graphics/2_graphics_objects/3_ui_controls/uispinner.html",
     "content": "Create spinner component."
+  },
+  {
+    "title": "uistyle",
+    "url": "./graphics/2_graphics_objects/3_ui_controls/uistyle.html",
+    "path": "./graphics/2_graphics_objects/3_ui_controls/uistyle.html",
+    "content": "Create a style for the cells of a table."
   },
   {
     "title": "uiswitch",
@@ -14734,6 +15520,12 @@ window.searchIndex = [
     "content": "Functions for image type conversion, color space conversion, and indexed image conversion."
   },
   {
+    "title": "getrangefromclass",
+    "url": "./image_processing/1_image_basics/1_image_types_color/getrangefromclass.html",
+    "path": "./image_processing/1_image_basics/1_image_types_color/getrangefromclass.html",
+    "content": "Default display range of an image class."
+  },
+  {
     "title": "hsv2rgb",
     "url": "./image_processing/1_image_basics/1_image_types_color/hsv2rgb.html",
     "path": "./image_processing/1_image_basics/1_image_types_color/hsv2rgb.html",
@@ -15344,6 +16136,12 @@ window.searchIndex = [
     "url": "./webtools/urlencode.html",
     "path": "./webtools/urlencode.html",
     "content": "Replace special characters in URLs with escape characters."
+  },
+  {
+    "title": "webREST",
+    "url": "./webtools/webREST.html",
+    "path": "./webtools/webREST.html",
+    "content": "Low-level HTTP request used by webread, webwrite and websave."
   },
   {
     "title": "weboptions",
@@ -16117,13 +16915,25 @@ window.searchIndex = [
     "title": "GPU computing",
     "url": "./gpu_engine/index.html",
     "path": "sections/gpu_engine",
-    "content": "The GPU engine module runs array computations on the GPU through WebGPU (Dawn), portably on Windows, Linux and macOS without a proprietary CUDA dependency. Arrays are moved to the device with gpuArray and back to the host with gather. Operators and many functions are overloaded so that expressions on a gpuArray run on the device and keep their result device-resident. Device arrays are stored in single precision (WebGPU has no double compute type yet); real, logical and complex data are supported. Use canUseGPU to check availability and gpuDevice to inspect the selected device. Many functions are supported on a gpuArray: the operators, the element-wise math functions (including the rounding and hyperbolic\/inverse-trigonometric ones), the reductions and scans (sum, prod, mean, var, std, cumsum, cumprod, sort, find), the complex-extraction functions, the shape and predicate functions, and the constructors zeros\/ones\/rand\/randn through the 'gpuArray' \/ 'like' forms. Call gpuArrayFunctions for the exact, always-current list."
+    "content": "The GPU engine module runs array computations on the GPU through WebGPU (Dawn), portably on Windows, Linux and macOS without depending on a proprietary GPU stack. Arrays are moved to the device with gpuArray and back to the host with gather. Operators and many functions are overloaded so that expressions on a gpuArray run on the device and keep their result device-resident. Device arrays are stored in single precision (WebGPU has no double compute type yet); real, logical and complex data are supported. Use canUseGPU to check availability and gpuDevice to inspect the selected device. Many functions are supported on a gpuArray: the operators, the element-wise math functions (including the rounding and hyperbolic\/inverse-trigonometric ones), the reductions and scans (sum, prod, mean, var, std, cumsum, cumprod, sort, find), the complex-extraction functions, the shape and predicate functions, and the constructors zeros\/ones\/rand\/randn through the 'gpuArray' \/ 'like' forms. Call gpuArrayFunctions for the exact, always-current list."
   },
   {
     "title": "canUseGPU",
     "url": "./gpu_engine/canUseGPU.html",
     "path": "./gpu_engine/canUseGPU.html",
     "content": "Determine whether a compatible GPU is available."
+  },
+  {
+    "title": "classUnderlying",
+    "url": "./gpu_engine/classUnderlying.html",
+    "path": "./gpu_engine/classUnderlying.html",
+    "content": "Class of the data held by a gpuArray."
+  },
+  {
+    "title": "existsOnGPU",
+    "url": "./gpu_engine/existsOnGPU.html",
+    "path": "./gpu_engine/existsOnGPU.html",
+    "content": "Check that a value is a gpuArray that lives on the device."
   },
   {
     "title": "gather",
@@ -16156,10 +16966,46 @@ window.searchIndex = [
     "content": "Number of compatible GPU devices."
   },
   {
+    "title": "gpuDeviceTable",
+    "url": "./gpu_engine/gpuDeviceTable.html",
+    "path": "./gpu_engine/gpuDeviceTable.html",
+    "content": "Describe the GPU devices in a table."
+  },
+  {
+    "title": "gpurng",
+    "url": "./gpu_engine/gpurng.html",
+    "path": "./gpu_engine/gpurng.html",
+    "content": "Control the random numbers drawn on the GPU."
+  },
+  {
+    "title": "gputimeit",
+    "url": "./gpu_engine/gputimeit.html",
+    "path": "./gpu_engine/gputimeit.html",
+    "content": "Time a function that runs on the GPU."
+  },
+  {
+    "title": "isaUnderlying",
+    "url": "./gpu_engine/isaUnderlying.html",
+    "path": "./gpu_engine/isaUnderlying.html",
+    "content": "Check the class of the data held by a gpuArray."
+  },
+  {
     "title": "isgpuarray",
     "url": "./gpu_engine/isgpuarray.html",
     "path": "./gpu_engine/isgpuarray.html",
     "content": "Determine whether a value is a gpuArray."
+  },
+  {
+    "title": "pagefun",
+    "url": "./gpu_engine/pagefun.html",
+    "path": "./gpu_engine/pagefun.html",
+    "content": "Apply a function to every page of gpuArray inputs."
+  },
+  {
+    "title": "parallel.gpu.WGSLKernel",
+    "url": "./gpu_engine/parallel.gpu.WGSLKernel.html",
+    "path": "./gpu_engine/parallel.gpu.WGSLKernel.html",
+    "content": "A compute kernel written in WGSL, run on gpuArray arguments."
   },
   {
     "title": "Debugger functions",
@@ -16220,6 +17066,12 @@ window.searchIndex = [
     "url": "./debugger/dbup.html",
     "path": "./debugger/dbup.html",
     "content": "Move up the call stack in debug mode."
+  },
+  {
+    "title": "debug adapter",
+    "url": "./debugger/debug_adapter.html",
+    "path": "./debugger/debug_adapter.html",
+    "content": "Debug Nelson files from an editor over the Debug Adapter Protocol."
   },
   {
     "title": "Profiling tools",
@@ -17012,6 +17864,12 @@ window.searchIndex = [
     "url": "./nflow_blocks/index.html",
     "path": "sections/nflow_blocks",
     "content": "The nflow_blocks module provides the simulation blocks used by NFlow, including their ports, parameters, phases, and runtime behavior. NFlow is currently released as 1.0.0-beta.1: it is functional and tested, but details of its interfaces and file format may still evolve based on feedback."
+  },
+  {
+    "title": "block_names",
+    "url": "./nflow_blocks/block_names.html",
+    "path": "./nflow_blocks/block_names.html",
+    "content": "Correspondence between the former and the current block type names."
   },
   {
     "title": "Electrical (acausal)",
@@ -18634,6 +19492,90 @@ window.searchIndex = [
     "content": "Stateful continuous-time blocks updated with the simulation step."
   },
   {
+    "title": "Derivative",
+    "url": "./nflow_blocks/continuous/Derivative.html",
+    "path": "./nflow_blocks/continuous/Derivative.html",
+    "content": "Estimates the time derivative of an input."
+  },
+  {
+    "title": "block:Derivative",
+    "url": "./nflow_blocks/continuous/Derivative.html",
+    "path": "./nflow_blocks/continuous/Derivative.html",
+    "content": "Estimates the time derivative of an input."
+  },
+  {
+    "title": "Integrator",
+    "url": "./nflow_blocks/continuous/Integrator.html",
+    "path": "./nflow_blocks/continuous/Integrator.html",
+    "content": "Integrates the input over time with optional clamps."
+  },
+  {
+    "title": "block:Integrator",
+    "url": "./nflow_blocks/continuous/Integrator.html",
+    "path": "./nflow_blocks/continuous/Integrator.html",
+    "content": "Integrates the input over time with optional clamps."
+  },
+  {
+    "title": "PID1dof",
+    "url": "./nflow_blocks/continuous/PID1dof.html",
+    "path": "./nflow_blocks/continuous/PID1dof.html",
+    "content": "The PID controller of the de facto standard, continuous-time or discrete-time, with output limits and anti-windup."
+  },
+  {
+    "title": "block:PID1dof",
+    "url": "./nflow_blocks/continuous/PID1dof.html",
+    "path": "./nflow_blocks/continuous/PID1dof.html",
+    "content": "The PID controller of the de facto standard, continuous-time or discrete-time, with output limits and anti-windup."
+  },
+  {
+    "title": "StateSpace",
+    "url": "./nflow_blocks/continuous/StateSpace.html",
+    "path": "./nflow_blocks/continuous/StateSpace.html",
+    "content": "Implements a scalar continuous state-space model."
+  },
+  {
+    "title": "block:StateSpace",
+    "url": "./nflow_blocks/continuous/StateSpace.html",
+    "path": "./nflow_blocks/continuous/StateSpace.html",
+    "content": "Implements a scalar continuous state-space model."
+  },
+  {
+    "title": "TransferFcn",
+    "url": "./nflow_blocks/continuous/TransferFcn.html",
+    "path": "./nflow_blocks/continuous/TransferFcn.html",
+    "content": "Implements a continuous transfer function approximation."
+  },
+  {
+    "title": "block:TransferFcn",
+    "url": "./nflow_blocks/continuous/TransferFcn.html",
+    "path": "./nflow_blocks/continuous/TransferFcn.html",
+    "content": "Implements a continuous transfer function approximation."
+  },
+  {
+    "title": "TransportDelay",
+    "url": "./nflow_blocks/continuous/TransportDelay.html",
+    "path": "./nflow_blocks/continuous/TransportDelay.html",
+    "content": "Delays a signal with a circular buffer."
+  },
+  {
+    "title": "block:TransportDelay",
+    "url": "./nflow_blocks/continuous/TransportDelay.html",
+    "path": "./nflow_blocks/continuous/TransportDelay.html",
+    "content": "Delays a signal with a circular buffer."
+  },
+  {
+    "title": "ZeroPole",
+    "url": "./nflow_blocks/continuous/ZeroPole.html",
+    "path": "./nflow_blocks/continuous/ZeroPole.html",
+    "content": "Continuous transfer function given by its zeros, poles and gain."
+  },
+  {
+    "title": "block:ZeroPole",
+    "url": "./nflow_blocks/continuous/ZeroPole.html",
+    "path": "./nflow_blocks/continuous/ZeroPole.html",
+    "content": "Continuous transfer function given by its zeros, poles and gain."
+  },
+  {
     "title": "constraint",
     "url": "./nflow_blocks/continuous/constraint.html",
     "path": "./nflow_blocks/continuous/constraint.html",
@@ -18644,30 +19586,6 @@ window.searchIndex = [
     "url": "./nflow_blocks/continuous/constraint.html",
     "path": "./nflow_blocks/continuous/constraint.html",
     "content": "Algebraic (differential-algebraic) constraint state solved by the DAE solver."
-  },
-  {
-    "title": "delay",
-    "url": "./nflow_blocks/continuous/delay.html",
-    "path": "./nflow_blocks/continuous/delay.html",
-    "content": "Delays a signal with a circular buffer."
-  },
-  {
-    "title": "block:delay",
-    "url": "./nflow_blocks/continuous/delay.html",
-    "path": "./nflow_blocks/continuous/delay.html",
-    "content": "Delays a signal with a circular buffer."
-  },
-  {
-    "title": "derivative",
-    "url": "./nflow_blocks/continuous/derivative.html",
-    "path": "./nflow_blocks/continuous/derivative.html",
-    "content": "Estimates the time derivative of an input."
-  },
-  {
-    "title": "block:derivative",
-    "url": "./nflow_blocks/continuous/derivative.html",
-    "path": "./nflow_blocks/continuous/derivative.html",
-    "content": "Estimates the time derivative of an input."
   },
   {
     "title": "hpf",
@@ -18682,18 +19600,6 @@ window.searchIndex = [
     "content": "Applies a first-order high-pass filter."
   },
   {
-    "title": "integrator",
-    "url": "./nflow_blocks/continuous/integrator.html",
-    "path": "./nflow_blocks/continuous/integrator.html",
-    "content": "Integrates the input over time with optional clamps."
-  },
-  {
-    "title": "block:integrator",
-    "url": "./nflow_blocks/continuous/integrator.html",
-    "path": "./nflow_blocks/continuous/integrator.html",
-    "content": "Integrates the input over time with optional clamps."
-  },
-  {
     "title": "lpf",
     "url": "./nflow_blocks/continuous/lpf.html",
     "path": "./nflow_blocks/continuous/lpf.html",
@@ -18706,285 +19612,249 @@ window.searchIndex = [
     "content": "Applies a first-order low-pass filter."
   },
   {
-    "title": "pid",
-    "url": "./nflow_blocks/continuous/pid.html",
-    "path": "./nflow_blocks/continuous/pid.html",
-    "content": "Implements a scalar PID controller with output limits."
-  },
-  {
-    "title": "block:pid",
-    "url": "./nflow_blocks/continuous/pid.html",
-    "path": "./nflow_blocks/continuous/pid.html",
-    "content": "Implements a scalar PID controller with output limits."
-  },
-  {
-    "title": "stateSpace",
-    "url": "./nflow_blocks/continuous/stateSpace.html",
-    "path": "./nflow_blocks/continuous/stateSpace.html",
-    "content": "Implements a scalar continuous state-space model."
-  },
-  {
-    "title": "block:stateSpace",
-    "url": "./nflow_blocks/continuous/stateSpace.html",
-    "path": "./nflow_blocks/continuous/stateSpace.html",
-    "content": "Implements a scalar continuous state-space model."
-  },
-  {
-    "title": "tf",
-    "url": "./nflow_blocks/continuous/tf.html",
-    "path": "./nflow_blocks/continuous/tf.html",
-    "content": "Implements a continuous transfer function approximation."
-  },
-  {
-    "title": "block:tf",
-    "url": "./nflow_blocks/continuous/tf.html",
-    "path": "./nflow_blocks/continuous/tf.html",
-    "content": "Implements a continuous transfer function approximation."
-  },
-  {
     "title": "Dashboard blocks",
     "url": "./nflow_blocks/index.html",
     "path": "sections/nflow_blocks",
     "content": "Interactive dashboard widgets that bind to signals and parameters to observe or drive a running model."
   },
   {
-    "title": "dashboardCallbackButton",
-    "url": "./nflow_blocks/dashboard/dashboardCallbackButton.html",
-    "path": "./nflow_blocks/dashboard/dashboardCallbackButton.html",
+    "title": "CallbackButton",
+    "url": "./nflow_blocks/dashboard/CallbackButton.html",
+    "path": "./nflow_blocks/dashboard/CallbackButton.html",
     "content": "Runs a callback and writes a value when clicked."
   },
   {
-    "title": "block:dashboardCallbackButton",
-    "url": "./nflow_blocks/dashboard/dashboardCallbackButton.html",
-    "path": "./nflow_blocks/dashboard/dashboardCallbackButton.html",
+    "title": "block:CallbackButton",
+    "url": "./nflow_blocks/dashboard/CallbackButton.html",
+    "path": "./nflow_blocks/dashboard/CallbackButton.html",
     "content": "Runs a callback and writes a value when clicked."
   },
   {
-    "title": "dashboardCheckBox",
-    "url": "./nflow_blocks/dashboard/dashboardCheckBox.html",
-    "path": "./nflow_blocks/dashboard/dashboardCheckBox.html",
+    "title": "CheckBox",
+    "url": "./nflow_blocks/dashboard/CheckBox.html",
+    "path": "./nflow_blocks/dashboard/CheckBox.html",
     "content": "Toggles a bound parameter between two values with a check box."
   },
   {
-    "title": "block:dashboardCheckBox",
-    "url": "./nflow_blocks/dashboard/dashboardCheckBox.html",
-    "path": "./nflow_blocks/dashboard/dashboardCheckBox.html",
+    "title": "block:CheckBox",
+    "url": "./nflow_blocks/dashboard/CheckBox.html",
+    "path": "./nflow_blocks/dashboard/CheckBox.html",
     "content": "Toggles a bound parameter between two values with a check box."
   },
   {
-    "title": "dashboardComboBox",
-    "url": "./nflow_blocks/dashboard/dashboardComboBox.html",
-    "path": "./nflow_blocks/dashboard/dashboardComboBox.html",
+    "title": "ComboBox",
+    "url": "./nflow_blocks/dashboard/ComboBox.html",
+    "path": "./nflow_blocks/dashboard/ComboBox.html",
     "content": "Selects one of several values from a drop-down list."
   },
   {
-    "title": "block:dashboardComboBox",
-    "url": "./nflow_blocks/dashboard/dashboardComboBox.html",
-    "path": "./nflow_blocks/dashboard/dashboardComboBox.html",
+    "title": "block:ComboBox",
+    "url": "./nflow_blocks/dashboard/ComboBox.html",
+    "path": "./nflow_blocks/dashboard/ComboBox.html",
     "content": "Selects one of several values from a drop-down list."
   },
   {
-    "title": "dashboardDisplay",
-    "url": "./nflow_blocks/dashboard/dashboardDisplay.html",
-    "path": "./nflow_blocks/dashboard/dashboardDisplay.html",
+    "title": "DashboardDisplay",
+    "url": "./nflow_blocks/dashboard/DashboardDisplay.html",
+    "path": "./nflow_blocks/dashboard/DashboardDisplay.html",
     "content": "Shows the current value of a bound signal as formatted text."
   },
   {
-    "title": "block:dashboardDisplay",
-    "url": "./nflow_blocks/dashboard/dashboardDisplay.html",
-    "path": "./nflow_blocks/dashboard/dashboardDisplay.html",
+    "title": "block:DashboardDisplay",
+    "url": "./nflow_blocks/dashboard/DashboardDisplay.html",
+    "path": "./nflow_blocks/dashboard/DashboardDisplay.html",
     "content": "Shows the current value of a bound signal as formatted text."
   },
   {
-    "title": "dashboardEdit",
-    "url": "./nflow_blocks/dashboard/dashboardEdit.html",
-    "path": "./nflow_blocks/dashboard/dashboardEdit.html",
-    "content": "Lets you type a value that is written to a bound parameter."
-  },
-  {
-    "title": "block:dashboardEdit",
-    "url": "./nflow_blocks/dashboard/dashboardEdit.html",
-    "path": "./nflow_blocks/dashboard/dashboardEdit.html",
-    "content": "Lets you type a value that is written to a bound parameter."
-  },
-  {
-    "title": "dashboardGauge",
-    "url": "./nflow_blocks/dashboard/dashboardGauge.html",
-    "path": "./nflow_blocks/dashboard/dashboardGauge.html",
-    "content": "Displays a bound signal as a needle on a circular scale."
-  },
-  {
-    "title": "block:dashboardGauge",
-    "url": "./nflow_blocks/dashboard/dashboardGauge.html",
-    "path": "./nflow_blocks/dashboard/dashboardGauge.html",
-    "content": "Displays a bound signal as a needle on a circular scale."
-  },
-  {
-    "title": "dashboardHalfGauge",
-    "url": "./nflow_blocks/dashboard/dashboardHalfGauge.html",
-    "path": "./nflow_blocks/dashboard/dashboardHalfGauge.html",
-    "content": "Displays a bound signal on a 180-degree semicircular scale."
-  },
-  {
-    "title": "block:dashboardHalfGauge",
-    "url": "./nflow_blocks/dashboard/dashboardHalfGauge.html",
-    "path": "./nflow_blocks/dashboard/dashboardHalfGauge.html",
-    "content": "Displays a bound signal on a 180-degree semicircular scale."
-  },
-  {
-    "title": "dashboardKnob",
-    "url": "./nflow_blocks/dashboard/dashboardKnob.html",
-    "path": "./nflow_blocks/dashboard/dashboardKnob.html",
-    "content": "Sets a bound parameter by turning a rotary knob."
-  },
-  {
-    "title": "block:dashboardKnob",
-    "url": "./nflow_blocks/dashboard/dashboardKnob.html",
-    "path": "./nflow_blocks/dashboard/dashboardKnob.html",
-    "content": "Sets a bound parameter by turning a rotary knob."
-  },
-  {
-    "title": "dashboardLamp",
-    "url": "./nflow_blocks/dashboard/dashboardLamp.html",
-    "path": "./nflow_blocks/dashboard/dashboardLamp.html",
-    "content": "Shows a colored indicator that changes with a bound signal."
-  },
-  {
-    "title": "block:dashboardLamp",
-    "url": "./nflow_blocks/dashboard/dashboardLamp.html",
-    "path": "./nflow_blocks/dashboard/dashboardLamp.html",
-    "content": "Shows a colored indicator that changes with a bound signal."
-  },
-  {
-    "title": "dashboardLinearGauge",
-    "url": "./nflow_blocks/dashboard/dashboardLinearGauge.html",
-    "path": "./nflow_blocks/dashboard/dashboardLinearGauge.html",
-    "content": "Displays a bound signal on a straight linear scale."
-  },
-  {
-    "title": "block:dashboardLinearGauge",
-    "url": "./nflow_blocks/dashboard/dashboardLinearGauge.html",
-    "path": "./nflow_blocks/dashboard/dashboardLinearGauge.html",
-    "content": "Displays a bound signal on a straight linear scale."
-  },
-  {
-    "title": "dashboardMultiStateImage",
-    "url": "./nflow_blocks/dashboard/dashboardMultiStateImage.html",
-    "path": "./nflow_blocks/dashboard/dashboardMultiStateImage.html",
-    "content": "Shows one of several images selected by a bound signal."
-  },
-  {
-    "title": "block:dashboardMultiStateImage",
-    "url": "./nflow_blocks/dashboard/dashboardMultiStateImage.html",
-    "path": "./nflow_blocks/dashboard/dashboardMultiStateImage.html",
-    "content": "Shows one of several images selected by a bound signal."
-  },
-  {
-    "title": "dashboardPushButton",
-    "url": "./nflow_blocks/dashboard/dashboardPushButton.html",
-    "path": "./nflow_blocks/dashboard/dashboardPushButton.html",
-    "content": "Writes a value to a bound parameter while pressed or toggled."
-  },
-  {
-    "title": "block:dashboardPushButton",
-    "url": "./nflow_blocks/dashboard/dashboardPushButton.html",
-    "path": "./nflow_blocks/dashboard/dashboardPushButton.html",
-    "content": "Writes a value to a bound parameter while pressed or toggled."
-  },
-  {
-    "title": "dashboardQuarterGauge",
-    "url": "./nflow_blocks/dashboard/dashboardQuarterGauge.html",
-    "path": "./nflow_blocks/dashboard/dashboardQuarterGauge.html",
-    "content": "Displays a bound signal on a 90-degree quarter scale."
-  },
-  {
-    "title": "block:dashboardQuarterGauge",
-    "url": "./nflow_blocks/dashboard/dashboardQuarterGauge.html",
-    "path": "./nflow_blocks/dashboard/dashboardQuarterGauge.html",
-    "content": "Displays a bound signal on a 90-degree quarter scale."
-  },
-  {
-    "title": "dashboardRadioButton",
-    "url": "./nflow_blocks/dashboard/dashboardRadioButton.html",
-    "path": "./nflow_blocks/dashboard/dashboardRadioButton.html",
-    "content": "Selects one of several values with a group of radio buttons."
-  },
-  {
-    "title": "block:dashboardRadioButton",
-    "url": "./nflow_blocks/dashboard/dashboardRadioButton.html",
-    "path": "./nflow_blocks/dashboard/dashboardRadioButton.html",
-    "content": "Selects one of several values with a group of radio buttons."
-  },
-  {
-    "title": "dashboardRockerSwitch",
-    "url": "./nflow_blocks/dashboard/dashboardRockerSwitch.html",
-    "path": "./nflow_blocks/dashboard/dashboardRockerSwitch.html",
-    "content": "Toggles a bound parameter between two states with a rocker."
-  },
-  {
-    "title": "block:dashboardRockerSwitch",
-    "url": "./nflow_blocks/dashboard/dashboardRockerSwitch.html",
-    "path": "./nflow_blocks/dashboard/dashboardRockerSwitch.html",
-    "content": "Toggles a bound parameter between two states with a rocker."
-  },
-  {
-    "title": "dashboardRotarySwitch",
-    "url": "./nflow_blocks/dashboard/dashboardRotarySwitch.html",
-    "path": "./nflow_blocks/dashboard/dashboardRotarySwitch.html",
-    "content": "Selects one of several states with a rotary selector."
-  },
-  {
-    "title": "block:dashboardRotarySwitch",
-    "url": "./nflow_blocks/dashboard/dashboardRotarySwitch.html",
-    "path": "./nflow_blocks/dashboard/dashboardRotarySwitch.html",
-    "content": "Selects one of several states with a rotary selector."
-  },
-  {
-    "title": "dashboardScope",
-    "url": "./nflow_blocks/dashboard/dashboardScope.html",
-    "path": "./nflow_blocks/dashboard/dashboardScope.html",
+    "title": "DashboardScope",
+    "url": "./nflow_blocks/dashboard/DashboardScope.html",
+    "path": "./nflow_blocks/dashboard/DashboardScope.html",
     "content": "Plots bound signals against simulation time on a multi-channel scope."
   },
   {
-    "title": "block:dashboardScope",
-    "url": "./nflow_blocks/dashboard/dashboardScope.html",
-    "path": "./nflow_blocks/dashboard/dashboardScope.html",
+    "title": "block:DashboardScope",
+    "url": "./nflow_blocks/dashboard/DashboardScope.html",
+    "path": "./nflow_blocks/dashboard/DashboardScope.html",
     "content": "Plots bound signals against simulation time on a multi-channel scope."
   },
   {
-    "title": "dashboardSlider",
-    "url": "./nflow_blocks/dashboard/dashboardSlider.html",
-    "path": "./nflow_blocks/dashboard/dashboardSlider.html",
+    "title": "Edit",
+    "url": "./nflow_blocks/dashboard/Edit.html",
+    "path": "./nflow_blocks/dashboard/Edit.html",
+    "content": "Lets you type a value that is written to a bound parameter."
+  },
+  {
+    "title": "block:Edit",
+    "url": "./nflow_blocks/dashboard/Edit.html",
+    "path": "./nflow_blocks/dashboard/Edit.html",
+    "content": "Lets you type a value that is written to a bound parameter."
+  },
+  {
+    "title": "Gauge",
+    "url": "./nflow_blocks/dashboard/Gauge.html",
+    "path": "./nflow_blocks/dashboard/Gauge.html",
+    "content": "Displays a bound signal as a needle on a circular scale."
+  },
+  {
+    "title": "block:Gauge",
+    "url": "./nflow_blocks/dashboard/Gauge.html",
+    "path": "./nflow_blocks/dashboard/Gauge.html",
+    "content": "Displays a bound signal as a needle on a circular scale."
+  },
+  {
+    "title": "HalfGauge",
+    "url": "./nflow_blocks/dashboard/HalfGauge.html",
+    "path": "./nflow_blocks/dashboard/HalfGauge.html",
+    "content": "Displays a bound signal on a 180-degree semicircular scale."
+  },
+  {
+    "title": "block:HalfGauge",
+    "url": "./nflow_blocks/dashboard/HalfGauge.html",
+    "path": "./nflow_blocks/dashboard/HalfGauge.html",
+    "content": "Displays a bound signal on a 180-degree semicircular scale."
+  },
+  {
+    "title": "Knob",
+    "url": "./nflow_blocks/dashboard/Knob.html",
+    "path": "./nflow_blocks/dashboard/Knob.html",
+    "content": "Sets a bound parameter by turning a rotary knob."
+  },
+  {
+    "title": "block:Knob",
+    "url": "./nflow_blocks/dashboard/Knob.html",
+    "path": "./nflow_blocks/dashboard/Knob.html",
+    "content": "Sets a bound parameter by turning a rotary knob."
+  },
+  {
+    "title": "Lamp",
+    "url": "./nflow_blocks/dashboard/Lamp.html",
+    "path": "./nflow_blocks/dashboard/Lamp.html",
+    "content": "Shows a colored indicator that changes with a bound signal."
+  },
+  {
+    "title": "block:Lamp",
+    "url": "./nflow_blocks/dashboard/Lamp.html",
+    "path": "./nflow_blocks/dashboard/Lamp.html",
+    "content": "Shows a colored indicator that changes with a bound signal."
+  },
+  {
+    "title": "LinearGauge",
+    "url": "./nflow_blocks/dashboard/LinearGauge.html",
+    "path": "./nflow_blocks/dashboard/LinearGauge.html",
+    "content": "Displays a bound signal on a straight linear scale."
+  },
+  {
+    "title": "block:LinearGauge",
+    "url": "./nflow_blocks/dashboard/LinearGauge.html",
+    "path": "./nflow_blocks/dashboard/LinearGauge.html",
+    "content": "Displays a bound signal on a straight linear scale."
+  },
+  {
+    "title": "MultiStateImage",
+    "url": "./nflow_blocks/dashboard/MultiStateImage.html",
+    "path": "./nflow_blocks/dashboard/MultiStateImage.html",
+    "content": "Shows one of several images selected by a bound signal."
+  },
+  {
+    "title": "block:MultiStateImage",
+    "url": "./nflow_blocks/dashboard/MultiStateImage.html",
+    "path": "./nflow_blocks/dashboard/MultiStateImage.html",
+    "content": "Shows one of several images selected by a bound signal."
+  },
+  {
+    "title": "PushButton",
+    "url": "./nflow_blocks/dashboard/PushButton.html",
+    "path": "./nflow_blocks/dashboard/PushButton.html",
+    "content": "Writes a value to a bound parameter while pressed or toggled."
+  },
+  {
+    "title": "block:PushButton",
+    "url": "./nflow_blocks/dashboard/PushButton.html",
+    "path": "./nflow_blocks/dashboard/PushButton.html",
+    "content": "Writes a value to a bound parameter while pressed or toggled."
+  },
+  {
+    "title": "QuarterGauge",
+    "url": "./nflow_blocks/dashboard/QuarterGauge.html",
+    "path": "./nflow_blocks/dashboard/QuarterGauge.html",
+    "content": "Displays a bound signal on a 90-degree quarter scale."
+  },
+  {
+    "title": "block:QuarterGauge",
+    "url": "./nflow_blocks/dashboard/QuarterGauge.html",
+    "path": "./nflow_blocks/dashboard/QuarterGauge.html",
+    "content": "Displays a bound signal on a 90-degree quarter scale."
+  },
+  {
+    "title": "RadioButton",
+    "url": "./nflow_blocks/dashboard/RadioButton.html",
+    "path": "./nflow_blocks/dashboard/RadioButton.html",
+    "content": "Selects one of several values with a group of radio buttons."
+  },
+  {
+    "title": "block:RadioButton",
+    "url": "./nflow_blocks/dashboard/RadioButton.html",
+    "path": "./nflow_blocks/dashboard/RadioButton.html",
+    "content": "Selects one of several values with a group of radio buttons."
+  },
+  {
+    "title": "RockerSwitch",
+    "url": "./nflow_blocks/dashboard/RockerSwitch.html",
+    "path": "./nflow_blocks/dashboard/RockerSwitch.html",
+    "content": "Toggles a bound parameter between two states with a rocker."
+  },
+  {
+    "title": "block:RockerSwitch",
+    "url": "./nflow_blocks/dashboard/RockerSwitch.html",
+    "path": "./nflow_blocks/dashboard/RockerSwitch.html",
+    "content": "Toggles a bound parameter between two states with a rocker."
+  },
+  {
+    "title": "RotarySwitch",
+    "url": "./nflow_blocks/dashboard/RotarySwitch.html",
+    "path": "./nflow_blocks/dashboard/RotarySwitch.html",
+    "content": "Selects one of several states with a rotary selector."
+  },
+  {
+    "title": "block:RotarySwitch",
+    "url": "./nflow_blocks/dashboard/RotarySwitch.html",
+    "path": "./nflow_blocks/dashboard/RotarySwitch.html",
+    "content": "Selects one of several states with a rotary selector."
+  },
+  {
+    "title": "Slider",
+    "url": "./nflow_blocks/dashboard/Slider.html",
+    "path": "./nflow_blocks/dashboard/Slider.html",
     "content": "Sets a bound parameter by dragging a linear slider."
   },
   {
-    "title": "block:dashboardSlider",
-    "url": "./nflow_blocks/dashboard/dashboardSlider.html",
-    "path": "./nflow_blocks/dashboard/dashboardSlider.html",
+    "title": "block:Slider",
+    "url": "./nflow_blocks/dashboard/Slider.html",
+    "path": "./nflow_blocks/dashboard/Slider.html",
     "content": "Sets a bound parameter by dragging a linear slider."
   },
   {
-    "title": "dashboardSliderSwitch",
-    "url": "./nflow_blocks/dashboard/dashboardSliderSwitch.html",
-    "path": "./nflow_blocks/dashboard/dashboardSliderSwitch.html",
+    "title": "SliderSwitch",
+    "url": "./nflow_blocks/dashboard/SliderSwitch.html",
+    "path": "./nflow_blocks/dashboard/SliderSwitch.html",
     "content": "Toggles a bound parameter between two states with a sliding switch."
   },
   {
-    "title": "block:dashboardSliderSwitch",
-    "url": "./nflow_blocks/dashboard/dashboardSliderSwitch.html",
-    "path": "./nflow_blocks/dashboard/dashboardSliderSwitch.html",
+    "title": "block:SliderSwitch",
+    "url": "./nflow_blocks/dashboard/SliderSwitch.html",
+    "path": "./nflow_blocks/dashboard/SliderSwitch.html",
     "content": "Toggles a bound parameter between two states with a sliding switch."
   },
   {
-    "title": "dashboardToggleSwitch",
-    "url": "./nflow_blocks/dashboard/dashboardToggleSwitch.html",
-    "path": "./nflow_blocks/dashboard/dashboardToggleSwitch.html",
+    "title": "ToggleSwitch",
+    "url": "./nflow_blocks/dashboard/ToggleSwitch.html",
+    "path": "./nflow_blocks/dashboard/ToggleSwitch.html",
     "content": "Toggles a bound parameter between two states with a toggle switch."
   },
   {
-    "title": "block:dashboardToggleSwitch",
-    "url": "./nflow_blocks/dashboard/dashboardToggleSwitch.html",
-    "path": "./nflow_blocks/dashboard/dashboardToggleSwitch.html",
+    "title": "block:ToggleSwitch",
+    "url": "./nflow_blocks/dashboard/ToggleSwitch.html",
+    "path": "./nflow_blocks/dashboard/ToggleSwitch.html",
     "content": "Toggles a bound parameter between two states with a toggle switch."
   },
   {
@@ -18994,100 +19864,232 @@ window.searchIndex = [
     "content": "Sampled blocks that store values, histories, or discrete states."
   },
   {
-    "title": "ddelay",
-    "url": "./nflow_blocks/discrete/ddelay.html",
-    "path": "./nflow_blocks/discrete/ddelay.html",
-    "content": "Delays a sampled signal by an integer number of steps."
+    "title": "Delay",
+    "url": "./nflow_blocks/discrete/Delay.html",
+    "path": "./nflow_blocks/discrete/Delay.html",
+    "content": "Delays a sampled signal by an integer number of samples."
   },
   {
-    "title": "block:ddelay",
-    "url": "./nflow_blocks/discrete/ddelay.html",
-    "path": "./nflow_blocks/discrete/ddelay.html",
-    "content": "Delays a sampled signal by an integer number of steps."
+    "title": "block:Delay",
+    "url": "./nflow_blocks/discrete/Delay.html",
+    "path": "./nflow_blocks/discrete/Delay.html",
+    "content": "Delays a sampled signal by an integer number of samples."
   },
   {
-    "title": "detectChange",
-    "url": "./nflow_blocks/discrete/detectChange.html",
-    "path": "./nflow_blocks/discrete/detectChange.html",
+    "title": "DetectChange",
+    "url": "./nflow_blocks/discrete/DetectChange.html",
+    "path": "./nflow_blocks/discrete/DetectChange.html",
     "content": "Outputs 1 on any step where the input differs from the previous step."
   },
   {
-    "title": "block:detectChange",
-    "url": "./nflow_blocks/discrete/detectChange.html",
-    "path": "./nflow_blocks/discrete/detectChange.html",
+    "title": "block:DetectChange",
+    "url": "./nflow_blocks/discrete/DetectChange.html",
+    "path": "./nflow_blocks/discrete/DetectChange.html",
     "content": "Outputs 1 on any step where the input differs from the previous step."
   },
   {
-    "title": "detectDecrease",
-    "url": "./nflow_blocks/discrete/detectDecrease.html",
-    "path": "./nflow_blocks/discrete/detectDecrease.html",
+    "title": "DetectDecrease",
+    "url": "./nflow_blocks/discrete/DetectDecrease.html",
+    "path": "./nflow_blocks/discrete/DetectDecrease.html",
     "content": "Outputs 1 when the input strictly decreases from the previous step."
   },
   {
-    "title": "block:detectDecrease",
-    "url": "./nflow_blocks/discrete/detectDecrease.html",
-    "path": "./nflow_blocks/discrete/detectDecrease.html",
+    "title": "block:DetectDecrease",
+    "url": "./nflow_blocks/discrete/DetectDecrease.html",
+    "path": "./nflow_blocks/discrete/DetectDecrease.html",
     "content": "Outputs 1 when the input strictly decreases from the previous step."
   },
   {
-    "title": "detectIncrease",
-    "url": "./nflow_blocks/discrete/detectIncrease.html",
-    "path": "./nflow_blocks/discrete/detectIncrease.html",
-    "content": "Outputs 1 when the input strictly increases from the previous step."
-  },
-  {
-    "title": "block:detectIncrease",
-    "url": "./nflow_blocks/discrete/detectIncrease.html",
-    "path": "./nflow_blocks/discrete/detectIncrease.html",
-    "content": "Outputs 1 when the input strictly increases from the previous step."
-  },
-  {
-    "title": "difference",
-    "url": "./nflow_blocks/discrete/difference.html",
-    "path": "./nflow_blocks/discrete/difference.html",
-    "content": "Outputs the difference from the previous input."
-  },
-  {
-    "title": "block:difference",
-    "url": "./nflow_blocks/discrete/difference.html",
-    "path": "./nflow_blocks/discrete/difference.html",
-    "content": "Outputs the difference from the previous input."
-  },
-  {
-    "title": "dstateSpace",
-    "url": "./nflow_blocks/discrete/dstateSpace.html",
-    "path": "./nflow_blocks/discrete/dstateSpace.html",
-    "content": "Implements a scalar discrete state-space model."
-  },
-  {
-    "title": "block:dstateSpace",
-    "url": "./nflow_blocks/discrete/dstateSpace.html",
-    "path": "./nflow_blocks/discrete/dstateSpace.html",
-    "content": "Implements a scalar discrete state-space model."
-  },
-  {
-    "title": "dtf",
-    "url": "./nflow_blocks/discrete/dtf.html",
-    "path": "./nflow_blocks/discrete/dtf.html",
-    "content": "Implements a discrete transfer function."
-  },
-  {
-    "title": "block:dtf",
-    "url": "./nflow_blocks/discrete/dtf.html",
-    "path": "./nflow_blocks/discrete/dtf.html",
-    "content": "Implements a discrete transfer function."
-  },
-  {
-    "title": "fallingEdge",
-    "url": "./nflow_blocks/discrete/fallingEdge.html",
-    "path": "./nflow_blocks/discrete/fallingEdge.html",
+    "title": "DetectFallNegative",
+    "url": "./nflow_blocks/discrete/DetectFallNegative.html",
+    "path": "./nflow_blocks/discrete/DetectFallNegative.html",
     "content": "Outputs 1 on the step where the input crosses from >= 0 to < 0."
   },
   {
-    "title": "block:fallingEdge",
-    "url": "./nflow_blocks/discrete/fallingEdge.html",
-    "path": "./nflow_blocks/discrete/fallingEdge.html",
+    "title": "block:DetectFallNegative",
+    "url": "./nflow_blocks/discrete/DetectFallNegative.html",
+    "path": "./nflow_blocks/discrete/DetectFallNegative.html",
     "content": "Outputs 1 on the step where the input crosses from >= 0 to < 0."
+  },
+  {
+    "title": "DetectIncrease",
+    "url": "./nflow_blocks/discrete/DetectIncrease.html",
+    "path": "./nflow_blocks/discrete/DetectIncrease.html",
+    "content": "Outputs 1 when the input strictly increases from the previous step."
+  },
+  {
+    "title": "block:DetectIncrease",
+    "url": "./nflow_blocks/discrete/DetectIncrease.html",
+    "path": "./nflow_blocks/discrete/DetectIncrease.html",
+    "content": "Outputs 1 when the input strictly increases from the previous step."
+  },
+  {
+    "title": "DetectRisePositive",
+    "url": "./nflow_blocks/discrete/DetectRisePositive.html",
+    "path": "./nflow_blocks/discrete/DetectRisePositive.html",
+    "content": "Outputs 1 on the step where the input crosses from <= 0 to > 0."
+  },
+  {
+    "title": "block:DetectRisePositive",
+    "url": "./nflow_blocks/discrete/DetectRisePositive.html",
+    "path": "./nflow_blocks/discrete/DetectRisePositive.html",
+    "content": "Outputs 1 on the step where the input crosses from <= 0 to > 0."
+  },
+  {
+    "title": "Difference",
+    "url": "./nflow_blocks/discrete/Difference.html",
+    "path": "./nflow_blocks/discrete/Difference.html",
+    "content": "Outputs the difference from the previous input."
+  },
+  {
+    "title": "block:Difference",
+    "url": "./nflow_blocks/discrete/Difference.html",
+    "path": "./nflow_blocks/discrete/Difference.html",
+    "content": "Outputs the difference from the previous input."
+  },
+  {
+    "title": "DiscreteDerivative",
+    "url": "./nflow_blocks/discrete/DiscreteDerivative.html",
+    "path": "./nflow_blocks/discrete/DiscreteDerivative.html",
+    "content": "Discrete-time derivative: y(k) = K u(k)\/Ts - K u(k-1)\/Ts."
+  },
+  {
+    "title": "block:DiscreteDerivative",
+    "url": "./nflow_blocks/discrete/DiscreteDerivative.html",
+    "path": "./nflow_blocks/discrete/DiscreteDerivative.html",
+    "content": "Discrete-time derivative: y(k) = K u(k)\/Ts - K u(k-1)\/Ts."
+  },
+  {
+    "title": "DiscreteFilter",
+    "url": "./nflow_blocks/discrete/DiscreteFilter.html",
+    "path": "./nflow_blocks/discrete/DiscreteFilter.html",
+    "content": "Discrete filter with numerator and denominator in ascending powers of z^-1."
+  },
+  {
+    "title": "block:DiscreteFilter",
+    "url": "./nflow_blocks/discrete/DiscreteFilter.html",
+    "path": "./nflow_blocks/discrete/DiscreteFilter.html",
+    "content": "Discrete filter with numerator and denominator in ascending powers of z^-1."
+  },
+  {
+    "title": "DiscreteFir",
+    "url": "./nflow_blocks/discrete/DiscreteFir.html",
+    "path": "./nflow_blocks/discrete/DiscreteFir.html",
+    "content": "Finite impulse response filter: y(k) = h0 u(k) + h1 u(k-1) + ... + hn u(k-n)."
+  },
+  {
+    "title": "block:DiscreteFir",
+    "url": "./nflow_blocks/discrete/DiscreteFir.html",
+    "path": "./nflow_blocks/discrete/DiscreteFir.html",
+    "content": "Finite impulse response filter: y(k) = h0 u(k) + h1 u(k-1) + ... + hn u(k-n)."
+  },
+  {
+    "title": "DiscreteIntegrator",
+    "url": "./nflow_blocks/discrete/DiscreteIntegrator.html",
+    "path": "./nflow_blocks/discrete/DiscreteIntegrator.html",
+    "content": "Integrates or accumulates a signal in discrete time."
+  },
+  {
+    "title": "block:DiscreteIntegrator",
+    "url": "./nflow_blocks/discrete/DiscreteIntegrator.html",
+    "path": "./nflow_blocks/discrete/DiscreteIntegrator.html",
+    "content": "Integrates or accumulates a signal in discrete time."
+  },
+  {
+    "title": "DiscreteStateSpace",
+    "url": "./nflow_blocks/discrete/DiscreteStateSpace.html",
+    "path": "./nflow_blocks/discrete/DiscreteStateSpace.html",
+    "content": "Implements a scalar discrete state-space model."
+  },
+  {
+    "title": "block:DiscreteStateSpace",
+    "url": "./nflow_blocks/discrete/DiscreteStateSpace.html",
+    "path": "./nflow_blocks/discrete/DiscreteStateSpace.html",
+    "content": "Implements a scalar discrete state-space model."
+  },
+  {
+    "title": "DiscreteTransferFcn",
+    "url": "./nflow_blocks/discrete/DiscreteTransferFcn.html",
+    "path": "./nflow_blocks/discrete/DiscreteTransferFcn.html",
+    "content": "Implements a discrete transfer function."
+  },
+  {
+    "title": "block:DiscreteTransferFcn",
+    "url": "./nflow_blocks/discrete/DiscreteTransferFcn.html",
+    "path": "./nflow_blocks/discrete/DiscreteTransferFcn.html",
+    "content": "Implements a discrete transfer function."
+  },
+  {
+    "title": "DiscreteZeroPole",
+    "url": "./nflow_blocks/discrete/DiscreteZeroPole.html",
+    "path": "./nflow_blocks/discrete/DiscreteZeroPole.html",
+    "content": "Discrete transfer function given by its zeros, poles and gain."
+  },
+  {
+    "title": "block:DiscreteZeroPole",
+    "url": "./nflow_blocks/discrete/DiscreteZeroPole.html",
+    "path": "./nflow_blocks/discrete/DiscreteZeroPole.html",
+    "content": "Discrete transfer function given by its zeros, poles and gain."
+  },
+  {
+    "title": "Memory",
+    "url": "./nflow_blocks/discrete/Memory.html",
+    "path": "./nflow_blocks/discrete/Memory.html",
+    "content": "Outputs its input from the previous major step."
+  },
+  {
+    "title": "block:Memory",
+    "url": "./nflow_blocks/discrete/Memory.html",
+    "path": "./nflow_blocks/discrete/Memory.html",
+    "content": "Outputs its input from the previous major step."
+  },
+  {
+    "title": "RateTransition",
+    "url": "./nflow_blocks/discrete/RateTransition.html",
+    "path": "./nflow_blocks/discrete/RateTransition.html",
+    "content": "Resamples a signal at its own sample time (zero-order hold)."
+  },
+  {
+    "title": "block:RateTransition",
+    "url": "./nflow_blocks/discrete/RateTransition.html",
+    "path": "./nflow_blocks/discrete/RateTransition.html",
+    "content": "Resamples a signal at its own sample time (zero-order hold)."
+  },
+  {
+    "title": "TappedDelayLine",
+    "url": "./nflow_blocks/discrete/TappedDelayLine.html",
+    "path": "./nflow_blocks/discrete/TappedDelayLine.html",
+    "content": "Outputs the last N samples of a scalar signal as a vector."
+  },
+  {
+    "title": "block:TappedDelayLine",
+    "url": "./nflow_blocks/discrete/TappedDelayLine.html",
+    "path": "./nflow_blocks/discrete/TappedDelayLine.html",
+    "content": "Outputs the last N samples of a scalar signal as a vector."
+  },
+  {
+    "title": "UnitDelay",
+    "url": "./nflow_blocks/discrete/UnitDelay.html",
+    "path": "./nflow_blocks/discrete/UnitDelay.html",
+    "content": "Delays the input by one update."
+  },
+  {
+    "title": "block:UnitDelay",
+    "url": "./nflow_blocks/discrete/UnitDelay.html",
+    "path": "./nflow_blocks/discrete/UnitDelay.html",
+    "content": "Delays the input by one update."
+  },
+  {
+    "title": "ZeroOrderHold",
+    "url": "./nflow_blocks/discrete/ZeroOrderHold.html",
+    "path": "./nflow_blocks/discrete/ZeroOrderHold.html",
+    "content": "Samples an input and holds the last sampled value."
+  },
+  {
+    "title": "block:ZeroOrderHold",
+    "url": "./nflow_blocks/discrete/ZeroOrderHold.html",
+    "path": "./nflow_blocks/discrete/ZeroOrderHold.html",
+    "content": "Samples an input and holds the last sampled value."
   },
   {
     "title": "foh",
@@ -19100,54 +20102,6 @@ window.searchIndex = [
     "url": "./nflow_blocks/discrete/foh.html",
     "path": "./nflow_blocks/discrete/foh.html",
     "content": "First-order hold for sampled input values."
-  },
-  {
-    "title": "rateTransition",
-    "url": "./nflow_blocks/discrete/rateTransition.html",
-    "path": "./nflow_blocks/discrete/rateTransition.html",
-    "content": "Resamples a signal at its own sample time (zero-order hold)."
-  },
-  {
-    "title": "block:rateTransition",
-    "url": "./nflow_blocks/discrete/rateTransition.html",
-    "path": "./nflow_blocks/discrete/rateTransition.html",
-    "content": "Resamples a signal at its own sample time (zero-order hold)."
-  },
-  {
-    "title": "risingEdge",
-    "url": "./nflow_blocks/discrete/risingEdge.html",
-    "path": "./nflow_blocks/discrete/risingEdge.html",
-    "content": "Outputs 1 on the step where the input crosses from <= 0 to > 0."
-  },
-  {
-    "title": "block:risingEdge",
-    "url": "./nflow_blocks/discrete/risingEdge.html",
-    "path": "./nflow_blocks/discrete/risingEdge.html",
-    "content": "Outputs 1 on the step where the input crosses from <= 0 to > 0."
-  },
-  {
-    "title": "unitDelay",
-    "url": "./nflow_blocks/discrete/unitDelay.html",
-    "path": "./nflow_blocks/discrete/unitDelay.html",
-    "content": "Delays the input by one update."
-  },
-  {
-    "title": "block:unitDelay",
-    "url": "./nflow_blocks/discrete/unitDelay.html",
-    "path": "./nflow_blocks/discrete/unitDelay.html",
-    "content": "Delays the input by one update."
-  },
-  {
-    "title": "zoh",
-    "url": "./nflow_blocks/discrete/zoh.html",
-    "path": "./nflow_blocks/discrete/zoh.html",
-    "content": "Samples an input and holds the last sampled value."
-  },
-  {
-    "title": "block:zoh",
-    "url": "./nflow_blocks/discrete/zoh.html",
-    "path": "./nflow_blocks/discrete/zoh.html",
-    "content": "Samples an input and holds the last sampled value."
   },
   {
     "title": "FMI and Modelica blocks",
@@ -19198,220 +20152,172 @@ window.searchIndex = [
     "content": "Boolean and comparison blocks for numeric signals."
   },
   {
-    "title": "and",
-    "url": "./nflow_blocks/logic/and.html",
-    "path": "./nflow_blocks/logic/and.html",
-    "content": "Outputs the logical AND of two inputs."
-  },
-  {
-    "title": "block:and",
-    "url": "./nflow_blocks/logic/and.html",
-    "path": "./nflow_blocks/logic/and.html",
-    "content": "Outputs the logical AND of two inputs."
-  },
-  {
-    "title": "bitClear",
-    "url": "./nflow_blocks/logic/bitClear.html",
-    "path": "./nflow_blocks/logic/bitClear.html",
-    "content": "Clears the bit at position BitIndex of the integer input to 0."
-  },
-  {
-    "title": "block:bitClear",
-    "url": "./nflow_blocks/logic/bitClear.html",
-    "path": "./nflow_blocks/logic/bitClear.html",
-    "content": "Clears the bit at position BitIndex of the integer input to 0."
-  },
-  {
-    "title": "bitSet",
-    "url": "./nflow_blocks/logic/bitSet.html",
-    "path": "./nflow_blocks/logic/bitSet.html",
-    "content": "Sets the bit at position BitIndex of the integer input to 1."
-  },
-  {
-    "title": "block:bitSet",
-    "url": "./nflow_blocks/logic/bitSet.html",
-    "path": "./nflow_blocks/logic/bitSet.html",
-    "content": "Sets the bit at position BitIndex of the integer input to 1."
-  },
-  {
-    "title": "bitwiseOperator",
-    "url": "./nflow_blocks/logic/bitwiseOperator.html",
-    "path": "./nflow_blocks/logic/bitwiseOperator.html",
-    "content": "Bit-wise AND\/OR\/XOR\/NAND\/NOR\/NOT of the input against a constant BitMask."
-  },
-  {
-    "title": "block:bitwiseOperator",
-    "url": "./nflow_blocks/logic/bitwiseOperator.html",
-    "path": "./nflow_blocks/logic/bitwiseOperator.html",
-    "content": "Bit-wise AND\/OR\/XOR\/NAND\/NOR\/NOT of the input against a constant BitMask."
-  },
-  {
-    "title": "combinatorialLogic",
-    "url": "./nflow_blocks/logic/combinatorialLogic.html",
-    "path": "./nflow_blocks/logic/combinatorialLogic.html",
-    "content": "Truth-table lookup: an N-bit input vector indexes a 2^N-entry TruthTable."
-  },
-  {
-    "title": "block:combinatorialLogic",
-    "url": "./nflow_blocks/logic/combinatorialLogic.html",
-    "path": "./nflow_blocks/logic/combinatorialLogic.html",
-    "content": "Truth-table lookup: an N-bit input vector indexes a 2^N-entry TruthTable."
-  },
-  {
-    "title": "compareToConstant",
-    "url": "./nflow_blocks/logic/compareToConstant.html",
-    "path": "./nflow_blocks/logic/compareToConstant.html",
-    "content": "Compares one input to a constant threshold."
-  },
-  {
-    "title": "block:compareToConstant",
-    "url": "./nflow_blocks/logic/compareToConstant.html",
-    "path": "./nflow_blocks/logic/compareToConstant.html",
-    "content": "Compares one input to a constant threshold."
-  },
-  {
-    "title": "compareToZero",
-    "url": "./nflow_blocks/logic/compareToZero.html",
-    "path": "./nflow_blocks/logic/compareToZero.html",
-    "content": "Compares one input to zero."
-  },
-  {
-    "title": "block:compareToZero",
-    "url": "./nflow_blocks/logic/compareToZero.html",
-    "path": "./nflow_blocks/logic/compareToZero.html",
-    "content": "Compares one input to zero."
-  },
-  {
-    "title": "extractBits",
-    "url": "./nflow_blocks/logic/extractBits.html",
-    "path": "./nflow_blocks/logic/extractBits.html",
-    "content": "Extracts NumBitsToExtract bits starting at StartBit, right-aligned."
-  },
-  {
-    "title": "block:extractBits",
-    "url": "./nflow_blocks/logic/extractBits.html",
-    "path": "./nflow_blocks/logic/extractBits.html",
-    "content": "Extracts NumBitsToExtract bits starting at StartBit, right-aligned."
-  },
-  {
-    "title": "if",
-    "url": "./nflow_blocks/logic/if.html",
-    "path": "./nflow_blocks/logic/if.html",
-    "content": "Selects an action output from a boolean expression over the inputs."
-  },
-  {
-    "title": "block:if",
-    "url": "./nflow_blocks/logic/if.html",
-    "path": "./nflow_blocks/logic/if.html",
-    "content": "Selects an action output from a boolean expression over the inputs."
-  },
-  {
-    "title": "intervalTest",
-    "url": "./nflow_blocks/logic/intervalTest.html",
-    "path": "./nflow_blocks/logic/intervalTest.html",
-    "content": "Outputs 1 when the input lies within [LowerLimit, UpperLimit], else 0."
-  },
-  {
-    "title": "block:intervalTest",
-    "url": "./nflow_blocks/logic/intervalTest.html",
-    "path": "./nflow_blocks/logic/intervalTest.html",
-    "content": "Outputs 1 when the input lies within [LowerLimit, UpperLimit], else 0."
-  },
-  {
-    "title": "intervalTestDynamic",
-    "url": "./nflow_blocks/logic/intervalTestDynamic.html",
-    "path": "./nflow_blocks/logic/intervalTestDynamic.html",
-    "content": "Like intervalTest but the bounds come from input ports (lo, u, up)."
-  },
-  {
-    "title": "block:intervalTestDynamic",
-    "url": "./nflow_blocks/logic/intervalTestDynamic.html",
-    "path": "./nflow_blocks/logic/intervalTestDynamic.html",
-    "content": "Like intervalTest but the bounds come from input ports (lo, u, up)."
-  },
-  {
-    "title": "logicalOperator",
-    "url": "./nflow_blocks/logic/logicalOperator.html",
-    "path": "./nflow_blocks/logic/logicalOperator.html",
-    "content": "Configurable logical AND\/OR\/NAND\/NOR\/XOR\/XNOR\/NOT of the inputs."
-  },
-  {
-    "title": "block:logicalOperator",
-    "url": "./nflow_blocks/logic/logicalOperator.html",
-    "path": "./nflow_blocks/logic/logicalOperator.html",
-    "content": "Configurable logical AND\/OR\/NAND\/NOR\/XOR\/XNOR\/NOT of the inputs."
-  },
-  {
-    "title": "not",
-    "url": "./nflow_blocks/logic/not.html",
-    "path": "./nflow_blocks/logic/not.html",
-    "content": "Outputs the logical negation of one input."
-  },
-  {
-    "title": "block:not",
-    "url": "./nflow_blocks/logic/not.html",
-    "path": "./nflow_blocks/logic/not.html",
-    "content": "Outputs the logical negation of one input."
-  },
-  {
-    "title": "or",
-    "url": "./nflow_blocks/logic/or.html",
-    "path": "./nflow_blocks/logic/or.html",
-    "content": "Outputs the logical OR of two inputs."
-  },
-  {
-    "title": "block:or",
-    "url": "./nflow_blocks/logic/or.html",
-    "path": "./nflow_blocks/logic/or.html",
-    "content": "Outputs the logical OR of two inputs."
-  },
-  {
-    "title": "relationalOperator",
-    "url": "./nflow_blocks/logic/relationalOperator.html",
-    "path": "./nflow_blocks/logic/relationalOperator.html",
-    "content": "Compares two input signals."
-  },
-  {
-    "title": "block:relationalOperator",
-    "url": "./nflow_blocks/logic/relationalOperator.html",
-    "path": "./nflow_blocks/logic/relationalOperator.html",
-    "content": "Compares two input signals."
-  },
-  {
-    "title": "shiftArithmetic",
-    "url": "./nflow_blocks/logic/shiftArithmetic.html",
-    "path": "./nflow_blocks/logic/shiftArithmetic.html",
+    "title": "ArithShift",
+    "url": "./nflow_blocks/logic/ArithShift.html",
+    "path": "./nflow_blocks/logic/ArithShift.html",
     "content": "Arithmetic bit shift left\/right by ShiftNumber (signed 64-bit)."
   },
   {
-    "title": "block:shiftArithmetic",
-    "url": "./nflow_blocks/logic/shiftArithmetic.html",
-    "path": "./nflow_blocks/logic/shiftArithmetic.html",
+    "title": "block:ArithShift",
+    "url": "./nflow_blocks/logic/ArithShift.html",
+    "path": "./nflow_blocks/logic/ArithShift.html",
     "content": "Arithmetic bit shift left\/right by ShiftNumber (signed 64-bit)."
   },
   {
-    "title": "switchCase",
-    "url": "./nflow_blocks/logic/switchCase.html",
-    "path": "./nflow_blocks/logic/switchCase.html",
+    "title": "BitClear",
+    "url": "./nflow_blocks/logic/BitClear.html",
+    "path": "./nflow_blocks/logic/BitClear.html",
+    "content": "Clears the bit at position BitIndex of the integer input to 0."
+  },
+  {
+    "title": "block:BitClear",
+    "url": "./nflow_blocks/logic/BitClear.html",
+    "path": "./nflow_blocks/logic/BitClear.html",
+    "content": "Clears the bit at position BitIndex of the integer input to 0."
+  },
+  {
+    "title": "BitSet",
+    "url": "./nflow_blocks/logic/BitSet.html",
+    "path": "./nflow_blocks/logic/BitSet.html",
+    "content": "Sets the bit at position BitIndex of the integer input to 1."
+  },
+  {
+    "title": "block:BitSet",
+    "url": "./nflow_blocks/logic/BitSet.html",
+    "path": "./nflow_blocks/logic/BitSet.html",
+    "content": "Sets the bit at position BitIndex of the integer input to 1."
+  },
+  {
+    "title": "BitwiseOperator",
+    "url": "./nflow_blocks/logic/BitwiseOperator.html",
+    "path": "./nflow_blocks/logic/BitwiseOperator.html",
+    "content": "Bit-wise AND\/OR\/XOR\/NAND\/NOR\/NOT of the input against a constant BitMask."
+  },
+  {
+    "title": "block:BitwiseOperator",
+    "url": "./nflow_blocks/logic/BitwiseOperator.html",
+    "path": "./nflow_blocks/logic/BitwiseOperator.html",
+    "content": "Bit-wise AND\/OR\/XOR\/NAND\/NOR\/NOT of the input against a constant BitMask."
+  },
+  {
+    "title": "CombinatorialLogic",
+    "url": "./nflow_blocks/logic/CombinatorialLogic.html",
+    "path": "./nflow_blocks/logic/CombinatorialLogic.html",
+    "content": "Truth-table lookup: an N-bit input vector indexes a 2^N-entry TruthTable."
+  },
+  {
+    "title": "block:CombinatorialLogic",
+    "url": "./nflow_blocks/logic/CombinatorialLogic.html",
+    "path": "./nflow_blocks/logic/CombinatorialLogic.html",
+    "content": "Truth-table lookup: an N-bit input vector indexes a 2^N-entry TruthTable."
+  },
+  {
+    "title": "CompareToConstant",
+    "url": "./nflow_blocks/logic/CompareToConstant.html",
+    "path": "./nflow_blocks/logic/CompareToConstant.html",
+    "content": "Compares one input to a constant."
+  },
+  {
+    "title": "block:CompareToConstant",
+    "url": "./nflow_blocks/logic/CompareToConstant.html",
+    "path": "./nflow_blocks/logic/CompareToConstant.html",
+    "content": "Compares one input to a constant."
+  },
+  {
+    "title": "CompareToZero",
+    "url": "./nflow_blocks/logic/CompareToZero.html",
+    "path": "./nflow_blocks/logic/CompareToZero.html",
+    "content": "Compares one input to zero."
+  },
+  {
+    "title": "block:CompareToZero",
+    "url": "./nflow_blocks/logic/CompareToZero.html",
+    "path": "./nflow_blocks/logic/CompareToZero.html",
+    "content": "Compares one input to zero."
+  },
+  {
+    "title": "ExtractBits",
+    "url": "./nflow_blocks/logic/ExtractBits.html",
+    "path": "./nflow_blocks/logic/ExtractBits.html",
+    "content": "Extracts NumBitsToExtract bits starting at StartBit, right-aligned."
+  },
+  {
+    "title": "block:ExtractBits",
+    "url": "./nflow_blocks/logic/ExtractBits.html",
+    "path": "./nflow_blocks/logic/ExtractBits.html",
+    "content": "Extracts NumBitsToExtract bits starting at StartBit, right-aligned."
+  },
+  {
+    "title": "If",
+    "url": "./nflow_blocks/logic/If.html",
+    "path": "./nflow_blocks/logic/If.html",
+    "content": "Selects an action output from a boolean expression over the inputs."
+  },
+  {
+    "title": "block:If",
+    "url": "./nflow_blocks/logic/If.html",
+    "path": "./nflow_blocks/logic/If.html",
+    "content": "Selects an action output from a boolean expression over the inputs."
+  },
+  {
+    "title": "IntervalTest",
+    "url": "./nflow_blocks/logic/IntervalTest.html",
+    "path": "./nflow_blocks/logic/IntervalTest.html",
+    "content": "Outputs 1 when the input lies within [LowerLimit, UpperLimit], else 0."
+  },
+  {
+    "title": "block:IntervalTest",
+    "url": "./nflow_blocks/logic/IntervalTest.html",
+    "path": "./nflow_blocks/logic/IntervalTest.html",
+    "content": "Outputs 1 when the input lies within [LowerLimit, UpperLimit], else 0."
+  },
+  {
+    "title": "IntervalTestDynamic",
+    "url": "./nflow_blocks/logic/IntervalTestDynamic.html",
+    "path": "./nflow_blocks/logic/IntervalTestDynamic.html",
+    "content": "Like IntervalTest but the bounds come from input ports (lo, u, up)."
+  },
+  {
+    "title": "block:IntervalTestDynamic",
+    "url": "./nflow_blocks/logic/IntervalTestDynamic.html",
+    "path": "./nflow_blocks/logic/IntervalTestDynamic.html",
+    "content": "Like IntervalTest but the bounds come from input ports (lo, u, up)."
+  },
+  {
+    "title": "Logic",
+    "url": "./nflow_blocks/logic/Logic.html",
+    "path": "./nflow_blocks/logic/Logic.html",
+    "content": "Configurable logical AND\/OR\/NAND\/NOR\/XOR\/NXOR\/NOT of the inputs."
+  },
+  {
+    "title": "block:Logic",
+    "url": "./nflow_blocks/logic/Logic.html",
+    "path": "./nflow_blocks/logic/Logic.html",
+    "content": "Configurable logical AND\/OR\/NAND\/NOR\/XOR\/NXOR\/NOT of the inputs."
+  },
+  {
+    "title": "RelationalOperator",
+    "url": "./nflow_blocks/logic/RelationalOperator.html",
+    "path": "./nflow_blocks/logic/RelationalOperator.html",
+    "content": "Compares two input signals."
+  },
+  {
+    "title": "block:RelationalOperator",
+    "url": "./nflow_blocks/logic/RelationalOperator.html",
+    "path": "./nflow_blocks/logic/RelationalOperator.html",
+    "content": "Compares two input signals."
+  },
+  {
+    "title": "SwitchCase",
+    "url": "./nflow_blocks/logic/SwitchCase.html",
+    "path": "./nflow_blocks/logic/SwitchCase.html",
     "content": "Routes an integer control to one of several action outputs."
   },
   {
-    "title": "block:switchCase",
-    "url": "./nflow_blocks/logic/switchCase.html",
-    "path": "./nflow_blocks/logic/switchCase.html",
+    "title": "block:SwitchCase",
+    "url": "./nflow_blocks/logic/SwitchCase.html",
+    "path": "./nflow_blocks/logic/SwitchCase.html",
     "content": "Routes an integer control to one of several action outputs."
-  },
-  {
-    "title": "xor",
-    "url": "./nflow_blocks/logic/xor.html",
-    "path": "./nflow_blocks/logic/xor.html",
-    "content": "Outputs the logical exclusive OR of two inputs."
-  },
-  {
-    "title": "block:xor",
-    "url": "./nflow_blocks/logic/xor.html",
-    "path": "./nflow_blocks/logic/xor.html",
-    "content": "Outputs the logical exclusive OR of two inputs."
   },
   {
     "title": "Lookup Tables",
@@ -19420,87 +20326,63 @@ window.searchIndex = [
     "content": "Interpolated and direct lookup-table blocks (1-D, 2-D, n-D and direct)."
   },
   {
-    "title": "directLookup",
-    "url": "./nflow_blocks/lookup/directLookup.html",
-    "path": "./nflow_blocks/lookup/directLookup.html",
+    "title": "Interpolation_n-D",
+    "url": "./nflow_blocks/lookup/Interpolation_n-D.html",
+    "path": "./nflow_blocks/lookup/Interpolation_n-D.html",
+    "content": "Interpolates a static Table from a PreLookup [k, f] pair."
+  },
+  {
+    "title": "block:Interpolation_n-D",
+    "url": "./nflow_blocks/lookup/Interpolation_n-D.html",
+    "path": "./nflow_blocks/lookup/Interpolation_n-D.html",
+    "content": "Interpolates a static Table from a PreLookup [k, f] pair."
+  },
+  {
+    "title": "LookupNDDirect",
+    "url": "./nflow_blocks/lookup/LookupNDDirect.html",
+    "path": "./nflow_blocks/lookup/LookupNDDirect.html",
     "content": "Direct (n-D) lookup table without interpolation."
   },
   {
-    "title": "block:directLookup",
-    "url": "./nflow_blocks/lookup/directLookup.html",
-    "path": "./nflow_blocks/lookup/directLookup.html",
+    "title": "block:LookupNDDirect",
+    "url": "./nflow_blocks/lookup/LookupNDDirect.html",
+    "path": "./nflow_blocks/lookup/LookupNDDirect.html",
     "content": "Direct (n-D) lookup table without interpolation."
   },
   {
-    "title": "interpolationPrelookup",
-    "url": "./nflow_blocks/lookup/interpolationPrelookup.html",
-    "path": "./nflow_blocks/lookup/interpolationPrelookup.html",
-    "content": "Interpolates a static Table from a prelookup [k, f] pair."
-  },
-  {
-    "title": "block:interpolationPrelookup",
-    "url": "./nflow_blocks/lookup/interpolationPrelookup.html",
-    "path": "./nflow_blocks/lookup/interpolationPrelookup.html",
-    "content": "Interpolates a static Table from a prelookup [k, f] pair."
-  },
-  {
-    "title": "lookup1D",
-    "url": "./nflow_blocks/lookup/lookup1D.html",
-    "path": "./nflow_blocks/lookup/lookup1D.html",
-    "content": "1-D interpolated lookup table."
-  },
-  {
-    "title": "block:lookup1D",
-    "url": "./nflow_blocks/lookup/lookup1D.html",
-    "path": "./nflow_blocks/lookup/lookup1D.html",
-    "content": "1-D interpolated lookup table."
-  },
-  {
-    "title": "lookup2D",
-    "url": "./nflow_blocks/lookup/lookup2D.html",
-    "path": "./nflow_blocks/lookup/lookup2D.html",
-    "content": "2-D interpolated lookup table."
-  },
-  {
-    "title": "block:lookup2D",
-    "url": "./nflow_blocks/lookup/lookup2D.html",
-    "path": "./nflow_blocks/lookup/lookup2D.html",
-    "content": "2-D interpolated lookup table."
-  },
-  {
-    "title": "lookupDynamic",
-    "url": "./nflow_blocks/lookup/lookupDynamic.html",
-    "path": "./nflow_blocks/lookup/lookupDynamic.html",
+    "title": "LookupTableDynamic",
+    "url": "./nflow_blocks/lookup/LookupTableDynamic.html",
+    "path": "./nflow_blocks/lookup/LookupTableDynamic.html",
     "content": "1-D interpolated lookup with breakpoints and table taken from input ports."
   },
   {
-    "title": "block:lookupDynamic",
-    "url": "./nflow_blocks/lookup/lookupDynamic.html",
-    "path": "./nflow_blocks/lookup/lookupDynamic.html",
+    "title": "block:LookupTableDynamic",
+    "url": "./nflow_blocks/lookup/LookupTableDynamic.html",
+    "path": "./nflow_blocks/lookup/LookupTableDynamic.html",
     "content": "1-D interpolated lookup with breakpoints and table taken from input ports."
   },
   {
-    "title": "lookupND",
-    "url": "./nflow_blocks/lookup/lookupND.html",
-    "path": "./nflow_blocks/lookup/lookupND.html",
-    "content": "n-D interpolated lookup table."
+    "title": "Lookup_n-D",
+    "url": "./nflow_blocks/lookup/Lookup_n-D.html",
+    "path": "./nflow_blocks/lookup/Lookup_n-D.html",
+    "content": "n-D lookup table: interpolation of a static table at one coordinate per dimension."
   },
   {
-    "title": "block:lookupND",
-    "url": "./nflow_blocks/lookup/lookupND.html",
-    "path": "./nflow_blocks/lookup/lookupND.html",
-    "content": "n-D interpolated lookup table."
+    "title": "block:Lookup_n-D",
+    "url": "./nflow_blocks/lookup/Lookup_n-D.html",
+    "path": "./nflow_blocks/lookup/Lookup_n-D.html",
+    "content": "n-D lookup table: interpolation of a static table at one coordinate per dimension."
   },
   {
-    "title": "prelookup",
-    "url": "./nflow_blocks/lookup/prelookup.html",
-    "path": "./nflow_blocks/lookup/prelookup.html",
+    "title": "PreLookup",
+    "url": "./nflow_blocks/lookup/PreLookup.html",
+    "path": "./nflow_blocks/lookup/PreLookup.html",
     "content": "Computes the interval index k and fraction f for a shared breakpoint search."
   },
   {
-    "title": "block:prelookup",
-    "url": "./nflow_blocks/lookup/prelookup.html",
-    "path": "./nflow_blocks/lookup/prelookup.html",
+    "title": "block:PreLookup",
+    "url": "./nflow_blocks/lookup/PreLookup.html",
+    "path": "./nflow_blocks/lookup/PreLookup.html",
     "content": "Computes the interval index k and fraction f for a shared breakpoint search."
   },
   {
@@ -19510,76 +20392,268 @@ window.searchIndex = [
     "content": "Algebraic scalar math operations."
   },
   {
-    "title": "abs",
-    "url": "./nflow_blocks/math/abs.html",
-    "path": "./nflow_blocks/math/abs.html",
+    "title": "Abs",
+    "url": "./nflow_blocks/math/Abs.html",
+    "path": "./nflow_blocks/math/Abs.html",
     "content": "Outputs the absolute value of its input."
   },
   {
-    "title": "block:abs",
-    "url": "./nflow_blocks/math/abs.html",
-    "path": "./nflow_blocks/math/abs.html",
+    "title": "block:Abs",
+    "url": "./nflow_blocks/math/Abs.html",
+    "path": "./nflow_blocks/math/Abs.html",
     "content": "Outputs the absolute value of its input."
   },
   {
-    "title": "atan2",
-    "url": "./nflow_blocks/math/atan2.html",
-    "path": "./nflow_blocks/math/atan2.html",
-    "content": "Four-quadrant arctangent of the two inputs."
-  },
-  {
-    "title": "block:atan2",
-    "url": "./nflow_blocks/math/atan2.html",
-    "path": "./nflow_blocks/math/atan2.html",
-    "content": "Four-quadrant arctangent of the two inputs."
-  },
-  {
-    "title": "bias",
-    "url": "./nflow_blocks/math/bias.html",
-    "path": "./nflow_blocks/math/bias.html",
+    "title": "Bias",
+    "url": "./nflow_blocks/math/Bias.html",
+    "path": "./nflow_blocks/math/Bias.html",
     "content": "Adds a constant bias to the input."
   },
   {
-    "title": "block:bias",
-    "url": "./nflow_blocks/math/bias.html",
-    "path": "./nflow_blocks/math/bias.html",
+    "title": "block:Bias",
+    "url": "./nflow_blocks/math/Bias.html",
+    "path": "./nflow_blocks/math/Bias.html",
     "content": "Adds a constant bias to the input."
   },
   {
-    "title": "complexToMagnitudeAngle",
-    "url": "./nflow_blocks/math/complexToMagnitudeAngle.html",
-    "path": "./nflow_blocks/math/complexToMagnitudeAngle.html",
+    "title": "Cart2Polar",
+    "url": "./nflow_blocks/math/Cart2Polar.html",
+    "path": "./nflow_blocks/math/Cart2Polar.html",
+    "content": "Converts Cartesian coordinates to polar coordinates."
+  },
+  {
+    "title": "block:Cart2Polar",
+    "url": "./nflow_blocks/math/Cart2Polar.html",
+    "path": "./nflow_blocks/math/Cart2Polar.html",
+    "content": "Converts Cartesian coordinates to polar coordinates."
+  },
+  {
+    "title": "ComplexToMagnitudeAngle",
+    "url": "./nflow_blocks/math/ComplexToMagnitudeAngle.html",
+    "path": "./nflow_blocks/math/ComplexToMagnitudeAngle.html",
     "content": "Outputs the magnitude and angle of a complex signal."
   },
   {
-    "title": "block:complexToMagnitudeAngle",
-    "url": "./nflow_blocks/math/complexToMagnitudeAngle.html",
-    "path": "./nflow_blocks/math/complexToMagnitudeAngle.html",
+    "title": "block:ComplexToMagnitudeAngle",
+    "url": "./nflow_blocks/math/ComplexToMagnitudeAngle.html",
+    "path": "./nflow_blocks/math/ComplexToMagnitudeAngle.html",
     "content": "Outputs the magnitude and angle of a complex signal."
   },
   {
-    "title": "complexToRealImag",
-    "url": "./nflow_blocks/math/complexToRealImag.html",
-    "path": "./nflow_blocks/math/complexToRealImag.html",
+    "title": "ComplexToRealImag",
+    "url": "./nflow_blocks/math/ComplexToRealImag.html",
+    "path": "./nflow_blocks/math/ComplexToRealImag.html",
     "content": "Splits a complex signal into real and imaginary outputs."
   },
   {
-    "title": "block:complexToRealImag",
-    "url": "./nflow_blocks/math/complexToRealImag.html",
-    "path": "./nflow_blocks/math/complexToRealImag.html",
+    "title": "block:ComplexToRealImag",
+    "url": "./nflow_blocks/math/ComplexToRealImag.html",
+    "path": "./nflow_blocks/math/ComplexToRealImag.html",
     "content": "Splits a complex signal into real and imaginary outputs."
   },
   {
-    "title": "conjugate",
-    "url": "./nflow_blocks/math/conjugate.html",
-    "path": "./nflow_blocks/math/conjugate.html",
-    "content": "Complex conjugate of the input signal."
+    "title": "DotProduct",
+    "url": "./nflow_blocks/math/DotProduct.html",
+    "path": "./nflow_blocks/math/DotProduct.html",
+    "content": "Dot product of two vector inputs."
   },
   {
-    "title": "block:conjugate",
-    "url": "./nflow_blocks/math/conjugate.html",
-    "path": "./nflow_blocks/math/conjugate.html",
-    "content": "Complex conjugate of the input signal."
+    "title": "block:DotProduct",
+    "url": "./nflow_blocks/math/DotProduct.html",
+    "path": "./nflow_blocks/math/DotProduct.html",
+    "content": "Dot product of two vector inputs."
+  },
+  {
+    "title": "Gain",
+    "url": "./nflow_blocks/math/Gain.html",
+    "path": "./nflow_blocks/math/Gain.html",
+    "content": "Multiplies the input by a scalar or vector gain, element by element."
+  },
+  {
+    "title": "block:Gain",
+    "url": "./nflow_blocks/math/Gain.html",
+    "path": "./nflow_blocks/math/Gain.html",
+    "content": "Multiplies the input by a scalar or vector gain, element by element."
+  },
+  {
+    "title": "MagnitudeAngleToComplex",
+    "url": "./nflow_blocks/math/MagnitudeAngleToComplex.html",
+    "path": "./nflow_blocks/math/MagnitudeAngleToComplex.html",
+    "content": "Builds a complex signal from magnitude and angle inputs."
+  },
+  {
+    "title": "block:MagnitudeAngleToComplex",
+    "url": "./nflow_blocks/math/MagnitudeAngleToComplex.html",
+    "path": "./nflow_blocks/math/MagnitudeAngleToComplex.html",
+    "content": "Builds a complex signal from magnitude and angle inputs."
+  },
+  {
+    "title": "Math",
+    "url": "./nflow_blocks/math/Math.html",
+    "path": "./nflow_blocks/math/Math.html",
+    "content": "Mathematical function of the input."
+  },
+  {
+    "title": "block:Math",
+    "url": "./nflow_blocks/math/Math.html",
+    "path": "./nflow_blocks/math/Math.html",
+    "content": "Mathematical function of the input."
+  },
+  {
+    "title": "MinMax",
+    "url": "./nflow_blocks/math/MinMax.html",
+    "path": "./nflow_blocks/math/MinMax.html",
+    "content": "Minimum or maximum of the inputs, or of the elements of one input."
+  },
+  {
+    "title": "block:MinMax",
+    "url": "./nflow_blocks/math/MinMax.html",
+    "path": "./nflow_blocks/math/MinMax.html",
+    "content": "Minimum or maximum of the inputs, or of the elements of one input."
+  },
+  {
+    "title": "Polar2Cart",
+    "url": "./nflow_blocks/math/Polar2Cart.html",
+    "path": "./nflow_blocks/math/Polar2Cart.html",
+    "content": "Converts polar coordinates to Cartesian coordinates."
+  },
+  {
+    "title": "block:Polar2Cart",
+    "url": "./nflow_blocks/math/Polar2Cart.html",
+    "path": "./nflow_blocks/math/Polar2Cart.html",
+    "content": "Converts polar coordinates to Cartesian coordinates."
+  },
+  {
+    "title": "Polyval",
+    "url": "./nflow_blocks/math/Polyval.html",
+    "path": "./nflow_blocks/math/Polyval.html",
+    "content": "Evaluates a polynomial with constant Coefficients (highest power first)."
+  },
+  {
+    "title": "block:Polyval",
+    "url": "./nflow_blocks/math/Polyval.html",
+    "path": "./nflow_blocks/math/Polyval.html",
+    "content": "Evaluates a polynomial with constant Coefficients (highest power first)."
+  },
+  {
+    "title": "Product",
+    "url": "./nflow_blocks/math/Product.html",
+    "path": "./nflow_blocks/math/Product.html",
+    "content": "Multiplies connected inputs."
+  },
+  {
+    "title": "block:Product",
+    "url": "./nflow_blocks/math/Product.html",
+    "path": "./nflow_blocks/math/Product.html",
+    "content": "Multiplies connected inputs."
+  },
+  {
+    "title": "RealImagToComplex",
+    "url": "./nflow_blocks/math/RealImagToComplex.html",
+    "path": "./nflow_blocks/math/RealImagToComplex.html",
+    "content": "Builds a complex signal from real and imaginary inputs."
+  },
+  {
+    "title": "block:RealImagToComplex",
+    "url": "./nflow_blocks/math/RealImagToComplex.html",
+    "path": "./nflow_blocks/math/RealImagToComplex.html",
+    "content": "Builds a complex signal from real and imaginary inputs."
+  },
+  {
+    "title": "Rounding",
+    "url": "./nflow_blocks/math/Rounding.html",
+    "path": "./nflow_blocks/math/Rounding.html",
+    "content": "Rounds the input to an integer value."
+  },
+  {
+    "title": "block:Rounding",
+    "url": "./nflow_blocks/math/Rounding.html",
+    "path": "./nflow_blocks/math/Rounding.html",
+    "content": "Rounds the input to an integer value."
+  },
+  {
+    "title": "Signum",
+    "url": "./nflow_blocks/math/Signum.html",
+    "path": "./nflow_blocks/math/Signum.html",
+    "content": "Signum of the input (-1, 0 or +1)."
+  },
+  {
+    "title": "block:Signum",
+    "url": "./nflow_blocks/math/Signum.html",
+    "path": "./nflow_blocks/math/Signum.html",
+    "content": "Signum of the input (-1, 0 or +1)."
+  },
+  {
+    "title": "Sqrt",
+    "url": "./nflow_blocks/math/Sqrt.html",
+    "path": "./nflow_blocks/math/Sqrt.html",
+    "content": "Square-root family of the input."
+  },
+  {
+    "title": "block:Sqrt",
+    "url": "./nflow_blocks/math/Sqrt.html",
+    "path": "./nflow_blocks/math/Sqrt.html",
+    "content": "Square-root family of the input."
+  },
+  {
+    "title": "Sum",
+    "url": "./nflow_blocks/math/Sum.html",
+    "path": "./nflow_blocks/math/Sum.html",
+    "content": "Adds connected inputs with configurable signs."
+  },
+  {
+    "title": "block:Sum",
+    "url": "./nflow_blocks/math/Sum.html",
+    "path": "./nflow_blocks/math/Sum.html",
+    "content": "Adds connected inputs with configurable signs."
+  },
+  {
+    "title": "Trigonometry",
+    "url": "./nflow_blocks/math/Trigonometry.html",
+    "path": "./nflow_blocks/math/Trigonometry.html",
+    "content": "Trigonometric function of the input."
+  },
+  {
+    "title": "block:Trigonometry",
+    "url": "./nflow_blocks/math/Trigonometry.html",
+    "path": "./nflow_blocks/math/Trigonometry.html",
+    "content": "Trigonometric function of the input."
+  },
+  {
+    "title": "UnaryMinus",
+    "url": "./nflow_blocks/math/UnaryMinus.html",
+    "path": "./nflow_blocks/math/UnaryMinus.html",
+    "content": "Negates the input signal."
+  },
+  {
+    "title": "block:UnaryMinus",
+    "url": "./nflow_blocks/math/UnaryMinus.html",
+    "path": "./nflow_blocks/math/UnaryMinus.html",
+    "content": "Negates the input signal."
+  },
+  {
+    "title": "UnitConversion",
+    "url": "./nflow_blocks/math/UnitConversion.html",
+    "path": "./nflow_blocks/math/UnitConversion.html",
+    "content": "Converts a signal from one unit to another."
+  },
+  {
+    "title": "block:UnitConversion",
+    "url": "./nflow_blocks/math/UnitConversion.html",
+    "path": "./nflow_blocks/math/UnitConversion.html",
+    "content": "Converts a signal from one unit to another."
+  },
+  {
+    "title": "WrapToZero",
+    "url": "./nflow_blocks/math/WrapToZero.html",
+    "path": "./nflow_blocks/math/WrapToZero.html",
+    "content": "Outputs 0 when the input reaches Threshold, else passes it through."
+  },
+  {
+    "title": "block:WrapToZero",
+    "url": "./nflow_blocks/math/WrapToZero.html",
+    "path": "./nflow_blocks/math/WrapToZero.html",
+    "content": "Outputs 0 when the input reaches Threshold, else passes it through."
   },
   {
     "title": "crossProduct",
@@ -19594,346 +20668,142 @@ window.searchIndex = [
     "content": "Cross product of two 3-element vectors."
   },
   {
-    "title": "divide",
-    "url": "./nflow_blocks/math/divide.html",
-    "path": "./nflow_blocks/math/divide.html",
-    "content": "Divides input 1 by input 2."
-  },
-  {
-    "title": "block:divide",
-    "url": "./nflow_blocks/math/divide.html",
-    "path": "./nflow_blocks/math/divide.html",
-    "content": "Divides input 1 by input 2."
-  },
-  {
-    "title": "dotProduct",
-    "url": "./nflow_blocks/math/dotProduct.html",
-    "path": "./nflow_blocks/math/dotProduct.html",
-    "content": "Dot product of two vector inputs."
-  },
-  {
-    "title": "block:dotProduct",
-    "url": "./nflow_blocks/math/dotProduct.html",
-    "path": "./nflow_blocks/math/dotProduct.html",
-    "content": "Dot product of two vector inputs."
-  },
-  {
-    "title": "gain",
-    "url": "./nflow_blocks/math/gain.html",
-    "path": "./nflow_blocks/math/gain.html",
-    "content": "Multiplies the input by a scalar gain."
-  },
-  {
-    "title": "block:gain",
-    "url": "./nflow_blocks/math/gain.html",
-    "path": "./nflow_blocks/math/gain.html",
-    "content": "Multiplies the input by a scalar gain."
-  },
-  {
-    "title": "magnitudeAngleToComplex",
-    "url": "./nflow_blocks/math/magnitudeAngleToComplex.html",
-    "path": "./nflow_blocks/math/magnitudeAngleToComplex.html",
-    "content": "Builds a complex signal from magnitude and angle inputs."
-  },
-  {
-    "title": "block:magnitudeAngleToComplex",
-    "url": "./nflow_blocks/math/magnitudeAngleToComplex.html",
-    "path": "./nflow_blocks/math/magnitudeAngleToComplex.html",
-    "content": "Builds a complex signal from magnitude and angle inputs."
-  },
-  {
-    "title": "mathFunction",
-    "url": "./nflow_blocks/math/mathFunction.html",
-    "path": "./nflow_blocks/math/mathFunction.html",
-    "content": "Mathematical function of the input."
-  },
-  {
-    "title": "block:mathFunction",
-    "url": "./nflow_blocks/math/mathFunction.html",
-    "path": "./nflow_blocks/math/mathFunction.html",
-    "content": "Mathematical function of the input."
-  },
-  {
-    "title": "matmul",
-    "url": "./nflow_blocks/math/matmul.html",
-    "path": "./nflow_blocks/math/matmul.html",
-    "content": "Multiplies two matrix signals or applies element-wise multiplication."
-  },
-  {
-    "title": "block:matmul",
-    "url": "./nflow_blocks/math/matmul.html",
-    "path": "./nflow_blocks/math/matmul.html",
-    "content": "Multiplies two matrix signals or applies element-wise multiplication."
-  },
-  {
-    "title": "max",
-    "url": "./nflow_blocks/math/max.html",
-    "path": "./nflow_blocks/math/max.html",
-    "content": "Outputs the maximum of two inputs."
-  },
-  {
-    "title": "block:max",
-    "url": "./nflow_blocks/math/max.html",
-    "path": "./nflow_blocks/math/max.html",
-    "content": "Outputs the maximum of two inputs."
-  },
-  {
-    "title": "min",
-    "url": "./nflow_blocks/math/min.html",
-    "path": "./nflow_blocks/math/min.html",
-    "content": "Outputs the minimum of two inputs."
-  },
-  {
-    "title": "block:min",
-    "url": "./nflow_blocks/math/min.html",
-    "path": "./nflow_blocks/math/min.html",
-    "content": "Outputs the minimum of two inputs."
-  },
-  {
-    "title": "mult",
-    "url": "./nflow_blocks/math/mult.html",
-    "path": "./nflow_blocks/math/mult.html",
-    "content": "Multiplies connected inputs."
-  },
-  {
-    "title": "block:mult",
-    "url": "./nflow_blocks/math/mult.html",
-    "path": "./nflow_blocks/math/mult.html",
-    "content": "Multiplies connected inputs."
-  },
-  {
-    "title": "negate",
-    "url": "./nflow_blocks/math/negate.html",
-    "path": "./nflow_blocks/math/negate.html",
-    "content": "Negates the input signal."
-  },
-  {
-    "title": "block:negate",
-    "url": "./nflow_blocks/math/negate.html",
-    "path": "./nflow_blocks/math/negate.html",
-    "content": "Negates the input signal."
-  },
-  {
-    "title": "polynomial",
-    "url": "./nflow_blocks/math/polynomial.html",
-    "path": "./nflow_blocks/math/polynomial.html",
-    "content": "Evaluates a polynomial with constant Coefficients (highest power first)."
-  },
-  {
-    "title": "block:polynomial",
-    "url": "./nflow_blocks/math/polynomial.html",
-    "path": "./nflow_blocks/math/polynomial.html",
-    "content": "Evaluates a polynomial with constant Coefficients (highest power first)."
-  },
-  {
-    "title": "productOfElements",
-    "url": "./nflow_blocks/math/productOfElements.html",
-    "path": "./nflow_blocks/math/productOfElements.html",
-    "content": "Product of the elements of a vector input."
-  },
-  {
-    "title": "block:productOfElements",
-    "url": "./nflow_blocks/math/productOfElements.html",
-    "path": "./nflow_blocks/math/productOfElements.html",
-    "content": "Product of the elements of a vector input."
-  },
-  {
-    "title": "realImagToComplex",
-    "url": "./nflow_blocks/math/realImagToComplex.html",
-    "path": "./nflow_blocks/math/realImagToComplex.html",
-    "content": "Builds a complex signal from real and imaginary inputs."
-  },
-  {
-    "title": "block:realImagToComplex",
-    "url": "./nflow_blocks/math/realImagToComplex.html",
-    "path": "./nflow_blocks/math/realImagToComplex.html",
-    "content": "Builds a complex signal from real and imaginary inputs."
-  },
-  {
-    "title": "roundingFunction",
-    "url": "./nflow_blocks/math/roundingFunction.html",
-    "path": "./nflow_blocks/math/roundingFunction.html",
-    "content": "Rounds the input to an integer value."
-  },
-  {
-    "title": "block:roundingFunction",
-    "url": "./nflow_blocks/math/roundingFunction.html",
-    "path": "./nflow_blocks/math/roundingFunction.html",
-    "content": "Rounds the input to an integer value."
-  },
-  {
-    "title": "sign",
-    "url": "./nflow_blocks/math/sign.html",
-    "path": "./nflow_blocks/math/sign.html",
-    "content": "Signum of the input (-1, 0 or +1)."
-  },
-  {
-    "title": "block:sign",
-    "url": "./nflow_blocks/math/sign.html",
-    "path": "./nflow_blocks/math/sign.html",
-    "content": "Signum of the input (-1, 0 or +1)."
-  },
-  {
-    "title": "sqrt",
-    "url": "./nflow_blocks/math/sqrt.html",
-    "path": "./nflow_blocks/math/sqrt.html",
-    "content": "Square-root family of the input."
-  },
-  {
-    "title": "block:sqrt",
-    "url": "./nflow_blocks/math/sqrt.html",
-    "path": "./nflow_blocks/math/sqrt.html",
-    "content": "Square-root family of the input."
-  },
-  {
-    "title": "sum",
-    "url": "./nflow_blocks/math/sum.html",
-    "path": "./nflow_blocks/math/sum.html",
-    "content": "Adds connected inputs with configurable signs."
-  },
-  {
-    "title": "block:sum",
-    "url": "./nflow_blocks/math/sum.html",
-    "path": "./nflow_blocks/math/sum.html",
-    "content": "Adds connected inputs with configurable signs."
-  },
-  {
-    "title": "sumElements",
-    "url": "./nflow_blocks/math/sumElements.html",
-    "path": "./nflow_blocks/math/sumElements.html",
-    "content": "Sum of the elements of a vector input."
-  },
-  {
-    "title": "block:sumElements",
-    "url": "./nflow_blocks/math/sumElements.html",
-    "path": "./nflow_blocks/math/sumElements.html",
-    "content": "Sum of the elements of a vector input."
-  },
-  {
-    "title": "trigFunction",
-    "url": "./nflow_blocks/math/trigFunction.html",
-    "path": "./nflow_blocks/math/trigFunction.html",
-    "content": "Trigonometric function of the input."
-  },
-  {
-    "title": "block:trigFunction",
-    "url": "./nflow_blocks/math/trigFunction.html",
-    "path": "./nflow_blocks/math/trigFunction.html",
-    "content": "Trigonometric function of the input."
-  },
-  {
-    "title": "wrapToZero",
-    "url": "./nflow_blocks/math/wrapToZero.html",
-    "path": "./nflow_blocks/math/wrapToZero.html",
-    "content": "Outputs 0 when the input reaches Threshold, else passes it through."
-  },
-  {
-    "title": "block:wrapToZero",
-    "url": "./nflow_blocks/math/wrapToZero.html",
-    "path": "./nflow_blocks/math/wrapToZero.html",
-    "content": "Outputs 0 when the input reaches Threshold, else passes it through."
-  },
-  {
     "title": "Nonlinear blocks",
     "url": "./nflow_blocks/index.html",
     "path": "sections/nflow_blocks",
     "content": "Blocks with saturation, thresholds, hysteresis, or rate limits."
   },
   {
-    "title": "backlash",
-    "url": "./nflow_blocks/nonlinear/backlash.html",
-    "path": "./nflow_blocks/nonlinear/backlash.html",
+    "title": "Backlash",
+    "url": "./nflow_blocks/nonlinear/Backlash.html",
+    "path": "./nflow_blocks/nonlinear/Backlash.html",
     "content": "Models backlash with a dead band around the previous output."
   },
   {
-    "title": "block:backlash",
-    "url": "./nflow_blocks/nonlinear/backlash.html",
-    "path": "./nflow_blocks/nonlinear/backlash.html",
+    "title": "block:Backlash",
+    "url": "./nflow_blocks/nonlinear/Backlash.html",
+    "path": "./nflow_blocks/nonlinear/Backlash.html",
     "content": "Models backlash with a dead band around the previous output."
   },
   {
-    "title": "coulombViscousFriction",
-    "url": "./nflow_blocks/nonlinear/coulombViscousFriction.html",
-    "path": "./nflow_blocks/nonlinear/coulombViscousFriction.html",
+    "title": "CoulombicandViscousFriction",
+    "url": "./nflow_blocks/nonlinear/CoulombicandViscousFriction.html",
+    "path": "./nflow_blocks/nonlinear/CoulombicandViscousFriction.html",
     "content": "Static friction: viscous term Gain*u plus signed Coulomb term Offset*sign(u)."
   },
   {
-    "title": "block:coulombViscousFriction",
-    "url": "./nflow_blocks/nonlinear/coulombViscousFriction.html",
-    "path": "./nflow_blocks/nonlinear/coulombViscousFriction.html",
+    "title": "block:CoulombicandViscousFriction",
+    "url": "./nflow_blocks/nonlinear/CoulombicandViscousFriction.html",
+    "path": "./nflow_blocks/nonlinear/CoulombicandViscousFriction.html",
     "content": "Static friction: viscous term Gain*u plus signed Coulomb term Offset*sign(u)."
   },
   {
-    "title": "deadZone",
-    "url": "./nflow_blocks/nonlinear/deadZone.html",
-    "path": "./nflow_blocks/nonlinear/deadZone.html",
+    "title": "DeadZone",
+    "url": "./nflow_blocks/nonlinear/DeadZone.html",
+    "path": "./nflow_blocks/nonlinear/DeadZone.html",
     "content": "Suppresses values inside a dead zone."
   },
   {
-    "title": "block:deadZone",
-    "url": "./nflow_blocks/nonlinear/deadZone.html",
-    "path": "./nflow_blocks/nonlinear/deadZone.html",
+    "title": "block:DeadZone",
+    "url": "./nflow_blocks/nonlinear/DeadZone.html",
+    "path": "./nflow_blocks/nonlinear/DeadZone.html",
     "content": "Suppresses values inside a dead zone."
   },
   {
-    "title": "hitCrossing",
-    "url": "./nflow_blocks/nonlinear/hitCrossing.html",
-    "path": "./nflow_blocks/nonlinear/hitCrossing.html",
+    "title": "DeadZoneDynamic",
+    "url": "./nflow_blocks/nonlinear/DeadZoneDynamic.html",
+    "path": "./nflow_blocks/nonlinear/DeadZoneDynamic.html",
+    "content": "Zero output inside a zone given by two input signals."
+  },
+  {
+    "title": "block:DeadZoneDynamic",
+    "url": "./nflow_blocks/nonlinear/DeadZoneDynamic.html",
+    "path": "./nflow_blocks/nonlinear/DeadZoneDynamic.html",
+    "content": "Zero output inside a zone given by two input signals."
+  },
+  {
+    "title": "HitCross",
+    "url": "./nflow_blocks/nonlinear/HitCross.html",
+    "path": "./nflow_blocks/nonlinear/HitCross.html",
     "content": "Outputs 1 on the step where the input crosses HitCrossingOffset."
   },
   {
-    "title": "block:hitCrossing",
-    "url": "./nflow_blocks/nonlinear/hitCrossing.html",
-    "path": "./nflow_blocks/nonlinear/hitCrossing.html",
+    "title": "block:HitCross",
+    "url": "./nflow_blocks/nonlinear/HitCross.html",
+    "path": "./nflow_blocks/nonlinear/HitCross.html",
     "content": "Outputs 1 on the step where the input crosses HitCrossingOffset."
   },
   {
-    "title": "hysteresis",
-    "url": "./nflow_blocks/nonlinear/hysteresis.html",
-    "path": "./nflow_blocks/nonlinear/hysteresis.html",
-    "content": "Relay: latching two-threshold switch (uHigh, uLow, yHigh, yLow)."
-  },
-  {
-    "title": "block:hysteresis",
-    "url": "./nflow_blocks/nonlinear/hysteresis.html",
-    "path": "./nflow_blocks/nonlinear/hysteresis.html",
-    "content": "Relay: latching two-threshold switch (uHigh, uLow, yHigh, yLow)."
-  },
-  {
-    "title": "quantizer",
-    "url": "./nflow_blocks/nonlinear/quantizer.html",
-    "path": "./nflow_blocks/nonlinear/quantizer.html",
+    "title": "Quantizer",
+    "url": "./nflow_blocks/nonlinear/Quantizer.html",
+    "path": "./nflow_blocks/nonlinear/Quantizer.html",
     "content": "Rounds the input to the nearest interval."
   },
   {
-    "title": "block:quantizer",
-    "url": "./nflow_blocks/nonlinear/quantizer.html",
-    "path": "./nflow_blocks/nonlinear/quantizer.html",
+    "title": "block:Quantizer",
+    "url": "./nflow_blocks/nonlinear/Quantizer.html",
+    "path": "./nflow_blocks/nonlinear/Quantizer.html",
     "content": "Rounds the input to the nearest interval."
   },
   {
-    "title": "rate",
-    "url": "./nflow_blocks/nonlinear/rate.html",
-    "path": "./nflow_blocks/nonlinear/rate.html",
+    "title": "RateLimiter",
+    "url": "./nflow_blocks/nonlinear/RateLimiter.html",
+    "path": "./nflow_blocks/nonlinear/RateLimiter.html",
     "content": "Limits rising and falling signal rates."
   },
   {
-    "title": "block:rate",
-    "url": "./nflow_blocks/nonlinear/rate.html",
-    "path": "./nflow_blocks/nonlinear/rate.html",
+    "title": "block:RateLimiter",
+    "url": "./nflow_blocks/nonlinear/RateLimiter.html",
+    "path": "./nflow_blocks/nonlinear/RateLimiter.html",
     "content": "Limits rising and falling signal rates."
   },
   {
-    "title": "saturation",
-    "url": "./nflow_blocks/nonlinear/saturation.html",
-    "path": "./nflow_blocks/nonlinear/saturation.html",
-    "content": "Clamps the input between min and max."
+    "title": "RateLimiterDynamic",
+    "url": "./nflow_blocks/nonlinear/RateLimiterDynamic.html",
+    "path": "./nflow_blocks/nonlinear/RateLimiterDynamic.html",
+    "content": "Limits the rising and falling rates of a signal to slopes given by two input signals."
   },
   {
-    "title": "block:saturation",
-    "url": "./nflow_blocks/nonlinear/saturation.html",
-    "path": "./nflow_blocks/nonlinear/saturation.html",
-    "content": "Clamps the input between min and max."
+    "title": "block:RateLimiterDynamic",
+    "url": "./nflow_blocks/nonlinear/RateLimiterDynamic.html",
+    "path": "./nflow_blocks/nonlinear/RateLimiterDynamic.html",
+    "content": "Limits the rising and falling rates of a signal to slopes given by two input signals."
+  },
+  {
+    "title": "Relay",
+    "url": "./nflow_blocks/nonlinear/Relay.html",
+    "path": "./nflow_blocks/nonlinear/Relay.html",
+    "content": "Relay: latching two-threshold switch (OnSwitchValue, OffSwitchValue, OnOutputValue, OffOutputValue)."
+  },
+  {
+    "title": "block:Relay",
+    "url": "./nflow_blocks/nonlinear/Relay.html",
+    "path": "./nflow_blocks/nonlinear/Relay.html",
+    "content": "Relay: latching two-threshold switch (OnSwitchValue, OffSwitchValue, OnOutputValue, OffOutputValue)."
+  },
+  {
+    "title": "Saturate",
+    "url": "./nflow_blocks/nonlinear/Saturate.html",
+    "path": "./nflow_blocks/nonlinear/Saturate.html",
+    "content": "Clamps the input between LowerLimit and UpperLimit."
+  },
+  {
+    "title": "block:Saturate",
+    "url": "./nflow_blocks/nonlinear/Saturate.html",
+    "path": "./nflow_blocks/nonlinear/Saturate.html",
+    "content": "Clamps the input between LowerLimit and UpperLimit."
+  },
+  {
+    "title": "SaturationDynamic",
+    "url": "./nflow_blocks/nonlinear/SaturationDynamic.html",
+    "path": "./nflow_blocks/nonlinear/SaturationDynamic.html",
+    "content": "Bounds a signal to limits given by two input signals."
+  },
+  {
+    "title": "block:SaturationDynamic",
+    "url": "./nflow_blocks/nonlinear/SaturationDynamic.html",
+    "path": "./nflow_blocks/nonlinear/SaturationDynamic.html",
+    "content": "Bounds a signal to limits given by two input signals."
   },
   {
     "title": "Native plugin development",
@@ -19960,87 +20830,111 @@ window.searchIndex = [
     "content": "Blocks that consume, display, or name signals."
   },
   {
-    "title": "display",
-    "url": "./nflow_blocks/sink/display.html",
-    "path": "./nflow_blocks/sink/display.html",
+    "title": "Assertion",
+    "url": "./nflow_blocks/sink/Assertion.html",
+    "path": "./nflow_blocks/sink/Assertion.html",
+    "content": "Checks that its input is nonzero at every step."
+  },
+  {
+    "title": "block:Assertion",
+    "url": "./nflow_blocks/sink/Assertion.html",
+    "path": "./nflow_blocks/sink/Assertion.html",
+    "content": "Checks that its input is nonzero at every step."
+  },
+  {
+    "title": "Display",
+    "url": "./nflow_blocks/sink/Display.html",
+    "path": "./nflow_blocks/sink/Display.html",
     "content": "Stores the latest input value for display."
   },
   {
-    "title": "block:display",
-    "url": "./nflow_blocks/sink/display.html",
-    "path": "./nflow_blocks/sink/display.html",
+    "title": "block:Display",
+    "url": "./nflow_blocks/sink/Display.html",
+    "path": "./nflow_blocks/sink/Display.html",
     "content": "Stores the latest input value for display."
   },
   {
-    "title": "fileSink",
-    "url": "./nflow_blocks/sink/fileSink.html",
-    "path": "./nflow_blocks/sink/fileSink.html",
-    "content": "Represents a file output sink."
+    "title": "Goto",
+    "url": "./nflow_blocks/sink/Goto.html",
+    "path": "./nflow_blocks/sink/Goto.html",
+    "content": "Sends its input signal to the From blocks with the same tag."
   },
   {
-    "title": "block:fileSink",
-    "url": "./nflow_blocks/sink/fileSink.html",
-    "path": "./nflow_blocks/sink/fileSink.html",
-    "content": "Represents a file output sink."
+    "title": "block:Goto",
+    "url": "./nflow_blocks/sink/Goto.html",
+    "path": "./nflow_blocks/sink/Goto.html",
+    "content": "Sends its input signal to the From blocks with the same tag."
   },
   {
-    "title": "labelSink",
-    "url": "./nflow_blocks/sink/labelSink.html",
-    "path": "./nflow_blocks/sink/labelSink.html",
-    "content": "Names an input signal for label routing."
+    "title": "Outport",
+    "url": "./nflow_blocks/sink/Outport.html",
+    "path": "./nflow_blocks/sink/Outport.html",
+    "content": "Output port of a model or of a subsystem."
   },
   {
-    "title": "block:labelSink",
-    "url": "./nflow_blocks/sink/labelSink.html",
-    "path": "./nflow_blocks/sink/labelSink.html",
-    "content": "Names an input signal for label routing."
+    "title": "block:Outport",
+    "url": "./nflow_blocks/sink/Outport.html",
+    "path": "./nflow_blocks/sink/Outport.html",
+    "content": "Output port of a model or of a subsystem."
   },
   {
-    "title": "scope",
-    "url": "./nflow_blocks/sink/scope.html",
-    "path": "./nflow_blocks/sink/scope.html",
+    "title": "Scope",
+    "url": "./nflow_blocks/sink/Scope.html",
+    "path": "./nflow_blocks/sink/Scope.html",
     "content": "Stores time-series samples for display."
   },
   {
-    "title": "block:scope",
-    "url": "./nflow_blocks/sink/scope.html",
-    "path": "./nflow_blocks/sink/scope.html",
+    "title": "block:Scope",
+    "url": "./nflow_blocks/sink/Scope.html",
+    "path": "./nflow_blocks/sink/Scope.html",
     "content": "Stores time-series samples for display."
   },
   {
-    "title": "stopSimulation",
-    "url": "./nflow_blocks/sink/stopSimulation.html",
-    "path": "./nflow_blocks/sink/stopSimulation.html",
+    "title": "Stop",
+    "url": "./nflow_blocks/sink/Stop.html",
+    "path": "./nflow_blocks/sink/Stop.html",
     "content": "Ends the run at the end of the step where its input first becomes nonzero."
   },
   {
-    "title": "block:stopSimulation",
-    "url": "./nflow_blocks/sink/stopSimulation.html",
-    "path": "./nflow_blocks/sink/stopSimulation.html",
+    "title": "block:Stop",
+    "url": "./nflow_blocks/sink/Stop.html",
+    "path": "./nflow_blocks/sink/Stop.html",
     "content": "Ends the run at the end of the step where its input first becomes nonzero."
   },
   {
-    "title": "terminator",
-    "url": "./nflow_blocks/sink/terminator.html",
-    "path": "./nflow_blocks/sink/terminator.html",
+    "title": "Terminator",
+    "url": "./nflow_blocks/sink/Terminator.html",
+    "path": "./nflow_blocks/sink/Terminator.html",
     "content": "Consumes an intentionally unused signal."
   },
   {
-    "title": "block:terminator",
-    "url": "./nflow_blocks/sink/terminator.html",
-    "path": "./nflow_blocks/sink/terminator.html",
+    "title": "block:Terminator",
+    "url": "./nflow_blocks/sink/Terminator.html",
+    "path": "./nflow_blocks/sink/Terminator.html",
     "content": "Consumes an intentionally unused signal."
   },
   {
-    "title": "toWorkspace",
-    "url": "./nflow_blocks/sink/toWorkspace.html",
-    "path": "./nflow_blocks/sink/toWorkspace.html",
+    "title": "ToFile",
+    "url": "./nflow_blocks/sink/ToFile.html",
+    "path": "./nflow_blocks/sink/ToFile.html",
+    "content": "Represents a file output sink."
+  },
+  {
+    "title": "block:ToFile",
+    "url": "./nflow_blocks/sink/ToFile.html",
+    "path": "./nflow_blocks/sink/ToFile.html",
+    "content": "Represents a file output sink."
+  },
+  {
+    "title": "ToWorkspace",
+    "url": "./nflow_blocks/sink/ToWorkspace.html",
+    "path": "./nflow_blocks/sink/ToWorkspace.html",
     "content": "Writes the input signal to a Nelson workspace variable."
   },
   {
-    "title": "block:toWorkspace",
-    "url": "./nflow_blocks/sink/toWorkspace.html",
-    "path": "./nflow_blocks/sink/toWorkspace.html",
+    "title": "block:ToWorkspace",
+    "url": "./nflow_blocks/sink/ToWorkspace.html",
+    "path": "./nflow_blocks/sink/ToWorkspace.html",
     "content": "Writes the input signal to a Nelson workspace variable."
   },
   {
@@ -20074,100 +20968,220 @@ window.searchIndex = [
     "content": "Blocks that generate signals from parameters, time, labels, or files."
   },
   {
+    "title": "Clock",
+    "url": "./nflow_blocks/source/Clock.html",
+    "path": "./nflow_blocks/source/Clock.html",
+    "content": "Outputs the current simulation time."
+  },
+  {
+    "title": "block:Clock",
+    "url": "./nflow_blocks/source/Clock.html",
+    "path": "./nflow_blocks/source/Clock.html",
+    "content": "Outputs the current simulation time."
+  },
+  {
+    "title": "Constant",
+    "url": "./nflow_blocks/source/Constant.html",
+    "path": "./nflow_blocks/source/Constant.html",
+    "content": "Outputs a constant numeric value."
+  },
+  {
+    "title": "block:Constant",
+    "url": "./nflow_blocks/source/Constant.html",
+    "path": "./nflow_blocks/source/Constant.html",
+    "content": "Outputs a constant numeric value."
+  },
+  {
+    "title": "CounterFree-Running",
+    "url": "./nflow_blocks/source/CounterFree-Running.html",
+    "path": "./nflow_blocks/source/CounterFree-Running.html",
+    "content": "Free-running up-counter, wraps modulo 2^NumBits."
+  },
+  {
+    "title": "block:CounterFree-Running",
+    "url": "./nflow_blocks/source/CounterFree-Running.html",
+    "path": "./nflow_blocks/source/CounterFree-Running.html",
+    "content": "Free-running up-counter, wraps modulo 2^NumBits."
+  },
+  {
+    "title": "CounterLimited",
+    "url": "./nflow_blocks/source/CounterLimited.html",
+    "path": "./nflow_blocks/source/CounterLimited.html",
+    "content": "Up-counter that wraps back to 0 once it reaches UpperLimit."
+  },
+  {
+    "title": "block:CounterLimited",
+    "url": "./nflow_blocks/source/CounterLimited.html",
+    "path": "./nflow_blocks/source/CounterLimited.html",
+    "content": "Up-counter that wraps back to 0 once it reaches UpperLimit."
+  },
+  {
+    "title": "DiscretePulseGenerator",
+    "url": "./nflow_blocks/source/DiscretePulseGenerator.html",
+    "path": "./nflow_blocks/source/DiscretePulseGenerator.html",
+    "content": "Pulse Generator: a periodic pulse train (Amplitude, Period, Width, StartTime, Offset)."
+  },
+  {
+    "title": "block:DiscretePulseGenerator",
+    "url": "./nflow_blocks/source/DiscretePulseGenerator.html",
+    "path": "./nflow_blocks/source/DiscretePulseGenerator.html",
+    "content": "Pulse Generator: a periodic pulse train (Amplitude, Period, Width, StartTime, Offset)."
+  },
+  {
+    "title": "EnumeratedConstant",
+    "url": "./nflow_blocks/source/EnumeratedConstant.html",
+    "path": "./nflow_blocks/source/EnumeratedConstant.html",
+    "content": "Outputs a fixed enumeration value (EnumClass documents it, Value is the number)."
+  },
+  {
+    "title": "block:EnumeratedConstant",
+    "url": "./nflow_blocks/source/EnumeratedConstant.html",
+    "path": "./nflow_blocks/source/EnumeratedConstant.html",
+    "content": "Outputs a fixed enumeration value (EnumClass documents it, Value is the number)."
+  },
+  {
+    "title": "From",
+    "url": "./nflow_blocks/source/From.html",
+    "path": "./nflow_blocks/source/From.html",
+    "content": "Reads the signal of the Goto block with the same tag."
+  },
+  {
+    "title": "block:From",
+    "url": "./nflow_blocks/source/From.html",
+    "path": "./nflow_blocks/source/From.html",
+    "content": "Reads the signal of the Goto block with the same tag."
+  },
+  {
+    "title": "FromFile",
+    "url": "./nflow_blocks/source/FromFile.html",
+    "path": "./nflow_blocks/source/FromFile.html",
+    "content": "Outputs values from preloaded times and values arrays."
+  },
+  {
+    "title": "block:FromFile",
+    "url": "./nflow_blocks/source/FromFile.html",
+    "path": "./nflow_blocks/source/FromFile.html",
+    "content": "Outputs values from preloaded times and values arrays."
+  },
+  {
+    "title": "FromWorkspace",
+    "url": "./nflow_blocks/source/FromWorkspace.html",
+    "path": "./nflow_blocks/source/FromWorkspace.html",
+    "content": "Reads a signal from a Nelson workspace variable."
+  },
+  {
+    "title": "block:FromWorkspace",
+    "url": "./nflow_blocks/source/FromWorkspace.html",
+    "path": "./nflow_blocks/source/FromWorkspace.html",
+    "content": "Reads a signal from a Nelson workspace variable."
+  },
+  {
+    "title": "Inport",
+    "url": "./nflow_blocks/source/Inport.html",
+    "path": "./nflow_blocks/source/Inport.html",
+    "content": "Input port of a model or of a subsystem."
+  },
+  {
+    "title": "block:Inport",
+    "url": "./nflow_blocks/source/Inport.html",
+    "path": "./nflow_blocks/source/Inport.html",
+    "content": "Input port of a model or of a subsystem."
+  },
+  {
+    "title": "Ramp",
+    "url": "./nflow_blocks/source/Ramp.html",
+    "path": "./nflow_blocks/source/Ramp.html",
+    "content": "Generates a ramp beginning at start."
+  },
+  {
+    "title": "block:Ramp",
+    "url": "./nflow_blocks/source/Ramp.html",
+    "path": "./nflow_blocks/source/Ramp.html",
+    "content": "Generates a ramp beginning at start."
+  },
+  {
+    "title": "RepeatingSequenceInterpolated",
+    "url": "./nflow_blocks/source/RepeatingSequenceInterpolated.html",
+    "path": "./nflow_blocks/source/RepeatingSequenceInterpolated.html",
+    "content": "Periodic piecewise-linear source interpolating a (TimeValues, OutValues) table."
+  },
+  {
+    "title": "block:RepeatingSequenceInterpolated",
+    "url": "./nflow_blocks/source/RepeatingSequenceInterpolated.html",
+    "path": "./nflow_blocks/source/RepeatingSequenceInterpolated.html",
+    "content": "Periodic piecewise-linear source interpolating a (TimeValues, OutValues) table."
+  },
+  {
+    "title": "RepeatingSequenceStair",
+    "url": "./nflow_blocks/source/RepeatingSequenceStair.html",
+    "path": "./nflow_blocks/source/RepeatingSequenceStair.html",
+    "content": "Periodic staircase: one OutValues entry per sample, repeating."
+  },
+  {
+    "title": "block:RepeatingSequenceStair",
+    "url": "./nflow_blocks/source/RepeatingSequenceStair.html",
+    "path": "./nflow_blocks/source/RepeatingSequenceStair.html",
+    "content": "Periodic staircase: one OutValues entry per sample, repeating."
+  },
+  {
+    "title": "SignalGenerator",
+    "url": "./nflow_blocks/source/SignalGenerator.html",
+    "path": "./nflow_blocks/source/SignalGenerator.html",
+    "content": "Configurable periodic source: sine, square or sawtooth (Amplitude, Frequency)."
+  },
+  {
+    "title": "block:SignalGenerator",
+    "url": "./nflow_blocks/source/SignalGenerator.html",
+    "path": "./nflow_blocks/source/SignalGenerator.html",
+    "content": "Configurable periodic source: sine, square or sawtooth (Amplitude, Frequency)."
+  },
+  {
+    "title": "Sin",
+    "url": "./nflow_blocks/source/Sin.html",
+    "path": "./nflow_blocks/source/Sin.html",
+    "content": "Generates a sinusoidal signal."
+  },
+  {
+    "title": "block:Sin",
+    "url": "./nflow_blocks/source/Sin.html",
+    "path": "./nflow_blocks/source/Sin.html",
+    "content": "Generates a sinusoidal signal."
+  },
+  {
+    "title": "Step",
+    "url": "./nflow_blocks/source/Step.html",
+    "path": "./nflow_blocks/source/Step.html",
+    "content": "Steps from an initial value to a final value at a given time."
+  },
+  {
+    "title": "block:Step",
+    "url": "./nflow_blocks/source/Step.html",
+    "path": "./nflow_blocks/source/Step.html",
+    "content": "Steps from an initial value to a final value at a given time."
+  },
+  {
+    "title": "UniformRandomNumber",
+    "url": "./nflow_blocks/source/UniformRandomNumber.html",
+    "path": "./nflow_blocks/source/UniformRandomNumber.html",
+    "content": "Generates deterministic pseudo-random noise."
+  },
+  {
+    "title": "block:UniformRandomNumber",
+    "url": "./nflow_blocks/source/UniformRandomNumber.html",
+    "path": "./nflow_blocks/source/UniformRandomNumber.html",
+    "content": "Generates deterministic pseudo-random noise."
+  },
+  {
     "title": "chirp",
     "url": "./nflow_blocks/source/chirp.html",
     "path": "./nflow_blocks/source/chirp.html",
-    "content": "Generates a sine chirp from f0 to f1."
+    "content": "Generates a sine chirp from f1 to f2."
   },
   {
     "title": "block:chirp",
     "url": "./nflow_blocks/source/chirp.html",
     "path": "./nflow_blocks/source/chirp.html",
-    "content": "Generates a sine chirp from f0 to f1."
-  },
-  {
-    "title": "clock",
-    "url": "./nflow_blocks/source/clock.html",
-    "path": "./nflow_blocks/source/clock.html",
-    "content": "Outputs the current simulation time."
-  },
-  {
-    "title": "block:clock",
-    "url": "./nflow_blocks/source/clock.html",
-    "path": "./nflow_blocks/source/clock.html",
-    "content": "Outputs the current simulation time."
-  },
-  {
-    "title": "constant",
-    "url": "./nflow_blocks/source/constant.html",
-    "path": "./nflow_blocks/source/constant.html",
-    "content": "Outputs a constant numeric value."
-  },
-  {
-    "title": "block:constant",
-    "url": "./nflow_blocks/source/constant.html",
-    "path": "./nflow_blocks/source/constant.html",
-    "content": "Outputs a constant numeric value."
-  },
-  {
-    "title": "counterFreeRunning",
-    "url": "./nflow_blocks/source/counterFreeRunning.html",
-    "path": "./nflow_blocks/source/counterFreeRunning.html",
-    "content": "Free-running up-counter, wraps modulo 2^NumBits."
-  },
-  {
-    "title": "block:counterFreeRunning",
-    "url": "./nflow_blocks/source/counterFreeRunning.html",
-    "path": "./nflow_blocks/source/counterFreeRunning.html",
-    "content": "Free-running up-counter, wraps modulo 2^NumBits."
-  },
-  {
-    "title": "counterLimited",
-    "url": "./nflow_blocks/source/counterLimited.html",
-    "path": "./nflow_blocks/source/counterLimited.html",
-    "content": "Up-counter that wraps back to 0 once it reaches UpperLimit."
-  },
-  {
-    "title": "block:counterLimited",
-    "url": "./nflow_blocks/source/counterLimited.html",
-    "path": "./nflow_blocks/source/counterLimited.html",
-    "content": "Up-counter that wraps back to 0 once it reaches UpperLimit."
-  },
-  {
-    "title": "enumeratedConstant",
-    "url": "./nflow_blocks/source/enumeratedConstant.html",
-    "path": "./nflow_blocks/source/enumeratedConstant.html",
-    "content": "Outputs a fixed enumeration value (EnumClass documents it, Value is the number)."
-  },
-  {
-    "title": "block:enumeratedConstant",
-    "url": "./nflow_blocks/source/enumeratedConstant.html",
-    "path": "./nflow_blocks/source/enumeratedConstant.html",
-    "content": "Outputs a fixed enumeration value (EnumClass documents it, Value is the number)."
-  },
-  {
-    "title": "fileSource",
-    "url": "./nflow_blocks/source/fileSource.html",
-    "path": "./nflow_blocks/source/fileSource.html",
-    "content": "Outputs values from preloaded times and values arrays."
-  },
-  {
-    "title": "block:fileSource",
-    "url": "./nflow_blocks/source/fileSource.html",
-    "path": "./nflow_blocks/source/fileSource.html",
-    "content": "Outputs values from preloaded times and values arrays."
-  },
-  {
-    "title": "fromWorkspace",
-    "url": "./nflow_blocks/source/fromWorkspace.html",
-    "path": "./nflow_blocks/source/fromWorkspace.html",
-    "content": "Reads a signal from a Nelson workspace variable."
-  },
-  {
-    "title": "block:fromWorkspace",
-    "url": "./nflow_blocks/source/fromWorkspace.html",
-    "path": "./nflow_blocks/source/fromWorkspace.html",
-    "content": "Reads a signal from a Nelson workspace variable."
+    "content": "Generates a sine chirp from f1 to f2."
   },
   {
     "title": "impulse",
@@ -20182,112 +21196,82 @@ window.searchIndex = [
     "content": "Outputs an impulse at a configured time."
   },
   {
-    "title": "labelSource",
-    "url": "./nflow_blocks/source/labelSource.html",
-    "path": "./nflow_blocks/source/labelSource.html",
-    "content": "Reads a signal from a matching labelSink."
+    "title": "String blocks",
+    "url": "./nflow_blocks/index.html",
+    "path": "sections/nflow_blocks",
+    "content": "Blocks producing, combining, comparing and converting string signals."
   },
   {
-    "title": "block:labelSource",
-    "url": "./nflow_blocks/source/labelSource.html",
-    "path": "./nflow_blocks/source/labelSource.html",
-    "content": "Reads a signal from a matching labelSink."
+    "title": "stringCompare",
+    "url": "./nflow_blocks/string/stringCompare.html",
+    "path": "./nflow_blocks/string/stringCompare.html",
+    "content": "Compares two string signals."
   },
   {
-    "title": "noise",
-    "url": "./nflow_blocks/source/noise.html",
-    "path": "./nflow_blocks/source/noise.html",
-    "content": "Generates deterministic pseudo-random noise."
+    "title": "block:stringCompare",
+    "url": "./nflow_blocks/string/stringCompare.html",
+    "path": "./nflow_blocks/string/stringCompare.html",
+    "content": "Compares two string signals."
   },
   {
-    "title": "block:noise",
-    "url": "./nflow_blocks/source/noise.html",
-    "path": "./nflow_blocks/source/noise.html",
-    "content": "Generates deterministic pseudo-random noise."
+    "title": "stringConcatenate",
+    "url": "./nflow_blocks/string/stringConcatenate.html",
+    "path": "./nflow_blocks/string/stringConcatenate.html",
+    "content": "Concatenates string signals."
   },
   {
-    "title": "pulse",
-    "url": "./nflow_blocks/source/pulse.html",
-    "path": "./nflow_blocks/source/pulse.html",
-    "content": "Pulse Generator: a periodic pulse train (Amplitude, Period, Width, StartTime, Offset)."
+    "title": "block:stringConcatenate",
+    "url": "./nflow_blocks/string/stringConcatenate.html",
+    "path": "./nflow_blocks/string/stringConcatenate.html",
+    "content": "Concatenates string signals."
   },
   {
-    "title": "block:pulse",
-    "url": "./nflow_blocks/source/pulse.html",
-    "path": "./nflow_blocks/source/pulse.html",
-    "content": "Pulse Generator: a periodic pulse train (Amplitude, Period, Width, StartTime, Offset)."
+    "title": "stringConstant",
+    "url": "./nflow_blocks/string/stringConstant.html",
+    "path": "./nflow_blocks/string/stringConstant.html",
+    "content": "Outputs a constant string signal."
   },
   {
-    "title": "ramp",
-    "url": "./nflow_blocks/source/ramp.html",
-    "path": "./nflow_blocks/source/ramp.html",
-    "content": "Generates a ramp beginning at start."
+    "title": "block:stringConstant",
+    "url": "./nflow_blocks/string/stringConstant.html",
+    "path": "./nflow_blocks/string/stringConstant.html",
+    "content": "Outputs a constant string signal."
   },
   {
-    "title": "block:ramp",
-    "url": "./nflow_blocks/source/ramp.html",
-    "path": "./nflow_blocks/source/ramp.html",
-    "content": "Generates a ramp beginning at start."
+    "title": "stringLength",
+    "url": "./nflow_blocks/string/stringLength.html",
+    "path": "./nflow_blocks/string/stringLength.html",
+    "content": "Outputs the length of a string signal."
   },
   {
-    "title": "repeatingSequenceInterpolated",
-    "url": "./nflow_blocks/source/repeatingSequenceInterpolated.html",
-    "path": "./nflow_blocks/source/repeatingSequenceInterpolated.html",
-    "content": "Periodic piecewise-linear source interpolating a (TimeValues, OutValues) table."
+    "title": "block:stringLength",
+    "url": "./nflow_blocks/string/stringLength.html",
+    "path": "./nflow_blocks/string/stringLength.html",
+    "content": "Outputs the length of a string signal."
   },
   {
-    "title": "block:repeatingSequenceInterpolated",
-    "url": "./nflow_blocks/source/repeatingSequenceInterpolated.html",
-    "path": "./nflow_blocks/source/repeatingSequenceInterpolated.html",
-    "content": "Periodic piecewise-linear source interpolating a (TimeValues, OutValues) table."
+    "title": "stringToDouble",
+    "url": "./nflow_blocks/string/stringToDouble.html",
+    "path": "./nflow_blocks/string/stringToDouble.html",
+    "content": "Converts a string signal to a double."
   },
   {
-    "title": "repeatingSequenceStair",
-    "url": "./nflow_blocks/source/repeatingSequenceStair.html",
-    "path": "./nflow_blocks/source/repeatingSequenceStair.html",
-    "content": "Periodic staircase: one OutValues entry per sample, repeating."
+    "title": "block:stringToDouble",
+    "url": "./nflow_blocks/string/stringToDouble.html",
+    "path": "./nflow_blocks/string/stringToDouble.html",
+    "content": "Converts a string signal to a double."
   },
   {
-    "title": "block:repeatingSequenceStair",
-    "url": "./nflow_blocks/source/repeatingSequenceStair.html",
-    "path": "./nflow_blocks/source/repeatingSequenceStair.html",
-    "content": "Periodic staircase: one OutValues entry per sample, repeating."
+    "title": "toString",
+    "url": "./nflow_blocks/string/toString.html",
+    "path": "./nflow_blocks/string/toString.html",
+    "content": "Converts a number to a string signal."
   },
   {
-    "title": "signalGenerator",
-    "url": "./nflow_blocks/source/signalGenerator.html",
-    "path": "./nflow_blocks/source/signalGenerator.html",
-    "content": "Configurable periodic source: sine, square or sawtooth (Amplitude, Frequency)."
-  },
-  {
-    "title": "block:signalGenerator",
-    "url": "./nflow_blocks/source/signalGenerator.html",
-    "path": "./nflow_blocks/source/signalGenerator.html",
-    "content": "Configurable periodic source: sine, square or sawtooth (Amplitude, Frequency)."
-  },
-  {
-    "title": "sine",
-    "url": "./nflow_blocks/source/sine.html",
-    "path": "./nflow_blocks/source/sine.html",
-    "content": "Generates a sinusoidal signal."
-  },
-  {
-    "title": "block:sine",
-    "url": "./nflow_blocks/source/sine.html",
-    "path": "./nflow_blocks/source/sine.html",
-    "content": "Generates a sinusoidal signal."
-  },
-  {
-    "title": "step",
-    "url": "./nflow_blocks/source/step.html",
-    "path": "./nflow_blocks/source/step.html",
-    "content": "Generates a unit step at stepTime."
-  },
-  {
-    "title": "block:step",
-    "url": "./nflow_blocks/source/step.html",
-    "path": "./nflow_blocks/source/step.html",
-    "content": "Generates a unit step at stepTime."
+    "title": "block:toString",
+    "url": "./nflow_blocks/string/toString.html",
+    "path": "./nflow_blocks/string/toString.html",
+    "content": "Converts a number to a string signal."
   },
   {
     "title": "User-Defined Function blocks",
@@ -20296,15 +21280,15 @@ window.searchIndex = [
     "content": "Blocks that evaluate user-provided expressions or Nelson functions."
   },
   {
-    "title": "expression",
-    "url": "./nflow_blocks/userdefined/expression.html",
-    "path": "./nflow_blocks/userdefined/expression.html",
+    "title": "Fcn",
+    "url": "./nflow_blocks/userdefined/Fcn.html",
+    "path": "./nflow_blocks/userdefined/Fcn.html",
     "content": "Evaluates a restricted math expression of u during simulation and in generated code."
   },
   {
-    "title": "block:expression",
-    "url": "./nflow_blocks/userdefined/expression.html",
-    "path": "./nflow_blocks/userdefined/expression.html",
+    "title": "block:Fcn",
+    "url": "./nflow_blocks/userdefined/Fcn.html",
+    "path": "./nflow_blocks/userdefined/Fcn.html",
     "content": "Evaluates a restricted math expression of u during simulation and in generated code."
   },
   {
@@ -20326,52 +21310,268 @@ window.searchIndex = [
     "content": "Blocks for routing, grouping, annotation, and interactive switching."
   },
   {
-    "title": "assignment",
-    "url": "./nflow_blocks/utility/assignment.html",
-    "path": "./nflow_blocks/utility/assignment.html",
+    "title": "Assignment",
+    "url": "./nflow_blocks/utility/Assignment.html",
+    "path": "./nflow_blocks/utility/Assignment.html",
     "content": "Writes elements into a signal: out = base with out[Indices] = values."
   },
   {
-    "title": "block:assignment",
-    "url": "./nflow_blocks/utility/assignment.html",
-    "path": "./nflow_blocks/utility/assignment.html",
+    "title": "block:Assignment",
+    "url": "./nflow_blocks/utility/Assignment.html",
+    "path": "./nflow_blocks/utility/Assignment.html",
     "content": "Writes elements into a signal: out = base with out[Indices] = values."
   },
   {
-    "title": "busAssignment",
-    "url": "./nflow_blocks/utility/busAssignment.html",
-    "path": "./nflow_blocks/utility/busAssignment.html",
+    "title": "BusAssignment",
+    "url": "./nflow_blocks/utility/BusAssignment.html",
+    "path": "./nflow_blocks/utility/BusAssignment.html",
     "content": "Replaces selected members of a bus, passing the rest through unchanged."
   },
   {
-    "title": "block:busAssignment",
-    "url": "./nflow_blocks/utility/busAssignment.html",
-    "path": "./nflow_blocks/utility/busAssignment.html",
+    "title": "block:BusAssignment",
+    "url": "./nflow_blocks/utility/BusAssignment.html",
+    "path": "./nflow_blocks/utility/BusAssignment.html",
     "content": "Replaces selected members of a bus, passing the rest through unchanged."
   },
   {
-    "title": "busCreator",
-    "url": "./nflow_blocks/utility/busCreator.html",
-    "path": "./nflow_blocks/utility/busCreator.html",
+    "title": "BusCreator",
+    "url": "./nflow_blocks/utility/BusCreator.html",
+    "path": "./nflow_blocks/utility/BusCreator.html",
     "content": "Groups heterogeneous signals (or nested buses) into one bus."
   },
   {
-    "title": "block:busCreator",
-    "url": "./nflow_blocks/utility/busCreator.html",
-    "path": "./nflow_blocks/utility/busCreator.html",
+    "title": "block:BusCreator",
+    "url": "./nflow_blocks/utility/BusCreator.html",
+    "path": "./nflow_blocks/utility/BusCreator.html",
     "content": "Groups heterogeneous signals (or nested buses) into one bus."
   },
   {
-    "title": "busSelector",
-    "url": "./nflow_blocks/utility/busSelector.html",
-    "path": "./nflow_blocks/utility/busSelector.html",
+    "title": "BusSelector",
+    "url": "./nflow_blocks/utility/BusSelector.html",
+    "path": "./nflow_blocks/utility/BusSelector.html",
     "content": "Extracts members from a bus by path."
   },
   {
-    "title": "block:busSelector",
-    "url": "./nflow_blocks/utility/busSelector.html",
-    "path": "./nflow_blocks/utility/busSelector.html",
+    "title": "block:BusSelector",
+    "url": "./nflow_blocks/utility/BusSelector.html",
+    "path": "./nflow_blocks/utility/BusSelector.html",
     "content": "Extracts members from a bus by path."
+  },
+  {
+    "title": "Concatenate",
+    "url": "./nflow_blocks/utility/Concatenate.html",
+    "path": "./nflow_blocks/utility/Concatenate.html",
+    "content": "Concatenates input signals along a selected dimension."
+  },
+  {
+    "title": "block:Concatenate",
+    "url": "./nflow_blocks/utility/Concatenate.html",
+    "path": "./nflow_blocks/utility/Concatenate.html",
+    "content": "Concatenates input signals along a selected dimension."
+  },
+  {
+    "title": "DataStoreMemory",
+    "url": "./nflow_blocks/utility/DataStoreMemory.html",
+    "path": "./nflow_blocks/utility/DataStoreMemory.html",
+    "content": "Declares a named memory shared without wires in its level and the levels below (initial value)."
+  },
+  {
+    "title": "block:DataStoreMemory",
+    "url": "./nflow_blocks/utility/DataStoreMemory.html",
+    "path": "./nflow_blocks/utility/DataStoreMemory.html",
+    "content": "Declares a named memory shared without wires in its level and the levels below (initial value)."
+  },
+  {
+    "title": "DataStoreRead",
+    "url": "./nflow_blocks/utility/DataStoreRead.html",
+    "path": "./nflow_blocks/utility/DataStoreRead.html",
+    "content": "Outputs the value of the named data store."
+  },
+  {
+    "title": "block:DataStoreRead",
+    "url": "./nflow_blocks/utility/DataStoreRead.html",
+    "path": "./nflow_blocks/utility/DataStoreRead.html",
+    "content": "Outputs the value of the named data store."
+  },
+  {
+    "title": "DataStoreWrite",
+    "url": "./nflow_blocks/utility/DataStoreWrite.html",
+    "path": "./nflow_blocks/utility/DataStoreWrite.html",
+    "content": "Writes its input to the named data store."
+  },
+  {
+    "title": "block:DataStoreWrite",
+    "url": "./nflow_blocks/utility/DataStoreWrite.html",
+    "path": "./nflow_blocks/utility/DataStoreWrite.html",
+    "content": "Writes its input to the named data store."
+  },
+  {
+    "title": "DataTypeConversion",
+    "url": "./nflow_blocks/utility/DataTypeConversion.html",
+    "path": "./nflow_blocks/utility/DataTypeConversion.html",
+    "content": "Converts a signal to a selected data type."
+  },
+  {
+    "title": "block:DataTypeConversion",
+    "url": "./nflow_blocks/utility/DataTypeConversion.html",
+    "path": "./nflow_blocks/utility/DataTypeConversion.html",
+    "content": "Converts a signal to a selected data type."
+  },
+  {
+    "title": "Demux",
+    "url": "./nflow_blocks/utility/Demux.html",
+    "path": "./nflow_blocks/utility/Demux.html",
+    "content": "Routes one input to multiple output ports."
+  },
+  {
+    "title": "block:Demux",
+    "url": "./nflow_blocks/utility/Demux.html",
+    "path": "./nflow_blocks/utility/Demux.html",
+    "content": "Routes one input to multiple output ports."
+  },
+  {
+    "title": "Function-CallGenerator",
+    "url": "./nflow_blocks/utility/Function-CallGenerator.html",
+    "path": "./nflow_blocks/utility/Function-CallGenerator.html",
+    "content": "Drives a function-call subsystem a fixed number of times per step."
+  },
+  {
+    "title": "block:Function-CallGenerator",
+    "url": "./nflow_blocks/utility/Function-CallGenerator.html",
+    "path": "./nflow_blocks/utility/Function-CallGenerator.html",
+    "content": "Drives a function-call subsystem a fixed number of times per step."
+  },
+  {
+    "title": "InitialCondition",
+    "url": "./nflow_blocks/utility/InitialCondition.html",
+    "path": "./nflow_blocks/utility/InitialCondition.html",
+    "content": "Forces the output to InitialValue at the first step, then passes the input."
+  },
+  {
+    "title": "block:InitialCondition",
+    "url": "./nflow_blocks/utility/InitialCondition.html",
+    "path": "./nflow_blocks/utility/InitialCondition.html",
+    "content": "Forces the output to InitialValue at the first step, then passes the input."
+  },
+  {
+    "title": "ManualSwitch",
+    "url": "./nflow_blocks/utility/ManualSwitch.html",
+    "path": "./nflow_blocks/utility/ManualSwitch.html",
+    "content": "Outputs one of two configured values from state."
+  },
+  {
+    "title": "block:ManualSwitch",
+    "url": "./nflow_blocks/utility/ManualSwitch.html",
+    "path": "./nflow_blocks/utility/ManualSwitch.html",
+    "content": "Outputs one of two configured values from state."
+  },
+  {
+    "title": "Merge",
+    "url": "./nflow_blocks/utility/Merge.html",
+    "path": "./nflow_blocks/utility/Merge.html",
+    "content": "Recombines the outputs of mutually-exclusive conditional subsystems."
+  },
+  {
+    "title": "block:Merge",
+    "url": "./nflow_blocks/utility/Merge.html",
+    "path": "./nflow_blocks/utility/Merge.html",
+    "content": "Recombines the outputs of mutually-exclusive conditional subsystems."
+  },
+  {
+    "title": "MultiPortSwitch",
+    "url": "./nflow_blocks/utility/MultiPortSwitch.html",
+    "path": "./nflow_blocks/utility/MultiPortSwitch.html",
+    "content": "Routes one of several data inputs to the output, selected by a control input."
+  },
+  {
+    "title": "block:MultiPortSwitch",
+    "url": "./nflow_blocks/utility/MultiPortSwitch.html",
+    "path": "./nflow_blocks/utility/MultiPortSwitch.html",
+    "content": "Routes one of several data inputs to the output, selected by a control input."
+  },
+  {
+    "title": "Mux",
+    "url": "./nflow_blocks/utility/Mux.html",
+    "path": "./nflow_blocks/utility/Mux.html",
+    "content": "Groups multiple input routes into one output route."
+  },
+  {
+    "title": "block:Mux",
+    "url": "./nflow_blocks/utility/Mux.html",
+    "path": "./nflow_blocks/utility/Mux.html",
+    "content": "Groups multiple input routes into one output route."
+  },
+  {
+    "title": "Reshape",
+    "url": "./nflow_blocks/utility/Reshape.html",
+    "path": "./nflow_blocks/utility/Reshape.html",
+    "content": "Changes signal dimensions without changing element values."
+  },
+  {
+    "title": "block:Reshape",
+    "url": "./nflow_blocks/utility/Reshape.html",
+    "path": "./nflow_blocks/utility/Reshape.html",
+    "content": "Changes signal dimensions without changing element values."
+  },
+  {
+    "title": "Selector",
+    "url": "./nflow_blocks/utility/Selector.html",
+    "path": "./nflow_blocks/utility/Selector.html",
+    "content": "Selects elements from an input signal by one-based indices."
+  },
+  {
+    "title": "block:Selector",
+    "url": "./nflow_blocks/utility/Selector.html",
+    "path": "./nflow_blocks/utility/Selector.html",
+    "content": "Selects elements from an input signal by one-based indices."
+  },
+  {
+    "title": "SignalConversion",
+    "url": "./nflow_blocks/utility/SignalConversion.html",
+    "path": "./nflow_blocks/utility/SignalConversion.html",
+    "content": "Pass-through that copies its input to its output unchanged (conversion point)."
+  },
+  {
+    "title": "block:SignalConversion",
+    "url": "./nflow_blocks/utility/SignalConversion.html",
+    "path": "./nflow_blocks/utility/SignalConversion.html",
+    "content": "Pass-through that copies its input to its output unchanged (conversion point)."
+  },
+  {
+    "title": "SubSystem",
+    "url": "./nflow_blocks/utility/SubSystem.html",
+    "path": "./nflow_blocks/utility/SubSystem.html",
+    "content": "Runs a nested block diagram as a single block."
+  },
+  {
+    "title": "block:SubSystem",
+    "url": "./nflow_blocks/utility/SubSystem.html",
+    "path": "./nflow_blocks/utility/SubSystem.html",
+    "content": "Runs a nested block diagram as a single block."
+  },
+  {
+    "title": "Switch",
+    "url": "./nflow_blocks/utility/Switch.html",
+    "path": "./nflow_blocks/utility/Switch.html",
+    "content": "Passes the first or the third input, depending on the control input (Criteria, Threshold)."
+  },
+  {
+    "title": "block:Switch",
+    "url": "./nflow_blocks/utility/Switch.html",
+    "path": "./nflow_blocks/utility/Switch.html",
+    "content": "Passes the first or the third input, depending on the control input (Criteria, Threshold)."
+  },
+  {
+    "title": "Width",
+    "url": "./nflow_blocks/utility/Width.html",
+    "path": "./nflow_blocks/utility/Width.html",
+    "content": "Outputs the number of elements (width) of its input signal, as a scalar."
+  },
+  {
+    "title": "block:Width",
+    "url": "./nflow_blocks/utility/Width.html",
+    "path": "./nflow_blocks/utility/Width.html",
+    "content": "Outputs the number of elements (width) of its input signal, as a scalar."
   },
   {
     "title": "comment",
@@ -20386,90 +21586,6 @@ window.searchIndex = [
     "content": "Adds non-executed annotation text to a diagram."
   },
   {
-    "title": "concatenate",
-    "url": "./nflow_blocks/utility/concatenate.html",
-    "path": "./nflow_blocks/utility/concatenate.html",
-    "content": "Concatenates input signals along a selected dimension."
-  },
-  {
-    "title": "block:concatenate",
-    "url": "./nflow_blocks/utility/concatenate.html",
-    "path": "./nflow_blocks/utility/concatenate.html",
-    "content": "Concatenates input signals along a selected dimension."
-  },
-  {
-    "title": "convert",
-    "url": "./nflow_blocks/utility/convert.html",
-    "path": "./nflow_blocks/utility/convert.html",
-    "content": "Converts a signal to a selected data type."
-  },
-  {
-    "title": "block:convert",
-    "url": "./nflow_blocks/utility/convert.html",
-    "path": "./nflow_blocks/utility/convert.html",
-    "content": "Converts a signal to a selected data type."
-  },
-  {
-    "title": "dataStoreMemory",
-    "url": "./nflow_blocks/utility/dataStoreMemory.html",
-    "path": "./nflow_blocks/utility/dataStoreMemory.html",
-    "content": "Declares a named scalar memory shared across the model (initial value)."
-  },
-  {
-    "title": "block:dataStoreMemory",
-    "url": "./nflow_blocks/utility/dataStoreMemory.html",
-    "path": "./nflow_blocks/utility/dataStoreMemory.html",
-    "content": "Declares a named scalar memory shared across the model (initial value)."
-  },
-  {
-    "title": "dataStoreRead",
-    "url": "./nflow_blocks/utility/dataStoreRead.html",
-    "path": "./nflow_blocks/utility/dataStoreRead.html",
-    "content": "Outputs the value of the named data store."
-  },
-  {
-    "title": "block:dataStoreRead",
-    "url": "./nflow_blocks/utility/dataStoreRead.html",
-    "path": "./nflow_blocks/utility/dataStoreRead.html",
-    "content": "Outputs the value of the named data store."
-  },
-  {
-    "title": "dataStoreWrite",
-    "url": "./nflow_blocks/utility/dataStoreWrite.html",
-    "path": "./nflow_blocks/utility/dataStoreWrite.html",
-    "content": "Writes its input to the named data store."
-  },
-  {
-    "title": "block:dataStoreWrite",
-    "url": "./nflow_blocks/utility/dataStoreWrite.html",
-    "path": "./nflow_blocks/utility/dataStoreWrite.html",
-    "content": "Writes its input to the named data store."
-  },
-  {
-    "title": "demux",
-    "url": "./nflow_blocks/utility/demux.html",
-    "path": "./nflow_blocks/utility/demux.html",
-    "content": "Routes one input to multiple output ports."
-  },
-  {
-    "title": "block:demux",
-    "url": "./nflow_blocks/utility/demux.html",
-    "path": "./nflow_blocks/utility/demux.html",
-    "content": "Routes one input to multiple output ports."
-  },
-  {
-    "title": "functionCallGenerator",
-    "url": "./nflow_blocks/utility/functionCallGenerator.html",
-    "path": "./nflow_blocks/utility/functionCallGenerator.html",
-    "content": "Drives a function-call subsystem a fixed number of times per step."
-  },
-  {
-    "title": "block:functionCallGenerator",
-    "url": "./nflow_blocks/utility/functionCallGenerator.html",
-    "path": "./nflow_blocks/utility/functionCallGenerator.html",
-    "content": "Drives a function-call subsystem a fixed number of times per step."
-  },
-  {
     "title": "functionCallSplit",
     "url": "./nflow_blocks/utility/functionCallSplit.html",
     "path": "./nflow_blocks/utility/functionCallSplit.html",
@@ -20480,18 +21596,6 @@ window.searchIndex = [
     "url": "./nflow_blocks/utility/functionCallSplit.html",
     "path": "./nflow_blocks/utility/functionCallSplit.html",
     "content": "Fans one function-call out to several callees in order."
-  },
-  {
-    "title": "initialCondition",
-    "url": "./nflow_blocks/utility/initialCondition.html",
-    "path": "./nflow_blocks/utility/initialCondition.html",
-    "content": "Forces the output to InitialValue at the first step, then passes the input."
-  },
-  {
-    "title": "block:initialCondition",
-    "url": "./nflow_blocks/utility/initialCondition.html",
-    "path": "./nflow_blocks/utility/initialCondition.html",
-    "content": "Forces the output to InitialValue at the first step, then passes the input."
   },
   {
     "title": "iteratorCondition",
@@ -20518,126 +21622,6 @@ window.searchIndex = [
     "content": "outputs the current iteration index inside a For\/While iterator subsystem"
   },
   {
-    "title": "merge",
-    "url": "./nflow_blocks/utility/merge.html",
-    "path": "./nflow_blocks/utility/merge.html",
-    "content": "Recombines the outputs of mutually-exclusive conditional subsystems."
-  },
-  {
-    "title": "block:merge",
-    "url": "./nflow_blocks/utility/merge.html",
-    "path": "./nflow_blocks/utility/merge.html",
-    "content": "Recombines the outputs of mutually-exclusive conditional subsystems."
-  },
-  {
-    "title": "multiportSwitch",
-    "url": "./nflow_blocks/utility/multiportSwitch.html",
-    "path": "./nflow_blocks/utility/multiportSwitch.html",
-    "content": "Routes one of several data inputs to the output, selected by a control input."
-  },
-  {
-    "title": "block:multiportSwitch",
-    "url": "./nflow_blocks/utility/multiportSwitch.html",
-    "path": "./nflow_blocks/utility/multiportSwitch.html",
-    "content": "Routes one of several data inputs to the output, selected by a control input."
-  },
-  {
-    "title": "mux",
-    "url": "./nflow_blocks/utility/mux.html",
-    "path": "./nflow_blocks/utility/mux.html",
-    "content": "Groups multiple input routes into one output route."
-  },
-  {
-    "title": "block:mux",
-    "url": "./nflow_blocks/utility/mux.html",
-    "path": "./nflow_blocks/utility/mux.html",
-    "content": "Groups multiple input routes into one output route."
-  },
-  {
-    "title": "reshape",
-    "url": "./nflow_blocks/utility/reshape.html",
-    "path": "./nflow_blocks/utility/reshape.html",
-    "content": "Changes signal dimensions without changing element values."
-  },
-  {
-    "title": "block:reshape",
-    "url": "./nflow_blocks/utility/reshape.html",
-    "path": "./nflow_blocks/utility/reshape.html",
-    "content": "Changes signal dimensions without changing element values."
-  },
-  {
-    "title": "selector",
-    "url": "./nflow_blocks/utility/selector.html",
-    "path": "./nflow_blocks/utility/selector.html",
-    "content": "Selects elements from an input signal by one-based indices."
-  },
-  {
-    "title": "block:selector",
-    "url": "./nflow_blocks/utility/selector.html",
-    "path": "./nflow_blocks/utility/selector.html",
-    "content": "Selects elements from an input signal by one-based indices."
-  },
-  {
-    "title": "signalConversion",
-    "url": "./nflow_blocks/utility/signalConversion.html",
-    "path": "./nflow_blocks/utility/signalConversion.html",
-    "content": "Pass-through that copies its input to its output unchanged (conversion point)."
-  },
-  {
-    "title": "block:signalConversion",
-    "url": "./nflow_blocks/utility/signalConversion.html",
-    "path": "./nflow_blocks/utility/signalConversion.html",
-    "content": "Pass-through that copies its input to its output unchanged (conversion point)."
-  },
-  {
-    "title": "subsystem",
-    "url": "./nflow_blocks/utility/subsystem.html",
-    "path": "./nflow_blocks/utility/subsystem.html",
-    "content": "Runs a nested block diagram as a single block."
-  },
-  {
-    "title": "block:subsystem",
-    "url": "./nflow_blocks/utility/subsystem.html",
-    "path": "./nflow_blocks/utility/subsystem.html",
-    "content": "Runs a nested block diagram as a single block."
-  },
-  {
-    "title": "switch",
-    "url": "./nflow_blocks/utility/switch.html",
-    "path": "./nflow_blocks/utility/switch.html",
-    "content": "Selects between top and bottom inputs using a condition input."
-  },
-  {
-    "title": "block:switch",
-    "url": "./nflow_blocks/utility/switch.html",
-    "path": "./nflow_blocks/utility/switch.html",
-    "content": "Selects between top and bottom inputs using a condition input."
-  },
-  {
-    "title": "toggleSwitch",
-    "url": "./nflow_blocks/utility/toggleSwitch.html",
-    "path": "./nflow_blocks/utility/toggleSwitch.html",
-    "content": "Outputs one of two configured values from state."
-  },
-  {
-    "title": "block:toggleSwitch",
-    "url": "./nflow_blocks/utility/toggleSwitch.html",
-    "path": "./nflow_blocks/utility/toggleSwitch.html",
-    "content": "Outputs one of two configured values from state."
-  },
-  {
-    "title": "width",
-    "url": "./nflow_blocks/utility/width.html",
-    "path": "./nflow_blocks/utility/width.html",
-    "content": "Outputs the number of elements (width) of its input signal, as a scalar."
-  },
-  {
-    "title": "block:width",
-    "url": "./nflow_blocks/utility/width.html",
-    "path": "./nflow_blocks/utility/width.html",
-    "content": "Outputs the number of elements (width) of its input signal, as a scalar."
-  },
-  {
     "title": "NFlow engine",
     "url": "./nflow_engine/index.html",
     "path": "sections/nflow_engine",
@@ -20656,6 +21640,12 @@ window.searchIndex = [
     "content": "Export an nflow model as an FMI 3.0 Co-Simulation source FMU."
   },
   {
+    "title": "NFlow.importers",
+    "url": "./nflow_engine/NFlow.importers.html",
+    "path": "./nflow_engine/NFlow.importers.html",
+    "content": "The registered model importers."
+  },
+  {
     "title": "NFlow.librarypaths",
     "url": "./nflow_engine/NFlow.librarypaths.html",
     "path": "./nflow_engine/NFlow.librarypaths.html",
@@ -20668,10 +21658,34 @@ window.searchIndex = [
     "content": "Open one figure per scope of an nflow simulation result."
   },
   {
+    "title": "NFlow.registerImporter",
+    "url": "./nflow_engine/NFlow.registerImporter.html",
+    "path": "./nflow_engine/NFlow.registerImporter.html",
+    "content": "Register a model importer for a file extension."
+  },
+  {
     "title": "NFlow.rmlibrarypath",
     "url": "./nflow_engine/NFlow.rmlibrarypath.html",
     "path": "./nflow_engine/NFlow.rmlibrarypath.html",
     "content": "Remove an nflow block library search path."
+  },
+  {
+    "title": "NFlow.unregisterImporter",
+    "url": "./nflow_engine/NFlow.unregisterImporter.html",
+    "path": "./nflow_engine/NFlow.unregisterImporter.html",
+    "content": "Remove the model importer of a file extension."
+  },
+  {
+    "title": "NFlow.validate",
+    "url": "./nflow_engine/NFlow.validate.html",
+    "path": "./nflow_engine/NFlow.validate.html",
+    "content": "Check a model against the nflow-3 format."
+  },
+  {
+    "title": "NFlow.validateLibrary",
+    "url": "./nflow_engine/NFlow.validateLibrary.html",
+    "path": "./nflow_engine/NFlow.validateLibrary.html",
+    "content": "Check a block library manifest against the nflow-3 format."
   },
   {
     "title": "add_block",
@@ -20683,7 +21697,7 @@ window.searchIndex = [
     "title": "add_line",
     "url": "./nflow_engine/add_line.html",
     "path": "./nflow_engine/add_line.html",
-    "content": "Connect two block ports in an nflow model."
+    "content": "Connect two block ports or physical pins in an nflow model."
   },
   {
     "title": "bdIsDirty",
@@ -20776,6 +21790,12 @@ window.searchIndex = [
     "content": "Create and load an empty nflow model."
   },
   {
+    "title": "nflow_build_model",
+    "url": "./nflow_engine/nflow_build_model.html",
+    "path": "./nflow_engine/nflow_build_model.html",
+    "content": "Build an nflow model with the scripted API, step by step."
+  },
+  {
     "title": "nflow_codegenerate",
     "url": "./nflow_engine/nflow_codegenerate.html",
     "path": "./nflow_engine/nflow_codegenerate.html",
@@ -20786,6 +21806,18 @@ window.searchIndex = [
     "url": "./nflow_engine/nflow_layout.html",
     "path": "./nflow_engine/nflow_layout.html",
     "content": "Automatically arrange the blocks of an nflow (sub)system."
+  },
+  {
+    "title": "nflow_library_format",
+    "url": "./nflow_engine/nflow_library_format.html",
+    "path": "./nflow_engine/nflow_library_format.html",
+    "content": "The library.json block library manifest format, explained (JSON schema reference)."
+  },
+  {
+    "title": "nflow_model_format",
+    "url": "./nflow_engine/nflow_model_format.html",
+    "path": "./nflow_engine/nflow_model_format.html",
+    "content": "The .nflow model file format, explained (JSON schema reference)."
   },
   {
     "title": "nflow_reroute",
@@ -20812,12 +21844,6 @@ window.searchIndex = [
     "content": "Run an nflow simulation of a model and return its results."
   },
   {
-    "title": "NFlow.sspInfo",
-    "url": "./nflow_engine/ssp.html",
-    "path": "./nflow_engine/ssp.html",
-    "content": "Inspect, import and export SSP (System Structure and Parameterization) archives."
-  },
-  {
     "title": "trim",
     "url": "./nflow_engine/trim.html",
     "path": "./nflow_engine/trim.html",
@@ -20827,49 +21853,115 @@ window.searchIndex = [
     "title": "NFlow FMI import",
     "url": "./nflow_fmi/index.html",
     "path": "sections/nflow_fmi",
-    "content": "The NFlow FMI module imports Functional Mock-up Units (FMUs) that follow the FMI 3.0 standard and runs them as Co-Simulation or Model Exchange components. NFlow is currently released as 1.0.0-beta.1: it is functional and tested, but details of its interfaces and file format may still evolve based on feedback. It reads the model description of an FMU, exposes its variables and interfaces, and either drives a fixed-step Co-Simulation (the FMU owns its solver) or integrates a Model Exchange FMU with NFlow's own solver, recording the FMU outputs over time. Functions accept either a .fmu archive or an already-extracted FMU directory. Archives are unpacked with a ZIP-slip-hardened extractor into a temporary directory that is removed automatically. The same import also backs two blocks in the NFlow editor (category FMI): an FMU (CS) block (Co-Simulation) and an FMU (ME) block (Model Exchange, whose continuous states join the diagram's global solver). Drop a block, click Browse FMU... to pick a .fmu, and its input and output ports are configured automatically from the model description. Ready-to-open demo diagrams for several reference FMUs (VanDerPol, BouncingBall, Dahlquist, StateSpace, Feedthrough) ship in the module examples directory. Area Main entries Model description fmiInfo Co-Simulation fmiCoSimulate Model Exchange fmiModelExchange Modelica bridge modelicaInfo, modelicaConfigure, modelicaToFmu FMU import assistant fmuToBlock The FMU import assistant (fmuToBlock) turns any FMU into a native-looking nflow block -- input and output ports from the model description, parameters, and the FMU icon -- ready to drop into a library. It pairs with the Modelica bridge: modelicaToFmu produces an FMU, fmuToBlock wraps it as a block. The Modelica bridge lets an nflow model include a modelica block that references a Modelica model. At simulation time the model is compiled to an FMU with a user-installed OpenModelica and imported through the FMI path above, so physical (acausal) Modelica models simulate alongside ordinary blocks. modelicaInfo and modelicaConfigure report and select the OpenModelica used; modelicaToFmu performs the compilation. Worked examples (RC, RLC, mass-spring-damper) ship in the module examples\/modelica directory. Prerequisite: the Modelica bridge is the only part of this module that needs an external tool. OpenModelica is not bundled with Nelson; install it yourself (from the OpenModelica project), and make sure the install is complete enough to export FMUs -- it must provide the FMI export runtime under share\/omc\/runtime\/c\/fmi, which a minimal install may omit. nflow auto-detects OpenModelica from, in order, a path set with modelicaConfigure, the NELSON_OPENMODELICA_HOME and OPENMODELICAHOME environment variables, the standard install directories, then PATH. Run modelicaInfo to check whether a usable OpenModelica is found. The rest of the module (FMU import, Co-Simulation, Model Exchange) needs no external tool."
+    "content": "The NFlow FMI module imports Functional Mock-up Units (FMUs) that follow the FMI 3.0 standard and runs them as Co-Simulation or Model Exchange components. NFlow is currently released as 1.0.0-beta.1: it is functional and tested, but details of its interfaces and file format may still evolve based on feedback. It reads the model description of an FMU, exposes its variables and interfaces, and either drives a fixed-step Co-Simulation (the FMU owns its solver) or integrates a Model Exchange FMU with NFlow's own solver, recording the FMU outputs over time. Functions accept either a .fmu archive or an already-extracted FMU directory. Archives are unpacked with a ZIP-slip-hardened extractor into a temporary directory that is removed automatically. The same import also backs two blocks in the NFlow editor (category FMI): an FMU (CS) block (Co-Simulation) and an FMU (ME) block (Model Exchange, whose continuous states join the diagram's global solver). Drop a block, click Browse FMU... to pick a .fmu, and its input and output ports are configured automatically from the model description. Ready-to-open demo diagrams for several reference FMUs (VanDerPol, BouncingBall, Dahlquist, StateSpace, Feedthrough) ship in the module examples directory. Area Main entries Model description NFlow.fmi.info Co-Simulation NFlow.fmi.coSimulate Model Exchange NFlow.fmi.modelExchange Modelica bridge NFlow.modelica.info, NFlow.modelica.configure, NFlow.modelica.toFmu FMU import assistant NFlow.fmi.toBlock Building from sources NFlow.fmi.build The FMU import assistant (NFlow.fmi.toBlock) turns any FMU into a native-looking nflow block -- input and output ports from the model description, parameters, and the FMU icon -- ready to drop into a library. It pairs with the Modelica bridge: NFlow.modelica.toFmu produces an FMU, NFlow.fmi.toBlock wraps it as a block. The Modelica bridge lets an nflow model include a modelica block that references a Modelica model. At simulation time the model is compiled to an FMU with a user-installed OpenModelica and imported through the FMI path above, so physical (acausal) Modelica models simulate alongside ordinary blocks. NFlow.modelica.info and NFlow.modelica.configure report and select the OpenModelica used; NFlow.modelica.toFmu performs the compilation. Worked examples (RC, RLC, mass-spring-damper) ship in the module examples\/modelica directory. Prerequisite: the Modelica bridge is the only part of this module that needs an external tool. OpenModelica is not bundled with Nelson; install it yourself (from the OpenModelica project), and make sure the install is complete enough to export FMUs -- it must provide the FMI export runtime under share\/omc\/runtime\/c\/fmi, which a minimal install may omit. nflow auto-detects OpenModelica from, in order, a path set with NFlow.modelica.configure, the NELSON_OPENMODELICA_HOME and OPENMODELICAHOME environment variables, the standard install directories, then PATH. Run NFlow.modelica.info to check whether a usable OpenModelica is found. The rest of the module (FMU import, Co-Simulation, Model Exchange) needs no external tool."
   },
   {
-    "title": "fmiCoSimulate",
-    "url": "./nflow_fmi/fmiCoSimulate.html",
-    "path": "./nflow_fmi/fmiCoSimulate.html",
+    "title": "NFlow.fmi.build",
+    "url": "./nflow_fmi/NFlow.fmi.build.html",
+    "path": "./nflow_fmi/NFlow.fmi.build.html",
+    "content": "Compile the C sources of an FMU for this platform."
+  },
+  {
+    "title": "NFlow.fmi.coSimulate",
+    "url": "./nflow_fmi/NFlow.fmi.coSimulate.html",
+    "path": "./nflow_fmi/NFlow.fmi.coSimulate.html",
     "content": "Run a fixed-step Co-Simulation of an FMI 2.0 or 3.0 FMU."
   },
   {
-    "title": "fmiInfo",
-    "url": "./nflow_fmi/fmiInfo.html",
-    "path": "./nflow_fmi/fmiInfo.html",
+    "title": "NFlow.fmi.info",
+    "url": "./nflow_fmi/NFlow.fmi.info.html",
+    "path": "./nflow_fmi/NFlow.fmi.info.html",
     "content": "Read the model description of an FMI 2.0 or 3.0 FMU."
   },
   {
-    "title": "fmiModelExchange",
-    "url": "./nflow_fmi/fmiModelExchange.html",
-    "path": "./nflow_fmi/fmiModelExchange.html",
+    "title": "NFlow.fmi.modelExchange",
+    "url": "./nflow_fmi/NFlow.fmi.modelExchange.html",
+    "path": "./nflow_fmi/NFlow.fmi.modelExchange.html",
     "content": "Import and integrate an FMI 2.0 or 3.0 Model Exchange FMU."
   },
   {
-    "title": "fmuToBlock",
-    "url": "./nflow_fmi/fmuToBlock.html",
-    "path": "./nflow_fmi/fmuToBlock.html",
+    "title": "NFlow.fmi.toBlock",
+    "url": "./nflow_fmi/NFlow.fmi.toBlock.html",
+    "path": "./nflow_fmi/NFlow.fmi.toBlock.html",
     "content": "Turn an FMU into a native nflow block manifest."
   },
   {
-    "title": "modelicaConfigure",
-    "url": "./nflow_fmi/modelicaConfigure.html",
-    "path": "./nflow_fmi/modelicaConfigure.html",
+    "title": "NFlow.modelica.configure",
+    "url": "./nflow_fmi/NFlow.modelica.configure.html",
+    "path": "./nflow_fmi/NFlow.modelica.configure.html",
     "content": "Set or query the OpenModelica used by the nflow Modelica bridge."
   },
   {
-    "title": "modelicaInfo",
-    "url": "./nflow_fmi/modelicaInfo.html",
-    "path": "./nflow_fmi/modelicaInfo.html",
+    "title": "NFlow.modelica.info",
+    "url": "./nflow_fmi/NFlow.modelica.info.html",
+    "path": "./nflow_fmi/NFlow.modelica.info.html",
     "content": "Report the OpenModelica used by the nflow Modelica bridge."
   },
   {
-    "title": "modelicaToFmu",
-    "url": "./nflow_fmi/modelicaToFmu.html",
-    "path": "./nflow_fmi/modelicaToFmu.html",
+    "title": "NFlow.modelica.toFmu",
+    "url": "./nflow_fmi/NFlow.modelica.toFmu.html",
+    "path": "./nflow_fmi/NFlow.modelica.toFmu.html",
     "content": "Compile a Modelica model to an FMU with OpenModelica."
+  },
+  {
+    "title": "NFlow SSP",
+    "url": "./nflow_ssp/index.html",
+    "path": "sections/nflow_ssp",
+    "content": "The NFlow SSP module reads, validates and writes files of the System Structure and Parameterization standard (SSP), versions 1.0 and 2.0, and converts them to and from NFlow models. An SSP file describes a system made of components (usually FMUs), their connectors and the connections between them, with parameter values, parameter mappings, signal dictionaries, units and a default experiment. A package (.ssp) is a ZIP archive that holds the descriptions (.ssd) and the component models. Area Main entries Standard level: read, write, validate NFlow.ssp.read, NFlow.ssp.write, NFlow.ssp.validate Conversion to an NFlow model NFlow.ssp.import Conversion from an NFlow model NFlow.ssp.export Summary of a package NFlow.ssp.info Composition of NFlow models NFlow.ssp.compose Parameter set files (.ssv) NFlow.ssp.readSsv, NFlow.ssp.writeSsv Versions. Each file is read and written in its own version without loss: annotations, metadata and vendor extensions are kept. SSP 1.0 content upgrades to SSP 2.0 as is. SSP 2.0 content is written as SSP 1.0 when it has an SSP 1.0 equivalent; by default NFlow.ssp.write refuses content that SSP 1.0 cannot represent, and its 'Tolerant' option drops that content and records it in the file so that a later SSP 2.0 write restores it. The XML schemas of the standard ship with the module, under resources\/schema."
+  },
+  {
+    "title": "NFlow.ssp.compose",
+    "url": "./nflow_ssp/NFlow.ssp.compose.html",
+    "path": "./nflow_ssp/NFlow.ssp.compose.html",
+    "content": "Compose NFlow models into an SSP package."
+  },
+  {
+    "title": "NFlow.ssp.export",
+    "url": "./nflow_ssp/NFlow.ssp.export.html",
+    "path": "./nflow_ssp/NFlow.ssp.export.html",
+    "content": "Export an NFlow model as an SSP 1.0 or 2.0 package or description."
+  },
+  {
+    "title": "NFlow.ssp.import",
+    "url": "./nflow_ssp/NFlow.ssp.import.html",
+    "path": "./nflow_ssp/NFlow.ssp.import.html",
+    "content": "Import an SSP 1.0 or 2.0 package or description as an NFlow model."
+  },
+  {
+    "title": "NFlow.ssp.info",
+    "url": "./nflow_ssp/NFlow.ssp.info.html",
+    "path": "./nflow_ssp/NFlow.ssp.info.html",
+    "content": "Summary of an SSP package or system structure description."
+  },
+  {
+    "title": "NFlow.ssp.read",
+    "url": "./nflow_ssp/NFlow.ssp.read.html",
+    "path": "./nflow_ssp/NFlow.ssp.read.html",
+    "content": "Read an SSP 1.0 or 2.0 package (.ssp) or system structure description (.ssd)."
+  },
+  {
+    "title": "NFlow.ssp.readSsv",
+    "url": "./nflow_ssp/NFlow.ssp.readSsv.html",
+    "path": "./nflow_ssp/NFlow.ssp.readSsv.html",
+    "content": "Read the parameter values of a parameter set file (.ssv)."
+  },
+  {
+    "title": "NFlow.ssp.validate",
+    "url": "./nflow_ssp/NFlow.ssp.validate.html",
+    "path": "./nflow_ssp/NFlow.ssp.validate.html",
+    "content": "Validate an SSP file against the SSP 1.0 or 2.0 schemas and structural rules."
+  },
+  {
+    "title": "NFlow.ssp.write",
+    "url": "./nflow_ssp/NFlow.ssp.write.html",
+    "path": "./nflow_ssp/NFlow.ssp.write.html",
+    "content": "Write an SSP 1.0 or 2.0 package (.ssp) or system structure description (.ssd)."
+  },
+  {
+    "title": "NFlow.ssp.writeSsv",
+    "url": "./nflow_ssp/NFlow.ssp.writeSsv.html",
+    "path": "./nflow_ssp/NFlow.ssp.writeSsv.html",
+    "content": "Write parameter values as a parameter set file (.ssv)."
   },
   {
     "title": "NFlow editor",
@@ -20908,121 +22000,121 @@ window.searchIndex = [
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardScope",
+    "title": "block:DashboardScope",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardDisplay",
+    "title": "block:DashboardDisplay",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardEdit",
+    "title": "block:Edit",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardGauge",
+    "title": "block:Gauge",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardHalfGauge",
+    "title": "block:HalfGauge",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardKnob",
+    "title": "block:Knob",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardLamp",
+    "title": "block:Lamp",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardLinearGauge",
+    "title": "block:LinearGauge",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardMultiStateImage",
+    "title": "block:MultiStateImage",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardPushButton",
+    "title": "block:PushButton",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardQuarterGauge",
+    "title": "block:QuarterGauge",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardRadioButton",
+    "title": "block:RadioButton",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardRockerSwitch",
+    "title": "block:RockerSwitch",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardRotarySwitch",
+    "title": "block:RotarySwitch",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardSlider",
+    "title": "block:Slider",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardSliderSwitch",
+    "title": "block:SliderSwitch",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardToggleSwitch",
+    "title": "block:ToggleSwitch",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardCallbackButton",
+    "title": "block:CallbackButton",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardCheckBox",
+    "title": "block:CheckBox",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
   },
   {
-    "title": "block:dashboardComboBox",
+    "title": "block:ComboBox",
     "url": "./nflow_gui/nflow_dashboard.html",
     "path": "./nflow_gui/nflow_dashboard.html",
     "content": "Monitor and adjust NFlow simulations with interactive Dashboard blocks."
@@ -21055,7 +22147,7 @@ window.searchIndex = [
     "title": "open_system",
     "url": "./nflow_gui/open_system.html",
     "path": "./nflow_gui/open_system.html",
-    "content": "Open the nflow editor on a model, a model file, or an SSP archive."
+    "content": "Open the nflow editor on a model, a model file, or a file that an importer converts to a model."
   },
   {
     "title": "Package manager window",

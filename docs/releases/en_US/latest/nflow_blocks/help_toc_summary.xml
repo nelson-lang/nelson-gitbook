@@ -7,6 +7,7 @@
     <p>The nflow_blocks module provides the simulation blocks used by NFlow, including their ports, parameters, phases, and runtime behavior.</p>
     <p>NFlow is currently released as <b>1.0.0-beta.1</b>: it is functional and tested, but details of its interfaces and file format may still evolve based on feedback.</p>
   </chapter_description>
+      <keyword name="block_names" link="block_names.html" description="Correspondence between the former and the current block type names."/>
       <section name="Electrical (acausal)">
         <chapter_description>
     <p>Acausal (physical) blocks with undirected pins, simulated natively through the differential-algebraic engine.</p>
@@ -300,100 +301,116 @@
         <chapter_description>
     <p>Stateful continuous-time blocks updated with the simulation step.</p>
   </chapter_description>
+        <keyword name="Derivative" link="continuous/Derivative.html" description="Estimates the time derivative of an input."/>
+        <keyword name="block:Derivative" link="continuous/Derivative.html" description="Estimates the time derivative of an input." alias="true"/>
+        <keyword name="Integrator" link="continuous/Integrator.html" description="Integrates the input over time with optional clamps."/>
+        <keyword name="block:Integrator" link="continuous/Integrator.html" description="Integrates the input over time with optional clamps." alias="true"/>
+        <keyword name="PID1dof" link="continuous/PID1dof.html" description="The PID controller of the de facto standard, continuous-time or discrete-time, with output limits and anti-windup."/>
+        <keyword name="block:PID1dof" link="continuous/PID1dof.html" description="The PID controller of the de facto standard, continuous-time or discrete-time, with output limits and anti-windup." alias="true"/>
+        <keyword name="StateSpace" link="continuous/StateSpace.html" description="Implements a scalar continuous state-space model."/>
+        <keyword name="block:StateSpace" link="continuous/StateSpace.html" description="Implements a scalar continuous state-space model." alias="true"/>
+        <keyword name="TransferFcn" link="continuous/TransferFcn.html" description="Implements a continuous transfer function approximation."/>
+        <keyword name="block:TransferFcn" link="continuous/TransferFcn.html" description="Implements a continuous transfer function approximation." alias="true"/>
+        <keyword name="TransportDelay" link="continuous/TransportDelay.html" description="Delays a signal with a circular buffer."/>
+        <keyword name="block:TransportDelay" link="continuous/TransportDelay.html" description="Delays a signal with a circular buffer." alias="true"/>
+        <keyword name="ZeroPole" link="continuous/ZeroPole.html" description="Continuous transfer function given by its zeros, poles and gain."/>
+        <keyword name="block:ZeroPole" link="continuous/ZeroPole.html" description="Continuous transfer function given by its zeros, poles and gain." alias="true"/>
         <keyword name="constraint" link="continuous/constraint.html" description="Algebraic (differential-algebraic) constraint state solved by the DAE solver."/>
         <keyword name="block:constraint" link="continuous/constraint.html" description="Algebraic (differential-algebraic) constraint state solved by the DAE solver." alias="true"/>
-        <keyword name="delay" link="continuous/delay.html" description="Delays a signal with a circular buffer."/>
-        <keyword name="block:delay" link="continuous/delay.html" description="Delays a signal with a circular buffer." alias="true"/>
-        <keyword name="derivative" link="continuous/derivative.html" description="Estimates the time derivative of an input."/>
-        <keyword name="block:derivative" link="continuous/derivative.html" description="Estimates the time derivative of an input." alias="true"/>
         <keyword name="hpf" link="continuous/hpf.html" description="Applies a first-order high-pass filter."/>
         <keyword name="block:hpf" link="continuous/hpf.html" description="Applies a first-order high-pass filter." alias="true"/>
-        <keyword name="integrator" link="continuous/integrator.html" description="Integrates the input over time with optional clamps."/>
-        <keyword name="block:integrator" link="continuous/integrator.html" description="Integrates the input over time with optional clamps." alias="true"/>
         <keyword name="lpf" link="continuous/lpf.html" description="Applies a first-order low-pass filter."/>
         <keyword name="block:lpf" link="continuous/lpf.html" description="Applies a first-order low-pass filter." alias="true"/>
-        <keyword name="pid" link="continuous/pid.html" description="Implements a scalar PID controller with output limits."/>
-        <keyword name="block:pid" link="continuous/pid.html" description="Implements a scalar PID controller with output limits." alias="true"/>
-        <keyword name="stateSpace" link="continuous/stateSpace.html" description="Implements a scalar continuous state-space model."/>
-        <keyword name="block:stateSpace" link="continuous/stateSpace.html" description="Implements a scalar continuous state-space model." alias="true"/>
-        <keyword name="tf" link="continuous/tf.html" description="Implements a continuous transfer function approximation."/>
-        <keyword name="block:tf" link="continuous/tf.html" description="Implements a continuous transfer function approximation." alias="true"/>
       </section>
       <section name="Dashboard blocks">
         <chapter_description>
     <p>Interactive dashboard widgets that bind to signals and parameters to observe or drive a running model.</p>
   </chapter_description>
-        <keyword name="dashboardCallbackButton" link="dashboard/dashboardCallbackButton.html" description="Runs a callback and writes a value when clicked."/>
-        <keyword name="block:dashboardCallbackButton" link="dashboard/dashboardCallbackButton.html" description="Runs a callback and writes a value when clicked." alias="true"/>
-        <keyword name="dashboardCheckBox" link="dashboard/dashboardCheckBox.html" description="Toggles a bound parameter between two values with a check box."/>
-        <keyword name="block:dashboardCheckBox" link="dashboard/dashboardCheckBox.html" description="Toggles a bound parameter between two values with a check box." alias="true"/>
-        <keyword name="dashboardComboBox" link="dashboard/dashboardComboBox.html" description="Selects one of several values from a drop-down list."/>
-        <keyword name="block:dashboardComboBox" link="dashboard/dashboardComboBox.html" description="Selects one of several values from a drop-down list." alias="true"/>
-        <keyword name="dashboardDisplay" link="dashboard/dashboardDisplay.html" description="Shows the current value of a bound signal as formatted text."/>
-        <keyword name="block:dashboardDisplay" link="dashboard/dashboardDisplay.html" description="Shows the current value of a bound signal as formatted text." alias="true"/>
-        <keyword name="dashboardEdit" link="dashboard/dashboardEdit.html" description="Lets you type a value that is written to a bound parameter."/>
-        <keyword name="block:dashboardEdit" link="dashboard/dashboardEdit.html" description="Lets you type a value that is written to a bound parameter." alias="true"/>
-        <keyword name="dashboardGauge" link="dashboard/dashboardGauge.html" description="Displays a bound signal as a needle on a circular scale."/>
-        <keyword name="block:dashboardGauge" link="dashboard/dashboardGauge.html" description="Displays a bound signal as a needle on a circular scale." alias="true"/>
-        <keyword name="dashboardHalfGauge" link="dashboard/dashboardHalfGauge.html" description="Displays a bound signal on a 180-degree semicircular scale."/>
-        <keyword name="block:dashboardHalfGauge" link="dashboard/dashboardHalfGauge.html" description="Displays a bound signal on a 180-degree semicircular scale." alias="true"/>
-        <keyword name="dashboardKnob" link="dashboard/dashboardKnob.html" description="Sets a bound parameter by turning a rotary knob."/>
-        <keyword name="block:dashboardKnob" link="dashboard/dashboardKnob.html" description="Sets a bound parameter by turning a rotary knob." alias="true"/>
-        <keyword name="dashboardLamp" link="dashboard/dashboardLamp.html" description="Shows a colored indicator that changes with a bound signal."/>
-        <keyword name="block:dashboardLamp" link="dashboard/dashboardLamp.html" description="Shows a colored indicator that changes with a bound signal." alias="true"/>
-        <keyword name="dashboardLinearGauge" link="dashboard/dashboardLinearGauge.html" description="Displays a bound signal on a straight linear scale."/>
-        <keyword name="block:dashboardLinearGauge" link="dashboard/dashboardLinearGauge.html" description="Displays a bound signal on a straight linear scale." alias="true"/>
-        <keyword name="dashboardMultiStateImage" link="dashboard/dashboardMultiStateImage.html" description="Shows one of several images selected by a bound signal."/>
-        <keyword name="block:dashboardMultiStateImage" link="dashboard/dashboardMultiStateImage.html" description="Shows one of several images selected by a bound signal." alias="true"/>
-        <keyword name="dashboardPushButton" link="dashboard/dashboardPushButton.html" description="Writes a value to a bound parameter while pressed or toggled."/>
-        <keyword name="block:dashboardPushButton" link="dashboard/dashboardPushButton.html" description="Writes a value to a bound parameter while pressed or toggled." alias="true"/>
-        <keyword name="dashboardQuarterGauge" link="dashboard/dashboardQuarterGauge.html" description="Displays a bound signal on a 90-degree quarter scale."/>
-        <keyword name="block:dashboardQuarterGauge" link="dashboard/dashboardQuarterGauge.html" description="Displays a bound signal on a 90-degree quarter scale." alias="true"/>
-        <keyword name="dashboardRadioButton" link="dashboard/dashboardRadioButton.html" description="Selects one of several values with a group of radio buttons."/>
-        <keyword name="block:dashboardRadioButton" link="dashboard/dashboardRadioButton.html" description="Selects one of several values with a group of radio buttons." alias="true"/>
-        <keyword name="dashboardRockerSwitch" link="dashboard/dashboardRockerSwitch.html" description="Toggles a bound parameter between two states with a rocker."/>
-        <keyword name="block:dashboardRockerSwitch" link="dashboard/dashboardRockerSwitch.html" description="Toggles a bound parameter between two states with a rocker." alias="true"/>
-        <keyword name="dashboardRotarySwitch" link="dashboard/dashboardRotarySwitch.html" description="Selects one of several states with a rotary selector."/>
-        <keyword name="block:dashboardRotarySwitch" link="dashboard/dashboardRotarySwitch.html" description="Selects one of several states with a rotary selector." alias="true"/>
-        <keyword name="dashboardScope" link="dashboard/dashboardScope.html" description="Plots bound signals against simulation time on a multi-channel scope."/>
-        <keyword name="block:dashboardScope" link="dashboard/dashboardScope.html" description="Plots bound signals against simulation time on a multi-channel scope." alias="true"/>
-        <keyword name="dashboardSlider" link="dashboard/dashboardSlider.html" description="Sets a bound parameter by dragging a linear slider."/>
-        <keyword name="block:dashboardSlider" link="dashboard/dashboardSlider.html" description="Sets a bound parameter by dragging a linear slider." alias="true"/>
-        <keyword name="dashboardSliderSwitch" link="dashboard/dashboardSliderSwitch.html" description="Toggles a bound parameter between two states with a sliding switch."/>
-        <keyword name="block:dashboardSliderSwitch" link="dashboard/dashboardSliderSwitch.html" description="Toggles a bound parameter between two states with a sliding switch." alias="true"/>
-        <keyword name="dashboardToggleSwitch" link="dashboard/dashboardToggleSwitch.html" description="Toggles a bound parameter between two states with a toggle switch."/>
-        <keyword name="block:dashboardToggleSwitch" link="dashboard/dashboardToggleSwitch.html" description="Toggles a bound parameter between two states with a toggle switch." alias="true"/>
+        <keyword name="CallbackButton" link="dashboard/CallbackButton.html" description="Runs a callback and writes a value when clicked."/>
+        <keyword name="block:CallbackButton" link="dashboard/CallbackButton.html" description="Runs a callback and writes a value when clicked." alias="true"/>
+        <keyword name="CheckBox" link="dashboard/CheckBox.html" description="Toggles a bound parameter between two values with a check box."/>
+        <keyword name="block:CheckBox" link="dashboard/CheckBox.html" description="Toggles a bound parameter between two values with a check box." alias="true"/>
+        <keyword name="ComboBox" link="dashboard/ComboBox.html" description="Selects one of several values from a drop-down list."/>
+        <keyword name="block:ComboBox" link="dashboard/ComboBox.html" description="Selects one of several values from a drop-down list." alias="true"/>
+        <keyword name="DashboardDisplay" link="dashboard/DashboardDisplay.html" description="Shows the current value of a bound signal as formatted text."/>
+        <keyword name="block:DashboardDisplay" link="dashboard/DashboardDisplay.html" description="Shows the current value of a bound signal as formatted text." alias="true"/>
+        <keyword name="DashboardScope" link="dashboard/DashboardScope.html" description="Plots bound signals against simulation time on a multi-channel scope."/>
+        <keyword name="block:DashboardScope" link="dashboard/DashboardScope.html" description="Plots bound signals against simulation time on a multi-channel scope." alias="true"/>
+        <keyword name="Edit" link="dashboard/Edit.html" description="Lets you type a value that is written to a bound parameter."/>
+        <keyword name="block:Edit" link="dashboard/Edit.html" description="Lets you type a value that is written to a bound parameter." alias="true"/>
+        <keyword name="Gauge" link="dashboard/Gauge.html" description="Displays a bound signal as a needle on a circular scale."/>
+        <keyword name="block:Gauge" link="dashboard/Gauge.html" description="Displays a bound signal as a needle on a circular scale." alias="true"/>
+        <keyword name="HalfGauge" link="dashboard/HalfGauge.html" description="Displays a bound signal on a 180-degree semicircular scale."/>
+        <keyword name="block:HalfGauge" link="dashboard/HalfGauge.html" description="Displays a bound signal on a 180-degree semicircular scale." alias="true"/>
+        <keyword name="Knob" link="dashboard/Knob.html" description="Sets a bound parameter by turning a rotary knob."/>
+        <keyword name="block:Knob" link="dashboard/Knob.html" description="Sets a bound parameter by turning a rotary knob." alias="true"/>
+        <keyword name="Lamp" link="dashboard/Lamp.html" description="Shows a colored indicator that changes with a bound signal."/>
+        <keyword name="block:Lamp" link="dashboard/Lamp.html" description="Shows a colored indicator that changes with a bound signal." alias="true"/>
+        <keyword name="LinearGauge" link="dashboard/LinearGauge.html" description="Displays a bound signal on a straight linear scale."/>
+        <keyword name="block:LinearGauge" link="dashboard/LinearGauge.html" description="Displays a bound signal on a straight linear scale." alias="true"/>
+        <keyword name="MultiStateImage" link="dashboard/MultiStateImage.html" description="Shows one of several images selected by a bound signal."/>
+        <keyword name="block:MultiStateImage" link="dashboard/MultiStateImage.html" description="Shows one of several images selected by a bound signal." alias="true"/>
+        <keyword name="PushButton" link="dashboard/PushButton.html" description="Writes a value to a bound parameter while pressed or toggled."/>
+        <keyword name="block:PushButton" link="dashboard/PushButton.html" description="Writes a value to a bound parameter while pressed or toggled." alias="true"/>
+        <keyword name="QuarterGauge" link="dashboard/QuarterGauge.html" description="Displays a bound signal on a 90-degree quarter scale."/>
+        <keyword name="block:QuarterGauge" link="dashboard/QuarterGauge.html" description="Displays a bound signal on a 90-degree quarter scale." alias="true"/>
+        <keyword name="RadioButton" link="dashboard/RadioButton.html" description="Selects one of several values with a group of radio buttons."/>
+        <keyword name="block:RadioButton" link="dashboard/RadioButton.html" description="Selects one of several values with a group of radio buttons." alias="true"/>
+        <keyword name="RockerSwitch" link="dashboard/RockerSwitch.html" description="Toggles a bound parameter between two states with a rocker."/>
+        <keyword name="block:RockerSwitch" link="dashboard/RockerSwitch.html" description="Toggles a bound parameter between two states with a rocker." alias="true"/>
+        <keyword name="RotarySwitch" link="dashboard/RotarySwitch.html" description="Selects one of several states with a rotary selector."/>
+        <keyword name="block:RotarySwitch" link="dashboard/RotarySwitch.html" description="Selects one of several states with a rotary selector." alias="true"/>
+        <keyword name="Slider" link="dashboard/Slider.html" description="Sets a bound parameter by dragging a linear slider."/>
+        <keyword name="block:Slider" link="dashboard/Slider.html" description="Sets a bound parameter by dragging a linear slider." alias="true"/>
+        <keyword name="SliderSwitch" link="dashboard/SliderSwitch.html" description="Toggles a bound parameter between two states with a sliding switch."/>
+        <keyword name="block:SliderSwitch" link="dashboard/SliderSwitch.html" description="Toggles a bound parameter between two states with a sliding switch." alias="true"/>
+        <keyword name="ToggleSwitch" link="dashboard/ToggleSwitch.html" description="Toggles a bound parameter between two states with a toggle switch."/>
+        <keyword name="block:ToggleSwitch" link="dashboard/ToggleSwitch.html" description="Toggles a bound parameter between two states with a toggle switch." alias="true"/>
       </section>
       <section name="Discrete blocks">
         <chapter_description>
     <p>Sampled blocks that store values, histories, or discrete states.</p>
   </chapter_description>
-        <keyword name="ddelay" link="discrete/ddelay.html" description="Delays a sampled signal by an integer number of steps."/>
-        <keyword name="block:ddelay" link="discrete/ddelay.html" description="Delays a sampled signal by an integer number of steps." alias="true"/>
-        <keyword name="detectChange" link="discrete/detectChange.html" description="Outputs 1 on any step where the input differs from the previous step."/>
-        <keyword name="block:detectChange" link="discrete/detectChange.html" description="Outputs 1 on any step where the input differs from the previous step." alias="true"/>
-        <keyword name="detectDecrease" link="discrete/detectDecrease.html" description="Outputs 1 when the input strictly decreases from the previous step."/>
-        <keyword name="block:detectDecrease" link="discrete/detectDecrease.html" description="Outputs 1 when the input strictly decreases from the previous step." alias="true"/>
-        <keyword name="detectIncrease" link="discrete/detectIncrease.html" description="Outputs 1 when the input strictly increases from the previous step."/>
-        <keyword name="block:detectIncrease" link="discrete/detectIncrease.html" description="Outputs 1 when the input strictly increases from the previous step." alias="true"/>
-        <keyword name="difference" link="discrete/difference.html" description="Outputs the difference from the previous input."/>
-        <keyword name="block:difference" link="discrete/difference.html" description="Outputs the difference from the previous input." alias="true"/>
-        <keyword name="dstateSpace" link="discrete/dstateSpace.html" description="Implements a scalar discrete state-space model."/>
-        <keyword name="block:dstateSpace" link="discrete/dstateSpace.html" description="Implements a scalar discrete state-space model." alias="true"/>
-        <keyword name="dtf" link="discrete/dtf.html" description="Implements a discrete transfer function."/>
-        <keyword name="block:dtf" link="discrete/dtf.html" description="Implements a discrete transfer function." alias="true"/>
-        <keyword name="fallingEdge" link="discrete/fallingEdge.html" description="Outputs 1 on the step where the input crosses from &gt;= 0 to &lt; 0."/>
-        <keyword name="block:fallingEdge" link="discrete/fallingEdge.html" description="Outputs 1 on the step where the input crosses from &gt;= 0 to &lt; 0." alias="true"/>
+        <keyword name="Delay" link="discrete/Delay.html" description="Delays a sampled signal by an integer number of samples."/>
+        <keyword name="block:Delay" link="discrete/Delay.html" description="Delays a sampled signal by an integer number of samples." alias="true"/>
+        <keyword name="DetectChange" link="discrete/DetectChange.html" description="Outputs 1 on any step where the input differs from the previous step."/>
+        <keyword name="block:DetectChange" link="discrete/DetectChange.html" description="Outputs 1 on any step where the input differs from the previous step." alias="true"/>
+        <keyword name="DetectDecrease" link="discrete/DetectDecrease.html" description="Outputs 1 when the input strictly decreases from the previous step."/>
+        <keyword name="block:DetectDecrease" link="discrete/DetectDecrease.html" description="Outputs 1 when the input strictly decreases from the previous step." alias="true"/>
+        <keyword name="DetectFallNegative" link="discrete/DetectFallNegative.html" description="Outputs 1 on the step where the input crosses from &gt;= 0 to &lt; 0."/>
+        <keyword name="block:DetectFallNegative" link="discrete/DetectFallNegative.html" description="Outputs 1 on the step where the input crosses from &gt;= 0 to &lt; 0." alias="true"/>
+        <keyword name="DetectIncrease" link="discrete/DetectIncrease.html" description="Outputs 1 when the input strictly increases from the previous step."/>
+        <keyword name="block:DetectIncrease" link="discrete/DetectIncrease.html" description="Outputs 1 when the input strictly increases from the previous step." alias="true"/>
+        <keyword name="DetectRisePositive" link="discrete/DetectRisePositive.html" description="Outputs 1 on the step where the input crosses from &lt;= 0 to &gt; 0."/>
+        <keyword name="block:DetectRisePositive" link="discrete/DetectRisePositive.html" description="Outputs 1 on the step where the input crosses from &lt;= 0 to &gt; 0." alias="true"/>
+        <keyword name="Difference" link="discrete/Difference.html" description="Outputs the difference from the previous input."/>
+        <keyword name="block:Difference" link="discrete/Difference.html" description="Outputs the difference from the previous input." alias="true"/>
+        <keyword name="DiscreteDerivative" link="discrete/DiscreteDerivative.html" description="Discrete-time derivative: y(k) = K u(k)/Ts - K u(k-1)/Ts."/>
+        <keyword name="block:DiscreteDerivative" link="discrete/DiscreteDerivative.html" description="Discrete-time derivative: y(k) = K u(k)/Ts - K u(k-1)/Ts." alias="true"/>
+        <keyword name="DiscreteFilter" link="discrete/DiscreteFilter.html" description="Discrete filter with numerator and denominator in ascending powers of z^-1."/>
+        <keyword name="block:DiscreteFilter" link="discrete/DiscreteFilter.html" description="Discrete filter with numerator and denominator in ascending powers of z^-1." alias="true"/>
+        <keyword name="DiscreteFir" link="discrete/DiscreteFir.html" description="Finite impulse response filter: y(k) = h0 u(k) + h1 u(k-1) + ... + hn u(k-n)."/>
+        <keyword name="block:DiscreteFir" link="discrete/DiscreteFir.html" description="Finite impulse response filter: y(k) = h0 u(k) + h1 u(k-1) + ... + hn u(k-n)." alias="true"/>
+        <keyword name="DiscreteIntegrator" link="discrete/DiscreteIntegrator.html" description="Integrates or accumulates a signal in discrete time."/>
+        <keyword name="block:DiscreteIntegrator" link="discrete/DiscreteIntegrator.html" description="Integrates or accumulates a signal in discrete time." alias="true"/>
+        <keyword name="DiscreteStateSpace" link="discrete/DiscreteStateSpace.html" description="Implements a scalar discrete state-space model."/>
+        <keyword name="block:DiscreteStateSpace" link="discrete/DiscreteStateSpace.html" description="Implements a scalar discrete state-space model." alias="true"/>
+        <keyword name="DiscreteTransferFcn" link="discrete/DiscreteTransferFcn.html" description="Implements a discrete transfer function."/>
+        <keyword name="block:DiscreteTransferFcn" link="discrete/DiscreteTransferFcn.html" description="Implements a discrete transfer function." alias="true"/>
+        <keyword name="DiscreteZeroPole" link="discrete/DiscreteZeroPole.html" description="Discrete transfer function given by its zeros, poles and gain."/>
+        <keyword name="block:DiscreteZeroPole" link="discrete/DiscreteZeroPole.html" description="Discrete transfer function given by its zeros, poles and gain." alias="true"/>
+        <keyword name="Memory" link="discrete/Memory.html" description="Outputs its input from the previous major step."/>
+        <keyword name="block:Memory" link="discrete/Memory.html" description="Outputs its input from the previous major step." alias="true"/>
+        <keyword name="RateTransition" link="discrete/RateTransition.html" description="Resamples a signal at its own sample time (zero-order hold)."/>
+        <keyword name="block:RateTransition" link="discrete/RateTransition.html" description="Resamples a signal at its own sample time (zero-order hold)." alias="true"/>
+        <keyword name="TappedDelayLine" link="discrete/TappedDelayLine.html" description="Outputs the last N samples of a scalar signal as a vector."/>
+        <keyword name="block:TappedDelayLine" link="discrete/TappedDelayLine.html" description="Outputs the last N samples of a scalar signal as a vector." alias="true"/>
+        <keyword name="UnitDelay" link="discrete/UnitDelay.html" description="Delays the input by one update."/>
+        <keyword name="block:UnitDelay" link="discrete/UnitDelay.html" description="Delays the input by one update." alias="true"/>
+        <keyword name="ZeroOrderHold" link="discrete/ZeroOrderHold.html" description="Samples an input and holds the last sampled value."/>
+        <keyword name="block:ZeroOrderHold" link="discrete/ZeroOrderHold.html" description="Samples an input and holds the last sampled value." alias="true"/>
         <keyword name="foh" link="discrete/foh.html" description="First-order hold for sampled input values."/>
         <keyword name="block:foh" link="discrete/foh.html" description="First-order hold for sampled input values." alias="true"/>
-        <keyword name="rateTransition" link="discrete/rateTransition.html" description="Resamples a signal at its own sample time (zero-order hold)."/>
-        <keyword name="block:rateTransition" link="discrete/rateTransition.html" description="Resamples a signal at its own sample time (zero-order hold)." alias="true"/>
-        <keyword name="risingEdge" link="discrete/risingEdge.html" description="Outputs 1 on the step where the input crosses from &lt;= 0 to &gt; 0."/>
-        <keyword name="block:risingEdge" link="discrete/risingEdge.html" description="Outputs 1 on the step where the input crosses from &lt;= 0 to &gt; 0." alias="true"/>
-        <keyword name="unitDelay" link="discrete/unitDelay.html" description="Delays the input by one update."/>
-        <keyword name="block:unitDelay" link="discrete/unitDelay.html" description="Delays the input by one update." alias="true"/>
-        <keyword name="zoh" link="discrete/zoh.html" description="Samples an input and holds the last sampled value."/>
-        <keyword name="block:zoh" link="discrete/zoh.html" description="Samples an input and holds the last sampled value." alias="true"/>
       </section>
       <section name="FMI and Modelica blocks">
         <chapter_description>
@@ -410,141 +427,127 @@
         <chapter_description>
     <p>Boolean and comparison blocks for numeric signals.</p>
   </chapter_description>
-        <keyword name="and" link="logic/and.html" description="Outputs the logical AND of two inputs."/>
-        <keyword name="block:and" link="logic/and.html" description="Outputs the logical AND of two inputs." alias="true"/>
-        <keyword name="bitClear" link="logic/bitClear.html" description="Clears the bit at position BitIndex of the integer input to 0."/>
-        <keyword name="block:bitClear" link="logic/bitClear.html" description="Clears the bit at position BitIndex of the integer input to 0." alias="true"/>
-        <keyword name="bitSet" link="logic/bitSet.html" description="Sets the bit at position BitIndex of the integer input to 1."/>
-        <keyword name="block:bitSet" link="logic/bitSet.html" description="Sets the bit at position BitIndex of the integer input to 1." alias="true"/>
-        <keyword name="bitwiseOperator" link="logic/bitwiseOperator.html" description="Bit-wise AND/OR/XOR/NAND/NOR/NOT of the input against a constant BitMask."/>
-        <keyword name="block:bitwiseOperator" link="logic/bitwiseOperator.html" description="Bit-wise AND/OR/XOR/NAND/NOR/NOT of the input against a constant BitMask." alias="true"/>
-        <keyword name="combinatorialLogic" link="logic/combinatorialLogic.html" description="Truth-table lookup: an N-bit input vector indexes a 2^N-entry TruthTable."/>
-        <keyword name="block:combinatorialLogic" link="logic/combinatorialLogic.html" description="Truth-table lookup: an N-bit input vector indexes a 2^N-entry TruthTable." alias="true"/>
-        <keyword name="compareToConstant" link="logic/compareToConstant.html" description="Compares one input to a constant threshold."/>
-        <keyword name="block:compareToConstant" link="logic/compareToConstant.html" description="Compares one input to a constant threshold." alias="true"/>
-        <keyword name="compareToZero" link="logic/compareToZero.html" description="Compares one input to zero."/>
-        <keyword name="block:compareToZero" link="logic/compareToZero.html" description="Compares one input to zero." alias="true"/>
-        <keyword name="extractBits" link="logic/extractBits.html" description="Extracts NumBitsToExtract bits starting at StartBit, right-aligned."/>
-        <keyword name="block:extractBits" link="logic/extractBits.html" description="Extracts NumBitsToExtract bits starting at StartBit, right-aligned." alias="true"/>
-        <keyword name="if" link="logic/if.html" description="Selects an action output from a boolean expression over the inputs."/>
-        <keyword name="block:if" link="logic/if.html" description="Selects an action output from a boolean expression over the inputs." alias="true"/>
-        <keyword name="intervalTest" link="logic/intervalTest.html" description="Outputs 1 when the input lies within [LowerLimit, UpperLimit], else 0."/>
-        <keyword name="block:intervalTest" link="logic/intervalTest.html" description="Outputs 1 when the input lies within [LowerLimit, UpperLimit], else 0." alias="true"/>
-        <keyword name="intervalTestDynamic" link="logic/intervalTestDynamic.html" description="Like intervalTest but the bounds come from input ports (lo, u, up)."/>
-        <keyword name="block:intervalTestDynamic" link="logic/intervalTestDynamic.html" description="Like intervalTest but the bounds come from input ports (lo, u, up)." alias="true"/>
-        <keyword name="logicalOperator" link="logic/logicalOperator.html" description="Configurable logical AND/OR/NAND/NOR/XOR/XNOR/NOT of the inputs."/>
-        <keyword name="block:logicalOperator" link="logic/logicalOperator.html" description="Configurable logical AND/OR/NAND/NOR/XOR/XNOR/NOT of the inputs." alias="true"/>
-        <keyword name="not" link="logic/not.html" description="Outputs the logical negation of one input."/>
-        <keyword name="block:not" link="logic/not.html" description="Outputs the logical negation of one input." alias="true"/>
-        <keyword name="or" link="logic/or.html" description="Outputs the logical OR of two inputs."/>
-        <keyword name="block:or" link="logic/or.html" description="Outputs the logical OR of two inputs." alias="true"/>
-        <keyword name="relationalOperator" link="logic/relationalOperator.html" description="Compares two input signals."/>
-        <keyword name="block:relationalOperator" link="logic/relationalOperator.html" description="Compares two input signals." alias="true"/>
-        <keyword name="shiftArithmetic" link="logic/shiftArithmetic.html" description="Arithmetic bit shift left/right by ShiftNumber (signed 64-bit)."/>
-        <keyword name="block:shiftArithmetic" link="logic/shiftArithmetic.html" description="Arithmetic bit shift left/right by ShiftNumber (signed 64-bit)." alias="true"/>
-        <keyword name="switchCase" link="logic/switchCase.html" description="Routes an integer control to one of several action outputs."/>
-        <keyword name="block:switchCase" link="logic/switchCase.html" description="Routes an integer control to one of several action outputs." alias="true"/>
-        <keyword name="xor" link="logic/xor.html" description="Outputs the logical exclusive OR of two inputs."/>
-        <keyword name="block:xor" link="logic/xor.html" description="Outputs the logical exclusive OR of two inputs." alias="true"/>
+        <keyword name="ArithShift" link="logic/ArithShift.html" description="Arithmetic bit shift left/right by ShiftNumber (signed 64-bit)."/>
+        <keyword name="block:ArithShift" link="logic/ArithShift.html" description="Arithmetic bit shift left/right by ShiftNumber (signed 64-bit)." alias="true"/>
+        <keyword name="BitClear" link="logic/BitClear.html" description="Clears the bit at position BitIndex of the integer input to 0."/>
+        <keyword name="block:BitClear" link="logic/BitClear.html" description="Clears the bit at position BitIndex of the integer input to 0." alias="true"/>
+        <keyword name="BitSet" link="logic/BitSet.html" description="Sets the bit at position BitIndex of the integer input to 1."/>
+        <keyword name="block:BitSet" link="logic/BitSet.html" description="Sets the bit at position BitIndex of the integer input to 1." alias="true"/>
+        <keyword name="BitwiseOperator" link="logic/BitwiseOperator.html" description="Bit-wise AND/OR/XOR/NAND/NOR/NOT of the input against a constant BitMask."/>
+        <keyword name="block:BitwiseOperator" link="logic/BitwiseOperator.html" description="Bit-wise AND/OR/XOR/NAND/NOR/NOT of the input against a constant BitMask." alias="true"/>
+        <keyword name="CombinatorialLogic" link="logic/CombinatorialLogic.html" description="Truth-table lookup: an N-bit input vector indexes a 2^N-entry TruthTable."/>
+        <keyword name="block:CombinatorialLogic" link="logic/CombinatorialLogic.html" description="Truth-table lookup: an N-bit input vector indexes a 2^N-entry TruthTable." alias="true"/>
+        <keyword name="CompareToConstant" link="logic/CompareToConstant.html" description="Compares one input to a constant."/>
+        <keyword name="block:CompareToConstant" link="logic/CompareToConstant.html" description="Compares one input to a constant." alias="true"/>
+        <keyword name="CompareToZero" link="logic/CompareToZero.html" description="Compares one input to zero."/>
+        <keyword name="block:CompareToZero" link="logic/CompareToZero.html" description="Compares one input to zero." alias="true"/>
+        <keyword name="ExtractBits" link="logic/ExtractBits.html" description="Extracts NumBitsToExtract bits starting at StartBit, right-aligned."/>
+        <keyword name="block:ExtractBits" link="logic/ExtractBits.html" description="Extracts NumBitsToExtract bits starting at StartBit, right-aligned." alias="true"/>
+        <keyword name="If" link="logic/If.html" description="Selects an action output from a boolean expression over the inputs."/>
+        <keyword name="block:If" link="logic/If.html" description="Selects an action output from a boolean expression over the inputs." alias="true"/>
+        <keyword name="IntervalTest" link="logic/IntervalTest.html" description="Outputs 1 when the input lies within [LowerLimit, UpperLimit], else 0."/>
+        <keyword name="block:IntervalTest" link="logic/IntervalTest.html" description="Outputs 1 when the input lies within [LowerLimit, UpperLimit], else 0." alias="true"/>
+        <keyword name="IntervalTestDynamic" link="logic/IntervalTestDynamic.html" description="Like IntervalTest but the bounds come from input ports (lo, u, up)."/>
+        <keyword name="block:IntervalTestDynamic" link="logic/IntervalTestDynamic.html" description="Like IntervalTest but the bounds come from input ports (lo, u, up)." alias="true"/>
+        <keyword name="Logic" link="logic/Logic.html" description="Configurable logical AND/OR/NAND/NOR/XOR/NXOR/NOT of the inputs."/>
+        <keyword name="block:Logic" link="logic/Logic.html" description="Configurable logical AND/OR/NAND/NOR/XOR/NXOR/NOT of the inputs." alias="true"/>
+        <keyword name="RelationalOperator" link="logic/RelationalOperator.html" description="Compares two input signals."/>
+        <keyword name="block:RelationalOperator" link="logic/RelationalOperator.html" description="Compares two input signals." alias="true"/>
+        <keyword name="SwitchCase" link="logic/SwitchCase.html" description="Routes an integer control to one of several action outputs."/>
+        <keyword name="block:SwitchCase" link="logic/SwitchCase.html" description="Routes an integer control to one of several action outputs." alias="true"/>
       </section>
       <section name="Lookup Tables">
         <chapter_description>
     <p>Interpolated and direct lookup-table blocks (1-D, 2-D, n-D and direct).</p>
   </chapter_description>
-        <keyword name="directLookup" link="lookup/directLookup.html" description="Direct (n-D) lookup table without interpolation."/>
-        <keyword name="block:directLookup" link="lookup/directLookup.html" description="Direct (n-D) lookup table without interpolation." alias="true"/>
-        <keyword name="interpolationPrelookup" link="lookup/interpolationPrelookup.html" description="Interpolates a static Table from a prelookup [k, f] pair."/>
-        <keyword name="block:interpolationPrelookup" link="lookup/interpolationPrelookup.html" description="Interpolates a static Table from a prelookup [k, f] pair." alias="true"/>
-        <keyword name="lookup1D" link="lookup/lookup1D.html" description="1-D interpolated lookup table."/>
-        <keyword name="block:lookup1D" link="lookup/lookup1D.html" description="1-D interpolated lookup table." alias="true"/>
-        <keyword name="lookup2D" link="lookup/lookup2D.html" description="2-D interpolated lookup table."/>
-        <keyword name="block:lookup2D" link="lookup/lookup2D.html" description="2-D interpolated lookup table." alias="true"/>
-        <keyword name="lookupDynamic" link="lookup/lookupDynamic.html" description="1-D interpolated lookup with breakpoints and table taken from input ports."/>
-        <keyword name="block:lookupDynamic" link="lookup/lookupDynamic.html" description="1-D interpolated lookup with breakpoints and table taken from input ports." alias="true"/>
-        <keyword name="lookupND" link="lookup/lookupND.html" description="n-D interpolated lookup table."/>
-        <keyword name="block:lookupND" link="lookup/lookupND.html" description="n-D interpolated lookup table." alias="true"/>
-        <keyword name="prelookup" link="lookup/prelookup.html" description="Computes the interval index k and fraction f for a shared breakpoint search."/>
-        <keyword name="block:prelookup" link="lookup/prelookup.html" description="Computes the interval index k and fraction f for a shared breakpoint search." alias="true"/>
+        <keyword name="Interpolation_n-D" link="lookup/Interpolation_n-D.html" description="Interpolates a static Table from a PreLookup [k, f] pair."/>
+        <keyword name="block:Interpolation_n-D" link="lookup/Interpolation_n-D.html" description="Interpolates a static Table from a PreLookup [k, f] pair." alias="true"/>
+        <keyword name="LookupNDDirect" link="lookup/LookupNDDirect.html" description="Direct (n-D) lookup table without interpolation."/>
+        <keyword name="block:LookupNDDirect" link="lookup/LookupNDDirect.html" description="Direct (n-D) lookup table without interpolation." alias="true"/>
+        <keyword name="LookupTableDynamic" link="lookup/LookupTableDynamic.html" description="1-D interpolated lookup with breakpoints and table taken from input ports."/>
+        <keyword name="block:LookupTableDynamic" link="lookup/LookupTableDynamic.html" description="1-D interpolated lookup with breakpoints and table taken from input ports." alias="true"/>
+        <keyword name="Lookup_n-D" link="lookup/Lookup_n-D.html" description="n-D lookup table: interpolation of a static table at one coordinate per dimension."/>
+        <keyword name="block:Lookup_n-D" link="lookup/Lookup_n-D.html" description="n-D lookup table: interpolation of a static table at one coordinate per dimension." alias="true"/>
+        <keyword name="PreLookup" link="lookup/PreLookup.html" description="Computes the interval index k and fraction f for a shared breakpoint search."/>
+        <keyword name="block:PreLookup" link="lookup/PreLookup.html" description="Computes the interval index k and fraction f for a shared breakpoint search." alias="true"/>
       </section>
       <section name="Math blocks">
         <chapter_description>
     <p>Algebraic scalar math operations.</p>
   </chapter_description>
-        <keyword name="abs" link="math/abs.html" description="Outputs the absolute value of its input."/>
-        <keyword name="block:abs" link="math/abs.html" description="Outputs the absolute value of its input." alias="true"/>
-        <keyword name="atan2" link="math/atan2.html" description="Four-quadrant arctangent of the two inputs."/>
-        <keyword name="block:atan2" link="math/atan2.html" description="Four-quadrant arctangent of the two inputs." alias="true"/>
-        <keyword name="bias" link="math/bias.html" description="Adds a constant bias to the input."/>
-        <keyword name="block:bias" link="math/bias.html" description="Adds a constant bias to the input." alias="true"/>
-        <keyword name="complexToMagnitudeAngle" link="math/complexToMagnitudeAngle.html" description="Outputs the magnitude and angle of a complex signal."/>
-        <keyword name="block:complexToMagnitudeAngle" link="math/complexToMagnitudeAngle.html" description="Outputs the magnitude and angle of a complex signal." alias="true"/>
-        <keyword name="complexToRealImag" link="math/complexToRealImag.html" description="Splits a complex signal into real and imaginary outputs."/>
-        <keyword name="block:complexToRealImag" link="math/complexToRealImag.html" description="Splits a complex signal into real and imaginary outputs." alias="true"/>
-        <keyword name="conjugate" link="math/conjugate.html" description="Complex conjugate of the input signal."/>
-        <keyword name="block:conjugate" link="math/conjugate.html" description="Complex conjugate of the input signal." alias="true"/>
+        <keyword name="Abs" link="math/Abs.html" description="Outputs the absolute value of its input."/>
+        <keyword name="block:Abs" link="math/Abs.html" description="Outputs the absolute value of its input." alias="true"/>
+        <keyword name="Bias" link="math/Bias.html" description="Adds a constant bias to the input."/>
+        <keyword name="block:Bias" link="math/Bias.html" description="Adds a constant bias to the input." alias="true"/>
+        <keyword name="Cart2Polar" link="math/Cart2Polar.html" description="Converts Cartesian coordinates to polar coordinates."/>
+        <keyword name="block:Cart2Polar" link="math/Cart2Polar.html" description="Converts Cartesian coordinates to polar coordinates." alias="true"/>
+        <keyword name="ComplexToMagnitudeAngle" link="math/ComplexToMagnitudeAngle.html" description="Outputs the magnitude and angle of a complex signal."/>
+        <keyword name="block:ComplexToMagnitudeAngle" link="math/ComplexToMagnitudeAngle.html" description="Outputs the magnitude and angle of a complex signal." alias="true"/>
+        <keyword name="ComplexToRealImag" link="math/ComplexToRealImag.html" description="Splits a complex signal into real and imaginary outputs."/>
+        <keyword name="block:ComplexToRealImag" link="math/ComplexToRealImag.html" description="Splits a complex signal into real and imaginary outputs." alias="true"/>
+        <keyword name="DotProduct" link="math/DotProduct.html" description="Dot product of two vector inputs."/>
+        <keyword name="block:DotProduct" link="math/DotProduct.html" description="Dot product of two vector inputs." alias="true"/>
+        <keyword name="Gain" link="math/Gain.html" description="Multiplies the input by a scalar or vector gain, element by element."/>
+        <keyword name="block:Gain" link="math/Gain.html" description="Multiplies the input by a scalar or vector gain, element by element." alias="true"/>
+        <keyword name="MagnitudeAngleToComplex" link="math/MagnitudeAngleToComplex.html" description="Builds a complex signal from magnitude and angle inputs."/>
+        <keyword name="block:MagnitudeAngleToComplex" link="math/MagnitudeAngleToComplex.html" description="Builds a complex signal from magnitude and angle inputs." alias="true"/>
+        <keyword name="Math" link="math/Math.html" description="Mathematical function of the input."/>
+        <keyword name="block:Math" link="math/Math.html" description="Mathematical function of the input." alias="true"/>
+        <keyword name="MinMax" link="math/MinMax.html" description="Minimum or maximum of the inputs, or of the elements of one input."/>
+        <keyword name="block:MinMax" link="math/MinMax.html" description="Minimum or maximum of the inputs, or of the elements of one input." alias="true"/>
+        <keyword name="Polar2Cart" link="math/Polar2Cart.html" description="Converts polar coordinates to Cartesian coordinates."/>
+        <keyword name="block:Polar2Cart" link="math/Polar2Cart.html" description="Converts polar coordinates to Cartesian coordinates." alias="true"/>
+        <keyword name="Polyval" link="math/Polyval.html" description="Evaluates a polynomial with constant Coefficients (highest power first)."/>
+        <keyword name="block:Polyval" link="math/Polyval.html" description="Evaluates a polynomial with constant Coefficients (highest power first)." alias="true"/>
+        <keyword name="Product" link="math/Product.html" description="Multiplies connected inputs."/>
+        <keyword name="block:Product" link="math/Product.html" description="Multiplies connected inputs." alias="true"/>
+        <keyword name="RealImagToComplex" link="math/RealImagToComplex.html" description="Builds a complex signal from real and imaginary inputs."/>
+        <keyword name="block:RealImagToComplex" link="math/RealImagToComplex.html" description="Builds a complex signal from real and imaginary inputs." alias="true"/>
+        <keyword name="Rounding" link="math/Rounding.html" description="Rounds the input to an integer value."/>
+        <keyword name="block:Rounding" link="math/Rounding.html" description="Rounds the input to an integer value." alias="true"/>
+        <keyword name="Signum" link="math/Signum.html" description="Signum of the input (-1, 0 or +1)."/>
+        <keyword name="block:Signum" link="math/Signum.html" description="Signum of the input (-1, 0 or +1)." alias="true"/>
+        <keyword name="Sqrt" link="math/Sqrt.html" description="Square-root family of the input."/>
+        <keyword name="block:Sqrt" link="math/Sqrt.html" description="Square-root family of the input." alias="true"/>
+        <keyword name="Sum" link="math/Sum.html" description="Adds connected inputs with configurable signs."/>
+        <keyword name="block:Sum" link="math/Sum.html" description="Adds connected inputs with configurable signs." alias="true"/>
+        <keyword name="Trigonometry" link="math/Trigonometry.html" description="Trigonometric function of the input."/>
+        <keyword name="block:Trigonometry" link="math/Trigonometry.html" description="Trigonometric function of the input." alias="true"/>
+        <keyword name="UnaryMinus" link="math/UnaryMinus.html" description="Negates the input signal."/>
+        <keyword name="block:UnaryMinus" link="math/UnaryMinus.html" description="Negates the input signal." alias="true"/>
+        <keyword name="UnitConversion" link="math/UnitConversion.html" description="Converts a signal from one unit to another."/>
+        <keyword name="block:UnitConversion" link="math/UnitConversion.html" description="Converts a signal from one unit to another." alias="true"/>
+        <keyword name="WrapToZero" link="math/WrapToZero.html" description="Outputs 0 when the input reaches Threshold, else passes it through."/>
+        <keyword name="block:WrapToZero" link="math/WrapToZero.html" description="Outputs 0 when the input reaches Threshold, else passes it through." alias="true"/>
         <keyword name="crossProduct" link="math/crossProduct.html" description="Cross product of two 3-element vectors."/>
         <keyword name="block:crossProduct" link="math/crossProduct.html" description="Cross product of two 3-element vectors." alias="true"/>
-        <keyword name="divide" link="math/divide.html" description="Divides input 1 by input 2."/>
-        <keyword name="block:divide" link="math/divide.html" description="Divides input 1 by input 2." alias="true"/>
-        <keyword name="dotProduct" link="math/dotProduct.html" description="Dot product of two vector inputs."/>
-        <keyword name="block:dotProduct" link="math/dotProduct.html" description="Dot product of two vector inputs." alias="true"/>
-        <keyword name="gain" link="math/gain.html" description="Multiplies the input by a scalar gain."/>
-        <keyword name="block:gain" link="math/gain.html" description="Multiplies the input by a scalar gain." alias="true"/>
-        <keyword name="magnitudeAngleToComplex" link="math/magnitudeAngleToComplex.html" description="Builds a complex signal from magnitude and angle inputs."/>
-        <keyword name="block:magnitudeAngleToComplex" link="math/magnitudeAngleToComplex.html" description="Builds a complex signal from magnitude and angle inputs." alias="true"/>
-        <keyword name="mathFunction" link="math/mathFunction.html" description="Mathematical function of the input."/>
-        <keyword name="block:mathFunction" link="math/mathFunction.html" description="Mathematical function of the input." alias="true"/>
-        <keyword name="matmul" link="math/matmul.html" description="Multiplies two matrix signals or applies element-wise multiplication."/>
-        <keyword name="block:matmul" link="math/matmul.html" description="Multiplies two matrix signals or applies element-wise multiplication." alias="true"/>
-        <keyword name="max" link="math/max.html" description="Outputs the maximum of two inputs."/>
-        <keyword name="block:max" link="math/max.html" description="Outputs the maximum of two inputs." alias="true"/>
-        <keyword name="min" link="math/min.html" description="Outputs the minimum of two inputs."/>
-        <keyword name="block:min" link="math/min.html" description="Outputs the minimum of two inputs." alias="true"/>
-        <keyword name="mult" link="math/mult.html" description="Multiplies connected inputs."/>
-        <keyword name="block:mult" link="math/mult.html" description="Multiplies connected inputs." alias="true"/>
-        <keyword name="negate" link="math/negate.html" description="Negates the input signal."/>
-        <keyword name="block:negate" link="math/negate.html" description="Negates the input signal." alias="true"/>
-        <keyword name="polynomial" link="math/polynomial.html" description="Evaluates a polynomial with constant Coefficients (highest power first)."/>
-        <keyword name="block:polynomial" link="math/polynomial.html" description="Evaluates a polynomial with constant Coefficients (highest power first)." alias="true"/>
-        <keyword name="productOfElements" link="math/productOfElements.html" description="Product of the elements of a vector input."/>
-        <keyword name="block:productOfElements" link="math/productOfElements.html" description="Product of the elements of a vector input." alias="true"/>
-        <keyword name="realImagToComplex" link="math/realImagToComplex.html" description="Builds a complex signal from real and imaginary inputs."/>
-        <keyword name="block:realImagToComplex" link="math/realImagToComplex.html" description="Builds a complex signal from real and imaginary inputs." alias="true"/>
-        <keyword name="roundingFunction" link="math/roundingFunction.html" description="Rounds the input to an integer value."/>
-        <keyword name="block:roundingFunction" link="math/roundingFunction.html" description="Rounds the input to an integer value." alias="true"/>
-        <keyword name="sign" link="math/sign.html" description="Signum of the input (-1, 0 or +1)."/>
-        <keyword name="block:sign" link="math/sign.html" description="Signum of the input (-1, 0 or +1)." alias="true"/>
-        <keyword name="sqrt" link="math/sqrt.html" description="Square-root family of the input."/>
-        <keyword name="block:sqrt" link="math/sqrt.html" description="Square-root family of the input." alias="true"/>
-        <keyword name="sum" link="math/sum.html" description="Adds connected inputs with configurable signs."/>
-        <keyword name="block:sum" link="math/sum.html" description="Adds connected inputs with configurable signs." alias="true"/>
-        <keyword name="sumElements" link="math/sumElements.html" description="Sum of the elements of a vector input."/>
-        <keyword name="block:sumElements" link="math/sumElements.html" description="Sum of the elements of a vector input." alias="true"/>
-        <keyword name="trigFunction" link="math/trigFunction.html" description="Trigonometric function of the input."/>
-        <keyword name="block:trigFunction" link="math/trigFunction.html" description="Trigonometric function of the input." alias="true"/>
-        <keyword name="wrapToZero" link="math/wrapToZero.html" description="Outputs 0 when the input reaches Threshold, else passes it through."/>
-        <keyword name="block:wrapToZero" link="math/wrapToZero.html" description="Outputs 0 when the input reaches Threshold, else passes it through." alias="true"/>
       </section>
       <section name="Nonlinear blocks">
         <chapter_description>
     <p>Blocks with saturation, thresholds, hysteresis, or rate limits.</p>
   </chapter_description>
-        <keyword name="backlash" link="nonlinear/backlash.html" description="Models backlash with a dead band around the previous output."/>
-        <keyword name="block:backlash" link="nonlinear/backlash.html" description="Models backlash with a dead band around the previous output." alias="true"/>
-        <keyword name="coulombViscousFriction" link="nonlinear/coulombViscousFriction.html" description="Static friction: viscous term Gain*u plus signed Coulomb term Offset*sign(u)."/>
-        <keyword name="block:coulombViscousFriction" link="nonlinear/coulombViscousFriction.html" description="Static friction: viscous term Gain*u plus signed Coulomb term Offset*sign(u)." alias="true"/>
-        <keyword name="deadZone" link="nonlinear/deadZone.html" description="Suppresses values inside a dead zone."/>
-        <keyword name="block:deadZone" link="nonlinear/deadZone.html" description="Suppresses values inside a dead zone." alias="true"/>
-        <keyword name="hitCrossing" link="nonlinear/hitCrossing.html" description="Outputs 1 on the step where the input crosses HitCrossingOffset."/>
-        <keyword name="block:hitCrossing" link="nonlinear/hitCrossing.html" description="Outputs 1 on the step where the input crosses HitCrossingOffset." alias="true"/>
-        <keyword name="hysteresis" link="nonlinear/hysteresis.html" description="Relay: latching two-threshold switch (uHigh, uLow, yHigh, yLow)."/>
-        <keyword name="block:hysteresis" link="nonlinear/hysteresis.html" description="Relay: latching two-threshold switch (uHigh, uLow, yHigh, yLow)." alias="true"/>
-        <keyword name="quantizer" link="nonlinear/quantizer.html" description="Rounds the input to the nearest interval."/>
-        <keyword name="block:quantizer" link="nonlinear/quantizer.html" description="Rounds the input to the nearest interval." alias="true"/>
-        <keyword name="rate" link="nonlinear/rate.html" description="Limits rising and falling signal rates."/>
-        <keyword name="block:rate" link="nonlinear/rate.html" description="Limits rising and falling signal rates." alias="true"/>
-        <keyword name="saturation" link="nonlinear/saturation.html" description="Clamps the input between min and max."/>
-        <keyword name="block:saturation" link="nonlinear/saturation.html" description="Clamps the input between min and max." alias="true"/>
+        <keyword name="Backlash" link="nonlinear/Backlash.html" description="Models backlash with a dead band around the previous output."/>
+        <keyword name="block:Backlash" link="nonlinear/Backlash.html" description="Models backlash with a dead band around the previous output." alias="true"/>
+        <keyword name="CoulombicandViscousFriction" link="nonlinear/CoulombicandViscousFriction.html" description="Static friction: viscous term Gain*u plus signed Coulomb term Offset*sign(u)."/>
+        <keyword name="block:CoulombicandViscousFriction" link="nonlinear/CoulombicandViscousFriction.html" description="Static friction: viscous term Gain*u plus signed Coulomb term Offset*sign(u)." alias="true"/>
+        <keyword name="DeadZone" link="nonlinear/DeadZone.html" description="Suppresses values inside a dead zone."/>
+        <keyword name="block:DeadZone" link="nonlinear/DeadZone.html" description="Suppresses values inside a dead zone." alias="true"/>
+        <keyword name="DeadZoneDynamic" link="nonlinear/DeadZoneDynamic.html" description="Zero output inside a zone given by two input signals."/>
+        <keyword name="block:DeadZoneDynamic" link="nonlinear/DeadZoneDynamic.html" description="Zero output inside a zone given by two input signals." alias="true"/>
+        <keyword name="HitCross" link="nonlinear/HitCross.html" description="Outputs 1 on the step where the input crosses HitCrossingOffset."/>
+        <keyword name="block:HitCross" link="nonlinear/HitCross.html" description="Outputs 1 on the step where the input crosses HitCrossingOffset." alias="true"/>
+        <keyword name="Quantizer" link="nonlinear/Quantizer.html" description="Rounds the input to the nearest interval."/>
+        <keyword name="block:Quantizer" link="nonlinear/Quantizer.html" description="Rounds the input to the nearest interval." alias="true"/>
+        <keyword name="RateLimiter" link="nonlinear/RateLimiter.html" description="Limits rising and falling signal rates."/>
+        <keyword name="block:RateLimiter" link="nonlinear/RateLimiter.html" description="Limits rising and falling signal rates." alias="true"/>
+        <keyword name="RateLimiterDynamic" link="nonlinear/RateLimiterDynamic.html" description="Limits the rising and falling rates of a signal to slopes given by two input signals."/>
+        <keyword name="block:RateLimiterDynamic" link="nonlinear/RateLimiterDynamic.html" description="Limits the rising and falling rates of a signal to slopes given by two input signals." alias="true"/>
+        <keyword name="Relay" link="nonlinear/Relay.html" description="Relay: latching two-threshold switch (OnSwitchValue, OffSwitchValue, OnOutputValue, OffOutputValue)."/>
+        <keyword name="block:Relay" link="nonlinear/Relay.html" description="Relay: latching two-threshold switch (OnSwitchValue, OffSwitchValue, OnOutputValue, OffOutputValue)." alias="true"/>
+        <keyword name="Saturate" link="nonlinear/Saturate.html" description="Clamps the input between LowerLimit and UpperLimit."/>
+        <keyword name="block:Saturate" link="nonlinear/Saturate.html" description="Clamps the input between LowerLimit and UpperLimit." alias="true"/>
+        <keyword name="SaturationDynamic" link="nonlinear/SaturationDynamic.html" description="Bounds a signal to limits given by two input signals."/>
+        <keyword name="block:SaturationDynamic" link="nonlinear/SaturationDynamic.html" description="Bounds a signal to limits given by two input signals." alias="true"/>
       </section>
       <section name="Native plugin development">
         <chapter_description>
@@ -557,20 +560,24 @@
         <chapter_description>
     <p>Blocks that consume, display, or name signals.</p>
   </chapter_description>
-        <keyword name="display" link="sink/display.html" description="Stores the latest input value for display."/>
-        <keyword name="block:display" link="sink/display.html" description="Stores the latest input value for display." alias="true"/>
-        <keyword name="fileSink" link="sink/fileSink.html" description="Represents a file output sink."/>
-        <keyword name="block:fileSink" link="sink/fileSink.html" description="Represents a file output sink." alias="true"/>
-        <keyword name="labelSink" link="sink/labelSink.html" description="Names an input signal for label routing."/>
-        <keyword name="block:labelSink" link="sink/labelSink.html" description="Names an input signal for label routing." alias="true"/>
-        <keyword name="scope" link="sink/scope.html" description="Stores time-series samples for display."/>
-        <keyword name="block:scope" link="sink/scope.html" description="Stores time-series samples for display." alias="true"/>
-        <keyword name="stopSimulation" link="sink/stopSimulation.html" description="Ends the run at the end of the step where its input first becomes nonzero."/>
-        <keyword name="block:stopSimulation" link="sink/stopSimulation.html" description="Ends the run at the end of the step where its input first becomes nonzero." alias="true"/>
-        <keyword name="terminator" link="sink/terminator.html" description="Consumes an intentionally unused signal."/>
-        <keyword name="block:terminator" link="sink/terminator.html" description="Consumes an intentionally unused signal." alias="true"/>
-        <keyword name="toWorkspace" link="sink/toWorkspace.html" description="Writes the input signal to a Nelson workspace variable."/>
-        <keyword name="block:toWorkspace" link="sink/toWorkspace.html" description="Writes the input signal to a Nelson workspace variable." alias="true"/>
+        <keyword name="Assertion" link="sink/Assertion.html" description="Checks that its input is nonzero at every step."/>
+        <keyword name="block:Assertion" link="sink/Assertion.html" description="Checks that its input is nonzero at every step." alias="true"/>
+        <keyword name="Display" link="sink/Display.html" description="Stores the latest input value for display."/>
+        <keyword name="block:Display" link="sink/Display.html" description="Stores the latest input value for display." alias="true"/>
+        <keyword name="Goto" link="sink/Goto.html" description="Sends its input signal to the From blocks with the same tag."/>
+        <keyword name="block:Goto" link="sink/Goto.html" description="Sends its input signal to the From blocks with the same tag." alias="true"/>
+        <keyword name="Outport" link="sink/Outport.html" description="Output port of a model or of a subsystem."/>
+        <keyword name="block:Outport" link="sink/Outport.html" description="Output port of a model or of a subsystem." alias="true"/>
+        <keyword name="Scope" link="sink/Scope.html" description="Stores time-series samples for display."/>
+        <keyword name="block:Scope" link="sink/Scope.html" description="Stores time-series samples for display." alias="true"/>
+        <keyword name="Stop" link="sink/Stop.html" description="Ends the run at the end of the step where its input first becomes nonzero."/>
+        <keyword name="block:Stop" link="sink/Stop.html" description="Ends the run at the end of the step where its input first becomes nonzero." alias="true"/>
+        <keyword name="Terminator" link="sink/Terminator.html" description="Consumes an intentionally unused signal."/>
+        <keyword name="block:Terminator" link="sink/Terminator.html" description="Consumes an intentionally unused signal." alias="true"/>
+        <keyword name="ToFile" link="sink/ToFile.html" description="Represents a file output sink."/>
+        <keyword name="block:ToFile" link="sink/ToFile.html" description="Represents a file output sink." alias="true"/>
+        <keyword name="ToWorkspace" link="sink/ToWorkspace.html" description="Writes the input signal to a Nelson workspace variable."/>
+        <keyword name="block:ToWorkspace" link="sink/ToWorkspace.html" description="Writes the input signal to a Nelson workspace variable." alias="true"/>
         <keyword name="xyScope" link="sink/xyScope.html" description="Stores paired X/Y samples for display."/>
         <keyword name="block:xyScope" link="sink/xyScope.html" description="Stores paired X/Y samples for display." alias="true"/>
         <keyword name="xyzScope" link="sink/xyzScope.html" description="Stores X/Y/Z samples for 3D display."/>
@@ -580,49 +587,68 @@
         <chapter_description>
     <p>Blocks that generate signals from parameters, time, labels, or files.</p>
   </chapter_description>
-        <keyword name="chirp" link="source/chirp.html" description="Generates a sine chirp from f0 to f1."/>
-        <keyword name="block:chirp" link="source/chirp.html" description="Generates a sine chirp from f0 to f1." alias="true"/>
-        <keyword name="clock" link="source/clock.html" description="Outputs the current simulation time."/>
-        <keyword name="block:clock" link="source/clock.html" description="Outputs the current simulation time." alias="true"/>
-        <keyword name="constant" link="source/constant.html" description="Outputs a constant numeric value."/>
-        <keyword name="block:constant" link="source/constant.html" description="Outputs a constant numeric value." alias="true"/>
-        <keyword name="counterFreeRunning" link="source/counterFreeRunning.html" description="Free-running up-counter, wraps modulo 2^NumBits."/>
-        <keyword name="block:counterFreeRunning" link="source/counterFreeRunning.html" description="Free-running up-counter, wraps modulo 2^NumBits." alias="true"/>
-        <keyword name="counterLimited" link="source/counterLimited.html" description="Up-counter that wraps back to 0 once it reaches UpperLimit."/>
-        <keyword name="block:counterLimited" link="source/counterLimited.html" description="Up-counter that wraps back to 0 once it reaches UpperLimit." alias="true"/>
-        <keyword name="enumeratedConstant" link="source/enumeratedConstant.html" description="Outputs a fixed enumeration value (EnumClass documents it, Value is the number)."/>
-        <keyword name="block:enumeratedConstant" link="source/enumeratedConstant.html" description="Outputs a fixed enumeration value (EnumClass documents it, Value is the number)." alias="true"/>
-        <keyword name="fileSource" link="source/fileSource.html" description="Outputs values from preloaded times and values arrays."/>
-        <keyword name="block:fileSource" link="source/fileSource.html" description="Outputs values from preloaded times and values arrays." alias="true"/>
-        <keyword name="fromWorkspace" link="source/fromWorkspace.html" description="Reads a signal from a Nelson workspace variable."/>
-        <keyword name="block:fromWorkspace" link="source/fromWorkspace.html" description="Reads a signal from a Nelson workspace variable." alias="true"/>
+        <keyword name="Clock" link="source/Clock.html" description="Outputs the current simulation time."/>
+        <keyword name="block:Clock" link="source/Clock.html" description="Outputs the current simulation time." alias="true"/>
+        <keyword name="Constant" link="source/Constant.html" description="Outputs a constant numeric value."/>
+        <keyword name="block:Constant" link="source/Constant.html" description="Outputs a constant numeric value." alias="true"/>
+        <keyword name="CounterFree-Running" link="source/CounterFree-Running.html" description="Free-running up-counter, wraps modulo 2^NumBits."/>
+        <keyword name="block:CounterFree-Running" link="source/CounterFree-Running.html" description="Free-running up-counter, wraps modulo 2^NumBits." alias="true"/>
+        <keyword name="CounterLimited" link="source/CounterLimited.html" description="Up-counter that wraps back to 0 once it reaches UpperLimit."/>
+        <keyword name="block:CounterLimited" link="source/CounterLimited.html" description="Up-counter that wraps back to 0 once it reaches UpperLimit." alias="true"/>
+        <keyword name="DiscretePulseGenerator" link="source/DiscretePulseGenerator.html" description="Pulse Generator: a periodic pulse train (Amplitude, Period, Width, StartTime, Offset)."/>
+        <keyword name="block:DiscretePulseGenerator" link="source/DiscretePulseGenerator.html" description="Pulse Generator: a periodic pulse train (Amplitude, Period, Width, StartTime, Offset)." alias="true"/>
+        <keyword name="EnumeratedConstant" link="source/EnumeratedConstant.html" description="Outputs a fixed enumeration value (EnumClass documents it, Value is the number)."/>
+        <keyword name="block:EnumeratedConstant" link="source/EnumeratedConstant.html" description="Outputs a fixed enumeration value (EnumClass documents it, Value is the number)." alias="true"/>
+        <keyword name="From" link="source/From.html" description="Reads the signal of the Goto block with the same tag."/>
+        <keyword name="block:From" link="source/From.html" description="Reads the signal of the Goto block with the same tag." alias="true"/>
+        <keyword name="FromFile" link="source/FromFile.html" description="Outputs values from preloaded times and values arrays."/>
+        <keyword name="block:FromFile" link="source/FromFile.html" description="Outputs values from preloaded times and values arrays." alias="true"/>
+        <keyword name="FromWorkspace" link="source/FromWorkspace.html" description="Reads a signal from a Nelson workspace variable."/>
+        <keyword name="block:FromWorkspace" link="source/FromWorkspace.html" description="Reads a signal from a Nelson workspace variable." alias="true"/>
+        <keyword name="Inport" link="source/Inport.html" description="Input port of a model or of a subsystem."/>
+        <keyword name="block:Inport" link="source/Inport.html" description="Input port of a model or of a subsystem." alias="true"/>
+        <keyword name="Ramp" link="source/Ramp.html" description="Generates a ramp beginning at start."/>
+        <keyword name="block:Ramp" link="source/Ramp.html" description="Generates a ramp beginning at start." alias="true"/>
+        <keyword name="RepeatingSequenceInterpolated" link="source/RepeatingSequenceInterpolated.html" description="Periodic piecewise-linear source interpolating a (TimeValues, OutValues) table."/>
+        <keyword name="block:RepeatingSequenceInterpolated" link="source/RepeatingSequenceInterpolated.html" description="Periodic piecewise-linear source interpolating a (TimeValues, OutValues) table." alias="true"/>
+        <keyword name="RepeatingSequenceStair" link="source/RepeatingSequenceStair.html" description="Periodic staircase: one OutValues entry per sample, repeating."/>
+        <keyword name="block:RepeatingSequenceStair" link="source/RepeatingSequenceStair.html" description="Periodic staircase: one OutValues entry per sample, repeating." alias="true"/>
+        <keyword name="SignalGenerator" link="source/SignalGenerator.html" description="Configurable periodic source: sine, square or sawtooth (Amplitude, Frequency)."/>
+        <keyword name="block:SignalGenerator" link="source/SignalGenerator.html" description="Configurable periodic source: sine, square or sawtooth (Amplitude, Frequency)." alias="true"/>
+        <keyword name="Sin" link="source/Sin.html" description="Generates a sinusoidal signal."/>
+        <keyword name="block:Sin" link="source/Sin.html" description="Generates a sinusoidal signal." alias="true"/>
+        <keyword name="Step" link="source/Step.html" description="Steps from an initial value to a final value at a given time."/>
+        <keyword name="block:Step" link="source/Step.html" description="Steps from an initial value to a final value at a given time." alias="true"/>
+        <keyword name="UniformRandomNumber" link="source/UniformRandomNumber.html" description="Generates deterministic pseudo-random noise."/>
+        <keyword name="block:UniformRandomNumber" link="source/UniformRandomNumber.html" description="Generates deterministic pseudo-random noise." alias="true"/>
+        <keyword name="chirp" link="source/chirp.html" description="Generates a sine chirp from f1 to f2."/>
+        <keyword name="block:chirp" link="source/chirp.html" description="Generates a sine chirp from f1 to f2." alias="true"/>
         <keyword name="impulse" link="source/impulse.html" description="Outputs an impulse at a configured time."/>
         <keyword name="block:impulse" link="source/impulse.html" description="Outputs an impulse at a configured time." alias="true"/>
-        <keyword name="labelSource" link="source/labelSource.html" description="Reads a signal from a matching labelSink."/>
-        <keyword name="block:labelSource" link="source/labelSource.html" description="Reads a signal from a matching labelSink." alias="true"/>
-        <keyword name="noise" link="source/noise.html" description="Generates deterministic pseudo-random noise."/>
-        <keyword name="block:noise" link="source/noise.html" description="Generates deterministic pseudo-random noise." alias="true"/>
-        <keyword name="pulse" link="source/pulse.html" description="Pulse Generator: a periodic pulse train (Amplitude, Period, Width, StartTime, Offset)."/>
-        <keyword name="block:pulse" link="source/pulse.html" description="Pulse Generator: a periodic pulse train (Amplitude, Period, Width, StartTime, Offset)." alias="true"/>
-        <keyword name="ramp" link="source/ramp.html" description="Generates a ramp beginning at start."/>
-        <keyword name="block:ramp" link="source/ramp.html" description="Generates a ramp beginning at start." alias="true"/>
-        <keyword name="repeatingSequenceInterpolated" link="source/repeatingSequenceInterpolated.html" description="Periodic piecewise-linear source interpolating a (TimeValues, OutValues) table."/>
-        <keyword name="block:repeatingSequenceInterpolated" link="source/repeatingSequenceInterpolated.html" description="Periodic piecewise-linear source interpolating a (TimeValues, OutValues) table." alias="true"/>
-        <keyword name="repeatingSequenceStair" link="source/repeatingSequenceStair.html" description="Periodic staircase: one OutValues entry per sample, repeating."/>
-        <keyword name="block:repeatingSequenceStair" link="source/repeatingSequenceStair.html" description="Periodic staircase: one OutValues entry per sample, repeating." alias="true"/>
-        <keyword name="signalGenerator" link="source/signalGenerator.html" description="Configurable periodic source: sine, square or sawtooth (Amplitude, Frequency)."/>
-        <keyword name="block:signalGenerator" link="source/signalGenerator.html" description="Configurable periodic source: sine, square or sawtooth (Amplitude, Frequency)." alias="true"/>
-        <keyword name="sine" link="source/sine.html" description="Generates a sinusoidal signal."/>
-        <keyword name="block:sine" link="source/sine.html" description="Generates a sinusoidal signal." alias="true"/>
-        <keyword name="step" link="source/step.html" description="Generates a unit step at stepTime."/>
-        <keyword name="block:step" link="source/step.html" description="Generates a unit step at stepTime." alias="true"/>
+      </section>
+      <section name="String blocks">
+        <chapter_description>
+    <p>Blocks producing, combining, comparing and converting string signals.</p>
+  </chapter_description>
+        <keyword name="stringCompare" link="string/stringCompare.html" description="Compares two string signals."/>
+        <keyword name="block:stringCompare" link="string/stringCompare.html" description="Compares two string signals." alias="true"/>
+        <keyword name="stringConcatenate" link="string/stringConcatenate.html" description="Concatenates string signals."/>
+        <keyword name="block:stringConcatenate" link="string/stringConcatenate.html" description="Concatenates string signals." alias="true"/>
+        <keyword name="stringConstant" link="string/stringConstant.html" description="Outputs a constant string signal."/>
+        <keyword name="block:stringConstant" link="string/stringConstant.html" description="Outputs a constant string signal." alias="true"/>
+        <keyword name="stringLength" link="string/stringLength.html" description="Outputs the length of a string signal."/>
+        <keyword name="block:stringLength" link="string/stringLength.html" description="Outputs the length of a string signal." alias="true"/>
+        <keyword name="stringToDouble" link="string/stringToDouble.html" description="Converts a string signal to a double."/>
+        <keyword name="block:stringToDouble" link="string/stringToDouble.html" description="Converts a string signal to a double." alias="true"/>
+        <keyword name="toString" link="string/toString.html" description="Converts a number to a string signal."/>
+        <keyword name="block:toString" link="string/toString.html" description="Converts a number to a string signal." alias="true"/>
       </section>
       <section name="User-Defined Function blocks">
         <chapter_description>
     <p>Blocks that evaluate user-provided expressions or Nelson functions.</p>
   </chapter_description>
-        <keyword name="expression" link="userdefined/expression.html" description="Evaluates a restricted math expression of u during simulation and in generated code."/>
-        <keyword name="block:expression" link="userdefined/expression.html" description="Evaluates a restricted math expression of u during simulation and in generated code." alias="true"/>
+        <keyword name="Fcn" link="userdefined/Fcn.html" description="Evaluates a restricted math expression of u during simulation and in generated code."/>
+        <keyword name="block:Fcn" link="userdefined/Fcn.html" description="Evaluates a restricted math expression of u during simulation and in generated code." alias="true"/>
         <keyword name="nelsonFunction" link="userdefined/nelsonFunction.html" description="Evaluates a Nelson function at every simulation step."/>
         <keyword name="block:nelsonFunction" link="userdefined/nelsonFunction.html" description="Evaluates a Nelson function at every simulation step." alias="true"/>
       </section>
@@ -630,58 +656,58 @@
         <chapter_description>
     <p>Blocks for routing, grouping, annotation, and interactive switching.</p>
   </chapter_description>
-        <keyword name="assignment" link="utility/assignment.html" description="Writes elements into a signal: out = base with out[Indices] = values."/>
-        <keyword name="block:assignment" link="utility/assignment.html" description="Writes elements into a signal: out = base with out[Indices] = values." alias="true"/>
-        <keyword name="busAssignment" link="utility/busAssignment.html" description="Replaces selected members of a bus, passing the rest through unchanged."/>
-        <keyword name="block:busAssignment" link="utility/busAssignment.html" description="Replaces selected members of a bus, passing the rest through unchanged." alias="true"/>
-        <keyword name="busCreator" link="utility/busCreator.html" description="Groups heterogeneous signals (or nested buses) into one bus."/>
-        <keyword name="block:busCreator" link="utility/busCreator.html" description="Groups heterogeneous signals (or nested buses) into one bus." alias="true"/>
-        <keyword name="busSelector" link="utility/busSelector.html" description="Extracts members from a bus by path."/>
-        <keyword name="block:busSelector" link="utility/busSelector.html" description="Extracts members from a bus by path." alias="true"/>
+        <keyword name="Assignment" link="utility/Assignment.html" description="Writes elements into a signal: out = base with out[Indices] = values."/>
+        <keyword name="block:Assignment" link="utility/Assignment.html" description="Writes elements into a signal: out = base with out[Indices] = values." alias="true"/>
+        <keyword name="BusAssignment" link="utility/BusAssignment.html" description="Replaces selected members of a bus, passing the rest through unchanged."/>
+        <keyword name="block:BusAssignment" link="utility/BusAssignment.html" description="Replaces selected members of a bus, passing the rest through unchanged." alias="true"/>
+        <keyword name="BusCreator" link="utility/BusCreator.html" description="Groups heterogeneous signals (or nested buses) into one bus."/>
+        <keyword name="block:BusCreator" link="utility/BusCreator.html" description="Groups heterogeneous signals (or nested buses) into one bus." alias="true"/>
+        <keyword name="BusSelector" link="utility/BusSelector.html" description="Extracts members from a bus by path."/>
+        <keyword name="block:BusSelector" link="utility/BusSelector.html" description="Extracts members from a bus by path." alias="true"/>
+        <keyword name="Concatenate" link="utility/Concatenate.html" description="Concatenates input signals along a selected dimension."/>
+        <keyword name="block:Concatenate" link="utility/Concatenate.html" description="Concatenates input signals along a selected dimension." alias="true"/>
+        <keyword name="DataStoreMemory" link="utility/DataStoreMemory.html" description="Declares a named memory shared without wires in its level and the levels below (initial value)."/>
+        <keyword name="block:DataStoreMemory" link="utility/DataStoreMemory.html" description="Declares a named memory shared without wires in its level and the levels below (initial value)." alias="true"/>
+        <keyword name="DataStoreRead" link="utility/DataStoreRead.html" description="Outputs the value of the named data store."/>
+        <keyword name="block:DataStoreRead" link="utility/DataStoreRead.html" description="Outputs the value of the named data store." alias="true"/>
+        <keyword name="DataStoreWrite" link="utility/DataStoreWrite.html" description="Writes its input to the named data store."/>
+        <keyword name="block:DataStoreWrite" link="utility/DataStoreWrite.html" description="Writes its input to the named data store." alias="true"/>
+        <keyword name="DataTypeConversion" link="utility/DataTypeConversion.html" description="Converts a signal to a selected data type."/>
+        <keyword name="block:DataTypeConversion" link="utility/DataTypeConversion.html" description="Converts a signal to a selected data type." alias="true"/>
+        <keyword name="Demux" link="utility/Demux.html" description="Routes one input to multiple output ports."/>
+        <keyword name="block:Demux" link="utility/Demux.html" description="Routes one input to multiple output ports." alias="true"/>
+        <keyword name="Function-CallGenerator" link="utility/Function-CallGenerator.html" description="Drives a function-call subsystem a fixed number of times per step."/>
+        <keyword name="block:Function-CallGenerator" link="utility/Function-CallGenerator.html" description="Drives a function-call subsystem a fixed number of times per step." alias="true"/>
+        <keyword name="InitialCondition" link="utility/InitialCondition.html" description="Forces the output to InitialValue at the first step, then passes the input."/>
+        <keyword name="block:InitialCondition" link="utility/InitialCondition.html" description="Forces the output to InitialValue at the first step, then passes the input." alias="true"/>
+        <keyword name="ManualSwitch" link="utility/ManualSwitch.html" description="Outputs one of two configured values from state."/>
+        <keyword name="block:ManualSwitch" link="utility/ManualSwitch.html" description="Outputs one of two configured values from state." alias="true"/>
+        <keyword name="Merge" link="utility/Merge.html" description="Recombines the outputs of mutually-exclusive conditional subsystems."/>
+        <keyword name="block:Merge" link="utility/Merge.html" description="Recombines the outputs of mutually-exclusive conditional subsystems." alias="true"/>
+        <keyword name="MultiPortSwitch" link="utility/MultiPortSwitch.html" description="Routes one of several data inputs to the output, selected by a control input."/>
+        <keyword name="block:MultiPortSwitch" link="utility/MultiPortSwitch.html" description="Routes one of several data inputs to the output, selected by a control input." alias="true"/>
+        <keyword name="Mux" link="utility/Mux.html" description="Groups multiple input routes into one output route."/>
+        <keyword name="block:Mux" link="utility/Mux.html" description="Groups multiple input routes into one output route." alias="true"/>
+        <keyword name="Reshape" link="utility/Reshape.html" description="Changes signal dimensions without changing element values."/>
+        <keyword name="block:Reshape" link="utility/Reshape.html" description="Changes signal dimensions without changing element values." alias="true"/>
+        <keyword name="Selector" link="utility/Selector.html" description="Selects elements from an input signal by one-based indices."/>
+        <keyword name="block:Selector" link="utility/Selector.html" description="Selects elements from an input signal by one-based indices." alias="true"/>
+        <keyword name="SignalConversion" link="utility/SignalConversion.html" description="Pass-through that copies its input to its output unchanged (conversion point)."/>
+        <keyword name="block:SignalConversion" link="utility/SignalConversion.html" description="Pass-through that copies its input to its output unchanged (conversion point)." alias="true"/>
+        <keyword name="SubSystem" link="utility/SubSystem.html" description="Runs a nested block diagram as a single block."/>
+        <keyword name="block:SubSystem" link="utility/SubSystem.html" description="Runs a nested block diagram as a single block." alias="true"/>
+        <keyword name="Switch" link="utility/Switch.html" description="Passes the first or the third input, depending on the control input (Criteria, Threshold)."/>
+        <keyword name="block:Switch" link="utility/Switch.html" description="Passes the first or the third input, depending on the control input (Criteria, Threshold)." alias="true"/>
+        <keyword name="Width" link="utility/Width.html" description="Outputs the number of elements (width) of its input signal, as a scalar."/>
+        <keyword name="block:Width" link="utility/Width.html" description="Outputs the number of elements (width) of its input signal, as a scalar." alias="true"/>
         <keyword name="comment" link="utility/comment.html" description="Adds non-executed annotation text to a diagram."/>
         <keyword name="block:comment" link="utility/comment.html" description="Adds non-executed annotation text to a diagram." alias="true"/>
-        <keyword name="concatenate" link="utility/concatenate.html" description="Concatenates input signals along a selected dimension."/>
-        <keyword name="block:concatenate" link="utility/concatenate.html" description="Concatenates input signals along a selected dimension." alias="true"/>
-        <keyword name="convert" link="utility/convert.html" description="Converts a signal to a selected data type."/>
-        <keyword name="block:convert" link="utility/convert.html" description="Converts a signal to a selected data type." alias="true"/>
-        <keyword name="dataStoreMemory" link="utility/dataStoreMemory.html" description="Declares a named scalar memory shared across the model (initial value)."/>
-        <keyword name="block:dataStoreMemory" link="utility/dataStoreMemory.html" description="Declares a named scalar memory shared across the model (initial value)." alias="true"/>
-        <keyword name="dataStoreRead" link="utility/dataStoreRead.html" description="Outputs the value of the named data store."/>
-        <keyword name="block:dataStoreRead" link="utility/dataStoreRead.html" description="Outputs the value of the named data store." alias="true"/>
-        <keyword name="dataStoreWrite" link="utility/dataStoreWrite.html" description="Writes its input to the named data store."/>
-        <keyword name="block:dataStoreWrite" link="utility/dataStoreWrite.html" description="Writes its input to the named data store." alias="true"/>
-        <keyword name="demux" link="utility/demux.html" description="Routes one input to multiple output ports."/>
-        <keyword name="block:demux" link="utility/demux.html" description="Routes one input to multiple output ports." alias="true"/>
-        <keyword name="functionCallGenerator" link="utility/functionCallGenerator.html" description="Drives a function-call subsystem a fixed number of times per step."/>
-        <keyword name="block:functionCallGenerator" link="utility/functionCallGenerator.html" description="Drives a function-call subsystem a fixed number of times per step." alias="true"/>
         <keyword name="functionCallSplit" link="utility/functionCallSplit.html" description="Fans one function-call out to several callees in order."/>
         <keyword name="block:functionCallSplit" link="utility/functionCallSplit.html" description="Fans one function-call out to several callees in order." alias="true"/>
-        <keyword name="initialCondition" link="utility/initialCondition.html" description="Forces the output to InitialValue at the first step, then passes the input."/>
-        <keyword name="block:initialCondition" link="utility/initialCondition.html" description="Forces the output to InitialValue at the first step, then passes the input." alias="true"/>
         <keyword name="iteratorCondition" link="utility/iteratorCondition.html" description="carries the continue predicate of a While Iterator subsystem"/>
         <keyword name="block:iteratorCondition" link="utility/iteratorCondition.html" description="carries the continue predicate of a While Iterator subsystem" alias="true"/>
         <keyword name="iteratorNumber" link="utility/iteratorNumber.html" description="outputs the current iteration index inside a For/While iterator subsystem"/>
         <keyword name="block:iteratorNumber" link="utility/iteratorNumber.html" description="outputs the current iteration index inside a For/While iterator subsystem" alias="true"/>
-        <keyword name="merge" link="utility/merge.html" description="Recombines the outputs of mutually-exclusive conditional subsystems."/>
-        <keyword name="block:merge" link="utility/merge.html" description="Recombines the outputs of mutually-exclusive conditional subsystems." alias="true"/>
-        <keyword name="multiportSwitch" link="utility/multiportSwitch.html" description="Routes one of several data inputs to the output, selected by a control input."/>
-        <keyword name="block:multiportSwitch" link="utility/multiportSwitch.html" description="Routes one of several data inputs to the output, selected by a control input." alias="true"/>
-        <keyword name="mux" link="utility/mux.html" description="Groups multiple input routes into one output route."/>
-        <keyword name="block:mux" link="utility/mux.html" description="Groups multiple input routes into one output route." alias="true"/>
-        <keyword name="reshape" link="utility/reshape.html" description="Changes signal dimensions without changing element values."/>
-        <keyword name="block:reshape" link="utility/reshape.html" description="Changes signal dimensions without changing element values." alias="true"/>
-        <keyword name="selector" link="utility/selector.html" description="Selects elements from an input signal by one-based indices."/>
-        <keyword name="block:selector" link="utility/selector.html" description="Selects elements from an input signal by one-based indices." alias="true"/>
-        <keyword name="signalConversion" link="utility/signalConversion.html" description="Pass-through that copies its input to its output unchanged (conversion point)."/>
-        <keyword name="block:signalConversion" link="utility/signalConversion.html" description="Pass-through that copies its input to its output unchanged (conversion point)." alias="true"/>
-        <keyword name="subsystem" link="utility/subsystem.html" description="Runs a nested block diagram as a single block."/>
-        <keyword name="block:subsystem" link="utility/subsystem.html" description="Runs a nested block diagram as a single block." alias="true"/>
-        <keyword name="switch" link="utility/switch.html" description="Selects between top and bottom inputs using a condition input."/>
-        <keyword name="block:switch" link="utility/switch.html" description="Selects between top and bottom inputs using a condition input." alias="true"/>
-        <keyword name="toggleSwitch" link="utility/toggleSwitch.html" description="Outputs one of two configured values from state."/>
-        <keyword name="block:toggleSwitch" link="utility/toggleSwitch.html" description="Outputs one of two configured values from state." alias="true"/>
-        <keyword name="width" link="utility/width.html" description="Outputs the number of elements (width) of its input signal, as a scalar."/>
-        <keyword name="block:width" link="utility/width.html" description="Outputs the number of elements (width) of its input signal, as a scalar." alias="true"/>
       </section>
     </section>
   </toc>

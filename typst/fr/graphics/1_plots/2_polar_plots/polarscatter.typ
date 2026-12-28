@@ -2,7 +2,7 @@
 
 = polarscatter <graphics:1_plots.2_polar_plots.polarscatter>
 
-Affiche des points en coordonnees polaires.
+Affiche des points en coordonnées polaires.
 
 == Syntaxe
 
@@ -15,9 +15,9 @@ Affiche des points en coordonnees polaires.
 
 == Description
 
-#strong[polarscatter]; affiche des marqueurs a partir de valeurs d'angle et de rayon.
+#strong[polarscatter]; affiche des marqueurs à partir de valeurs d'angle et de rayon.
 
- L'entree table selectionne les donnees d'angle et de rayon depuis les variables de #strong[tbl];. Plusieurs variables selectionnees creent plusieurs objets #strong[scatter];.
+ L'entrée table sélectionne les données d'angle et de rayon depuis les variables de #strong[tbl];. Plusieurs variables sélectionnées créent plusieurs objets #strong[scatter];.
 
 
 == Exemples
@@ -32,7 +32,7 @@ polarscatter(theta, rho, 49, 'r', 'filled');
 
 
 #align(center)[#image("polarscatter_1.svg")]
-Creer un nuage polaire depuis une table.
+Créer un nuage polaire depuis une table.
 
 ``````matlab
 t = table([0; pi/4; pi/2], [1; 2; 3], 'VariableNames', {'theta', 'rho'});

@@ -54,7 +54,7 @@
       <li>
 <b>Check box</b> and <b>state button</b> - a logical on or off.</li>
       <li>
-<b>Text field</b> - a short text or number.</li>
+<b>Text field</b> - a short text, always assigned as a string.</li>
       <li>
 <b>Color picker</b> - a colour, as an RGB triplet.</li>
       <li>
@@ -62,9 +62,9 @@
       <li>
 <b>File browser</b> - a file path.</li>
       <li>
-<b>Variable selector</b> - an existing workspace variable, passed on under a new name.</li>
+<b>Variable selector</b> - an existing workspace variable, passed on under a new name. It is applied just before the next code cell, so it can pick a variable created by a cell above it.</li>
       <li>
-<b>Button</b> - runs the cells on demand, without binding a variable.</li>
+<b>Button</b> - runs the cells on demand, without binding a variable: the whole document or only its section.</li>
     </ul>
     <p>For example, a slider labelled <b>Frequency</b> bound to the variable <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">frequency</code> sets that variable each time you move it, and a cell that plots <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">sin(frequency * x)</code> redraws at once.</p>
 

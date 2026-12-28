@@ -2,7 +2,7 @@
 
 = asserts.warning <assert_functions:asserts.warning>
 
-Verifie qu'une commande emet l'avertissement attendu.
+Vérifie qu'une commande émet l'avertissement attendu.
 
 == Syntaxe
 
@@ -12,19 +12,19 @@ Verifie qu'une commande emet l'avertissement attendu.
 
 == Argument d'entrée
 
-/ command: Commande texte evaluee dans le contexte courant.
-/ expectedWarning: Sous-chaine de message ou identifiant d'avertissement attendu.
+/ command: Commande texte évaluée dans le contexte courant.
+/ expectedWarning: Sous-chaîne de message ou identifiant d'avertissement attendu.
 / expectedMessage: Message d'avertissement attendu.
 / expectedIdentifier: Identifiant d'avertissement attendu.
 
 == Argument de sortie
 
-/ res: true si l'assertion reussit, false sinon.
-/ msg: message d'echec de l'assertion, vide en cas de succes.
+/ res: true si l'assertion réussit, false sinon.
+/ msg: message d'échec de l'assertion, vide en cas de succès.
 
 == Description
 
-L'assertion reussit lorsque la commande emet un avertissement correspondant.
+L'assertion réussit lorsque la commande émet un avertissement correspondant.
 
  La forme a deux arguments accepte le texte du message ou l'identifiant de l'avertissement.
 

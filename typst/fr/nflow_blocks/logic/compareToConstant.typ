@@ -1,51 +1,51 @@
 #import "../nelson_help.typ": *
 
-= compareToConstant <nflow_blocks:logic.compareToConstant>
+= CompareToConstant <nflow_blocks:logic.CompareToConstant>
 
 
-#block-icon(image("compareToConstant.svg"))
+#block-icon(image("CompareToConstant.svg"))
 
-Compare une entree a un seuil constant.
+Compare une entrée à une constante.
 
 == Syntaxe
 
-- #raw("Block type: compareToConstant");
+- #raw("Block type: CompareToConstant");
 
 == Argument d'entrée
 
-/ input ports: 1 port(s) d entree declare(s).
+/ input ports: 1 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ output ports: 1 port(s) de sortie declare(s).
+/ output ports: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Compare une entree a un seuil constant.
+Compare une entrée à une constante.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs logiques], 
-  [Type], [#raw("compareToConstant");], 
-  [Libelle], [Compare Const], 
+  [Bibliothèque], [Blocs logiques], 
+  [Type], [#raw("CompareToConstant");], 
+  [Libellé], [Compare Const], 
 )
   #strong[Description];
 
- Compare une entree a un seuil constant.
+ Compare le signal d'entrée à la constante #raw("const"); et produit 1 quand #raw("u relop const"); est vrai, sinon 0.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [left], [x\=0, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [left], [x\=0, y\=40], 
 )
  #strong[Sortie(s)];
 
@@ -53,55 +53,56 @@ Compare une entree a un seuil constant.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [right], [x\=100, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [right], [x\=100, y\=40], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
-  [#raw("operator");], [ge], 
-  [#raw("threshold");], [0], 
+  table.header([Paramètre], [Valeur par défaut], ),
+  [#raw("relop");], [\>\=], 
+  [#raw("const");], [0], 
 )
- #strong[Cles de l inspecteur];
+ #strong[Clés de l inspecteur];
 
- Ces cles serialisees sont exposees par l inspecteur du bloc.
+ Ces clés sérialisées sont exposées par l inspecteur du bloc.
 
  
 
-- #raw("operator");
-- #raw("threshold"); #strong[Caracteristiques du bloc];
+- #raw("relop");
+- #raw("const"); #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [compareToConstant], 
+  [Type de bloc], [CompareToConstant], 
   [Famille], [Blocs logiques], 
   [Taille graphique], [100 x 80], 
   [Phases], [ALGEBRAIC], 
-  [Traversee directe], [oui], 
-  [Etat ou historique interne], [non observe dans le code documente], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [oui], 
+  [État ou historique interne], [non observé dans le code documente], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- Bloc algebrique. Le premier port d entree est requis.
-- Les operateurs pris en charge sont ge, gt et ne; les valeurs inconnues reviennent a ge.
-- threshold est resolu numeriquement. #strong[Equation ou regle];
+- Bloc algébrique. Le premier port d entrée est requis.
+- #raw("relop"); vaut #raw("==");, #raw("~=");, #raw("<");, #raw("<=");, #raw(">="); et #raw(">"); ; #raw("~="); est l'inégalité.
+- Toute autre valeur est refusée avant une simulation, avant une génération de code et par NFlow.validate, avec une erreur qui nomme la valeur attendue (voir block\_names).
+- #raw("const"); est résolu numériquement. #strong[Équation ou règle];
 
- #latex("y = \\operatorname{compare}(u,\\,threshold,\\,operator)"); #strong[Capacites et limites];
+ #latex("y = \\begin{cases} 1, & u \\;\\mathrm{relop}\\; \\mathrm{const} \\\\ 0, & \\mathrm{sinon} \\end{cases} \\qquad \\mathrm{relop} \\in \\{=\\!=,\\; \\neq,\\; <,\\; \\le,\\; \\ge,\\; >\\}"); #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -109,12 +110,12 @@ Compare une entree a un seuil constant.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/logic/compareToConstant.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/logic/CompareToConstant.cpp", title: "Runtime")
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:logic.compareToZero>)[compareToZero];, #nlink(<nflow_blocks:logic.relationalOperator>)[relationalOperator];.
+#nlink(<nflow_blocks:logic.CompareToZero>)[CompareToZero];, #nlink(<nflow_blocks:logic.RelationalOperator>)[RelationalOperator];.
 
 == Historique
 
@@ -122,6 +123,7 @@ Compare une entree a un seuil constant.
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [valeurs de paramètres du standard de fait : \=\=, \~\=, \<, \<\=, \>\=, \>],
 )
 
 // Auteur: Allan CORNET

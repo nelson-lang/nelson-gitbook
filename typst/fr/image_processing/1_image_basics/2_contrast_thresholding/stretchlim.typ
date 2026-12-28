@@ -2,7 +2,7 @@
 
 = stretchlim <image_processing:1_image_basics.2_contrast_thresholding.stretchlim>
 
-Determine les limites pour etirer le contraste.
+Détermine les limites pour étirer le contraste.
 
 == Syntaxe
 
@@ -11,8 +11,8 @@ Determine les limites pour etirer le contraste.
 
 == Argument d'entrée
 
-/ I: Image d'entree en niveaux de gris ou RGB.
-/ tol: Tolerance scalaire ou vecteur de tolerance a deux elements dans l'intervalle \[0, 1\].
+/ I: Image d'entrée en niveaux de gris ou RGB.
+/ tol: Tolérance scalaire ou vecteur de tolérance a deux éléments dans l'intervalle \[0, 1\].
 
 == Argument de sortie
 
@@ -20,12 +20,12 @@ Determine les limites pour etirer le contraste.
 
 == Description
 
-Determine les limites pour etirer le contraste.
+Détermine les limites pour étirer le contraste.
 
 
 == Exemple
 
-Etirer le contraste avec des limites calculees
+Étirer le contraste avec des limites calculées
 
 ``````matlab
 I=0.2+0.6*repmat(linspace(0,1,96),64,1);

@@ -18,13 +18,13 @@
 <img src="banner_nelson_small.png" alt="Nelson banner" style="display:block;margin:16px auto;max-width:50%;height:auto;" onerror="this.style.display='none';"><a href="../summary.html" style="position:fixed;top:18px;right:18px;z-index:1000;text-decoration:none;"><button style="background:#1976d2;color:#fff;border:none;padding:8px 14px;font-size:1.3em;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,0.07);cursor:pointer;transition:background 0.2s;display:flex;align-items:center;justify-content:center;width:44px;height:44px;"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="section">
 <div class="section-title">Fonctions d'assertion</div>
 <div class="chapter-desc" style="font-size:0.97em;margin-bottom:10px;margin-left:24px;">
-    <p>Le module assert_functions fournit des assertions pour les tests unitaires, les contrats d'execution et les diagnostics.</p>
-    <p>Toutes les assertions partagent le meme contrat : sans sortie elles levent une erreur en cas d'echec ; avec sorties elles retournent <b>[res, msg]</b>.</p>
-    <p>L'API canonique utilise des noms d'assertion qualifies, par exemple <b>asserts.isequal</b>, <b>asserts.warning</b> et <b>asserts.satisfies</b>.</p>
+    <p>Le module assert_functions fournit des assertions pour les tests unitaires, les contrats d'exécution et les diagnostics.</p>
+    <p>Toutes les assertions partagent le même contrat : sans sortie elles levent une erreur en cas d'échec ; avec sorties elles retournent <b>[res, msg]</b>.</p>
+    <p>L'API canonique utilise des noms d'assertion qualifiés, par exemple <b>asserts.isequal</b>, <b>asserts.warning</b> et <b>asserts.satisfies</b>.</p>
   </div>
 <ul class="toc-list">
 <li class="toc-entry">
-<a class="toc-link" href="assert.html" target="contentFrame">assert</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une condition est vraie.</div>
+<a class="toc-link" href="assert.html" target="contentFrame">assert</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une condition est vraie.</div>
 </li>
 <li class="toc-entry">
 <a class="toc-link" href="assert_checkerror.html" target="contentFrame">assert_checkerror</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Nom historique de asserts.checkerror.</div>
@@ -42,160 +42,160 @@
 <a class="toc-link" href="assert_istrue.html" target="contentFrame">assert_istrue</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Nom historique de asserts.istrue.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.allfalse.html" target="contentFrame">asserts.allfalse</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie que chaque entree logique vaut false.</div>
+<a class="toc-link" href="asserts.allfalse.html" target="contentFrame">asserts.allfalse</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie que chaque entrée logique vaut false.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.alltrue.html" target="contentFrame">asserts.alltrue</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie que chaque entree logique vaut true.</div>
+<a class="toc-link" href="asserts.alltrue.html" target="contentFrame">asserts.alltrue</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie que chaque entrée logique vaut true.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.checkerror.html" target="contentFrame">asserts.checkerror</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une commande leve une erreur attendue.</div>
+<a class="toc-link" href="asserts.checkerror.html" target="contentFrame">asserts.checkerror</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une commande lève une erreur attendue.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.class.html" target="contentFrame">asserts.class</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une valeur a la classe attendue.</div>
+<a class="toc-link" href="asserts.class.html" target="contentFrame">asserts.class</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une valeur a la classe attendue.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.columnVector.html" target="contentFrame">asserts.columnVector</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une valeur est un vecteur colonne.</div>
+<a class="toc-link" href="asserts.columnVector.html" target="contentFrame">asserts.columnVector</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une valeur est un vecteur colonne.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.columns.html" target="contentFrame">asserts.columns</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie le nombre de colonnes.</div>
+<a class="toc-link" href="asserts.columns.html" target="contentFrame">asserts.columns</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie le nombre de colonnes.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.contains.html" target="contentFrame">asserts.contains</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'un texte contient un motif.</div>
+<a class="toc-link" href="asserts.contains.html" target="contentFrame">asserts.contains</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'un texte contient un motif.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.containsAll.html" target="contentFrame">asserts.containsAll</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'un texte contient tous les motifs attendus.</div>
+<a class="toc-link" href="asserts.containsAll.html" target="contentFrame">asserts.containsAll</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'un texte contient tous les motifs attendus.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.containsAny.html" target="contentFrame">asserts.containsAny</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'un texte contient au moins un motif attendu.</div>
+<a class="toc-link" href="asserts.containsAny.html" target="contentFrame">asserts.containsAny</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'un texte contient au moins un motif attendu.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.diff.html" target="contentFrame">asserts.diff</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Retourne les diagnostics d'egalite sans lever d'erreur.</div>
+<a class="toc-link" href="asserts.diff.html" target="contentFrame">asserts.diff</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Retourne les diagnostics d'égalité sans lever d'erreur.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.empty.html" target="contentFrame">asserts.empty</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une valeur est vide.</div>
+<a class="toc-link" href="asserts.empty.html" target="contentFrame">asserts.empty</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une valeur est vide.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.endsWith.html" target="contentFrame">asserts.endsWith</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'un texte se termine par un suffixe.</div>
+<a class="toc-link" href="asserts.endsWith.html" target="contentFrame">asserts.endsWith</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'un texte se termine par un suffixe.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.fail.html" target="contentFrame">asserts.fail</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Force un echec d'assertion.</div>
+<a class="toc-link" href="asserts.fail.html" target="contentFrame">asserts.fail</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Force un échec d'assertion.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.fields.html" target="contentFrame">asserts.fields</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie l'ensemble exact des champs d'une structure.</div>
+<a class="toc-link" href="asserts.fields.html" target="contentFrame">asserts.fields</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie l'ensemble exact des champs d'une structure.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.finite.html" target="contentFrame">asserts.finite</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie que chaque entree numerique est finie.</div>
+<a class="toc-link" href="asserts.finite.html" target="contentFrame">asserts.finite</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie que chaque entrée numérique est finie.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.greaterOrEqual.html" target="contentFrame">asserts.greaterOrEqual</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie que chaque valeur est superieure ou egale a une limite.</div>
+<a class="toc-link" href="asserts.greaterOrEqual.html" target="contentFrame">asserts.greaterOrEqual</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie que chaque valeur est supérieure ou égale à une limite.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.greaterThan.html" target="contentFrame">asserts.greaterThan</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie que chaque valeur est strictement superieure a une limite.</div>
+<a class="toc-link" href="asserts.greaterThan.html" target="contentFrame">asserts.greaterThan</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie que chaque valeur est strictement supérieure à une limite.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.hasField.html" target="contentFrame">asserts.hasField</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une structure possede un champ.</div>
+<a class="toc-link" href="asserts.hasField.html" target="contentFrame">asserts.hasField</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une structure possède un champ.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.hasFields.html" target="contentFrame">asserts.hasFields</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une structure possede tous les champs attendus.</div>
+<a class="toc-link" href="asserts.hasFields.html" target="contentFrame">asserts.hasFields</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une structure possède tous les champs attendus.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.inRange.html" target="contentFrame">asserts.inRange</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie que chaque valeur est dans un intervalle inclusif.</div>
+<a class="toc-link" href="asserts.inRange.html" target="contentFrame">asserts.inRange</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie que chaque valeur est dans un intervalle inclusif.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.isapprox.html" target="contentFrame">asserts.isapprox</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie que les valeurs numeriques calculee et attendue sont approximativement egales.</div>
+<a class="toc-link" href="asserts.isapprox.html" target="contentFrame">asserts.isapprox</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie que les valeurs numériques calculée et attendue sont approximativement égales.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.isequal.html" target="contentFrame">asserts.isequal</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie que les valeurs calculee et attendue sont egales.</div>
+<a class="toc-link" href="asserts.isequal.html" target="contentFrame">asserts.isequal</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie que les valeurs calculée et attendue sont égales.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.isfalse.html" target="contentFrame">asserts.isfalse</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une condition logique est fausse.</div>
+<a class="toc-link" href="asserts.isfalse.html" target="contentFrame">asserts.isfalse</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une condition logique est fausse.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.istrue.html" target="contentFrame">asserts.istrue</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une condition logique est vraie.</div>
+<a class="toc-link" href="asserts.istrue.html" target="contentFrame">asserts.istrue</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une condition logique est vraie.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.length.html" target="contentFrame">asserts.length</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie la longueur d'une valeur.</div>
+<a class="toc-link" href="asserts.length.html" target="contentFrame">asserts.length</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie la longueur d'une valeur.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.lessOrEqual.html" target="contentFrame">asserts.lessOrEqual</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie que chaque valeur est inferieure ou egale a une limite.</div>
+<a class="toc-link" href="asserts.lessOrEqual.html" target="contentFrame">asserts.lessOrEqual</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie que chaque valeur est inférieure ou égale à une limite.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.lessThan.html" target="contentFrame">asserts.lessThan</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie que chaque valeur est strictement inferieure a une limite.</div>
+<a class="toc-link" href="asserts.lessThan.html" target="contentFrame">asserts.lessThan</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie que chaque valeur est strictement inférieure à une limite.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.match.html" target="contentFrame">asserts.match</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'un texte correspond a une expression reguliere.</div>
+<a class="toc-link" href="asserts.match.html" target="contentFrame">asserts.match</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'un texte correspond à une expression régulière.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.matchesAll.html" target="contentFrame">asserts.matchesAll</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'un texte correspond a toutes les expressions regulieres.</div>
+<a class="toc-link" href="asserts.matchesAll.html" target="contentFrame">asserts.matchesAll</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'un texte correspond à toutes les expressions régulières.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.matchesAny.html" target="contentFrame">asserts.matchesAny</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'un texte correspond a au moins une expression reguliere.</div>
+<a class="toc-link" href="asserts.matchesAny.html" target="contentFrame">asserts.matchesAny</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'un texte correspond à au moins une expression régulière.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.matrix.html" target="contentFrame">asserts.matrix</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une valeur est bidimensionnelle.</div>
+<a class="toc-link" href="asserts.matrix.html" target="contentFrame">asserts.matrix</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une valeur est bidimensionnelle.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.ndims.html" target="contentFrame">asserts.ndims</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie le nombre de dimensions.</div>
+<a class="toc-link" href="asserts.ndims.html" target="contentFrame">asserts.ndims</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie le nombre de dimensions.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.noError.html" target="contentFrame">asserts.noError</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une commande se termine sans erreur.</div>
+<a class="toc-link" href="asserts.noError.html" target="contentFrame">asserts.noError</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une commande se termine sans erreur.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.nonNan.html" target="contentFrame">asserts.nonNan</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'aucune entree numerique ne vaut NaN.</div>
+<a class="toc-link" href="asserts.nonNan.html" target="contentFrame">asserts.nonNan</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'aucune entrée numérique ne vaut NaN.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.notApprox.html" target="contentFrame">asserts.notApprox</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie que deux valeurs numeriques ne sont pas approximativement egales.</div>
+<a class="toc-link" href="asserts.notApprox.html" target="contentFrame">asserts.notApprox</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie que deux valeurs numériques ne sont pas approximativement égales.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.notEqual.html" target="contentFrame">asserts.notEqual</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie que deux valeurs ne sont pas egales.</div>
+<a class="toc-link" href="asserts.notEqual.html" target="contentFrame">asserts.notEqual</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie que deux valeurs ne sont pas égales.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.notempty.html" target="contentFrame">asserts.notempty</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une valeur n'est pas vide.</div>
+<a class="toc-link" href="asserts.notempty.html" target="contentFrame">asserts.notempty</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une valeur n'est pas vide.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.numel.html" target="contentFrame">asserts.numel</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie le nombre d'elements d'une valeur.</div>
+<a class="toc-link" href="asserts.numel.html" target="contentFrame">asserts.numel</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie le nombre d'éléments d'une valeur.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.real.html" target="contentFrame">asserts.real</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une valeur est reelle.</div>
+<a class="toc-link" href="asserts.real.html" target="contentFrame">asserts.real</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une valeur est réelle.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.rowVector.html" target="contentFrame">asserts.rowVector</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une valeur est un vecteur ligne.</div>
+<a class="toc-link" href="asserts.rowVector.html" target="contentFrame">asserts.rowVector</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une valeur est un vecteur ligne.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.rows.html" target="contentFrame">asserts.rows</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie le nombre de lignes.</div>
+<a class="toc-link" href="asserts.rows.html" target="contentFrame">asserts.rows</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie le nombre de lignes.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.sameSize.html" target="contentFrame">asserts.sameSize</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie que deux valeurs ont la meme taille.</div>
+<a class="toc-link" href="asserts.sameSize.html" target="contentFrame">asserts.sameSize</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie que deux valeurs ont la même taille.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.satisfies.html" target="contentFrame">asserts.satisfies</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie une valeur avec un predicat personnalise.</div>
+<a class="toc-link" href="asserts.satisfies.html" target="contentFrame">asserts.satisfies</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie une valeur avec un prédicat personnalisé.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.scalar.html" target="contentFrame">asserts.scalar</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une valeur est scalaire.</div>
+<a class="toc-link" href="asserts.scalar.html" target="contentFrame">asserts.scalar</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une valeur est scalaire.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.size.html" target="contentFrame">asserts.size</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une valeur a les dimensions attendues.</div>
+<a class="toc-link" href="asserts.size.html" target="contentFrame">asserts.size</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une valeur a les dimensions attendues.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.squareMatrix.html" target="contentFrame">asserts.squareMatrix</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une valeur est une matrice carree.</div>
+<a class="toc-link" href="asserts.squareMatrix.html" target="contentFrame">asserts.squareMatrix</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une valeur est une matrice carrée.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.startsWith.html" target="contentFrame">asserts.startsWith</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'un texte commence par un prefixe.</div>
+<a class="toc-link" href="asserts.startsWith.html" target="contentFrame">asserts.startsWith</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'un texte commence par un préfixe.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.throws.html" target="contentFrame">asserts.throws</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une commande genere une erreur contenant le texte attendu.</div>
+<a class="toc-link" href="asserts.throws.html" target="contentFrame">asserts.throws</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une commande génère une erreur contenant le texte attendu.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.type.html" target="contentFrame">asserts.type</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une valeur a l'une des classes attendues.</div>
+<a class="toc-link" href="asserts.type.html" target="contentFrame">asserts.type</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une valeur a l'une des classes attendues.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.vector.html" target="contentFrame">asserts.vector</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une valeur est un vecteur.</div>
+<a class="toc-link" href="asserts.vector.html" target="contentFrame">asserts.vector</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une valeur est un vecteur.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.warning.html" target="contentFrame">asserts.warning</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une commande emet l'avertissement attendu.</div>
+<a class="toc-link" href="asserts.warning.html" target="contentFrame">asserts.warning</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une commande émet l'avertissement attendu.</div>
 </li>
 <li class="toc-entry">
-<a class="toc-link" href="asserts.warningFree.html" target="contentFrame">asserts.warningFree</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Verifie qu'une commande se termine sans avertissement.</div>
+<a class="toc-link" href="asserts.warningFree.html" target="contentFrame">asserts.warningFree</a><div class="keyword-desc" style="font-size:0.92em; color:#888; margin-left:18px; margin-top:2px;">Vérifie qu'une commande se termine sans avertissement.</div>
 </li>
 </ul>
 </div>

@@ -21,7 +21,7 @@
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title">
 <span class="keyword-title">nelson.compiler.analyze</span>, <span class="keyword-alias">nelson.compiler.analyze</span>
 </div></div>
-<div class="section syntax-section"><div class="subtitle">Examiner les dependances sans produire d'executable.</div></div>
+<div class="section syntax-section"><div class="subtitle">Examiner les dépendances sans produire d'exécutable.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -53,7 +53,7 @@ nelson.compiler.analyze(options)
 </tr>
 <tr>
 <td class="param-name">plan</td>
-<td>Structure scalaire decrivant dependances resolues, diagnostics et besoins du runtime.</td>
+<td>Structure scalaire décrivant dépendances résolues, diagnostics et besoins du runtime.</td>
 </tr>
 </table>
 </div>
@@ -61,11 +61,11 @@ nelson.compiler.analyze(options)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Cette fonction est equivalente a <b>ncc(options, '--explain-link')</b>. Elle lit les sources, les ressources incluses et le catalogue des fonctions chargees. Elle n'execute pas le point d'entree, ne cree pas le dossier de sortie, ne construit pas d'executable et ne copie pas de runtime.</p>
-    <p><b>plan.complete</b> indique si l'analyse s'est terminee sans dependance non resolue. Examiner les diagnostics lorsque cette valeur est false. Un plan statique complet ne prouve pas que tous les appels dynamiques et chemins de ressources possibles sont couverts.</p>
-    <p><b>plan.runtime</b> decrit les besoins du runtime ; <b>plan.runtime.modules</b> liste les modules selectionnes. plan.noConsole et plan.executableVersion refletent la configuration du lanceur. Les autres champs decrivent les fonctions et ressources resolues, les exclusions et les raisons d'inclusion.</p>
-    <p>Utiliser AdditionalFiles pour les chemins calcules dynamiquement et examiner les diagnostics avant construction. L'analyse reflete les fichiers et l'environnement courants. Elle ne fige pas les entrees : build effectue une nouvelle analyse.</p>
-    <p>Sans sortie, le plan est affiche. Avec une sortie, la structure peut etre examinee ou convertie avec jsonencode. Le rapport peut contenir des chemins absolus de la machine de construction.</p>
+    <p>Cette fonction est équivalente à <b>ncc(options, '--explain-link')</b>. Elle lit les sources, les ressources incluses et le catalogue des fonctions chargées. Elle n'exécute pas le point d'entrée, ne crée pas le dossier de sortie, ne construit pas d'exécutable et ne copie pas de runtime.</p>
+    <p><b>plan.complete</b> indique si l'analyse s'est terminée sans dépendance non résolue. Examiner les diagnostics lorsque cette valeur est false. Un plan statique complet ne prouve pas que tous les appels dynamiques et chemins de ressources possibles sont couverts.</p>
+    <p><b>plan.runtime</b> décrit les besoins du runtime ; <b>plan.runtime.modules</b> liste les modules sélectionnés. plan.noConsole et plan.executableVersion refletent la configuration du lanceur. Les autres champs décrivent les fonctions et ressources résolues, les exclusions et les raisons d'inclusion.</p>
+    <p>Utiliser AdditionalFiles pour les chemins calculés dynamiquement et examiner les diagnostics avant construction. L'analyse reflète les fichiers et l'environnement courants. Elle ne fige pas les entrées : build effectue une nouvelle analyse.</p>
+    <p>Sans sortie, le plan est affiché. Avec une sortie, la structure peut être examinée ou convertie avec jsonencode. Le rapport peut contenir des chemins absolus de la machine de construction.</p>
   </div>
 </div>
 <div class="section">

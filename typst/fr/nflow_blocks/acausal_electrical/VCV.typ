@@ -5,7 +5,7 @@
 
 #block-icon(image("VCV.svg"))
 
-Source de tension commandee en tension : v\_pn \= gain (v\_cp - v\_cn).
+Source de tension commandée en tension : v\_pn \= gain (v\_cp - v\_cn).
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Source de tension commandee en tension : v\_pn \= gain (v\_cp - v\_cn).
 
 == Argument d'entrée
 
-/ broches physiques: 4 broche(s) physique(s) non orientee(s) ; 0 entree(s) signal.
+/ broches physiques: 4 broche(s) physique(s) non orientée(s) ; 0 entrée(s) signal.
 
 == Argument de sortie
 
@@ -21,19 +21,19 @@ Source de tension commandee en tension : v\_pn \= gain (v\_cp - v\_cn).
 
 == Description
 
-Composant acausal (Electrique (acausal)). Source de tension commandee en tension : v\_pn \= gain (v\_cp - v\_cn).
+Composant acausal (Électrique (acausal)). Source de tension commandée en tension : v\_pn \= gain (v\_cp - v\_cn).
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Electrique (acausal)], 
+  [Bibliothèque], [Électrique (acausal)], 
   [Type], [#raw("VCV");], 
-  [Libelle], [VCV], 
-  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de reference #raw("dae"); (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont egalement pris en charge (un ilot multicorps articule necessite #raw("dae");).], 
+  [Libellé], [VCV], 
+  [Solveur], [Abaisse vers #raw("physicalIsland");. Solveur de référence #raw("dae"); (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (#raw("ode1");\/#raw("ode4");\/#raw("ode45");) sont également pris en charge (un îlot multicorps articulé nécessite #raw("dae");).], 
 )
-  #strong[Sources d implementation];
+  #strong[Sources d implémentation];
 
  
 

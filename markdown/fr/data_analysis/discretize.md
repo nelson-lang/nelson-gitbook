@@ -1,6 +1,6 @@
 # discretize
 
-Regrouper des donnees numeriques en intervalles.
+Regrouper des données numériques en intervalles.
 
 ## 📝 Syntaxe
 
@@ -13,21 +13,21 @@ Regrouper des donnees numeriques en intervalles.
 ## 📄 Description
 
 
-<b>discretize</b> affecte chaque valeur numerique de <b>X</b> a un intervalle defini par des bornes consecutives. 
+<b>discretize</b> affecte chaque valeur numérique de <b>X</b> a un intervalle défini par des bornes consécutives. 
 
-Les valeurs datetime peuvent etre regroupees par mois calendaire avec des libelles categoriels mois-annee. 
+Les valeurs datetime peuvent être regroupées par mois calendaire avec des libellés catégoriels mois-année. 
 
-Les valeurs duration peuvent etre regroupees par heure avec des libelles d'intervalles formates en minutes ou en temps.
+Les valeurs duration peuvent être regroupées par heure avec des libellés d'intervalles formatés en minutes ou en temps.
 
 ## 💡 Exemples
 
-Creer des intervalles categoriels.
+Créer des intervalles catégoriels.
 
 ```matlab
 X = [5 15 25 NaN];
 C = discretize(X, [0 10 20 30], 'categorical', {'small', 'medium', 'large'})
 ```
-Regrouper des donnees normalement distribuees en intervalles categoriels.
+Regrouper des données normalement distribuées en intervalles catégoriels.
 
 ```matlab
 rng(1);

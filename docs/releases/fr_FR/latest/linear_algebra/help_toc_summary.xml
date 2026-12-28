@@ -8,11 +8,11 @@
     <p>Il inclut des fonctions pour la factorisation, la décomposition, l'inversion et l'analyse de matrices, ainsi que des opérations sur les valeurs propres, valeurs singulières et sous-espaces.</p>
     <p>Le module prend en charge des méthodes numériques avancées pour évaluer les propriétés des matrices, les nombres de condition et les transformations, permettant des solutions efficaces et précises pour un large éventail de problèmes d'algèbre linéaire.</p>
   </chapter_description>
-      <section name="Systemes lineaires">
+      <section name="Systèmes linéaires">
         <chapter_description>
-    <p>Fonctions pour resoudre, analyser et mesurer des systemes lineaires et quantites vectorielles ou matricielles.</p>
+    <p>Fonctions pour résoudre, analyser et mesurer des systèmes linéaires et quantités vectorielles ou matricielles.</p>
   </chapter_description>
-        <keyword name="cumtrapz" link="1_linear_systems/cumtrapz.html" description="Integration numerique cumulative par la methode des trapezes."/>
+        <keyword name="cumtrapz" link="1_linear_systems/cumtrapz.html" description="Intégration numérique cumulative par la méthode des trapezes."/>
         <keyword name="curl" link="1_linear_systems/curl.html" description="Rotationnel et vitesse angulaire d'un champ de vecteurs."/>
         <keyword name="del2" link="1_linear_systems/del2.html" description="Laplacien discret."/>
         <keyword name="det" link="1_linear_systems/det.html" description="Déterminant d'une matrice."/>
@@ -21,6 +21,8 @@
         <keyword name="inv" link="1_linear_systems/inv.html" description="Inverse de matrice."/>
         <keyword name="kron" link="1_linear_systems/kron.html" description="Produit tensoriel de Kronecker."/>
         <keyword name="linsolve" link="1_linear_systems/linsolve.html" description="Résout un système d'équations linéaires."/>
+        <keyword name="lscov" link="1_linear_systems/lscov.html" description="Solution des moindres carrés avec covariance connue."/>
+        <keyword name="lsqminnorm" link="1_linear_systems/lsqminnorm.html" description="Solution des moindres carrés de norme minimale d'un système linéaire."/>
         <keyword name="null" link="1_linear_systems/null.html" description="Noyau d'une matrice"/>
         <keyword name="orth" link="1_linear_systems/orth.html" description="Base orthonormée de l'espace image d'une matrice."/>
         <keyword name="rank" link="1_linear_systems/rank.html" description="Rang d'une matrice."/>
@@ -28,47 +30,59 @@
         <keyword name="subspace" link="1_linear_systems/subspace.html" description="Angle entre deux sous-espaces."/>
         <keyword name="tensorprod" link="1_linear_systems/tensorprod.html" description="Produits tensoriels entre deux tableaux."/>
         <keyword name="trace" link="1_linear_systems/trace.html" description="Trace d'une matrice."/>
-        <keyword name="trapz" link="1_linear_systems/trapz.html" description="Integration numerique par la methode des trapezes."/>
+        <keyword name="trapz" link="1_linear_systems/trapz.html" description="Intégration numérique par la méthode des trapezes."/>
         <keyword name="vecnorm" link="1_linear_systems/vecnorm.html" description="Norme par vecteur."/>
       </section>
-      <section name="Decompositions">
+      <section name="Décompositions">
         <chapter_description>
     <p>Fonctions de factorisation matricielle et de rotation plane.</p>
   </chapter_description>
         <keyword name="chol" link="2_decompositions/chol.html" description="Factorisation de Cholesky."/>
-        <keyword name="hess" link="2_decompositions/hess.html" description="Forme de Hessenberg d'une matrice carree."/>
+        <keyword name="decomposition" link="2_decompositions/decomposition.html" description="Décomposition d'une matrice pour résoudre plusieurs systèmes linéaires."/>
+        <keyword name="hess" link="2_decompositions/hess.html" description="Forme de Hessenberg d'une matrice carrée."/>
         <keyword name="lu" link="2_decompositions/lu.html" description="Factorisation LU d'une matrice."/>
         <keyword name="planerot" link="2_decompositions/planerot.html" description="Rotation plane de Givens."/>
         <keyword name="qr" link="2_decompositions/qr.html" description="Factorisation QR d'une matrice."/>
       </section>
-      <section name="Valeurs propres et valeurs singulieres">
+      <section name="Valeurs propres et valeurs singulières">
         <chapter_description>
-    <p>Fonctions pour calculs de valeurs propres, valeurs singulieres et formes de Schur.</p>
+    <p>Fonctions pour calculs de valeurs propres, valeurs singulières et formes de Schur.</p>
   </chapter_description>
         <keyword name="balance" link="3_eigen_singular_values/balance.html" description="Mise à l'échelle diagonale pour améliorer la précision des valeurs propres."/>
+        <keyword name="cdf2rdf" link="3_eigen_singular_values/cdf2rdf.html" description="Convertit une forme diagonale complexe en forme diagonale par blocs réelle."/>
         <keyword name="eig" link="3_eigen_singular_values/eig.html" description="Valeurs propres et vecteurs propres."/>
-        <keyword name="eigs" link="3_eigen_singular_values/eigs.html" description="Valeurs propres et vecteurs propres selectionnes d'une matrice creuse."/>
+        <keyword name="eigs" link="3_eigen_singular_values/eigs.html" description="Valeurs propres et vecteurs propres sélectionnés d'une matrice creuse."/>
+        <keyword name="gsvd" link="3_eigen_singular_values/gsvd.html" description="Décomposition en valeurs singulières généralisées."/>
+        <keyword name="ordeig" link="3_eigen_singular_values/ordeig.html" description="Valeurs propres d'une matrice sous forme de Schur."/>
+        <keyword name="ordqz" link="3_eigen_singular_values/ordqz.html" description="Réordonne les valeurs propres d'une décomposition de Schur généralisée."/>
+        <keyword name="ordschur" link="3_eigen_singular_values/ordschur.html" description="Réordonne les valeurs propres d'une décomposition de Schur."/>
+        <keyword name="qz" link="3_eigen_singular_values/qz.html" description="Décomposition de Schur généralisée."/>
         <keyword name="rsf2csf" link="3_eigen_singular_values/rsf2csf.html" description="Convertit la forme de Schur réelle en forme de Schur complexe."/>
         <keyword name="schur" link="3_eigen_singular_values/schur.html" description="Décomposition de Schur."/>
         <keyword name="svd" link="3_eigen_singular_values/svd.html" description="Décomposition en valeurs singulières (SVD)."/>
-        <keyword name="svds" link="3_eigen_singular_values/svds.html" description="Valeurs singulieres et vecteurs singuliers selectionnes d'une matrice creuse."/>
+        <keyword name="svds" link="3_eigen_singular_values/svds.html" description="Valeurs singulières et vecteurs singuliers sélectionnés d'une matrice creuse."/>
       </section>
       <section name="Fonctions matricielles">
         <chapter_description>
-    <p>Fonctions qui evaluent des fonctions elementaires sur des matrices.</p>
+    <p>Fonctions qui évaluent des fonctions élémentaires sur des matrices.</p>
   </chapter_description>
         <keyword name="expm" link="4_matrix_functions/expm.html" description="Calcule l'exponentielle matricielle d'une matrice carrée."/>
         <keyword name="logm" link="4_matrix_functions/logm.html" description="Calcule le logarithme matriciel d'une matrice carrée."/>
         <keyword name="pagectranspose" link="4_matrix_functions/pagectranspose.html" description="Transposée conjuguée par page"/>
         <keyword name="pageinv" link="4_matrix_functions/pageinv.html" description="Inverse matriciel par page"/>
+        <keyword name="pagelsqminnorm" link="4_matrix_functions/pagelsqminnorm.html" description="Solution des moindres carrés de norme minimale page par page."/>
+        <keyword name="pagemldivide" link="4_matrix_functions/pagemldivide.html" description="Division matricielle à gauche page par page."/>
+        <keyword name="pagemrdivide" link="4_matrix_functions/pagemrdivide.html" description="Division matricielle à droite page par page."/>
         <keyword name="pagemtimes" link="4_matrix_functions/pagemtimes.html" description="Multiplication matricielle par page"/>
         <keyword name="pagenorm" link="4_matrix_functions/pagenorm.html" description="Norme matricielle ou vectorielle page par page."/>
+        <keyword name="pagepinv" link="4_matrix_functions/pagepinv.html" description="Pseudo-inverse page par page."/>
+        <keyword name="pagesvd" link="4_matrix_functions/pagesvd.html" description="Décomposition en valeurs singulières page par page."/>
         <keyword name="pagetranspose" link="4_matrix_functions/pagetranspose.html" description="Transposition par page"/>
         <keyword name="sqrtm" link="4_matrix_functions/sqrtm.html" description="Calcule la racine carrée matricielle d'une matrice carrée."/>
       </section>
-      <section name="Proprietes matricielles">
+      <section name="Propriétés matricielles">
         <chapter_description>
-    <p>Fonctions pour estimations de conditionnement, controles de structure et proprietes matricielles.</p>
+    <p>Fonctions pour estimations de conditionnement, contrôles de structure et propriétés matricielles.</p>
   </chapter_description>
         <keyword name="bandwidth" link="5_matrix_properties/bandwidth.html" description="Largeur de bande inférieure et supérieure d'une matrice."/>
         <keyword name="cond" link="5_matrix_properties/cond.html" description="Nombre de condition pour l'inversion."/>
@@ -79,26 +93,27 @@
         <keyword name="issymmetric" link="5_matrix_properties/issymmetric.html" description="Teste si une matrice est symétrique."/>
         <keyword name="rcond" link="5_matrix_properties/rcond.html" description="Nombre de condition inverse."/>
       </section>
-      <section name="Solveurs iteratifs">
+      <section name="Solveurs itératifs">
         <chapter_description>
-    <p>Solveurs iteratifs pour systemes lineaires.</p>
+    <p>Solveurs itératifs pour systèmes linéaires.</p>
   </chapter_description>
-        <keyword name="bicg" link="6_iterative_solvers/bicg.html" description="Methode du gradient biconjugue pour systemes lineaires sparse."/>
-        <keyword name="bicgstab" link="6_iterative_solvers/bicgstab.html" description="Methode des gradients biconjugues stabilises."/>
-        <keyword name="cgs" link="6_iterative_solvers/cgs.html" description="Methode du gradient conjugue carre pour systemes lineaires sparse."/>
-        <keyword name="gmres" link="6_iterative_solvers/gmres.html" description="Methode du residu minimal generalise."/>
-        <keyword name="lsmr" link="6_iterative_solvers/lsmr.html" description="Methode LSMR pour equations sparse et moindres carres."/>
-        <keyword name="lsqr" link="6_iterative_solvers/lsqr.html" description="Methode LSQR pour equations sparse et moindres carres."/>
-        <keyword name="minres" link="6_iterative_solvers/minres.html" description="Methode du residu minimal pour systemes sparse symetriques ou hermitiens."/>
-        <keyword name="pcg" link="6_iterative_solvers/pcg.html" description="Methode des gradients conjugues preconditionnes."/>
-        <keyword name="qmr" link="6_iterative_solvers/qmr.html" description="Methode du residu quasi minimal pour systemes lineaires sparse."/>
+        <keyword name="bicg" link="6_iterative_solvers/bicg.html" description="Méthode du gradient biconjugué pour systèmes linéaires sparse."/>
+        <keyword name="bicgstab" link="6_iterative_solvers/bicgstab.html" description="Méthode des gradients biconjugués stabilises."/>
+        <keyword name="cgs" link="6_iterative_solvers/cgs.html" description="Méthode du gradient conjugue carré pour systèmes linéaires sparse."/>
+        <keyword name="gmres" link="6_iterative_solvers/gmres.html" description="Méthode du résidu minimal generalise."/>
+        <keyword name="lsmr" link="6_iterative_solvers/lsmr.html" description="Méthode LSMR pour équations sparse et moindres carrés."/>
+        <keyword name="lsqr" link="6_iterative_solvers/lsqr.html" description="Méthode LSQR pour équations sparse et moindres carrés."/>
+        <keyword name="minres" link="6_iterative_solvers/minres.html" description="Méthode du résidu minimal pour systèmes sparse symétriques ou hermitiens."/>
+        <keyword name="pcg" link="6_iterative_solvers/pcg.html" description="Méthode des gradients conjugues préconditionnés."/>
+        <keyword name="qmr" link="6_iterative_solvers/qmr.html" description="Méthode du résidu quasi minimal pour systèmes linéaires sparse."/>
+        <keyword name="tfqmr" link="6_iterative_solvers/tfqmr.html" description="Méthode du quasi-résidu minimal sans transposée."/>
       </section>
-      <section name="Preconditionneurs">
+      <section name="Préconditionneurs">
         <chapter_description>
-    <p>Fonctions de factorisation incomplete utilisees comme preconditionneurs.</p>
+    <p>Fonctions de factorisation incomplète utilisées comme préconditionneurs.</p>
   </chapter_description>
-        <keyword name="ichol" link="7_preconditioners/ichol.html" description="Factorisation de Cholesky incomplete."/>
-        <keyword name="ilu" link="7_preconditioners/ilu.html" description="Factorisation LU incomplete."/>
+        <keyword name="ichol" link="7_preconditioners/ichol.html" description="Factorisation de Cholesky incomplète."/>
+        <keyword name="ilu" link="7_preconditioners/ilu.html" description="Factorisation LU incomplète."/>
       </section>
     </section>
   </toc>

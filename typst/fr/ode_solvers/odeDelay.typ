@@ -2,7 +2,7 @@
 
 = odeDelay <ode_solvers:odeDelay>
 
-Objet de definition des delais pour les workflows EDO.
+Objet de définition des délais pour les workflows EDO.
 
 == Syntaxe
 
@@ -11,19 +11,19 @@ Objet de definition des delais pour les workflows EDO.
 
 == Description
 
-#strong[odeDelay]; stocke les reglages lies aux equations avec retard resolues par l'objet #strong[ode];.
+#strong[odeDelay]; stocke les réglages liés aux équations avec retard résolues par l'objet #strong[ode];.
 
  
 
 #table(
   columns: 3,
-  [Objet], [Role], [Utilise par], 
-  [#strong[odeDelay];], [Stocke une definition reutilisable pour le workflow objet #strong[ode];.], [La propriete correspondante de #strong[ode]; et #strong[solve];.], 
-  [Validation], [Verifie les noms et formes supportes au moment de la construction.], [Les tests et erreurs restent explicites avant integration.], 
+  [Objet], [Rôle], [Utilisé par], 
+  [#strong[odeDelay];], [Stocke une définition reutilisable pour le workflow objet #strong[ode];.], [La propriété correspondante de #strong[ode]; et #strong[solve];.], 
+  [Validation], [Vérifie les noms et formes supportés au moment de la construction.], [Les tests et erreurs restent explicites avant intégration.], 
 )
- Le perimetre actuel prend en charge les entrees #strong[ValueDelay]; et #strong[SlopeDelay]; constantes positives ou fonctions, avec un #strong[History]; numerique ou fonction. Les fonctions de retard sont evaluees comme #strong[d(t,y)]; ou #strong[d(t,y,p)]; et doivent referencer un etat passe deja connu. La fonction EDO recoit les valeurs retardees avec #strong[f(t, y, z)];. Quand des retards de pente sont presents, elle recoit #strong[f(t, y, z, zp)];, ou les colonnes de #strong[zp]; contiennent les pentes retardees.
+ Le périmètre actuel prend en charge les entrées #strong[ValueDelay]; et #strong[SlopeDelay]; constantes positives ou fonctions, avec un #strong[History]; numérique ou fonction. Les fonctions de retard sont évaluées comme #strong[d(t,y)]; ou #strong[d(t,y,p)]; et doivent référencer un état passe déjà connu. La fonction EDO reçoit les valeurs retardées avec #strong[f(t, y, z)];. Quand des retards de pente sont présents, elle reçoit #strong[f(t, y, z, zp)];, ou les colonnes de #strong[zp]; contiennent les pentes retardées.
 
- Les evenements, matrices de masse et sensibilites directes sont pris en charge pour les equations avec retard explicites ou lineairement implicites. Les sensibilites adjointes, parties complexes separees et equations avec retard pleinement implicites ne sont pas encore prises en charge et signalent des erreurs explicites.
+ Les événements, matrices de masse et sensibilités directes sont pris en charge pour les équations avec retard explicites ou linéairement implicites. Les sensibilités adjointes, parties complexes séparées et équations avec retard pleinement implicites ne sont pas encore prises en charge et signalent des erreurs explicites.
 
 
 == Voir aussi

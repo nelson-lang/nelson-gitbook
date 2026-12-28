@@ -25,7 +25,9 @@ Appelle une fonction NELSON
 
 #strong[mexCallMATLAB]; appelle une fonction NELSON.
 
- Si la fonction appelée détecte une erreur, NELSON terminera le MEX et rendra le contrôle à NELSON.
+ Par défaut, une erreur dans la fonction appelée arrête la fonction MEX et rend le contrôle à Nelson.
+
+ Après #strong[mexSetTrapFlag(1)];, mexCallMATLAB renvoie une valeur non nulle à la place. Ce réglage dure jusqu'à la fin de l'appel de la fonction MEX.
 
 
 == Exemple

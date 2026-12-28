@@ -23,6 +23,8 @@ Cubic spline interpolation.
 
 <b>spline</b> evaluates a not-a-knot cubic spline or returns its piecewise polynomial form.
 
+The sample points can be given in any order; they are sorted with their values. Points where <b>x</b> or <b>y</b> is NaN are ignored with a warning, and repeated sample points raise an error.
+
 ## 💡 Example
 
 

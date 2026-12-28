@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">uimenu</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Creer un objet graphique menu ou entree de menu.</div></div>
+<div class="section syntax-section"><div class="subtitle">Créer un objet graphique menu ou entrée de menu.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -39,15 +39,15 @@ m = uimenu(parent, propertyName, propertyValue, ...)
 </tr>
 <tr>
 <td class="param-name">parent</td>
-<td>Objet graphique figure, menu contextuel ou menu. Si cet argument est omis, la figure courante est utilisee.</td>
+<td>Objet graphique figure, menu contextuel ou menu. Si cet argument est omis, la figure courante est utilisée.</td>
 </tr>
 <tr>
 <td class="param-name">propertyName</td>
-<td>Nom de propriete : chaine scalaire ou vecteur ligne de caracteres.</td>
+<td>Nom de propriété : chaîne scalaire ou vecteur ligne de caractères.</td>
 </tr>
 <tr>
 <td class="param-name">propertyValue</td>
-<td>Valeur compatible avec le nom de propriete.</td>
+<td>Valeur compatible avec le nom de propriété.</td>
 </tr>
 </table>
 </div>
@@ -69,17 +69,17 @@ m = uimenu(parent, propertyName, propertyValue, ...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>uimenu</b> cree un menu dans la barre de menus d'une figure, un sous-menu ou une entree de menu contextuel selon le parent.</p>
-    <p>La propriete <b>Text</b> controle le libelle affiche. Les caracteres esperluette sont conserves afin que la boite a outils native expose les mnemoniques clavier.</p>
-    <p>La propriete <b>Position</b> ordonne les menus freres. La propriete <b>Children</b> liste les enfants dans la hierarchie graphique.</p>
-    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.uimenu.properties.html">proprietes de uimenu</a> pour la liste complete des proprietes.</p>
+    <p><b>uimenu</b> crée un menu dans la barre de menus d'une figure, un sous-menu ou une entrée de menu contextuel selon le parent.</p>
+    <p>La propriété <b>Text</b> contrôle le libellé affiché. Les caractères esperluette sont conservés afin que la boîte a outils native expose les mnémoniques clavier.</p>
+    <p>La propriété <b>Position</b> ordonne les menus freres. La propriété <b>Children</b> liste les enfants dans la hiérarchie graphique.</p>
+    <p>Voir <a href="../../../graphics/2_graphics_objects/4_properties/nelson.graphics.uimenu.properties.html">proprietes de uimenu</a> pour la liste complète des propriétés.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Creer un menu de figure.</div>
+<div class="example-title">Créer un menu de figure.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 fileMenu = uimenu(f, 'Text', '&amp;File');

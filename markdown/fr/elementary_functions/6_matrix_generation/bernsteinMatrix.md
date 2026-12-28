@@ -8,8 +8,8 @@ Matrice de Bernstein
 
 ## 📥 Argument d'entrée
 
-- n - entier non nÃ©gatif : ordre d'approximation.
-- t - nombre ou vecteur : points d'Ã©valuation.
+- n - entier non négatif : ordre d'approximation.
+- t - nombre ou vecteur : points d'évaluation.
 
 ## 📤 Argument de sortie
 
@@ -20,9 +20,9 @@ Matrice de Bernstein
 
 <b>B = bernsteinMatrix(n, t)</b> construit une matrice de Bernstein<b>B</b> de dimensions length(t)-par-(n+1) lorsque t est un vecteur. 
 
-La matrice de Bernstein est aussi appelÃ©e matrice de BÃ©zier. 
+La matrice de Bernstein est aussi appelée matrice de Bézier. 
 
-Cette fonction permet de calculer les points d'une courbe de BÃ©zier.
+Cette fonction permet de calculer les points d'une courbe de Bézier.
 
 ## 💡 Exemple
 

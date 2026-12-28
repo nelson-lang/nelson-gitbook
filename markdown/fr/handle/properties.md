@@ -1,6 +1,6 @@
 # properties
 
-Renvoie les noms des proprietes publiques d'un objet ou d'une classe.
+Renvoie les noms des propriétés publiques d'un objet ou d'une classe.
 
 ## 📝 Syntaxe
 
@@ -13,26 +13,26 @@ Renvoie les noms des proprietes publiques d'un objet ou d'une classe.
 
 - h - un objet handle
 - obj - un objet classdef
-- className - un nom de classe sous forme de chaine, y compris les noms qualifies par paquet
+- className - un nom de classe sous forme de chaîne, y compris les noms qualifiés par paquet
 
 ## 📤 Argument de sortie
 
-- c - un tableau (cell) de chaines
+- c - un tableau (cell) de chaînes
 
 ## 📄 Description
 
 
-<b>properties</b> renvoie un tableau de chaines contenant les noms des proprietes publiques. 
+<b>properties</b> renvoie un tableau de chaînes contenant les noms des propriétés publiques. 
 
-Pour les classes classdef, les proprietes privees, protegees et limitees par liste d'acces ne sont pas listees. Les proprietes constantes peuvent etre lues avec <b>ClassName.PropertyName</b>. 
+Pour les classes classdef, les propriétés privées, protégées et limitées par liste d'accès ne sont pas listées. Les propriétés constantes peuvent être lues avec <b>ClassName.PropertyName</b>. 
 
-Pour les tableaux d'objets classdef, <b>properties</b> renvoie les proprietes publiques de la classe des elements. 
+Pour les tableaux d'objets classdef, <b>properties</b> renvoie les propriétés publiques de la classe des éléments. 
 
-Les proprietes dependantes et les evenements automatiques de proprietes observables sont analyses comme attributs, mais le dispatch des methodes get/set et les notifications automatiques restent limites.
+Les propriétés dépendantes et les événements automatiques de propriétés observables sont analysés comme attributs, mais le dispatch des méthodes get/set et les notifications automatiques restent limites.
 
 ## 💡 Exemple
 
-Lister les proprietes publiques d'un tableau d'objets classdef.
+Lister les propriétés publiques d'un tableau d'objets classdef.
 
 ```matlab
 clear classes
@@ -55,8 +55,8 @@ p = properties([a, b])
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
-| 2.0.0   | support des noms de classe classdef ajoute |
-| 2.0.0   | support des tableaux d'objets classdef ajoute |
+| 2.0.0   | support des noms de classe classdef ajouté |
+| 2.0.0   | support des tableaux d'objets classdef ajouté |
 
 <!--
 ## 👤 Auteur

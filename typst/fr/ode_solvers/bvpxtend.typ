@@ -2,7 +2,7 @@
 
 = bvpxtend <ode_solvers:bvpxtend>
 
-Etend une estimation de solution BVP.
+Étend une estimation de solution BVP.
 
 == Syntaxe
 
@@ -17,16 +17,16 @@ Etend une estimation de solution BVP.
 
 #table(
   columns: 2,
-  [Entree], [Details], 
+  [Entrée], [Détails], 
   [#strong[sol];], [Solution existante ou structure d'estimation initiale.], 
-  [#strong[xnew];], [Nouveaux points ajoutes au maillage ou remplacant le maillage precedent.], 
+  [#strong[xnew];], [Nouveaux points ajoutés au maillage ou remplacant le maillage précédent.], 
   [#strong[ynew];], [Valeurs optionnelles aux nouveaux points du maillage.], 
-  [#strong[solinit];], [Structure d'estimation etendue pour un autre appel #strong[bvp4c]; ou #strong[bvp5c];.], 
+  [#strong[solinit];], [Structure d'estimation étendue pour un autre appel #strong[bvp4c]; ou #strong[bvp5c];.], 
 )
 
 == Exemple
 
-Exemple complet des fonctionnalites DDE et BVP ajoutees.
+Exemple complet des fonctionnalités DDE et BVP ajoutées.
 
 ``````matlab
 rootPath = modulepath('ode_solvers', 'root');

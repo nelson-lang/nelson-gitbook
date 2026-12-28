@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">xlswrite</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Ecrire des donnees dans un fichier tableur Open XML.</div></div>
+<div class="section syntax-section"><div class="subtitle">Écrire des données dans un fichier tableur Open XML.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -39,11 +39,11 @@ status = xlswrite(filename, A, sheet, range)
 </tr>
 <tr>
 <td class="param-name">filename</td>
-<td>une chaine : nom de fichier .xlsx.</td>
+<td>une chaîne : nom de fichier .xlsx.</td>
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>tableau, cellule, table ou timetable a ecrire.</td>
+<td>tableau, cellule, table ou timetable à écrire.</td>
 </tr>
 <tr>
 <td class="param-name">sheet</td>
@@ -51,7 +51,7 @@ status = xlswrite(filename, A, sheet, range)
 </tr>
 <tr>
 <td class="param-name">range</td>
-<td>cellule de depart ou plage en notation A1.</td>
+<td>cellule de départ ou plage en notation A1.</td>
 </tr>
 </table>
 </div>
@@ -65,11 +65,11 @@ status = xlswrite(filename, A, sheet, range)
 </tr>
 <tr>
 <td class="param-name">status</td>
-<td>valeur logique indiquant si l'ecriture a reussi.</td>
+<td>valeur logique indiquant si l'écriture a réussi.</td>
 </tr>
 <tr>
 <td class="param-name">message</td>
-<td>chaine vide en cas de succes, sinon message d'erreur.</td>
+<td>chaîne vide en cas de succès, sinon message d'erreur.</td>
 </tr>
 </table>
 </div>
@@ -77,14 +77,14 @@ status = xlswrite(filename, A, sheet, range)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>xlswrite</b> ecrit les valeurs Nelson prises en charge dans un fichier .xlsx avec le backend Open XML.</p>
+    <p><b>xlswrite</b> écrit les valeurs Nelson prises en charge dans un fichier .xlsx avec le backend Open XML.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Ecrire puis relire une matrice.</div>
+<div class="example-title">Écrire puis relire une matrice.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">filename = [tempdir(), 'xlswrite_example.xlsx']; [status, message] = xlswrite(filename, magic(3), 'Data', 'A1'); values = xlsread(filename, 'Data', 'A1:C3')</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
@@ -108,7 +108,7 @@ status = xlswrite(filename, A, sheet, range)
 </tr>
 <tr>
 <td class="version">2.0.0</td>
-<td>support .xlsx Open XML ajoute.</td>
+<td>support .xlsx Open XML ajouté.</td>
 </tr>
 </table>
 </div>

@@ -1,6 +1,6 @@
 # kmedoids
 
-Partitionner des donnees en groupes avec des medoides.
+Partitionner des données en groupes avec des médoïdes.
 
 ## 📝 Syntaxe
 
@@ -10,7 +10,7 @@ Partitionner des donnees en groupes avec des medoides.
 ## 📄 Description
 
 
-<b>kmedoids</b> groupe les lignes de X avec une boucle serie de type PAM et le generateur aleatoire de Nelson pour les depart aleatoires.
+<b>kmedoids</b> groupe les lignes de X avec une boucle série de type PAM et le générateur aléatoire de Nelson pour les départ aléatoires.
 
 ## Fonction(s) utilisée(s)
 
@@ -23,7 +23,7 @@ Partitionner des donnees en groupes avec des medoides.
 
 ## 💡 Exemples
 
-Classer des observations et retourner les informations de medoides.
+Classer des observations et retourner les informations de médoïdes.
 
 ```matlab
 X = [0; 1; 10; 11];

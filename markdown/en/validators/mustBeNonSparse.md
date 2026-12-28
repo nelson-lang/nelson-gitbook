@@ -6,6 +6,8 @@ Checks that value is not sparse.
 
 - mustBeNonSparse(var)
 - mustBeNonSparse(var, argPosition)
+- mustBeNonsparse(var)
+- mustBeNonsparse(var, argPosition)
 - C++: void mustBeNonSparse(const ArrayOfVector& args, int argPosition)
 
 ## 📥 Input argument
@@ -16,7 +18,9 @@ Checks that value is not sparse.
 ## 📄 Description
 
 
-<b>mustBeNonSparse</b> checks that value is not sparse or raise an error.
+<b>mustBeNonSparse</b> checks that value is not sparse or raise an error. 
+
+<b>mustBeNonsparse</b> is another spelling of <b>mustBeNonSparse</b>: both names call the same function and raise the same error.
 
 ## 💡 Example
 
@@ -39,6 +43,7 @@ mustBeNonSparse(sparse(3))
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | lower case spelling mustBeNonsparse added |
 
 <!--
 ## 👤 Author

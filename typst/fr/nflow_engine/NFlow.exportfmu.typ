@@ -2,7 +2,7 @@
 
 = NFlow.exportfmu <nflow_engine:NFlow.exportfmu>
 
-Exporte un modele nflow en FMU source FMI 3.0 Co-Simulation.
+Exporte un modèle nflow en FMU source FMI 3.0 Co-Simulation.
 
 == Syntaxe
 
@@ -11,23 +11,23 @@ Exporte un modele nflow en FMU source FMI 3.0 Co-Simulation.
 
 == Argument d'entrée
 
-/ modelFile: une chaine : chemin du fichier .nflow.
-/ destinationDirectory: une chaine : repertoire de destination. Defaut : le repertoire du modele.
+/ modelFile: une chaîne : chemin du fichier .nflow.
+/ destinationDirectory: une chaîne : répertoire de destination. Défaut : le répertoire du modèle.
 
 == Argument de sortie
 
-/ fmuPath: une chaine : chemin complet de l'archive .fmu generee.
+/ fmuPath: une chaîne : chemin complet de l'archive .fmu générée.
 
 == Description
 
-#strong[NFlow.exportfmu]; genere le modele en C via le pipeline de generation partage (memes gates et diagnostics que #strong[nflow\_codegenerate];, passes interpreteur incluses, donc les ilots acausaux lineaires s'exportent aussi), l'enveloppe d'une interface FMI 3.0 Co-Simulation, et empaquete #raw("modelDescription.xml"); plus les sources C dans un FMU source #raw("<model>.fmu");.
+#strong[NFlow.exportfmu]; génère le modèle en C via le pipeline de génération partage (mêmes gates et diagnostics que #strong[nflow\_codegenerate];, passés interpréteur incluses, donc les îlots acausaux linéaires s'exportent aussi), l'enveloppe d'une interface FMI 3.0 Co-Simulation, et empaquete #raw("modelDescription.xml"); plus les sources C dans un FMU source #raw("<model>.fmu");.
 
- Les label sources externes deviennent des entrees FMU et les label sinks externes des sorties FMU. Seuls les signaux Float64 sont supportes a la frontiere du FMU ; les constructions conditionnelles au-dela des gates abaisses et les blocs FMU \/ nelsonFunction sont rejetes avec un message type.
+ Les label sources externes deviennent des entrées FMU et les label sinks externes des sorties FMU. Seuls les signaux Float64 sont supportés a la frontière du FMU ; les constructions conditionnelles au-dela des gates abaisses et les blocs FMU \/ nelsonFunction sont rejetés avec un message type.
 
 
 == Exemple
 
-Exporter un modele et recuperer le chemin de l'archive.
+Exporter un modèle et récupérer le chemin de l'archive.
 
 ``````matlab
 % fmu = NFlow.exportfmu('C:/models/lowpass.nflow', tempdir());

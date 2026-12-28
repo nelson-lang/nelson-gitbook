@@ -13,7 +13,7 @@ Largest consecutive integer in floating-point format.
 
 == Input argument
 
-/ V: a double or single variable.
+/ V: an array whose class, complexity and sparsity are given to the result.
 
 == Output argument
 
@@ -22,6 +22,8 @@ Largest consecutive integer in floating-point format.
 == Description
 
 #strong[flintmax]; returns largest consecutive integer in floating-point format.
+
+ #strong[flintmax('like', V)]; returns the value for the class of #strong[V];; a complex or sparse #strong[V]; gives a complex or sparse result.
 
 
 == Example
@@ -44,6 +46,7 @@ flintmax('single')
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], ['like' keeps the complexity and sparsity of the prototype.],
 )
 
 // Author: Allan CORNET

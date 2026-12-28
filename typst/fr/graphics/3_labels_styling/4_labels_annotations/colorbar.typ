@@ -2,7 +2,7 @@
 
 = colorbar <graphics:3_labels_styling.4_labels_annotations.colorbar>
 
-Ajoute une echelle de couleurs aux axes.
+Ajoute une échelle de couleurs aux axes.
 
 == Syntaxe
 
@@ -20,11 +20,11 @@ Ajoute une echelle de couleurs aux axes.
 
 == Argument d'entrée
 
-/ location: Emplacement de la barre de couleur : 'eastoutside', 'westoutside', 'northoutside', 'southoutside', 'east', 'west', 'north', 'south' ou 'manual'. Les valeurs 'horizontal' et 'vertical' sont acceptees comme alias de compatibilite de 'southoutside' et 'eastoutside'.
-/ target: Axes auxquels appartient l'echelle de couleurs. Si la cible est omise, les axes courants sont utilises.
+/ location: Emplacement de la barre de couleur : 'eastoutside', 'westoutside', 'northoutside', 'southoutside', 'east', 'west', 'north', 'south' ou 'manual'. Les valeurs 'horizontal' et 'vertical' sont acceptées comme alias de compatibilité de 'southoutside' et 'eastoutside'.
+/ target: Axes auxquels appartient l'échelle de couleurs. Si la cible est omise, les axes courants sont utilisés.
 / c: Objet graphique colorbar.
-/ propertyName, propertyValue: Paires nom-valeur appliquees aux proprietes de la barre de couleur lors de sa creation.
-/ 'off', 'delete', 'hide': Supprime la barre de couleur associee aux axes courants, aux axes specifies ou a la barre de couleur specifiee.
+/ propertyName, propertyValue: Paires nom-valeur appliquées aux propriétés de la barre de couleur lors de sa création.
+/ 'off', 'delete', 'hide': Supprime la barre de couleur associée aux axes courants, aux axes spécifiés ou a la barre de couleur spécifiée.
 
 == Argument de sortie
 
@@ -32,17 +32,19 @@ Ajoute une echelle de couleurs aux axes.
 
 == Description
 
-#strong[colorbar]; ajoute une echelle de couleurs a un graphique. La barre de couleur est un objet graphique rattache a la figure et associe a des axes.
+#strong[colorbar]; ajoute une échelle de couleurs a un graphique. La barre de couleur est un objet graphique rattache a la figure et associe à des axes.
 
- L'emplacement par defaut est #strong[eastoutside];. Les emplacements externes reservent de la place pres des axes. Les emplacements internes dessinent la barre de couleur dans la zone des axes. Affecter la propriete #strong[Position]; passe #strong[Location]; a #strong[manual];.
+ L'emplacement par défaut est #strong[eastoutside];. Les emplacements externes reservent de la place près des axes. Les emplacements internes dessinent la barre de couleur dans la zone des axes. Affecter la propriété #strong[Position]; passe #strong[Location]; a #strong[manual];.
 
- La propriete #strong[Location]; accepte aussi #strong[layout]; pour les dispositions en tuiles. Utilisez #strong[colorbar(ax, 'Location', 'layout')]; puis affectez #strong[c.Layout.Tile]; avec un numero de tuile ou avec 'east', 'west', 'north' ou 'south'. La forme positionnelle #strong[colorbar(ax, 'layout')]; n'est pas acceptee.
+ Chaque appel crée une nouvelle barre de couleur. Elle remplace la barre de couleur des mêmes axes au même emplacement ; les barres de couleur de ces axes aux autres emplacements restent.
 
- Les proprietes visuelles importantes incluent #strong[Box];, #strong[Color];, #strong[Direction];, #strong[FontAngle];, #strong[FontName];, #strong[FontSize];, #strong[FontWeight];, #strong[Limits];, #strong[LineWidth];, #strong[AxisLocation];, #strong[TickDirection];, #strong[TickLabelInterpreter];, #strong[TickLabels];, #strong[TickLength];, #strong[Ticks];, #strong[Units];, #strong[Visible]; et #strong[Label];.
+ La propriété #strong[Location]; accepte aussi #strong[layout]; pour les dispositions en tuiles. Utilisez #strong[colorbar(ax, 'Location', 'layout')]; puis affectez #strong[c.Layout.Tile]; avec un numéro de tuile ou avec 'east', 'west', 'north' ou 'south'. La forme positionnelle #strong[colorbar(ax, 'layout')]; n'est pas acceptée.
 
- Les valeurs automatiques de #strong[Limits];, #strong[Ticks]; et #strong[TickLabels]; sont mises a jour depuis les limites de couleur et la palette des axes associes. Affecter #strong[Limits];, #strong[Ticks];, #strong[TickLabels];, #strong[AxisLocation]; ou #strong[Position]; passe la propriete de mode correspondante en manuel lorsque c'est approprie.
+ Les propriétés visuelles importantes incluent #strong[Box];, #strong[Color];, #strong[Direction];, #strong[FontAngle];, #strong[FontName];, #strong[FontSize];, #strong[FontWeight];, #strong[Limits];, #strong[LineWidth];, #strong[AxisLocation];, #strong[TickDirection];, #strong[TickLabelInterpreter];, #strong[TickLabels];, #strong[TickLength];, #strong[Ticks];, #strong[Units];, #strong[Visible]; et #strong[Label];.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.colorbar.properties>)[proprietes de colorbar]; pour la liste complete des proprietes.
+ Les valeurs automatiques de #strong[Limits];, #strong[Ticks]; et #strong[TickLabels]; sont mises à jour depuis les limites de couleur et la palette des axes associés. Affecter #strong[Limits];, #strong[Ticks];, #strong[TickLabels];, #strong[AxisLocation]; ou #strong[Position]; passe la propriété de mode correspondante en manuel lorsque c'est approprié.
+
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.colorbar.properties>)[proprietes de colorbar]; pour la liste complète des propriétés.
 
 
 == Exemples
@@ -69,7 +71,7 @@ colorbar('southoutside');
 
 
 #align(center)[#image("colorbar_2.svg")]
-Personnaliser les graduations, leurs textes et le libelle de la barre.
+Personnaliser les graduations, leurs textes et le libellé de la barre.
 
 ``````matlab
 figure();
@@ -125,7 +127,7 @@ end
   table.header([Version], [Description]),
   [1.0.0], [version initiale],
   [1.15.0], [ajout du support de l'argument location],
-  [2.0.0], [reimplementation comme objet graphique colorbar natif],
+  [2.0.0], [réimplémentation comme objet graphique colorbar natif],
 )
 
 // Auteur: Allan CORNET

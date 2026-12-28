@@ -1,0 +1,137 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>NFlow.fmi.build</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">NFlow.fmi.build</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Compile les sources C d'une FMU pour cette plateforme.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">fmuPath = NFlow.fmi.build(fmuFile)
+fmuPath = NFlow.fmi.build(fmuFile, outFile)
+[fmuPath, built] = NFlow.fmi.build(..., 'OnlyIfMissing', tf)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">fmuFile</td>
+<td>une chaîne scalaire ou un vecteur ligne de caractères : le chemin d'une archive <b>.fmu</b> (FMI 2.0 ou 3.0).</td>
+</tr>
+<tr>
+<td class="param-name">outFile</td>
+<td>une chaîne scalaire ou un vecteur ligne de caractères : la FMU à écrire. Sans lui, <b>fmuFile</b> est mise à jour sur place.</td>
+</tr>
+<tr>
+<td class="param-name">'OnlyIfMissing'</td>
+<td>un logique : <b>true</b> laisse telle quelle une FMU qui contient déjà un binaire pour cette plateforme (elle est seulement copiée vers <b>outFile</b>). Par défaut : <b>false</b>.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">fmuPath</td>
+<td>un vecteur ligne de caractères : le chemin de la FMU écrite.</td>
+</tr>
+<tr>
+<td class="param-name">built</td>
+<td>un logique : <b>true</b> lorsque les sources ont été compilées.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p><b>NFlow.fmi.build</b> compile les sources C livrées dans une FMU en une bibliothèque partagée pour la plateforme courante, et l'ajoute à l'archive sous <b>binaries/&lt;plateforme&gt;/&lt;modelIdentifier&gt;</b>. Une FMU qui ne livre que ses sources peut alors être simulée par les blocs <b>fmu</b> et <b>fmuMe</b>, <b>NFlow.fmi.coSimulate</b> et <b>NFlow.fmi.modelExchange</b>.</p>
+    <p>Les fichiers sources, définitions du préprocesseur et répertoires d'inclusion sont lus dans <b>sources/buildDescription.xml</b> pour FMI 3.0, et dans les <b>SourceFiles</b> des interfaces Co-Simulation et Model Exchange de la description de modèle pour FMI 2.0. Les en-têtes FMI utilisés pour la compilation sont fournis avec Nelson.</p>
+    <p>Le dossier de plateforme suit le standard FMI : un tuple de plateforme comme <b>x86_64-windows</b>, <b>x86_64-linux</b> ou <b>aarch64-windows</b> pour FMI 3.0, et <b>win64</b>, <b>linux64</b> ou <b>darwin64</b> pour FMI 2.0 sur les plateformes x86.</p>
+    <p>Un compilateur C doit être configuré (<b>havecompiler</b>, <b>configuremsvc</b> ou <b>configuremingw</b>) ; CMake pilote la compilation.</p>
+    <p><b>NFlow.ssp.import</b> appelle <b>NFlow.fmi.build</b> avec <b>'OnlyIfMissing'</b> sur les modèles de composants d'un paquet SSP qui n'ont pas de binaire pour cette plateforme : la copie du paquet placée à côté du modèle est compilée, le paquet reste inchangé, et le rapport d'import contient une entrée <b>fmuBuilt</b>.</p>
+    <p>Des erreurs sont levées lorsque la FMU est introuvable (<b>fmuNotFound</b>), ne déclare aucun fichier source (<b>noSources</b>), lorsqu'aucun compilateur n'est configuré (<b>noCompiler</b>) ou lorsque la compilation échoue (<b>buildFailed</b>).</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Exemples</div>
+<div class="example">
+<div class="example-title">Une FMU qui contient déjà un binaire pour cette plateforme est conservée telle quelle.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">fmu = [modulepath('nflow_fmi', 'root'), '/examples/Dahlquist.fmu'];
+[p, built] = NFlow.fmi.build(fmu, [tempdir(), '/Dahlquist_copy.fmu'], 'OnlyIfMissing', true)</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Compiler une FMU qui ne livre que ses sources (nécessite un compilateur C).</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">tree = [tempname(), '_dahlquist'];
+unzip([modulepath('nflow_fmi', 'root'), '/examples/Dahlquist.fmu'], tree);
+rmdir([tree, '/binaries'], 's');
+src = [tempdir(), '/DahlquistSources.fmu'];
+zip(src, {[tree, '/modelDescription.xml'], [tree, '/sources']}, [tree, '/']);
+p = NFlow.fmi.build(src);
+r = NFlow.fmi.coSimulate(p, 1, 0.1);
+r.outputs(end)</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../nflow_fmi/NFlow.fmi.info.html">NFlow.fmi.info</a><a class="see-also-link" href="../nflow_fmi/NFlow.fmi.coSimulate.html">NFlow.fmi.coSimulate</a><a class="see-also-link" href="../nflow_ssp/NFlow.ssp.import.html">NFlow.ssp.import</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">2.1.0</td>
+<td>version initiale</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

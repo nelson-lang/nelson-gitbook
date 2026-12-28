@@ -39,7 +39,7 @@ x = qmr(A, b, tol, maxit, M1, M2, x0)
 </tr>
 <tr>
 <td class="param-name">A</td>
-<td>sparse square coefficient matrix.</td>
+<td>a real or complex single or double square matrix, sparse or full, or a function handle: <b>afun(x, 'notransp')</b> returns <b>A*x</b> and <b>afun(x, 'transp')</b> returns <b>A'*x</b>.</td>
 </tr>
 <tr>
 <td class="param-name">b</td>
@@ -166,6 +166,10 @@ b = single([1; 2]);
 <tr>
 <td class="version">2.0.0</td>
 <td>sparse single and sparse single complex inputs, matrix preconditioners, and function handle preconditioners supported.</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>A can be a full matrix or a function handle</td>
 </tr>
 </table>
 </div>

@@ -22,7 +22,7 @@ Bode plot of a SISO LTI system with plotting options.
 
 == Output argument
 
-/ magnitude: Magnitude: size 1 x 1 x k (SISO).
+/ magnitude: Gain as an absolute value: size 1 x 1 x k (SISO). #strong[20 \* log10(magnitude)]; gives decibels.
 / phase: Phase: size 1 x 1 x k (SISO).
 / w: Frequencies: a vector: 1 x k.
 
@@ -62,6 +62,7 @@ bodeplot(G, opt, '--');
   columns: 2,
   table.header([Version], [Description]),
   [1.0.0], [initial version],
+  [2.0.0], [magnitude is returned as an absolute value instead of decibels],
 )
 
 // Author: Allan CORNET

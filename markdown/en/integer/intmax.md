@@ -6,10 +6,12 @@ Return the largest integer that can be represented in an integer type.
 
 - imax = intmax()
 - imax = intmax(classname)
+- imax = intmax('like', p)
 
 ## 📥 Input argument
 
 - classname - a string: by default: int32
+- p - an integer array whose class is given to the result.
 
 ## 📤 Output argument
 
@@ -36,7 +38,9 @@ Supported values for the string <b>classname</b> are:
 
 'int64' 
 
-'uint64'
+'uint64' 
+
+<b>intmax('like', p)</b> returns the value for the integer class of <b>p</b>.
 
 ## 💡 Examples
 
@@ -63,6 +67,7 @@ res = class(C)
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | 'like' form added. |
 
 <!--
 ## 👤 Author

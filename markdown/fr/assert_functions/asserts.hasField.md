@@ -1,6 +1,6 @@
 # asserts.hasField
 
-Verifie qu'une structure possede un champ.
+Vérifie qu'une structure possède un champ.
 
 ## 📝 Syntaxe
 
@@ -10,19 +10,19 @@ Verifie qu'une structure possede un champ.
 ## 📥 Argument d'entrée
 
 - s - Valeur structure.
-- fieldName - Nom de champ attendu sous forme de vecteur de caracteres ou scalaire string.
+- fieldName - Nom de champ attendu sous forme de vecteur de caractères ou scalaire string.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsque s contient fieldName. 
+L'assertion réussit lorsque s contient fieldName. 
 
-Les entrees non structure invalides levent immediatement une erreur d'argument.
+Les entrées non structure invalides levent immédiatement une erreur d'argument.
 
 ## 💡 Exemples
 

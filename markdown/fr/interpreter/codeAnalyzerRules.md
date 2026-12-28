@@ -5,56 +5,56 @@ Identifiants des diagnostics de l'analyseur de code.
 ## 📄 Description
 
 
-Cette page liste les identifiants de diagnostics signales par <b>checkcode</b>, <b>codeIssues</b> et <b>nelson-lint</b>. 
+Cette page liste les identifiants de diagnostics signalés par <b>checkcode</b>, <b>codeIssues</b> et <b>nelson-lint</b>. 
 
-Chaque identifiant est stable et peut etre utilise dans les fichiers de configuration ou dans les suppressions locales comme <b>%#ok<NLS0004></b>. 
+Chaque identifiant est stable et peut être utilisé dans les fichiers de configuration ou dans les suppressions locales comme <b>%#ok<NLS0004></b>. 
 
-| ID | Niveau par defaut | Categorie | Description | 
+| ID | Niveau par défaut | Catégorie | Description | 
 | --- | --- | --- | --- | 
-| NLS0001 | error | Syntax | Erreur de syntaxe, lexique, entree ou lecture. Le fichier source ne peut pas etre analyse ou ne peut pas etre lu. | 
-| NLS0002 | warning | Naming | Le nom de la fonction principale ou de la classe differe du nom du fichier source. | 
-| NLS0003 | warning | Flow | Du code ne peut jamais s'executer : apres **return**, **break**, **continue**, **error(id, message)**, **rethrow** ou **throw** dans le bloc courant, dans une branche sous une condition constante **false** ou apres une branche **if true**, et apres une boucle **while true** sans **break**. | 
-| NLS0004 | info | Dataflow | Une variable locale est assignee mais n'est jamais reutilisee ensuite. L'analyseur ignore le texte dans les commentaires et les chaines de caracteres, ne compte pas la partie gauche d'une affectation comme une utilisation, et ignore cette regle lorsque des affectations dynamiques rendent le flux local ambigu. | 
-| NLS0005 | warning | Dataflow | Une variable locale est utilisee avant sa premiere affectation locale dans un cas simple et conservateur. | 
-| NLS0006 | warning | Dataflow | Un argument de sortie declare n'est pas assigne par le corps de la fonction. | 
-| NLS0007 | info | Dataflow | Un argument d'entree n'est jamais utilise par le corps de la fonction. | 
+| NLS0001 | error | Syntax | Erreur de syntaxe, lexique, entrée ou lecture. Le fichier source ne peut pas être analysé ou ne peut pas être lu. | 
+| NLS0002 | warning | Naming | Le nom de la fonction principale ou de la classe diffère du nom du fichier source. | 
+| NLS0003 | warning | Flow | Du code ne peut jamais s'exécuter : après **return**, **break**, **continue**, **error(id, message)**, **rethrow** ou **throw** dans le bloc courant, dans une branche sous une condition constante **false** ou après une branche **if true**, et après une boucle **while true** sans **break**. | 
+| NLS0004 | info | Dataflow | Une variable locale est assignée mais n'est jamais réutilisée ensuite, ou une valeur qui lui est assignée est écrasée ou jamais lue sur tous les chemins qui suivent, boucles et blocs try/catch compris. Une affectation de champ n'est pas signalée car elle peut modifier un objet handle. L'analyseur ignore le texte dans les commentaires et les chaînes de caractères, ne compte pas la partie gauche d'une affectation comme une utilisation, et ignore cette règle lorsque des affectations dynamiques rendent le flux local ambigu. | 
+| NLS0005 | warning | Dataflow | Une variable locale est utilisée avant sa première affectation locale dans un cas simple et conservateur. | 
+| NLS0006 | warning | Dataflow | Un argument de sortie déclare n'est pas assigné par le corps de la fonction. | 
+| NLS0007 | info | Dataflow | Un argument d'entrée n'est jamais utilisé par le corps de la fonction. | 
 | NLS0008 | warning | Flow | Un bloc vide semble probablement involontaire. | 
 | NLS0009 | warning | Flow | Une condition est une valeur constante triviale comme **true**, **false**, **1** ou **0**. | 
 | NLS0010 | warning | Style | Une ligne se termine par des espaces inutiles. Ce diagnostic est corrigeable trivialement. | 
 | NLS0011 | warning | Style | Le fichier ne se termine pas par une nouvelle ligne. Ce diagnostic est corrigeable trivialement. | 
-| NLS0012 | warning | Style | Une ligne depasse la longueur maximale configuree. | 
-| NLS0013 | error | Repository | Un terme interdit par les regles du depot apparait dans le code source ou l'aide. | 
-| NLS0014 | warning ou error | Metrics | La complexite cyclomatique depasse le seuil configure. | 
-| NLS0015 | warning ou error | Metrics | La complexite cyclomatique modifiee depasse le seuil configure. | 
-| NLS0016 | error | Security | La ligne source contient un caractere de formatage directionnel invisible. | 
-| NLS0017 | info | Readability | Un appel d'affichage encapsule **sprintf**. Preferer une sortie formatee directe pour un code plus clair. | 
-| NLS0018 | info | Readability | Un appel de diagnostic encapsule **sprintf**. Preferer le passage direct des arguments formates. | 
+| NLS0012 | warning | Style | Une ligne dépasse la longueur maximale configurée. | 
+| NLS0013 | error | Repository | Un terme interdit par les règles du dépôt apparaît dans le code source ou l'aide. | 
+| NLS0014 | warning ou error | Metrics | La complexité cyclomatique dépasse le seuil configuré. | 
+| NLS0015 | warning ou error | Metrics | La complexité cyclomatique modifiée dépasse le seuil configuré. | 
+| NLS0016 | error | Security | La ligne source contient un caractère de formatage directionnel invisible. | 
+| NLS0017 | info | Readability | Un appel d'affichage encapsulé **sprintf**. Preferer une sortie formatée directe pour un code plus clair. | 
+| NLS0018 | info | Readability | Un appel de diagnostic encapsulé **sprintf**. Preferer le passage direct des arguments formatés. | 
 | NLS0019 | error | Config | Le fichier de configuration de l'analyseur de code est invalide. | 
-| NLS0020 | warning | Metrics | Un fichier depasse le nombre maximal de lignes configure. | 
-| NLS0021 | warning | Metrics | Une fonction depasse le nombre maximal de lignes configure. | 
-| NLS0022 | warning | Security | Un appel dynamique de code ou une mutation de workspace dangereuse est utilise. Les appels **load** simples en forme commande peuvent proposer une suggestion non sure pour capturer les donnees chargees dans une structure. | 
-| NLS0023 | info | Dataflow | Une fonction locale n'est jamais appelee dans son fichier. | 
-| NLS0024 | warning | Dataflow | Une variable locale masque une fonction locale du meme fichier. | 
-| NLS0025 | warning | Numeric | Un litteral flottant est compare avec une egalite exacte. | 
-| NLS0026 | warning ou error | Metrics | La complexite cognitive depasse le seuil configure. | 
-| NLS0027 | allow par defaut | Documentation | Une fonction publique ou une classe n'a pas de commentaire d'aide. Ce diagnostic peut inserer un squelette de commentaire d'aide. | 
-| NLS0028 | warning | Dataflow | Une variable de fonction imbriquee masque un symbole d'une portee parente. | 
-| NLS0029 | warning | Dataflow | Une variable locale masque un symbole importe. | 
-| NLS0030 | info | Dataflow | Un symbole importe n'est jamais utilise. | 
-| NLS0031 | warning | Classdef | Une propriete de classe est declaree plusieurs fois dans la meme classe. | 
-| NLS0032 | warning | Classdef | Une methode de classe est declaree plusieurs fois dans la meme classe. | 
-| NLS0033 | warning | Classdef | Un evenement de classe est declare plusieurs fois dans la meme classe. | 
+| NLS0020 | warning | Metrics | Un fichier dépasse le nombre maximal de lignes configuré. | 
+| NLS0021 | warning | Metrics | Une fonction dépasse le nombre maximal de lignes configuré. | 
+| NLS0022 | warning | Security | Un appel dynamique de code ou une mutation de workspace dangereuse est utilisé. Les appels **load** simples en forme commande peuvent proposer une suggestion non sure pour capturer les données chargées dans une structure. | 
+| NLS0023 | info | Dataflow | Une fonction locale n'est jamais appelée dans son fichier. | 
+| NLS0024 | warning | Dataflow | Une variable locale masque une fonction locale du même fichier. | 
+| NLS0025 | warning | Numeric | Un littéral flottant est comparé avec une égalité exacte. | 
+| NLS0026 | warning ou error | Metrics | La complexité cognitive dépasse le seuil configuré. | 
+| NLS0027 | allow par défaut | Documentation | Une fonction publique ou une classe n'a pas de commentaire d'aide. Ce diagnostic peut insérer un squelette de commentaire d'aide. | 
+| NLS0028 | warning | Dataflow | Une variable de fonction imbriquée masque un symbole d'une portée parente. | 
+| NLS0029 | warning | Dataflow | Une variable locale masque un symbole importé. | 
+| NLS0030 | info | Dataflow | Un symbole importe n'est jamais utilisé. | 
+| NLS0031 | warning | Classdef | Une propriété de classe est déclarée plusieurs fois dans la même classe. | 
+| NLS0032 | warning | Classdef | Une méthode de classe est déclarée plusieurs fois dans la même classe. | 
+| NLS0033 | warning | Classdef | Un événement de classe est déclaré plusieurs fois dans la même classe. | 
 | NLS0034 | warning | Dataflow | Une variable locale ou un argument masque un nom de fonction builtin. | 
-| NLS0035 | warning | Classdef | Une variable ou un argument de methode masque un nom de propriete de classe. | 
-| NLS0036 | info | Dataflow | Une affectation locale masque un nom d'argument d'entree. | 
-| NLS0037 | warning | Classdef | Une superclasse est listee plusieurs fois dans la meme classe. | 
-| NLS0038 | warning | Classdef | Un attribut de classe est liste plusieurs fois dans la meme classe. | 
-| NLS0039 | info | Performance | Une variable grandit a chaque iteration d'une boucle : **x(end + 1) = v**, **x = [x, v]**, ou **x(k) = v** avec **k** l'indice de boucle et **x** vide ou non defini avant la boucle. Il vaut mieux la preallouer, par exemple avec **zeros** ou **cell**. | 
-| NLS0040 | info | Readability | **isempty(strfind(str, pattern))** est utilise : **~contains(str, pattern)** est plus lisible, et **contains(str, pattern)** remplace **~isempty(strfind(str, pattern))**. | 
+| NLS0035 | warning | Classdef | Une variable ou un argument de méthode masque un nom de propriété de classe. | 
+| NLS0036 | info | Dataflow | Une affectation locale masque un nom d'argument d'entrée. | 
+| NLS0037 | warning | Classdef | Une superclasse est listée plusieurs fois dans la même classe. | 
+| NLS0038 | warning | Classdef | Un attribut de classe est listé plusieurs fois dans la même classe. | 
+| NLS0039 | info | Performance | Une variable grandit à chaque itération d'une boucle : **x(end + 1) = v**, **x = [x, v]**, ou **x(k) = v** avec **k** l'indice de boucle et **x** vide ou non défini avant la boucle. Il vaut mieux la préallouer, par exemple avec **zeros** ou **cell**. | 
+| NLS0040 | info | Readability | **isempty(strfind(str, pattern))** est utilisé : **~contains(str, pattern)** est plus lisible, et **contains(str, pattern)** remplace **~isempty(strfind(str, pattern))**. | 
 
  
 
-Les niveaux des regles peuvent etre changes avec l'objet <b>rules</b> de <b>nelson-lint.json</b>. Les fichiers de configuration version 2 doivent declarer <b>"version": 2</b>. Les niveaux acceptes sont <b>allow</b>, <b>info</b>, <b>warning</b> et <b>error</b>.
+Les niveaux des règles peuvent être changes avec l'objet <b>rules</b> de <b>nelson-lint.json</b>. Les fichiers de configuration version 2 doivent déclarer <b>"version": 2</b>. Les niveaux acceptés sont <b>allow</b>, <b>info</b>, <b>warning</b> et <b>error</b>.
 
 ## Fonction(s) utilisée(s)
 
@@ -62,7 +62,7 @@ checkcode, codeIssues, nelson-lint
 
 ## 💡 Exemple
 
-Supprimer un diagnostic de variable locale volontairement inutilisee.
+Supprimer un diagnostic de variable locale volontairement inutilisée.
 
 ```matlab
 %#ok<NLS0004>

@@ -2,7 +2,7 @@
 
 = optim.problemdef.OptimizationProblem <optimization:optim.problemdef.OptimizationProblem>
 
-Objet probleme d'optimisation.
+Objet problème d'optimisation.
 
 == Syntaxe
 
@@ -13,20 +13,20 @@ Objet probleme d'optimisation.
 == Argument d'entrée
 
 / Objective: expression objectif a minimiser ou maximiser.
-/ Constraints: structure de contraintes d'optimisation nommees.
-/ Name, Value: proprietes du probleme comme Objective, Description et ObjectiveSense.
+/ Constraints: structure de contraintes d'optimisation nommées.
+/ Name, Value: propriétés du problème comme Objective, Description et ObjectiveSense.
 
 == Argument de sortie
 
-/ prob: objet probleme d'optimisation.
-/ sol: structure solution renvoyee par solve.
+/ prob: objet problème d'optimisation.
+/ sol: structure solution renvoyée par solve.
 / fval: valeur de l'objectif a la solution.
 
 == Description
 
 optim.problemdef.OptimizationProblem stocke un objectif, des contraintes, des variables, le sens de l'objectif et une description.
 
- Utilisez optimproblem pour creer l'objet et solve pour calculer une solution.
+ Utilisez optimproblem pour créer l'objet et solve pour calculer une solution.
 
 
 == Fonction(s) utilisée(s)
@@ -35,7 +35,7 @@ optimproblem optimvar solve
 
 == Exemple
 
-Creer et resoudre un petit probleme contraint.
+Créer et résoudre un petit problème contraint.
 
 ``````matlab
 x = optimvar('x', 2, 1, 'LowerBound', 0);

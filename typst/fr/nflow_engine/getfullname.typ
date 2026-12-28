@@ -18,7 +18,7 @@ Renvoie le chemin complet d'un bloc ou d'un modèle depuis son handle.
 
 == Description
 
-#strong[getfullname]; renvoie le chemin complet qui identifie le bloc ou le modèle désigné par un handle. Un handle de bloc donne #strong['modèle\/NomDeBloc']; ; un handle de modèle donne #strong['modèle'];.
+#strong[getfullname]; renvoie le chemin complet qui identifie le bloc ou le modèle désigné par un handle. Un handle de bloc donné #strong['modèle\/NomDeBloc']; ; un handle de modèle donné #strong['modèle'];.
 
  C'est l'inverse de #strong[getNFlowBlockHandle];. Un chemin (char) est déjà un nom complet et est renvoyé tel quel. Un tableau de cellules de handles renvoie un tableau de cellules de chemins de même forme.
 
@@ -29,7 +29,7 @@ Renvoie le chemin complet d'un bloc ou d'un modèle depuis son handle.
 
 ``````matlab
 new_system('demo');
-add_block('nflow/math/gain', 'demo/Gain');
+add_block('nflow/math/Gain', 'demo/Gain');
 h = getNFlowBlockHandle('demo/Gain');
 path = getfullname(h)
 bdclose('demo');

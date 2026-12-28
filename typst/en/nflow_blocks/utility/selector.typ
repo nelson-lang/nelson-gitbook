@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= selector <nflow_blocks:utility.selector>
+= Selector <nflow_blocks:utility.Selector>
 
 
-#block-icon(image("selector.svg"))
+#block-icon(image("Selector.svg"))
 
 Selects elements from an input signal by one-based indices.
 
 == Syntax
 
-- #raw("Block type: selector");
+- #raw("Block type: Selector");
 
 == Description
 
@@ -29,5 +29,5 @@ The #strong[Selector]; block copies the elements listed by #strong[Indices]; to 
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/selector.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/Selector.cpp", title: "Runtime")
 

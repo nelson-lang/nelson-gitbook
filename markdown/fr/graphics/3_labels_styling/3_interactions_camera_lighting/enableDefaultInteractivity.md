@@ -1,6 +1,6 @@
 # enableDefaultInteractivity
 
-Active les interactions integrees des axes.
+Active les interactions intégrées des axes.
 
 ## 📝 Syntaxe
 
@@ -13,11 +13,11 @@ Active les interactions integrees des axes.
 ## 📄 Description
 
 
-<b>enableDefaultInteractivity(ax)</b> reactive les interactions integrees des axes <b>ax</b> apres qu'elles ont ete desactivees avec <b>disableDefaultInteractivity</b>. 
+<b>enableDefaultInteractivity(ax)</b> réactive les interactions intégrées des axes <b>ax</b> après qu'elles ont été désactivées avec <b>disableDefaultInteractivity</b>. 
 
-Avec les interactions integrees activees, glisser le curseur sur les axes deplace le contenu (ou le fait pivoter pour une vue 3-D) et la molette zoome. 
+Avec les interactions intégrées activées, glisser le curseur sur les axes déplace le contenu (ou le fait pivoter pour une vue 3-D) et la molette zoome. 
 
-C'est l'etat par defaut d'un nouvel axes.
+C'est l'état par défaut d'un nouvel axes.
 
 ## 💡 Exemple
 

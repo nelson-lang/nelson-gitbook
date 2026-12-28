@@ -10,13 +10,13 @@ Tutoriel : un runtime pour plusieurs applications.
 
 == Description
 
-Executer ces trois blocs dans l'ordre sous Windows, avec Inno Setup 6 sur la machine de construction. L'installateur produit contient le runtime requis par les deux applications, mais pas les applications. Distribuer separement leurs Results.Files.
+Exécuter ces trois blocs dans l'ordre sous Windows, avec Inno Setup 6 sur la machine de construction. L'installateur produit contient le runtime requis par les deux applications, mais pas les applications. Distribuer séparément leurs Results.Files.
 
- Cet exemple installe dans un repertoire temporaire prive avec \/PORTABLE\=1 et le selectionne explicitement par NELSONC\_RUNTIME\_ROOT. Une installation normale enregistree est decouverte automatiquement par les lanceurs actuels. Le desinstalleur local dans target retire le runtime partage et conserve les executables des applications.
+ Cet exemple installe dans un répertoire temporaire privé avec \/PORTABLE\=1 et le sélectionne explicitement par NELSONC\_RUNTIME\_ROOT. Une installation normale enregistrée est découverte automatiquement par les lanceurs actuels. Le desinstalleur local dans target retire le runtime partage et conserve les exécutables des applications.
 
- Le bloc 3 utilise les arguments non interactifs du runtime. Pour employer un fichier de reponses, ecrire agreeToLicense\=yes, destinationFolder\=la cible absolue et outputFile\=un nouveau journal sur des lignes separees, puis appeler l'installateur avec -inputfile suivi du chemin du fichier. Conserver \/CURRENTUSER \/PORTABLE\=1 pour cet exemple isole ; omettre \/PORTABLE\=1 pour enregistrer un runtime partage.
+ Le bloc 3 utilise les arguments non interactifs du runtime. Pour employer un fichier de réponses, écrire agreeToLicense\=yes, destinationFolder\=la cible absolue et outputFile\=un nouveau journal sur des lignes séparées, puis appeler l'installateur avec -inputfile suivi du chemin du fichier. Conserver \/CURRENTUSER \/PORTABLE\=1 pour cet exemple isole ; omettre \/PORTABLE\=1 pour enregistrer un runtime partagé.
 
- Si le processus d'installation est interrompu, relancer la commande d'installation du bloc 3 avec le meme installateur et la meme cible. Ne pas supprimer .nelson-runtime-update. L'installateur verifie son journal de reprise et termine l'installation avant le lancement des applications. Un autre paquet est refuse tant qu'une mise a jour incomplete subsiste. Les fichiers modifies ou donnees de reprise alterees exigent une inspection, pas un remplacement force ; voir compiler.runtime.customInstaller pour les limites et repertoires de reprise conserves.
+ Si le processus d'installation est interrompu, relancer la commande d'installation du bloc 3 avec le même installateur et la même cible. Ne pas supprimer .nelson-runtime-update. L'installateur vérifie son journal de reprise et termine l'installation avant le lancement des applications. Un autre paquet est refusé tant qu'une mise à jour incomplète subsiste. Les fichiers modifiés ou données de reprise altérées exigent une inspection, pas un remplacement force ; voir compiler.runtime.customInstaller pour les limites et répertoires de reprise conservés.
 
 
 == Exemples
@@ -35,7 +35,7 @@ first = compiler.build.standaloneApplication(entryA, 'OutputDir', fullfile(work,
 second = compiler.build.standaloneApplication(entryB, 'OutputDir', fullfile(work, 'two'));
 ``````
 
-2. Regrouper leur runtime partage
+2. Regrouper leur runtime partagé
 
 ``````matlab
 compiler.runtime.customInstaller('SharedRuntime', [first, second], ...
@@ -44,7 +44,7 @@ compiler.runtime.customInstaller('SharedRuntime', [first, second], ...
 installer = fullfile(work, 'installer', 'SharedRuntime.exe');
 ``````
 
-3. Installer et executer les applications
+3. Installer et exécuter les applications
 
 ``````matlab
 target = fullfile(work, 'runtime');

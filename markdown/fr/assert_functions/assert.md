@@ -1,6 +1,6 @@
 # assert
 
-Verifie qu'une condition est vraie.
+Vérifie qu'une condition est vraie.
 
 ## 📝 Syntaxe
 
@@ -13,24 +13,24 @@ Verifie qu'une condition est vraie.
 
 ## 📥 Argument d'entrée
 
-- condition - Scalaire ou tableau logique ou numerique reel a tester. Chaque entree doit etre non nulle.
-- message - Message d'echec personnalise optionnel. Les remplacements de format sont pris en charge avec les valeurs suivantes.
-- identifier - Identifiant d'erreur optionnel utilise lorsque l'assertion leve une erreur.
-- value - Valeur optionnelle inseree dans le format du message.
+- condition - Scalaire ou tableau logique ou numérique réel à tester. Chaque entrée doit être non nulle.
+- message - Message d'échec personnalisé optionnel. Les remplacements de format sont pris en charge avec les valeurs suivantes.
+- identifier - Identifiant d'erreur optionnel utilise lorsque l'assertion lève une erreur.
+- value - Valeur optionnelle insérée dans le format du message.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - Message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - Message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-<b>assert</b> leve une erreur lorsque condition est fausse et qu'aucune sortie n'est demandee. 
+<b>assert</b> lève une erreur lorsque condition est fausse et qu'aucune sortie n'est demandée. 
 
-Avec sorties, les echecs d'assertion sont retournes dans <b>res</b> et <b>msg</b> au lieu d'etre leves. 
+Avec sorties, les échecs d'assertion sont retournés dans <b>res</b> et <b>msg</b> au lieu d'être levés. 
 
-Utiliser le package <b>asserts</b> pour les helpers d'assertion qualifies, par exemple <b>asserts.isequal(...)</b>.
+Utiliser le package <b>asserts</b> pour les helpers d'assertion qualifiés, par exemple <b>asserts.isequal(...)</b>.
 
 ## 💡 Exemples
 
@@ -39,12 +39,12 @@ Condition vraie
 ```matlab
 assert(5 > 3);
 ```
-Message personnalise
+Message personnalisé
 
 ```matlab
 [res, msg] = assert(false, 'condition failed');
 ```
-Message formate
+Message formaté
 
 ```matlab
 [res, msg] = assert(false, 'value %.2f', 1.234);
@@ -65,7 +65,7 @@ Identifiant d'erreur
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
-| 2.0.0   | ajout des messages formates, des identifiants d'erreur et du mode avec sorties |
+| 2.0.0   | ajout des messages formatés, des identifiants d'erreur et du mode avec sorties |
 
 <!--
 ## 👤 Auteur

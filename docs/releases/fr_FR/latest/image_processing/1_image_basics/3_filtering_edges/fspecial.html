@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">fspecial</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Cree des filtres image 2D predefinis.</div></div>
+<div class="section syntax-section"><div class="subtitle">Crée des filtres image 2D prédéfinis.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -43,15 +43,15 @@ H = fspecial('gaussian', hsize, sigma)
 </tr>
 <tr>
 <td class="param-name">hsize</td>
-<td>Taille du filtre pour 'average', 'gaussian' et 'log'. Elle peut etre un scalaire ou un vecteur a deux elements entiers positifs.</td>
+<td>Taille du filtre pour 'average', 'gaussian' et 'log'. Elle peut être un scalaire ou un vecteur à deux éléments entiers positifs.</td>
 </tr>
 <tr>
 <td class="param-name">radius</td>
-<td>Rayon non negatif du disque utilise avec le type 'disk'.</td>
+<td>Rayon non négatif du disque utilisé avec le type 'disk'.</td>
 </tr>
 <tr>
 <td class="param-name">sigma</td>
-<td>Ecart type positif utilise avec le type 'gaussian' ou 'log'.</td>
+<td>Écart type positif utilisé avec le type 'gaussian' ou 'log'.</td>
 </tr>
 <tr>
 <td class="param-name">alpha</td>
@@ -69,7 +69,7 @@ H = fspecial('gaussian', hsize, sigma)
 </tr>
 <tr>
 <td class="param-name">H</td>
-<td>Noyau de filtre 2D predefini renvoye sous forme de matrice double.</td>
+<td>Noyau de filtre 2D prédéfini renvoye sous forme de matrice double.</td>
 </tr>
 </table>
 </div>
@@ -77,14 +77,14 @@ H = fspecial('gaussian', hsize, sigma)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Cree des filtres image 2D predefinis. Les types pris en charge incluent average, disk, gaussian, sobel, prewitt, laplacian et log.</p>
+    <p>Crée des filtres image 2D prédéfinis. Les types pris en charge incluent average, disk, gaussian, sobel, prewitt, laplacian et log.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Creer et afficher un filtre gaussien</div>
+<div class="example-title">Créer et afficher un filtre gaussien</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">H=fspecial('gaussian',[21 21],3);
 figure; imagesc(H); g=linspace(0,1,64)'; colormap([g g g]); title('Gaussian filter');</code></pre>

@@ -1,12 +1,12 @@
 #import "../nelson_help.typ": *
 
-= realImagToComplex <nflow_blocks:math.realImagToComplex>
+= RealImagToComplex <nflow_blocks:math.RealImagToComplex>
 
 Construit un signal complexe à partir d’entrées réelle et imaginaire.
 
 == Syntaxe
 
-- #raw("Block type: realImagToComplex");
+- #raw("Block type: RealImagToComplex");
 
 == Argument d'entrée
 
@@ -26,20 +26,20 @@ Construit un signal complexe à partir d’entrées réelle et imaginaire.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Blocs math], 
-  [Type], [#raw("realImagToComplex");], 
+  [Type], [#raw("RealImagToComplex");], 
   [Label], [Re-Im to Complex], 
 )
  #strong[Description];
 
  Combine le port d’entrée 1 (partie réelle) et le port d’entrée 2 (partie imaginaire) en un signal de sortie complexe.
 
- La complexité est un attribut de port orthogonal au type numérique : le signal complexe traverse les blocs mathématiques compatibles (gain, sum, mult, divide, negate, conjugate) et les blocs de routage, et redevient réel via #raw("complexToRealImag");, #raw("complexToMagnitudeAngle"); ou #raw("abs"); (module).
+ La complexité est un attribut de port orthogonal au type numérique : le signal complexe traverse les blocs mathématiques compatibles (Gain, Sum, Product, UnaryMinus, Math avec Function "conj") et les blocs de routage, et redevient réel via #raw("ComplexToRealImag");, #raw("ComplexToMagnitudeAngle"); ou #raw("Abs"); (module).
 
  La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
  #strong[Sources d’implémentation];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -52,7 +52,7 @@ Construit un signal complexe à partir d’entrées réelle et imaginaire.
 
 == Voir aussi
 
-#nlink(<nflow_blocks:math.complexToRealImag>)[complexToRealImag];, #nlink(<nflow_blocks:math.magnitudeAngleToComplex>)[magnitudeAngleToComplex];, #nlink(<nflow_blocks:math.conjugate>)[conjugate];.
+#nlink(<nflow_blocks:math.ComplexToRealImag>)[ComplexToRealImag];, #nlink(<nflow_blocks:math.MagnitudeAngleToComplex>)[MagnitudeAngleToComplex];, #nlink(<nflow_blocks:math.Math>)[Math];.
 
 == Historique
 

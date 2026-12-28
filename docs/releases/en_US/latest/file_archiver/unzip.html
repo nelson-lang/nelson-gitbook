@@ -25,6 +25,9 @@
 <span class="syntax-icon">📝</span>Syntax</div>
 <pre class="syntax-block"><code class="language-matlab">res = unzip(zipname)
 res = unzip(zipname, rootdir)
+res = unzip(zipname, rootdir, 'MaxExtractedSize', maxextractedsize)
+res = unzip(zipname, rootdir, 'MaxCompressionRatio', maxratio)
+res = unzip(zipname, Name, Value)
 </code></pre>
 </div>
 <div class="section">
@@ -37,11 +40,19 @@ res = unzip(zipname, rootdir)
 </tr>
 <tr>
 <td class="param-name">zipname</td>
-<td>a string: zip archive filename.</td>
+<td>a string: zip archive filename, or http or https URL of a zip archive.</td>
 </tr>
 <tr>
 <td class="param-name">rootdir</td>
 <td>a character vector or string scalar: root path for the files to decompress.</td>
+</tr>
+<tr>
+<td class="param-name">maxextractedsize</td>
+<td>a nonnegative integer: largest total number of bytes the extraction may write (default: Inf, no limit).</td>
+</tr>
+<tr>
+<td class="param-name">maxratio</td>
+<td>a positive number: an entry whose uncompressed size is more than maxratio times its compressed size is refused. Entries of 1 MiB or less are never refused for their ratio (default: Inf, no limit).</td>
 </tr>
 </table>
 </div>
@@ -64,17 +75,41 @@ res = unzip(zipname, rootdir)
 <span class="syntax-icon">📄</span>Description</div>
 <div>
     <p>
-      <b>unzip</b> extracts archived contents. Timestamps and attributes are preserved for each file.</p>
+      <b>unzip</b> extracts archived contents. Timestamps are preserved for each file.</p>
+    <p>Archive attributes are not applied on Windows. On Linux and macOS, execute permissions of entries made on Unix are restored.</p>
+    <p>A missing archive is an error and creates no destination folder. An entry with a wrong checksum is an error.</p>
+    <p>Entries stored or compressed with deflate, zstd, xz, bzip2 or lzma (methods 0, 8, 93, 95, 12 and 14) are supported. In the WebAssembly version, only stored and deflate entries are supported. Any other compression method (for example deflate64, method 9) is an error that names the method and the entry.</p>
+    <p>Protection against decompression bombs: an archive whose entries share the same bytes (overlapping entries) is always refused with the error <b>Nelson:io:zip:overlappingEntries</b>. An extraction whose total declared size is larger than the free disk space of the destination is refused with the error <b>Nelson:file_archiver:notEnoughSpace</b>.</p>
+    <p><b>MaxExtractedSize</b> limits the total size written (error <b>Nelson:file_archiver:extractedSizeLimit</b>). <b>MaxCompressionRatio</b> refuses entries that expand too much (error <b>Nelson:file_archiver:compressionRatioLimit</b>).</p>
+    <p>These checks use the sizes declared in the archive and are done before anything is written: when one fails, no file and no destination folder is created. While reading, an entry can never give more bytes than it declares.</p>
+    <p>When <b>zipname</b> is an http or https URL, the archive is first downloaded to a temporary file.</p>
+    <p>Ctrl+C stops the extraction and removes the file being written.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Examples</div>
 <div class="example"><div style="display:flex;align-items:flex-start;gap:8px;">
-<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">zip([tempdir(), 'test.zip'], [nelsonroot(), '/module_skeleton']);
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">folder = [tempdir(), createGUID()];
+mkdir(folder);
+filewrite([folder, '/a.txt'], 'first file');
+filewrite([folder, '/b.txt'], 'second file');
+zip([tempdir(), 'test.zip'], folder);
 r = unzip([tempdir(), 'test.zip'], [tempdir(), createGUID()])</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
+<div class="example">
+<div class="example-title">Extract with limits against decompression bombs</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">folder = [tempdir(), createGUID()];
+mkdir(folder);
+filewrite([folder, '/a.txt'], 'first file');
+filewrite([folder, '/b.txt'], 'second file');
+zip([tempdir(), 'test.zip'], folder);
+r = unzip([tempdir(), 'test.zip'], [tempdir(), createGUID()], 'MaxExtractedSize', 1e9, 'MaxCompressionRatio', 1000)</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
 </div>
 <div class="section">
 <div class="section-title">
@@ -92,6 +127,10 @@ r = unzip([tempdir(), 'test.zip'], [tempdir(), createGUID()])</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>attributes not applied on Windows, execute permissions restored on Unix, checksum verified, http or https URL accepted, MaxExtractedSize and MaxCompressionRatio options, overlapping entries and free disk space checked, zstd, xz, bzip2 and lzma entries read.</td>
 </tr>
 </table>
 </div>

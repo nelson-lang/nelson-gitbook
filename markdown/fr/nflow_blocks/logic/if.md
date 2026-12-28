@@ -1,10 +1,10 @@
-# if
+# If
 
 Sélectionne une sortie d'action à partir d'une expression booléenne sur les entrées.
 
 ## 📝 Syntaxe
 
-- Type de bloc : if
+- Type de bloc : If
 
 ## 📥 Argument d'entrée
 
@@ -35,20 +35,20 @@ La clause if et chaque clause elseif sont évaluées dans l'ordre sur les entré
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | if | 
+| Type de bloc | If | 
 | Famille | Blocs logiques | 
 | Phases | ALGEBRAIC | 
 
  
 
-<b>Capacites etendues</b> 
+<b>Capacités étendues</b> 
 
-Generation de code : prise en charge pour C et Rust.
+Génération de code : prise en charge pour C et Rust.
 
 
 ## 🔗 Voir aussi
 
-[switchCase](../../nflow_blocks/logic/switchCase.md), [merge](../../nflow_blocks/utility/merge.md).
+[SwitchCase](../../nflow_blocks/logic/SwitchCase.md), [Merge](../../nflow_blocks/utility/Merge.md).
 
 ## 🕔 Historique
 

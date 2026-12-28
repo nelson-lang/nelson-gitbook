@@ -1,6 +1,6 @@
 # comet3
 
-Creer un trace comete 3-D.
+Créer un trace comete 3-D.
 
 ## 📝 Syntaxe
 
@@ -11,19 +11,19 @@ Creer un trace comete 3-D.
 
 ## 📥 Argument d'entrée
 
-- z - valeurs z: vecteur numerique.
-- x, y, z - vecteurs numeriques avec le meme nombre d'elements.
+- z - valeurs z: vecteur numérique.
+- x, y, z - vecteurs numériques avec le même nombre d'éléments.
 - p - facteur de longueur du corps dans l'intervalle [0, 1).
 - ax - axes cible.
 
 ## 📄 Description
 
 
-<b>comet3</b> anime une tete avec marqueur, un corps mobile et une trace complete pour un trace comete trois dimensions. 
+<b>comet3</b> anime une tête avec marqueur, un corps mobile et une trace complète pour un trace comete trois dimensions. 
 
 <b>comet3(z)</b> trace <b>z</b> en fonction des indices sur les axes x et y. 
 
-L'etat final des axes contient deux objets animatedline et un objet line pour le marqueur de tete.
+L'état final des axes contient deux objets animatedline et un objet line pour le marqueur de tête.
 
 ## 💡 Exemple
 

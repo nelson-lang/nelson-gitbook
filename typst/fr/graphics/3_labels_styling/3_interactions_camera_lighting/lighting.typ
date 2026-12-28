@@ -2,7 +2,7 @@
 
 = lighting <graphics:3_labels_styling.3_interactions_camera_lighting.lighting>
 
-Definit le mode d'eclairage des surfaces et patchs.
+Définit le mode d'éclairage des surfaces et patchs.
 
 == Syntaxe
 
@@ -16,7 +16,7 @@ Definit le mode d'eclairage des surfaces et patchs.
 
 == Description
 
-#strong[lighting]; definit #strong[FaceLighting]; et #strong[EdgeLighting]; pour les surfaces et patchs des axes.
+#strong[lighting]; définit #strong[FaceLighting]; et #strong[EdgeLighting]; pour les surfaces et patchs des axes.
 
 
 == Exemple

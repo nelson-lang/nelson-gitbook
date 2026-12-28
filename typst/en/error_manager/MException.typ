@@ -48,6 +48,8 @@ All Nelson code that detects an error and throws an exception constructs an MExc
 
  #strong[MException.last]; returns the last uncaught exception recorded by the evaluator. #strong[MException.last('reset')]; clears it.
 
+ MException objects can be stored in an array: #strong[ME(i) \= value]; replaces elements with an MException object, and #strong[ME(i) \= \[\]]; removes them.
+
 
 == Examples
 

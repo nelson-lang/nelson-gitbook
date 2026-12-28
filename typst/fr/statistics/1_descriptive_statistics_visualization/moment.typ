@@ -2,7 +2,7 @@
 
 = moment <statistics:1_descriptive_statistics_visualization.moment>
 
-Moment centre d'un jeu de donnees.
+Moment centre d'un jeu de données.
 
 == Syntaxe
 
@@ -13,9 +13,9 @@ Moment centre d'un jeu de donnees.
 
 == Description
 
-#strong[moment]; calcule le moment centre d'ordre entier positif demande.
+#strong[moment]; calcule le moment centre d'ordre entier positif demandé.
 
- Le moment centre du premier ordre vaut zero. Le moment centre du second ordre utilise un diviseur #strong[n];.
+ Le moment centre du premier ordre vaut zéro. Le moment centre du second ordre utilise un diviseur #strong[n];.
 
 
 == Exemple

@@ -2,7 +2,7 @@
 
 = imadjust <image_processing:1_image_basics.2_contrast_thresholding.imadjust>
 
-Ajuste les intensites d une image.
+Ajuste les intensités d une image.
 
 == Syntaxe
 
@@ -13,23 +13,23 @@ Ajuste les intensites d une image.
 
 == Argument d'entrée
 
-/ I: Image d'entree en niveaux de gris, image RGB ou colormap double.
-/ in: Limites d'intensite d'entree, sous forme de vecteur 2-by-1 ou de matrice 2-by-N par canal.
-/ out: Limites d'intensite de sortie, sous forme de vecteur 2-by-1 ou de matrice 2-by-N par canal.
+/ I: Image d'entrée en niveaux de gris, image RGB ou colormap double.
+/ in: Limites d'intensité d'entrée, sous forme de vecteur 2-by-1 ou de matrice 2-by-N par canal.
+/ out: Limites d'intensité de sortie, sous forme de vecteur 2-by-1 ou de matrice 2-by-N par canal.
 / gamma: Correction gamma scalaire ou vecteur par canal.
 
 == Argument de sortie
 
-/ J: Image ou colormap ajustee.
+/ J: Image ou colormap ajustée.
 
 == Description
 
-Ajuste les intensites d une image. Les images en niveaux de gris utilisent des limites 2-by-1; les images RGB peuvent utiliser des limites 2-by-3 et des valeurs gamma par canal.
+Ajuste les intensités d une image. Les images en niveaux de gris utilisent des limites 2-by-1; les images RGB peuvent utiliser des limites 2-by-3 et des valeurs gamma par canal.
 
 
 == Exemple
 
-Ajuster le contraste d une image en niveaux de gris peu contrastee
+Ajuster le contraste d une image en niveaux de gris peu contrastée
 
 ``````matlab
 I=uint8([50 80 120; 90 130 170; 140 180 220]);

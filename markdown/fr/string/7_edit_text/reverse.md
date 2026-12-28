@@ -1,6 +1,6 @@
 # reverse
 
-Inverse les caracteres du texte.
+Inverse les caractères du texte.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Inverse les caracteres du texte.
 ## 📄 Description
 
 
-<b>reverse</b> Inverse les caracteres du texte.
+<b>reverse</b> Inverse les caractères du texte.
 
 ## 💡 Exemple
 

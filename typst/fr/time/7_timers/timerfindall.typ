@@ -2,7 +2,7 @@
 
 = timerfindall <time:7_timers.timerfindall>
 
-Trouver tous les objets timer qui correspondent a des criteres de proprietes, y compris les timers caches.
+Trouver tous les objets timer qui correspondent à des critères de propriétés, y compris les timers caches.
 
 == Syntaxe
 
@@ -13,19 +13,19 @@ Trouver tous les objets timer qui correspondent a des criteres de proprietes, y 
 
 == Argument d'entrée
 
-/ t: Tableau d'objets timer utilise comme source de recherche.
-/ PropertyName, PropertyValue: Criteres de proprietes. Les timers retournes doivent correspondre a toutes les valeurs demandees.
-/ values: Structure scalaire dont les champs contiennent les criteres de proprietes.
+/ t: Tableau d'objets timer utilisé comme source de recherche.
+/ PropertyName, PropertyValue: Critères de propriétés. Les timers retournés doivent correspondre à toutes les valeurs demandées.
+/ values: Structure scalaire dont les champs contiennent les critères de propriétés.
 
 == Argument de sortie
 
-/ out: Tableau d'objets timer correspondants, y compris les objets dont la propriete #strong[ObjectVisibility]; vaut #strong[off];.
+/ out: Tableau d'objets timer correspondants, y compris les objets dont la propriété #strong[ObjectVisibility]; vaut #strong[off];.
 
 == Description
 
-#strong[timerfindall]; retourne les objets timer qui correspondent a tous les criteres de proprietes specifies. Contrairement a #strong[timerfind];, elle inclut les timers caches.
+#strong[timerfindall]; retourne les objets timer qui correspondent à tous les critères de propriétés spécifiés. Contrairement a #strong[timerfind];, elle inclut les timers caches.
 
- Elle peut aussi retourner les objets timer dont la variable d'origine est sortie de portee, jusqu'a leur suppression.
+ Elle peut aussi retourner les objets timer dont la variable d'origine est sortie de portée, jusqu'a leur suppression.
 
 
 == Exemples
@@ -41,7 +41,7 @@ includingHidden = timerfindall('Tag', 'demo-hidden')
 delete(t);
 ``````
 
-Utiliser une structure de criteres.
+Utiliser une structure de critères.
 
 ``````matlab
 t = timer('Name', 'criteriaTimer', ...

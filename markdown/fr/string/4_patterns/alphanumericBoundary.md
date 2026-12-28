@@ -1,6 +1,6 @@
 # alphanumericBoundary
 
-Limite pour le texte alphanumerique.
+Limite pour le texte alphanumérique.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Limite pour le texte alphanumerique.
 ## 📄 Description
 
 
-<b>alphanumericBoundary</b> Limite pour le texte alphanumerique.
+<b>alphanumericBoundary</b> Limite pour le texte alphanumérique.
 
 ## 💡 Exemple
 

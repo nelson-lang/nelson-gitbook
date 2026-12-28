@@ -1,6 +1,6 @@
 # raylcdf
 
-Fonction de repartition Rayleigh
+Fonction de répartition Rayleigh
 
 ## 📝 Syntaxe
 
@@ -9,17 +9,17 @@ Fonction de repartition Rayleigh
 
 ## 📥 Argument d'entrée
 
-- x - scalaire reel ou tableau : valeurs.
-- b - scalaire positif ou tableau : parametre d'echelle.
+- x - scalaire réel ou tableau : valeurs.
+- b - scalaire positif ou tableau : paramètre d'échelle.
 
 ## 📤 Argument de sortie
 
-- p - tableau : probabilites cumulees.
+- p - tableau : probabilités cumulées.
 
 ## 📄 Description
 
 
-<b>raylcdf</b> evalue les probabilites cumulees Rayleigh element par element.
+<b>raylcdf</b> évalue les probabilités cumulées Rayleigh élément par élément.
 
 ## 💡 Exemple
 

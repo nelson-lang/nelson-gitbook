@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">isKey</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Determiner si un objet contient une cle.</div></div>
+<div class="section syntax-section"><div class="subtitle">Déterminer si un objet contient une clé.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -36,11 +36,11 @@
 </tr>
 <tr>
 <td class="param-name">obj</td>
-<td>objet qui implemente la recherche par cle.</td>
+<td>objet qui implémente la recherche par clé.</td>
 </tr>
 <tr>
 <td class="param-name">key</td>
-<td>cle a rechercher.</td>
+<td>clé à rechercher.</td>
 </tr>
 </table>
 </div>
@@ -54,7 +54,7 @@
 </tr>
 <tr>
 <td class="param-name">tf</td>
-<td>valeur logique : true lorsque la cle existe.</td>
+<td>valeur logique : true lorsque la clé existe.</td>
 </tr>
 </table>
 </div>
@@ -62,15 +62,15 @@
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>isKey delegue la recherche de cle au type de l'objet passe en premier argument.</p>
-    <p>Si le premier argument n'implemente pas la recherche par cle, Nelson signale que la fonction n'est pas implementee pour ce type.</p>
+    <p>isKey delegue la recherche de clé au type de l'objet passe en premier argument.</p>
+    <p>Si le premier argument n'implémente pas la recherche par clé, Nelson signale que la fonction n'est pas implémentée pour ce type.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Tester si un dictionnaire contient une cle.</div>
+<div class="example-title">Tester si un dictionnaire contient une clé.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">d = dictionary(["one" "two"], [1 2]);
 tf = isKey(d, "two")</code></pre>

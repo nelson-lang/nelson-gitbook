@@ -1,114 +1,114 @@
-# quantizer
+# Quantizer
 
 
 <p align="center">
-<img src="quantizer.svg" width="72"/>
+<img src="Quantizer.svg" width="72"/>
 </p>
-Arrondit l entree au plus proche intervalle.
+Arrondit l entrée au plus proche intervalle.
 
 ## 📝 Syntaxe
 
-- Block type: quantizer
+- Block type: Quantizer
 
 ## 📥 Argument d'entrée
 
-- input ports - 1 port(s) d entree declare(s).
+- input ports - 1 port(s) d entrée déclare(s).
 
 ## 📤 Argument de sortie
 
-- output ports - 1 port(s) de sortie declare(s).
+- output ports - 1 port(s) de sortie déclare(s).
 
 ## 📄 Description
 
 
-Arrondit l entree au plus proche intervalle. 
+Arrondit l entrée au plus proche intervalle. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Blocs non lineaires | 
-| Type | <code>quantizer</code> | 
-| Libelle | Quantizer | 
+| Bibliothèque | Blocs non linéaires | 
+| Type | <code>Quantizer</code> | 
+| Libellé | Quantizer | 
 
   
 
 <b>Description</b> 
 
-Arrondit l entree au plus proche intervalle. 
+Arrondit l entrée au plus proche intervalle. 
 
 <b>Ports</b> 
 
-<b>Entree(s)</b> 
+<b>Entrée(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique lu par le bloc. | left | x=0, y=40 | 
+| Port\_1 | Signal numérique lu par le bloc. | left | x=0, y=40 | 
 
  
 
 <b>Sortie(s)</b> 
 
-| Port | Role | Cote | Position | 
+| Port | Rôle | Cote | Position | 
 | --- | --- | --- | --- | 
-| Port\_1 | Signal numerique produit par le bloc. | right | x=80, y=40 | 
+| Port\_1 | Signal numérique produit par le bloc. | right | x=80, y=40 | 
 
  
 
-<b>Parametres</b> 
+<b>Paramètres</b> 
 
-| Parametre | Valeur par defaut | 
+| Paramètre | Valeur par défaut | 
 | --- | --- | 
-| <code>interval</code> | 1 | 
+| <code>QuantizationInterval</code> | 1 | 
 
  
 
-<b>Cles de l inspecteur</b> 
+<b>Clés de l inspecteur</b> 
 
-Ces cles serialisees sont exposees par l inspecteur du bloc. 
+Ces clés sérialisées sont exposées par l inspecteur du bloc. 
 
-- <code>interval</code> 
+- <code>QuantizationInterval</code> 
 
-<b>Caracteristiques du bloc</b> 
+<b>Caractéristiques du bloc</b> 
 
 | Champ | Valeur |
 | --- | --- |
-| Type de bloc | quantizer | 
-| Famille | Blocs non lineaires | 
+| Type de bloc | Quantizer | 
+| Famille | Blocs non linéaires | 
 | Taille graphique | 80 x 80 | 
 | Phases | ALGEBRAIC | 
-| Traversee directe | oui | 
-| Etat ou historique interne | non observe dans le code documente | 
-| Type de donnees signaux | valeurs numeriques double | 
+| Traversée directe | oui | 
+| État ou historique interne | non observé dans le code documente | 
+| Type de données signaux | valeurs numériques double | 
 
  
 
 <b>Algorithmes</b> 
 
-- Bloc algebrique. L entree 1 est requise. 
-- interval est converti en abs(interval); les valeurs sous 1e-12 sont remplacees par 1. 
+- Bloc algébrique. L entrée 1 est requise. 
+- QuantizationInterval est converti en abs(QuantizationInterval); les valeurs sous 1e-12 sont remplacées par 1. 
 
-<b>Equation ou regle</b> 
-$$y = interval\,\operatorname{round}\left(\frac{u}{interval}\right)$$
+<b>Équation ou règle</b> 
+$$y = QuantizationInterval\,\operatorname{round}\left(\frac{u}{QuantizationInterval}\right)$$
  
 
-<b>Capacites et limites</b> 
+<b>Capacités et limites</b> 
 
-La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc. 
+La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc. 
 
-Generation de code : prise en charge pour C et Rust. 
+Génération de code : prise en charge pour C et Rust. 
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/nonlinear/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/nonlinear/quantizer.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/nonlinear/Quantizer.cpp`
 
 
 
 ## 🔗 Voir aussi
 
-[rate](../../nflow_blocks/nonlinear/rate.md), [saturation](../../nflow_blocks/nonlinear/saturation.md).
+[RateLimiter](../../nflow_blocks/nonlinear/RateLimiter.md), [Saturate](../../nflow_blocks/nonlinear/Saturate.md).
 
 ## 🕔 Historique
 

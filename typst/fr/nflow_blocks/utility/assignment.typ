@@ -1,52 +1,52 @@
 #import "../nelson_help.typ": *
 
-= assignment <nflow_blocks:utility.assignment>
+= Assignment <nflow_blocks:utility.Assignment>
 
 
-#block-icon(image("assignment.svg"))
+#block-icon(image("Assignment.svg"))
 
-Ecrit des elements dans un signal : out \= base avec out\[Indices\] \= valeurs.
+Écrit des éléments dans un signal : out \= base avec out\[Indices\] \= valeurs.
 
 == Syntaxe
 
-- #raw("Type de bloc : assignment");
+- #raw("Type de bloc : Assignment");
 
 == Argument d'entrée
 
-/ ports d entree: 2 port(s) d entree declare(s).
+/ ports d'entrée: 2 port(s) d entrée déclare(s).
 
 == Argument de sortie
 
-/ ports de sortie: 1 port(s) de sortie declare(s).
+/ ports de sortie: 1 port(s) de sortie déclare(s).
 
 == Description
 
-Ecrit des elements dans un signal : out \= base avec out\[Indices\] \= valeurs.
+Écrit des éléments dans un signal : out \= base avec out\[Indices\] \= valeurs.
 
  
 
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Utilitaires], 
-  [Type], [#raw("assignment");], 
-  [Libelle], [Assignment], 
+  [Bibliothèque], [Utilitaires], 
+  [Type], [#raw("Assignment");], 
+  [Libellé], [Assignment], 
 )
   #strong[Description];
 
- Ecrit des elements dans un signal (Assignment). Le port 0 est le signal de base ; sa largeur fixe la largeur de sortie ; le port 1 porte les valeurs de remplacement. #raw("Indices"); (base 1) choisit quels elements de base sont ecrases par les valeurs successives : #raw("out = base");, puis #raw("out[Indices[k]] = values[k]");. Les elements non listes passent inchanges. Simulation seule (routage a forme vectorielle, comme reshape \/ selector) : pas de chemin de generation de code scalaire.
+ Écrit des éléments dans un signal (Assignment). Le port 0 est le signal de base ; sa largeur fixe la largeur de sortie ; le port 1 porte les valeurs de remplacement. #raw("Indices"); (base 1) choisit quels éléments de base sont écrasés par les valeurs successives : #raw("out = base");, puis #raw("out[Indices[k]] = values[k]");. Les éléments non listes passent inchangés. Simulation seule (routage a forme vectorielle, comme reshape \/ selector) : pas de chemin de génération de code scalaire.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [gauche], [x\=0, y\=20], 
-  [Port\_2], [Signal numerique lu par le bloc.], [gauche], [x\=0, y\=40], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [gauche], [x\=0, y\=20], 
+  [Port\_2], [Signal numérique lu par le bloc.], [gauche], [x\=0, y\=40], 
 )
  #strong[Sortie(s)];
 
@@ -54,42 +54,42 @@ Ecrit des elements dans un signal : out \= base avec out\[Indices\] \= valeurs.
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique produit par le bloc.], [droite], [x\=90, y\=30], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique produit par le bloc.], [droite], [x\=90, y\=30], 
 )
- #strong[Parametres];
+ #strong[Paramètres];
 
  
 
 #table(
   columns: 2,
-  table.header([Parametre], [Valeur par defaut], ),
+  table.header([Paramètre], [Valeur par défaut], ),
   [#raw("Indices");], [\[1\]], 
 )
- #strong[Caracteristiques du bloc];
+ #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [assignment], 
+  [Type de bloc], [Assignment], 
   [Famille], [Utilitaires], 
   [Taille rendue], [90 x 60], 
   [Phases], [ALGEBRAIC], 
-  [Etat interne ou historique], [non], 
-  [Type de donnees du signal], [valeurs numeriques double], 
+  [État interne ou historique], [non], 
+  [Type de données du signal], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
-- ALGEBRAIC : out \= base ; pour chaque k, out\[Indices\[k\]-1\] \= values\[k\]. #strong[Capacites etendues];
+- ALGEBRAIC : out \= base ; pour chaque k, out\[Indices\[k\]-1\] \= values\[k\]. #strong[Capacités étendues];
 
- Execution native seulement (ce bloc n'est pas genere en code).
+ Exécution native seulement (ce bloc n'est pas généré en code).
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
  
 
@@ -97,7 +97,7 @@ Ecrit des elements dans un signal : out \= base avec out\[Indices\] \= valeurs.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/routing/assignment.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/routing/Assignment.cpp", title: "Runtime")
 
 
 == Exemple
@@ -105,7 +105,7 @@ Ecrit des elements dans un signal : out \= base avec out\[Indices\] \= valeurs.
 base \[1 2 3 4\], valeurs \[90 70\], Indices \[2 4\] -\> \[1 90 3 70\].
 
 ``````matlab
-d.blocks={ struct('id','b','type','constant','inputs',0,'outputs',1,'params',struct('Value',[1 2 3 4])), struct('id','v','type','constant','inputs',0,'outputs',1,'params',struct('Value',[90 70])), struct('id','a','type','assignment','inputs',2,'outputs',1,'params',struct('Indices',[2 4])), struct('id','w','type','toWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.blocks={ struct('id','b','type','Constant','inputs',0,'outputs',1,'params',struct('Value',[1 2 3 4])), struct('id','v','type','Constant','inputs',0,'outputs',1,'params',struct('Value',[90 70])), struct('id','a','type','Assignment','inputs',2,'outputs',1,'params',struct('Indices',[2 4])), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
 d.connections={ struct('from','b','to','a','fromIndex',0,'toIndex',0), struct('from','v','to','a','fromIndex',0,'toIndex',1), struct('from','a','to','w','fromIndex',0,'toIndex',0) };
 d.sampleTime=0.1; d.duration=0.1; d.solver='discrete'; d.variables=struct();
 r=jsondecode(__nflow_simulate__(jsonencode(d)));
@@ -114,7 +114,7 @@ r=jsondecode(__nflow_simulate__(jsonencode(d)));
 
 == Voir aussi
 
-#nlink(<nflow_blocks:utility.selector>)[selector];, #nlink(<nflow_blocks:utility.reshape>)[reshape];.
+#nlink(<nflow_blocks:utility.Selector>)[Selector];, #nlink(<nflow_blocks:utility.Reshape>)[Reshape];.
 
 == Historique
 

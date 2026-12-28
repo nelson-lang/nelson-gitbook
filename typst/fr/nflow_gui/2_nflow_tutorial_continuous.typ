@@ -41,7 +41,7 @@ Ce deuxième tutoriel construit un système continu et montre comment le solveur
 
  #strong[Choisir un solveur];
 
- Ouvrez l'onglet Modèle et réglez le #strong[Solveur];. La valeur par défaut (discrete) conserve le moteur à pas fixe. Choisissez #strong[ode4]; pour une intégration Runge-Kutta d'ordre quatre à pas fixe, plus précise qu'Euler au même pas. Choisissez #strong[ode45]; pour un pas adaptatif piloté par les tolérances. Quand un solveur adaptatif est sélectionné, réglez #strong[Tolérance relative]; et #strong[Tolérance absolue];, ainsi qu'un plafond optionnel #strong[Pas maximal (0 \= auto)];. Des tolérances plus serrées donnent une trajectoire plus précise au prix de plus de sous-pas. Voir #strong[nflow\_solvers]; pour la liste complète et la correspondance de chaque solveur avec le code C et Rust généré.
+ Ouvrez l'onglet Modèle et réglez le #strong[Solveur];. La valeur par défaut (discrète) conserve le moteur à pas fixe. Choisissez #strong[ode4]; pour une intégration Runge-Kutta d'ordre quatre à pas fixe, plus précise qu'Euler au même pas. Choisissez #strong[ode45]; pour un pas adaptatif piloté par les tolérances. Quand un solveur adaptatif est sélectionné, réglez #strong[Tolérance relative]; et #strong[Tolérance absolue];, ainsi qu'un plafond optionnel #strong[Pas maximal (0 \= auto)];. Des tolérances plus serrées donnent une trajectoire plus précise au prix de plus de sous-pas. Voir #strong[nflow\_solvers]; pour la liste complète et la correspondance de chaque solveur avec le code C et Rust généré.
 
  
 #image("nflow_tutorial_continuous_solver.png")

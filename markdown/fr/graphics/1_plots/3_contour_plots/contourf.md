@@ -14,9 +14,9 @@ Trace de contours remplis d'une matrice
 
 ## 📥 Argument d'entrée
 
-- X - Coordonnees x : vecteur ou matrice.
-- Y - Coordonnees y : vecteur ou matrice.
-- Z - Coordonnees z : matrice numerique.
+- X - Coordonnées x : vecteur ou matrice.
+- Y - Coordonnées y : vecteur ou matrice.
+- Z - Coordonnées z : matrice numérique.
 - levels - Niveaux de contours : nombre de niveaux, vecteur de niveaux ou [k k] pour un seul niveau.
 - LineSpec - Style et couleur de ligne.
 - ax - Axes parent.
@@ -29,9 +29,11 @@ Trace de contours remplis d'une matrice
 ## 📄 Description
 
 
-<b>contourf</b> trace des bandes de contours remplies pour les valeurs de <b>Z</b>. La matrice retournee correspond a la propriete <b>ContourMatrix</b> de l'objet. 
+<b>contourf</b> trace des bandes de contours remplies pour les valeurs de <b>Z</b>. La matrice retournée correspond à la propriété <b>ContourMatrix</b> de l'objet. 
 
-L'objet contour prend en charge les proprietes de ligne, de remplissage, de transparence, d'etiquetage et de niveaux, notamment <b>FaceColor</b>, <b>FaceAlpha</b>, <b>ShowText</b>, <b>LabelColor</b>, <b>LabelSpacing</b>, <b>LabelFormat</b>, <b>TextList</b>, <b>TextStep</b> et <b>ZLocation</b>.
+L'objet contour prend en charge les propriétés de ligne, de remplissage, de transparence, d'étiquetage et de niveaux, notamment <b>FaceColor</b>, <b>FaceAlpha</b>, <b>ShowText</b>, <b>LabelColor</b>, <b>LabelSpacing</b>, <b>LabelFormat</b>, <b>TextList</b>, <b>TextStep</b> et <b>ZLocation</b>. 
+
+Les axes gardent des limites ajustées aux données : <b>XLimitMethod</b>, <b>YLimitMethod</b> et <b>ZLimitMethod</b> valent <b>tight</b>, et les limites couvrent la grille des données, pas seulement les lignes tracées.
 
 ## 💡 Exemples
 

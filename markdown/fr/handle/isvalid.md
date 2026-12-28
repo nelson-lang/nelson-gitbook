@@ -12,20 +12,20 @@ Retourne vrai pour les handles valides.
 
 ## 📤 Argument de sortie
 
-- res - un scalaire logique ou un tableau logique de meme taille que h
+- res - un scalaire logique ou un tableau logique de même taille que h
 
 ## 📄 Description
 
 
 <b>isvalid</b> renvoie vrai pour les handles valides et faux pour les handles invalides par delete. 
 
-Supprimer une variable avec clear n'invalide pas les autres alias vers le meme objet handle. 
+Supprimer une variable avec clear n'invalide pas les autres alias vers le même objet handle. 
 
-Pour les tableaux de handles, le resultat a la meme taille que le tableau d'entree.
+Pour les tableaux de handles, le résultat a la même taille que le tableau d'entrée.
 
 ## 💡 Exemple
 
-Verifier un tableau de handles classdef.
+Vérifier un tableau de handles classdef.
 
 ```matlab
 d = [tempdir(), 'nelson_help_isvalid/'];
@@ -48,7 +48,7 @@ isvalid(h)
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | version initiale |
-| 2.0.0   | resultat pour les tableaux de handles documente |
+| 2.0.0   | résultat pour les tableaux de handles documente |
 
 <!--
 ## 👤 Auteur

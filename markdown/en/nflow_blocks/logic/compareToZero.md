@@ -1,14 +1,14 @@
-# compareToZero
+# CompareToZero
 
 
 <p align="center">
-<img src="compareToZero.svg" width="72"/>
+<img src="CompareToZero.svg" width="72"/>
 </p>
 Compares one input to zero.
 
 ## 📝 Syntax
 
-- Block type: compareToZero
+- Block type: CompareToZero
 
 ## 📥 Input argument
 
@@ -27,14 +27,14 @@ Compares one input to zero.
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
 | Library | Logic blocks | 
-| Type | <code>compareToZero</code> | 
+| Type | <code>CompareToZero</code> | 
 | Label | Compare Zero | 
 
   
 
 <b>Description</b> 
 
-Compares the input signal with zero and outputs 1 when the comparison is true, otherwise 0. 
+Compares the input signal with zero and outputs 1 when <code>u relop 0</code> is true, otherwise 0. 
 
 <b>Ports</b> 
 
@@ -58,7 +58,7 @@ Compares the input signal with zero and outputs 1 when the comparison is true, o
 
 | Parameter | Default value | 
 | --- | --- | 
-| <code>operator</code> | ne | 
+| <code>relop</code> | ~= | 
 
  
 
@@ -66,13 +66,13 @@ Compares the input signal with zero and outputs 1 when the comparison is true, o
 
 These serialized keys are exposed by the block inspector. 
 
-- <code>operator</code> 
+- <code>relop</code> 
 
 <b>Block Characteristics</b> 
 
 | Field | Value |
 | --- | --- |
-| Block type | compareToZero | 
+| Block type | CompareToZero | 
 | Family | Logic blocks | 
 | Rendered size | 100 x 80 | 
 | Phases | ALGEBRAIC | 
@@ -85,10 +85,11 @@ These serialized keys are exposed by the block inspector.
 <b>Algorithms</b> 
 
 - Algebraic block. Requires the first input port. 
-- Supported operators are ge, gt, and ne; unknown values fall back to ge. 
+- <code>relop</code> is one of <code>==</code>, <code>~=</code>, <code><</code>, <code><=</code>, <code>>=</code> and <code>></code>; <code>~=</code> is the inequality. 
+- Any other value is refused before a simulation, before a code generation and by NFlow.validate, with an error that names the expected value (see block\_names). 
 
 <b>Equation or Rule</b> 
-$$y = \operatorname{compare}(u,\,0,\,operator)$$
+$$y = \begin{cases} 1, & u \;\mathrm{relop}\; 0 \\ 0, & \mathrm{otherwise} \end{cases} \qquad \mathrm{relop} \in \{=\!=,\; \neq,\; <,\; \le,\; \ge,\; >\}$$
  
 
 <b>Extended Capabilities</b> 
@@ -102,19 +103,20 @@ Code generation: supported for C and Rust.
 **Manifest:** `modules/nflow_blocks/libraries/logic/library.json`
  
 
-**Runtime:** `modules/nflow_blocks/src/cpp/logic/compareToZero.cpp`
+**Runtime:** `modules/nflow_blocks/src/cpp/logic/CompareToZero.cpp`
 
 
 
 ## 🔗 See also
 
-[compareToConstant](../../nflow_blocks/logic/compareToConstant.md), [relationalOperator](../../nflow_blocks/logic/relationalOperator.md).
+[CompareToConstant](../../nflow_blocks/logic/CompareToConstant.md), [RelationalOperator](../../nflow_blocks/logic/RelationalOperator.md).
 
 ## 🕔 History
 
 | Version | 📄 Description     |
 | ------- | --------------- |
 | 1.0.0   | initial version |
+| 2.0.0   | parameter values of the de facto standard: ==, ~=, <, <=, >=, > |
 
 <!--
 ## 👤 Author

@@ -2,7 +2,7 @@
 
 = mat2cell <data_structures:mat2cell>
 
-Decoupe un tableau en tableau de cellules.
+Découpe un tableau en tableau de cellules.
 
 == Syntaxe
 
@@ -11,8 +11,8 @@ Decoupe un tableau en tableau de cellules.
 
 == Argument d'entrée
 
-/ A: Tableau d'entree.
-/ rowSizes: Tailles de blocs pour la premiere dimension.
+/ A: Tableau d'entrée.
+/ rowSizes: Tailles de blocs pour la première dimension.
 
 == Argument de sortie
 
@@ -20,7 +20,7 @@ Decoupe un tableau en tableau de cellules.
 
 == Description
 
-#strong[mat2cell]; decoupe #strong[A]; en cellules dont les tailles sont donnees pour chaque dimension.
+#strong[mat2cell]; découpe #strong[A]; en cellules dont les tailles sont données pour chaque dimension.
 
 
 == Exemple

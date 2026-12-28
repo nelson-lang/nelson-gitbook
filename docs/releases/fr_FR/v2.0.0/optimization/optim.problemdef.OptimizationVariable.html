@@ -37,7 +37,7 @@ x = optimvar(name, n, m, Name, Value)
 </tr>
 <tr>
 <td class="param-name">name</td>
-<td>nom de variable utilise dans les expressions generees et les structures de solution.</td>
+<td>nom de variable utilisé dans les expressions générées et les structures de solution.</td>
 </tr>
 <tr>
 <td class="param-name">n, m</td>
@@ -45,7 +45,7 @@ x = optimvar(name, n, m, Name, Value)
 </tr>
 <tr>
 <td class="param-name">Name, Value</td>
-<td>proprietes de variable comme LowerBound, UpperBound et Type.</td>
+<td>propriétés de variable comme LowerBound, UpperBound et Type.</td>
 </tr>
 </table>
 </div>
@@ -67,15 +67,15 @@ x = optimvar(name, n, m, Name, Value)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>optim.problemdef.OptimizationVariable represente des variables scalaires ou tableaux utilisees pour construire des expressions d'optimisation.</p>
-    <p>Creez des variables avec optimvar, puis combinez-les dans des objectifs et des contraintes.</p>
+    <p>optim.problemdef.OptimizationVariable représente des variables scalaires ou tableaux utilisées pour construire des expressions d'optimisation.</p>
+    <p>Créez des variables avec optimvar, puis combinez-les dans des objectifs et des contraintes.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Creer une variable a deux elements et l'utiliser dans une expression.</div>
+<div class="example-title">Créer une variable a deux éléments et l'utiliser dans une expression.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">x = optimvar('x', 2, 1, 'LowerBound', 0);
 expr = (x(1) - 1)^2 + (x(2) - 2)^2</code></pre>

@@ -2,7 +2,7 @@
 
 = peak2peak <signal_processing:2_measurements_feature_extraction.peak2peak>
 
-Ecart entre maximum et minimum.
+Écart entre maximum et minimum.
 
 == Syntaxe
 
@@ -13,9 +13,9 @@ Ecart entre maximum et minimum.
 
 == Argument d'entrée
 
-/ X: donnees d'entree.
-/ DIM: dimension sur laquelle calculer l'ecart.
-/ VECDIM: vecteur de dimensions sur lesquelles calculer l'ecart.
+/ X: données d'entrée.
+/ DIM: dimension sur laquelle calculer l'écart.
+/ VECDIM: vecteur de dimensions sur lesquelles calculer l'écart.
 
 == Argument de sortie
 

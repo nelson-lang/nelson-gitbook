@@ -12,22 +12,22 @@ Applique un filtrage gaussien a une image.
 
 ## 📥 Argument d'entrée
 
-- A - Image 2-D en niveaux de gris, RGB, ou RGBA, numerique ou logique.
-- sigma - Scalaire fini positif ou vecteur a 2 elements. La valeur par defaut est 0.5.
-- FilterSize - Scalaire ou vecteur a 2 elements, positif et impair. Si omis, il est derive de sigma.
+- A - Image 2-D en niveaux de gris, RGB, ou RGBA, numérique ou logique.
+- sigma - Scalaire fini positif ou vecteur a 2 éléments. La valeur par défaut est 0.5.
+- FilterSize - Scalaire ou vecteur a 2 éléments, positif et impair. Si omis, il est dérivé de sigma.
 - Padding - Mode de bord : 'replicate', 'symmetric', 'circular' ou un scalaire fini.
-- FilterDomain - Les valeurs acceptees sont 'auto', 'spatial' et 'frequency'. Le calcul utilise le domaine spatial.
+- FilterDomain - Les valeurs acceptées sont 'auto', 'spatial' et 'frequency'. Le calcul utilise le domaine spatial.
 
 ## 📤 Argument de sortie
 
-- B - Image filtree. La sortie preserve la classe d entree pour les classes image courantes.
+- B - Image filtrée. La sortie préserve la classe d entrée pour les classes image courantes.
 
 ## 📄 Description
 
 
-Applique un filtrage gaussien a une image 2-D ou a chaque plan d une image RGB/RGBA. 
+Applique un filtrage gaussien a une image 2-D ou à chaque plan d une image RGB/RGBA. 
 
-Les valeurs de sigma doivent etre positives et FilterSize doit contenir des entiers positifs impairs. 
+Les valeurs de sigma doivent être positives et FilterSize doit contenir des entiers positifs impairs. 
 
 Les options prises en charge sont FilterSize, Padding et FilterDomain.
 
@@ -42,7 +42,7 @@ figure; subplot(1,2,1); imagesc(I); title('Input');
 subplot(1,2,2); imagesc(J); title('Gaussian filtered');
 ```
 <img src="imgaussfilt_1.png" align="middle"/>
-Specifier la taille du filtre et le padding
+Spécifier la taille du filtre et le padding
 
 ```matlab
 A = [1 2; 3 4];

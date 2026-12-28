@@ -2,7 +2,7 @@
 
 = worldToSubscript <image_processing:3_geometry_registration_3d.6_geometric_transforms.worldToSubscript>
 
-Convertit des coordonnees monde en indices d'image.
+Convertit des coordonnées monde en indices d'image.
 
 == Syntaxe
 
@@ -11,21 +11,21 @@ Convertit des coordonnees monde en indices d'image.
 
 == Argument d'entrée
 
-/ R: Structure de reference spatiale 2-D ou 3-D creee par imref2d ou imref3d.
-/ xWorld, yWorld, zWorld: Coordonnees monde. La coordonnee Z est utilisee uniquement avec les references 3-D.
+/ R: Structure de référence spatiale 2-D ou 3-D créée par imref2d ou imref3d.
+/ xWorld, yWorld, zWorld: Coordonnées monde. La coordonnée Z est utilisée uniquement avec les références 3-D.
 
 == Argument de sortie
 
-/ row, column, plane: Indices les plus proches. Les points hors de l'image referencee renvoient des indices NaN.
+/ row, column, plane: Indices les plus proches. Les points hors de l'image référencée renvoient des indices NaN.
 
 == Description
 
-Convertit les coordonnees monde en indices ligne, colonne et eventuellement plan les plus proches.
+Convertit les coordonnées monde en indices ligne, colonne et éventuellement plan les plus proches.
 
 
 == Exemple
 
-Convertir des coordonnees monde en ligne et colonne
+Convertir des coordonnées monde en ligne et colonne
 
 ``````matlab
 R = imref2d([2 3], 2, 3);

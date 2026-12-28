@@ -1,6 +1,6 @@
 # istabular
 
-Determiner si l'entree est un objet tabulaire.
+Déterminer si l'entrée est un objet tabulaire.
 
 ## 📝 Syntaxe
 
@@ -8,7 +8,7 @@ Determiner si l'entree est un objet tabulaire.
 
 ## 📥 Argument d'entrée
 
-- A - Tableau d'entree.
+- A - Tableau d'entrée.
 
 ## 📤 Argument de sortie
 

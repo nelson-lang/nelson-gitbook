@@ -2,7 +2,7 @@
 
 = spaugment <sparse:spaugment>
 
-Construit une matrice sparse augmentee pour les moindres carres.
+Construit une matrice sparse augmentée pour les moindres carrés.
 
 == Syntaxe
 
@@ -11,22 +11,22 @@ Construit une matrice sparse augmentee pour les moindres carres.
 
 == Argument d'entrée
 
-/ A: matrice 2-D numerique ou logique non vide, sparse ou pleine.
-/ c: facteur d'echelle du residu. Le premier element est utilise. La valeur par defaut est max(max(abs(A))) \/ 1000.
+/ A: matrice 2-D numérique ou logique non vide, sparse ou pleine.
+/ c: facteur d'échelle du résidu. Le premier élément est utilisé. La valeur par défaut est max(max(abs(A))) \/ 1000.
 
 == Argument de sortie
 
-/ S: matrice sparse augmentee.
+/ S: matrice sparse augmentée.
 
 == Description
 
 #strong[spaugment]; construit la matrice sparse #strong[\[c \* I, A; A', 0\]];.
 
- Cette matrice est utile pour reecrire des problemes sparse de moindres carres sous forme de systemes symetriques indefinis.
+ Cette matrice est utile pour réécrire des problèmes sparse de moindres carrés sous forme de systèmes symétriques indéfinis.
 
- Les entrees double, single, logiques, double complexes et single complexes sont prises en charge. La sortie est sparse, et les entrees sparse numeriques single conservent la classe single.
+ Les entrées double, single, logiques, double complexes et single complexes sont prises en charge. La sortie est sparse, et les entrées sparse numériques single conservent la classe single.
 
- Les valeurs nulles stockees dans #strong[A]; sparse sont ignorees par les operations sparse utilisees pour former la matrice augmentee.
+ Les valeurs nulles stockées dans #strong[A]; sparse sont ignorées par les opérations sparse utilisées pour former la matrice augmentée.
 
 
 == Exemples

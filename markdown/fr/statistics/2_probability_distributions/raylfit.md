@@ -1,6 +1,6 @@
 # raylfit
 
-Estimation de l'echelle Rayleigh
+Estimation de l'échelle Rayleigh
 
 ## 📝 Syntaxe
 
@@ -10,20 +10,20 @@ Estimation de l'echelle Rayleigh
 
 ## 📥 Argument d'entrée
 
-- x - vecteur ou matrice reel non negatif fini non vide : donnees d'echantillon.
-- alpha - scalaire dans l'intervalle [0, 1] : niveau de signification. La valeur par defaut est 0.05.
-- censoring - tableau contenant les valeurs 0 ou 1 : indicateurs de censure a droite.
-- freq - tableau de valeurs finies non negatives : frequences des observations.
+- x - vecteur ou matrice réel non négatif fini non vide : données d'échantillon.
+- alpha - scalaire dans l'intervalle [0, 1] : niveau de signification. La valeur par défaut est 0.05.
+- censoring - tableau contenant les valeurs 0 ou 1 : indicateurs de censure à droite.
+- freq - tableau de valeurs finies non négatives : fréquences des observations.
 
 ## 📤 Argument de sortie
 
-- phat - tableau : estimations du parametre d'echelle.
+- phat - tableau : estimations du paramètre d'échelle.
 - pci - tableau : intervalles de confiance des estimations.
 
 ## 📄 Description
 
 
-<b>raylfit</b> estime le parametre d'echelle de la distribution Rayleigh.
+<b>raylfit</b> estime le paramètre d'échelle de la distribution Rayleigh.
 
 ## 💡 Exemple
 

@@ -2,7 +2,7 @@
 
 = getvaropts <spreadsheet:getvaropts>
 
-Obtenir les options d'importation des variables selectionnees.
+Obtenir les options d'importation des variables sélectionnées.
 
 == Syntaxe
 
@@ -10,16 +10,16 @@ Obtenir les options d'importation des variables selectionnees.
 
 == Argument d'entrée
 
-/ opts: un objet d'options d'importation (texte delimite ou feuille de calcul).
-/ selection: noms de variables (chaine de caracteres, tableau de chaines ou cellule) ou indices numeriques.
+/ opts: un objet d'options d'importation (texte délimite ou feuille de calcul).
+/ selection: noms de variables (chaîne de caractères, tableau de chaînes ou cellule) ou indices numériques.
 
 == Argument de sortie
 
-/ value: un tableau de structures contenant les options par variable des variables selectionnees.
+/ value: un tableau de structures contenant les options par variable des variables sélectionnées.
 
 == Description
 
-#strong[getvaropts]; retourne les options d'importation par variable des variables selectionnees d'un objet d'options d'importation.
+#strong[getvaropts]; retourne les options d'importation par variable des variables sélectionnées d'un objet d'options d'importation.
 
 
 == Exemple

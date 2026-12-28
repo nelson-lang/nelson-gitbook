@@ -13,27 +13,27 @@ Enregistre une figure dans un fichier FIG Nelson.
 
 == Argument d'entrée
 
-/ fig: Objet graphique figure ou tableau d'objets graphiques figure. Chaque element doit etre une figure valide.
-/ filename: Vecteur de caracteres ou chaine scalaire. Si le nom n'a pas d'extension, #strong[savefig]; ajoute #strong[.fig];. Les autres extensions sont rejetees.
-/ version: Option acceptee pour compatibilite syntaxique : #strong['-v7.3'];, #strong['-v7']; ou #strong['-v6'];. Nelson enregistre le meme format FIG Nelson pour chaque valeur.
+/ fig: Objet graphique figure ou tableau d'objets graphiques figure. Chaque élément doit être une figure valide.
+/ filename: Vecteur de caractères ou chaîne scalaire. Si le nom n'a pas d'extension, #strong[savefig]; ajoute #strong[.fig];. Les autres extensions sont rejetées.
+/ version: Option acceptée pour compatibilité syntaxique : #strong['-v7.3'];, #strong['-v7']; ou #strong['-v6'];. Nelson enregistre le même format FIG Nelson pour chaque valeur.
 
 == Description
 
-#strong[savefig()]; enregistre la figure courante retournee par #strong[gcf()]; dans #strong[Untitled.fig];.
+#strong[savefig()]; enregistre la figure courante retournée par #strong[gcf()]; dans #strong[Untitled.fig];.
 
  #strong[savefig(filename)]; enregistre la figure courante dans #strong[filename];.
 
- #strong[savefig(fig, filename)]; enregistre la figure indiquee, ou un tableau de figures, dans un seul fichier.
+ #strong[savefig(fig, filename)]; enregistre la figure indiquée, ou un tableau de figures, dans un seul fichier.
 
- #strong[savefig(fig, filename, version)]; accepte une option de version pour compatibilite syntaxique. Cette option ne change pas le format du fichier Nelson.
+ #strong[savefig(fig, filename, version)]; accepte une option de version pour compatibilité syntaxique. Cette option ne change pas le format du fichier Nelson.
 
- Le fichier enregistre contient une charge utile de figure Nelson dans un conteneur HDF5\/NH5. Il est destine a rouvrir des figures avec #strong[openfig];, avec leur arbre d'objets graphiques et les proprietes persistantes prises en charge.
+ Le fichier enregistre contient une charge utile de figure Nelson dans un conteneur HDF5\/NH5. Il est destine à rouvrir des figures avec #strong[openfig];, avec leur arbre d'objets graphiques et les propriétés persistantes prises en charge.
 
- #strong[Avertissement :]; les fichiers #strong[.fig]; Nelson sont specifiques a Nelson. Ils ne sont pas compatibles avec les fichiers #strong[.fig]; qui n'ont pas ete generes par Nelson, et Nelson ne garantit pas l'ouverture de fichiers #strong[.fig]; externes.
+ #strong[Avertissement :]; les fichiers #strong[.fig]; Nelson sont spécifiques a Nelson. Ils ne sont pas compatibles avec les fichiers #strong[.fig]; qui n'ont pas été générés par Nelson, et Nelson ne garantit pas l'ouverture de fichiers #strong[.fig]; externes.
 
- #strong[savefig]; enregistre des figures completes. Pour exporter une image bitmap ou vectorielle, utilisez les fonctions d'export d'image comme #strong[saveas]; lorsqu'elles sont disponibles. Pour sauvegarder des variables de l'espace de travail, utilisez les fonctions de sauvegarde de donnees.
+ #strong[savefig]; enregistre des figures complètes. Pour exporter une image bitmap ou vectorielle, utilisez les fonctions d'export d'image comme #strong[saveas]; lorsqu'elles sont disponibles. Pour sauvegarder des variables de l'espace de travail, utilisez les fonctions de sauvegarde de données.
 
- Les valeurs d'execution comme les handles graphiques places dans des proprietes arbitraires et les function handles ne sont pas restaurees comme etat portable de figure.
+ Les valeurs d'exécution comme les handles graphiques places dans des propriétés arbitraires et les function handles ne sont pas restaurées comme état portable de figure.
 
 
 == Exemples
@@ -84,7 +84,7 @@ close(restored);
 
 ``````
 
-Utiliser une option de version acceptee pour compatibilite.
+Utiliser une option de version acceptée pour compatibilité.
 
 ``````matlab
 

@@ -21,7 +21,9 @@ Optimization constraints.
 
 optim.problemdef.OptimizationConstraint represents constraints built from optimization variables and expressions. 
 
-Constraints are attached to an OptimizationProblem through its Constraints property.
+Constraints are attached to an OptimizationProblem through its Constraints property. 
+
+<b>constr(i) = []</b> removes elements of a constraint. The right side must be written <b>[]</b>: an empty variable raises an error.
 
 ## Used function(s)
 

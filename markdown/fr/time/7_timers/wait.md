@@ -1,6 +1,6 @@
 # wait
 
-Attendre l'arret d'objets timer.
+Attendre l'arrêt d'objets timer.
 
 ## 📝 Syntaxe
 
@@ -13,13 +13,13 @@ Attendre l'arret d'objets timer.
 ## 📄 Description
 
 
-<b>wait</b> bloque jusqu'a ce que chaque timer de <b>t</b> soit arrete. Pendant l'attente, Nelson continue de traiter les callbacks de timer afin que les callbacks planifies puissent se terminer. 
+<b>wait</b> bloque jusqu'a ce que chaque timer de <b>t</b> soit arrêté. Pendant l'attente, Nelson continue de traiter les callbacks de timer afin que les callbacks planifies puissent se terminer. 
 
-Utilisez <b>wait</b> dans les scripts et les tests lorsque les commandes suivantes dependent de la fin des callbacks de timer.
+Utilisez <b>wait</b> dans les scripts et les tests lorsque les commandes suivantes dépendent de la fin des callbacks de timer.
 
 ## 💡 Exemple
 
-Attendre qu'un timer repete termine toutes les taches demandees.
+Attendre qu'un timer répète termine toutes les tâches demandées.
 
 ```matlab
 t = timer('ExecutionMode', 'fixedSpacing', ...

@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">colororder</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Definir ou interroger l'ordre des couleurs des axes.</div></div>
+<div class="section syntax-section"><div class="subtitle">Définir ou interroger l'ordre des couleurs des axes.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -40,15 +40,15 @@ colors = colororder(ax)
 </tr>
 <tr>
 <td class="param-name">colors</td>
-<td>matrice numerique reelle n-par-3 contenant des valeurs de couleurs RGB.</td>
+<td>matrice numérique réelle n-par-3 contenant des valeurs de couleurs RGB.</td>
 </tr>
 <tr>
 <td class="param-name">name</td>
-<td>ordre de couleurs nomme : 'default', 'gem', 'glow', 'sail', 'reef', 'meadow', 'dye' ou 'earth'.</td>
+<td>ordre de couleurs nommé : 'default', 'gem', 'glow', 'sail', 'reef', 'meadow', 'dye' ou 'earth'.</td>
 </tr>
 <tr>
 <td class="param-name">ax</td>
-<td>objet axes cible. S'il est omis, les axes courants sont utilises.</td>
+<td>objet axes cible. S'il est omis, les axes courants sont utilisés.</td>
 </tr>
 </table>
 </div>
@@ -70,15 +70,15 @@ colors = colororder(ax)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>colororder</b> definit ou interroge la propriete <b>ColorOrder</b> des axes.</p>
-    <p>Definir un ordre de couleurs remet <b>ColorOrderIndex</b> a 1. Les objets bar dont la couleur de face est automatique sont mis a jour avec le nouvel ordre.</p>
+    <p><b>colororder</b> définit ou interroge la propriété <b>ColorOrder</b> des axes.</p>
+    <p>Définir un ordre de couleurs remet <b>ColorOrderIndex</b> a 1. Les objets bar dont la couleur de face est automatique sont mis à jour avec le nouvel ordre.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Utiliser un ordre de couleurs nomme pour des barres groupees.</div>
+<div class="example-title">Utiliser un ordre de couleurs nommé pour des barres groupées.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 colororder('reef');
@@ -88,7 +88,7 @@ bar([1 3 5; 2 4 6; 3 5 7]);</code></pre>
 <img src="./colororder_1.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Definir un ordre de couleurs RGB personnalise.</div>
+<div class="example-title">Définir un ordre de couleurs RGB personnalisé.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 ax = axes('Parent', f);

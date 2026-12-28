@@ -8,15 +8,15 @@ Ordre minimal pour un filtre Chebyshev type II.
 
 ## 📥 Argument d'entrée
 
-- Wp - frequence limite de bande passante ou paire de frequences.
-- Ws - frequence limite de bande attenuee ou paire de frequences.
+- Wp - fréquence limite de bande passante ou paire de fréquences.
+- Ws - fréquence limite de bande atténuée ou paire de fréquences.
 - Rp - ondulation de bande passante en dB.
-- Rs - attenuation de bande attenuee en dB.
+- Rs - atténuation de bande atténuée en dB.
 
 ## 📤 Argument de sortie
 
 - N - ordre du filtre.
-- Wn - frequence de coupure de bande attenuee pour la conception Chebyshev type II.
+- Wn - fréquence de coupure de bande atténuée pour la conception Chebyshev type II.
 
 ## 📄 Description
 

@@ -1,6 +1,6 @@
 # cheby1
 
-Conception de filtre numerique Chebyshev type I.
+Conception de filtre numérique Chebyshev type I.
 
 ## 📝 Syntaxe
 
@@ -12,18 +12,18 @@ Conception de filtre numerique Chebyshev type I.
 
 - N - ordre du filtre.
 - Rp - ondulation de bande passante en dB.
-- Wn - frequence de coupure normalisee ou paire de frequences.
+- Wn - fréquence de coupure normalisée ou paire de fréquences.
 - type - type de filtre.
 
 ## 📤 Argument de sortie
 
 - B, A - coefficients de fonction de transfert.
-- Z, P, K - representation zeros-poles-gain.
+- Z, P, K - représentation zéros-pôles-gain.
 
 ## 📄 Description
 
 
-<b>cheby1</b> concoit des filtres numeriques Chebyshev type I passe-bas, passe-haut, passe-bande et coupe-bande.
+<b>cheby1</b> conçoit des filtres numériques Chebyshev type I passe-bas, passe-haut, passe-bande et coupe-bande.
 
 ## 💡 Exemple
 

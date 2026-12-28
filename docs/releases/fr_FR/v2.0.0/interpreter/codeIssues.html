@@ -40,15 +40,15 @@ ci = fix(ci)
 </tr>
 <tr>
 <td class="param-name">names</td>
-<td>une chaine, un tableau de chaines ou un tableau de cellules de chaines : fichiers ou dossiers a analyser.</td>
+<td>une chaîne, un tableau de chaînes ou un tableau de cellules de chaînes : fichiers ou dossiers à analyser.</td>
 </tr>
 <tr>
 <td class="param-name">CodeAnalyzerConfiguration</td>
-<td>une chaine : fichier de configuration JSON.</td>
+<td>une chaîne : fichier de configuration JSON.</td>
 </tr>
 <tr>
 <td class="param-name">IncludeSubfolders</td>
-<td>un scalaire logique : true pour analyser les dossiers recursivement.</td>
+<td>un scalaire logique : true pour analyser les dossiers récursivement.</td>
 </tr>
 </table>
 </div>
@@ -62,7 +62,7 @@ ci = fix(ci)
 </tr>
 <tr>
 <td class="param-name">ci</td>
-<td>un objet codeIssues. Ses proprietes Issues et SuppressedIssues sont des tables Nelson.</td>
+<td>un objet codeIssues. Ses propriétés Issues et SuppressedIssues sont des tables Nelson.</td>
 </tr>
 </table>
 </div>
@@ -70,17 +70,17 @@ ci = fix(ci)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>codeIssues</b> execute l'analyseur de code Nelson et stocke les diagnostics actifs et supprimes dans des proprietes de type table.</p>
-    <p>Le fichier de configuration JSON utilise le meme format version 2 que <b>checkcode</b> : <b>extends</b>, <b>files.include</b>, <b>files.exclude</b>, <b>rules</b> et <b>ci.failOn</b>.</p>
-    <p>La methode <b>export</b> ecrit du JSON, du CSV ou du texte selon l'extension du fichier de sortie.</p>
-    <p>La methode <b>fix</b> applique uniquement les corrections automatiques triviales dans cette version : espaces de fin de ligne et fin de fichier manquante.</p>
+    <p><b>codeIssues</b> exécute l'analyseur de code Nelson et stocke les diagnostics actifs et supprimés dans des propriétés de type table.</p>
+    <p>Le fichier de configuration JSON utilise le même format version 2 que <b>checkcode</b> : <b>extends</b>, <b>files.include</b>, <b>files.exclude</b>, <b>rules</b> et <b>ci.failOn</b>.</p>
+    <p>La méthode <b>export</b> écrit du JSON, du CSV ou du texte selon l'extension du fichier de sortie.</p>
+    <p>La méthode <b>fix</b> applique uniquement les corrections automatiques triviales dans cette version : espaces de fin de ligne et fin de fichier manquante.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Analyser un dossier recursivement avec une configuration JSON.</div>
+<div class="example-title">Analyser un dossier récursivement avec une configuration JSON.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">ci = codeIssues([nelsonroot(), '/modules/interpreter/functions'], ...
   'CodeAnalyzerConfiguration', [nelsonroot(), '/nelson-lint.json'], ...

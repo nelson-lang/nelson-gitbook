@@ -20,9 +20,9 @@ Valider les valeurs de couleur.
 
 == Description
 
-La fonction#strong[validatecolor]; est une fonction de validation des couleurs qui vérifie si une couleur donnée est valide selon les standards de Nelson.
+La fonction#strong[validatecolor]; est une fonction de validation des couleurs qui vérifie si une couleur donnée est validé selon les standards de Nelson.
 
- Elle prend un argument de couleur en entrée et retourne une erreur si la couleur n'est pas valide.
+ Elle prend un argument de couleur en entrée et retourne une erreur si la couleur n'est pas validé.
 
  Les codes couleur hexadécimaux utilisent six ('\#FF8800') ou trois ('\#F80') chiffres hexadécimaux.
 

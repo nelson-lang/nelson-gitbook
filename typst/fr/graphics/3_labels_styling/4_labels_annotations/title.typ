@@ -28,6 +28,8 @@ Ajouter un titre.
 
  La propriété#strong[Visible]; est héritée du parent si elle n'est pas explicitement définie.
 
+ Dans une vue 3D, le titre se place au-dessus de la boîte de tracé comme en 2D, quelle que soit la caméra. Sa #strong[Position]; en unités de données se trouve dans le plan qui passe par #strong[CameraTarget]; face à la vue ; dans les autres unités, elle donne la même place qu'en 2D.
+
 
 == Exemple
 

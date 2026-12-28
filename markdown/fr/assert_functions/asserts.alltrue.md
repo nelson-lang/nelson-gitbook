@@ -1,6 +1,6 @@
 # asserts.alltrue
 
-Verifie que chaque entree logique vaut true.
+Vérifie que chaque entrée logique vaut true.
 
 ## 📝 Syntaxe
 
@@ -13,15 +13,15 @@ Verifie que chaque entree logique vaut true.
 
 ## 📤 Argument de sortie
 
-- res - true si l'assertion reussit, false sinon.
-- msg - message d'echec de l'assertion, vide en cas de succes.
+- res - true si l'assertion réussit, false sinon.
+- msg - message d'échec de l'assertion, vide en cas de succès.
 
 ## 📄 Description
 
 
-L'assertion reussit lorsque chaque entree logique vaut true. 
+L'assertion réussit lorsque chaque entrée logique vaut true. 
 
-Les entrees non logiques levent immediatement une erreur d'argument.
+Les entrées non logiques levent immédiatement une erreur d'argument.
 
 ## 💡 Exemples
 

@@ -31,4 +31,5 @@
   - [properties](properties.md)
   - [remove](remove.md)
   - [set](set.md)
+  - [setProperties](setProperties.md)
   - [superclasses](superclasses.md)

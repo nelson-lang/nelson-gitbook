@@ -17,7 +17,9 @@ Determine if timetable row times are regularly spaced.
 ## 📄 Description
 
 
-<b>isregular</b> returns true when all adjacent row-time differences are equal.
+<b>isregular</b> returns true when all adjacent row-time differences are equal. 
+
+The unit may also be 'endofmonth' (every date at a month end, a constant number of months apart) or 'endofquarter' (every date at a quarter end, a constant number of quarters apart).
 
 ## 💡 Example
 

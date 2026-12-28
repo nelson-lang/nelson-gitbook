@@ -1,19 +1,19 @@
 #import "../nelson_help.typ": *
 
-= terminator <nflow_blocks:sink.terminator>
+= Terminator <nflow_blocks:sink.Terminator>
 
 
-#block-icon(image("terminator.svg"))
+#block-icon(image("Terminator.svg"))
 
 Consomme un signal intentionnellement inutilise.
 
 == Syntaxe
 
-- #raw("Block type: terminator");
+- #raw("Block type: Terminator");
 
 == Argument d'entrée
 
-/ input ports: 1 port(s) d entree declare(s).
+/ input ports: 1 port(s) d entrée déclare(s).
 
 == Description
 
@@ -24,9 +24,9 @@ Consomme un signal intentionnellement inutilise.
 #table(
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
-  [Bibliotheque], [Blocs puits], 
-  [Type], [#raw("terminator");], 
-  [Libelle], [Terminator], 
+  [Bibliothèque], [Blocs puits], 
+  [Type], [#raw("Terminator");], 
+  [Libellé], [Terminator], 
 )
   #strong[Description];
 
@@ -34,49 +34,49 @@ Consomme un signal intentionnellement inutilise.
 
  #strong[Ports];
 
- #strong[Entree(s)];
+ #strong[Entrée(s)];
 
  
 
 #table(
   columns: 4,
-  table.header([Port], [Role], [Cote], [Position], ),
-  [Port\_1], [Signal numerique lu par le bloc.], [left], [x\=0, y\=20], 
+  table.header([Port], [Rôle], [Cote], [Position], ),
+  [Port\_1], [Signal numérique lu par le bloc.], [left], [x\=0, y\=20], 
 )
  #strong[Sortie(s)];
 
- Ce bloc ne declare aucune sortie.
+ Ce bloc ne déclare aucune sortie.
 
- #strong[Parametres];
+ #strong[Paramètres];
 
- Aucun parametre de bloc n est declare dans le manifest.
+ Aucun paramètre de bloc n est déclaré dans le manifest.
 
- #strong[Caracteristiques du bloc];
+ #strong[Caractéristiques du bloc];
 
  
 
 #table(
   columns: 2,
-  [Type de bloc], [terminator], 
+  [Type de bloc], [Terminator], 
   [Famille], [Blocs puits], 
   [Taille graphique], [40 x 40], 
   [Phases], [none], 
-  [Traversee directe], [voir Algorithmes], 
-  [Etat ou historique interne], [non observe dans le code documente], 
-  [Type de donnees signaux], [valeurs numeriques double], 
+  [Traversée directe], [voir Algorithmes], 
+  [État ou historique interne], [non observé dans le code documente], 
+  [Type de données signaux], [valeurs numériques double], 
 )
  #strong[Algorithmes];
 
  
 
 - Aucun calcul et aucun port de sortie.
-- Utilise pour rendre explicites les fins de signaux inutilisees. #strong[Capacites et limites];
+- Utilise pour rendre explicites les fins de signaux inutilisées. #strong[Capacités et limites];
 
- La page decrit le comportement runtime natif observe dans les sources C++ du module. Les phases declarees indiquent quand le moteur de simulation appelle le bloc.
+ La page décrit le comportement runtime natif observé dans les sources C++ du module. Les phases déclarées indiquent quand le moteur de simulation appelle le bloc.
 
- Generation de code : prise en charge pour C et Rust.
+ Génération de code : prise en charge pour C et Rust.
 
- #strong[Sources d implementation];
+ #strong[Sources d implémentation];
 
  
 
@@ -84,12 +84,12 @@ Consomme un signal intentionnellement inutilise.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/sink/terminator.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/sink/Terminator.cpp", title: "Runtime")
 
 
 == Voir aussi
 
-#nlink(<nflow_blocks:sink.display>)[display];, #nlink(<nflow_blocks:sink.scope>)[scope];.
+#nlink(<nflow_blocks:sink.Display>)[Display];, #nlink(<nflow_blocks:sink.Scope>)[Scope];.
 
 == Historique
 

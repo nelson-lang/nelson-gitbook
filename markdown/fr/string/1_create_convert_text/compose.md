@@ -1,6 +1,6 @@
 # compose
 
-Formate les donnees en plusieurs chaines.
+Formate les données en plusieurs chaînes.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Formate les donnees en plusieurs chaines.
 ## 📄 Description
 
 
-<b>compose</b> Formate les donnees en plusieurs chaines.
+<b>compose</b> Formate les données en plusieurs chaînes.
 
 ## 💡 Exemple
 

@@ -20,7 +20,7 @@ Calcule l'exponentielle matricielle d'une matrice carrée.
 
 #strong[expm(x)]; calcule l'exponentielle matricielle de x.
 
- Le calcul est effectué en bloc-diagonalant d'abord x puis en appliquant une approximation de Pade sur chaque bloc.
+ Le calcul est effectué en bloc-diagonalant d'abord x puis en appliquant une approximation de Padé sur chaque bloc.
 
 
 == Exemple

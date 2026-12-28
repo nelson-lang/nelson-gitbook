@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">regionprops3</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Mesurer les proprietes de regions de volumes 3-D</div></div>
+<div class="section syntax-section"><div class="subtitle">Mesurer les propriétés de regions de volumes 3-D</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -39,15 +39,15 @@ stats = regionprops3(regions, V, properties)
 </tr>
 <tr>
 <td class="param-name">regions</td>
-<td>Volume logique 3-D, volume de labels entiers non negatifs 3-D, ou structure de composantes connexes issue de bwconncomp.</td>
+<td>Volume logique 3-D, volume de labels entiers non négatifs 3-D, ou structure de composantes connexes issue de bwconncomp.</td>
 </tr>
 <tr>
 <td class="param-name">V</td>
-<td>Volume d'intensite optionnel de meme taille que regions.</td>
+<td>Volume d'intensité optionnel de même taille que regions.</td>
 </tr>
 <tr>
 <td class="param-name">properties</td>
-<td>Noms de proprietes, 'basic', 'all', ou tableau de cellules de noms de proprietes.</td>
+<td>Noms de propriétés, 'basic', 'all', ou tableau de cellules de noms de propriétés.</td>
 </tr>
 </table>
 </div>
@@ -61,7 +61,7 @@ stats = regionprops3(regions, V, properties)
 </tr>
 <tr>
 <td class="param-name">stats</td>
-<td>Tableau de structures contenant un element par region.</td>
+<td>Tableau de structures contenant un élément par région.</td>
 </tr>
 </table>
 </div>
@@ -69,15 +69,15 @@ stats = regionprops3(regions, V, properties)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>regionprops3</b> mesure les regions connexes de volumes 3-D. Les proprietes geometriques prises en charge incluent Volume, Centroid, BoundingBox, VoxelIdxList, VoxelList, Image, SubarrayIdx, Extent et EquivDiameter.</p>
-    <p>Lorsqu'un volume d'intensite est fourni, les proprietes d'intensite prises en charge incluent MeanIntensity, MinIntensity, MaxIntensity, VoxelValues et WeightedCentroid.</p>
+    <p><b>regionprops3</b> mesure les regions connexes de volumes 3-D. Les propriétés géométriques prises en charge incluent Volume, Centroid, BoundingBox, VoxelIdxList, VoxelList, Image, SubarrayIdx, Extent et EquivDiameter.</p>
+    <p>Lorsqu'un volume d'intensité est fourni, les propriétés d'intensité prises en charge incluent MeanIntensity, MinIntensity, MaxIntensity, VoxelValues et WeightedCentroid.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Mesurer des objets dans un volume synthetique et afficher une tranche labelisee.</div>
+<div class="example-title">Mesurer des objets dans un volume synthetique et afficher une tranche labellisée.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">[X, Y, Z] = meshgrid(1:48, 1:48, 1:20);
 BW = ((X - 16) .^ 2 + (Y - 18) .^ 2 + (Z - 8) .^ 2) &lt; 6 ^ 2;

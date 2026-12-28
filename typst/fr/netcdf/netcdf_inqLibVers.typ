@@ -2,7 +2,7 @@
 
 = netcdf.inqLibVers <netcdf:netcdf_inqLibVers>
 
-Retourne les informations de version de la bibliotheque netCDF.
+Retourne les informations de version de la bibliothèque netCDF.
 
 == Syntaxe
 
@@ -10,17 +10,17 @@ Retourne les informations de version de la bibliotheque netCDF.
 
 == Argument d'entrée
 
-/ none: Cette fonction ne requiert aucun argument d'entree.
+/ none: Cette fonction ne requiert aucun argument d'entrée.
 
 == Argument de sortie
 
-/ version: Chaine de version de la bibliotheque netCDF.
+/ version: Chaîne de version de la bibliothèque netCDF.
 
 == Description
 
-netcdf.inqLibVers expose une operation bas niveau de la bibliotheque netCDF.
+netcdf.inqLibVers expose une opération bas niveau de la bibliothèque netCDF.
 
- Ces fonctions utilisent des identifiants numeriques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
+ Ces fonctions utilisent des identifiants numériques et suivent les conventions netCDF, notamment pour les indices, les modes et les constantes.
 
 
 == Exemple

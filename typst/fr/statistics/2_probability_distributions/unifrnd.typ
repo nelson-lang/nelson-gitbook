@@ -2,7 +2,7 @@
 
 = unifrnd <statistics:2_probability_distributions.unifrnd>
 
-Nombres aleatoires uniformes continus
+Nombres aléatoires uniformes continus
 
 == Syntaxe
 
@@ -12,19 +12,19 @@ Nombres aleatoires uniformes continus
 
 == Argument d'entrée
 
-/ a: scalaire reel ou tableau : borne inferieure.
-/ b: scalaire reel ou tableau : borne superieure.
+/ a: scalaire réel ou tableau : borne inférieure.
+/ b: scalaire réel ou tableau : borne supérieure.
 / sz: vecteur de taille ou scalaires de taille pour la sortie.
 
 == Argument de sortie
 
-/ r: tableau : valeurs aleatoires.
+/ r: tableau : valeurs aléatoires.
 
 == Description
 
-#strong[unifrnd]; genere des nombres aleatoires selon des lois uniformes continues avec le generateur global de Nelson.
+#strong[unifrnd]; génère des nombres aléatoires selon des lois uniformes continues avec le générateur global de Nelson.
 
- Les bornes scalaires sont etendues a la taille demandee. Les intervalles invalides produisent des valeurs NaN.
+ Les bornes scalaires sont étendues a la taille demandée. Les intervalles invalides produisent des valeurs NaN.
 
 
 == Exemple

@@ -37,7 +37,7 @@ Créer un composant d'interface utilisateur.
 
  
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.uicontrol.properties>)[proprietes de uicontrol]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.uicontrol.properties>)[proprietes de uicontrol]; pour la liste complète des propriétés.
 
 
 == Exemples

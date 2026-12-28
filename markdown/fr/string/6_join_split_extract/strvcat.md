@@ -1,6 +1,6 @@
 # strvcat
 
-Concatene verticalement le texte.
+Concatène verticalement le texte.
 
 ## 📝 Syntaxe
 
@@ -9,7 +9,7 @@ Concatene verticalement le texte.
 ## 📄 Description
 
 
-<b>strvcat</b> Concatene verticalement le texte.
+<b>strvcat</b> Concatène verticalement le texte.
 
 ## 💡 Exemple
 

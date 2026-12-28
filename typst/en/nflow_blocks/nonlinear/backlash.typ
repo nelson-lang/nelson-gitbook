@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= backlash <nflow_blocks:nonlinear.backlash>
+= Backlash <nflow_blocks:nonlinear.Backlash>
 
 
-#block-icon(image("backlash.svg"))
+#block-icon(image("Backlash.svg"))
 
 Models backlash with a dead band around the previous output.
 
 == Syntax
 
-- #raw("Block type: backlash");
+- #raw("Block type: Backlash");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Models backlash with a dead band around the previous output.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Nonlinear blocks], 
-  [Type], [#raw("backlash");], 
+  [Type], [#raw("Backlash");], 
   [Label], [Backlash], 
 )
   #strong[Description];
@@ -63,7 +63,7 @@ Models backlash with a dead band around the previous output.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("width");], [1], 
+  [#raw("BacklashWidth");], [1], 
 )
  #strong[Inspector Keys];
 
@@ -71,13 +71,13 @@ Models backlash with a dead band around the previous output.
 
  
 
-- #raw("width"); #strong[Block Characteristics];
+- #raw("BacklashWidth"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [backlash], 
+  [Block type], [Backlash], 
   [Family], [Nonlinear blocks], 
   [Rendered size], [80 x 80], 
   [Phases], [INIT, OUTPUT, UPDATE], 
@@ -90,10 +90,10 @@ Models backlash with a dead band around the previous output.
  
 
 - INIT clears the stored output.
-- OUTPUT emits the stored value. UPDATE moves only when the input leaves width \/ 2 around the stored value.
-- width is clamped to a nonnegative value. #strong[Equation or Rule];
+- OUTPUT emits the stored value. UPDATE moves only when the input leaves BacklashWidth \/ 2 around the stored value.
+- BacklashWidth is clamped to a nonnegative value. #strong[Equation or Rule];
 
- y follows u outside the +\/- width\/2 band
+ y follows u outside the +\/- BacklashWidth\/2 band
 
  #strong[Extended Capabilities];
 
@@ -109,12 +109,12 @@ Models backlash with a dead band around the previous output.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/nonlinear/backlash.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/nonlinear/Backlash.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:nonlinear.deadZone>)[deadZone];, #nlink(<nflow_blocks:nonlinear.saturation>)[saturation];.
+#nlink(<nflow_blocks:nonlinear.DeadZone>)[DeadZone];, #nlink(<nflow_blocks:nonlinear.Saturate>)[Saturate];.
 
 == History
 

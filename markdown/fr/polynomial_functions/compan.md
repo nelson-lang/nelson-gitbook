@@ -8,20 +8,20 @@ Matrice compagnon.
 
 ## 📥 Argument d'entrée
 
-- c - un vecteur de coefficients polynomiaux, en puissances decroissantes.
+- c - un vecteur de coefficients polynomiaux, en puissances décroissantes.
 
 ## 📤 Argument de sortie
 
-- A - la matrice compagnon dont la premiere ligne est <b>-c(2:end) / c(1)</b> et dont la premiere sous-diagonale vaut un.
+- A - la matrice compagnon dont la première ligne est <b>-c(2:end) / c(1)</b> et dont la première sous-diagonale vaut un.
 
 ## 📄 Description
 
 
-<b>compan</b> retourne la matrice compagnon du polynome dont les coefficients sont <b>c</b>. 
+<b>compan</b> retourne la matrice compagnon du polynôme dont les coefficients sont <b>c</b>. 
 
-Les valeurs propres de la matrice compagnon sont les racines du polynome, donc <b>eig(compan(c))</b> et <b>roots(c)</b> donnent les memes valeurs. 
+Les valeurs propres de la matrice compagnon sont les racines du polynôme, donc <b>eig(compan(c))</b> et <b>roots(c)</b> donnent les mêmes valeurs. 
 
-Pour un vecteur de longueur n, le resultat est une matrice (n-1) par (n-1). Un coefficient unique retourne une matrice vide.
+Pour un vecteur de longueur n, le résultat est une matrice (n-1) par (n-1). Un coefficient unique retourne une matrice vide.
 
 ## 💡 Exemple
 

@@ -62,7 +62,7 @@
     <p>Calls the Nelson interpreter at every simulation step to evaluate <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Fcn</code> with the block input <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">u</code>. <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Fcn</code> is a function name (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">sin</code>), an anonymous function source (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">@(u) 2*u</code>) or an expression using <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">u</code> (<code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">atan2(u(1), u(2))</code>).</p>
     
     <p><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">OutputDimensions</code>: -1 inherits the input width (element-wise assumption); set an explicit value when the function changes the signal width. The function is probed once at initialization; a width mismatch stops the simulation with a clear diagnostic, as does any error raised by the function.</p>
-    <p>Because the interpreter is invoked at every step, this block is slower than native blocks. For pure math expressions prefer the <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">expression</code> block, which also generates code.</p>
+    <p>Because the interpreter is invoked at every step, this block is slower than native blocks. For pure math expressions prefer the <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Fcn</code> block, which also generates code.</p>
     <p>
       <b>Parameters</b>
     </p>
@@ -121,7 +121,7 @@
         </tr>
         <tr>
           <td>Code generation</td>
-          <td>no (rejected with an explicit error; replace with the expression block)</td>
+          <td>no (rejected with an explicit error; replace with the Fcn block)</td>
         </tr>
       
     </table>
@@ -129,7 +129,7 @@
   "id": "builtin.userdefined",
   "title": "User-Defined Functions",
   "version": "1.0.0",
-  "format": "nflow-2",
+  "format": "nflow-3",
   "metadata": {
     "author": "Allan CORNET",
     "created": "2026-08-02",
@@ -140,9 +140,9 @@
   "license": "LGPL-3.0",
   "blocks": [
     {
-      "type": "expression",
+      "type": "Fcn",
       "label": "Expression",
-      "icon": "expression.svg",
+      "icon": "Fcn.svg",
       "phases": [
         "INIT",
         "ALGEBRAIC"
@@ -165,6 +165,11 @@
       ],
       "defaultParams": {
         "Expr": "u"
+      },
+      "paramSpecs": {
+        "Expr": {
+          "kind": "string"
+        }
       },
       "render": {
         "type": "math",
@@ -203,6 +208,17 @@
         "Fcn": "sin",
         "OutputDimensions": "-1",
         "SampleTime": "-1"
+      },
+      "paramSpecs": {
+        "Fcn": {
+          "kind": "string"
+        },
+        "OutputDimensions": {
+          "kind": "expression"
+        },
+        "SampleTime": {
+          "kind": "expression"
+        }
       },
       "render": {
         "type": "math",
@@ -386,7 +402,7 @@ Nelson::NFlow::handleNelsonFunction(SimCtx&amp; ctx, const Block&amp; b, Phase p
 <div class="section-title">
 <span class="syntax-icon">🔗</span>See Also</div>
 <div>
-<a class="see-also-link" href="../../nflow_blocks/userdefined/expression.html">expression</a><a class="see-also-link" href="../../nflow_blocks/source/fromWorkspace.html">fromWorkspace</a>
+<a class="see-also-link" href="../../nflow_blocks/userdefined/Fcn.html">Fcn</a><a class="see-also-link" href="../../nflow_blocks/source/FromWorkspace.html">FromWorkspace</a>
 </div>
 </div>
 <div class="section">

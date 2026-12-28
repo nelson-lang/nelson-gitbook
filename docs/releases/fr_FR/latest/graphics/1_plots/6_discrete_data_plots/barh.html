@@ -46,7 +46,7 @@ b = barh(...)
 </tr>
 <tr>
 <td class="param-name">X</td>
-<td>positions des barres : scalaire, vecteur, tableau categorical, tableau de chaines ou cellule d'etiquettes.</td>
+<td>positions des barres : scalaire, vecteur, tableau categorical, tableau de chaînes ou cellule d'étiquettes.</td>
 </tr>
 <tr>
 <td class="param-name">Y</td>
@@ -54,7 +54,7 @@ b = barh(...)
 </tr>
 <tr>
 <td class="param-name">width</td>
-<td>largeur des barres, scalaire, 0.8 par defaut.</td>
+<td>largeur des barres, scalaire, 0.8 par défaut.</td>
 </tr>
 <tr>
 <td class="param-name">color</td>
@@ -62,23 +62,23 @@ b = barh(...)
 </tr>
 <tr>
 <td class="param-name">tbl</td>
-<td>table ou timetable contenant les variables tracees.</td>
+<td>table ou timetable contenant les variables tracées.</td>
 </tr>
 <tr>
 <td class="param-name">xvar</td>
-<td>variable de table utilisee pour les positions ou les etiquettes des barres.</td>
+<td>variable de table utilisée pour les positions ou les étiquettes des barres.</td>
 </tr>
 <tr>
 <td class="param-name">yvar</td>
-<td>une ou plusieurs variables numeriques de table utilisees pour les valeurs.</td>
+<td>une ou plusieurs variables numériques de table utilisées pour les valeurs.</td>
 </tr>
 <tr>
 <td class="param-name">propertyName</td>
-<td>nom d'une propriete de l'objet bar.</td>
+<td>nom d'une propriété de l'objet bar.</td>
 </tr>
 <tr>
 <td class="param-name">propertyValue</td>
-<td>valeur d'une propriete de l'objet bar.</td>
+<td>valeur d'une propriété de l'objet bar.</td>
 </tr>
 <tr>
 <td class="param-name">ax</td>
@@ -104,8 +104,8 @@ b = barh(...)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p><b>barh</b> cree un diagramme en barres horizontales. Une matrice cree des barres groupees par defaut. Utiliser <b>'stacked'</b> pour empiler les colonnes dans chaque groupe.</p>
-    <p>Avec une table, selectionner une variable pour les etiquettes ou positions et une ou plusieurs variables numeriques pour les valeurs.</p>
+    <p><b>barh</b> crée un diagramme en barres horizontales. Une matrice crée des barres groupées par défaut. Utiliser <b>'stacked'</b> pour empiler les colonnes dans chaque groupe.</p>
+    <p>Avec une table, sélectionner une variable pour les étiquettes ou positions et une ou plusieurs variables numériques pour les valeurs.</p>
   </div>
 </div>
 <div class="section">
@@ -122,7 +122,7 @@ barh(y);</code></pre>
 <img src="./barh_1.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Barres horizontales groupees.</div>
+<div class="example-title">Barres horizontales groupées.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 y = [1 2; 3 4; 5 6];
@@ -132,7 +132,7 @@ barh(y, 'grouped');</code></pre>
 <img src="./barh_2.svg" align="middle" alt="Example illustration" style="width:960px;height:580px;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;">
 </div>
 <div class="example">
-<div class="example-title">Barres horizontales empilees avec valeurs positives et negatives.</div>
+<div class="example-title">Barres horizontales empilées avec valeurs positives et négatives.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">f = figure();
 y = [3 -2 5; -4 1 -3];

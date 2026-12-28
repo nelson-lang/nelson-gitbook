@@ -2,7 +2,7 @@
 
 = tscollection.get <time:8_timeseries.tscollection.get>
 
-Fonction pour objets de serie temporelle.
+Fonction pour objets de série temporelle.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Fonction pour objets de serie temporelle.
 
 == Description
 
-#strong[get]; opere sur les objets timeseries, tscollection ou les metadonnees tsdata.
+#strong[get]; opère sur les objets timeseries, tscollection ou les métadonnées tsdata.
 
 
 == Exemple

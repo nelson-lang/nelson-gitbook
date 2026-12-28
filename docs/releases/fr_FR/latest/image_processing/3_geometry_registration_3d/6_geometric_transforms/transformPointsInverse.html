@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">transformPointsInverse</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Applique une transformation geometrique inverse a des points.</div></div>
+<div class="section syntax-section"><div class="subtitle">Applique une transformation géométrique inverse a des points.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -38,15 +38,15 @@ U = transformPointsInverse(tform, X)
 </tr>
 <tr>
 <td class="param-name">tform</td>
-<td>Structure de transformation geometrique creee par affine2d, affine3d ou projective2d.</td>
+<td>Structure de transformation géométrique créée par affine2d, affine3d ou projective2d.</td>
 </tr>
 <tr>
 <td class="param-name">x, y, z</td>
-<td>Tableaux de coordonnees de meme taille. Fournir x et y pour une transformation 2-D, ou x, y et z pour une transformation 3-D.</td>
+<td>Tableaux de coordonnées de même taille. Fournir x et y pour une transformation 2-D, ou x, y et z pour une transformation 3-D.</td>
 </tr>
 <tr>
 <td class="param-name">X</td>
-<td>Matrice de points compactee avec une colonne par dimension : N-by-2 en 2-D, N-by-3 en 3-D.</td>
+<td>Matrice de points compactée avec une colonne par dimension : N-by-2 en 2-D, N-by-3 en 3-D.</td>
 </tr>
 </table>
 </div>
@@ -60,11 +60,11 @@ U = transformPointsInverse(tform, X)
 </tr>
 <tr>
 <td class="param-name">u, v, w</td>
-<td>Tableaux de coordonnees transformees, de meme taille que les entrees correspondantes.</td>
+<td>Tableaux de coordonnées transformées, de même taille que les entrées correspondantes.</td>
 </tr>
 <tr>
 <td class="param-name">U</td>
-<td>Matrice compactee des points transformes, de meme taille que X.</td>
+<td>Matrice compactée des points transformés, de même taille que X.</td>
 </tr>
 </table>
 </div>
@@ -72,8 +72,8 @@ U = transformPointsInverse(tform, X)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Applique l'inverse de la transformation geometrique contenue dans <b>tform</b> a un ensemble de points, selon la convention vecteur ligne <b>[u ... 1] = [x ... 1] * inv(tform.T)</b>. Pour une transformation projective, le resultat est normalise par sa coordonnee homogene.</p>
-    <p>Les points peuvent etre fournis soit comme des tableaux de coordonnees distincts de meme taille, soit comme une seule matrice compactee avec une colonne par dimension. C'est l'operation inverse de <b>transformPointsForward</b>.</p>
+    <p>Applique l'inverse de la transformation géométrique contenue dans <b>tform</b> a un ensemble de points, selon la convention vecteur ligne <b>[u ... 1] = [x ... 1] * inv(tform.T)</b>. Pour une transformation projective, le résultat est normalisé par sa coordonnée homogène.</p>
+    <p>Les points peuvent être fournis soit comme des tableaux de coordonnées distincts de même taille, soit comme une seule matrice compactée avec une colonne par dimension. C'est l'opération inverse de <b>transformPointsForward</b>.</p>
   </div>
 </div>
 <div class="section">

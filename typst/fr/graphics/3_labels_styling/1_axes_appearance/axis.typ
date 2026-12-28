@@ -23,7 +23,7 @@ Définit les limites et les rapports d'aspect des axes.
 / \[xmin, xmax, ymin, ymax, zmin, zmax\]: définit uniquement les limites sur X, Y, Z.
 / \[xmin, xmax, ymin, ymax\]: définit uniquement les limites sur X, Y.
 / style: 'tight', 'equal', 'image', 'square', 'fill', 'vis3d' ou 'normal' (par défaut).
-/ 'padded', 'tickaligned': styles de selection automatique des limites.
+/ 'padded', 'tickaligned': styles de sélection automatique des limites.
 / cax: axes.
 / visibility: 'off' ou 'on' (par défaut).
 / mode: 'manual' (désactive l'ajustement automatique des axes selon les enfants de l'objet axe courant) ou 'auto' (choisit automatiquement toutes les limites d'axe).

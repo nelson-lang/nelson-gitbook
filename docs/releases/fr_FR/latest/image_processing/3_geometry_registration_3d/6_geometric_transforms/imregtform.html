@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">imregtform</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Estime une transformation de recalage 2-D a partir d'images.</div></div>
+<div class="section syntax-section"><div class="subtitle">Estime une transformation de recalage 2-D à partir d'images.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -41,19 +41,19 @@ tform = imregtform(..., Name, Value)
 </tr>
 <tr>
 <td class="param-name">fixed</td>
-<td>Image fixe en niveaux de gris ou RGB, de meme taille que moving.</td>
+<td>Image fixe en niveaux de gris ou RGB, de même taille que moving.</td>
 </tr>
 <tr>
 <td class="param-name">transformType</td>
-<td>Type de transformation : translation, rigid, similarity ou affine. Le mode affine estime translation, rotation, echelles X/Y independantes et cisaillement.</td>
+<td>Type de transformation : translation, rigid, similarity ou affine. Le mode affine estime translation, rotation, échelles X/Y indépendantes et cisaillement.</td>
 </tr>
 <tr>
 <td class="param-name">optimizer</td>
-<td>Structure d'optimiseur creee par imregconfig ou structure compatible.</td>
+<td>Structure d'optimiseur créée par imregconfig ou structure compatible.</td>
 </tr>
 <tr>
 <td class="param-name">metric</td>
-<td>Structure de metrique ou nom de metrique : MeanSquares ou Correlation.</td>
+<td>Structure de métrique ou nom de métrique : MeanSquares ou Corrélation.</td>
 </tr>
 </table>
 </div>
@@ -75,7 +75,7 @@ tform = imregtform(..., Name, Value)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>imregtform estime une transformation de recalage 2-D simple sans dependance externe. La translation utilise une correlation de phase. Les modes rigid, similarity et affine utilisent une recherche deterministe en angle, echelle et cisaillement, notee avec la metrique choisie.</p>
+    <p>imregtform estime une transformation de recalage 2-D simple sans dépendance externe. La translation utilise une corrélation de phase. Les modes rigid, similarity et affine utilisent une recherche déterministe en angle, échelle et cisaillement, notée avec la métrique choisie.</p>
   </div>
 </div>
 <div class="section">

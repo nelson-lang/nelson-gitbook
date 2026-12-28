@@ -42,7 +42,7 @@ Y = diff(X, n, dim)
 </tr>
 <tr>
 <td class="param-name">n</td>
-<td>difference order: positive integer scalar or []</td>
+<td>différence order: positive integer scalar or []</td>
 </tr>
 <tr>
 <td class="param-name">dim</td>
@@ -70,6 +70,8 @@ Y = diff(X, n, dim)
 <div>
     <p>Si <b>X</b> est un vecteur de longueur<b>n</b>, le résultat de <b>diff(X)</b> est un vecteur des premières différences<b>X(2) - X(1), ..., X(n) - X(n-1)</b>.</p>
     <p>Si <b>X</b> est une matrice, le résultat de <b>diff(X)</b> est une matrice des différences de colonnes le long de la première dimension non-singleton.</p>
+    <p><b>diff(X, n)</b> applique <b>diff</b> <b>n</b> fois le long de cette dimension. Lorsque <b>n</b> n'est pas inférieur à sa longueur, le résultat est vide le long de celle-ci (les autres dimensions sont conservées). <b>diff(X, n, dim)</b> travaille le long de <b>dim</b>, qui peut se situer après la dernière dimension de <b>X</b> (sa longueur vaut alors 1).</p>
+    <p>Pour un tableau datetime, <b>diff</b> renvoie le temps écoulé entre éléments consécutifs sous forme de tableau duration (un changement d'heure d'été est pris en compte). Pour un tableau duration, le résultat conserve le format d'affichage de <b>X</b>.</p>
   </div>
 </div>
 <div class="section">
@@ -81,6 +83,14 @@ X = sin(x.^2);
 R = diff(X)</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div></div>
+<div class="example">
+<div class="example-title">Temps écoulé entre des valeurs datetime.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">t = datetime(2024, 10, 27, 0, 30, 0, 'TimeZone', 'Europe/Paris') + hours([0 1 2 4]);
+d = diff(t)</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
 </div>
 <div class="section">
 <div class="section-title">
@@ -100,6 +110,10 @@ R = diff(X)</code></pre>
 <tr>
 <td class="version">1.0.0</td>
 <td>version initiale</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>entrées datetime et duration ; un ordre non inférieur à la longueur donne un résultat vide le long de la dimension ; toute dimension après la dernière.</td>
 </tr>
 </table>
 </div>

@@ -10,9 +10,9 @@ Diagramme de Voronoi en N dimensions
 ## 📄 Description
 
 
-<b>voronoin</b> calcule les sommets et cellules de Voronoi pour les points d'entree. 
+<b>voronoin</b> calcule les sommets et cellules de Voronoi pour les points d'entrée. 
 
-<b>V</b> contient les sommets et <b>C</b> est un tableau de cellules d'indices a partir de un.
+<b>V</b> contient les sommets et <b>C</b> est un tableau de cellules d'indices à partir de un.
 
 ## 💡 Exemple
 

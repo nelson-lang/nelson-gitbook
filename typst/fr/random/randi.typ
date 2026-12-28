@@ -12,6 +12,7 @@ Entier aléatoire.
 - #raw("X = randi(imax, ..., typename)");
 - #raw("X = randi(imax, ..., 'like', p)");
 - #raw("X = randi([imin, imax], ...)");
+- #raw("X = randi(imax, ..., 'gpuArray')");
 
 == Argument d'entrée
 
@@ -41,6 +42,8 @@ Entier aléatoire.
  X \= randi(imax, ..., 'like', p) renvoie un tableau d'entiers aléatoires similaire à p (même type et complexité).
 
  X \= randi(\[imin, imax\], ...) renvoie des entiers aléatoires entre imin et imax.
+
+ X \= randi(imax, ..., 'gpuArray') renvoie les entiers aléatoires sous forme de #strong[gpuArray];.
 
 
 == Exemples
@@ -93,6 +96,7 @@ X = randi([5, 15], 2, 3)
   columns: 2,
   table.header([Version], [Description]),
   [1.15.0], [version initiale],
+  [2.0.0], [nom de type 'gpuArray' ajouté.],
 )
 
 // Auteur: Allan CORNET

@@ -1,7 +1,7 @@
 #import "nelson_help.typ": *
 
 - Tables
-  - Creation et conversion de tableaux
+  - Création et conversion de tableaux
     - #nlink(<table:1_create_convert_tables.array2table>)[array2table]
     - #nlink(<table:1_create_convert_tables.array2timetable>)[array2timetable]
     - #nlink(<table:1_create_convert_tables.cell2table>)[cell2table]
@@ -16,9 +16,9 @@
     - #nlink(<table:1_create_convert_tables.timetable>)[timetable]
     - #nlink(<table:1_create_convert_tables.timetable2table>)[timetable2table]
     - #nlink(<table:1_create_convert_tables.vartype>)[vartype]
-  - Lecture et ecriture de tableaux
+  - Lecture et écriture de tableaux
     - #nlink(<table:2_read_write_tables.3_read_write_table>)[Lecture\/Écriture de tables vers des fichiers]
-  - Informations de synthese
+  - Informations de synthèse
     - #nlink(<table:3_summary_information.head>)[head]
     - #nlink(<table:3_summary_information.height>)[height]
     - #nlink(<table:3_summary_information.istable>)[istable]
@@ -27,7 +27,7 @@
     - #nlink(<table:3_summary_information.tail>)[tail]
     - #nlink(<table:3_summary_information.width>)[width]
   - Tri, filtrage et reorganisation
-    - #nlink(<table:4_sort_filter_rearrange.1_accessing_manipulating_table>)[AccÃ¨s et manipulation des tables dans Nelson]
+    - #nlink(<table:4_sort_filter_rearrange.1_accessing_manipulating_table>)[Accès et manipulation des tables dans Nelson]
     - #nlink(<table:4_sort_filter_rearrange.addprop>)[addprop]
     - #nlink(<table:4_sort_filter_rearrange.addvars>)[addvars]
     - #nlink(<table:4_sort_filter_rearrange.mergevars>)[mergevars]
@@ -41,7 +41,7 @@
     - #nlink(<table:4_sort_filter_rearrange.stack>)[stack]
     - #nlink(<table:4_sort_filter_rearrange.topkrows>)[topkrows]
     - #nlink(<table:4_sort_filter_rearrange.unstack>)[unstack]
-  - Jointures et operations ensemblistes
+  - Jointures et opérations ensemblistes
     - #nlink(<table:5_join_set_operations.innerjoin>)[innerjoin]
     - #nlink(<table:5_join_set_operations.join>)[join]
     - #nlink(<table:5_join_set_operations.outerjoin>)[outerjoin]
@@ -49,12 +49,13 @@
     - #nlink(<table:7_apply_functions.2_direct_computation_with_table>)[Calcul direct avec Table]
     - #nlink(<table:7_apply_functions.rowfun>)[rowfun]
     - #nlink(<table:7_apply_functions.varfun>)[varfun]
-  - Timetables et evenements
+  - Timetables et événements
     - #nlink(<table:8_timetables_events.containsrange>)[containsrange]
     - #nlink(<table:8_timetables_events.eventtable>)[eventtable]
     - #nlink(<table:8_timetables_events.extractevents>)[extractevents]
     - #nlink(<table:8_timetables_events.isregular>)[isregular]
     - #nlink(<table:8_timetables_events.issortedrows>)[issortedrows]
+    - #nlink(<table:8_timetables_events.labels>)[labels]
     - #nlink(<table:8_timetables_events.lag>)[lag]
     - #nlink(<table:8_timetables_events.overlapsrange>)[overlapsrange]
     - #nlink(<table:8_timetables_events.retime>)[retime]

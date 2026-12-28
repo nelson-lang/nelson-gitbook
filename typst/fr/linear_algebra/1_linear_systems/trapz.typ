@@ -2,7 +2,7 @@
 
 = trapz <linear_algebra:1_linear_systems.trapz>
 
-Integration numerique par la methode des trapezes.
+Intégration numérique par la méthode des trapezes.
 
 == Syntaxe
 
@@ -13,21 +13,21 @@ Integration numerique par la methode des trapezes.
 
 == Argument d'entrée
 
-/ Y: vecteur ou matrice (reel ou single)
+/ Y: vecteur ou matrice (réel ou single)
 / X: espacement des points : vecteur
 / dim: dimension : entier positif scalaire
 
 == Argument de sortie
 
-/ Z: integrale : scalaire, vecteur ou matrice.
+/ Z: intégrale : scalaire, vecteur ou matrice.
 
 == Description
 
-#strong[trapz(Y)]; calcule l'integrale approchee de #strong[Y]; par la methode des trapezes avec un espacement unitaire, selon la premiere dimension non singuliere.
+#strong[trapz(Y)]; calcule l'intégrale approchée de #strong[Y]; par la méthode des trapezes avec un espacement unitaire, selon la première dimension non singulière.
 
- #strong[trapz(X, Y)]; integre #strong[Y]; par rapport aux coordonnees donnees par #strong[X];.
+ #strong[trapz(X, Y)]; intègre #strong[Y]; par rapport aux coordonnées données par #strong[X];.
 
- Utilisez #strong[dim]; pour integrer selon une dimension donnee.
+ Utilisez #strong[dim]; pour intégrer selon une dimension donnée.
 
 
 == Exemple

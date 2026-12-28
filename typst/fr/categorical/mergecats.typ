@@ -2,7 +2,7 @@
 
 = mergecats <categorical:mergecats>
 
-Fusionner des categories dans un tableau categoriel.
+Fusionner des catégories dans un tableau catégoriel.
 
 == Syntaxe
 
@@ -11,24 +11,24 @@ Fusionner des categories dans un tableau categoriel.
 
 == Argument d'entrée
 
-/ A: Tableau categoriel d'entree.
-/ oldCategories: Categories dont les elements sont fusionnes.
-/ newCategory: Nom de la categorie fusionnee. Si omis, la premiere categorie de #strong[oldCategories]; est conservee.
+/ A: Tableau catégoriel d'entrée.
+/ oldCategories: Catégories dont les éléments sont fusionnes.
+/ newCategory: Nom de la catégorie fusionnée. Si omis, la première catégorie de #strong[oldCategories]; est conservée.
 
 == Argument de sortie
 
-/ B: Tableau categoriel avec les codes de categories fusionnes.
+/ B: Tableau catégoriel avec les codes de catégories fusionnes.
 
 == Description
 
-#strong[mergecats]; remplace plusieurs categories par une seule categorie et reaffecte tous les elements correspondants.
+#strong[mergecats]; remplace plusieurs catégories par une seule catégorie et réaffecte tous les éléments correspondants.
 
- Les categories non listees dans #strong[oldCategories]; conservent leurs valeurs et leur ordre relatif.
+ Les catégories non listées dans #strong[oldCategories]; conservent leurs valeurs et leur ordre relatif.
 
 
 == Exemple
 
-Fusionner plusieurs categories en une categorie.
+Fusionner plusieurs catégories en une catégorie.
 
 ``````matlab
 A = categorical({'red','blue','green'}); B = mergecats(A, {'blue','green'}, 'other'); categories(B)

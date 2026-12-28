@@ -11,8 +11,8 @@ Oppose de la log-vraisemblance de Poisson
 
 == Argument d'entrée
 
-/ lambda: scalaire positif ou nul : parametre de taux de Poisson.
-/ x: tableau reel non vide d'entiers finis positifs ou nuls : comptes observes.
+/ lambda: scalaire positif ou nul : paramètre de taux de Poisson.
+/ x: tableau réel non vide d'entiers finis positifs ou nuls : comptes observes.
 
 == Argument de sortie
 
@@ -21,7 +21,7 @@ Oppose de la log-vraisemblance de Poisson
 
 == Description
 
-#strong[poisslike]; retourne l'oppose de la log-vraisemblance pour des donnees de loi de Poisson et l'estimation de variance asymptotique.
+#strong[poisslike]; retourne l'oppose de la log-vraisemblance pour des données de loi de Poisson et l'estimation de variance asymptotique.
 
 
 == Exemple

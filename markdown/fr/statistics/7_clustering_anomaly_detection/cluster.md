@@ -1,6 +1,6 @@
 # cluster
 
-Construire des classes depuis un arbre hierarchique.
+Construire des classes depuis un arbre hiérarchique.
 
 ## 📝 Syntaxe
 
@@ -10,9 +10,9 @@ Construire des classes depuis un arbre hierarchique.
 ## 📄 Description
 
 
-<b>cluster</b> affecte les observations a des classes en coupant un arbre hierarchique. 
+<b>cluster</b> affecte les observations a des classes en coupant un arbre hiérarchique. 
 
-Cette version prend en charge le critere distance avec MaxClust ou Cutoff.
+Cette version prend en charge le critère distance avec MaxClust ou Cutoff.
 
 ## 💡 Exemple
 

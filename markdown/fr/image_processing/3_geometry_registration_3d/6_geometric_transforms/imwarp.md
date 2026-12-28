@@ -1,6 +1,6 @@
 # imwarp
 
-Transforme une image ou un volume avec une matrice numerique.
+Transforme une image ou un volume avec une matrice numérique.
 
 ## 📝 Syntaxe
 
@@ -14,27 +14,27 @@ Transforme une image ou un volume avec une matrice numerique.
 ## 📥 Argument d'entrée
 
 - I, V - Image 2-D en niveaux de gris, RGB, RGBA, ou volume 3-D.
-- RI, RV - Reference spatiale source optionnelle, imref2d pour les images ou imref3d pour les volumes.
-- T - Matrice de transformation numerique ou structure de transformation affine/projective.
+- RI, RV - Référence spatiale source optionnelle, imref2d pour les images ou imref3d pour les volumes.
+- T - Matrice de transformation numérique ou structure de transformation affine/projective.
 - Name, Value - Les options prises en charge sont Interpolation, FillValues et OutputView.
 
 ## 📤 Argument de sortie
 
-- J - Image ou volume transforme, avec preservation de la classe pour les classes image courantes.
-- R - Reference spatiale de sortie.
+- J - Image ou volume transformé, avec preservation de la classe pour les classes image courantes.
+- R - Référence spatiale de sortie.
 
 ## 📄 Description
 
 
 Transforme une image avec une matrice projective 3-by-3, une matrice affine 2-by-3, ou une structure. 
 
-Une structure imref2d peut etre fournie apres l image pour definir les coordonnees monde source. 
+Une structure imref2d peut être fournie après l image pour définir les coordonnées monde source. 
 
-Les methodes d interpolation 2-D supportees sont nearest, linear, bilinear et cubic. 
+Les méthodes d interpolation 2-D supportées sont nearest, linear, bilinear et cubic. 
 
-OutputView peut etre un vecteur de taille, same, full, ou une structure imref2d. 
+OutputView peut être un vecteur de taille, same, full, ou une structure imref2d. 
 
-FillValues peut etre scalaire ou contenir une valeur par canal image, avec des valeurs numeriques ou logiques. 
+FillValues peut être scalaire ou contenir une valeur par canal image, avec des valeurs numériques ou logiques. 
 
 Pour les volumes 3-D, imwarp accepte affine3d ou une matrice affine 4-by-4. 
 

@@ -2,7 +2,7 @@
 
 = regress <statistics:5_regression.regress>
 
-Regression lineaire multiple.
+Régression linéaire multiple.
 
 == Syntaxe
 
@@ -15,9 +15,9 @@ Regression lineaire multiple.
 
 == Description
 
-#strong[regress]; estime les coefficients d'un modele de regression lineaire multiple du vecteur reponse #strong[y]; sur la matrice de predicteurs #strong[X];.
+#strong[regress]; estime les coefficients d'un modèle de régression linéaire multiple du vecteur réponse #strong[y]; sur la matrice de prédicteurs #strong[X];.
 
- Les lignes contenant des valeurs #strong[NaN]; dans #strong[y]; ou #strong[X]; sont ignorees pendant l'ajustement. Ajouter une colonne de uns dans #strong[X]; pour ajuster une constante.
+ Les lignes contenant des valeurs #strong[NaN]; dans #strong[y]; ou #strong[X]; sont ignorées pendant l'ajustement. Ajouter une colonne de uns dans #strong[X]; pour ajuster une constante.
 
 
 == Exemple

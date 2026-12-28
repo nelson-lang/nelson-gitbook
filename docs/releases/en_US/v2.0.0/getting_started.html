@@ -48,10 +48,9 @@ border-color: #333;
 <h2>1. Installation</h2>
 <p>Pick the method that matches your system:</p>
 <ul>
-<li><strong>Windows</strong>: download the installer from the <a href="https://github.com/nelson-lang/nelson/releases">releases page</a>, or run <code>winget install NelsonNumericalSoftware.Nelson</code>. Chocolatey and Scoop packages are also available.</li>
+<li><strong>Windows</strong>: download the installer from the <a href="https://github.com/nelson-lang/nelson/releases">releases page</a>, or run <code>winget install NelsonNumericalSoftware.Nelson</code>.</li>
 <li><strong>Linux</strong>: install from the <a href="https://snapcraft.io/nelson">Snap Store</a> or from <a href="https://flathub.org/apps/io.github.nelson_lang.Nelson">Flathub</a>.</li>
 <li><strong>Docker</strong>: <code>docker pull nelsonsoftware/nelson</code>.</li>
-<li><strong>Browser, no installation</strong>: <a href="https://www.npmjs.com/package/nelson-cloud">Nelson Cloud</a> runs Nelson in a web page.</li>
 </ul>
 <p>Building from source is described in the <code>BUILDING.md</code> file of the repository.</p>
 <h2>2. Starting Nelson</h2>
@@ -279,18 +278,18 @@ nmm('list')
 nmm('help')
 </code></pre>
 <h2>11. Quick reference</h2>
-<p>| Task | Commands |
-| — | — |
-| Help | <code>help f</code>, <code>doc f</code>, <code>which f</code> |
-| Workspace | <code>who</code>, <code>whos</code>, <code>clear</code>, <code>clc</code> |
-| Arrays | <code>[ ]</code>, <code>:</code>, <code>linspace</code>, <code>zeros</code>, <code>ones</code>, <code>eye</code>, <code>rand</code>, <code>size</code>, <code>numel</code> |
-| Linear algebra | <code>A \ b</code>, <code>inv</code>, <code>det</code>, <code>eig</code>, <code>rank</code> |
-| Statistics | <code>sum</code>, <code>mean</code>, <code>max</code>, <code>min</code>, <code>sort</code> |
-| Text | <code>&quot;...&quot;</code>, <code>'...'</code>, <code>split</code>, <code>num2str</code>, <code>sprintf</code>, <code>fprintf</code> |
-| Plots | <code>plot</code>, <code>figure</code>, <code>hold on</code>, <code>subplot</code>, <code>xlabel</code>, <code>legend</code>, <code>saveas</code> |
-| Files | <code>save</code>, <code>load</code>, <code>readtable</code>, <code>writetable</code>, <code>diary</code> |
-| Run code | <code>run</code>, <code>edit</code>, <code>nelson -f</code>, <code>nelson -e</code> |
-| Modules | <code>nmm('install', ...)</code>, <code>nmm('list')</code> |</p>
+<ul>
+<li><strong>Help</strong>: <code>help f</code>, <code>doc f</code>, <code>which f</code></li>
+<li><strong>Workspace</strong>: <code>who</code>, <code>whos</code>, <code>clear</code>, <code>clc</code></li>
+<li><strong>Arrays</strong>: <code>[ ]</code>, <code>:</code>, <code>linspace</code>, <code>zeros</code>, <code>ones</code>, <code>eye</code>, <code>rand</code>, <code>size</code>, <code>numel</code></li>
+<li><strong>Linear algebra</strong>: <code>A \ b</code>, <code>inv</code>, <code>det</code>, <code>eig</code>, <code>rank</code></li>
+<li><strong>Statistics</strong>: <code>sum</code>, <code>mean</code>, <code>max</code>, <code>min</code>, <code>sort</code></li>
+<li><strong>Text</strong>: <code>&quot;...&quot;</code>, <code>'...'</code>, <code>split</code>, <code>num2str</code>, <code>sprintf</code>, <code>fprintf</code></li>
+<li><strong>Plots</strong>: <code>plot</code>, <code>figure</code>, <code>hold on</code>, <code>subplot</code>, <code>xlabel</code>, <code>legend</code>, <code>saveas</code></li>
+<li><strong>Files</strong>: <code>save</code>, <code>load</code>, <code>readtable</code>, <code>writetable</code>, <code>diary</code></li>
+<li><strong>Run code</strong>: <code>run</code>, <code>edit</code>, <code>nelson -f</code>, <code>nelson -e</code></li>
+<li><strong>Modules</strong>: <code>nmm('install', ...)</code>, <code>nmm('list')</code></li>
+</ul>
 <h2>Next steps</h2>
 <ul>
 <li>Browse the function list in the help browser (<code>doc</code>).</li>

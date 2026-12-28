@@ -39,19 +39,19 @@ BW = activecontour(___, Name, Value)
 </tr>
 <tr>
 <td class="param-name">I</td>
-<td>Image 2-D en niveaux de gris, RGB ou RGBA, reelle et finie. Les images couleur sont converties en luminance avant segmentation.</td>
+<td>Image 2-D en niveaux de gris, RGB ou RGBA, réelle et finie. Les images couleur sont converties en luminance avant segmentation.</td>
 </tr>
 <tr>
 <td class="param-name">mask</td>
-<td>Masque initial de contour 2-D. Les masques numeriques sont convertis en valeurs logiques.</td>
+<td>Masque initial de contour 2-D. Les masques numériques sont convertis en valeurs logiques.</td>
 </tr>
 <tr>
 <td class="param-name">iterations</td>
-<td>Nombre entier positif ou nul d'iterations d'evolution. La valeur par defaut est 100.</td>
+<td>Nombre entier positif ou nul d'itérations d'evolution. La valeur par défaut est 100.</td>
 </tr>
 <tr>
 <td class="param-name">method</td>
-<td>Methode de segmentation : 'chan-vese' ou 'edge'.</td>
+<td>Méthode de segmentation : 'chan-vese' ou 'edge'.</td>
 </tr>
 <tr>
 <td class="param-name">Name, Value</td>
@@ -69,7 +69,7 @@ BW = activecontour(___, Name, Value)
 </tr>
 <tr>
 <td class="param-name">BW</td>
-<td>Masque logique de la region segmentee.</td>
+<td>Masque logique de la région segmentée.</td>
 </tr>
 </table>
 </div>
@@ -77,8 +77,8 @@ BW = activecontour(___, Name, Value)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>Segmente une image 2-D reelle finie en faisant evoluer un masque initial binaire. Les images RGB et RGBA sont converties en luminance, et le canal alpha est ignore. La methode par defaut est chan-vese. La methode edge utilise le meme modele de regions avec un lissage pondere par les contours.</p>
-    <p>Les options nom-valeur prises en charge sont <b>Iterations</b>, <b>Method</b>, <b>SmoothFactor</b>, un scalaire fini non negatif, et <b>ContractionBias</b>, un scalaire fini dans l intervalle [-1, 1]. Les valeurs par defaut sont 100, chan-vese, 1 et 0.</p>
+    <p>Segmente une image 2-D réelle finie en faisant évoluer un masque initial binaire. Les images RGB et RGBA sont converties en luminance, et le canal alpha est ignoré. La méthode par défaut est chan-vese. La méthode edge utilise le même modèle de regions avec un lissage pondéré par les contours.</p>
+    <p>Les options nom-valeur prises en charge sont <b>Iterations</b>, <b>Method</b>, <b>SmoothFactor</b>, un scalaire fini non négatif, et <b>ContractionBias</b>, un scalaire fini dans l intervalle [-1, 1]. Les valeurs par défaut sont 100, chan-vese, 1 et 0.</p>
   </div>
 </div>
 <div class="section">

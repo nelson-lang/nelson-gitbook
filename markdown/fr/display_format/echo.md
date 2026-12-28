@@ -11,8 +11,8 @@ Contrôle l'écho lors de l'exécution des scripts.
 
 ## 📥 Argument d'entrée
 
-- 'on' - activer le mode echo (par défaut)
-- 'off' - désactiver le mode echo
+- 'on' - activer le mode écho (par défaut)
+- 'off' - désactiver le mode écho
 
 ## 📤 Argument de sortie
 
@@ -21,9 +21,9 @@ Contrôle l'écho lors de l'exécution des scripts.
 ## 📄 Description
 
 
-<b>echo('off')</b> désactive le mode echo. 
+<b>echo('off')</b> désactive le mode écho. 
 
-Sans arguments d'entrée ou de sortie, la commande <b>echo</b> bascule l'état d'echo courant.
+Sans arguments d'entrée ou de sortie, la commande <b>echo</b> bascule l'état d'écho courant.
 
 ## 💡 Exemple
 

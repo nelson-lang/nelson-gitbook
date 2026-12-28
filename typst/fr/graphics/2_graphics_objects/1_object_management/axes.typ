@@ -27,11 +27,11 @@ Créer des axes cartésiens.
 
 #strong[axes]; crée des axes dans la figure courante et les définit comme axes courants.
 
- #strong[axes(cax)]; rend les axes courants.
+ #strong[axes(cax)]; rend les axes courants. Sa figure devient la figure courante et est rendue visible. Cette forme ne renvoie aucune sortie.
 
  Un clic sur un axe le rend automatiquement courant.
 
- Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.axes.properties>)[proprietes de axes]; pour la liste complete des proprietes.
+ Voir #nlink(<graphics:2_graphics_objects.4_properties.nelson.graphics.axes.properties>)[proprietes de axes]; pour la liste complète des propriétés.
 
 
 == Exemple
@@ -64,7 +64,7 @@ plot(ax2, x, y2);
   [--], [Propriétés GridAlpha, GridColor pour Axes.],
   [1.7.0], [Ajout des callbacks CreateFcn, DeleteFcn.],
   [--], [Ajout de la propriété BeingDeleted.],
-  [--], [Mise a jour de la documentation des proprietes d'axes.],
+  [--], [Mise à jour de la documentation des propriétés d'axes.],
 )
 
 // Auteur: Allan CORNET

@@ -19,7 +19,7 @@
 </head>
 <body>
 <a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">GeneralizedLinearModel</span></div></div>
-<div class="section syntax-section"><div class="subtitle">Modele de regression lineaire generalisee.</div></div>
+<div class="section syntax-section"><div class="subtitle">Modèle de régression linéaire généralisée.</div></div>
 <div class="section syntax-section">
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntaxe</div>
@@ -38,15 +38,15 @@ yfit = predict(mdl, Xnew)
 </tr>
 <tr>
 <td class="param-name">X</td>
-<td>matrice numerique : les lignes sont les observations et les colonnes sont les predicteurs.</td>
+<td>matrice numérique : les lignes sont les observations et les colonnes sont les prédicteurs.</td>
 </tr>
 <tr>
 <td class="param-name">y</td>
-<td>vecteur numerique : reponses, une valeur pour chaque ligne de X.</td>
+<td>vecteur numérique : réponses, une valeur pour chaque ligne de X.</td>
 </tr>
 <tr>
 <td class="param-name">Name, Value</td>
-<td>arguments nom-valeur optionnels acceptes par la fonction d'ajustement correspondante.</td>
+<td>arguments nom-valeur optionnels acceptés par la fonction d'ajustement correspondante.</td>
 </tr>
 </table>
 </div>
@@ -60,11 +60,11 @@ yfit = predict(mdl, Xnew)
 </tr>
 <tr>
 <td class="param-name">mdl</td>
-<td>objet modele de regression renvoye par la fonction d'ajustement.</td>
+<td>objet modèle de régression renvoyé par la fonction d'ajustement.</td>
 </tr>
 <tr>
 <td class="param-name">yfit</td>
-<td>reponses predites pour de nouvelles observations.</td>
+<td>réponses prédites pour de nouvelles observations.</td>
 </tr>
 </table>
 </div>
@@ -72,15 +72,15 @@ yfit = predict(mdl, Xnew)
 <div class="section-title">
 <span class="syntax-icon">📄</span>Description</div>
 <div>
-    <p>GeneralizedLinearModel stocke un modele lineaire generalise ajuste a partir de predicteurs et d'une reponse.</p>
-    <p>Creez cet objet avec fitglm. Utilisez predict pour evaluer les reponses ajustees pour de nouveaux predicteurs.</p>
+    <p>GeneralizedLinearModel stocke un modèle linéaire generalise ajuste à partir de prédicteurs et d'une réponse.</p>
+    <p>Créez cet objet avec fitglm. Utilisez predict pour évaluer les réponses ajustées pour de nouveaux prédicteurs.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Ajuster un modele lineaire generalise et predire deux reponses.</div>
+<div class="example-title">Ajuster un modèle linéaire generalise et prédire deux réponses.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">X = [1 1; 2 1; 3 2; 4 3; 5 3; 6 4];
 y = 1 + 2 * X(:,1) - X(:,2);

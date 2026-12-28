@@ -2,7 +2,7 @@
 
 = spfun <sparse:spfun>
 
-Applique une fonction aux elements non nuls d'une matrice sparse.
+Applique une fonction aux éléments non nuls d'une matrice sparse.
 
 == Syntaxe
 
@@ -15,13 +15,13 @@ Applique une fonction aux elements non nuls d'une matrice sparse.
 
 == Argument de sortie
 
-/ R: une matrice sparse de meme taille et de memes positions non nulles que #strong[S];, dont les valeurs sont #strong[fun]; appliquee aux valeurs non nulles de #strong[S];.
+/ R: une matrice sparse de même taille et de mêmes positions non nulles que #strong[S];, dont les valeurs sont #strong[fun]; appliquée aux valeurs non nulles de #strong[S];.
 
 == Description
 
-#strong[spfun]; evalue #strong[fun]; uniquement sur les elements non nuls de #strong[S];, ce qui evite d'appliquer la fonction aux nombreux zeros stockes et preserve la structure sparse.
+#strong[spfun]; évalue #strong[fun]; uniquement sur les éléments non nuls de #strong[S];, ce qui évite d'appliquer la fonction aux nombreux zéros stockés et préserve la structure sparse.
 
- Le handle de fonction doit accepter et retourner un vecteur colonne de meme longueur. Toute valeur nulle produite est retiree du resultat sparse.
+ Le handle de fonction doit accepter et retourner un vecteur colonne de même longueur. Toute valeur nulle produite est retirée du résultat sparse.
 
 
 == Exemples

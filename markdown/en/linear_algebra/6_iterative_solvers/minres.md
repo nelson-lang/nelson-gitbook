@@ -11,7 +11,7 @@ Minimum residual method for symmetric or Hermitian sparse systems.
 
 ## 📥 Input argument
 
-- A - a sparse real or complex floating-point square symmetric or Hermitian matrix.
+- A - a real or complex single or double square symmetric or Hermitian matrix, sparse or full, or a function handle returning <b>A\*x</b>.
 - b - a real or complex floating-point right-hand side vector compatible with A.
 - tol - a finite real scalar convergence tolerance. Default is 1e-6.
 - maxit - a non-negative integer maximum iteration count.
@@ -78,6 +78,7 @@ M2 = diag([2 2 3]);
 | ------- | --------------- |
 | 2.0.0   | initial version |
 | 2.0.0   | added single, complex single, preconditioner, initial guess, and breakdown coverage |
+| 2.0.0   | A can be a full matrix or a function handle |
 
 <!--
 ## 👤 Author

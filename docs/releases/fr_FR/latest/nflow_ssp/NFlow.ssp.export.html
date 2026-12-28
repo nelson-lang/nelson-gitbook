@@ -1,0 +1,198 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>NFlow.ssp.export</title>
+<link rel="stylesheet" href="highlight.css">
+<link rel="stylesheet" href="nelson_common.css">
+<script src="nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">NFlow.ssp.export</span></div></div>
+<div class="section syntax-section"><div class="subtitle">Exporte un modèle NFlow en paquet ou description SSP 1.0 ou 2.0.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">NFlow.ssp.export(model, filename)
+NFlow.ssp.export(model, filename, name, value, ...)
+sspPath = NFlow.ssp.export(...)
+[sspPath, report] = NFlow.ssp.export(...)
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">model</td>
+<td>une chaîne ou un vecteur de caractères : un fichier <b>.nflow</b> ou le nom d'un modèle chargé.</td>
+</tr>
+<tr>
+<td class="param-name">filename</td>
+<td>une chaîne ou un vecteur de caractères : le paquet SSP (<b>.ssp</b>) ou la description de structure (<b>.ssd</b>) à écrire.</td>
+</tr>
+<tr>
+<td class="param-name">'SSPVersion'</td>
+<td>
+<b>'1.0'</b> ou <b>'2.0'</b>. Par défaut : la version du fichier SSP dont le modèle a été importé, sinon <b>'2.0'</b>.</td>
+</tr>
+<tr>
+<td class="param-name">'Tolerant'</td>
+<td>
+<b>false</b> (défaut) : un contenu que SSP 1.0 ne peut pas représenter provoque une erreur et rien n'est écrit. <b>true</b> : ce contenu est remplacé par la construction SSP 1.0 la plus proche ou supprimé, et signalé.</td>
+</tr>
+<tr>
+<td class="param-name">'Embed'</td>
+<td>
+<b>true</b> (défaut) : un paquet contient aussi le modèle sous <b>extra/org.nelson.nflow/</b>. <b>false</b> : il ne le contient pas.</td>
+</tr>
+<tr>
+<td class="param-name">'Validate'</td>
+<td>
+<b>true</b> (défaut) : les fichiers écrits sont vérifiés par <b>NFlow.ssp.validate</b>, et un résultat invalide provoque une erreur.</td>
+</tr>
+<tr>
+<td class="param-name">'Name'</td>
+<td>le nom du système racine. Par défaut : le nom du système du fichier SSP importé, sinon le nom du modèle, sinon le nom du fichier du modèle.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">sspPath</td>
+<td>un vecteur de caractères : le chemin complet du fichier écrit.</td>
+</tr>
+<tr>
+<td class="param-name">report</td>
+<td>tableau de structures {level, code, message, where} : ce qui a été converti (<b>'info'</b>) et ce qui a été approché ou non exporté (<b>'warning'</b>). Sans cette sortie, les avertissements sont affichés.</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p><b>NFlow.ssp.export</b> écrit la structure d'un modèle NFlow dans un fichier SSP. C'est l'inverse de <b>NFlow.ssp.import</b> : un modèle importé d'un fichier SSP est réécrit avec les mêmes systèmes, composants, connecteurs, connexions, paramètres et réglages.</p>
+    <p><b>Systèmes et ports.</b> Le modèle est le système racine et chaque sous-système qui contient des blocs FMU ou d'autres sous-systèmes est un système imbriqué. Les blocs Inport et Outport sont les connecteurs d'entrée et de sortie de leur système, dans l'ordre de <b>Port</b> et nommés par leur paramètre <b>name</b> (sinon l'identifiant du bloc), avec le type de données (<b>double</b> donne Float64, <b>single</b> Float32, <b>intN</b> et <b>uintN</b> IntN et UIntN, <b>boolean</b> Boolean, <b>string</b> String), les dimensions, la description et l'unité du port ; une unité est écrite lorsque le modèle la définit. À la racine, un bloc To Workspace alimenté par un composant est un connecteur de sortie nommé d'après sa variable.</p>
+    <p><b>Composants.</b> Un bloc FMU est un composant qui référence sa FMU, copiée une seule fois dans <b>resources/</b> ; un bloc FMU de type Model Exchange a l'implémentation <b>ModelExchange</b>. Les connecteurs d'un composant sont les entrées, sorties et paramètres de la FMU, avec leurs types exacts ; quand le bloc nomme ses ports avec des variables de la FMU (un composant importé ne déclare que les connecteurs qu'il utilise), seules ces entrées et sorties sont écrites, afin que le bloc garde ses ports quand le fichier est de nouveau importé. Un bloc FMU d'<b>interfaceType</b> <b>'scheduledExecution'</b> a l'implémentation <b>ScheduledExecution</b>. Une variable horloge est un connecteur Clock avec son intervalle, et une variable cadencée nomme ses horloges (éléments <b>Clock</b> du connecteur). Les valeurs de paramètres du bloc sont écrites dans <b>resources/&lt;composant&gt;.ssv</b>. Un bloc <b>modelica</b> est un composant de type <b>text/x-modelica; path=&lt;modèle&gt;</b> dont la source est son fichier Modelica (son texte en ligne est écrit dans un fichier), avec ses ports nommés et ses valeurs de paramètres. Un sous-système importé d'un composant sans modèle est un composant sans source. Tout autre sous-système est compilé en composant FMU FMI 3.0. Un modèle composé uniquement de blocs NFlow est un seul composant FMI 3.0 dont les connecteurs sont les Inports et Outports du modèle. Un bloc Model Reference (<b>ModelReference</b>) est un composant de type application/x-ssp-package : le modèle référencé est exporté comme paquet à part sous resources, et ses arguments de modèle forment la liaison de paramètres du composant. Un Variant Subsystem dont les choix forment toute la racine du modèle (avec ses ports) donne un fichier .ssd de variante par choix, le choix actif étant SystemStructure.ssd ; ailleurs seul le choix actif est exporté (diagnostic <b>variantResolved</b>).</p>
+    <p><b>Connexions.</b> Les liaisons entre composants et ports sont des connexions. Les blocs Gain et Bias d'une transformation linéaire, les tables d'une correspondance et les conversions d'unités créés par <b>NFlow.ssp.import</b> sont réécrits comme transformations, de même qu'un bloc Unit Conversion ; une conversion d'unités est déduite des unités des deux connecteurs lorsque les deux sont définies, et ne demande pas de transformation. Les étiquettes Goto et From internes à un système sont suivies, y compris celles des entrées de dictionnaires de signaux et des connecteurs locaux créées par <b>NFlow.ssp.import</b> : elles deviennent des connexions directes. Les paramètres typés du modèle (avec leur type de données, leur unité et leur description) et les variables du modèle de valeur numérique sont les connecteurs de paramètres du système racine, avec leurs valeurs dans sa liaison de paramètres. Les liens de paramètres calculés des blocs FMU (<b>parameterSources</b>) sont écrits comme connexions de paramètres, et les connecteurs des FMU gardent leur genre (<b>calculatedParameter</b> compris).</p>
+    <p><b>Réglages.</b> Les instants de début et de fin du modèle forment l'expérience par défaut. Le solveur, le pas d'échantillonnage, les tolérances et les réglages du couplage itératif sont écrits dans une annotation de type <b>org.nelson.nflow</b>, que <b>NFlow.ssp.import</b> relit ; de même pour le <b>SampleTime</b> d'un bloc FMU, dans l'annotation de son composant. Les attributs, unités, énumérations et annotations d'un autre outil conservés à l'import sont réécrits, ainsi que les éléments <b>MetaData</b> et <b>Signature</b> de la description et de son système racine, avec les fichiers qu'ils référencent.</p>
+    <p><b>Modèle embarqué.</b> Un paquet contient le modèle sous <b>extra/org.nelson.nflow/</b> avec un fichier <b>manifest.json</b> qui enregistre la signature de la structure écrite. <b>NFlow.ssp.import</b> avec <b>'Embedded'</b> à <b>true</b> restitue ce modèle tant que la structure du paquet est inchangée ; les chemins des FMU désignent la copie du paquet.</p>
+    <p>Le fichier est d'abord écrit en SSP 2.0, puis converti dans la version demandée par <b>NFlow.ssp.write</b> : SSP 1.0 n'a ni composant sans source, ni connecteur tableau, ni horloge, ni valeur 64 bits hors de l'intervalle 32 bits. Les connexions vers les connecteurs d'un système lui-même sont conservées.</p>
+    <p><b>Interopérabilité.</b> Les paquets écrits en SSP 1.0 et 2.0 sont vérifiés avec deux autres outils SSP : ils sont conformes à leurs schémas, ils sont lus par eux et donnent les mêmes trajectoires. Un système de FMU FMI 3.0 qu'aucun des deux ne simule en entier est vérifié en exécutant ses FMU dans l'un d'eux sous un maître qui applique les connexions du paquet, conversions d'unités et transformations linéaires comprises (test test_ssp_crossvalidation du module nflow_ssp, exécuté quand ces outils sont installés).</p>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Exemples</div>
+<div class="example">
+<div class="example-title">Importer une description, puis l'exporter en SSP 2.0 et en SSP 1.0</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">d = tempname(); mkdir(d);
+f = fullfile(d, 'demo.ssd');
+txt = ['&lt;ssd:SystemStructureDescription version="1.0" name="demo"', ...
+  ' xmlns:ssd="http://ssp-standard.org/SSP1/SystemStructureDescription"', ...
+  ' xmlns:ssc="http://ssp-standard.org/SSP1/SystemStructureCommon"&gt;', ...
+  '&lt;ssd:System name="demo"&gt;&lt;ssd:Connectors&gt;', ...
+  '&lt;ssd:Connector name="u" kind="input"&gt;&lt;ssc:Real unit="degC"/&gt;&lt;/ssd:Connector&gt;', ...
+  '&lt;ssd:Connector name="T" kind="output"&gt;&lt;ssc:Real unit="K"/&gt;&lt;/ssd:Connector&gt;', ...
+  '&lt;ssd:Connector name="y" kind="output"&gt;&lt;ssc:Real/&gt;&lt;/ssd:Connector&gt;', ...
+  '&lt;/ssd:Connectors&gt;&lt;ssd:Connections&gt;', ...
+  '&lt;ssd:Connection startConnector="u" endConnector="T"/&gt;', ...
+  '&lt;ssd:Connection startConnector="u" endConnector="y"&gt;&lt;ssc:LinearTransformation factor="2" offset="1"/&gt;&lt;/ssd:Connection&gt;', ...
+  '&lt;/ssd:Connections&gt;&lt;/ssd:System&gt;', ...
+  '&lt;ssd:Units&gt;&lt;ssc:Unit name="K"&gt;&lt;ssc:BaseUnit K="1"/&gt;&lt;/ssc:Unit&gt;', ...
+  '&lt;ssc:Unit name="degC"&gt;&lt;ssc:BaseUnit K="1" offset="273.15"/&gt;&lt;/ssc:Unit&gt;&lt;/ssd:Units&gt;', ...
+  '&lt;ssd:DefaultExperiment startTime="0" stopTime="1"/&gt;', ...
+  '&lt;/ssd:SystemStructureDescription&gt;'];
+fid = fopen(f, 'wt'); fwrite(fid, txt); fclose(fid);
+[p, ~] = NFlow.ssp.import(f);
+s2 = NFlow.ssp.export(p, fullfile(d, 'demo2.ssp'), 'SSPVersion', '2.0');
+info = NFlow.ssp.read(s2);
+info.version
+info.resources
+s1 = NFlow.ssp.export(p, fullfile(d, 'demo1.ssp'), 'SSPVersion', '1.0', 'Embed', false);
+NFlow.ssp.validate(s1)
+rmdir(d, 's');</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+<div class="example">
+<div class="example-title">Restituer le modèle embarqué d'un paquet exporté</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">d = tempname(); mkdir(d);
+f = fullfile(d, 'gain.ssd');
+txt = ['&lt;ssd:SystemStructureDescription version="2.0" name="gain"', ...
+  ' xmlns:ssd="http://ssp-standard.org/SSP1/SystemStructureDescription"', ...
+  ' xmlns:ssc="http://ssp-standard.org/SSP1/SystemStructureCommon"&gt;', ...
+  '&lt;ssd:System name="gain"&gt;&lt;ssd:Connectors&gt;', ...
+  '&lt;ssd:Connector name="u" kind="input"&gt;&lt;ssc:Float64/&gt;&lt;/ssd:Connector&gt;', ...
+  '&lt;ssd:Connector name="y" kind="output"&gt;&lt;ssc:Float64/&gt;&lt;/ssd:Connector&gt;', ...
+  '&lt;/ssd:Connectors&gt;&lt;ssd:Connections&gt;', ...
+  '&lt;ssd:Connection startConnector="u" endConnector="y"&gt;&lt;ssc:LinearTransformation factor="3"/&gt;&lt;/ssd:Connection&gt;', ...
+  '&lt;/ssd:Connections&gt;&lt;/ssd:System&gt;&lt;/ssd:SystemStructureDescription&gt;'];
+fid = fopen(f, 'wt'); fwrite(fid, txt); fclose(fid);
+[p, ~] = NFlow.ssp.import(f);
+e = NFlow.ssp.export(p, fullfile(d, 'gain.ssp'));
+[q, report] = NFlow.ssp.import(e, d, 'Name', 'gain_back', 'Embedded', true);
+report(end).code
+rmdir(d, 's');</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../nflow_ssp/NFlow.ssp.import.html">NFlow.ssp.import</a><a class="see-also-link" href="../nflow_ssp/NFlow.ssp.write.html">NFlow.ssp.write</a><a class="see-also-link" href="../nflow_ssp/NFlow.ssp.validate.html">NFlow.ssp.validate</a><a class="see-also-link" href="../nflow_ssp/NFlow.ssp.compose.html">NFlow.ssp.compose</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📚</span>Bibliographie</div>
+<div>Norme System Structure and Parameterization, Modelica Association Project SSP, versions 1.0 et 2.0.</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">1.0.0</td>
+<td>version initiale</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

@@ -1,15 +1,15 @@
 #import "../nelson_help.typ": *
 
-= quantizer <nflow_blocks:nonlinear.quantizer>
+= Quantizer <nflow_blocks:nonlinear.Quantizer>
 
 
-#block-icon(image("quantizer.svg"))
+#block-icon(image("Quantizer.svg"))
 
 Rounds the input to the nearest interval.
 
 == Syntax
 
-- #raw("Block type: quantizer");
+- #raw("Block type: Quantizer");
 
 == Input argument
 
@@ -29,7 +29,7 @@ Rounds the input to the nearest interval.
   columns: 2,
   [Module], [#raw("nflow_blocks");], 
   [Library], [Nonlinear blocks], 
-  [Type], [#raw("quantizer");], 
+  [Type], [#raw("Quantizer");], 
   [Label], [Quantizer], 
 )
   #strong[Description];
@@ -63,7 +63,7 @@ Rounds the input to the nearest interval.
 #table(
   columns: 2,
   table.header([Parameter], [Default value], ),
-  [#raw("interval");], [1], 
+  [#raw("QuantizationInterval");], [1], 
 )
  #strong[Inspector Keys];
 
@@ -71,13 +71,13 @@ Rounds the input to the nearest interval.
 
  
 
-- #raw("interval"); #strong[Block Characteristics];
+- #raw("QuantizationInterval"); #strong[Block Characteristics];
 
  
 
 #table(
   columns: 2,
-  [Block type], [quantizer], 
+  [Block type], [Quantizer], 
   [Family], [Nonlinear blocks], 
   [Rendered size], [80 x 80], 
   [Phases], [ALGEBRAIC], 
@@ -90,9 +90,9 @@ Rounds the input to the nearest interval.
  
 
 - Algebraic block. Requires input 1.
-- interval is converted to abs(interval); values below 1e-12 are replaced by 1. #strong[Equation or Rule];
+- QuantizationInterval is converted to abs(QuantizationInterval); values below 1e-12 are replaced by 1. #strong[Equation or Rule];
 
- #latex("y = interval\\,\\operatorname{round}\\left(\\frac{u}{interval}\\right)"); #strong[Extended Capabilities];
+ #latex("y = QuantizationInterval\\,\\operatorname{round}\\left(\\frac{u}{QuantizationInterval}\\right)"); #strong[Extended Capabilities];
 
  This page describes the native runtime behavior observed in the module C++ sources. Declared phases indicate when the simulation engine calls the block.
 
@@ -106,12 +106,12 @@ Rounds the input to the nearest interval.
 
  
 
-#source-ref("modules/nflow_blocks/src/cpp/nonlinear/quantizer.cpp", title: "Runtime")
+#source-ref("modules/nflow_blocks/src/cpp/nonlinear/Quantizer.cpp", title: "Runtime")
 
 
 == See also
 
-#nlink(<nflow_blocks:nonlinear.rate>)[rate];, #nlink(<nflow_blocks:nonlinear.saturation>)[saturation];.
+#nlink(<nflow_blocks:nonlinear.RateLimiter>)[RateLimiter];, #nlink(<nflow_blocks:nonlinear.Saturate>)[Saturate];.
 
 == History
 

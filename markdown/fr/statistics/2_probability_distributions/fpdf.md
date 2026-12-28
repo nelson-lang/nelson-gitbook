@@ -1,6 +1,6 @@
 # fpdf
 
-Densite de probabilite F
+Densité de probabilité F
 
 ## 📝 Syntaxe
 
@@ -8,18 +8,18 @@ Densite de probabilite F
 
 ## 📥 Argument d'entrée
 
-- x - tableau numerique reel : valeurs ou la distribution est evaluee.
-- v1 - tableau numerique reel positif ou scalaire : degres de liberte du numerateur.
-- v2 - tableau numerique reel positif ou scalaire : degres de liberte du denominateur.
+- x - tableau numérique réel : valeurs ou la distribution est évaluée.
+- v1 - tableau numérique réel positif ou scalaire : degrés de liberté du numérateur.
+- v2 - tableau numérique réel positif ou scalaire : degrés de liberté du dénominateur.
 
 ## 📤 Argument de sortie
 
-- y - valeurs de densite de probabilite.
+- y - valeurs de densité de probabilité.
 
 ## 📄 Description
 
 
-<b>fpdf</b> calcule les valeurs de densite de probabilite de la distribution F. Les entrees scalaires sont etendues a la taille des tableaux.
+<b>fpdf</b> calcule les valeurs de densité de probabilité de la distribution F. Les entrées scalaires sont étendues a la taille des tableaux.
 
 ## 💡 Exemple
 

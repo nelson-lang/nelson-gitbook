@@ -97,7 +97,7 @@ Algebraic (differential-algebraic) constraint state solved by the DAE solver.
 
 == See also
 
-#nlink(<nflow_blocks:continuous.integrator>)[integrator];, #nlink(<nflow_blocks:continuous.stateSpace>)[stateSpace];.
+#nlink(<nflow_blocks:continuous.Integrator>)[Integrator];, #nlink(<nflow_blocks:continuous.StateSpace>)[StateSpace];.
 
 == History
 

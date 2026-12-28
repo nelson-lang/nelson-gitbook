@@ -2,7 +2,7 @@
 
 = coneplot <graphics:1_plots.5_vector_fields.coneplot>
 
-Afficher des directions vectorielles 3-D avec des fleches de style cone.
+Afficher des directions vectorielles 3-D avec des flèches de style cone.
 
 == Syntaxe
 
@@ -13,7 +13,7 @@ Afficher des directions vectorielles 3-D avec des fleches de style cone.
 
 == Description
 
-#strong[coneplot]; affiche des directions vectorielles 3-D echantillonnees au moyen d'un objet patch.
+#strong[coneplot]; affiche des directions vectorielles 3-D échantillonnées au moyen d'un objet patch.
 
 
 == Exemple

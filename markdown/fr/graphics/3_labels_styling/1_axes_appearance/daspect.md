@@ -21,7 +21,7 @@ Contrôler la longueur des unités de données le long de chaque axe.
 
 ## 📤 Argument de sortie
 
-- d - Vecteur a trois elements representant le rapport d'aspect courant des donnees.
+- d - Vecteur à trois éléments représentant le rapport d'aspect courant des données.
 - m - Mode actuel du rapport d'aspect des données : 'auto' ou 'manual'.
 
 ## 📄 Description

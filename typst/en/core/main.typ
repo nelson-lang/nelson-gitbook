@@ -38,7 +38,7 @@ The Core module provides the fundamental building blocks of the Nelson environme
 - #nlink(<core:exit>)[exit]: Terminate Nelson program (same as quit)
 - #nlink(<core:feature>)[feature]: undocumented features.
 - #nlink(<core:inputname>)[inputname]: Get variable name of function input.
-- #nlink(<core:isMATLABReleaseOlderThan>)[isMATLABReleaseOlderThan]: Compare current release to a MATLAB release.
+- #nlink(<core:isMATLABReleaseOlderThan>)[isMATLABReleaseOlderThan]: Compare the current release with a given release.
 - #nlink(<core:isstr>)[isstr]: Determine whether input is a character array (deprecated).
 - #nlink(<core:isunicodesupported>)[isunicodesupported]: Detect whether the current terminal supports Unicode.
 - #nlink(<core:license>)[license]: Get license information for Nelson.

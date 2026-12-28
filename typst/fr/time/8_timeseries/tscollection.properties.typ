@@ -2,7 +2,7 @@
 
 = tscollection.properties <time:8_timeseries.tscollection.properties>
 
-Fonction pour objets de serie temporelle.
+Fonction pour objets de série temporelle.
 
 == Syntaxe
 
@@ -10,7 +10,7 @@ Fonction pour objets de serie temporelle.
 
 == Description
 
-#strong[properties]; opere sur les objets timeseries ou tscollection.
+#strong[properties]; opère sur les objets timeseries ou tscollection.
 
 
 == Exemple

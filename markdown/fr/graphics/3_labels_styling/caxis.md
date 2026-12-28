@@ -1,6 +1,6 @@
 # caxis
 
-Lit ou definit les limites de couleur des axes.
+Lit ou définit les limites de couleur des axes.
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Lit ou definit les limites de couleur des axes.
 
 ## 📥 Argument d'entrée
 
-- limits - Vecteur numerique croissant a deux elements.
+- limits - Vecteur numérique croissant a deux éléments.
 
 ## 📤 Argument de sortie
 
@@ -21,7 +21,7 @@ Lit ou definit les limites de couleur des axes.
 ## 📄 Description
 
 
-<b>caxis</b> fournit une interface de compatibilite pour les limites de couleur des axes.
+<b>caxis</b> fournit une interface de compatibilité pour les limites de couleur des axes.
 
 ## 💡 Exemple
 

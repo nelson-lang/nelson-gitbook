@@ -62,14 +62,14 @@ IM = im2double(I,'indexed')
     <p>
       <b>IM = im2double(I)</b> convertit l'image d'entrée I au format en précision double. L'image d'entrée IM peut être une image en niveaux de gris, en couleurs vraies ou binaire. Lors de la conversion, <b>im2double</b> remet à l'échelle les valeurs de pixels depuis leur format entier d'origine vers une plage flottante [0, 1].</p>
     <p>Pour une image indexée, <b>IM = im2double(I, 'indexed')</b> convertit également l'image I en précision double, mais ajoute un décalage de 1 aux valeurs de pixels lors de la conversion depuis les types entiers.</p>
-    <p>Les images indexees peuvent etre des tableaux uint8, uint16, double, single ou logical.</p>
+    <p>Les images indexées peuvent être des tableaux uint8, uint16, double, single ou logical.</p>
   </div>
 </div>
 <div class="section">
 <div class="section-title">
 <span class="syntax-icon">💡</span>Exemples</div>
 <div class="example">
-<div class="example-title">Convertir une image uint8 en precision double</div>
+<div class="example-title">Convertir une image uint8 en précision double</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">I=reshape(uint8(linspace(1,255,100)),[10 10]);
 IM=im2double(I);

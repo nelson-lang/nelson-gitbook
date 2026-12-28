@@ -2,13 +2,13 @@
 
 = proprietes des objets graphiques <graphics:2_graphics_objects.4_properties.nelson.graphics.properties>
 
-Reference des proprietes des objets graphiques.
+Référence des propriétés des objets graphiques.
 
 == Description
 
-Cette section contient les pages de reference des proprietes visibles des objets graphiques.
+Cette section contient les pages de référence des propriétés visibles des objets graphiques.
 
- Utiliser #strong[properties]; avec un objet graphique pour lister les proprietes prises en charge par cet objet.
+ Utiliser #strong[properties]; avec un objet graphique pour lister les propriétés prises en charge par cet objet.
 
 
 == Voir aussi

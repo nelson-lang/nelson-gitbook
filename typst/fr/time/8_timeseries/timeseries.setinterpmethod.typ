@@ -2,7 +2,7 @@
 
 = timeseries.setinterpmethod <time:8_timeseries.timeseries.setinterpmethod>
 
-Definit la methode d'interpolation.
+Définit la méthode d'interpolation.
 
 == Syntaxe
 
@@ -10,16 +10,16 @@ Definit la methode d'interpolation.
 
 == Argument d'entrée
 
-/ ts: Objet timeseries en entree.
-/ method: Methode d'interpolation : linear, zoh ou nearest.
+/ ts: Objet timeseries en entrée.
+/ method: Méthode d'interpolation : linear, zoh ou nearest.
 
 == Argument de sortie
 
-/ tsOut: Objet timeseries en sortie avec la methode d'interpolation definie.
+/ tsOut: Objet timeseries en sortie avec la méthode d'interpolation définie.
 
 == Description
 
-#strong[setinterpmethod]; Met a jour ts.DataInfo.Interpolation avec la methode d'interpolation demandee.
+#strong[setinterpmethod]; Met à jour ts.DataInfo.Interpolation avec la méthode d'interpolation demandée.
 
 
 == Exemple

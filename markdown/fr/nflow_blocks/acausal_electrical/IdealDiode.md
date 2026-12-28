@@ -4,7 +4,7 @@
 <p align="center">
 <img src="IdealDiode.svg" width="192"/>
 </p>
-Diode ideale commutant a la tension de coude Vknee : bloquee en dessous (conductance de fuite Goff), passante au-dessus (resistance Ron en serie avec Vknee) ; le changement de mode est un evenement.
+Diode idéale commutant a la tension de coude Vknee : bloquée en dessous (conductance de fuite Goff), passante au-dessus (résistance Ron en série avec Vknee) ; le changement de mode est un événement.
 
 ## 📝 Syntaxe
 
@@ -12,7 +12,7 @@ Diode ideale commutant a la tension de coude Vknee : bloquee en dessous (conduct
 
 ## 📥 Argument d'entrée
 
-- broches physiques - 2 broche(s) physique(s) non orientee(s) ; 0 entree(s) de signal.
+- broches physiques - 2 broche(s) physique(s) non orientée(s) ; 0 entrée(s) de signal.
 
 ## 📤 Argument de sortie
 
@@ -21,19 +21,19 @@ Diode ideale commutant a la tension de coude Vknee : bloquee en dessous (conduct
 ## 📄 Description
 
 
-Composant acausal (Electrique (acausal)). Diode ideale commutant a la tension de coude Vknee : bloquee en dessous (conductance de fuite Goff), passante au-dessus (resistance Ron en serie avec Vknee) ; le changement de mode est un evenement. 
+Composant acausal (Électrique (acausal)). Diode idéale commutant a la tension de coude Vknee : bloquée en dessous (conductance de fuite Goff), passante au-dessus (résistance Ron en série avec Vknee) ; le changement de mode est un événement. 
 
 | Champ | Valeur |
 | --- | --- |
 | Module | <code>nflow_blocks</code> | 
-| Bibliotheque | Electrique (acausal) | 
+| Bibliothèque | Électrique (acausal) | 
 | Type | <code>IdealDiode</code> | 
-| Libelle | IdealDiode | 
-| Solveur | Abaisse vers <code>physicalIsland</code>. Solveur de reference <code>dae</code> (differentiel-algebrique) ; la boucle a pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont egalement pris en charge (un ilot multicorps articule necessite <code>dae</code>). | 
+| Libellé | IdealDiode | 
+| Solveur | Abaisse vers <code>physicalIsland</code>. Solveur de référence <code>dae</code> (différentiel-algébrique) ; la boucle à pas fixe et les solveurs explicites natifs (<code>ode1</code>/<code>ode4</code>/<code>ode45</code>) sont également pris en charge (un îlot multicorps articulé nécessite <code>dae</code>). | 
 
   
 
-<b>Sources d implementation</b> 
+<b>Sources d implémentation</b> 
 
 **Manifest:** `modules/nflow_blocks/libraries/acausal_electrical/library.json`
  

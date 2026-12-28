@@ -2,7 +2,7 @@
 
 = spreadsheetImportOptions <spreadsheet:spreadsheetImportOptions>
 
-Creer des options pour importer des donnees de feuille de calcul.
+Créer des options pour importer des données de feuille de calcul.
 
 == Syntaxe
 
@@ -19,7 +19,7 @@ Creer des options pour importer des donnees de feuille de calcul.
 
 == Description
 
-#strong[spreadsheetImportOptions]; cree un objet d'options d'importation pour les fichiers de feuille de calcul (xlsx).
+#strong[spreadsheetImportOptions]; crée un objet d'options d'importation pour les fichiers de feuille de calcul (xlsx).
 
  L'objet utilise la classe Nelson #strong[nelson.io.spreadsheet.SpreadsheetImportOptions]; et est consomme par #strong[readtable]; avec l'option 'UseExcel' a false.
 

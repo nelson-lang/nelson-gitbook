@@ -1,0 +1,1217 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html xmlns:ext="http://io.github.nelson_lang/ext" lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Logic</title>
+<link rel="stylesheet" href="../highlight.css">
+<link rel="stylesheet" href="../nelson_common.css">
+<script src="../nelson_help.js"></script><style>
+                @media (prefers-color-scheme: dark) {
+                    /* target both class names used in different XSLT outputs */
+                    .chapter-description, .chapter-desc { color: #e6eef8 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+                @media (prefers-color-scheme: light) {
+                    .chapter-description, .chapter-desc { color: #444 !important; }
+                    .chapter-description p, .chapter-desc p { color: inherit !important; }
+                }
+            </style>
+</head>
+<body>
+<a href="../index.html" class="home-summary-link"><button class="home-summary-btn" aria-label="Back to help index"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L12 3l9 9"></path><path d="M9 21V12h6v9"></path><path d="M9 21h6"></path></svg></button></a><div class="header"><div class="title"><span class="keyword-title">Logic</span></div></div>
+<div class="section" style="text-align:center;"><img src="./Logic.svg" align="middle" style="max-width:192px;max-height:144px;width:auto;height:auto;display:block;margin:12px auto;background:#fff;border:1px solid #e2e8f0;border-radius:4px;box-shadow:0 1px 4px rgba(44,82,130,0.07);object-fit:contain;"></div>
+<div class="section syntax-section"><div class="subtitle">AND/OR/NAND/NOR/XOR/NXOR/NOT logique configurable des entrées.</div></div>
+<div class="section syntax-section">
+<div class="section-title">
+<span class="syntax-icon">📝</span>Syntaxe</div>
+<pre class="syntax-block"><code class="language-matlab">Type de bloc : Logic
+</code></pre>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📥</span>Arguments d'entrée</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">ports d'entrée</td>
+<td>2 port(s) d entrée déclare(s).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📤</span>Arguments de sortie</div>
+<table class="param-table">
+<tr>
+<th>Paramètre</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="param-name">ports de sortie</td>
+<td>1 port(s) de sortie déclare(s).</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">📄</span>Description</div>
+<div>
+    <p>AND/OR/NAND/NOR/XOR/NXOR/NOT logique configurable des entrées.</p>
+    <table border="1">
+      
+        <tr>
+<td>Module</td>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">nflow_blocks</code></td>
+</tr>
+        <tr>
+<td>Bibliothèque</td>
+<td>Logique / Opérations sur les bits</td>
+</tr>
+        <tr>
+<td>Type</td>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Logic</code></td>
+</tr>
+        <tr>
+<td>Libellé</td>
+<td>Logical Operator</td>
+</tr>
+      
+    </table>
+    
+    <p><b>Description</b></p>
+    <p>Un bloc logique unique et paramétrable : <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Operator</code> choisit AND, OR, NAND, NOR, XOR, NXOR ou NOT. Il réduit les N entrées élément par élément (une entrée non nulle vaut vrai) : XOR est vrai quand un nombre impair d'entrées est vrai, NXOR quand un nombre pair d'entrées est vrai ; NOT prend une seule entrée et l'inverse. <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Inputs</code> donne le nombre de ports d'entrée (NOT en a un). Une entrée NaN vaut faux.</p>
+    <p>Toute autre valeur de <code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Operator</code> est refusée avant une simulation, avant une génération de code et par NFlow.validate, avec une erreur qui nomme la valeur attendue (voir block_names).</p>
+    <p><b>Ports</b></p>
+    <p><b>Entrée(s)</b></p>
+    <table border="1">
+      <tr>
+<th>Port</th>
+<th>Rôle</th>
+<th>Cote</th>
+<th>Position</th>
+</tr>
+      
+        <tr>
+<td>Port_1</td>
+<td>Signal numérique lu par le bloc.</td>
+<td>gauche</td>
+<td>x=0, y=26</td>
+</tr>
+        <tr>
+<td>Port_2</td>
+<td>Signal numérique lu par le bloc.</td>
+<td>gauche</td>
+<td>x=0, y=54</td>
+</tr>
+      
+    </table>
+    <p><b>Sortie(s)</b></p>
+    <table border="1">
+      <tr>
+<th>Port</th>
+<th>Rôle</th>
+<th>Cote</th>
+<th>Position</th>
+</tr>
+      
+        <tr>
+<td>Port_1</td>
+<td>Signal numérique produit par le bloc.</td>
+<td>droite</td>
+<td>x=80, y=40</td>
+</tr>
+      
+    </table>
+    <p><b>Paramètres</b></p>
+    <table border="1">
+      <tr>
+<th>Paramètre</th>
+<th>Valeur par défaut</th>
+</tr>
+      
+        <tr>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Operator</code></td>
+<td>AND</td>
+</tr>
+        <tr>
+<td><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">Inputs</code></td>
+<td>2</td>
+</tr>
+      
+    </table>
+    <p><b>Caractéristiques du bloc</b></p>
+    <table border="1">
+      
+        <tr>
+<td>Type de bloc</td>
+<td>Logic</td>
+</tr>
+        <tr>
+<td>Famille</td>
+<td>Logique / Opérations sur les bits</td>
+</tr>
+        <tr>
+<td>Taille rendue</td>
+<td>80 x 80</td>
+</tr>
+        <tr>
+<td>Phases</td>
+<td>ALGEBRAIC</td>
+</tr>
+        <tr>
+<td>État interne ou historique</td>
+<td>non</td>
+</tr>
+        <tr>
+<td>Type de données du signal</td>
+<td>valeurs numériques double</td>
+</tr>
+      
+    </table>
+    <p><b>Algorithmes</b></p>
+    <ul>
+      <li>ALGEBRAIC : réduit les N entrées booléennes avec l'opérateur choisi ; sortie booléenne (0/1).</li>
+    </ul>
+    <p><b>Capacités étendues</b></p>
+    <p>Génération de code : prise en charge pour C et Rust.</p>
+    <p><b>Sources d implémentation</b></p>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Manifest</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/libraries/logic/library.json</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-json">{
+  "id": "builtin.logic",
+  "title": "Logic / Bit Operations",
+  "version": "0.1.0",
+  "format": "nflow-3",
+  "builtin": true,
+  "blocks": [
+    {
+      "type": "CompareToConstant",
+      "label": "Compare Const",
+      "icon": "CompareToConstant.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "relop": "&gt;=",
+        "const": 0
+      },
+      "paramSpecs": {
+        "relop": {
+          "kind": "enum",
+          "values": [
+            "==",
+            "~=",
+            "&lt;",
+            "&lt;=",
+            "&gt;=",
+            "&gt;"
+          ]
+        },
+        "const": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/CompareToConstant.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "IntervalTest",
+      "label": "Interval Test",
+      "icon": "IntervalTest.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "LowerLimit": 0,
+        "UpperLimit": 1,
+        "IntervalClosedLeft": 1,
+        "IntervalClosedRight": 1
+      },
+      "paramSpecs": {
+        "LowerLimit": {
+          "kind": "expression"
+        },
+        "UpperLimit": {
+          "kind": "expression"
+        },
+        "IntervalClosedLeft": {
+          "kind": "expression"
+        },
+        "IntervalClosedRight": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/IntervalTest.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "IntervalTestDynamic",
+      "label": "Interval Test Dynamic",
+      "icon": "IntervalTestDynamic.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 20,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 60,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "IntervalClosedLeft": 1,
+        "IntervalClosedRight": 1
+      },
+      "paramSpecs": {
+        "IntervalClosedLeft": {
+          "kind": "expression"
+        },
+        "IntervalClosedRight": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/IntervalTestDynamic.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "BitwiseOperator",
+      "label": "Bitwise Operator",
+      "icon": "BitwiseOperator.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Operation": "AND",
+        "BitMask": 0,
+        "NumBits": 32
+      },
+      "paramSpecs": {
+        "Operation": {
+          "kind": "enum",
+          "values": [
+            "AND",
+            "OR",
+            "XOR",
+            "NAND",
+            "NOR",
+            "NOT"
+          ]
+        },
+        "BitMask": {
+          "kind": "expression"
+        },
+        "NumBits": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/BitwiseOperator.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 80
+      }
+    },
+    {
+      "type": "BitSet",
+      "label": "Bit Set",
+      "icon": "BitSet.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "BitIndex": 0,
+        "NumBits": 32
+      },
+      "paramSpecs": {
+        "BitIndex": {
+          "kind": "expression"
+        },
+        "NumBits": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/BitSet.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "BitClear",
+      "label": "Bit Clear",
+      "icon": "BitClear.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "BitIndex": 0,
+        "NumBits": 32
+      },
+      "paramSpecs": {
+        "BitIndex": {
+          "kind": "expression"
+        },
+        "NumBits": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/BitClear.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    },
+    {
+      "type": "ExtractBits",
+      "label": "Extract Bits",
+      "icon": "ExtractBits.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "StartBit": 0,
+        "NumBitsToExtract": 8,
+        "NumBits": 32,
+        "OutputScaling": "keepWeight"
+      },
+      "paramSpecs": {
+        "StartBit": {
+          "kind": "expression"
+        },
+        "NumBitsToExtract": {
+          "kind": "expression"
+        },
+        "NumBits": {
+          "kind": "expression"
+        },
+        "OutputScaling": {
+          "kind": "enum",
+          "values": [
+            "keepWeight",
+            "rightAligned"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/ExtractBits.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 80
+      }
+    },
+    {
+      "type": "ArithShift",
+      "label": "Shift Arithmetic",
+      "icon": "ArithShift.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "ShiftDirection": "Left",
+        "ShiftNumber": 1
+      },
+      "paramSpecs": {
+        "ShiftDirection": {
+          "kind": "enum",
+          "values": [
+            "Left",
+            "Right"
+          ]
+        },
+        "ShiftNumber": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/ArithShift.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 80
+      }
+    },
+    {
+      "type": "CombinatorialLogic",
+      "label": "Combinatorial Logic",
+      "icon": "CombinatorialLogic.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 90,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 90,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "TruthTable": [
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "paramSpecs": {
+        "TruthTable": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/CombinatorialLogic.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 80
+      }
+    },
+    {
+      "type": "CompareToZero",
+      "label": "Compare Zero",
+      "icon": "CompareToZero.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "relop": "~="
+      },
+      "paramSpecs": {
+        "relop": {
+          "kind": "enum",
+          "values": [
+            "==",
+            "~=",
+            "&lt;",
+            "&lt;=",
+            "&gt;=",
+            "&gt;"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/CompareToZero.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "RelationalOperator",
+      "label": "Relational",
+      "icon": "RelationalOperator.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 50,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Operator": "&gt;="
+      },
+      "paramSpecs": {
+        "Operator": {
+          "kind": "enum",
+          "values": [
+            "==",
+            "~=",
+            "&lt;",
+            "&lt;=",
+            "&gt;=",
+            "&gt;"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/RelationalOperator.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "SwitchCase",
+      "label": "Switch Case",
+      "icon": "SwitchCase.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 40,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 30,
+          "side": "right"
+        },
+        {
+          "x": 100,
+          "y": 50,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "CaseConditions": "{1}",
+        "ShowDefaultCase": "on"
+      },
+      "paramSpecs": {
+        "CaseConditions": {
+          "kind": "string"
+        },
+        "ShowDefaultCase": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off",
+            "true",
+            "false",
+            "1",
+            "0"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/SwitchCase.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "If",
+      "label": "If",
+      "icon": "If.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 100,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 50,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 100,
+          "y": 30,
+          "side": "right"
+        },
+        {
+          "x": 100,
+          "y": 50,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "IfExpression": "u1 &gt; 0",
+        "ElseIfExpressions": "",
+        "ShowElse": "on"
+      },
+      "paramSpecs": {
+        "IfExpression": {
+          "kind": "string"
+        },
+        "ElseIfExpressions": {
+          "kind": "string"
+        },
+        "ShowElse": {
+          "kind": "enum",
+          "values": [
+            "on",
+            "off",
+            "true",
+            "false",
+            "1",
+            "0"
+          ]
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/If.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 80
+      }
+    },
+    {
+      "type": "Logic",
+      "label": "Logical Operator",
+      "icon": "Logic.svg",
+      "phases": [
+        "ALGEBRAIC"
+      ],
+      "width": 80,
+      "height": 80,
+      "inputs": [
+        {
+          "x": 0,
+          "y": 30,
+          "side": "left"
+        },
+        {
+          "x": 0,
+          "y": 50,
+          "side": "left"
+        }
+      ],
+      "outputs": [
+        {
+          "x": 80,
+          "y": 40,
+          "side": "right"
+        }
+      ],
+      "defaultParams": {
+        "Operator": "AND",
+        "Inputs": "2"
+      },
+      "paramSpecs": {
+        "Operator": {
+          "kind": "enum",
+          "values": [
+            "AND",
+            "OR",
+            "NAND",
+            "NOR",
+            "XOR",
+            "NXOR",
+            "NOT"
+          ]
+        },
+        "Inputs": {
+          "kind": "expression"
+        }
+      },
+      "render": {
+        "type": "image",
+        "src": "exports/Logic.svg",
+        "svgMode": "element",
+        "preserveAspectRatio": "none",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      }
+    }
+  ]
+}
+</code></pre></details>
+    <details style="border:1px solid #d8dee4;border-radius:6px;background:rgba(127,127,127,0.04);overflow:hidden;margin:10px 0;"><summary style="cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;font-weight:600;"><span>Runtime</span><code style="font-family:Consolas, Menlo, Monaco, monospace;font-size:0.92em;background:rgba(127,127,127,0.12);border:1px solid rgba(127,127,127,0.22);border-radius:4px;padding:1px 4px;white-space:break-spaces;">modules/nflow_blocks/src/cpp/logic/Logic.cpp</code></summary><pre style="margin:0;padding:12px;overflow:auto;border-top:1px solid #d8dee4;background:rgba(0,0,0,0.035);font-size:0.9em;line-height:1.45;"><code class="language-cpp">//=============================================================================
+// Copyright (c) 2016-present Allan CORNET (Nelson)
+//=============================================================================
+// This file is part of Nelson.
+//=============================================================================
+// LICENCE_BLOCK_BEGIN
+// SPDX-License-Identifier: LGPL-3.0-or-later
+// LICENCE_BLOCK_END
+//=============================================================================
+// Logic: a single configurable logical block (Logical Operator).
+// Operator is AND / OR / NAND / NOR / XOR / NXOR / NOT; it reduces the N boolean
+// inputs element-wise (a nonzero input is true). NOT takes a single input and
+// negates it. Pure algebraic feedthrough over the input width; C / Rust code
+// generation. Complements the fixed and / or / xor / not blocks with one dispatchable block.
+//=============================================================================
+#include "SimEngineTypes.hpp"
+#include "BlockRegistry.hpp"
+#include "FieldNames.hpp"
+#include "NFlowBlockDescriptor.hpp"
+#include "NFlowCodegenHelpers.hpp"
+#include &lt;algorithm&gt;
+#include &lt;cmath&gt;
+#include &lt;string&gt;
+#include &lt;vector&gt;
+#include "logic_blocks.hpp"
+//=============================================================================
+namespace Nelson {
+//=============================================================================
+namespace NFlow {
+    //=============================================================================
+    // Operator codes: 0 AND, 1 OR, 2 NAND, 3 NOR, 4 XOR, 5 NXOR, 6 NOT.
+    static int
+    logOp(const nflow::BlockDescriptor&amp; bd)
+    {
+        const std::string s = bd.paramStr("Operator", "AND");
+        if (s == "OR") {
+            return 1;
+        }
+        if (s == "NAND") {
+            return 2;
+        }
+        if (s == "NOR") {
+            return 3;
+        }
+        if (s == "XOR") {
+            return 4;
+        }
+        if (s == "NXOR") {
+            return 5;
+        }
+        if (s == "NOT") {
+            return 6;
+        }
+        return 0;
+    }
+    //=============================================================================
+    bool
+    handleLogicalOperator(SimCtx&amp; ctx, const Block&amp; b, Phase phase)
+    {
+        if (phase != Phase::ALGEBRAIC) {
+            return false;
+        }
+        nflow::BlockDescriptor bd(b, ctx.variables);
+        const int op = logOp(bd);
+        const int n = numInputs(ctx, b.nid);
+        std::vector&lt;SigView&gt; ins(n);
+        for (int i = 0; i &lt; n; ++i) {
+            ins[i] = getInputSig(ctx, b.nid, i);
+        }
+        return emitElementwise(ctx, b.nid, [&amp;](int k) -&gt; double {
+            if (op == 6) { // NOT (single input); NaN is false, as for the other operators
+                const double v = (n &gt; 0) ? sigAt(ins[0], k) : 0.0;
+                return (std::isnan(v) || v == 0.0) ? 1.0 : 0.0;
+            }
+            int trueCount = 0;
+            bool anyTrue = false;
+            bool allTrue = true;
+            for (int i = 0; i &lt; n; ++i) {
+                const double v = sigAt(ins[i], k);
+                const bool t = !(std::isnan(v) || v == 0.0);
+                anyTrue = anyTrue || t;
+                allTrue = allTrue &amp;&amp; t;
+                if (t) {
+                    ++trueCount;
+                }
+            }
+            switch (op) {
+            case 1:
+                return anyTrue ? 1.0 : 0.0; // OR
+            case 2:
+                return allTrue ? 0.0 : 1.0; // NAND
+            case 3:
+                return anyTrue ? 0.0 : 1.0; // NOR
+            case 4:
+                return (trueCount &amp; 1) ? 1.0 : 0.0; // XOR
+            case 5:
+                return (trueCount &amp; 1) ? 0.0 : 1.0; // NXOR
+            case 0:
+            default:
+                return allTrue ? 1.0 : 0.0; // AND
+            }
+        });
+    }
+    //=============================================================================
+    static std::string
+    logExprC(int op, const std::vector&lt;std::string&gt;&amp; in)
+    {
+        const int n = (int)in.size();
+        if (op == 6) {
+            const std::string x = n &gt; 0 ? in[0] : std::string("0.0");
+            return "(" + x + " == 0.0) ? 1.0 : 0.0";
+        }
+        std::string joined;
+        for (int i = 0; i &lt; n; ++i) {
+            const std::string b = "(" + in[i] + " != 0.0)";
+            if (op == 0 || op == 2) { // AND / NAND
+                joined += (i ? " &amp;&amp; " : "") + b;
+            } else if (op == 1 || op == 3) { // OR / NOR
+                joined += (i ? " || " : "") + b;
+            } else { // XOR / NXOR: parity of the boolean count
+                joined += (i ? " ^ " : "") + std::string("(int)") + b;
+            }
+        }
+        if (op == 0) {
+            return "(" + joined + ") ? 1.0 : 0.0";
+        }
+        if (op == 1) {
+            return "(" + joined + ") ? 1.0 : 0.0";
+        }
+        if (op == 2) {
+            return "(" + joined + ") ? 0.0 : 1.0";
+        }
+        if (op == 3) {
+            return "(" + joined + ") ? 0.0 : 1.0";
+        }
+        if (op == 4) {
+            return "((" + joined + ") &amp; 1) ? 1.0 : 0.0";
+        }
+        return "((" + joined + ") &amp; 1) ? 0.0 : 1.0"; // NXOR
+    }
+    //=============================================================================
+    static std::string
+    logExprRust(int op, const std::vector&lt;std::string&gt;&amp; in)
+    {
+        const int n = (int)in.size();
+        if (op == 6) {
+            const std::string x = n &gt; 0 ? in[0] : std::string("0.0_f64");
+            return "if " + x + " == 0.0_f64 { 1.0_f64 } else { 0.0_f64 }";
+        }
+        std::string joined;
+        for (int i = 0; i &lt; n; ++i) {
+            const std::string b = "(" + in[i] + " != 0.0_f64)";
+            if (op == 0 || op == 2) {
+                joined += (i ? " &amp;&amp; " : "") + b;
+            } else if (op == 1 || op == 3) {
+                joined += (i ? " || " : "") + b;
+            } else {
+                joined += (i ? " ^ " : "") + std::string("(") + b + " as i64)";
+            }
+        }
+        if (op == 0 || op == 1) {
+            return "if " + joined + " { 1.0_f64 } else { 0.0_f64 }";
+        }
+        if (op == 2 || op == 3) {
+            return "if " + joined + " { 0.0_f64 } else { 1.0_f64 }";
+        }
+        if (op == 4) {
+            return "if ((" + joined + ") &amp; 1) != 0 { 1.0_f64 } else { 0.0_f64 }";
+        }
+        return "if ((" + joined + ") &amp; 1) != 0 { 0.0_f64 } else { 1.0_f64 }";
+    }
+    //=============================================================================
+    // The wired inputs: the generator pads a.in to three entries, the operator
+    // reduces only the ports up to the last connected one.
+    static std::vector&lt;std::string&gt;
+    logInputs(const BlockCodegenArgs&amp; a)
+    {
+        if (a.inputIds.empty()) {
+            return a.in;
+        }
+        size_t n = 1;
+        for (size_t i = 0; i &lt; a.inputIds.size(); ++i) {
+            if (!a.inputIds[i].empty()) {
+                n = i + 1;
+            }
+        }
+        n = std::min(n, a.in.size());
+        return std::vector&lt;std::string&gt;(a.in.begin(), a.in.begin() + n);
+    }
+    //=============================================================================
+    BlockCodegenTemplate
+    getCodeGenCLogicalOperator()
+    {
+        BlockCodegenTemplate t;
+        t.emitStep = [](const BlockCodegenArgs&amp; a) {
+            nflow::BlockDescriptor bd(*a.block, *a.variables);
+            a.line("out_" + a.id + " = " + logExprC(logOp(bd), logInputs(a)) + ";");
+        };
+        return t;
+    }
+    //=============================================================================
+    BlockCodegenTemplate
+    getCodeGenRustLogicalOperator()
+    {
+        BlockCodegenTemplate t;
+        t.emitStep = [](const BlockCodegenArgs&amp; a) {
+            nflow::BlockDescriptor bd(*a.block, *a.variables);
+            a.line("out_" + a.id + " = " + logExprRust(logOp(bd), logInputs(a)) + ";");
+        };
+        return t;
+    }
+    //=============================================================================
+} // namespace NFlow
+//=============================================================================
+} // namespace Nelson
+//=============================================================================
+</code></pre></details>
+  </div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">💡</span>Exemples</div>
+<div class="example">
+<div class="example-title">NON-ET de deux constantes : NAND(1, 1) = 0.</div>
+<div style="display:flex;align-items:flex-start;gap:8px;">
+<pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">d.blocks={ struct('id','a','type','Constant','inputs',0,'outputs',1,'params',struct('Value',1)), struct('id','b','type','Constant','inputs',0,'outputs',1,'params',struct('Value',1)), struct('id','g','type','Logic','inputs',2,'outputs',1,'params',struct('Operator','NAND')), struct('id','w','type','ToWorkspace','inputs',1,'outputs',0,'params',struct('VariableName','y','SaveFormat','Array')) };
+d.connections={ struct('from','a','to','g','fromIndex',0,'toIndex',0), struct('from','b','to','g','fromIndex',0,'toIndex',1), struct('from','g','to','w','fromIndex',0,'toIndex',0) };
+d.sampleTime=0.1; d.duration=0.2; d.solver='discrete'; d.variables=struct();
+r=jsondecode(__nflow_simulate__(jsonencode(d)));</code></pre>
+<button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
+</div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🔗</span>Voir aussi</div>
+<div>
+<a class="see-also-link" href="../../nflow_blocks/logic/BitwiseOperator.html">BitwiseOperator</a><a class="see-also-link" href="../../nflow_blocks/logic/CompareToConstant.html">CompareToConstant</a><a class="see-also-link" href="../../nflow_blocks/logic/RelationalOperator.html">RelationalOperator</a>
+</div>
+</div>
+<div class="section">
+<div class="section-title">
+<span class="syntax-icon">🕔</span>Historique des versions</div>
+<table class="param-table">
+<tr>
+<th>Version</th>
+<th>Description</th>
+</tr>
+<tr>
+<td class="version">1.0.0</td>
+<td>initial version</td>
+</tr>
+<tr>
+<td class="version">2.0.0</td>
+<td>remplace les anciens blocs logiques à opérateur unique (voir block_names) ; paramètre Inputs ; valeurs de paramètres du standard de fait (NXOR)</td>
+</tr>
+</table>
+</div>
+<!--Auteur: Allan CORNET--><div class="section" style="margin-top:40px; text-align:center;">
+<a id="github-edit-link" class="github-edit-btn" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg><span id="github-edit-text">Modifier cette page sur GitHub</span></a><style>
+                    .github-edit-btn { display:inline-flex; align-items:center; gap:6px; font-size:14px; padding:6px 12px; border:1px solid #ddd; border-radius:4px; background:#f5f5f5; color:#333; text-decoration:none; transition:all 0.2s ease; }
+                    .github-edit-btn:hover { background:#e9e9e9; border-color:#ccc; color:#000; }
+                </style>
+</div>
+</body>
+</html>

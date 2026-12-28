@@ -9,8 +9,8 @@ Trouve les maxima regionaux dans une image 2-D.
 
 ## 📥 Argument d'entrée
 
-- I - Image 2-D reelle finie.
-- conn - Connectivite, soit 4, 8, ou une matrice 3-by-3 equivalente.
+- I - Image 2-D réelle finie.
+- conn - Connectivité, soit 4, 8, ou une matrice 3-by-3 équivalente.
 
 ## 📤 Argument de sortie
 
@@ -19,7 +19,7 @@ Trouve les maxima regionaux dans une image 2-D.
 ## 📄 Description
 
 
-imregionalmax marque les zones plates connectees qui n'ont aucun voisin de valeur plus elevee selon la connectivite choisie.
+imregionalmax marque les zones plates connectées qui n'ont aucun voisin de valeur plus élevée selon la connectivité choisie.
 
 ## 💡 Exemple
 

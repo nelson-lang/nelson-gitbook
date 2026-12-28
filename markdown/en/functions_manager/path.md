@@ -39,7 +39,7 @@ path(p)
 
 ## 🔗 See also
 
-[rmpath](../functions_manager/rmpath.md), [addpath](../functions_manager/addpath.md), [rehash](../functions_manager/rehash.md).
+[rmpath](../functions_manager/rmpath.md), [addpath](../functions_manager/addpath.md), [rehash](../functions_manager/rehash.md), [savepath](../functions_manager/savepath.md).
 
 ## 🕔 History
 

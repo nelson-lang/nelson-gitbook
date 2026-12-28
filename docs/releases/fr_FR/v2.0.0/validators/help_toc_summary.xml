@@ -8,9 +8,9 @@
     <p>Il prend en charge la vérification des types de données, des propriétés numériques, des dimensions des matrices et des vecteurs, la validité des textes, l'existence de fichiers et de dossiers, ainsi que les conditions logiques ou numériques.</p>
     <p>Ce module assure une validation d'entrée robuste, contribuant à prévenir les erreurs, garantir l'exactitude et améliorer la fiabilité des scripts et fonctions.</p>
   </chapter_description>
-      <keyword name="inputParser" link="inputParser.html" description="Analyse et verifie les entrees de fonction."/>
+      <keyword name="inputParser" link="inputParser.html" description="Analyse et vérifie les entrées de fonction."/>
       <keyword name="mustBeA" link="mustBeA.html" description="Vérifie que la valeur d'entrée appartient à l'une des classes spécifiées."/>
-      <keyword name="mustBeBetween" link="mustBeBetween.html" description="Valide que tous les elements sont compris dans une plage specifiee."/>
+      <keyword name="mustBeBetween" link="mustBeBetween.html" description="Valide que tous les éléments sont compris dans une plage spécifiée."/>
       <keyword name="mustBeColumn" link="mustBeColumn.html" description="Vérifie que la valeur est un vecteur colonne ou renvoie une erreur."/>
       <keyword name="mustBeFile" link="mustBeFile.html" description="Vérifie que le chemin d'entrée correspond à un fichier."/>
       <keyword name="mustBeFinite" link="mustBeFinite.html" description="Vérifie que la valeur est finie ou renvoie une erreur."/>
@@ -40,7 +40,7 @@
       <keyword name="mustBePositive" link="mustBePositive.html" description="Vérifie que la valeur est positive ou renvoie une erreur."/>
       <keyword name="mustBeReal" link="mustBeReal.html" description="Vérifie que la valeur est réelle."/>
       <keyword name="mustBeRow" link="mustBeRow.html" description="Vérifie que la valeur est un vecteur ligne ou renvoie une erreur."/>
-      <keyword name="mustBeScalar" link="mustBeScalar.html" description="Verifie que la valeur est un scalaire, sinon renvoie une erreur."/>
+      <keyword name="mustBeScalar" link="mustBeScalar.html" description="Vérifie que la valeur est un scalaire, sinon renvoie une erreur."/>
       <keyword name="mustBeScalarOrEmpty" link="mustBeScalarOrEmpty.html" description="Vérifie que la valeur est scalaire ou vide, sinon renvoie une erreur."/>
       <keyword name="mustBeSorted" link="mustBeSorted.html" description="Vérifie que les éléments d'un tableau sont triés ou signale une erreur."/>
       <keyword name="mustBeSparse" link="mustBeSparse.html" description="Vérifie que la valeur est une matrice creuse (sparse) ou renvoie une erreur."/>
@@ -49,9 +49,9 @@
       <keyword name="mustBeUnderlyingType" link="mustBeUnderlyingType.html" description="Valide que la valeur a un type sous-jacent spécifié"/>
       <keyword name="mustBeValidVariableName" link="mustBeValidVariableName.html" description="Vérifie que la valeur est un nom de variable valide sinon renvoie une erreur."/>
       <keyword name="mustBeVector" link="mustBeVector.html" description="Vérifie que la valeur est un vecteur ou renvoie une erreur."/>
-      <keyword name="mustBeVectorOrEmpty" link="mustBeVectorOrEmpty.html" description="Verifie que la valeur est un vecteur ou vide, sinon renvoie une erreur."/>
-      <keyword name="validateattributes" link="validateattributes.html" description="Verifie les classes et attributs demandes pour un tableau."/>
-      <keyword name="validatestring" link="validatestring.html" description="Verifie qu'un texte correspond a une valeur autorisee."/>
+      <keyword name="mustBeVectorOrEmpty" link="mustBeVectorOrEmpty.html" description="Vérifie que la valeur est un vecteur ou vide, sinon renvoie une erreur."/>
+      <keyword name="validateattributes" link="validateattributes.html" description="Vérifie les classes et attributs demandes pour un tableau."/>
+      <keyword name="validatestring" link="validatestring.html" description="Vérifie qu'un texte correspond à une valeur autorisée."/>
     </section>
   </toc>
 </help_summary>

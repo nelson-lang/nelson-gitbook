@@ -1,6 +1,6 @@
 # isdeployed
 
-Indique si le code s'execute dans une application deployee.
+Indique si le code s'exécute dans une application déployée.
 
 ## 📝 Syntaxe
 
@@ -13,11 +13,11 @@ Indique si le code s'execute dans une application deployee.
 ## 📄 Description
 
 
-<b>isdeployed</b> retourne true pendant l'execution du code d'une application produite par <b>nelsonc</b>, y compris ses callbacks graphiques. Il retourne false dans une session Nelson ordinaire, meme si le module compiler est charge. 
+<b>isdeployed</b> retourne true pendant l'exécution du code d'une application produite par <b>nelsonc</b>, y compris ses callbacks graphiques. Il retourne false dans une session Nelson ordinaire, même si le module compiler est chargé. 
 
-Le resultat ne depend pas d'une variable d'environnement modifiable par l'application. Les modes de runtime livre et installe partagent le meme comportement. Cette fonction appartient au module d'execution et ne charge pas le compilateur. 
+Le résultat ne dépend pas d'une variable d'environnement modifiable par l'application. Les modes de runtime livre et installe partagent le même comportement. Cette fonction appartient au module d'exécution et ne charge pas le compilateur. 
 
-L'analyse des dependances ne supprime pas automatiquement les branches conditionnelles utilisant cette fonction.
+L'analyse des dépendances ne supprime pas automatiquement les branches conditionnelles utilisant cette fonction.
 
 ## 💡 Exemple
 

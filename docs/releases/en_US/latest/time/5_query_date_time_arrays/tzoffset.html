@@ -24,6 +24,7 @@
 <div class="section-title">
 <span class="syntax-icon">📝</span>Syntax</div>
 <pre class="syntax-block"><code class="language-matlab">d = tzoffset(t)
+[d, dst] = tzoffset(t)
 </code></pre>
 </div>
 <div class="section">
@@ -35,7 +36,7 @@
 <th>Description</th>
 </tr>
 <tr>
-<td class="param-name">inputs</td>
+<td class="param-name">t</td>
 <td>A datetime array whose TimeZone property is empty, a fixed offset, local, or a supported timezone name.</td>
 </tr>
 </table>
@@ -49,8 +50,12 @@
 <th>Description</th>
 </tr>
 <tr>
-<td class="param-name">output</td>
-<td>A duration array containing offsets from UTC.</td>
+<td class="param-name">d</td>
+<td>A duration array containing offsets from UTC, with Format 'hh:mm'.</td>
+</tr>
+<tr>
+<td class="param-name">dst</td>
+<td>A duration array containing the daylight saving time shift included in d, with Format 'hh:mm'.</td>
 </tr>
 </table>
 </div>
@@ -60,6 +65,7 @@
 <div>
     <p>Return UTC offsets for timezone-aware datetime values.</p>
     <p>Named timezone offsets are read from the embedded timezone data. Fixed offsets such as +02:30 are parsed directly.</p>
+    <p>Elements that are NaT, or datetime arrays without time zone, give NaN offsets.</p>
     <p>Array-valued inputs keep their data shape when the operation supports arrays. Scalar operands are expanded where the implementation defines scalar expansion.</p>
   </div>
 </div>
@@ -70,7 +76,8 @@
 <div class="example-title">Basic usage.</div>
 <div style="display:flex;align-items:flex-start;gap:8px;">
 <pre class="syntax-block" style="flex:1 1 auto;margin:0;"><code class="language-matlab">tzoffset(datetime(2024, 7, 1, 'TimeZone', 'Europe/Paris'))
-tzoffset(datetime(2024, 1, 1, 'TimeZone', '+02:30'))</code></pre>
+tzoffset(datetime(2024, 1, 1, 'TimeZone', '+02:30'))
+[d, dst] = tzoffset(datetime(2024, [1 7], 1, 'TimeZone', 'America/New_York'))</code></pre>
 <button class="copy-btn" type="button" onclick="copyExample(this)" title="Copy"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" fill="none" style="display:block;"><rect x="7" y="3" width="10" height="14" rx="2" fill="white" fill-opacity="0.15" stroke="white" stroke-width="1.2"></rect><rect x="3" y="7" width="10" height="10" rx="2" fill="currentColor"></rect></svg></button>
 </div>
 </div>

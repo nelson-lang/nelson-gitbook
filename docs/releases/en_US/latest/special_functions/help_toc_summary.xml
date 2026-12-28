@@ -8,8 +8,15 @@
     <p>It includes functions for statistical distributions, combinatorial calculations, and other specialized mathematical computations that are essential in various scientific and engineering applications.</p>
     <p>This module enhances Nelson's capabilities by offering a range of functions that support complex analyses and modeling tasks.</p>
   </chapter_description>
+      <keyword name="airy" link="airy.html" description="Airy functions."/>
+      <keyword name="besselh" link="besselh.html" description="Bessel function of the third kind (Hankel function)."/>
+      <keyword name="besseli" link="besseli.html" description="Modified Bessel function of the first kind."/>
+      <keyword name="besselj" link="besselj.html" description="Bessel function of the first kind."/>
+      <keyword name="besselk" link="besselk.html" description="Modified Bessel function of the second kind."/>
+      <keyword name="bessely" link="bessely.html" description="Bessel function of the second kind."/>
       <keyword name="beta" link="beta.html" description="Beta function."/>
       <keyword name="betainc" link="betainc.html" description="Incomplete beta function"/>
+      <keyword name="betaincinv" link="betaincinv.html" description="Inverse of the regularized incomplete beta function."/>
       <keyword name="betaln" link="betaln.html" description="Logarithm of the beta function."/>
       <keyword name="cross" link="cross.html" description="Cross product."/>
       <keyword name="dot" link="dot.html" description="Dot product."/>
@@ -18,9 +25,11 @@
       <keyword name="erfcinv" link="erfcinv.html" description="Inverse complementary error function"/>
       <keyword name="erfcx" link="erfcx.html" description="Scaled complementary error function"/>
       <keyword name="erfinv" link="erfinv.html" description="Inverse error function"/>
+      <keyword name="expint" link="expint.html" description="Exponential integral."/>
       <keyword name="factor" link="factor.html" description="Prime factors"/>
       <keyword name="gamma" link="gamma.html" description="Gamma special function"/>
       <keyword name="gammainc" link="gammainc.html" description="Incomplete gamma function."/>
+      <keyword name="gammaincinv" link="gammaincinv.html" description="Inverse of the regularized incomplete gamma function."/>
       <keyword name="gammaln" link="gammaln.html" description="Logarithm of gamma function"/>
       <keyword name="gcd" link="gcd.html" description="Greatest common divisor"/>
       <keyword name="griddedInterpolant" link="griddedInterpolant.html" description="Gridded data interpolant object"/>
@@ -35,11 +44,13 @@
       <keyword name="interpn" link="interpn.html" description="Interpolation for N-D gridded data in ndgrid format"/>
       <keyword name="isprime" link="isprime.html" description="Determine which array elements are prime."/>
       <keyword name="lcm" link="lcm.html" description="Least common multiple."/>
+      <keyword name="legendre" link="legendre.html" description="Associated Legendre functions."/>
       <keyword name="makima" link="makima.html" description="Modified Akima piecewise cubic interpolation."/>
       <keyword name="membrane" link="membrane.html" description="Eigenfunctions of the L-shaped membrane."/>
       <keyword name="pchip" link="pchip.html" description="Piecewise Cubic Hermite Interpolating Polynomial (PCHIP)."/>
       <keyword name="peaks" link="peaks.html" description="Peaks function"/>
       <keyword name="primes" link="primes.html" description="Prime numbers less than or equal to input value"/>
+      <keyword name="psi" link="psi.html" description="Digamma and polygamma functions."/>
       <keyword name="quadgk" link="quadgk.html" description="Numerically evaluate an integral with Gauss-Kronrod quadrature."/>
       <keyword name="spline" link="spline.html" description="Cubic spline interpolation."/>
     </section>

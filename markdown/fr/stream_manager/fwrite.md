@@ -45,7 +45,7 @@ précision supportée :
 
 | Type valeur | Précision | Bits (Octets) | 
 | --- | --- | --- | 
-| Logical | 'logical' | platform-dependent | 
+| Logical | 'logical' | platform-dépendent | 
 | nombre à virgule flottante | 'double', 'real\*8', 'float64' | 64 (8) | 
 | 'single', 'real\*4', 'float32' | 32 (4) | 
 | Integers, signed | 'int' | 32 (4) | 

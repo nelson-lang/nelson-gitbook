@@ -10,7 +10,7 @@ Augmenter un plan D-optimal.
 ## 📄 Description
 
 
-<b>daugment</b> augmente un plan existant en selectionnant des lignes supplementaires depuis les candidats generes.
+<b>daugment</b> augmente un plan existant en sélectionnant des lignes supplémentaires depuis les candidats générés.
 
 ## Fonction(s) utilisée(s)
 

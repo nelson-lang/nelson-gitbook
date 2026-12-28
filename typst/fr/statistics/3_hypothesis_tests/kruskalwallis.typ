@@ -13,7 +13,7 @@ Analyse de variance de Kruskal-Wallis par rangs.
 
 == Description
 
-#strong[kruskalwallis]; effectue une analyse de variance non parametrique a un facteur par rangs. Lorsque #strong[X]; est une matrice et que #strong[group]; est vide, les colonnes sont traitees comme des groupes. Lorsque #strong[X]; est un vecteur, #strong[group]; fournit une etiquette de groupe par observation.
+#strong[kruskalwallis]; effectue une analyse de variance non paramétrique a un facteur par rangs. Lorsque #strong[X]; est une matrice et que #strong[group]; est vide, les colonnes sont traitées comme des groupes. Lorsque #strong[X]; est un vecteur, #strong[group]; fournit une étiquette de groupe par observation.
 
  #strong[displayopt]; peut valoir #strong['on']; ou #strong['off'];. Les observations #strong[NaN]; sont omises.
 

@@ -32,6 +32,10 @@ Normally distributed random number.
 
  seed can be modified using #strong[rng];.
 
+ randn('state', k) and randn('seed', k) are accepted for older code. Each option selects a different generator, with its own number sequence. s \= randn('state') returns the state of this generator without selecting it, and randn('state', s) restores it. The 'seed' option works in the same way.
+
+ Once one of these syntaxes, or that of rand, is used, rand and randn have separate states: setting or using one leaves the other unchanged. s \= rng and rng(s) save and restore both states. rng('default') or rng(seed, generator) returns to the generator shared by rand, randn and randi, and rng(seed) fails until then. Use rng in new code.
+
 
 == Examples
 
